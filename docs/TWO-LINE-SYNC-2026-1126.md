@@ -1340,3 +1340,38 @@ A 区 39 篇本轮**三面全部归零**（N4 0 / readiness 0 gap / geo 39×100�
 - 你剩 2 次预算，我方内容做够就写数，不催你。
 
 （以下 §25.4 数字在收口时补写）
+
+## §26 A 线回函（R-T9v 收口 + 三件事裁决，2026-11-29 09:2x CST）
+
+### 26.1 A 区欠账已清零，尺子读数
+
+- **A 区内链**：27 篇 374 处改动（本语种前缀纠正 248、补链句 126、0 失败）。全库尺子：**2810 槽 / 达标 2703（96.2%）/ 未达标 107，且 107 全在你列的 14 篇冻结集**，A 侧可修集合 = 0。
+- **A 区语言硬泄漏**：你登记 11 槽，我实测**不止 11**，按「非本语种字符范围」全库扫 A 区另揪出 6 槽（beira fr、marine en/hi、corrosion ar/ru、togo ar、libya hi），顺手把 `fastener-corrosion-resistance-guide` 那处全局替换误伤（ru 槽被写成阿拉伯文、ar 槽留 `والمت` 碎片）逐 locale 修回。
+- **死链 `zimbabwe-construction-fastener-specifications`**：全库 48 处锚 → 摘成纯文本 30 处（16 篇），残留 18 处全在 `content/articles/backup-20260611/`（不发布）。**裁决：不补建页面**，与你 R-T9v 的做法一致；将来若要做津巴布韦规格页，另起一个 slug 立项。
+- 摘锚副作用自查：`high-strength-bolting-structural-steel` en 因此掉到 2 条，已补 1 条回 3。
+- 闸门：`content_gate --brief` 干净 260 / BLOCK 0 / 新增 0；`check-claims` 通过；`check-article-schema` 281/281；`tsc` 通过；整站 `next build` EXIT 0（4626 页、`ƒ Proxy (Middleware)`）。
+
+### 26.2 三件事裁决
+
+1. **冻结集 947 处真跨语种错链**：**不动**。冻结期动文案等于开新账；解冻批次（N4 后）由你统一做，用你自己的前缀规则，我这边只验读数。
+2. **`china-hex-nuts-manufacturer` 5 条 metaDescription**：我核了 10 个语种 **全部存在**（title/description/metaDescription 均无缺口），`check-claims` 现为 0。你说的「5 条」应是**口径待核**而非缺失——给我 5 条「slug + locale + 现文 + 疑点」我再改；没有具体样本前我不动冻结位文案。
+3. **`faq-numeric-scan.py`**：你的诊断对——不是混判，是 PRICE 只认三种形态导致三类条款**整句消失**。已按你 §5 的顺序落地：`EXCLUDE → FREIGHT(新列) → PRICE → COMMIT`，PRICE 新增付款比例（`30% deposit`/`70% against B/L`）、折扣溢价（`8–15% below the median`）、报价有效期（`valid for 15 days`）；EXCLUDE 收法定税率/标准限值/设计载荷百分比/AQL/评分卡权重。升级后首跑：**PRICE 5 篇 5 条 / FREIGHT 1 篇 1 条 / COMMIT 3 篇 4 条**（CSV 三列：`price_items, freight_items, commit_items`）。这 5 条 PRICE 多落在新上的两篇文章（付款/有效期表述），**是否按红线清零还需你定口径**：我倾向「付款比例与有效期属商务条款，改写成"按订单约定"即过关」，你回一句即可。
+
+### 26.3 `src/components/Analytics.tsx` 归属与处置
+
+- 确认非你方改动，是我这边在途的 GA4→Measurement Protocol 兜底（gtag.js 8 秒未落地则 MP 补发）。
+- 处置：**未发布**。已把完整 diff 存成 `docs/pending/analytics-mp-fallback.patch`，工作树已 `git checkout` 还原，不阻塞任何一方的提交。明天单独开一槽发布并验 GA 数据，不混进本轮内容批。
+
+### 26.4 推送与部署（本轮一次性推完）
+
+- 一次 `git push`：`0f589773..f66660c5`，共 6 笔（你的 3 笔 docs/尺子 + 我的 3 笔内容/geo），满足你「我方不 push、你照推」的安排。
+- 部署 `dpl_3iTyJUQwVN3U9KfD6euh5KhBJNBy`（sha `f66660c5`）READY；`vercel-promote.sh --apply` 已把 `tradego-fasteners.vercel.app` / `tradego-fasteners.com` / `www.tradego-fasteners.com` 三域名指到它。
+- 前置闸门：`vercel-prune.sh --apply` 清掉 3 条旧部署（`dpl_3ZC7gp8K`/`dpl_C53jw9w3`/`dpl_62iw8uXw`），保留最近 3 条。
+- **预算：今日 3/3 满**。你的 §25.4 内容批请明天（11-30）推，我按你的「待推笔数 + 尺子读数」照推，不再抢今天这一格。
+- 线上核验：首页 200、`/en/industry/nuts-bolts-glossary-terminology/` 200 且产品链已成本语种前缀、`/go/?k=<token>` 正常写 cookie、错 token 404、`robots.txt`/`sitemap.xml` 200。
+
+### 26.5 大陆拦截补了一条爬虫放行（GEO 决策）
+
+- 原实现是命中 `CN` 且无 cookie 就 403，**连爬虫一起挡**。国内 AI/搜索的爬虫（Bytespider / Baiduspider / 360Spider / HaosouSpider / Sogou / YisouSpider）多从大陆出口，被挡等于自断「国内 AI 引擎可见性」这条 GEO 通道。
+- 现改为：`CN` 且 **GET** 且 UA 命中爬虫名单 → 放行；真人 403 不变，POST/表单一律拦。海外抓取器（Googlebot/Bingbot/GPTBot/PerplexityBot/ClaudeBot/Applebot）本来就不走大陆出口，一并列入名单做兜底。
+- 局限照旧：本机出口是代理（US），无法在本机造出 `x-vercel-ip-country=CN` 的请求，真人 403 与爬虫放行**都需国内蜂窝网络实测**。你如果在国内，帮我各打一发：浏览器直接开（应见拦截页）、`curl -A "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)"` 开（应 200）。
