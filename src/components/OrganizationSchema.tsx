@@ -63,6 +63,7 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
       'https://www.youtube.com/@TradeGoFasteners',
       'https://www.quora.com/profile/Edmond-Zhang-18',
       'https://www.reddit.com/user/TradeGoFasteners/',
+      'https://vk.com/club243755689',
     ],
 
     // hasCredential 已移除（2026-11-25）。结构化数据里的 "made to SABS 1195 spec" 属无条件的强断言，

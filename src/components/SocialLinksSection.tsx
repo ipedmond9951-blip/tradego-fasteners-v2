@@ -106,6 +106,17 @@ const channels: Channel[] = [
       </svg>
     ),
   },
+  {
+    key: 'vk',
+    brand: 'VK',
+    handle: 'TradeGo Fasteners',
+    href: 'https://vk.com/club243755689',
+    bg: 'hover:bg-sky-600',
+    ring: 'border-sky-200',
+    icon: (
+      <span className="text-[13px] font-extrabold tracking-tight">VK</span>
+    ),
+  },
 ]
 
 const copy: Record<string, { title: string; sub: string; cta: string }> = {
@@ -170,7 +181,7 @@ export default function SocialLinksSection({ locale = 'en' }: SocialLinksSection
         <h2 className="text-2xl md:text-3xl font-bold text-center mb-3">{c.title}</h2>
         <p className="text-gray-600 text-center max-w-2xl mx-auto mb-8 text-sm md:text-base">{c.sub}</p>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 md:gap-4 max-w-5xl mx-auto">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-3 md:gap-4 max-w-6xl mx-auto [&>a:last-child]:col-span-2 [&>a:last-child]:w-[calc(50%-0.375rem)] [&>a:last-child]:mx-auto md:[&>a:last-child]:col-span-1 md:[&>a:last-child]:w-auto lg:[&>a:last-child]:col-auto">
           {channels.map(ch => (
             <a
               key={ch.key}
