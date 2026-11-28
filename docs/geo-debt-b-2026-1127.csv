@@ -804,8 +804,8 @@ R-T9u,ilink-all,__aggregate-measurement__,537,2555,done,"达标签槽 537→2555
 R-T9u,ilink-cross-locale,__aggregate-rewrite__,1581,803,done,"跨语种前缀改回本语种 14379 处+分片 72 处；189+ 笔单文件",docs/T9-REPORT-B-2026-1125.md#25-1
 R-T9u,ilink-left,__cross-locale-forms__,,803,left_tail,"①/en/products/* 1069 处可安全改本语种 ②/en/standards|markets 255 处先验目标页 ③死链 zimbabwe-construction-fastener-specifications 25 锚待定",
 R-T9u,en_run,__aggregate-measurement__,1606,0,left_tail,"白名单 token 10898-13431；真泄漏修 46 篇；修后官方尺子 0；留尾 3 篇整段重译 + 20 篇标题级",docs/T9-REPORT-B-2026-1125.md#25-2
-R-T9u,w4,kenya-fastener-market-case-study,,,done,"hi §2 三段重复留 1（dup 1→0）" 
-R-T9u,w4,south-africa-fastener-market-case-study,,,done,"hi §5 四段×3 份留首份"
-R-T9u,w4,socket-head-cap-screws-guide,,,done,"zh §1 重复碎片段合并为 3 段"
-R-T9u,w4,__wordcount-artifacts__,,,done,"剥 22 处 字数/Word count 残留（nigeria-abuja ar / nigeria-lagos en·zh）"
-R-T9u,geo,__geo_audit__,,96.1,done,"开工前快照 fa712f88 同脚本复算 96.1，未降；99.8 系上轮自建五维聚合口径，非同尺"
+R-T9u,w4,kenya-fastener-market-case-study,,,done,"hi §2 三段重复留 1（dup 1→0）" ,
+R-T9u,w4,south-africa-fastener-market-case-study,,,done,"hi §5 四段×3 份留首份",
+R-T9u,w4,socket-head-cap-screws-guide,,,done,"zh §1 重复碎片段合并为 3 段",
+R-T9u,w4,__wordcount-artifacts__,,,done,"剥 22 处 字数/Word count 残留（nigeria-abuja ar / nigeria-lagos en·zh）",
+R-T9u,geo,__geo_audit__,,96.1,done,"开工前快照 fa712f88 同脚本复算 96.1，未降；99.8 系上轮自建五维聚合口径，非同尺",
