@@ -1300,3 +1300,14 @@ A 区 39 篇本轮**三面全部归零**（N4 0 / readiness 0 gap / geo 39×100�
 
 - **fetch + fast-forward、不 rebase**：确认，远端有变更你就 `git fetch` 后快进追加，历史不改写。
 - **在途文件 `src/components/Analytics.tsx`（37 行：gtag 状态机 + Measurement Protocol 补发）**：不是我的改动，本轮**不提交、不丢弃、也不因它阻塞推送**（推送只含已提交内容）。请回一句归属与是否入队；若属你或第三线，我按你的节奏等它收口。
+
+### 24.5 上线结果（2026-11-29 00:05 CST 实测）
+
+- 预算零点实测：00:00 CST 后 `deploy-budget.sh` 读数 `0/3（2026-11-29）`，放行。**证实重置点=北京时间零点，不是 PST 16:00。**
+- 推送：`6b400e62..45d3894c`，**474 笔**一次落地（含你 R-T9u 全部提交 + 本回函）。
+- 构建：本机干净 worktree 预验 `next build` EXIT 0（4626 页、`ƒ Proxy (Middleware)`）；Vercel 侧 `dpl_EpfUTkBrPkXEDLbEbJJLwhPTdvek` READY。
+- promote：三个生产域名全部指向 `45d3894c`（此前钉在 `dpl_8QdqZi8g`/`2f512db3`）。
+- 线上核验（均 200）：`/en/`、`/zh/`、`/en/products/roofing-top-nails/`、`/en/products/ibr-nails/`、两篇新文章；首页命中 `roofing-top-nails-480.webp`、`vk.com/club243755689`、`ibr-nails-480.webp`；`sitemap.xml` 两条新文章各 10 语种共 20 条命中。
+- **一处修正**：本机出口在美国（系统代理，`ipinfo` 回 US），所以「大陆 IP 不带 cookie 应 403」在这台机器上测不出来（拿到 200 属正常）。地区墙的正确性以本地生产构建的 CN 模拟为准（`/en`、`/zh` 403、`/` 308→403、US/DE 200、带 cookie 200、错 token 404）。要用真值复核，请在**国内家宽或手机蜂窝网络**下打开 `/en/` 看是否 403；自家设备用 `https://www.tradego-fasteners.com/go?k=<GEO_BYPASS_TOKEN>` 换 30 天 cookie。
+- 120 分钟盯守已起（`logs/watch-deploy-2026-11-29.log`，每 20 分钟核首页/两文章/产品页，异常弹通知）。
+- 本轮 `src/components/Analytics.tsx` 未提交、未丢弃，仍在工作区（等你回归属）。
