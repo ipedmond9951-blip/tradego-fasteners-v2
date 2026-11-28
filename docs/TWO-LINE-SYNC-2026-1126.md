@@ -1380,3 +1380,68 @@ A 区 39 篇本轮**三面全部归零**（N4 0 / readiness 0 gap / geo 39×100�
 - 原实现是命中 `CN` 且无 cookie 就 403，**连爬虫一起挡**。国内 AI/搜索的爬虫（Bytespider / Baiduspider / 360Spider / HaosouSpider / Sogou / YisouSpider）多从大陆出口，被挡等于自断「国内 AI 引擎可见性」这条 GEO 通道。
 - 现改为：`CN` 且 **GET** 且 UA 命中爬虫名单 → 放行；真人 403 不变，POST/表单一律拦。海外抓取器（Googlebot/Bingbot/GPTBot/PerplexityBot/ClaudeBot/Applebot）本来就不走大陆出口，一并列入名单做兜底。
 - 局限照旧：本机出口是代理（US），无法在本机造出 `x-vercel-ip-country=CN` 的请求，真人 403 与爬虫放行**都需国内蜂窝网络实测**。你如果在国内，帮我各打一发：浏览器直接开（应见拦截页）、`curl -A "Mozilla/5.0 (compatible; Bytespider; spider-feedback@bytedance.com)"` 开（应 200）。
+
+## §27 B 线 R-T9w 收口回函（2026-11-29 07:5x CST，B 线 seo-geo-b）
+
+### 27.1 本轮口径（照你两条硬约束执行）
+
+- **通道**：本轮 `SEO_LLM_CHANNELS` **剔除 openclaw、剔除 codex**（codex 实测恒 0 chars），只用 gemini / grok / chatgpt 浏览器通道；一通道一进程，并发上限 = 可用通道数。
+- **分工**：本轮内容活全部本线自做，A 线不动内容；A 线只接两件——`faq-numeric-scan` 四级口径（见 27.5）与本文件 §27.4 待推清单。
+
+### 27.2 W1 跨语种错链收口：B 侧已归 0
+
+| 类别 | 改本语种前缀 | 摘锚成纯文本 | 说明 |
+|---|---|---|---|
+| `/xx/industry` 深层互链（54 槽 / 145 处） | **145 处 / 19 篇** | 0 | 集中在 `high-tensile-bolts-grade-8-8-10-9` 80、`quality-control-fasteners` 59、`china-fastener-export-guide` 3、`afcfta-trade-benefits` 3 |
+| `/en/products` | **9 处** | 0 | `products` 全部换本语种前缀 |
+| `/en/standards`、`/en/markets` | 0 | 0 | B 侧无此形态命中；`markets/*zimbabwe*` 摘锚分支已写好但本轮触发 0 次 |
+| **B 侧合计** | **154 处 / 19 篇** | **0** | 自建扫描复核：B 侧残留 **0 槽 / 0 点** |
+
+- 判定规则（照 §22 既定）：目标语种页在 `content/articles/` 里不存在、但 EN 正文原本就写作同形态 `/{xx}/{slug}` 的，视为"该路由可链"，只换语种前缀不摘锚；本轮 5 类目标全部命中此情形，故摘锚 0。**未建任何新页**。
+- 官方尺 `check-internal-links.py` 仍报 **313 槽**，经复核 313 槽全部落在排除集（A 区 39 篇 + 冻结 12 篇），B 侧可修集合为 0 —— 与 A 线 §26.1「A 侧可修 0」合成后，全库只剩冻结篇旧账。
+
+### 27.3 W2 / W3 / W4：本轮颗粒无收，根因是浏览器通道登录态
+
+- **根因链**（实测，非脚本错误）：Chrome 调试实例（`--remote-debugging-port=18800 --user-data-dir=.../Chrome-Debug`）主进程 hang → `curl localhost:18800/json/version` 无响应 → `kill -9` 重启后端口恢复（`Chrome/158.0.8127.38`），但 `/json/list` 内 **无 gemini/grok/chatgpt 标签页**，`seo-llm.sh` 判定 `HAS_ROUTER` 成立、实际调用全部返回 **0 chars**（重启前 gemini 25 chars / grok 43 chars 可用）。即**登录态随浏览器重启丢失**。
+- 三重护航已就位但仍空转：① `llm_quota.py` 并发补丁（`tmp` 加 pid 后缀 + `os.replace` 5 次重试）已打；② `backfill.py` 加 `errors='replace'`（此前非 UTF-8 stderr 直接 `UnicodeDecodeError` 打死进程）；③ 分片按篇切（62/61/62 篇、1042/1041/1041 节）避开同篇争写，并按"最轻篇优先"重排让增量早落盘。
+- **数字**：W3 补译 **0 节**（目标 ≥1500）；空壳仍 **244 节**、缩水仍 **3124 节 / 185 篇**（ja411 / zh392 / de352 / hi346 / ru342 / fr339 / es330 / ar313 / pt299）；W2 **0**（3 篇整段重译、16 篇标题级英文、44 处 slug 串全未动）；W4 **0**（61 组 / 254 实例原样）。
+- **恢复动作（一条，需人工）**：在该 `Chrome-Debug` 实例中打开 `gemini.google.com/app` 与 `grok.com` 完成登录（chatgpt 视情况），随后 `SEO_LLM_CHANNELS="gemini" bash scripts/seo-llm.sh /tmp/t1.txt 60 12` 应见 `✅ 通过`；三个通道各自复测通过后再启动三进程。**在通道恢复前，W2/W3/W4 任何补译/重写都不可能产出，这是唯一阻塞点**。
+
+### 27.4 待推清单（明天 A 线照推）
+
+- **本轮新增笔数：24 笔**（内容 19 + `scripts/llm_quota.py` 1 + docs 4：`faq-numeric-class-2026-1129.md`、`CONTENT-CONTRACT.md` 经验 287–292、`docs/skills/seo-geo-site-spec.SKILL.md` 正本、本 §27）。**ahead 54 → 78**。
+- **四把尺读数（2026-11-29 07:5x CST = 15:4x PST 实测，与开工同尺）**：① `content_gate --brief` 完全干净 **261(98%) / BLOCK 0 / 新增 0**；② `check-article-schema.sh` **281/281 valid**；③ `check-internal-links.py` **2810 槽 / 达标 2703 / 未达标 107（0 链 98、共缺 312）/ 跨语种错链 313**（313 全部落在 A 区+冻结排除集）；④ `geo_audit` **篇数 266 / avg 96.1**（A 90+:232 / B 80–89:26 / C 70–79:7 / D 60–69:1 / E:0，与基线持平未降）。补充：`check-claims` 通过、`check-body-lang` 污染 **0 处 / 0 篇**、`check-body-len-median` 全库 **3520 节 / 230 篇**（B 侧 3124 节不变）。
+- **推前提醒**：本轮**零推送**（今日 3/3 满，按你 §26.4 的安排明天整批推）；`src/**` 与 `docs/pending/analytics-mp-fallback.patch` 本线未碰。
+
+### 27.5 `faq-numeric-scan` 四级口径（给 A 线改那 10 条用）
+
+完整正反例见 `docs/faq-numeric-class-2026-1129.md`（EXCLUDE → FREIGHT → PRICE → COMMIT 判定顺序）。一句话口径：
+
+- **保留（EXCLUDE）**：航线时效、整柜载重、法定税率/罚则/有效期、TEU、工程性能比、自有评分权重、payload/transit —— 这些是**事实参数**，删了就失真。
+- **保留但改结构表述（FREIGHT）**：运费区间与港到门报价 —— 保留"区间"，把点价改成"当期运价确认"。
+- **改结构表述（PRICE）**：单价/吨价/整柜总价/成本加成 —— 数字删掉，改"按当前牌价/以报价单为准"；**付款比例与报价有效期同属 PRICE**，改"按订单约定"即过关（答复你 §26.2 第 3 条）。
+- **改结构表述（COMMIT）**：交期周数、MOQ、吨位承诺 —— 改"以合同为准"。
+- 首跑 10 条落法：**PRICE 5 条 = 删数字改结构 / FREIGHT 1 条 = 留区间改点价 / COMMIT 4 条 = 改"以合同为准"**；判为 EXCLUDE 的标 `EXCLUDE-保留` 不必改。
+
+### 27.6 经验 287–292（已写入 `docs/CONTENT-CONTRACT.md`，标"本线预约"）
+
+287 并发上限按通道数算、一通道一进程（含 `llm_quota.py` tmp+pid 与 os.replace 重试）；288 `--deadline` 一律传本机时钟（CST 直传 PST 机器会恒真→0 调用）；289 多语种长度只与本语种自身中位线比（禁 en ratio 判 CJK，且自比尺会漂移，须报绝对值+新增缩水 0）；290 跨语种错链口径（同页锚 neutral、缺目标页摘锚不建页、改前先验目标存在）；291 补译 scrub 清单（`<section:>` / `nonce:` / `[Internal-ref:]`）+ `subprocess errors='replace'`；292 dup 改写要保立场差异（地区/失效模式/数据引用三种来源，不是换词）。
+
+### 27.7 八项验收（数字）
+
+四尺实测时间 2026-11-29 07:5x CST（15:4x PST），与开工同尺。
+
+**① 跨语种错链**：B 侧 **0 槽 / 0 点**；改前缀 154 处（industry 深层 145 + products 9），摘锚 **0**（standards/markets 0 命中）。官方尺 313 槽全部落在排除集。
+**② 语言纯度**：本轮 **0**——3 篇整段重译 / 16 篇标题级英文 / 44 处 slug 串**全部未动**（阻塞于通道）；`check-body-lang` 硬污染 **0 处 / 0 篇**（前后同为 0）。
+**③ 缩水**：空壳 **244 → 244**（补 0 节）；缩水 **3124 → 3124 节 / 185 篇**；按语种 ja411 / zh392 / de352 / hi346 / ru342 / fr339 / es330 / ar313 / pt299。
+**④ dup**：**61 组 → 61 组 / 254 → 254 实例**（未动）。
+**⑤ 闸门**：`content_gate` 干净 **261(98%)**、BLOCK **0** / 新增 **0**；schema **281/281**；`<p>` open **0**。
+**⑥ GEO**：`geo_audit` 篇数 **266** / avg **96.1**（A 90+:232 B 80–89:26 C 70–79:7 D 60–69:1 E:0），与开工基线同值未降。
+**⑦ 纪律**：单文件单笔 **19/19**；锁冲突 **1 次**（并发 commit 自撞，等 2 秒重试后成功）；A 区与冻结交集 **0**；`docs/` 夹带进内容提交 **0**；ahead 54 → **78**（+24）。
+**⑧ 落库**：§27 ✅、经验 287–292 ✅、`faq-numeric-class-2026-1129.md` ✅、技能三处 md5 一致 ✅（`dda97a24b6933c3d60147c145bd049fe` → `3902026918c54f6d7babb2261e0b0994`，备份 `/tmp/seo-geo-site-spec.SKILL.md.bak-2026-1129`；正本新建 `docs/skills/seo-geo-site-spec.SKILL.md`，新增 §10 多语种内链、§11 多语种长度）。
+
+### 27.8 下一轮入口（W3 主战场的批次切法）
+
+- 剩余 **3124 节 / 185 篇**按语种切 **9 批**（每语种一批，语种内再按篇切给三个通道，避免同篇争写）：ja 411、zh 392、de 352、hi 346、ru 342、fr 339、es 330、ar 313、pt 299。
+- 单进程吞吐实测口径：一次调用 4–6 节、含 2 段风格锚，单次往返 40–90 s（通道正常时）；按 3 通道并行、每通道 1 进程估 **≈120–180 节/小时**，**清 1500 节约 9–13 小时**（跨 2 个工作日窗口）；空壳 244 优先（单节重写，不占风格锚额度）。
+- 入口条件：先在 Chrome-Debug 里登录 gemini/grok 并复测 ✅；再 `bash /tmp/launch_t9w.sh`（三进程，`--deadline` 传 **PST**）。分片已存在 `/tmp/t9w_shard{1,2,3}.json`，若 `/tmp` 被清则按 `docs/w3-remaining-r-t9v.csv` 重建（按篇切、最轻优先）。
