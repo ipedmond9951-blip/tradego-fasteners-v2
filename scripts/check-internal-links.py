@@ -81,12 +81,14 @@ def analyze(d, slug):
                     cross += 1
                     bad.append({"section": i, "href": href, "why": "跨语种"})
                 targets.append(href)
-            elif href in ("/products", "/documents", "/products/", "/documents/"):
+            elif href.startswith("/products") or href.startswith("/documents"):
+                # /products、/documents 及 /products#xxx 这类同页锚点：语种无关入口，计 neutral
+                # 2026-11-29 R-T9v: 旧版把 /products#xxx 计成 cross，803「跨语种槽」里大头是它
                 neutral += 1
             elif href.startswith("http"):
                 bad.append({"section": i, "href": href, "why": "外链"})
             else:
-                # /category/... 或其他站内形态：计入 cross/unknown
+                # 无前缀 /industry/… /products/… 等（缺语种）与其他站内形态：计入 cross
                 cross += 1
                 bad.append({"section": i, "href": href, "why": "非语种路径"})
         rows.append({
