@@ -137,6 +137,12 @@ const BLOCKED_COUNTRIES = ['CN']
 const BYPASS_COOKIE = 'tg_geo_ok'
 const BYPASS_TOKEN = process.env.GEO_BYPASS_TOKEN || 'b7f3c1a9d24e6f80'
 
+// 抓取器放行：国内 AI/搜索的爬虫多从中国大陆出口，一刀切 403 会把它们全挡在门外，
+// 等于自断"国内 AI 引擎（豆包 Bytespider / 百度 / 夸克 / 360 / 搜狗）可见性"这条 GEO 通道。
+// 只放爬虫 UA，真人访问仍 403；UA 可伪造，但代价低、动机低，按收益优先。
+const CRAWLER_UA =
+  /(bytespider|baiduspider|360spider|haosouspider|sogou\s*web\s*spider|yisouspider|bingbot|googlebot|gptbot|oai-searchbot|perplexitybot|claudebot|applebot)/i
+
 function blockedPage(country: string) {
   return `<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
@@ -198,7 +204,10 @@ export function proxy(request: NextRequest) {
   // 地区限制：命中名单且没有破例 cookie → 403（noindex + no-store，别让搜索引擎留快照）
   if (BLOCKED_COUNTRIES.includes(country)) {
     const bypass = request.cookies.get(BYPASS_COOKIE)?.value
-    if (bypass !== BYPASS_TOKEN) {
+    const ua = request.headers.get('user-agent') || ''
+    // 爬虫放行（GET 才放，POST 等交互动作一律拦），保证国内 AI/搜索索引不被切断
+    const isCrawler = request.method === 'GET' && CRAWLER_UA.test(ua)
+    if (bypass !== BYPASS_TOKEN && !isCrawler) {
       return new NextResponse(blockedPage(country), {
         status: 403,
         headers: {
