@@ -9,7 +9,7 @@ const heroProducts = [
   { slug: 'bolts-nuts', nameKey: 'product3_name', src: '/images/products/hero/bolts-nuts-480.webp' },
   { slug: 'ibr-nails', nameKey: 'product4_name', src: '/images/products/hero/ibr-nails-480.webp' },
   { slug: 'anchor-bolts', nameKey: 'product5_name', src: '/images/products/hero/anchor-bolts-480.webp' },
-  { slug: 'coach-screws', nameKey: 'product6_name', src: '/images/products/hero/coach-screws-480.webp' },
+  { slug: 'roofing-top-nails', nameKey: 'product6_name', src: '/images/products/hero/roofing-top-nails-480.webp' },
 ]
 
 // 核心市场用极小字保留：搜索与 AI 仍能读到地域实体，视觉上不把全球客户挡在门外

@@ -25,6 +25,13 @@ export const productNames: Record<string, Dict> = {
     fr: 'Clous IBR', pt: 'Pregos IBR', ru: 'Гвозди IBR',
     ja: 'IBR釘', de: 'IBR-Nägel', hi: 'IBR नेल',
   },
+  'roofing-top-nails': {
+    en: 'Roofing Top Nails / Roof Top Nails', zh: '屋面钉 Roofing Top Nails / Roof Top Nails',
+    es: 'Roofing Top Nails / Roof Top Nails', ar: 'Roofing Top Nails / Roof Top Nails',
+    fr: 'Roofing Top Nails / Roof Top Nails', pt: 'Roofing Top Nails / Roof Top Nails',
+    ru: 'Roofing Top Nails / Roof Top Nails', ja: 'Roofing Top Nails / Roof Top Nails',
+    de: 'Roofing Top Nails / Roof Top Nails', hi: 'Roofing Top Nails / Roof Top Nails',
+  },
   'anchor-bolts': {
     en: 'Anchor Bolts', zh: '地脚螺栓', es: 'Pernos de anclaje', ar: 'براغي التثبيت',
     fr: 'Boulons d’ancrage', pt: 'Parafusos de ancoragem', ru: 'Анкерные болты',
@@ -238,6 +245,18 @@ export const productDescriptions: Record<string, Dict> = {
     de: 'Dachnägel mit Schirmkopf für IBR- und Wellbleche, konform zu SABS 1195. Glatt oder Ringschaft, elektroverzinkt, 2,5–4,0 mm × 30–100 mm.',
     ja: 'IBR・波板用の傘頭ルーフィング釘。SABS 1195準拠。ストレートまたはリングシャンク、電気亜鉛メッキ、2.5～4.0mm × 30～100mm。',
     hi: 'IBR और कोरुगेटेड शीटिंग के लिए छाता-सिरा रूफिंग नेल, SABS 1195 अनुरूप। स्मूथ या रिंग शैंक, इलेक्ट्रो-गैल्वनाइज़्ड, 2.5–4.0 मिमी × 30–100 मिमी।',
+  },
+  'roofing-top-nails': {
+    en: 'Umbrella-head roofing nails with PVC, EPDM or EVA cap washers, also sold as Roof Top Nails. Twisted shank, 2.8-5.0 mm × 50-120 mm, galvanized, supplied as nail + cap + washer sets for IBR and corrugated sheeting.',
+    zh: '伞头屋面钉，配 PVC / EPDM / EVA 胶垫盖帽，市场也称 Roof Top Nails。扭纹钉身，2.8-5.0mm × 50-120mm，镀锌，按"钉＋盖帽＋垫片"整套供货，用于 IBR 与波纹屋面板。',
+    es: 'Clavos de techo con cabeza paraguas y arandela-tapa de PVC, EPDM o EVA, también vendidos como Roof Top Nails. Vástago helicoidal, 2,8-5,0 mm × 50-120 mm, galvanizados, suministrados como juego clavo + tapa + arandela para chapa IBR y ondulada.',
+    fr: 'Pointes de toiture à tête parapluie avec rondelle-cache PVC, EPDM ou EVA, également vendues sous le nom Roof Top Nails. Tige torsadée, 2,8-5,0 mm × 50-120 mm, galvanisées, livrées en kit pointe + cache + rondelle pour bacs IBR et ondulés.',
+    pt: 'Pregos de cobertura com cabeça guarda-chuva e arruela-tampa de PVC, EPDM ou EVA, também vendidos como Roof Top Nails. Haste torcida, 2,8-5,0 mm × 50-120 mm, galvanizados, fornecidos em conjunto prego + tampa + arruela para chapa IBR e ondulada.',
+    ar: 'مسامير أسقف برأس مظلي مع غطاء/حلقة من PVC أو EPDM أو EVA، تُباع أيضاً باسم Roof Top Nails. ساق ملتوية، 2.8-5.0 مم × 50-120 مم، مجلفنة، تُورَّد كطقم مسمار + غطاء + حلقة لألواح IBR والمموجة.',
+    ru: 'Кровельные гвозди с зонтичной головкой и колпачковой шайбой из ПВХ, EPDM или EVA, также известны как Roof Top Nails. Витой стержень, 2,8-5,0 мм × 50-120 мм, оцинкованные, поставляются комплектом гвоздь + колпачок + шайба для листов IBR и профнастила.',
+    ja: '傘頭の屋根用ネイルに PVC・EPDM・EVA のキャップワッシャーを組み合わせた製品。Roof Top Nails の名でも流通。ねじり軸、2.8-5.0mm × 50-120mm、亜鉛めっき、ネイル＋キャップ＋ワッシャーのセット供給。IBR 波板・折板屋根用。',
+    de: 'Dachnägel mit Schirmkopf und Kappen-Unterlegscheibe aus PVC, EPDM oder EVA, auch als Roof Top Nails verkauft. Gedrehter Schaft, 2,8-5,0 mm × 50-120 mm, verzinkt, als Satz aus Nagel + Kappe + Scheibe für IBR- und Wellprofile.',
+    hi: 'अम्ब्रेला हेड रूफिंग नेल, PVC/EPDM/EVA कैप वॉशर के साथ, Roof Top Nails के नाम से भी बिकते हैं। ट्विस्टेड शैंक, 2.8-5.0 मिमी × 50-120 मिमी, जस्ता चढ़ा, नेल + कैप + वॉशर सेट में, IBR और कोरगेटेड शीटिंग के लिए।',
   },
   'anchor-bolts': {
     en: 'Heavy-duty foundation and anchor bolts, M10–M30 with lengths 75–600 mm, hot-dip galvanized. DIN 529, ASTM F1554 and SABS 153 grades available.',
