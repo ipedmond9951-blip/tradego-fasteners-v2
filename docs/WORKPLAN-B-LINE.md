@@ -440,3 +440,32 @@ python3 -c "import sys;sys.path.insert(0,'scripts');import json_rewrite as jr;d=
 5. CSV 续写：本轮 `R-T9t` 段按「篇 × 类型」聚合（A 线 49 行另段不混）。
 
 **经验号段**：本轮 B 线占 **267 + 272–276**（264–266、268–271 已由 A 线占，267 为 §20.3 预约号）。
+
+## §0.17 R-T9u 排期与收口（2026-11-28 23:00 → 11-29 01:00 CST，B 线 seo-geo-b）
+
+**开工状态**：远端 `6b400e62`；本地领先 3 笔（A 线 `adcf87d7`/`80aea130`/`fa712f88`，UI/VK，**未上线**）；工作树干净；`content_gate --brief` 0 BLOCK / 259 干净；281 篇 schema 全过。
+
+**五包与派工（按文件切四片，每片 57 篇；228 篇可改，53 篇为 A 区 39 + 冻结 14 排除）**
+
+| 包 | 内容 | 执行 | 收口 |
+|---|---|---|---|
+| W1 | 本地化内链 ≥3/篇/语种 | 主线建尺子 + 全局跨语种纠链 189 笔；四片并行补链 | 达标槽 537→2555，B 侧 2280 槽 0 缺，新增 2704 条 |
+| W2 | `en_run` 白名单 + 整句重写 | 四片各自建白名单、逐条判读 | 真泄漏修 46 篇，官方尺子 0，留尾 3 篇整段重译 + 20 篇标题级 |
+| W3 | 译文缩水（自身中位线） | 主线建 `check-body-len-median.py`；分片 3/4 修复 | 见报告 §25-3a |
+| W4 | fragment/dup/字数残留/付款复核 | 四片 + 分片 3 专项 | dup-para 修 3、字数残留剥 22、付款仍 0、`<p>` 0 |
+| W5 | GEO 复核不许降 | 主线（含开工前快照 worktree 对照） | avg 96.1 = 基线 96.1 |
+
+**纪律**：单文件单笔提交、只 commit 不 push、不 amend、不用 `git commit -F -`、撞锁 2 秒重试、显式 pathspec 防串单；A 区 39 篇 / 冻结集 / `src/**` / `next.config.ts` / `robots`·sitemap / `geo_audit.py` / `faq-numeric-scan.py` / `check-n4-length.py` 一律不碰。
+
+**越界与裁决**：§22.4 冻结 5 篇 title/desc **维持不回滚**（等 A 线 ack，不 ack 也不改）；`china-hex` 5 条 desc 划回 A 区；`faq-numeric-scan.py` 只提需求（拆 PRICE/COMMIT）。
+
+**定版**：`content_gate` BLOCK 0/新增 0、schema **281/281**、`check-claims` 通过、`geo_audit` 96.1 未降、内链 B 侧 0 缺、锁 0、A 区交集 0、`docs/` 夹带 0；**未推**（远端仍 `6b400e62`）。
+
+**下一轮入口**：
+1. **08:00 CST** 跑 `freeze_check.sh` + 四把尺子，读数回填 TWO-LINE-SYNC §23.5；红项先报、不现场改稿。
+2. **内链留尾**：803 槽跨语种形态链（① `/en/products/...` 1,069 处可安全改本语种；② `/en/standards|markets` 255 处先验目标页）；死链 `zimbabwe-construction-fastener-specifications`（25 条锚）待定补建/摘锚。
+3. **W2 留尾**：3 篇整段机翻重译（zambia-copper ja/ar、tanzania-sgr ja、ethiopia-industrial-park ja）+ 20 篇标题标签级英文。
+4. **W3 留尾**：未修完的缩水章节清单（见 §25-3a）。
+5. **A 线待回**：内链缺口是否进 A 区清单；16:03 自动上线 3 笔在远端未落地的核查结果。
+
+**经验号段**：本轮 B 线占 **277–281**（277 起预约，先 grep 取最大号 276 +1）。
