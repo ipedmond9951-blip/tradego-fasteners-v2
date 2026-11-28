@@ -16,6 +16,8 @@ type Channel = {
   bg: string
   ring: string
   icon: ReactNode
+  // 品牌色徽标：默认灰底线条图标，VK 这类用实心品牌色的单独覆盖
+  iconWrap?: string
 }
 
 const channels: Channel[] = [
@@ -113,8 +115,9 @@ const channels: Channel[] = [
     href: 'https://vk.com/club243755689',
     bg: 'hover:bg-sky-600',
     ring: 'border-sky-200',
+    iconWrap: 'bg-[#0077FF] text-white group-hover:bg-white/25',
     icon: (
-      <span className="text-[13px] font-extrabold tracking-tight">VK</span>
+      <span className="text-[14px] font-extrabold leading-none tracking-tight">VK</span>
     ),
   },
 ]
@@ -193,7 +196,7 @@ export default function SocialLinksSection({ locale = 'en' }: SocialLinksSection
               onClick={() => trackGA4Event('click_social', { event_category: 'outbound', platform: ch.key, locale })}
               className={`group flex flex-col items-center justify-center gap-2 rounded-xl border ${ch.ring} bg-white px-3 py-4 text-center transition-colors duration-200 text-gray-800 ${ch.bg} hover:text-white focus:outline-none focus:ring-2 focus:ring-primary-500`}
             >
-              <span className="w-9 h-9 rounded-full flex items-center justify-center bg-gray-100 text-gray-700 group-hover:bg-white/20 group-hover:text-white">
+              <span className={`w-9 h-9 rounded-full flex items-center justify-center ${ch.iconWrap || 'bg-gray-100 text-gray-700 group-hover:bg-white/20 group-hover:text-white'}`}>
                 {ch.icon}
               </span>
               <span className="text-sm font-semibold leading-tight">{ch.brand}</span>
