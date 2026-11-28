@@ -129,9 +129,53 @@ const geoConfig: Record<string, { lang: string; currency: string }> = {
   default: { lang: 'en', currency: 'USD' },
 }
 
+// === 地区访问限制（2026-11-28）===
+// 中国大陆（CN）默认禁止访问；港澳台暂不放行名单，需要时把 HK/MO/TW 加进数组即可。
+const BLOCKED_COUNTRIES = ['CN']
+// 破例入口：带这个 cookie 的请求放行（自家人/校验用），30 天有效。
+// 通过 /go?k=<token> 设置；token 可用环境变量 GEO_BYPASS_TOKEN 覆盖，否则用内置值。
+const BYPASS_COOKIE = 'tg_geo_ok'
+const BYPASS_TOKEN = process.env.GEO_BYPASS_TOKEN || 'b7f3c1a9d24e6f80'
+
+function blockedPage(country: string) {
+  return `<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Region not available — TradeGo Fasteners</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f5f7fa;font:15px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans SC",sans-serif;color:#1f2937;padding:24px}
+.card{max-width:560px;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:32px}
+h1{font-size:22px;margin:0 0 12px;color:#0f2d4a}
+p{margin:0 0 10px}
+.small{color:#6b7280;font-size:13px;margin-top:16px}
+a{color:#0b63a8}
+</style></head>
+<body><div class="card">
+<h1>This site is not available in your region</h1>
+<p>TradeGo Fasteners serves overseas buyers only. Access from mainland China is closed by policy.</p>
+<p>本站面向海外客户，中国大陆地区已关闭访问。如需产品资料或报价，请联系 sales@tradego-fasteners.com 或 WhatsApp +86 159 6340 9951。</p>
+<p class="small">Region detected: ${country} · If you believe this is a mistake, email sales@tradego-fasteners.com.</p>
+</div></body></html>`
+}
+
 // geo-routing based on x-vercel-ip-country header
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
+
+  // 破例入口 /go?k=<token>：给自家人在国内自查用，写入 30 天 cookie 后回首页
+  if (pathname === '/go' || pathname === '/go/') {
+    const k = request.nextUrl.searchParams.get('k') || ''
+    if (k !== BYPASS_TOKEN) return new NextResponse('Not found', { status: 404 })
+    const res = NextResponse.redirect(new URL('/en/', request.url))
+    res.cookies.set(BYPASS_COOKIE, BYPASS_TOKEN, {
+      path: '/',
+      maxAge: 60 * 60 * 24 * 30,
+      sameSite: 'lax',
+      httpOnly: true,
+    })
+    return res
+  }
 
   // 2026-11-24 额度治理: apex → www 的 301 已由 Vercel 域名层直接处理
   // (PATCH /v9/projects/<id>/domains 的 redirect 字段, 实测 curl tradego-fasteners.com/en/ → 301),
@@ -150,6 +194,22 @@ export function proxy(request: NextRequest) {
   // Get country from Vercel's geo header
   const country = request.headers.get('x-vercel-ip-country') || 'default'
   const config = geoConfig[country] || geoConfig.default
+
+  // 地区限制：命中名单且没有破例 cookie → 403（noindex + no-store，别让搜索引擎留快照）
+  if (BLOCKED_COUNTRIES.includes(country)) {
+    const bypass = request.cookies.get(BYPASS_COOKIE)?.value
+    if (bypass !== BYPASS_TOKEN) {
+      return new NextResponse(blockedPage(country), {
+        status: 403,
+        headers: {
+          'content-type': 'text/html; charset=utf-8',
+          'cache-control': 'no-store, max-age=0',
+          'x-robots-tag': 'noindex, nofollow',
+          vary: 'x-vercel-ip-country',
+        },
+      })
+    }
+  }
 
   // Check if pathname already has a locale prefix (with or without trailing slash)
   const pathnameHasLocale = locales.some(
@@ -172,11 +232,10 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // 2026-11-24 额度治理: matcher 收窄为「根路径 + 不属于任何语种前缀的路径」。
-  // 语种页面(/en/... /zh/... 等, 占全部 4400 页)不再进 middleware —— 它们本来只走到
-  // NextResponse.next() 那一行, 白付一次函数调用。仍保留无前缀旧路径 → /{国家语言}/ 的跳转。
+  // 2026-11-28 地区限制: 语种页面也必须过 middleware，否则 /en/ /zh/ 这些页面绕过了 CN 拦截。
+  // 代价是全部 HTML 请求都进一次 Edge 函数（此前为省钱只放根路径和无前缀旧路径）。
+  // 静态资源、API、带点号的路径(robots/sitemap/图片)仍不匹配，抓取与静态分发不受影响。
   matcher: [
-    '/',
-    '/((?!en/|zh/|es/|fr/|pt/|ar/|ru/|ja/|de/|hi/|api|_next|favicon|.*\\.).*)',
+    '/((?!api|_next|favicon|.*\\.).*)',
   ],
 }
