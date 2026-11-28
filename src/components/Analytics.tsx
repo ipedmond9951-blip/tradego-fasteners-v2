@@ -4,110 +4,156 @@ import { useEffect, useRef } from 'react'
 import { usePathname } from 'next/navigation'
 import { hasAnalyticsConsent } from '@/components/CookieConsent'
 
-// Google Analytics 4 - Direct Measurement Protocol Implementation
-// This is a simplified approach that sends events directly to GA4
-// without relying on gtag.js or GTM
+// Google Analytics 4 —— 标准 gtag.js 实现
+//
+// 2026-11-28 重写（根因修复）：
+// 旧实现用 Measurement Protocol 自己拼 /g/collect，并把 process.env 的值原样塞进 tid。
+// Vercel 面板粘贴环境变量时末尾常带换行，实际发出的是 tid=G-XXXX%0A，
+// GA 判定为非法 ID，于是"站点在发请求、后台零数据"（数据停在 2026-11-27）。
+// 现在：① 环境变量一律 trim + 正则校验；② 走官方 gtag.js，具备正常会话与归因能力，
+// 才能与 Google Ads 关联、把 submit_inquiry / lead_submit 当作转化事件使用。
 
-const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+const RAW_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+const GA_MEASUREMENT_ID = (RAW_ID || '').trim()
+const GA_ID_VALID = /^G-[A-Z0-9]{6,}$/.test(GA_MEASUREMENT_ID)
 
-function getClientId(): string {
-  if (typeof window === 'undefined') return ''
-  let clientId = localStorage.getItem('_ga_client_id')
-  if (!clientId) {
-    clientId = 'GA1.1.' + Date.now() + '.' + Math.random().toString(36).substring(2, 15)
-    localStorage.setItem('_ga_client_id', clientId)
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void
+    dataLayer?: Record<string, unknown>[]
   }
-  return clientId
 }
 
-function sendGA4Event(eventName: string, params: Record<string, string | number | boolean | undefined> = {}) {
-  if (!GA_MEASUREMENT_ID || typeof window === 'undefined') return
-  // 未获得用户同意前不发送任何统计请求
-  if (!hasAnalyticsConsent()) return
-  
-  const clientId = getClientId()
-  
-  const searchParams = new URLSearchParams({
+let scriptRequested = false
+
+function gtagCall(...args: unknown[]) {
+  if (typeof window === 'undefined') return
+  window.dataLayer = window.dataLayer || []
+  window.dataLayer.push(args as unknown as Record<string, unknown>)
+}
+
+function ensureGtag(): boolean {
+  if (typeof window === 'undefined' || !GA_ID_VALID) return false
+  if (scriptRequested) return true
+
+  scriptRequested = true
+  window.dataLayer = window.dataLayer || []
+  if (!window.gtag) {
+    window.gtag = (...args: unknown[]) => gtagCall(...args)
+  }
+
+  const script = document.createElement('script')
+  script.async = true
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`
+  document.head.appendChild(script)
+
+  window.gtag('js', new Date())
+  // 页面浏览由本组件按路由与同意状态自行发送，避免重复计数
+  window.gtag('config', GA_MEASUREMENT_ID, { send_page_view: false })
+  return true
+}
+
+function grantConsent() {
+  if (typeof window === 'undefined' || !window.gtag) return
+  window.gtag('consent', 'update', {
+    ad_storage: 'granted',
+    ad_user_data: 'granted',
+    ad_personalization: 'granted',
+    analytics_storage: 'granted',
+  })
+}
+
+// 兜底：gtag.js 被拦截插件屏蔽时，退回 Measurement Protocol 直发（同样使用 trim 后的 id）
+function sendViaMeasurementProtocol(
+  eventName: string,
+  params: Record<string, string | number | boolean | undefined>
+) {
+  if (!GA_ID_VALID) return
+  let clientId = ''
+  try {
+    clientId = localStorage.getItem('_ga_client_id') || ''
+    if (!clientId) {
+      clientId = 'GA1.1.' + Date.now() + '.' + Math.random().toString(36).substring(2, 15)
+      localStorage.setItem('_ga_client_id', clientId)
+    }
+  } catch {
+    clientId = 'GA1.1.' + Date.now() + '.' + Math.random().toString(36).substring(2, 15)
+  }
+
+  const body = new URLSearchParams({
     v: '1',
     tid: GA_MEASUREMENT_ID,
     cid: clientId,
     en: eventName,
-    ul: navigator.language || 'en-US',
     dl: window.location.href,
     dt: document.title || '',
     dr: document.referrer || '',
+    ul: navigator.language || 'en-US',
   })
-  
+
   Object.entries(params).forEach(([k, v]) => {
-    if (v !== undefined && v !== null) {
-      searchParams.append(`ep.${k}`, String(v))
-    }
+    if (v !== undefined && v !== null) body.append(`ep.${k}`, String(v))
   })
-  
-  const url = `https://www.google-analytics.com/g/collect?${searchParams.toString()}`
-  
-  // Use sendBeacon for reliability
+
+  const url = `https://www.google-analytics.com/g/collect?${body.toString()}`
   if (navigator.sendBeacon) {
     navigator.sendBeacon(url)
-    console.log('[GA4] Event sent:', eventName, Object.keys(params))
   } else {
-    // Fallback to fetch
-    fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true })
-      .catch(err => console.error('[GA4] Send error:', err))
+    fetch(url, { method: 'POST', mode: 'no-cors', keepalive: true }).catch(() => {})
   }
 }
 
-// Track page views
-function trackPageView(path: string) {
-  sendGA4Event('page_view', {
-    page_path: path,
-  })
+function send(eventName: string, params: Record<string, string | number | boolean | undefined> = {}) {
+  // 未获得用户同意前不发送任何统计请求
+  if (typeof window === 'undefined' || !hasAnalyticsConsent()) return
+
+  const payload = {
+    page_location: window.location.href,
+    page_title: document.title || '',
+    ...params,
+  }
+
+  if (ensureGtag() && window.gtag) {
+    window.gtag('event', eventName, payload)
+    return
+  }
+
+  sendViaMeasurementProtocol(eventName, payload)
 }
 
-// Track custom events
-export function trackGA4Event(eventName: string, params: Record<string, string | number | boolean | undefined> = {}) {
-  sendGA4Event(eventName, params)
+export function trackGA4Event(
+  eventName: string,
+  params: Record<string, string | number | boolean | undefined> = {}
+) {
+  send(eventName, params)
 }
 
 export default function Analytics() {
   const pathname = usePathname()
-  const initialized = useRef(false)
-  
-  // Initial page view
+  const lastPath = useRef<string | null>(null)
+
+  // 首次挂载与路由切换：有同意就发 page_view
   useEffect(() => {
-    if (!initialized.current) {
-      initialized.current = true
-      const timer = setTimeout(() => {
-        trackPageView(pathname)
-      }, 500)
-      return () => clearTimeout(timer)
-    }
+    if (!GA_ID_VALID || !hasAnalyticsConsent()) return
+    if (lastPath.current === pathname) return
+    lastPath.current = pathname
+    ensureGtag()
+    grantConsent()
+    const timer = setTimeout(() => send('page_view'), 300)
+    return () => clearTimeout(timer)
   }, [pathname])
-  
-  // 用户点了「同意」后补发一次当前页面浏览
+
+  // 用户点「同意」之后：初始化 + 授权 + 补发当前页面浏览
   useEffect(() => {
-    const handler = () => trackPageView(window.location.pathname)
+    const handler = () => {
+      ensureGtag()
+      grantConsent()
+      lastPath.current = window.location.pathname
+      send('page_view')
+    }
     window.addEventListener('tg-consent-change', handler)
     return () => window.removeEventListener('tg-consent-change', handler)
   }, [])
 
-  // Track route changes
-  useEffect(() => {
-    if (initialized.current && pathname) {
-      const timer = setTimeout(() => {
-        trackPageView(pathname)
-      }, 100)
-      return () => clearTimeout(timer)
-    }
-  }, [pathname])
-  
-  return null // Silent tracker - no UI
-}
-
-// Global type declaration for components that reference window.gtag
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void
-    dataLayer?: unknown[]
-  }
+  return null // 静默埋点组件，无 UI
 }
