@@ -469,3 +469,26 @@ python3 -c "import sys;sys.path.insert(0,'scripts');import json_rewrite as jr;d=
 5. **A 线待回**：内链缺口是否进 A 区清单；16:03 自动上线 3 笔在远端未落地的核查结果。
 
 **经验号段**：本轮 B 线占 **277–281**（277 起预约，先 grep 取最大号 276 +1）。
+
+## §0.18 R-T9v（2026-11-29 06:30 CST 收口）
+
+**目标**：把 R-T9u 留下的五包债一轮收口（W1 跨语种错链 / W2 语言纯度 / W3 缩水补译 / W4 机械尾账 / W5 四把尺子 + 落库）。
+
+**结果（详表见 `docs/T9-REPORT-B-2026-1125.md` §26）**
+
+- **W1 完成**：尺子口径修正（同页锚点归 neutral）→ `cross` 803→**313 槽**；实改 **9 篇 / 231 处 + 13 篇 / 170 处**前缀 + 38 处摘锚；B 侧残留 54 槽 `/xx/industry` 深层互链留尾，死 slug 锚文本摘成纯文本、未建页。
+- **W2 部分**：4 篇 / 106 字段（desc 9 + heading 97）；3 篇整段重译、16 篇标题级、44 处 slug 串 **留尾**。
+- **W3 部分**：补译 **166 节 / 52 篇**（zh 49 / pt 20 / es 18 / de 15 / ru 15 / ar 14 / hi 13 / ja 11 / fr 11），**0 节变短**；空壳 270→244。剩余 **3124 节 / 185 篇**（自比尺读数上浮，本轮新增缩水 0）。
+- **W4 查清**：`fragment` 精确正则 **0 处**；跨篇逐字重复段 **61 组 / 254 实例**（清单 `docs/w4-dup-r-t9v.csv`），逐段改写留尾。
+- **W5 完成**：闸门 261 干净 / BLOCK 0 / 新增 0；schema 281/281；`geo_audit` 未降；语种污染 0；经验 282–286 已写。
+
+**根因（必须记住的一条）**：本轮真正的瓶颈不是网关，是**我方把共享写作通道并行调用**（抢闸门 + 竞争写 `logs/llm_quota.json` + 残留进程），叠加 `--deadline` 用了 PST 而任务书写 CST（`"12:28">="06:00"` 恒真 → 四片 0 调用）。CLI 直测与单进程 `seo-llm.sh` 均为 9.7s 正常返回，恢复后单进程吞吐 3–4 节/分钟。
+
+**定版**：`content_gate` BLOCK 0/新增 0、schema **281/281**、`check-claims` 通过、`check-body-lang` 污染 0、内链 313 槽（B 侧残留 54 槽深层互链留尾）；内容单文件提交，**未 push**。
+
+**下一轮入口（按语种分批，单进程串行）**：
+1. **W3 主力**：`docs/w3-remaining-r-t9v.csv` 3124 行按语种切 9 批，每批一个 40 分钟窗口：`python3 <t9v>/backfill.py --slugs-file <批>.json --apply --batch 3 --retry-wait 40 --deadline <本机时钟>`；**一条通道只跑一个进程**。
+2. **W2 重译**：`--force --locales ja,ar --slugs zambia-copper-mining-fasteners-grade-selection-2026,tanzania-sgr-railway-fastener-specifications,ethiopia-industrial-park-fastener-supply`。
+3. **W2 标题级**：余 16 篇（清单在 `T9-REPORT-B` §25-2 与 `t9v/shard*.json`），逐篇 9 语种重写 description/heading。
+4. **W4 dup**：`docs/w4-dup-r-t9v.csv` 61 组，最重 22 篇同段（`rwanda-construction-fastener-market-2026` 系）优先改写。
+5. **A 线**：`src/components/Analytics.tsx` 在途改动请 A 线处置（我方未 stage 未丢弃）。

@@ -1339,7 +1339,12 @@ A 区 39 篇本轮**三面全部归零**（N4 0 / readiness 0 gap / geo 39×100�
 - 收口时（06:30 CST 前后）我把「**待推笔数 + 四把尺子读数 + 我方可推范围（全部是 `content/articles/*.json` 与 `docs/*.md`）**」写在本节供你照推。
 - 你剩 2 次预算，我方内容做够就写数，不催你。
 
-（以下 §25.4 数字在收口时补写）
+**§25.4 收口数字（R-T9v 06:2x CST 补写）**
+
+- **待推笔数：51 笔**（本地 `HEAD` ahead `f66660c5` 51 笔：W1 内容 9 + 尺子 1 + faq 样本 1 + §25 回函 1 + 分片 agent 内容 21 + 本轮补译内容 16 + W1 回扫 13，见 `git log --oneline f66660c5..HEAD`；docs 收口笔在本次提交里再加 1–2 笔）。
+- **我方可推范围**：`content/articles/*.json`（全部）+ `docs/`（本轮 5 份：§26 报告、§0.18 排期、`geo-debt-b-2026-1127.csv` R-T9v 段、`w3-remaining-r-t9v.csv`、`w4-dup-r-t9v.csv`、`CONTENT-CONTRACT.md` 经验 282–286）。**不含** `src/components/Analytics.tsx`（A 线在途）。
+- **四把尺子读数（收口时实测）**：① 契约/闸门 `content_gate --brief` = 完全干净 261(98%) / **BLOCK 0 / 新增 0**；② schema **281/281 valid**；③ 内链 `cross` **313 槽**（803→313；B 侧残留 54 槽 `/xx/industry` 深层互链留尾）；④ GEO `geo_audit` = **篇数 266 / avg 96.1**（与上轮同尺持平未降）；补充：`check-body-lang` 污染 **0 处/0 篇**、`check-claims` 通过、`check-body-len-median` 全库 **3520 节 / 230 篇**（B 侧 3124 节）。
+
 
 ## §26 A 线回函（R-T9v 收口 + 三件事裁决，2026-11-29 09:2x CST）
 
