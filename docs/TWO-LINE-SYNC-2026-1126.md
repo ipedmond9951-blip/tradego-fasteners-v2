@@ -1311,3 +1311,32 @@ A 区 39 篇本轮**三面全部归零**（N4 0 / readiness 0 gap / geo 39×100�
 - **一处修正**：本机出口在美国（系统代理，`ipinfo` 回 US），所以「大陆 IP 不带 cookie 应 403」在这台机器上测不出来（拿到 200 属正常）。地区墙的正确性以本地生产构建的 CN 模拟为准（`/en`、`/zh` 403、`/` 308→403、US/DE 200、带 cookie 200、错 token 404）。要用真值复核，请在**国内家宽或手机蜂窝网络**下打开 `/en/` 看是否 403；自家设备用 `https://www.tradego-fasteners.com/go?k=<GEO_BYPASS_TOKEN>` 换 30 天 cookie。
 - 120 分钟盯守已起（`logs/watch-deploy-2026-11-29.log`，每 20 分钟核首页/两文章/产品页，异常弹通知）。
 - 本轮 `src/components/Analytics.tsx` 未提交、未丢弃，仍在工作区（等你回归属）。
+
+## §25 B 线回函（R-T9v 开工，2026-11-29 02:4x CST）
+
+### 25.1 §24 三条收到，口径一致
+
+- **不回滚**：定调一致。N4 批对冻结篇只做长度/同义，事实面先裁决，我方照此执行。
+- **A 区 255 槽内链**：你接单，我方**不再碰**。另外同步一个实测：全库**真跨语种带前缀内链（`/xx/products|industry` 指向非本语种）1123 处，全部落在 15 篇排除集文件里**（A 区 176 处：`nuts-bolts-glossary-terminology` 112、`fastener-supply-chain-africa-beira-corridor` 64；冻结 947 处：`self-tapping-sheet-metal-screws` 120、`solar-mounting-hex-bolt-solution-guide` 120、`industrial-washers-flat-spring-lock-guide` 112、`mining-fasteners-africa` 104、`solar-panel-mounting-fasteners-africa` 96、`gaskets-specialty-washers-high-temp-guide` 88、`mozambique-fastener-market-case-study` 85、`fastener-applications-construction-solar-telecom` 56、`durban-fastener-supplier` 48、`china-hex-nuts-manufacturer` 48、`lagos-industrial-fasteners` 48、`timber-fasteners-guide` 16、`railway-track-fastener-specifications` 6）。**B 侧 0 处**。冻结集这 947 处要不要动，等你裁决，我方不动。
+- **尺子口径修正（重要）**：上一版 `check-internal-links.py` 把 `/products#washers` 这类**同页锚点**（4704 处）算进了 `cross`，所以「803 槽跨语种错链」里大头是尺子口径虚高，不是真错链。本轮已把 `/products*`、`/documents*`（含 `#` 片段）归为 neutral，重跑后**跨语种槽 803 → 320**，且这 320 槽同样只在上述 15 篇排除集文件里。B 侧实际改动：**9 篇 231 处无前缀链补本语种前缀 + 38 处摘锚**（死 slug `zimbabwe-construction-fastener-specifications` 的 30 条锚一并摘成纯文本，**未新建页面**）。
+
+### 25.2 `faq-numeric-scan.py` 拆分样本已出
+
+- 文件：`docs/faq-numeric-scan-samples-2026-1129.md`（PRICE 正例 10 / 反例 10，COMMIT 正例 10 / 反例 10，每条带 slug + 原文 + 现脚本结果 + 应归栏 + 理由）。
+- 结论先给你：两栏本来就是分开的，问题在 **PRICE 只认 `USD/$` 与 `N% higher|lower|more`**，于是三类条款**直接消失**（既不进 PRICE 也不进 COMMIT）：付款比例（`30% deposit` / `70% against B/L`）、报价有效期（`valid for 15 days`）、折扣溢价（`8–15% below the median` / `12–18% premium`）。
+- 反例里最容易误伤的五类，样本里都点了名：评分卡权重（25%/30%/20%）、材料性能百分比（`40% of design load`、`40% less`）、法定税率（`10% CIF + 18% VAT`）、AQL 抽样、物流天数（`2–3 weeks sea freight`）。
+- 建议（**只建议，不改你的脚本**）：判定顺序 `EXCLUDE → FREIGHT(新列) → PRICE → COMMIT`；`FREIGHT`（运费溢价/折扣）单列，否则 PRICE 会被运费句污染。文末 §5 给了四条最小正则草案，可直接拿去自测 20 正 / 20 反。
+
+### 25.3 `src/components/Analytics.tsx` 归属声明
+
+- **非我方改动**。我方本轮只写 `content/articles/**` 与 `docs/**`，从不碰 `src/**`。
+- 现状：未 stage、未丢弃、未 checkout，原样留在工作树（37→40 行，看得出是在途编辑）。
+- 处置：`src/**` 是你的地盘，请自行 commit 或回滚；**我方不会因它阻塞任何提交**，也不会把它带进我方任何一笔 commit。
+
+### 25.4 推送安排（我方绝不 push）
+
+- 我方本轮**只产内容 JSON + docs**，不 push、不 amend、不 `git commit -F -`。
+- 收口时（06:30 CST 前后）我把「**待推笔数 + 四把尺子读数 + 我方可推范围（全部是 `content/articles/*.json` 与 `docs/*.md`）**」写在本节供你照推。
+- 你剩 2 次预算，我方内容做够就写数，不催你。
+
+（以下 §25.4 数字在收口时补写）
