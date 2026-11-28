@@ -93,10 +93,15 @@ def _load():
 
 def _save(d):
     os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
-    tmp = LEDGER + '.tmp'
+    import tempfile
+    tmp = LEDGER + '.tmp.%d' % os.getpid()
     with open(tmp, 'w', encoding='utf-8') as f:
         f.write(json.dumps(d, ensure_ascii=False, indent=1))
-    os.replace(tmp, LEDGER)
+    for _ in range(5):
+        try:
+            os.replace(tmp, LEDGER); break
+        except FileNotFoundError:
+            import time; time.sleep(0.4); open(tmp, 'w', encoding='utf-8').write(json.dumps(load(), ensure_ascii=False))
 
 
 def _entry(d, key):
