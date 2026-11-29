@@ -24,7 +24,20 @@ declare global {
   }
 }
 
-let scriptRequested = false
+type GtagState = 'idle' | 'loading' | 'loaded' | 'failed'
+let gtagState: GtagState = 'idle'
+
+// gtag.js 尚未落地时事件先入队；若最终加载失败（如 googletagmanager.com 被网络屏蔽），
+// 用 Measurement Protocol 把队列补发出去，避免再次出现"请求发了、后台零数据"。
+const pendingHits: Array<{ eventName: string; params: Record<string, string | number | boolean | undefined> }> = []
+const MAX_PENDING_HITS = 40
+
+function flushPendingViaMeasurementProtocol() {
+  while (pendingHits.length) {
+    const hit = pendingHits.shift()
+    if (hit) sendViaMeasurementProtocol(hit.eventName, hit.params)
+  }
+}
 
 function gtagCall(...args: unknown[]) {
   if (typeof window === 'undefined') return
@@ -34,9 +47,10 @@ function gtagCall(...args: unknown[]) {
 
 function ensureGtag(): boolean {
   if (typeof window === 'undefined' || !GA_ID_VALID) return false
-  if (scriptRequested) return true
+  if (gtagState === 'failed') return false
+  if (gtagState === 'loaded' || gtagState === 'loading') return true
 
-  scriptRequested = true
+  gtagState = 'loading'
   window.dataLayer = window.dataLayer || []
   if (!window.gtag) {
     window.gtag = (...args: unknown[]) => gtagCall(...args)
@@ -45,7 +59,23 @@ function ensureGtag(): boolean {
   const script = document.createElement('script')
   script.async = true
   script.src = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`
+  script.onload = () => {
+    gtagState = 'loaded'
+    pendingHits.length = 0 // gtag.js 会自行消费 dataLayer 中的队列
+  }
+  script.onerror = () => {
+    gtagState = 'failed'
+    flushPendingViaMeasurementProtocol()
+  }
   document.head.appendChild(script)
+
+  // 兜底：8 秒内没有落地（被 DNS 污染 / 代理拦截 / 插件屏蔽）就切到 MP 直发
+  setTimeout(() => {
+    if (gtagState !== 'loaded') {
+      gtagState = 'failed'
+      flushPendingViaMeasurementProtocol()
+    }
+  }, 8000)
 
   window.gtag('js', new Date())
   // 页面浏览由本组件按路由与同意状态自行发送，避免重复计数
@@ -114,6 +144,10 @@ function send(eventName: string, params: Record<string, string | number | boolea
   }
 
   if (ensureGtag() && window.gtag) {
+    // gtag.js 还在下载中：先记一笔，万一最终加载失败由 onerror / 超时兜底补发
+    if (gtagState === 'loading' && pendingHits.length < MAX_PENDING_HITS) {
+      pendingHits.push({ eventName, params })
+    }
     window.gtag('event', eventName, payload)
     return
   }
