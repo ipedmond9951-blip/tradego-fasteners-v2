@@ -53,6 +53,71 @@ async function diffReply(page, prompt) {
   }, prompt);
 }
 
+// 判定"发出去了"：输入框空了，或助手消息条数增加（ChatGPT 会保留空 <p>，所以两条并看）
+async function didSend(page, sel, baseMsgs) {
+  const st = await page.evaluate((s) => {
+    const el = document.querySelector(s);
+    const txt = el ? (el.innerText || '').trim() : '';
+    return { empty: txt.length === 0, msgs: document.querySelectorAll("[data-message-author-role='assistant']").length };
+  }, sel);
+  return st.empty || st.msgs > baseMsgs;
+}
+
+async function baseAssistant(page) {
+  return await page.evaluate(() => document.querySelectorAll("[data-message-author-role='assistant']").length);
+}
+
+// 输入框里还有没有字
+async function composerHasText(page, sel) {
+  return await page.evaluate((s) => {
+    const el = document.querySelector(s);
+    if (!el) return false;
+    const raw = el.value !== undefined ? el.value : (el.innerText || el.textContent || '');
+    return String(raw).trim().length > 0;
+  }, sel);
+}
+
+// ChatGPT 2026-11 起 ProseMirror 只认真实按键序列，ego 的 keyboard.press('Enter') 打进去不触发提交，
+// 所以改成"点真按钮 → 合成 keydown → press"三级，且每级后校验输入框已清空。
+async function sendWithFallback(page, sel) {
+  const baseMsgs = await baseAssistant(page);
+  const btns = [CFG.sendButton, '#composer-submit-button',
+                'button[data-testid="send-button"]',
+                'button[aria-label="Send"]', 'button[aria-label="发送"]',
+                'button[type="submit"]'].filter(Boolean);
+  for (let round = 0; round < 3; round++) {
+    for (const b of btns) {
+      try {
+        await page.waitForSelector(b, { timeout: 1200 });
+        await page.click('css:' + b);
+        await page.waitForTimeout(1200);
+        if (await didSend(page, sel, baseMsgs)) return 'button:' + b;
+      } catch (e) { /* 试下一个候选 */ }
+    }
+    try {
+      await page.evaluate((s) => {
+        const el = document.querySelector(s);
+        if (!el) return;
+        el.focus();
+        for (const type of ['keydown', 'keypress', 'keyup']) {
+          el.dispatchEvent(new KeyboardEvent(type, {
+            key: 'Enter', code: 'Enter', keyCode: 13, which: 13,
+            bubbles: true, cancelable: true, composed: true,
+          }));
+        }
+      }, sel);
+      await page.waitForTimeout(1200);
+      if (await didSend(page, sel, baseMsgs)) return 'keydown';
+    } catch (e) { /* 继续 */ }
+    try {
+      await page.keyboard.press('Enter');
+      await page.waitForTimeout(1200);
+      if (await didSend(page, sel, baseMsgs)) return 'press';
+    } catch (e) { /* 继续 */ }
+  }
+  return null;
+}
+
 const t0 = Date.now();
 let space = null;
 try {
@@ -75,9 +140,29 @@ try {
   }
   if (!composer) throw new Error('找不到输入框: ' + CFG.composer.join(' | '));
 
+  // 清空草稿：ChatGPT 会把未发送的草稿持久化到会话，不清空就会一次次追加，最后超出上限发不出去
+  await page.evaluate((s) => {
+    const el = document.querySelector(s);
+    if (!el) return;
+    el.innerHTML = '';
+    el.dispatchEvent(new InputEvent('input', { bubbles: true, composed: true }));
+  }, composer);
+  await page.waitForTimeout(300);
+
   await page.click('css:' + composer);
   await page.keyboard.insertText(CFG.prompt);
   await page.waitForTimeout(400);
+
+  // 发送前先量一遍：字数和发送按钮的 aria-disabled，超限就明确报错，不要盲发
+  const probe = await page.evaluate((s) => {
+    const el = document.querySelector(s);
+    const btn = document.querySelector('#composer-submit-button, button[aria-label="Send"], button[aria-label="发送"]');
+    const ariaDis = btn ? (btn.getAttribute('aria-disabled') === 'true' || btn.disabled === true) : null;
+    return { len: el ? (el.innerText || '').length : -1, ariaDis };
+  }, composer);
+  if (probe.ariaDis) {
+    throw new Error('输入被拒：输入框 ' + probe.len + ' 字符，发送按钮 aria-disabled=true（提示词过长，需按 ≤3000 字符切片）');
+  }
 
   // 发送前先记下当前最后一条回复的文本，用来判断"是否有新回复"
   const before = await page.evaluate((sels) => {
@@ -86,11 +171,10 @@ try {
     return last ? (last.innerText || '').trim() : '';
   }, CFG.answer);
 
-  if (CFG.send === 'button' && CFG.sendButton) {
-    await page.click('css:' + CFG.sendButton).catch(async () => { await page.keyboard.press('Enter'); });
-  } else {
-    await page.keyboard.press('Enter');
-  }
+  // 发送：按钮优先 → 真 keydown → keyboard.press，每次都以"输入框被清空"为准验证是否真发出
+  const how = await sendWithFallback(page, composer);
+  if (!how) throw new Error('发送失败：按钮/合成按键/press Enter 三种方式都没提交（输入框仍有文本）');
+  console.error('[router] sent via ' + how + ', prompt=' + probe.len + ' chars');
 
   // 轮询抓回复：文本变化后等它连续两次稳定
   let reply = '';
@@ -119,9 +203,9 @@ try {
   if (!reply) reply = await diffReply(page, CFG.prompt);
   if (!reply) throw new Error('等待超时（' + Math.round((Date.now() - t0) / 1000) + 's）未拿到新回复，可能是未登录或被验证码拦截');
   console.log('[[EGO_REPLY]]' + reply + '[[/EGO_REPLY]]');
-  await space.finish({ keep: ['p1'] });
+  await space.finish({ keep: [] });
 } catch (e) {
   console.log('[[EGO_ERROR]]' + String((e && e.message) || e).replace(/\s+/g, ' ').slice(0, 200) + '[[/EGO_ERROR]]');
-  try { if (space) await space.finish({ keep: ['p1'] }); } catch (e2) {}
+  try { if (space) await space.finish({ keep: [] }); } catch (e2) {}
   process.exitCode = 1;
 }
