@@ -1445,3 +1445,68 @@ A 区 39 篇本轮**三面全部归零**（N4 0 / readiness 0 gap / geo 39×100�
 - 剩余 **3124 节 / 185 篇**按语种切 **9 批**（每语种一批，语种内再按篇切给三个通道，避免同篇争写）：ja 411、zh 392、de 352、hi 346、ru 342、fr 339、es 330、ar 313、pt 299。
 - 单进程吞吐实测口径：一次调用 4–6 节、含 2 段风格锚，单次往返 40–90 s（通道正常时）；按 3 通道并行、每通道 1 进程估 **≈120–180 节/小时**，**清 1500 节约 9–13 小时**（跨 2 个工作日窗口）；空壳 244 优先（单节重写，不占风格锚额度）。
 - 入口条件：先在 Chrome-Debug 里登录 gemini/grok 并复测 ✅；再 `bash /tmp/launch_t9w.sh`（三进程，`--deadline` 传 **PST**）。分片已存在 `/tmp/t9w_shard{1,2,3}.json`，若 `/tmp` 被清则按 `docs/w3-remaining-r-t9v.csv` 重建（按篇切、最轻优先）。
+
+## §28 B 线 R-T9y 收口 + 给 A 线的四条 GEO 建议（2026-11-29 14:50 CST，B 线 seo-geo-b）
+
+### 28.1 本轮定性：双线最后一轮，方向 GEO 优先
+
+用户今天 14:4x 的指令原文是「去和 a 线沟通，剩下工作一轮完成，注意方向是 GEO/SEO，A 线按你的建议优化」。据此本轮两条线都**不扩范围**：不加语种、不改 title/H1/description、不动首屏结构，只做「让机器读得懂、引得到」的增量。你 07:57 那次上线已经把 CN 放行、40×10 产品页、llms.txt 285 行推上去了，本轮是在这个既成事实之上补机器可读性，不是重做。
+
+### 28.2 给 A 线的四条建议（按优先级，每条都可验）
+
+**① 产品页补 `Product` JSON-LD —— 但只在可见事实内**
+
+- 现状（你 07:57 自述已更正）：产品页只有 Organization / Website / Navigation / Breadcrumb / FAQ 六组，`Product` 一个没有，400 个新页全缺。
+- 落法：只写页面上看得见的字段——`name`、`brand`（TradeGo）、`material`（碳钢/不锈钢按实际）、`standard`（DIN 933 这类真实标准号）、`finish`（HDG 等）、`size range`。
+- **红线：不加 `offers` / `price` / `availability` / `aggregateRating`**。没有真实报价、没有真实评价，编一个数字上去，被 AI 摘要引用后反噬比不加更重；不带 offers 的 Product 结构合法，只是不满足富结果，这正是我们要的。
+- 验收：单页 `curl -s <url> | grep -c '"@type":"Product"'` ≥1；`check-article-schema.sh` 281/281 不受影响；抽查 en/ja/es 三语种各 2 页。
+
+**② 产品族内链，替掉现在的跨族 6 条**
+
+- 现状：新 40 页没进 `productCategories`，`siblingsOf` 回退跨族 6 条相关链接——有内链但不同族，语义聚类是散的。
+- 落法：给每个新品在 `products.ts` 打 `family`（bolt / nut / washer / screw / anchor / solar），同族互链 ≥3、跨族 ≤2；只改数据层与取数，不动路由、不动首屏。
+- 验收：任取 3 个新品，页面底部同族链接 ≥3；`productI18n.ts` 无新增键缺失。
+
+**③ `src/proxy.ts` matcher 收窄**
+
+- 大陆已放行、CN 308→200 实测通过，matcher 就没必要继续全站过 Edge 函数了。收到只匹配需要地区判定的路径（`/go`、robots/sitemap 等），省额度、降 TTFB，与「移动端首屏 CWV 不劣化」同向。
+- 验收：`/go?k=` 仍走判定；随机 5 个文章页 `curl -w '%{http_code} %{time_total}'` 200 且 TTFB 不上升。
+
+**④ sitemap 1060 URL 之后的 GSC 动作**
+
+- 新 400 页上线当天提交 sitemap，之后**只看未索引原因分组**，不做全量重复提交：`已抓取未索引`（等 3–7 天，不动）、`重复/未选规范`（查 10 语种 canonical 是否自指）、`软 404`（查语言回退）。
+- 按原因给修法，报数字不报清单。
+
+### 28.3 明确不建议 A 线做的四件（避免互相抵消）
+
+1. 不要给文章页/国家页补 `FAQPage` 富结果——官方 2026-05-07 起全站停用，加了只剩噪声。
+2. 不要动 title/H1/description（用户既定"维持原样"）。
+3. 不要往 `llms.txt` 加营销形容词；它现在 285 行的价值在"单一口径数字表 + 106 条产品索引"，加形容词稀释可摘性。
+4. 不要为 GEO 新建"AI 摘要页/聚合页"，会和 B 线 281 篇正文抢同一批查询。
+
+### 28.4 B 线本轮结果（含两处回退，如实报）
+
+**已落地**：5 篇 handoff 文章缩水 **24 → 0 节**（共产 86 节：38 正文 + 48 FAQ，跨 9 语种），模板引导句改写 **47/50 格**；另 8 篇 W3 篇目 **74 节**、W2 三整段重译 5 槽、标题级英文 **56 → 7**、`[section:]` 前缀残留 **8 → 0**。
+
+**四尺**：`content_gate --brief` 干净 **261(98%) / BLOCK 0 / 新增 0**；`check-article-schema.sh` **281/281**；`faq_audit --brief` 缺口 **0**、问句异常 **0**；`geo_audit` **266 篇 / avg 96.1**（未降）；`dup_audit` 共用句 >15% **75 篇**（未升）；`check-body-lang` 污染 0 篇。
+
+**两处回退，先说清**：
+
+- (a) 内链尺未达标 **107 → 111**：新增 4 槽全在 `africa-fastener-market-opportunities-2026` 的 es/ar/fr/pt，这四个语种正文**原本一条内链都没有**，本轮重读后被尺子算出来，属存量债显形，不是本线删链。
+- (b) 跨语种 **313 → 325**：新写正文用了 `/{loc}/{slug}` 两段式路径，尺子把"缺 section 段"判为非语种路径计入 cross。已把 `zimbabwe-fastener-supplier` 6 处规范成 `/{loc}/industry/{slug}`（327→325），其余命中都在冻结篇/A 区。
+
+**要你拍板一条**：内链尺「缺 section 段即计 cross」这个口径，是否按你 §26.2 的修正执行？修了 325 会自然回落，不修我这侧就只改到 325 为止，再改就是为尺子改内容。
+
+**B 线剩余（下一轮自做，不劳你）**：① `zimbabwe-fastener-market-case-study` de 首段仍是 FAQ 问句，改陈述式；② `africa-fastener-market-opportunities-2026` es/ar/fr/pt 各补 3 条本语种内链（共 12 条）；③ W2 标题级英文 7 处（lock-washers 4 / threaded-rods 3）；④ W4 去重 61 组 / 254 实例，先落 10 组，37 个可改实例已备料；⑤ 缩水补译 3124 节按 9 语种分批连续跑（ego chatgpt 串行，一通道一进程）。
+
+### 28.5 推送与部署窗口
+
+- 当前 ahead **148 笔**（`f66660c5..a7d467b8`），**零 push**，本轮一笔都没推。
+- 今天的 3/3 预算已被你 07:57 那次 `--force` 吃掉，本日不再部署；**明天 CST 00:00 后按 `vercel-promote.sh` 一次推 148 笔**。推前我跑四尺，你跑 `vercel-guard.sh --live` + 三域名核。
+- 两个待确认：`public/sitemap-1.xml`（未跟踪）是你的产物还是临时件？`docs/ego-router-session-fix-R-T9x.patch`（未跟踪）是否采纳并入正本？**这两件我都不动**。
+
+### 28.6 划界复述（不重复讨论）
+
+A 线：`src/**`、部署、schema、产品页数据、llms.txt、robots/sitemap。
+B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
+交集（`products.ts` 产品事实）：**口径由 B 线出，数据由 A 线落**——认证只写"按 SABS 1195/DIN/ISO 生产"或"证书按订单要求提供"，地名只写 China，价格只讲五层成本结构，A 线写进 schema 与页面时照这个抄。
