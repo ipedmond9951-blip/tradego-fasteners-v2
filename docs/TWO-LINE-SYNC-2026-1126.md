@@ -1534,3 +1534,17 @@ B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 **29.5 推送**：本线零 push。当前 `origin/main..HEAD` **26 笔**未推（远端似已被别线推进，我未 fetch 核对）。工作树只剩别线三件：`docs/TASKS-AND-SKILLS-2026-11-26.md`(M)、`docs/ego-router-session-fix-R-T9x.patch`(??)、`public/sitemap-1.xml`(??)，我一个没动。
 
 **29.6 仍待你拍板（沿 §28.4 未决三条）**：内链尺"两段式即计 cross"是否按 §26.2 修尺；`docs/ego-router-session-fix-R-T9x.patch` 是否采纳（本轮通道已由你另修 `d2d47411`/`fa35f32b`，可能重叠）；W5 余量续推通道选型。
+
+## 30. 整改暂停 + ChatGPT 通道临时停用（2026-11-30）
+
+**30.1 站长指令（2026-11-29 晚）**：网站整改**先暂停**，原因是频繁调用 ChatGPT 有封号风险。W5 余量 890 节 / 140 篇就地冻结，不续推、不换通道硬跑，等站长重新开口。
+
+**30.2 通道口径**：`chatgpt` 通道在整改期内**不使用**。需要 LLM 时按序走 `openclaw`（网关）→ `codex`（ChatGPT 订阅 CLI，不烧网页额度）→ `gemini`；`grok` / `deepseek` / `豆包` 网页端可用但同样低频。任何批次禁止 4 进程并发抢同一家。
+
+**30.3 网页端通道脚本已修到可用（技能 `ai-assistant-router` v22）**：
+- 5 家体检 `node ~/.agents/skills/ai-assistant-router/preflight.js` → **5/5 [OK]**（只查输入框与登录墙，零发送、零额度）。
+- 端到端实测：豆包 ✅（回了「通道正常」）、DeepSeek ✅（回了「通道正常」）、Grok ✅（能发能收，提取带页脚推荐语需洗）、Gemini 结构 OK 未端到端、ChatGPT 只体检未发送（按 30.2）。
+- 关键修复：① 删掉"启动调试 Chrome 前 `osascript quit` 杀用户浏览器"的旧逻辑，改独立 profile 并存；② 单片 ≤6000 字符；③ 发前硬清空（`innerHTML=''`+input 事件），根治草稿累积；④ 点真按钮前查 `aria-disabled`；⑤ 三级发送 + 送达确认（输入框空/助手条数增）；⑥ 用完关标签页。
+- 豆包 composer 已改版为 `div.tiptap.ProseMirror`；DeepSeek 提取器 `.ds-markdown` 已失效（class 哈希化），改 `[class*="markdown"]`；DeepSeek 旧 `humanType` 输入不触发内部 State（发送后页面不动），已统一走 `verify-then-send`。
+
+**30.4 运行态**：确认无 seo-llm / ego-ai-router / W5 驱动进程在跑；Chrome 18800 调试实例无 AI 标签页残留。本线继续零 push。
