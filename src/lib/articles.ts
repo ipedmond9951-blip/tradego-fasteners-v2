@@ -92,13 +92,30 @@ export function localeSectionShare(article: Article, locale: string): number {
   return total ? pass / total : 0
 }
 
+/** 本地语正文合计字符数（去标签、去空白），用于给"是否近空白"加绝对量兜底。 */
+export function localeCharCount(article: Article, locale: string): number {
+  if (locale === 'en') return 0
+  let chars = 0
+  for (const section of article.sections || []) {
+    chars += plainLen(((section.body || {}) as Record<string, string>)[locale])
+  }
+  return chars
+}
+
 /**
- * 分两档：完整度 <20% 的本地语页面基本没有内容，robots:noindex 并从 sitemap 摘掉；
- * 20%–80% 的"摘要级"页面暂不摘索引，进 content/locale-backlog.json 排队扩写。
+ * 分两档：本地语页面近空白（完整度 <20% 且本地语正文合计 <800 字符）时 robots:noindex
+ * 并从 sitemap 摘掉；20%–80% 的"摘要级"页面与篇幅达标的压缩译文都保留索引，
+ * 后者进 content/locale-backlog.json 排队扩写。
+ *
+ * 2026-11-30 修：原实现只看逐节长度占比（<20% 即 noindex），把大量"篇幅压缩但正文完整"
+ * 的本地语页误判成空白页——实测 185 个 locale-文章组合被摘索引，其中 174 个本地语正文
+ * ≥800 字符（最长 5,900+ 字符），GSC 因此连续报"被 noindex 排除"。加绝对量兜底后只剩
+ * 真正近空白的 11 个。
  */
 export function isThinForLocale(article: Article, locale: string): boolean {
   if (locale === 'en') return false
-  return localeSectionShare(article, locale) < 0.2
+  if (localeSectionShare(article, locale) >= 0.2) return false
+  return localeCharCount(article, locale) < 800
 }
 
 /** Stub articles (title + one-line summary only) should not be indexed and should not claim a read time. */
