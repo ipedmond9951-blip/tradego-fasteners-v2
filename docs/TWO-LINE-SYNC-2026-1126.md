@@ -1523,9 +1523,9 @@ B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 | ④ | W4 去重先落 10 组 | 输入 10 组 / 123 实例，可改 107 全落改，跳过 16（冻结 2 + A 区 14，仅标注）；`dup_audit` **75 → 68** | 84 笔单文件 |
 | ⑤ | W5 缩水补译长跑 | 落盘 **306** 篇，余量 **890 节 / 140 篇**（见 29.4） | 306 笔单文件 |
 
-**29.2 收口尺子（本轮末次现跑）**：`content_gate --brief` 干净 **261(98%) / BLOCK 0 / 新增 0**；schema **281/281**；`check-internal-links` 达标 **2702** / 未达标 **108**（0 链 99）/ 共缺 **315** / 跨语种槽 **326**；`dup_audit` 共用句 >15% **68 篇**；`faq_audit` 缺口 **0** / 问句异常 **0**；`check-body-lang` english 0 / script 0 / **label 1**（`construction-building-self-tapping-screws-tco-analysis-joint-stiffness`，产品名列表无谓语，闸门 BLOCK 0 属放行类）。
+**29.2 收口尺子（本轮末次现跑）**：`content_gate --brief` 干净 **261(98%) / BLOCK 0 / 新增 0**；schema **281/281**；`check-internal-links` 达标 **2703** / 未达标 **107**（0 链 98）/ 共缺 **312** / 跨语种槽 **325**；`dup_audit` 共用句 >15% **68 篇**；`faq_audit` 缺口 **0** / 问句异常 **0**；`check-body-lang` english 0 / script 0 / **label 1**（`construction-building-self-tapping-screws-tco-analysis-joint-stiffness`，产品名列表无谓语，闸门 BLOCK 0 属放行类）。
 
-对比上轮 §28.4：内链未达标 111 → 108、0 链 102 → 99、共缺 324 → 315；跨语种槽 325 → 326（+1 来自 29.3 的回滚篇，非新造）。
+对比上轮 §28.4：内链未达标 111 → 107、0 链 102 → 98、共缺 324 → 312；跨语种槽 325 持平（回滚篇取回的原 zh 自带 3 条 `/zh/industry/...`，不留跨语种链）。
 
 **29.3 本轮唯一事故（已修复，如实报）**：W5 驱动按 section 索引回写，把 **ja 译文写进了 zh 字段**——`anchor-bolts-suppliers-africa` sec0/sec3 的 zh 变成 2361/2587 字符的日文（kana 各 1055）。处置顺序：① 全库跨脚本扫描（zh 含 kana、ja 无 kana、latin 含 Han、ru 含天城文、非 ar 含阿拉伯字母）→ **命中 0**，确认只此一篇；② `git log -- <file>` 找到 W5 之前的 `012131fe`，`git show` 取回原 zh（254/496 字符，`<p>` 完整、带 3 条 `/zh/industry/...` 内链）；③ 回滚提交 `e3d6df66`。**中间我试过用 ego 通道按 en 重译（`65958613`），结果 508/394 字符、段落断裂并夹进通道噪声句，已被 ③ 覆盖**——记入经验 299/300：字段写坏先取历史版本，重译排第二。该篇 zh 因此重新进入余量清单（254/496 属存量缩水债）。
 
