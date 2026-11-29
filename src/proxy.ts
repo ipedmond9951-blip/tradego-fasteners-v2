@@ -129,9 +129,11 @@ const geoConfig: Record<string, { lang: string; currency: string }> = {
   default: { lang: 'en', currency: 'USD' },
 }
 
-// === 地区访问限制（2026-11-28）===
-// 中国大陆（CN）默认禁止访问；港澳台暂不放行名单，需要时把 HK/MO/TW 加进数组即可。
-const BLOCKED_COUNTRIES = ['CN']
+// === 地区访问限制（2026-11-29 全放行）===
+// 大陆（CN）访问已按老板要求全部放行：BLOCKED_COUNTRIES 置空，默认不拦任何人。
+// 保留拦截代码与 GEO_BLOCK=1 开关，万一需要临时恢复拦截（例如被恶意刷量）改环境变量即可，
+// 不用改代码、不用重新发版；开关只认环境变量，默认 0 = 放行。
+const BLOCKED_COUNTRIES = process.env.GEO_BLOCK === '1' ? ['CN'] : []
 // 破例入口：带这个 cookie 的请求放行（自家人/校验用），30 天有效。
 // 通过 /go?k=<token> 设置；token 可用环境变量 GEO_BYPASS_TOKEN 覆盖，否则用内置值。
 const BYPASS_COOKIE = 'tg_geo_ok'
@@ -241,10 +243,11 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // 2026-11-28 地区限制: 语种页面也必须过 middleware，否则 /en/ /zh/ 这些页面绕过了 CN 拦截。
-  // 代价是全部 HTML 请求都进一次 Edge 函数（此前为省钱只放根路径和无前缀旧路径）。
-  // 静态资源、API、带点号的路径(robots/sitemap/图片)仍不匹配，抓取与静态分发不受影响。
+  // 2026-11-29: 大陆全放行后，语种页面不再需要过 middleware，
+  // 交回 CDN 静态缓存（省 Edge 调用 / Fast Origin Transfer）。
+  // 只保留三类请求：根路径 / 无语种前缀的旧路径 / /go 破例入口。
+  // 静态资源、API、带点号的路径(robots/sitemap/图片)照旧不匹配。
   matcher: [
-    '/((?!api|_next|favicon|.*\\.).*)',
+    '/((?!en/|zh/|es/|ar/|fr/|pt/|ru/|ja/|de/|hi/|api|_next|favicon|.*\\.).*)',
   ],
 }

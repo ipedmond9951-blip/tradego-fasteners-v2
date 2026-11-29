@@ -96,6 +96,10 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const guideTitle = guideArticle ? getArticleTitle(guideArticle, locale) : ''
   const canonical = `${SITE_URL}/${locale}/products/${slug}/`
   const inLanguage = locale === 'zh' ? 'zh-CN' : locale
+  // 2026-11-29: 主图 alt 由“只有品名”改为“品名 + 规格 + 材质 + 标准”，机器读图与无障碍都能拿到硬信息
+  const imageAlt = [name, product.specs.size, product.specs.material, product.specs.standard]
+    .filter(Boolean)
+    .join(' — ')
 
   // 2026-11-26 P2-11: 整块 Product/Offer 标记移除。判定依据：本页正文不展示任何价格，站点口径禁写具体
   // 报价，也无真实库存数据——若只删 price 保留 offers，GSC 会报"offers 缺 price / 应指定 offers、review
@@ -170,7 +174,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           <div className="relative aspect-[4/3] rounded-xl overflow-hidden bg-white/10">
             <Image
               src={product.image}
-              alt={name}
+              alt={imageAlt}
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"

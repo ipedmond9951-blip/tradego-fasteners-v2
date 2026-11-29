@@ -105,6 +105,35 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
         </div>
       </section>
 
+      {/* 可被直接引用的事实块（2026-11-29 补，供 AI 与采购直接摘取） */}
+      <section className="py-12 px-4 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl font-bold mb-2">Zimbabwe Order Facts, In One Table</h2>
+          <p className="text-gray-600 mb-6">The numbers a Zimbabwe buyer actually asks for — ports, transit, MOQ, payment, standards and documents. No rounding up, no marketing numbers.</p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm border border-gray-200">
+              <thead className="bg-gray-50">
+                <tr>
+                  <th className="text-left p-3 border-b border-gray-200 w-1/4">Item</th>
+                  <th className="text-left p-3 border-b border-gray-200">What we quote</th>
+                </tr>
+              </thead>
+              <tbody className="text-gray-700">
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">Shipping route</td><td className="p-3 border-b border-gray-100">Beira (Mozambique) then road to Harare / Bulawayo: 30-35 days door to door. Durban (South Africa) then road: 35-40 days. Air freight: 5-7 days.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">Incoterm</td><td className="p-3 border-b border-gray-100">FOB Qingdao or Tianjin as standard. CIF Beira / Durban quoted in writing against your carton list, so freight is a real number and not an estimate.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">Production lead time</td><td className="p-3 border-b border-gray-100">15-20 days for stocked sizes, 20-30 days for made-to-order items, plus 2-4 working weeks if certificates or third-party inspection are added.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">MOQ</td><td className="p-3 border-b border-gray-100">500 pieces for standard items; 1,000-5,000 pieces for OEM, private label or custom packing. Free samples: 5-10 pieces, out within 3 business days.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">Payment</td><td className="p-3 border-b border-gray-100">T/T 30% deposit and 70% before shipment; L/C at sight; Alibaba Trade Assurance. USD, ZAR or CNY.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">Standards we make to</td><td className="p-3 border-b border-gray-100">SABS 1195 dimensions for roofing nails and drywall screws; DIN 931 / 933 / 934 / 125 for bolts, nuts and washers; ISO 4014 / 4032 where the drawing is ISO.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">Documents per shipment</td><td className="p-3 border-b border-gray-100">Commercial invoice, packing list with carton weights, bill of lading, CCPIT certificate of origin, mill test certificate per heat number, dimensional and visual inspection report.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">Container loading</td><td className="p-3 border-b border-gray-100">A 20ft container takes roughly 25-28 tonnes of fasteners depending on item; mixed loads are packed so the heavy cartons sit at the bottom and the count matches the packing list.</td></tr>
+                <tr><td className="p-3 border-b border-gray-100 font-semibold">What moves the landed cost</td><td className="p-3 border-b border-gray-100">Four things, in order: coating (HDG vs zinc), packing weight, inspection level, and freight to Beira vs Durban. Ask for the CIF number against your own carton list rather than a per-kilo average.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
       {/* FAQ - AI Loves This Section */}
       <section className="py-12 px-4 bg-gray-50">
         <div className="max-w-6xl mx-auto">
@@ -112,7 +141,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
           <div className="space-y-4">
             <details className="bg-white rounded p-4 shadow">
               <summary className="font-semibold cursor-pointer">What is the minimum order quantity for Zimbabwe wholesale?</summary>
-              <p className="mt-2 text-gray-600">MOQ starts at 5,000 pieces per item. For container orders (20ft), we offer additional 8-12% discounts. Sample orders of 500-1,000 pieces are available at slightly higher unit prices.</p>
+              <p className="mt-2 text-gray-600">MOQ is 500 pieces for standard items and 1,000-5,000 pieces for OEM, private label or custom packing. Mixed containers are accepted, and 5-10 free samples go out within 3 business days so you can check the finish before committing to a container.</p>
             </details>
             <details className="bg-white rounded p-4 shadow">
               <summary className="font-semibold cursor-pointer">How long does shipping to Zimbabwe take?</summary>
@@ -142,7 +171,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
             <div className="flex gap-4">
               <div className="text-3xl">🏭</div>
               <div>
-                <h3 className="font-bold">15+ Years Manufacturing</h3>
+                <h3 className="font-bold">20+ Years Manufacturing</h3>
                 <p className="text-gray-600">Mill-direct pricing, one margin covering sourcing, QC and export documents</p>
               </div>
             </div>

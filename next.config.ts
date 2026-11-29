@@ -42,7 +42,9 @@ const nextConfig: NextConfig = {
   // 单函数 trace 186MB、Vercel 侧 136MB, 每次部署重复一份 → Deployment/Function Storage 爆表。
   // 这些资源只在构建期读取, 运行时由 CDN 直接出 public 静态文件, 无需进函数包。
   outputFileTracingExcludes: {
-    '*': ['public/images/**', 'public/videos/**', 'content/**'],
+    // 2026-11-29: sitemap.xml 与 /search/*.json 都是纯静态分发文件，函数内没有 fs 读取，
+    // 之前被 tracing 误装进首页函数包（sitemap.xml 单项 881KB），一并剔除，压回 5MB 以内。
+    '*': ['public/images/**', 'public/videos/**', 'content/**', 'public/sitemap.xml', 'public/sitemap-index.xml', 'public/search/**'],
   },
   // Edge redirects — handled at Vercel edge (~50ms) instead of server-side (~200ms)
   // PageSpeed Insights flagged redirect chain (/) → (/en) costing ~200ms.
