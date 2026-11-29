@@ -176,10 +176,12 @@ try {
   if (!how) throw new Error('发送失败：按钮/合成按键/press Enter 三种方式都没提交（输入框仍有文本）');
   console.error('[router] sent via ' + how + ', prompt=' + probe.len + ' chars');
 
-  // 轮询抓回复：文本变化后等它连续两次稳定
+  // 轮询抓回复：文本变化后等它连续两次稳定；回复过短（占位/标记/草稿）不算完成
+  const MIN_REPLY = 80;
   let reply = '';
   let prev = '';
   let stable = 0;
+  await page.waitForTimeout(2000);
   const deadline = Date.now() + CFG.timeoutMs;
   while (Date.now() < deadline) {
     await page.waitForTimeout(2500);
@@ -192,11 +194,11 @@ try {
       return '';
     }, CFG.answer);
     let cand = cur;
-    if (!cand) cand = await diffReply(page, CFG.prompt);
+    if (!cand || cand.length < MIN_REPLY) cand = await diffReply(page, CFG.prompt);
     if (cand && cand !== before) {
-      if (cand === prev) { stable++; if (stable >= 2 && reply.length > 0) break; }
+      if (cand === prev) { stable++; if (stable >= 2 && reply.length > MIN_REPLY) break; }
       else { reply = cand; prev = cand; stable = 0; }
-    } else if (cand && cand.length >= 2) {
+    } else if (cand && cand.length >= MIN_REPLY) {
       reply = cand;
     }
   }
