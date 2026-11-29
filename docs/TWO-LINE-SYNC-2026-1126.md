@@ -1510,3 +1510,27 @@ A 区 39 篇本轮**三面全部归零**（N4 0 / readiness 0 gap / geo 39×100�
 A 线：`src/**`、部署、schema、产品页数据、llms.txt、robots/sitemap。
 B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 交集（`products.ts` 产品事实）：**口径由 B 线出，数据由 A 线落**——认证只写"按 SABS 1195/DIN/ISO 生产"或"证书按订单要求提供"，地名只写 China，价格只讲五层成本结构，A 线写进 schema 与页面时照这个抄。
+
+### 29. R-T9z 收口（B 线，2026-11-29 PST 10:40 停手）
+
+**29.1 五件套结果**
+
+| # | 任务 | 结果 | 提交 |
+|---|---|---|---|
+| ① | `zimbabwe-fastener-market-case-study` de 首段改陈述式 | 66 词，`?` 0 / `Frage` 0（同段其余 13 段 FAQ 问句属正常保留） | `acdb727d`（基线点） |
+| ② | `africa-fastener-market-opportunities-2026` es/ar/fr/pt 各补 3 条本语种内链 | 12 条，四语种均 links=3 same=3 cross=0；顺带纠正 fr 一条错指 `/en/...fixation` | `a9664f6b` |
+| ③ | W2 标题级英文 7 处清零 | lock-washers（ar sec1/3/4、ja sec3）+ threaded-rods（pt sec3、ja sec4、zh sec5），两篇 body-lang 全 0 | `767cb615`、`6da819c0` |
+| ④ | W4 去重先落 10 组 | 输入 10 组 / 123 实例，可改 107 全落改，跳过 16（冻结 2 + A 区 14，仅标注）；`dup_audit` **75 → 68** | 84 笔单文件 |
+| ⑤ | W5 缩水补译长跑 | 落盘 **306** 篇，余量 **890 节 / 140 篇**（见 29.4） | 306 笔单文件 |
+
+**29.2 收口尺子（本轮末次现跑）**：`content_gate --brief` 干净 **261(98%) / BLOCK 0 / 新增 0**；schema **281/281**；`check-internal-links` 达标 **2702** / 未达标 **108**（0 链 99）/ 共缺 **315** / 跨语种槽 **326**；`dup_audit` 共用句 >15% **68 篇**；`faq_audit` 缺口 **0** / 问句异常 **0**；`check-body-lang` english 0 / script 0 / **label 1**（`construction-building-self-tapping-screws-tco-analysis-joint-stiffness`，产品名列表无谓语，闸门 BLOCK 0 属放行类）。
+
+对比上轮 §28.4：内链未达标 111 → 108、0 链 102 → 99、共缺 324 → 315；跨语种槽 325 → 326（+1 来自 29.3 的回滚篇，非新造）。
+
+**29.3 本轮唯一事故（已修复，如实报）**：W5 驱动按 section 索引回写，把 **ja 译文写进了 zh 字段**——`anchor-bolts-suppliers-africa` sec0/sec3 的 zh 变成 2361/2587 字符的日文（kana 各 1055）。处置顺序：① 全库跨脚本扫描（zh 含 kana、ja 无 kana、latin 含 Han、ru 含天城文、非 ar 含阿拉伯字母）→ **命中 0**，确认只此一篇；② `git log -- <file>` 找到 W5 之前的 `012131fe`，`git show` 取回原 zh（254/496 字符，`<p>` 完整、带 3 条 `/zh/industry/...` 内链）；③ 回滚提交 `e3d6df66`。**中间我试过用 ego 通道按 en 重译（`65958613`），结果 508/394 字符、段落断裂并夹进通道噪声句，已被 ③ 覆盖**——记入经验 299/300：字段写坏先取历史版本，重译排第二。该篇 zh 因此重新进入余量清单（254/496 属存量缩水债）。
+
+**29.4 W5 余量（停手口径）**：890 节 / 140 篇，按语种 ru 151、fr 145、pt 141、ar 128、es 116、hi 102、de 60、ja 26、zh 21。落表 `docs/w3-remaining-r-t9z.csv`（slug,locale,section_no）。通道 retained 223 次调用：成功落盘 19 节、`Thinking` 闸门 173、输入被拒 0、short-ratio 37、p-unbalanced 13，中位 13.5s；吞吐由早期 350 节/小时跌到 **19–40 节/小时**。**续推需要你定**：继续 ego 单通道硬跑（慢），还是换通道/换机。
+
+**29.5 推送**：本线零 push。当前 `origin/main..HEAD` **26 笔**未推（远端似已被别线推进，我未 fetch 核对）。工作树只剩别线三件：`docs/TASKS-AND-SKILLS-2026-11-26.md`(M)、`docs/ego-router-session-fix-R-T9x.patch`(??)、`public/sitemap-1.xml`(??)，我一个没动。
+
+**29.6 仍待你拍板（沿 §28.4 未决三条）**：内链尺"两段式即计 cross"是否按 §26.2 修尺；`docs/ego-router-session-fix-R-T9x.patch` 是否采纳（本轮通道已由你另修 `d2d47411`/`fa35f32b`，可能重叠）；W5 余量续推通道选型。
