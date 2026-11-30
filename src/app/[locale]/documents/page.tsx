@@ -23,7 +23,7 @@ type Copy = {
 
 const COPY: Record<string, Copy> = {
   en: {
-    title: 'Export Docs & Inspection: Mill Certs, COC, SGS/BV | TradeGo',
+    title: 'Export Docs: Mill Certs, COC, SGS/BV Inspection | TradeGo',
     desc: 'What ships with every TradeGo fastener order: invoice, packing list, bill of lading, certificate of origin and mill test certificates. SGS/BV inspection, ISO 9001 and SABS approval are arranged against your order requirement.',
     h1: 'Documents & inspection',
     lead: 'Every fastener shipment leaves with a document set that clears customs and passes receiving inspection. Third-party inspection, and the approvals a tender asks for, are arranged per order; certificates are supplied against your order requirement.',

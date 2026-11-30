@@ -8,7 +8,7 @@ const SITE = 'https://www.tradego-fasteners.com'
 
 // P2-6 (F6): title 压到 ≤60 字符；保留各语种核心名词（紧固件/FAQ/规格/采购/运输/非洲）与品牌尾缀。
 const titles: Record<string, string> = {
-  en: 'Fastener FAQ: Sourcing, Specs & Shipping to Africa | TradeGo',
+  en: 'Fastener FAQ: Sourcing & Shipping to Africa | TradeGo',
   zh: '紧固件常见问答 - 采购、规格与非洲海运 | TradeGo',
   es: 'Sujetadores FAQ: especificaciones y envío a África | TradeGo',
   fr: 'Fixations FAQ: spécif., expédition vers l\'Afrique | TradeGo',

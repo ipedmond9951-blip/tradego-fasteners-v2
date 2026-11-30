@@ -64,7 +64,29 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
       'https://www.quora.com/profile/Edmond-Zhang-18',
       'https://www.reddit.com/user/TradeGoFasteners/',
       'https://vk.com/club243755689',
+      // 2026-12-01 GEO: 自有内容阵地（A 线实测 200 可访问）。sameAs 的作用是让回答引擎
+      // 用"多来源交叉核验"确认这是同一个实体，而不是只看主站单方面自述。
+      'https://tradegofasteners.wordpress.com/',
+      'https://sites.google.com/view/tradego-fasteners',
+      'https://issuu.com/tradegofasteners',
     ],
+
+    // 十种语言与 llms.txt "Languages supported" 一一对应，供多语种问答直接判定可沟通语言。
+    knowsLanguage: ['en', 'zh', 'es', 'fr', 'pt', 'ar', 'ru', 'ja', 'de', 'hi'],
+
+    // 主要市场国别（与 llms.txt "Primary markets" 同源），让"非洲哪国买紧固件"这类查询能落到实体上。
+    areaServed: [
+      'Zimbabwe',
+      'South Africa',
+      'Kenya',
+      'Nigeria',
+      'Zambia',
+      'Mozambique',
+      'Botswana',
+      'Tanzania',
+      'Ghana',
+      'Democratic Republic of the Congo',
+    ].map(name => ({ '@type': 'Country', name })),
 
     // 2026-12-01 GEO: knowsAbout 给回答引擎一个"这家到底懂哪一块"的实体锚点。
     // 只列实际在做、站内有对应产品页与指南的品类与标准，不写证书、不写产能承诺。
