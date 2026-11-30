@@ -131,3 +131,43 @@
 4. **OAuth 固定套路**：点 Google 按钮 → 新 page → 坐标选账号 → 授权页 `focus()+Enter` → 弹窗自关闭 → 回原 page 继续。
 5. **同名按钮取最后一个**（Publish / Continue 在顶栏和浮层里经常重名）。
 6. **内容一律先落盘再发布**：正文先写 `/tmp/xxx_article.json`（title + html），发布失败可原样重贴，不用重写。
+
+---
+
+## 8. 第二轮扩容（2026-12-01 07:40–08:00 CST）
+
+### 8.1 结论：telegra.ph 是这批渠道里性价比最高的一个
+
+零注册、零验证码、纯 API，页面 `robots` 是 `index, follow`，正文链接 `rel` 为空（dofollow），Google 会索引。缺点是要自己拼 Node JSON，且**页面一旦没有内容访问量会显得很薄**，所以只放真规格表，不放广告腔。
+
+流程（两步，全部走 `python3` 直连 API，不进浏览器）：
+
+1. `POST https://api.telegra.ph/createAccount`（`short_name`、`author_name`）→ 返回 `access_token` + `auth_url`；token 存 `~/.config/tradego/telegraph-account.txt`，丢了就不能再改旧页。
+2. `POST https://api.telegra.ph/createPage`（`access_token`、`title`、`author_name`、`content`）→ 返回 `url`；改稿用同参数的 `editPage` + `path`。
+
+踩过的坑：
+
+- **`access_token` 是硬门槛**：不带 token 调 `createPage` 直接 `ACCESS_TOKEN_INVALID`，所谓“匿名建页”已经不可用。必须先 `createAccount`。
+- **`content` 里 `children` 不能嵌套数组**：`{"tag":"ul","children":[ [li1], [li2] ]}` 这种写法不会报错，但整个 `<ul>` 连带里面的 `<li>` 会被静默吞掉——页面看着有标题、没条目、更没链接。正确写法是 `children:[li1, li2]`。**发布后一定要回浏览器数一遍 `a[href*=你的域名]` 的条数**，别信 API 的 `ok:true`。
+- 链接节点必须显式写成 `{"tag":"a","attrs":{"href":"..."},"children":["锚文本"]}`；纯文本 URL 在 telegra.ph 里**不会**自动 linkify（这点和 Google Sites 相反）。
+- 每页放 5–6 条内链就够，覆盖首页 + 该主题的 3–4 个产品页，多了像链接农场。
+- 已上线两页：IBR/屋面钉规格页（5 链）、干壁钉螺纹与自钻尖型页（6 链）。
+
+### 8.2 Google Sites 扩容的正确姿势（本轮新增）
+
+- 站点编辑器有**直连 URL**：`https://sites.google.com/u/0/d/<siteId>/p/<pageId>/edit`。用 `sites.google.com/view/<slug>/edit` 一律 404。
+- 新建页面对话框里，**点“名称”输入框用坐标点不住**（`document.activeElement` 仍是外层 DIV，打字全丢）。必须 `evaluate` 里拿到 input 再 `e.focus()`，然后 `keyboard.type`。
+- 页面改名/改路径**不要**在正文里找：走左侧页面列表该行的「页面操作」按钮（`aria-label="页面操作"`）→「属性」→ 改名称 + 展开「高级」填「自定义路径」→「完成」。该按钮默认不渲染真实坐标，要先 `mouse.move` 到行上触发 hover 再取 rect。
+- 发布前会出现“放心发布/内容由你负责”的提示，点「知道了」才继续；首页另有一个欢迎弹窗，同样要先点掉。
+- 子页链接同样 `rel` 为空。目前 3 页共 10 条 dofollow 内链。
+
+### 8.3 Substack（暂判死路，留观察）
+
+- 邮箱走 magic link 是通的：`PTT`/`INBOX` 里会收到 “Create your account on Substack”，HTML 部分含 `substack.com/api/v1/user/email/confirm?token=...`，打开即建号。
+- 但**建号后站点侧仍 `403 Not authorized`**（`/api/v1/user/self`），没有 publication 可写，`/publish` 会退回官方营销页。判断为确认链接未在浏览器上下文里落下会话 cookie。
+- 若要重启：先设密码（`sign-in` 页 “sign in with password” 分支），或换一个全新的 ego tab 里打开确认链接再刷新。当前不值得再耗时间。
+
+### 8.4 本轮其它确认
+
+- **WordPress 第二篇**：`self-drilling point types` 已上线，正文 2 条 dofollow（`self-drilling-screws` 产品页 + `/en/`）。Gutenberg 里 `keyboard.paste({text, html})` 一次成块的做法稳定复现，第二篇比第一篇省一半时间。
+- **openPR** 仍按站点规则等北京时间 16:00 后（CET 9:00）自动上线，上午核验只有 404。
