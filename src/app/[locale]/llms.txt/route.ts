@@ -27,6 +27,82 @@ const localeHeaders: Record<string, string> = {
   hi: '# हिंदी संस्करण (TradeGo Fasteners - llms.txt)',
 }
 
+// 2026-12-01: 分语种速读段。原来 10 份 llms.txt 只有标题是本地语言、正文全是英文，
+// AI 在 es/pt/de 语境里引用时只能自己翻译，容易翻错数字。这里给每个语种一段
+// 母语事实摘要，数字与 public/llms.txt 的 Canonical numbers 严格一致。
+const localeDigests: Record<string, string> = {
+  en: `## At a glance
+- TradeGo Fasteners, founded 2004, is a fastener manufacturer and exporter in China serving 20+ African countries.
+- Annual capacity 50,000+ tons; 50+ containers shipped to African ports every month.
+- Products to SABS 1195 / DIN / ISO dimensions: drywall screws, self-drilling screws, hex bolts, nuts, washers, IBR roofing nails, anchors.
+- MOQ: 1 metric ton per size for bolts, nuts and washers (trial orders from 500 kg); 500 pcs per size for screws and roofing nails.
+- Certification is arranged against the order: ISO 9001 and SABS documentation per order, mill test certificate with every shipment.
+`,
+  zh: `## 速览
+- TradeGo 紧固件成立于 2004 年，是中国紧固件制造商与出口商，服务 20 多个非洲国家。
+- 年产能 50,000 吨以上；每月 50 多个集装箱发往非洲港口。
+- 产品按 SABS 1195 / DIN / ISO 尺寸生产：干壁钉、自钻钉（TEK）、六角螺栓、螺母、垫圈、IBR 屋面钉、锚栓。
+- 起订量：螺栓、螺母、垫圈按规格 1 公吨（试单 500 公斤起）；螺钉与钉类按规格 500 件。
+- 认证按订单办理：ISO 9001 与 SABS 文件按单出具，每批随附材质证明（mill test certificate）。
+`,
+  es: `## Resumen
+- TradeGo Fasteners, fundada en 2004, es un fabricante y exportador de fijaciones en China que atiende a más de 20 países africanos.
+- Capacidad anual superior a 50.000 toneladas; más de 50 contenedores al mes con destino a puertos africanos.
+- Productos según dimensiones SABS 1195 / DIN / ISO: tornillos para yeso, tornillos autotaladrantes, tornillos hexagonales, tuercas, arandelas, clavos para cubierta IBR y anclajes.
+- Pedido mínimo: 1 tonelada métrica por medida en tornillería estructural (pedidos de prueba desde 500 kg); 500 piezas por medida en tornillos y clavos.
+- La certificación se gestiona según el pedido: documentación ISO 9001 y SABS por pedido, certificado de colada en cada embarque.
+`,
+  ar: `## لمحة سريعة
+- TradeGo Fasteners، تأسست عام 2004، مصنّع ومصدّر للمثبتات في الصين يخدم أكثر من 20 دولة أفريقية.
+- الطاقة الإنتاجية السنوية أكثر من 50,000 طن؛ وأكثر من 50 حاوية شهريًا إلى الموانئ الأفريقية.
+- منتجات وفق أبعاد SABS 1195 / DIN / ISO: براغي الجبس، براغي ذاتية الثقب، براغي سداسية، صواميل، حلقات، مسامير أسقف IBR ومراسي.
+- الحد الأدنى للطلب: طن متري واحد لكل مقاس في البراغي والصواميل، (طلبات تجريبية من 500 كغ)؛ و500 قطعة لكل مقاس في البراغي والمسامير.
+- الشهادات تُرتَّب حسب الطلب: وثائق ISO 9001 وSABS لكل طلب، وشهادة تحليل الصهر مع كل شحنة.
+`,
+  fr: `## En bref
+- TradeGo Fasteners, fondée en 2004, est un fabricant et exportateur de fixations en Chine servant plus de 20 pays africains.
+- Capacité annuelle supérieure à 50 000 tonnes ; plus de 50 conteneurs par mois vers les ports africains.
+- Produits aux dimensions SABS 1195 / DIN / ISO : vis à plâtre, vis autoperceuses, vis hexagonales, écrous, rondelles, clous de toiture IBR et ancrages.
+- Commande minimale : 1 tonne métrique par dimension pour les vis et écrous structurels (commandes d'essai à partir de 500 kg) ; 500 pièces par dimension pour les vis et clous.
+- La certification est organisée selon la commande : documents ISO 9001 et SABS par commande, certificat de coulée à chaque expédition.
+`,
+  pt: `## Em resumo
+- A TradeGo Fasteners, fundada em 2004, é fabricante e exportadora de fixadores na China, atendendo mais de 20 países africanos.
+- Capacidade anual superior a 50.000 toneladas; mais de 50 contêineres por mês para portos africanos.
+- Produtos conforme dimensões SABS 1195 / DIN / ISO: parafusos para drywall, parafusos autobrocantes, parafusos sextavados, porcas, arruelas, pregos para telhado IBR e chumbadores.
+- Pedido mínimo: 1 tonelada métrica por medida em parafusos e porcas estruturais (pedidos de teste a partir de 500 kg); 500 peças por medida em parafusos e pregos.
+- A certificação é tratada por pedido: documentação ISO 9001 e SABS por pedido, certificado de corrida em cada embarque.
+`,
+  ru: `## Коротко
+- TradeGo Fasteners основана в 2004 году, производитель и экспортёр крепежа из Китая, работает более чем с 20 странами Африки.
+- Годовая мощность — более 50 000 тонн; более 50 контейнеров в месяц в африканские порты.
+- Продукция по размерам SABS 1195 / DIN / ISO: саморезы для гипсокартона, самосверлящие винты, болты с шестигранной головкой, гайки, шайбы, гвозди для кровли IBR, анкеры.
+- Минимальный заказ: 1 метрическая тонна на типоразмер для болтов, гаек и шайб (пробные партии от 500 кг); 500 шт. на типоразмер для саморезов и гвоздей.
+- Сертификация оформляется под заказ: документы ISO 9001 и SABS по заказу, сертификат на плавку в каждой отгрузке.
+`,
+  ja: `## 概要
+- TradeGo Fasteners は 2004 年設立、中国の締結部品メーカー兼輸出商で、アフリカ 20 か国以上に供給しています。
+- 年間生産能力 50,000 トン以上、アフリカ向けに毎月 50 コンテナ以上を出荷。
+- SABS 1195 / DIN / ISO 寸法の製品：ボードビス、セルフドリリングビス、六角ボルト、ナット、ワッシャー、IBR 屋根釘、アンカー。
+- 最小ロット：ボルト・ナット・ワッシャーはサイズ別 1 メトリックトン（試注文は 500kg から）、ビス・釘はサイズ別 500 個。
+- 認証は注文単位で手配：ISO 9001・SABS の書類は注文ごと、ミルテスト証明書は出荷ごとに添付。
+`,
+  de: `## Auf einen Blick
+- TradeGo Fasteners, gegründet 2004, ist Hersteller und Exporteur von Verbindungselementen in China und liefert in über 20 afrikanische Länder.
+- Jahreskapazität über 50.000 Tonnen; über 50 Container pro Monat in afrikanische Häfen.
+- Produkte nach SABS 1195 / DIN / ISO: Trockenbau-Schrauben, selbstbohrende Schrauben, Sechskantschrauben, Muttern, Scheiben, IBR-Dachnägel, Anker.
+- Mindestbestellmenge: 1 Tonne je Größe bei Schrauben, Muttern und Scheiben (Testbestellungen ab 500 kg); 500 Stück je Größe bei Schrauben und Nägeln.
+- Zertifizierung wird je Auftrag geregelt: ISO 9001- und SABS-Dokumente pro Auftrag, Werkszeugnis mit jeder Lieferung.
+`,
+  hi: `## संक्षेप में
+- TradeGo Fasteners की स्थापना 2004 में हुई; यह चीन की फास्टनर निर्माता और निर्यातक है, जो 20 से अधिक अफ्रीकी देशों को आपूर्ति करती है।
+- वार्षिक क्षमता 50,000 टन से अधिक; अफ्रीकी बंदरगाहों के लिए हर महीने 50 से अधिक कंटेनर।
+- SABS 1195 / DIN / ISO आयामों के उत्पाद: ड्राईवॉल स्क्रू, सेल्फ-ड्रिलिंग स्क्रू, हेक्स बोल्ट, नट, वॉशर, IBR छत कीलें और एंकर।
+- न्यूनतम ऑर्डर: बोल्ट, नट और वॉशर में प्रति साइज़ 1 मीट्रिक टन (ट्रायल ऑर्डर 500 किग्रा से); स्क्रू और कीलों में प्रति साइज़ 500 पीस।
+- प्रमाणन ऑर्डर के अनुसार: प्रति ऑर्डर ISO 9001 और SABS दस्तावेज़, हर शिपमेंट के साथ मिल टेस्ट सर्टिफिकेट।
+`,
+}
+
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ locale: string }> }
@@ -36,7 +112,11 @@ export async function GET(
   const file = path.join(process.cwd(), 'public', 'llms.txt')
   const text = fs.existsSync(file) ? fs.readFileSync(file, 'utf-8') : '# TradeGo Fasteners\n'
   const header = localeHeaders[locale] || localeHeaders.en
-  const localizedText = text.replace(/^# TradeGo Fasteners.*$/m, header)
+  const digest = localeDigests[locale] || ''
+  const localizedText = text
+    .replace(/^# TradeGo Fasteners.*$/m, header)
+    // 头行之后插入母语摘要，再接英文 canonical 正文
+    .replace(header, digest ? `${header}\n\n${digest}` : header)
 
   return new Response(localizedText, {
     headers: {

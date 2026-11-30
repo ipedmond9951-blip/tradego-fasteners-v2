@@ -136,3 +136,15 @@
 * **结果**：`geo_audit` 均分 81.3 → **82.5**，≥80 分 135 篇，**<60 分 0 篇**，`p1` 达标 **263/264**；这 10 篇自身 55-65 → **80-90**。
 * **闸门**：`content_gate` 0 新增 BLOCK、完全干净 **262（99%）**；`check-article-schema.sh` 279 通过；`check-claims.py` 通过；`check-money-claims` 价格语义 0、`check-cert-claims` 待复核 0；`check-body-lang` 抽检 0 处污染；`check-template-filler` 仍是原来 2 篇。
 * **另一把尺子 `check-geo-readiness.py`**：均分 90.3，剩余缺口 dup=122（同字段重复长句）、entity=75、std=34、link=24、src=20、fresh=4、lead=3，14 篇落在 50-69 分。`dup` 不能盲删（会跌破 1600 词），必须配替换内容，列入下一批。
+
+## 十、Mac 内存事故与治理（11-28 20:35 CST）
+
+16GB Mac mini 被 ego lite 拖到 swap 15.7GB / load 131，根因不是系统，是 SEO 翻译流水线每次调用留一个空间。
+
+* **症状**：空闲内存 31%、ego lite **139 进程 / 13.8GB**（大量 `Aperitif Renderer`，每个 150-500MB，每分钟新增约 2 个）、1 分钟负载 131。
+* **根因**：`scripts/ego-ai-router.js` 成功/异常两处都是 `space.finish({ keep: ['p1'] })`，每次让 ChatGPT 翻译（FAQ 多语言、标题翻译）都留着一个 ChatGPT 标签页 → 累积 28 个 `seo-llm-chatgpt-*` 空间，每空间一个常驻渲染进程。
+* **修复**：两处改 `keep: []`（备份 `scripts/ego-ai-router.js.bak-20261128-2021`）；该文件是 `ego-ai-router-call.sh` 生成脚本用的模板，改一处全线生效。批量 `claimTaskSpace`+`finish({keep:[]})` 关掉 31 个残留空间。
+* **验证**：真跑一次 chatgpt 路由（`只回复一个词：OK`），回复正常返回，空间在调用结束后自动消失；现在只有活动调用时出现一个瞬时 `seo-llm-*` 空间。
+* **效果**：进程 139→13、空闲 31%→79%、load 131→3.3；swap 已用 15.7GB→4GB（彻底清空需重启，本次已重启过）。
+* **护栏（两个 launchd 任务）**：`com.tradego.ego-space-guard`（每 15 分钟，关掉存活 >10 分钟的 `seo-llm-*` 空间，进程>40 或空闲<20% 时发桌面通知，脚本 `~/bin/ego-space-guard.py`，日志 `~/Library/Logs/ego-space-guard.log`）；`com.tradego.ego-refresh`（每 30 分钟，凌晨 3-7 点无条件重启 ego lite，白天仅在空闲<15% 或进程>60 时重启，脚本 `~/bin/ego-refresh.sh`）。
+* **技能沉淀**：`macos-memory-ops`（Doubao `.user_skills` 与 `~/.agents/skills` 双份）——症状判读、App 级聚合定位、判定树、空间回收优先于重启、回滚命令、新 ego 脚本必须 `finish({keep:[]})` 的硬规范。

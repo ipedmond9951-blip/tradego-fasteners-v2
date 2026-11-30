@@ -1,0 +1,29 @@
+diff --git a/scripts/ego-ai-router-call.sh b/scripts/ego-ai-router-call.sh
+index ac2eb443..f72f4696 100755
+--- a/scripts/ego-ai-router-call.sh
++++ b/scripts/ego-ai-router-call.sh
+@@ -38,7 +38,7 @@ CFG = {
+     'gemini': dict(url='https://gemini.google.com/app', host='gemini.google.com',
+                    composer=['div.ql-editor', "rich-textarea div[contenteditable='true']", "div[contenteditable='true']"],
+                    answer=['.model-response-text', '.markdown'], send='enter'),
+-    'chatgpt': dict(url='https://chatgpt.com/', host='chatgpt.com',
++    'chatgpt': dict(url='https://chatgpt.com/new', host='chatgpt.com',
+                     composer=['#prompt-textarea', "div[contenteditable='true']", 'textarea'],
+                     answer=["[data-message-author-role='assistant'] .markdown",
+                             "[data-message-author-role='assistant']", '.markdown'], send='enter'),
+diff --git a/scripts/ego-ai-router.js b/scripts/ego-ai-router.js
+index ffa157b1..10262b6b 100644
+--- a/scripts/ego-ai-router.js
++++ b/scripts/ego-ai-router.js
+@@ -76,6 +76,11 @@ try {
+   if (!composer) throw new Error('找不到输入框: ' + CFG.composer.join(' | '));
+ 
+   await page.click('css:' + composer);
++  // 清掉残留云草稿，避免旧提示词混进新提交
++  await page.evaluate((sel) => {
++    const el = document.querySelector(sel);
++    if (el) { el.innerText = ''; el.dispatchEvent(new InputEvent('input', { bubbles: true })); }
++  }, composer).catch(() => {});
+   await page.keyboard.insertText(CFG.prompt);
+   await page.waitForTimeout(400);
+ 
