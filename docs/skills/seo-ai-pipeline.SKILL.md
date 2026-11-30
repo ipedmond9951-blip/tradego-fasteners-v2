@@ -112,6 +112,8 @@ GEO 不是关键词变体，是"让 AI 摘要能整段摘走、并且敢引用"�
 - **可核实要素密度**：每节至少 2 处标准号或带单位参数（SABS 1195、DIN 931/934、ISO 898-1、EN 14399 这类真实标准）。没有实体只有形容词的段落，写多少都不进引用位。
 - **禁止项**：无出处百分比（"提升 30%"）、装饰性市场规模数字、"业内领先/最佳"这类无证明的自评、为 GEO 新建"AI 摘要页/聚合页"（会和正文抢同一批查询）。
 
+**引用要落到三处才叫有出处**（2026-12-01 实测补齐）：文章 JSON 的 `dataSource` 只进数据层等于零分——它既不渲染也不进结构化数据。落地要求：① `Article` JSON-LD 带 `citation`（`CreativeWork` 的 name+url）与 `isBasedOn`（URL 数组）；② 文末可见来源区（`aria-labelledby="article-sources"`，`rel="noopener noreferrer nofollow"`，十语种标题走 `uiCopy.articleSources`）；③ `dataSource` 历史上有 `{name,url}` 与裸 URL 两种形态，读取侧必须归一，裸串按域名映射出处名（iso.org→ISO、astm.org→ASTM、din.de→DIN、sabs.co.za→SABS…），未知域名回落主机名，**不许替内容编条款号**。验收看线上 DOM（带 `?v=ts` 破 `s-maxage=86400` 边缘缓存），不看构建产物。
+
 **结构化数据只用不歧义的那几种**：`Organization`、`Article`、`BreadcrumbList`、`Product`（**不带 `offers` / `price` / `availability` / `aggregateRating`**——没有真实报价与评价，编一个被 AI 引用后反噬更重）。`FAQPage` 保留无害，但**不要为富结果做任何改造**（见下一节）。
 
 ## Google 官方口径与 GSC 动作（2026-11 现行）

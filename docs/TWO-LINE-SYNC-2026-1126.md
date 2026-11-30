@@ -1580,3 +1580,44 @@ B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 **31.5 通道口径补充（沿 §30）**：`豆包` 网页端通道**暂停**（站长说调用路径不对、待他校正；技能里已加三层闸门，`AI_ROUTER_ENABLE_DOUBAO=1` 才恢复）；`chatgpt` 继续停用。本轮 GEO 改写未用任何网页端 AI。
 
 **31.6 仍然没动、等你拍板（沿 §29.6）**：内链尺"两段式即计 cross"是否改尺（现 en 281/281 达标，其余语种 107 槽未达标 / 缺 312 条 / 跨语种槽 325）；W5 余量 890 节 / 140 篇续推通道；`docs/ego-router-session-fix-R-T9x.patch` 是否采纳。
+
+## 32. A 线特批：GEO 结构化落地 + 连续上线（2026-12-01 北京时间）
+
+**32.1 授权与范围**：站长特批本轮由本线代做 A 线工作（代码 + 发布），要求"一轮改完、方向 GEO"。本轮确实动了 `src/` 与生产部署，与 §28 的分工不同，特此登记。
+
+**32.2 找到并修掉的真问题：`dataSource` 是一条"假引用"**
+
+判据：266 篇文章 JSON 里 `dataSource` 字段 266/266 都填了，`check-geo-readiness.py` 的 `src`（15 分）项因此全给满分；但 `grep dataSource src/` 在文章页命中 **0**——来源既不渲染，也不进 `Article` JSON-LD。也就是说 GEO 分数是"数据层凑出来的"，AI 引擎和读者都拿不到任何出处。
+
+修法（`dc011c10`）：
+
+| 落点 | 内容 |
+|---|---|
+| JSON-LD | `Article.citation` = `[{@type:CreativeWork, name, url}]`，另加 `isBasedOn` = URL 数组 |
+| 可见正文 | 文末「Sources and standards referenced」区块，`aria-labelledby="article-sources"`，外链 `rel="noopener noreferrer nofollow"`，最多 8 条去重 |
+| 十语种 | 标题与说明走新增的 `uiCopy.articleSources`（en/zh/es/fr/pt/ar/ru/ja/de/hi 全齐） |
+
+首个版本只认 `{name,url}` 对象，上线抽查发现 `zimbabwe-mining-fastener-grade-selection` 等 **41 篇（裸 URL 形态）+ 1 篇混合**现场 `src=0`、`citation` 缺失且无报错 → 补 `e83770ae`：读取侧 `normalizeSources()` 归一两种形态，裸串按域名映射（iso.org→ISO、astm.org→ASTM International、din.de→DIN、beuth.de→Beuth、cen.eu→CEN、sabs.co.za→SABS、afdb.org→AfDB、doingbusiness.org→World Bank、trade.gov→ITA 等 18 条），未知域名回落主机名，**不代替内容编造条款号**。
+
+同时补 `Organization.knowsAbout`（12 条：IBR 钉/干壁钉/TEK/锚栓/六角螺栓/锁紧与法兰螺母/牙条/绑扎丝 + 热镀锌与镀层体系 + 标准族），给 AI 引擎一个"这家懂什么"的实体锚点，不写证书、不写产能承诺。
+
+**32.3 上线与验收（线上现测，带 `?v=ts` 破边缘缓存）**
+
+- 提交 `dc011c10` → Vercel READY → promote 域名切换；再 `e83770ae` 同流程；两次构建均成功。
+- `en/industry/ibr-nails-sizes-specification-guide/`：`http=200`，`citation` 3 条（SABS 1195 / ISO 1461 / EN 10230-1），来源区块存在。
+- `zh/concrete-anchors`、`ja/ibr-nails`、`ar/lock-nuts`：三语种来源区块与 `citation` 均在，zh 标题渲染为「参考来源与标准」。
+- 首页 `/en/`：`knowsAbout` 已出。
+- `/llms.txt`：Guides 段 8 条新答案在线上（英文版与 `/{locale}/llms.txt` 静态产物都带）。
+- `scripts/post-deploy-verify.sh`：12 项里 1 FAIL（`/en/industry/` meta description 157>155）、2 WARN（FAQ 60、Documents 59 标题接近上限）。
+
+**32.4 预算与未上线项（如实报）**
+
+当日部署预算 3/3 已用满（`dc011c10`、`e83770ae` 两次 + 早间一次），`deploy-budget.sh` 已拦下后续 push。因此下面这条**已提交但未上线**，等 `com.tradego.deploy-flush`（每 30 分钟、窗口 09:00–11:00 / 17:00–19:00 CST）+ 新预算日自动推：
+
+- `a2f…`（`seo(meta): 文章列表 meta description 157→147 字符，压到 SERP 上限内`）——修掉 post-deploy-verify 唯一的 FAIL。**未用 `DEPLOY_FORCE` 绕过预算。**
+
+**32.5 闸门读数（本轮末次现跑）**：`check-geo-readiness` 均分 **99.8**、`85+ = 281/281`、缺口统计为空；`content_gate --brief` 干净 261(98%) / BLOCK 0 / 新增 0；`check-article-schema.sh` 281/281 通过；`faq_audit --brief` 缺口 0 / 问句异常 0。
+
+**32.6 经验已沉淀**：`docs/CONTENT-CONTRACT.md` 经验 **302–305**（证据字段必须三处落地 / `dataSource` 双形态走读取侧归一 / 部署验收必须带缓存 buster / 每日 3 次部署预算即排期约束）；`docs/skills/seo-ai-pipeline.SKILL.md` 的 GEO 骨架补了「引用要落到三处」一段，三处安装副本 md5 一致（`d17137b4e4c75a65edca3ad27ea993e3`）。
+
+**32.7 仍未动**：内链尺"两段式即计 cross"是否改尺（en 281/281 达标，其余语种 107 槽未达标 / 缺 312 条 / 跨语种槽 325）；W5 余量 890 节 / 140 篇；`docs/ego-router-session-fix-R-T9x.patch` 采纳与否。豆包网页端通道维持暂停，ChatGPT 维持停用，本轮零 LLM 通道调用。
