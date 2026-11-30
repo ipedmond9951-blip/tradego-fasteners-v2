@@ -15,6 +15,47 @@ import { getFreshness, resolveArticleDates } from '@/lib/freshness'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
+// 裸 URL 的出处名：标准机构/数据源按域名给真名，其余回落到主机名，绝不编造具体条款号
+const SOURCE_HOST_LABEL: Record<string, string> = {
+  'iso.org': 'ISO — International Organization for Standardization',
+  'astm.org': 'ASTM International',
+  'din.de': 'DIN — Deutsches Institut für Normung',
+  'beuth.de': 'Beuth Verlag (DIN standards)',
+  'cen.eu': 'CEN — European Committee for Standardization',
+  'sabs.co.za': 'SABS — South African Bureau of Standards',
+  'afdb.org': 'African Development Bank',
+  'doingbusiness.org': 'World Bank — Doing Business',
+  'worldbank.org': 'World Bank',
+  'trade.gov': 'US International Trade Administration',
+  'asminternational.org': 'ASM International',
+  'boltscience.com': 'Bolt Science',
+  'engineersedge.com': 'Engineers Edge',
+  'intracen.org': 'International Trade Centre',
+  'trademap.org': 'ITC Trade Map',
+  'zimra.co.zw': 'ZIMRA — Zimbabwe Revenue Authority',
+  'api.org': 'American Petroleum Institute',
+  'news.google.com': 'Google News',
+}
+
+function normalizeSources(raw: Array<string | { name?: string; url?: string }> | undefined): Array<{ name: string; url: string }> {
+  const out: Array<{ name: string; url: string }> = []
+  const seen = new Set<string>()
+  for (const d of raw || []) {
+    const url = typeof d === 'string' ? d : d?.url
+    if (typeof url !== 'string' || !url.startsWith('http') || seen.has(url)) continue
+    seen.add(url)
+    let host = ''
+    try {
+      host = new URL(url).hostname.replace(/^www\./, '')
+    } catch {
+      host = ''
+    }
+    const given = typeof d === 'object' && d ? (d.name || '').trim() : ''
+    out.push({ name: given || SOURCE_HOST_LABEL[host] || host || url, url })
+  }
+  return out
+}
+
 // 2026-11-26 P2-3: 去掉 slug/link 首尾及内部多余斜杠，避免拼出 `/{loc}/products/x//` 双斜杠非规范变体
 const cleanSlug = (s: string | undefined): string =>
   String(s ?? '').replace(/^\/+/, '').replace(/\/+$/, '').replace(/\/{2,}/g, '/')
@@ -302,10 +343,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
 
   // 2026-12-01 GEO: dataSource 之前只存在 JSON 里、页面与结构化数据都不体现，等于"声称有来源却拿不出来"。
   // 现在两处都落：JSON-LD citation（机器可核验）+ 文末可见来源区（读者与 AI 爬虫都读得到）。
-  const sources = (article.dataSource || [])
-    .filter((d) => d && typeof d.url === 'string' && d.url.startsWith('http'))
-    .filter((d, i, arr) => arr.findIndex((x) => x.url === d.url) === i)
-    .slice(0, 8)
+  // 数据有两种形态：{name,url} 与裸 URL 字符串（早期 41 篇）。裸串按域名补一个可读出处名，不丢引用。
+  const sources = normalizeSources(article.dataSource).slice(0, 8)
 
   const articleSchema = {
     '@context': 'https://schema.org',
