@@ -26,8 +26,10 @@ const responses: Record<string, Record<string, string>> = {
     zh: '我们专注向20多个非洲国家及全球目的地发货。海运至非洲：德班25-30天，拉各斯30-35天，蒙巴萨28-32天。支持空运。您在哪个国家？',
   },
   contact: {
-    en: 'You can reach us at:\n📧 aimingtrade@hotmail.com\n📞 +86-135-6265-9951 / +86-159-6340-9951\n💬 WhatsApp: +86-159-6340-9951\nWe respond within 24 hours!',
-    zh: '联系方式：\n📧 aimingtrade@hotmail.com\n📞 +86-135-6265-9951 / +86-159-6340-9951\n💬 WhatsApp: +86-159-6340-9951\n我们会在24小时内回复！',
+    // 2026-11-30 实体一致性: 全站只留一个销售邮箱、一个电话，与 Organization schema 的
+    // contactPoint（sales@tradego-fasteners.com / +86-159-6340-9951）完全对齐
+    en: 'You can reach us at:\n📧 sales@tradego-fasteners.com\n💬 WhatsApp: +86-159-6340-9951\nWe respond within 24 hours!',
+    zh: '联系方式：\n📧 sales@tradego-fasteners.com\n💬 WhatsApp: +86-159-6340-9951\n我们会在24小时内回复！',
   },
   company: {
     en: 'TradeGo Fasteners has 20+ years of Africa-focused experience. Products are made to SABS 1195 / DIN / ISO dimensions, with SGS testing on request. Based in China, serving 20+ African countries with sea freight to Durban, Lagos, Mombasa.',

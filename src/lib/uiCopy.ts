@@ -471,16 +471,16 @@ export const sourcesCopy = {
 }
 
 export const chatFallback = L10(
-  'Thanks for your inquiry! Please leave your contact info and our sales team will reach out shortly. You can also email us at aimingtrade@hotmail.com or WhatsApp: +86-159-6340-9951',
-  '感谢您的咨询！请留下您的联系方式，我们的销售团队会尽快联系您。您也可以直接发邮件至 aimingtrade@hotmail.com 或 WhatsApp: +86-159-6340-9951',
-  '¡Gracias por su consulta! Déjenos sus datos de contacto y nuestro equipo comercial se pondrá en contacto en breve. También puede escribirnos a aimingtrade@hotmail.com o WhatsApp: +86-159-6340-9951',
-  "Merci pour votre demande ! Laissez-nous vos coordonnées, notre équipe commerciale vous répondra rapidement. Vous pouvez aussi nous écrire à aimingtrade@hotmail.com ou sur WhatsApp : +86-159-6340-9951",
-  'Obrigado pelo seu contato! Deixe seus dados e nossa equipe comercial retornará em breve. Você também pode escrever para aimingtrade@hotmail.com ou WhatsApp: +86-159-6340-9951',
-  'شكراً لاستفسارك! اترك بيانات الاتصال وسيتواصل معك فريق المبيعات قريباً. يمكنك أيضاً مراسلتنا على aimingtrade@hotmail.com أو واتساب: +86-159-6340-9951',
-  'Спасибо за запрос! Оставьте контакты, и наш отдел продаж свяжется с вами в ближайшее время. Также можно написать на aimingtrade@hotmail.com или WhatsApp: +86-159-6340-9951',
-  'お問い合わせありがとうございます。ご連絡先をお知らせください。営業チームより折り返しご連絡します。aimingtrade@hotmail.com または WhatsApp（+86-159-6340-9951）でも承ります。',
-  'Vielen Dank für Ihre Anfrage! Hinterlassen Sie Ihre Kontaktdaten, unser Vertrieb meldet sich kurzfristig. Sie erreichen uns auch unter aimingtrade@hotmail.com oder WhatsApp: +86-159-6340-9951',
-  'आपकी पूछताछ के लिए धन्यवाद! अपना संपर्क विवरण छोड़ें, हमारी बिक्री टीम शीघ्र संपर्क करेगी। आप aimingtrade@hotmail.com या WhatsApp: +86-159-6340-9951 पर भी लिख सकते हैं',
+  'Thanks for your inquiry! Please leave your contact info and our sales team will reach out shortly. You can also email us at sales@tradego-fasteners.com or WhatsApp: +86-159-6340-9951',
+  '感谢您的咨询！请留下您的联系方式，我们的销售团队会尽快联系您。您也可以直接发邮件至 sales@tradego-fasteners.com 或 WhatsApp: +86-159-6340-9951',
+  '¡Gracias por su consulta! Déjenos sus datos de contacto y nuestro equipo comercial se pondrá en contacto en breve. También puede escribirnos a sales@tradego-fasteners.com o WhatsApp: +86-159-6340-9951',
+  "Merci pour votre demande ! Laissez-nous vos coordonnées, notre équipe commerciale vous répondra rapidement. Vous pouvez aussi nous écrire à sales@tradego-fasteners.com ou sur WhatsApp : +86-159-6340-9951",
+  'Obrigado pelo seu contato! Deixe seus dados e nossa equipe comercial retornará em breve. Você também pode escrever para sales@tradego-fasteners.com ou WhatsApp: +86-159-6340-9951',
+  'شكراً لاستفسارك! اترك بيانات الاتصال وسيتواصل معك فريق المبيعات قريباً. يمكنك أيضاً مراسلتنا على sales@tradego-fasteners.com أو واتساب: +86-159-6340-9951',
+  'Спасибо за запрос! Оставьте контакты, и наш отдел продаж свяжется с вами в ближайшее время. Также можно написать на sales@tradego-fasteners.com или WhatsApp: +86-159-6340-9951',
+  'お問い合わせありがとうございます。ご連絡先をお知らせください。営業チームより折り返しご連絡します。sales@tradego-fasteners.com または WhatsApp（+86-159-6340-9951）でも承ります。',
+  'Vielen Dank für Ihre Anfrage! Hinterlassen Sie Ihre Kontaktdaten, unser Vertrieb meldet sich kurzfristig. Sie erreichen uns auch unter sales@tradego-fasteners.com oder WhatsApp: +86-159-6340-9951',
+  'आपकी पूछताछ के लिए धन्यवाद! अपना संपर्क विवरण छोड़ें, हमारी बिक्री टीम शीघ्र संपर्क करेगी। आप sales@tradego-fasteners.com या WhatsApp: +86-159-6340-9951 पर भी लिख सकते हैं',
 )
 
 // 文章页 CTA 兜底文案：文章 JSON 的 cta.text/buttonText 缺该语种时使用，
