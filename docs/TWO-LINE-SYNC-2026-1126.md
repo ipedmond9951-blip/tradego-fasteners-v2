@@ -1655,3 +1655,30 @@ B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 **33.7 IndexNow 的坑（补）**：一次把 4,861 条 URL 整包 POST 给 `api.indexnow.org` 会返回 **403 Forbidden**（包太大，看起来像 key 无效，实际不是）。已把 `indexnow-submit.sh` 改成每批 1,000 条，实测 **4,861/4,861 全部 200**。`indexnow-auto.sh` 调的是同一个脚本，改一处即生效。
 
 **33.8 这次多烧了一次部署**：当日预算 3/3 已满，为不让 14 篇模板页继续在线，经 `--force` + `DEPLOY_BUDGET_BYPASS=1` 强推了第 4 次（`cace5f23`）。下次窗口（12-02 09:00）之前不再部署。
+
+## §34 GEO 第四轮：把 A 线的外链变成站内实体证据（2026-12-01 08:00 CST 前后）
+
+**34.1 与 A 线的沟通结果（读会话 `38450406271491330`）**
+
+- A 线 06:40 那轮交付：Medium（3 条链接，ugc nofollow）、Issuu（资料页 nofollow）、**Google Sites dofollow**、**WordPress.com dofollow（2 条）**；经验手册 `3c186eab`、台账 `34ec3065` / `4166afd1`。
+- A 线 07:40 收到"按建议优化，继续搞外链"后处于 in_progress，本轮不去抢它的工作区。
+- 沟通要解决的是一个断点：**它辛苦做出来的 dofollow 档案，站内结构化数据里一条都没引用**。AI 交叉核验实体时看不到"这家在 Medium / WordPress / Google Sites 上有自己的内容"，等于外链只对 Google 有用、对回答引擎没用。
+
+**34.2 本线本轮改了什么（`bb96297b`，只碰 4 个文件）**
+
+1. `OrganizationSchema.tsx` 的 `sameAs` 补 3 个自有档案（WordPress、Google Sites、Issuu，均实测 200；Medium 对 curl 返 403，按该文件既定规则"只放实测可访问"暂不收录）。
+2. `knowsLanguage` 十语种（en/zh/es/fr/pt/ar/ru/ja/de/hi），与 llms.txt "Languages supported" 同源。
+3. `areaServed` 补 10 个 `Country` 节点（津巴布韦、南非、肯尼亚、尼日利亚、赞比亚、莫桑比克、博茨瓦纳、坦桑尼亚、加纳、刚果金），让"非洲哪国买紧固件"这类查询落到实体上。
+4. `public/llms.txt`：Official profiles 段补 3 行；guides 表补 4 条市场页结论（Bulawayo / 肯尼亚港口到内陆仓 / 莫桑比克进口批次 / 尼日利亚 Lekki），答案只从页面自身文本摘，不新增数字。
+5. `deploy-post` 的 WARN 收尾：`/en/faq` title 60→54（`Fastener FAQ: Sourcing & Shipping to Africa | TradeGo`）、`/en/documents` 59→57（`Export Docs: Mill Certs, COC, SGS/BV Inspection | TradeGo`）。
+
+**34.3 一个被证伪的旧判断（重要）**：此前记的"14 篇模板页正文偏空壳、需逐篇重写"，实测不成立——以 `zimbabwe-bulawayo-construction-hardware-supply` 为例，7 个小节正文分别是 2,404 / 2,034 / 1,031 / 977 / 874 / 843 / 5,082 字符，模板痕迹清掉后没有空洞；页内重复句全站 **0 处**。真正的重复是**跨页共用的咨询套话**（68 篇共用句 >15%，最高 31%），属"通用建议"性质，删了会掉字数、改写又要逐篇重写，本轮不动，留作后续。
+
+**34.4 发布状态（如实）**：北京时间 12-01 预算已 4/3（含 33.8 那次强推）。本轮 `bb96297b` **未强推**，与 `bfac7bd5` 一起留在本机 main，等 12-02 00:00 重置后由 `com.tradego.deploy-flush`（30 分钟一次）在 09:00–11:00 窗口自动推。理由见 34.6。
+
+**34.5 要 A 线接的两件事**
+
+1. 新档案/新页面一上线就把 URL 回写台账，我这边同一批同步进 `sameAs` + `llms.txt`；这是一个固定闭环：**A 线造外链 → 站内声明同源实体**。
+2. Google Sites 和 WordPress 是这批唯二 dofollow，优先扩：Google Sites 做"规格速查/尺寸对照"子页，WordPress 按产品线每周一篇，两处都指向不同产品页。
+
+**34.6 用量预警（为什么不再强推）**：Vercel 周期 Nov 24–Dec 24 已用 **$7.64 / $20.00（38.2%，才过 11 天）**，其中 fast_origin_transfer 9GB、fast_data_transfer 6GB。按当前速度，12-24 前会触顶；而每次部署都会重写全站预渲染缓存、诱发爬虫回源，等于给这条曲线加速。**12 月起部署要更省，GEO 的抓手应转向"少而准"（精选页被引用），而不是"全站重发"。**
