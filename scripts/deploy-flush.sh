@@ -127,6 +127,10 @@ if ! env $PUSH_ENV git push -q origin main; then
 fi
 echo "$LOG_PREFIX ✅ 已推送 $UNPUSHED 个提交，Vercel 开始构建"
 
+# 上线后通知 Bing（IndexNow）：ChatGPT 检索走 Bing 索引，这条能把"改完被看到"从天级压到小时级。
+# 后台跑，失败只记日志，不阻塞发布。
+nohup bash "$ROOT/scripts/indexnow-auto.sh" >>"$ROOT/logs/indexnow-auto.log" 2>&1 &
+
 # 台账：push 即记一笔，之后默认由 API sync 校准（pod 删了也不丢计数）
 if [ "$WILL_BUILD" -eq 1 ]; then
   python3 scripts/deploy-ledger.py record --sha "$(git rev-parse --short=8 HEAD)" --kind build >/dev/null 2>&1 || true
