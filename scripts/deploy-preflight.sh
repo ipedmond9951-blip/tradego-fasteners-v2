@@ -70,6 +70,16 @@ else
   say "本批未改 content/articles，跳过 schema"
 fi
 
+# 2b) 模板残留（2026-12-01 加）：批量脚本很容易把"Case N: … in <文章标题>"这类模具写回正文，
+#     Google 按低质处理、AI 也摘不出东西。扫描只要 1 秒，所以每批都跑。
+if python3 scripts/check-template-residue.py >/tmp/preflight-residue.log 2>&1; then
+  say "模板残留 OK"
+else
+  say "❌ 检测到模板残留（见 /tmp/preflight-residue.log 末尾）"
+  tail -12 /tmp/preflight-residue.log
+  FAIL=1
+fi
+
 # 3) 本地构建（改代码/资产/依赖才跑）
 NEED_BUILD=0
 case "$BUILD_MODE" in

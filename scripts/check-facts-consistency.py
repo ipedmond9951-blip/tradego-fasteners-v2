@@ -32,6 +32,8 @@ BANNED = [
     (r"12\+\s*years", "12+ years（定稿 20+ years）"),
     (r"60,000\+?\s*(?:metric\s*)?tons", "年产能 60,000 吨（定稿 50,000+）"),
     (r"5,000\s*(?:metric\s*)?tons?\s*monthly", "月产能 5,000 吨（定稿写年产能）"),
+    # 注意：500 吨/月 只在"我们自己的产能"语境下算冲突；文章里的供应商准入门槛表
+    # （Minimum 500+ tons/month / Preferred 2,000+ tons/month）是评估标准，不是 TradeGo 的自述。
     (r"500\+\s*tons?/month", "月产能 500 吨（与 50,000+ 吨/年 冲突）"),
     (r"ISO\s+9001\s*:\s*20(1[0-9])\s*(?:certified)?", None),  # 占位，暂不判 BLOCK
 ]
@@ -64,6 +66,19 @@ def iter_files():
                     yield os.path.join(dirpath, fn)
 
 
+SELF_RX = re.compile(r"TradeGo|our plant|our factory|our own plant|我们|自有产线|本厂", re.I)
+
+
+def near_self(text, pos, span=260):
+    """命中点前后 span 字符内是否在讲 TradeGo 自己（而不是供应商评估标准）。"""
+    return bool(SELF_RX.search(text[max(0, pos - span): pos + span]))
+
+
+def context_sensitive(desc):
+    """只有这几类写法需要区分"自述"与"第三方标准"。"""
+    return "500 吨" in desc
+
+
 def main():
     verbose = "--verbose" in sys.argv
     problems = []
@@ -79,6 +94,8 @@ def main():
 
         for pattern, desc in BANNED:
             for m in re.finditer(pattern, text):
+                if context_sensitive(desc) and not near_self(text, m.start()):
+                    continue  # 供应商准入门槛，不是 TradeGo 的自述
                 line = text.count("\n", 0, m.start()) + 1
                 problems.append((rel, line, desc, m.group(0)[:80]))
 

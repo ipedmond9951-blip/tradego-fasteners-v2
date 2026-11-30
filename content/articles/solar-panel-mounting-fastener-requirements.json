@@ -37,7 +37,7 @@
     "fr": "Études de cas Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion avec 5 exemples industriels réels.",
     "pt": "Estudos de caso de Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion com 5 exemplos industriais reais.",
     "ru": "Крепёж для солнечных панелейветровая нагрузка и коррозия, 5 примеров — Примеры с 5 реальными промышленными случаями.",
-    "ja": "太陽光パネル取付用締結具の要件（風荷重と腐食対策）は、グローバルサプライヤーからファスナーを調達するB2Bバイヤーにとって重要な懸念事項です。背景： ファスナー業界のプロジェクトでQuality / Manufacturing Defectの問題が発生しました。",
+    "ja": "太陽光パネル取付用締結具の要件（風荷重と腐食対策）は、グローバルサプライヤーからファスナーを調達するB2Bバイヤーにとって重要な懸念事項です。",
     "de": "Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion-Fallstudien mit 5 realen Industrie-Beispielen.",
     "hi": "सोलर माउंटिंग फास्टनरहवा का दबाव और जंग से सुरक्षा — केस स्टडी 5 वास्तविक औद्योगिक उदाहरणों के साथ।"
   },
@@ -61,7 +61,7 @@
       "id": "introduction",
       "heading": {
         "en": "Introduction: Why Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion Matters in B2B Trade",
-        "zh": "引言：太阳能板支架紧固件要求：抗风载与防腐选型 在 B2B 贸易中的重要性",
+        "zh": "引言：这类紧固件失效为什么值得在采购前弄清",
         "es": "Introducción: Por qué los requisitos de sujetadores para montaje de paneles solares: carga de viento y corrosión importan en el comercio B2B",
         "ar": "المقدمة: لماذا تتطلب تركيبات المرابط الشمسية: حمل الرياح والتآكل مهمة في تجارة B2B",
         "fr": "Introduction : pourquoi les exigences de fixation pour montage de panneaux solaires — charge de vent et corrosion — importent dans le commerce B2B",
@@ -100,7 +100,7 @@
       },
       "body": {
         "en": "<p>The affected array carried a large bolt and clamp population through a prolonged exposed-service period.</p>\n\n<p><strong>Root cause:</strong> The trace pointed to a manufacturing and material defect in the racking hardware as the main mechanism, with weak supplier-side inspection behind it.</p>\n\n<p><strong>Lab verification:</strong> Material checks against ISO 9001 / ASTM reference methods backed up the identified failure mode. Fracture sectioning and metallographic inspection then isolated the contributing factors.</p>\n\n<p><strong>Financial impact:</strong> The incident added replacement clamps and bolts, re-installation labour, array downtime and reputational exposure for the project owner.</p>\n\n<p><strong>Lessons learned:</strong> 1) Arrange pre-shipment third-party inspection (SGS, Bureau Veritas, Intertek) at supplier cost, 2) Require ISO-aligned quality system documentation and mill test certificates, 3) Test samples independently before payment release, 4) Match clamp and bolt grades to racking duty, 5) Train installers on driver settings and correct tightening.</p>\n\n<p><strong>Buyer protection:</strong> Always require original mill test certificates, ISO-aligned quality system documentation, and pre-shipment samples. Suppliers unwilling to allow independent inspection should be ruled out of the shortlist. For more information on fastener quality, see <a href=\"/en/quality-control-fasteners\">QC standards</a> and <a href=\"/en/high-tensile-bolts-grade-8-8-10-9\">high-tensile bolt grades</a>.</p> <p>Standards-based sourcing stays current: ISO, ASTM, DIN and GB references are revised on a rolling schedule, so the specification file should be checked against recent editions. Keep standards update alerts active and revisit the written specification each procurement cycle. The most common standards used in international fastener trade are ISO 898-1 (mechanical properties), ISO 3506-1 (stainless), ISO 3269 (acceptance inspection), ISO 4042 (coatings), and ISO 1502 (thread gauges). Buyers should keep a compact internal standards checklist covering the references their mounting product mix repeats most often.</p>",
-        "zh": "<p><strong>背景：</strong>紧固件行业的一个项目遇到了与太阳能板支架紧固件要求：抗风载与防腐选型相关的Quality / Manufacturing Defect问题。</p>\n\n<p><strong>根本原因：</strong>光伏支架批次的制造与材质缺陷被判定为主要失效机制，根源仍在供货方检验把关薄弱。</p>\n\n<p><strong>实验室验证：</strong>材料检测对照 ISO 9001 / ASTM 参考方法，确认了该失效模式。</p>\n\n<p><strong>财务影响：</strong>此次事故增加了更换配件、重装人工、停工损失以及光伏支架声誉方面的影响。</p>\n\n<p><strong>经验教训：</strong>1) 安排装运前第三方检验并由供应商承担费用，2) 索取质量体系文件与材质书，证书按订单要求提供，3) 付款前对样品做独立实验室检测，4) 按光伏支架工况选配紧固件规格，5) 培训装配班组正确拧紧。</p>",
+        "zh": "<p><strong>根本原因：</strong>光伏支架批次的制造与材质缺陷被判定为主要失效机制，根源仍在供货方检验把关薄弱。</p>\n\n<p><strong>实验室验证：</strong>材料检测对照 ISO 9001 / ASTM 参考方法，确认了该失效模式。</p>\n\n<p><strong>财务影响：</strong>此次事故增加了更换配件、重装人工、停工损失以及光伏支架声誉方面的影响。</p>\n\n<p><strong>经验教训：</strong>1) 安排装运前第三方检验并由供应商承担费用，2) 索取质量体系文件与材质书，证书按订单要求提供，3) 付款前对样品做独立实验室检测，4) 按光伏支架工况选配紧固件规格，5) 培训装配班组正确拧紧。</p>",
         "es": "<p><strong>Antecedentes:</strong> Un proyecto de herrajes solares presentó un defecto de fabricación y material en las fijaciones.</p>\n<p><strong>Causa raíz:</strong> La investigación señaló el defecto de fabricación y material como mecanismo principal, con origen en una inspección débil del proveedor.</p>\n<p><strong>Verificación de laboratorio:</strong> Los ensayos de material por métodos de referencia ISO 9001 / ASTM confirmaron el modo de falla.</p>\n<p><strong>Impacto financiero:</strong> El incidente supuso costos significativos en herrajes de recambio, mano de obra de reinstalación, tiempo parado y reputación de la estructura solar.</p>\n<p><strong>Lecciones aprendidas:</strong> 1) Inspección previa al embarque por terceros a cargo del proveedor, 2) Documentación del sistema de calidad ISO y certificados de material, 3) Ensayo independiente de muestras antes del pago, 4) Adaptar la fijación al servicio de la estructura solar, 5) Capacitar al equipo en el apriete correcto.</p>",
         "ar": "<p><strong>الخلفية:</strong> واجه مشروع لأدوات الطاقة الشمسية عيب تصنيع ومادة في التثبيتات.</p>\n<p><strong>السبب الجذري:</strong> أشار التحقيق إلى عيب التصنيع والمادة كآلية رئيسية، والمنشأ من ضعف فحص المورد.</p>\n<p><strong>التحقق المختبري:</strong> أكدت فحوصات المواد وفق مراجع ISO 9001 / ASTM وضع الفشل.</p>\n<p><strong>الأثر المالي:</strong> أضاف الحادث قطع غيار ويد إعادة التركيب ووقت توقف وضرراً بسمعة الهيكل الشمسي.</p>\n<p><strong>الدروس المستفادة:</strong> 1) فحص طرف ثالث قبل الشحن يتحمله المورد، 2) وثائق نظام الجودة وفق منظومة ISO وشهادات المادة، 3) فحص مستقل للعينات قبل الدفع، 4) مطابقة التثبيت لخدمة الهيكل الشمسي، 5) تدريب الفريق على الشد الصحيح.</p>",
         "fr": "<p><strong>Contexte :</strong> Un projet de quincaillerie solaire a présenté un défaut de fabrication et de matière sur les fixations.</p>\n<p><strong>Cause racine :</strong> L'enquête a désigné le défaut de fabrication et de matière comme mécanisme principal, issu d'un contrôle fournisseur faible.</p>\n<p><strong>Vérification en laboratoire :</strong> Les essais matière selon les méthodes de référence ISO 9001 / ASTM ont confirmé le mode de défaillance.</p>\n<p><strong>Impact financier :</strong> L'incident a ajouté des pièces de remplacement, la main-d'œuvre de repose, l'arrêt de production et une atteinte à la réputation de l'installation solaire.</p>\n<p><strong>Leçons apprises :</strong> 1) Inspection tierce avant expédition à la charge du fournisseur, 2) Documentation du système qualité ISO et certificats matière, 3) Essai indépendant des échantillons avant paiement, 4) Adapter la fixation au service de la structure solaire, 5) Former l'équipe au serrage correct.</p>",
@@ -114,20 +114,20 @@
     {
       "id": "case-2",
       "heading": {
-        "en": "Case 2: Environmental / Corrosion Failure in Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion",
-        "zh": "案例 2：太阳能板支架紧固件要求：抗风载与防腐选型 中的Environmental / Corrosion Failure",
-        "es": "Caso 2: Fallo por corrosión ambiental — Fijaciones para paneles solares: viento y corrosión",
-        "ar": "العطل البيئي أو التلف الناتج عن التآكل في متطلبات مثبتات تركيب الألواح الشمسية",
-        "fr": "Cas 2: Défaillance par corrosion — Fixations pour panneaux solaires : vent et corrosion",
-        "pt": "Caso 2: Falha por corrosão ambiental — Fixadores solares: resistência ao vento e à corrosão",
-        "ru": "Случай 2: внешние воздействия или коррозионное разрушение — крепёж для монтажа солнечных панелей: ветровая нагрузка и коррозия",
-        "ja": "ケース2：環境・腐食による不具合（太陽光パネル架台用締結具）",
-        "de": "Fall 2: Umgebungskorrosion — Befestigungen für Solarmodule: Windlast und Korrosion",
-        "hi": "केस 2: सोलर पैनल माउंटिंग फास्टनर आवश्यकताओं में पर्यावरण या संक्षारणजन्य विफलता"
+        "en": "Case 2: Environmental / corrosion failure",
+        "zh": "案例 2：环境腐蚀失效",
+        "es": "Caso 2: fallo por corrosión ambiental",
+        "ar": "الحالة 2: التآكل البيئي",
+        "fr": "Cas 2 : défaillance par corrosion",
+        "pt": "Caso 2: falha por corrosão ambiental",
+        "ru": "Случай 2: коррозионное разрушение",
+        "ja": "ケース2：環境腐食による破損",
+        "de": "Fall 2: Umgebungseinfluss / Korrosion",
+        "hi": "केस 2: पर्यावरणीय जंग से विफलता"
       },
       "body": {
         "en": "\n\n<p><strong>Root cause:</strong> The trace pointed to corrosion under chloride and weather exposure on the rooftop as the main mechanism, with weak supplier-side inspection behind it.</p>\n\n<p><strong>Lab verification:</strong> Salt-spray checks under ASTM G44 confirmed the corrosion-related failure mode.</p>\n\n <p>Quoted prices move with steel, zinc and nickel input costs, energy, labour and exchange-rate swings. For a fair comparison, send the same enquiry to several qualified suppliers and assess landed cost: goods, freight, insurance and destination duties together. The lowest listed unit price seldom equals the lowest lifetime cost on an exposed roof.</p>\n<p>Chloride exposure attacks the head, the thread run-out and the washer contact first, where a scratched or thin coating cannot be seen until rust appears. Salt-spray comparison against a reference method helps rank the finish before the batch ships, and stainless bodies are reserved for the most aggressive positions. Keeping zinc and stainless parts separated in packing also prevents contact contamination in transit, so the finish that reaches the site is the finish the specification called for.</p>",
-        "zh": "<p><strong>背景：</strong>紧固件行业的一个项目遇到了与太阳能板支架紧固件要求：抗风载与防腐选型相关的Environmental / Corrosion Failure问题。</p>\n\n<p><strong>根本原因：</strong>调查指向户外光伏支架环境下的腐蚀为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>按 ASTM G44 盐雾核查，光伏支架外露件上复核出腐蚀相关失效模式。</p>",
+        "zh": "<p><strong>根本原因：</strong>调查指向户外光伏支架环境下的腐蚀为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>按 ASTM G44 盐雾核查，光伏支架外露件上复核出腐蚀相关失效模式。</p>",
         "es": "<p><strong>Causa raíz:</strong> El análisis de trazabilidad señaló la corrosión causada por la exposición a cloruros y a las condiciones climáticas en la cubierta como mecanismo principal, con origen en una inspección deficiente por parte del proveedor.</p>\n\n<p><strong>Verificación de laboratorio:</strong> Los ensayos de niebla salina conforme a ASTM G44 confirmaron el modo de fallo relacionado con la corrosión.</p>\n\n<p>Los precios cotizados varían según los costes de las materias primas de acero, zinc y níquel, la energía, la mano de obra y las fluctuaciones del tipo de cambio. Para realizar una comparación justa, envíe la misma solicitud de cotización a varios proveedores cualificados y evalúe el coste puesto en destino, incluidos conjuntamente los productos, el transporte, el seguro y los aranceles de importación. El precio unitario más bajo de la lista rara vez equivale al menor coste durante toda la vida útil en una cubierta expuesta.</p>\n<p>La exposición a cloruros ataca primero la cabeza, la zona de salida de la rosca y la superficie de contacto de la arandela, donde un recubrimiento rayado o demasiado fino puede pasar inadvertido hasta que aparece el óxido. La comparación mediante ensayos de niebla salina frente a un método de referencia permite clasificar los acabados antes del envío del lote, mientras que los componentes de acero inoxidable se reservan para las posiciones más agresivas. Mantener separadas las piezas galvanizadas y de acero inoxidable durante el embalaje también evita la contaminación por contacto durante el transporte, garantizando que el acabado que llega a la obra sea el exigido por la especificación.</p>",
         "ar": "<p><strong>الخلفية:</strong> واجه مشروع لأدوات الطاقة الشمسية تآكلاً في الهواء الطلق.</p>\n<p><strong>السبب الجذري:</strong> أشار التحقيق إلى تآكل البيئة الخارجية كآلية رئيسية، والمنشأ من ضعف فحص المورد.</p>\n\n<p><strong>الأثر المالي:</strong> أضاف الحادث قطع غيار ويد إعادة التركيب ووقت توقف وضرراً بسمعة الهيكل الشمسي.</p>\n",
         "fr": "<p><strong>Cause principale :</strong> Les éléments recueillis ont désigné la corrosion due à l’exposition aux chlorures et aux intempéries sur la toiture comme principal mécanisme de défaillance, aggravée par des contrôles insuffisants du côté du fournisseur.</p>\n\n<p><strong>Vérification en laboratoire :</strong> Les essais au brouillard salin réalisés selon la norme ASTM G44 ont confirmé le mode de défaillance lié à la corrosion.</p>\n\n<p>Les prix proposés évoluent en fonction des coûts des matières premières, notamment l’acier, le zinc et le nickel, ainsi que de l’énergie, de la main-d’œuvre et des fluctuations des taux de change. Pour établir une comparaison équitable, adressez la même demande de devis à plusieurs fournisseurs qualifiés et évaluez le coût rendu : marchandises, fret, assurance et droits de douane à destination pris ensemble. Le prix unitaire affiché le plus bas correspond rarement au coût global le plus faible sur toute la durée de vie d’une toiture exposée aux intempéries.</p>\n<p>L’exposition aux chlorures attaque d’abord la tête, la sortie de filet et la zone de contact avec la rondelle, où un revêtement rayé ou trop mince peut passer inaperçu jusqu’à l’apparition de la rouille. La comparaison des résultats d’essais au brouillard salin avec une méthode de référence permet de classer les traitements de surface avant l’expédition du lot, tandis que les pièces en acier inoxydable sont réservées aux emplacements les plus agressifs. Le conditionnement séparé des pièces en zinc et en acier inoxydable prévient également toute contamination par contact pendant le transport. Ainsi, le traitement de surface livré sur le chantier correspond bien à celui exigé par les spécifications.</p>",
@@ -141,20 +141,20 @@
     {
       "id": "case-3",
       "heading": {
-        "en": "Case 3: Mechanical / Overload Failure in Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion",
-        "zh": "案例 3：太阳能板支架紧固件要求：抗风载与防腐选型 中的Mechanical / Overload Failure",
-        "es": "Caso 3: Fallo mecánico / sobrecarga — Fijaciones para paneles solares: viento y corrosión",
-        "ar": "العطل الميكانيكي أو الحمل الزائد في متطلبات مثبتات تركيب الألواح الشمسية",
-        "fr": "Cas 3: Défaillance mécanique / surcharge — Fixations pour panneaux solaires : vent et corrosion",
-        "pt": "Caso 3: Falha mecânica / sobrecarga — Fixadores solares: resistência ao vento e à corrosão",
-        "ru": "Случай 3: механическое разрушение или перегрузка — крепёж для монтажа солнечных панелей: ветровая нагрузка и коррозия",
-        "ja": "ケース3：機械的・過負荷破損（太陽光パネル架台用締結具）",
-        "de": "Fall 3: Mechanischer Ausfall / Überlastung — Befestigungen für Solarmodule: Windlast und Korrosion",
-        "hi": "केस 3: सोलर पैनल माउंटिंग फास्टनर आवश्यकताओं में यांत्रिक या अतिभार विफलता"
+        "en": "Case 3: Mechanical / overload failure",
+        "zh": "案例 3：机械过载失效",
+        "es": "Caso 3: fallo mecánico por sobrecarga",
+        "ar": "الحالة 3: العطل الميكانيكي بسبب الحمل الزائد",
+        "fr": "Cas 3 : défaillance mécanique par surcharge",
+        "pt": "Caso 3: falha mecânica por sobrecarga",
+        "ru": "Случай 3: механическое разрушение от перегрузки",
+        "ja": "ケース3：機械的過負荷による破損",
+        "de": "Fall 3: mechanischer Ausfall / Überlastung",
+        "hi": "केस 3: यांत्रिक अतिभार से विफलता"
       },
       "body": {
         "en": "\n\n<p><strong>Root cause:</strong> The trace pointed to wind-uplift overload on racking joints as the main mechanism, with weak supplier-side inspection behind it.</p>\n\n<p><strong>Lab verification:</strong> Tensile and fatigue checks confirmed the overload-related failure mode.</p>\n\n <p>The same verification checklist covers first-time supplier approval and repeat-batch acceptance alike. On rooftop racking and wind-loaded connections, add fatigue checks, salt-spray comparison per ASTM B117, torque-tension verification and inspection after installation. Extra verification costs only a small share of order value, while an undetected failure can run to many multiples of that order in replacement and downtime.</p>\n<p>On uplift-prone joints, the concern is not only ultimate strength but whether the preload survives repeated cycling. A joint that loosens after repeated wind loading lets the rail move, and movement at the hole rounds the thread and the clamp contact. Torque-tension verification on the first installed section, and a check that the lubricity assumption matches the install method, catches a preload problem before the array is loaded. Where the joint cycles, the fastener and clamp are specified to hold their clamping force rather than chosen for a one-off static fix.</p>",
-        "zh": "<p><strong>背景：</strong>紧固件行业的一个项目遇到了与太阳能板支架紧固件要求：抗风载与防腐选型相关的Mechanical / Overload Failure问题。</p>\n\n<p><strong>根本原因：</strong>调查指向振动设备上的机械过载为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>拉伸与疲劳检测在光伏支架回收件上确认了机械过载相关失效模式。</p> <p>同一套验证清单既用于首次供方认可，也用于重复批次验收。屋顶支架与受风连接应补充疲劳核查、按 ASTM B117 对比盐雾、扭矩-张力核验与安装后检查。易受风掀的节点，关注点不只是极限强度，还有预紧力能否承受反复循环；反复风载后松动会使导轨位移，孔位处螺纹与夹紧接触面被磨圆。首段安装后做扭矩-张力核验，并确认润滑状态与安装方式匹配，可在阵列受力前发现预紧问题。循环受力的紧固件与夹具应按保持夹紧力来选型，而不是按一次性静态固定来选。</p>",
+        "zh": "<p><strong>根本原因：</strong>调查指向振动设备上的机械过载为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>拉伸与疲劳检测在光伏支架回收件上确认了机械过载相关失效模式。</p> <p>同一套验证清单既用于首次供方认可，也用于重复批次验收。屋顶支架与受风连接应补充疲劳核查、按 ASTM B117 对比盐雾、扭矩-张力核验与安装后检查。易受风掀的节点，关注点不只是极限强度，还有预紧力能否承受反复循环；反复风载后松动会使导轨位移，孔位处螺纹与夹紧接触面被磨圆。首段安装后做扭矩-张力核验，并确认润滑状态与安装方式匹配，可在阵列受力前发现预紧问题。循环受力的紧固件与夹具应按保持夹紧力来选型，而不是按一次性静态固定来选。</p>",
         "es": "<p><strong>Causa raíz:</strong> El análisis de trazabilidad señaló la sobrecarga por elevación del viento en las uniones de la estructura de soporte como mecanismo principal, con origen en una inspección deficiente por parte del proveedor.</p>\n\n<p><strong>Verificación de laboratorio:</strong> Los ensayos de tracción y fatiga confirmaron el modo de fallo relacionado con la sobrecarga.</p>\n\n<p>La misma lista de verificación se aplica tanto a la aprobación inicial de proveedores como a la aceptación de lotes posteriores. En las estructuras de soporte sobre cubiertas y las conexiones sometidas a cargas de viento, añada ensayos de fatiga, comparación de resistencia a la niebla salina conforme a ASTM B117, verificación de la relación par-tensión e inspección después de la instalación. El coste de las verificaciones adicionales representa solo una pequeña parte del valor del pedido, mientras que un fallo no detectado puede generar costes de sustitución y tiempo de inactividad muchas veces superiores al valor del propio pedido.</p>\n<p>En las uniones expuestas a fuerzas de elevación, la preocupación no se limita a la resistencia última, sino que también incluye la capacidad de conservar la precarga durante ciclos repetidos. Una unión que se afloja tras cargas de viento repetidas permite que el perfil se mueva, y ese movimiento en el orificio desgasta la rosca y la superficie de contacto de la abrazadera. La verificación de la relación par-tensión en el primer tramo instalado, junto con la comprobación de que las condiciones de lubricación previstas corresponden al método de instalación, permite detectar problemas de precarga antes de someter el conjunto fotovoltaico a cargas. Cuando la unión está sometida a ciclos repetidos, los sujetadores y las abrazaderas deben especificarse para mantener la fuerza de apriete, en lugar de seleccionarse únicamente para una fijación estática puntual.</p>",
         "ar": "<p><strong>الخلفية:</strong> واجه مشروع لأدوات الطاقة الشمسية حملاً ميكانيكياً زائداً على معدات اهتزازية.</p>\n<p><strong>السبب الجذري:</strong> أشار التحقيق إلى الحمل الميكانيكي الزائد على المعدات الاهتزازية كآلية رئيسية، والمنشأ من ضعف فحص المورد.</p>\n\n<p><strong>الأثر المالي:</strong> أضاف الحادث قطع غيار ويد إعادة التركيب ووقت توقف وضرراً بسمعة الهيكل الشمسي.</p>\n",
         "fr": "<p><strong>Cause principale :</strong> Les éléments recueillis ont désigné la surcharge due à la pression du vent sur les assemblages de la structure porteuse comme principal mécanisme de défaillance, aggravée par des contrôles insuffisants du côté du fournisseur.</p>\n\n<p><strong>Vérification en laboratoire :</strong> Les essais de traction et de fatigue ont confirmé le mode de défaillance lié à la surcharge.</p>\n\n<p>La même liste de contrôle pour les vérifications s’applique aussi bien à l’homologation initiale d’un fournisseur qu’à l’acceptation des lots suivants. Pour les structures porteuses en toiture et les assemblages soumis aux charges du vent, ajoutez des essais de fatigue, une comparaison des résultats d’essais au brouillard salin selon ASTM B117, une vérification de la relation couple-tension et une inspection après installation. Les vérifications supplémentaires ne représentent qu’une faible part de la valeur de la commande, tandis qu’une défaillance non détectée peut entraîner des coûts de remplacement et d’immobilisation plusieurs fois supérieurs à cette valeur.</p>\n<p>Sur les assemblages exposés au soulèvement par le vent, la question ne concerne pas uniquement la résistance ultime, mais également la capacité à maintenir la précharge sous des cycles de charge répétés. Un assemblage qui se desserre sous l’effet de sollicitations répétées du vent laisse le rail bouger, et ce mouvement au niveau du trou peut déformer le filetage et la zone de contact du dispositif de serrage. La vérification de la relation couple-tension sur la première section installée, ainsi que le contrôle de la compatibilité entre l’hypothèse de lubrification et la méthode de pose, permettent de détecter un problème de précharge avant la mise en charge de l’installation photovoltaïque. Lorsque l’assemblage est soumis à des cycles de sollicitation, les fixations et les dispositifs de serrage doivent être spécifiés pour maintenir leur force de serrage, plutôt que choisis uniquement pour une fixation statique ponctuelle.</p>",
@@ -168,26 +168,26 @@
     {
       "id": "case-4",
       "heading": {
-        "en": "Case 4: Specification / Grade Mismatch in Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion",
-        "zh": "案例 4：太阳能板支架紧固件要求：抗风载与防腐选型 中的Specification / Grade Mismatch",
-        "es": "Caso 4: Desajuste de especificación o grado — Fijaciones para paneles solares: viento y corrosión",
-        "ar": "عدم تطابق المواصفات أو فئة الجودة في متطلبات مثبتات تركيب الألواح الشمسية",
-        "fr": "Cas 4: Non-conformité de spécification ou de nuance — Fixations pour panneaux solaires : vent et corrosion",
-        "pt": "Caso 4: Incompatibilidade de especificação ou classe — Fixadores solares: resistência ao vento e à corrosão",
-        "ru": "Случай 4: несоответствие спецификации или класса прочности — крепёж для монтажа солнечных панелей: ветровая нагрузка и коррозия",
-        "ja": "ケース4：仕様・強度等級の不一致（太陽光パネル架台用締結具）",
-        "de": "Fall 4: Abweichung bei Spezifikation oder Güte — Befestigungen für Solarmodule: Windlast und Korrosion",
-        "hi": "केस 4: सोलर पैनल माउंटिंग फास्टनर आवश्यकताओं में विनिर्देश या ग्रेड की बेमेल"
+        "en": "Case 4: Specification / grade mismatch",
+        "zh": "案例 4：规格与等级不符",
+        "es": "Caso 4: desajuste de especificación o grado",
+        "ar": "الحالة 4: عدم تطابق المواصفات أو الفئة",
+        "fr": "Cas 4 : non-conformité de spécification ou de nuance",
+        "pt": "Caso 4: incompatibilidade de especificação ou classe",
+        "ru": "Случай 4: несоответствие спецификации или класса",
+        "ja": "ケース4：仕様・強度等級の不一致",
+        "de": "Fall 4: Abweichung bei Spezifikation oder Güte",
+        "hi": "केस 4: विनिर्देश या ग्रेड की बेमेल"
       },
       "body": {
         "en": "\n\n<p><strong>Root cause:</strong> The trace pointed to grade and specification mismatch across the mixed racking order as the main mechanism, with weak supplier-side inspection behind it.</p>\n\n<p><strong>Lab verification:</strong> Grade verification checks confirmed the mismatch-related failure mode.</p>\n\n <p>Supplier performance should be reviewed continuously rather than judged once at onboarding. Revisit each supplier on delivery record, acceptance rate, price standing and response speed. A running scorecard can weight delivery reliability, acceptance quality, price standing, response speed and documentation accuracy against the buyer's own priorities. Suppliers below the buyer's acceptance threshold across repeated batches should be released and replaced from a fresh shortlist.</p>",
-        "zh": "<p><strong>背景：</strong>紧固件行业的一个项目遇到了与太阳能板支架紧固件要求：抗风载与防腐选型相关的Specification / Grade Mismatch问题。</p>\n\n<p><strong>根本原因：</strong>调查指向混合支架混合订单中的等级与规格不符为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>等级核验对照采购规格，在光伏支架批次上确认等级与规格不符。</p>",
+        "zh": "<p><strong>根本原因：</strong>调查指向混合支架混合订单中的等级与规格不符为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>等级核验对照采购规格，在光伏支架批次上确认等级与规格不符。</p>",
         "es": "<p><strong>Antecedentes:</strong> Un proyecto de herrajes solares presentó desajuste de clase y especificación en un pedido mixto.</p>\n<p><strong>Causa raíz:</strong> La investigación señaló el desajuste de clase y especificación en el pedido mixto como mecanismo principal, con origen en una inspección débil del proveedor.</p>\n\n\n",
         "ar": "<p><strong>الخلفية:</strong> واجه مشروع لأدوات الطاقة الشمسية عدم تطابق في الدرجة والمواصفات ضمن طلب مختلط.</p>\n<p><strong>السبب الجذري:</strong> أشار التحقيق إلى عدم تطابق الدرجة والمواصفات في الطلب المختلط كآلية رئيسية، والمنشأ من ضعف فحص المورد.</p>\n\n<p><strong>الأثر المالي:</strong> أضاف الحادث قطع غيار ويد إعادة التركيب ووقت توقف وضرراً بسمعة الهيكل الشمسي.</p>\n",
         "fr": "<p><strong>Contexte :</strong> Un projet de quincaillerie solaire a présenté un écart de classe et de spécification dans une commande mixte.</p>\n<p><strong>Cause racine :</strong> L'enquête a désigné l'écart de classe et de spécification dans la commande mixte comme mécanisme principal, issu d'un contrôle fournisseur faible.</p>\n\n\n",
         "pt": "<p><strong>Contexto:</strong> Um projeto de ferragens solares apresentou incompatibilidade de classe e especificação em pedido misto.</p>\n<p><strong>Causa raiz:</strong> A investigação apontou a incompatibilidade de classe e especificação no pedido misto como mecanismo principal, originado em inspeção fornecedor fraca.</p>\n\n\n",
         "ru": "<p><strong>Первопричина:</strong> Анализ прослеживаемости указал на несоответствие классов прочности и спецификаций в смешанном заказе крепёжных изделий для монтажной системы как на основной механизм отказа. Ситуацию усугубил недостаточный контроль со стороны поставщика.</p>\n\n<p><strong>Лабораторная проверка:</strong> Проверки классов прочности подтвердили механизм отказа, связанный с несоответствием спецификации.</p>\n\n <p>Эффективность работы поставщиков следует оценивать постоянно, а не только на этапе первоначального утверждения. Регулярно пересматривайте показатели каждого поставщика с учётом истории поставок, уровня приёмки продукции, конкурентоспособности цен и скорости реагирования. В текущей оценочной ведомости можно присваивать весовые коэффициенты надёжности поставок, качеству принятой продукции, конкурентоспособности цен, скорости реагирования и точности документации в соответствии с приоритетами покупателя. Поставщиков, показатели которых неоднократно оказываются ниже установленного покупателем порога приемлемости по результатам нескольких партий, следует исключать и заменять новыми кандидатами из обновлённого списка.</p>",
-        "ja": "<p><strong>背景：</strong>太陽光架台用金物のプロジェクトで、混載注文の等級・仕様の不一致が見つかりました。</p>\n<p><strong>根本原因：</strong>調査の結果、混載注文の等級・仕様の不一致が主要メカニズムで、原因は供給側の検査の弱さでした。</p>\n<p><strong>実験室検証：</strong>太陽光架台のロットについて材料試験を行い、当該破損モードを確認した。</p>\n<p><strong>財務的影響：</strong>太陽光架台の案件で交換部品・再取付け人工・停止時間と評判への影響が生じた。</p>\n<p><strong>教訓：</strong>1) 出荷前第三者検査（供給者負担）、2) ISO 体系の品質体系文書とミルシート、3) 支払い前の独立サンプル試験、4) 農作業用途に合った締結具選定、5) 正しい締め付けの研修。</p>",
+        "ja": "<p><strong>根本原因：</strong>調査の結果、混載注文の等級・仕様の不一致が主要メカニズムで、原因は供給側の検査の弱さでした。</p>\n<p><strong>実験室検証：</strong>太陽光架台のロットについて材料試験を行い、当該破損モードを確認した。</p>\n<p><strong>財務的影響：</strong>太陽光架台の案件で交換部品・再取付け人工・停止時間と評判への影響が生じた。</p>\n<p><strong>教訓：</strong>1) 出荷前第三者検査（供給者負担）、2) ISO 体系の品質体系文書とミルシート、3) 支払い前の独立サンプル試験、4) 農作業用途に合った締結具選定、5) 正しい締め付けの研修。</p>",
         "de": "<p><strong>Hintergrund:</strong> Ein Projekt mit Solar-Beschlägen hatte Klassen- und Spezifikationsabweichung in einer Mischbestellung.</p>\n<p><strong>Grundursache:</strong> Die Untersuchung benannte die Klassen- und Spezifikationsabweichung in der Mischbestellung als Hauptmechanismus, mit schwacher Lieferantenprüfung als Ursache.</p>\n\n\n",
         "hi": "<p><strong>पृष्ठभूमि:</strong>सोलर फिटिंग की परियोजना में मिश्रित ऑर्डर में ग्रेड/विनिर्देश बेमेल पाया गया।</p>\n<p><strong>मूल कारण:</strong> जांच ने सोलर रैकिंग मिश्रित बैच में ग्रेड/विनिर्देश बेमेल को मुख्य विफलता तंत्र बताया।</p>\n\n<p><strong>वित्तीय प्रभाव:</strong> सोलर रैकिंग घटना में बदली फास्टनर, पुनः स्थापना श्रम, ठहराव समय व ख्याति हानि जुड़ी।</p>\n"
       }
@@ -195,26 +195,26 @@
     {
       "id": "case-5",
       "heading": {
-        "en": "Case 5: Procurement / Supplier Fraud in Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion",
-        "zh": "案例 5：太阳能板支架紧固件要求：抗风载与防腐选型 中的Procurement / Supplier Fraud",
-        "es": "Caso 5: Fraude de proveedor / compras — Fijaciones para paneles solares: viento y corrosión",
-        "ar": "احتيال المشتريات أو المورد في متطلبات مثبتات تركيب الألواح الشمسية",
-        "fr": "Cas 5: Fraude fournisseur / achats — Fixations pour panneaux solaires : vent et corrosion",
-        "pt": "Caso 5: Fraude de fornecedor / compras — Fixadores solares: resistência ao vento e à corrosão",
-        "ru": "Случай 5: недостатки закупок или мошенничество поставщика — крепёж для монтажа солнечных панелей: ветровая нагрузка и коррозия",
-        "ja": "ケース5：調達・供給元の不正行為（太陽光パネル架台用締結具）",
-        "de": "Fall 5: Lieferantenbetrug / Beschaffung — Befestigungen für Solarmodule: Windlast und Korrosion",
-        "hi": "केस 5: सोलर पैनल माउंटिंग फास्टनर आवश्यकताओं में खरीद प्रक्रिया या आपूर्तिकर्ता धोखाधड़ी"
+        "en": "Case 5: Procurement / supplier fraud",
+        "zh": "案例 5：采购与供应商造假",
+        "es": "Caso 5: fraude del proveedor o de compras",
+        "ar": "الحالة 5: احتيال المشتريات أو المورد",
+        "fr": "Cas 5 : fraude du fournisseur ou des achats",
+        "pt": "Caso 5: fraude do fornecedor ou das compras",
+        "ru": "Случай 5: нарушения в закупках или мошенничество поставщика",
+        "ja": "ケース5：調達・供給元の不正",
+        "de": "Fall 5: Beschaffung / Lieferantenbetrug",
+        "hi": "केस 5: खरीद या आपूर्तिकर्ता धोखाधड़ी"
       },
       "body": {
         "en": "\n\n<p><strong>Root cause:</strong> The trace pointed to a procurement and supplier-side discrepancy as the main mechanism, with weak supplier-side inspection behind it.</p>\n\n<p><strong>Lab verification:</strong> Audit of the mill test certificate confirmed the document-related failure mode.</p>\n\n <p>Buyers supplying several African solar markets should align specifications with the relevant regional standards and destination customs rules. Common regional frameworks: SABS (South Africa), KEBS (Kenya), TBS (Tanzania), ZIMRA (Zimbabwe), SON (Nigeria), and AfCFTA standards for pan-Africa trade. Meeting destination local standards is commonly required for public works, energy assets and government-supply tenders.</p>",
-        "zh": "<p><strong>背景：</strong>紧固件行业的一个项目遇到了与太阳能板支架紧固件要求：抗风载与防腐选型相关的Procurement / Supplier Fraud问题。</p>\n\n<p><strong>根本原因：</strong>调查指向采购环节与供应商的单证出入为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>材质证明书审核在光伏支架供货批次上确认单证不符相关失效模式。</p>",
+        "zh": "<p><strong>根本原因：</strong>调查指向采购环节与供应商的单证出入为主要失效机制，根源在于供应商检验薄弱。</p>\n\n<p><strong>实验室验证：</strong>材质证明书审核在光伏支架供货批次上确认单证不符相关失效模式。</p>",
         "es": "<p><strong>Antecedentes:</strong> Un proyecto de herrajes solares presentó una irregularidad del proveedor en la compra.</p>\n<p><strong>Causa raíz:</strong> La investigación señaló la irregularidad del proveedor como mecanismo principal, con origen en una inspección débil del proveedor.</p>\n\n\n",
         "ar": "<p><strong>الخلفية:</strong> واجه مشروع لأدوات الطاقة الشمسية عدم مطابقة من جانب المورد في المشتريات.</p>\n<p><strong>السبب الجذري:</strong> أشار التحقيق إلى عدم مطابقة المورد كآلية رئيسية، والمنشأ من ضعف فحص المورد.</p>\n\n<p><strong>الأثر المالي:</strong> أضاف الحادث قطع غيار ويد إعادة التركيب ووقت توقف وضرراً بسمعة الهيكل الشمسي.</p>\n",
         "fr": "<p><strong>Contexte :</strong> Un projet de quincaillerie solaire a présenté une irrégularité fournisseur dans les achats.</p>\n<p><strong>Cause racine :</strong> L'enquête a désigné l'irrégularité fournisseur comme mécanisme principal, issue d'un contrôle fournisseur faible.</p>\n\n\n",
         "pt": "<p><strong>Contexto:</strong> Um projeto de ferragens solares apresentou irregularidade do fornecedor na compra.</p>\n<p><strong>Causa raiz:</strong> A investigação apontou a irregularidade do fornecedor como mecanismo principal, originado em inspeção fornecedor fraca.</p>\n\n\n",
         "ru": "<p><strong>Первопричина:</strong> Анализ прослеживаемости указал на несоответствие в процессе закупок и со стороны поставщика как на основной механизм проблемы. Ситуацию усугубил недостаточный контроль со стороны поставщика.</p>\n\n<p><strong>Лабораторная проверка:</strong> Аудит сертификата заводских испытаний металла подтвердил механизм нарушения, связанный с документацией.</p>\n\n <p>Покупателям, осуществляющим поставки на несколько африканских рынков солнечной энергетики, следует согласовывать спецификации с соответствующими региональными стандартами и таможенными требованиями страны назначения. К распространённым региональным нормативным системам относятся: SABS (Южная Африка), KEBS (Кения), TBS (Танзания), ZIMRA (Зимбабве), SON (Нигерия), а также стандарты AfCFTA для общеафриканской торговли. Соответствие местным стандартам страны назначения обычно является обязательным условием для участия в тендерах на общественные работы, объекты энергетической инфраструктуры и государственные поставки.</p>",
-        "ja": "<p><strong>背景：</strong>太陽光架台用金物のプロジェクトで、調達先の不備が見つかりました。</p>\n<p><strong>根本原因：</strong>調査の結果、調達先の不備が主要メカニズムで、原因は供給側の検査の弱さでした。</p>\n<p><strong>実験室検証：</strong>太陽光架台のロットについて材料試験を行い、当該破損モードを確認した。</p>\n<p><strong>財務的影響：</strong>太陽光架台の案件で交換部品・再取付け人工・停止時間と評判への影響が生じた。</p>\n<p><strong>教訓：</strong>1) 出荷前第三者検査（供給者負担）、2) ISO 体系の品質体系文書とミルシート、3) 支払い前の独立サンプル試験、4) 農作業用途に合った締結具選定、5) 正しい締め付けの研修。</p>",
+        "ja": "<p><strong>根本原因：</strong>調査の結果、調達先の不備が主要メカニズムで、原因は供給側の検査の弱さでした。</p>\n<p><strong>実験室検証：</strong>太陽光架台のロットについて材料試験を行い、当該破損モードを確認した。</p>\n<p><strong>財務的影響：</strong>太陽光架台の案件で交換部品・再取付け人工・停止時間と評判への影響が生じた。</p>\n<p><strong>教訓：</strong>1) 出荷前第三者検査（供給者負担）、2) ISO 体系の品質体系文書とミルシート、3) 支払い前の独立サンプル試験、4) 農作業用途に合った締結具選定、5) 正しい締め付けの研修。</p>",
         "de": "<p><strong>Hintergrund:</strong> Ein Projekt mit Solar-Beschlägen hatte eine Lieferantenabweichung in der Beschaffung.</p>\n<p><strong>Grundursache:</strong> Die Untersuchung benannte die Lieferantenabweichung als Hauptmechanismus, mit schwacher Lieferantenprüfung als Ursache.</p>\n\n\n",
         "hi": "<p><strong>पृष्ठभूमि:</strong>सोलर फिटिंग की परियोजना में आपूर्तिकर्ता अनियमितता पाई गई।</p>\n<p><strong>मूल कारण:</strong> ऑडिट में सोलर रैकिंग बैच का मिल सर्टिफिकेट से बेमेल सामने आया, जड़ आपूर्ति जांच में थी।</p>\n\n<p><strong>वित्तीय प्रभाव:</strong> सोलर रैकिंग घटना में बदली फास्टनर, पुनः स्थापना श्रम, ठहराव समय व ख्याति हानि जुड़ी।</p>\n"
       }
@@ -300,15 +300,15 @@
         },
         {
           "q": {
-            "en": "What is the typical cost of a Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion failure?",
+            "en": "How much does a mounting-connection failure cost in repairs?",
             "zh": "支架连接失效后，返修损失有多大？",
-            "es": "¿Cuál es el costo típico de una falla de Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion?",
+            "es": "¿Cuánto cuesta a la obra un lote que falla?",
             "ar": "ما حجم خسارة الإصلاح بعد فشل وصلات الدعائم؟",
-            "fr": "Quel est le coût typique d'une défaillance de Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion ?",
-            "pt": "Qual é o custo típico de uma falha de Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion?",
+            "fr": "Combien coûte à un chantier un lot défaillant ?",
+            "pt": "Quanto custa à obra um lote que falha?",
             "ru": "Какова цена отказа крепёжной системы солнечной станции?",
             "ja": "締結部材破損の典型的なコストはいくらですか？",
-            "de": "Was sind die typischen Kosten eines Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion-Ausfalls?",
+            "de": "Was kostet eine fehlerhafte Charge das Projekt?",
             "hi": "फास्टनर विफलता की विशिष्ट लागत क्या है?"
           },
           "a": {
@@ -341,7 +341,7 @@
   "cta": {
     "text": {
       "en": "Need expert guidance on Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion? Contact our engineering team for technical support and quality fastener supply.",
-      "zh": "需要 Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion 专家指导？联系我们的工程团队获取技术支持和优质紧固件供应。",
+      "zh": "需要这类产品的专家指导？联系我们的工程团队获取技术支持和优质紧固件供应。",
       "es": "¿Necesita orientación experta sobre Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion? Contacte a nuestro equipo de ingeniería.",
       "ar": "هل تحتاج إلى إرشادات خبراء حول Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion؟ اتصل بفريق الهندسة لدينا.",
       "fr": "Besoin de conseils d'experts sur Solar Panel Mounting Fastener Requirements: Wind Load and Corrosion ? Contactez notre équipe d'ingénierie.",
