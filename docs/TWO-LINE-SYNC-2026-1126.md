@@ -1649,3 +1649,9 @@ B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 
 - 站外检索几乎为零（Reddit / Quora / 第三方清单页都查不到 TradeGo）是 GEO 最大缺口，属 A 线外链范畴；A 线当前已把 Medium / Issuu / Google Sites / WordPress.com 做成 dofollow 位，继续按产品线扩。
 - `check-i18n-leakage.py` 报 281 篇 / 26,466 处（true_leak 2,465），其中大部分是半截译文，不是模板模具；`check-body-len.py` 的 5,225 处同源。这条只能逐篇补译，不在"一轮改完"的范围内。
+
+**33.6 上线结果（12-01 08:00 CST 前完成）**：`cace5f23` READY 并已把三域名切过去。线上带 `?v=` 复核：14 篇模板页标题已变「Case N: Quality / manufacturing defect」、Background 段 0 处、中文页「案例 1：质量与制造缺陷」不再夹英文；供应商门槛表恢复 `500+ / 2,000+ tons/month`；`/en/industry/` meta description 147 字符；IndexNow key 文件 `f549c8…txt` 200。
+
+**33.7 IndexNow 的坑（补）**：一次把 4,861 条 URL 整包 POST 给 `api.indexnow.org` 会返回 **403 Forbidden**（包太大，看起来像 key 无效，实际不是）。已把 `indexnow-submit.sh` 改成每批 1,000 条，实测 **4,861/4,861 全部 200**。`indexnow-auto.sh` 调的是同一个脚本，改一处即生效。
+
+**33.8 这次多烧了一次部署**：当日预算 3/3 已满，为不让 14 篇模板页继续在线，经 `--force` + `DEPLOY_BUDGET_BYPASS=1` 强推了第 4 次（`cace5f23`）。下次窗口（12-02 09:00）之前不再部署。

@@ -2,6 +2,7 @@
 # IndexNow 提交（Bing / Yandex / Seznam 共用端点）
 # 为什么需要：ChatGPT 的网页检索走 Bing 索引，Google 之外最快的一条"改完就被看到"的通道就是 IndexNow。
 # 每次内容批次上线后跑一次即可，不要为催收录重复提交。
+# 2026-12-01：一次塞 4,861 条整包提交被 api.indexnow.org 判 403（包太大），拆成每批 1,000 条才通。
 #
 # 用法：
 #   bash scripts/indexnow-submit.sh                # 提交线上 sitemap 里的全部 URL
@@ -71,8 +72,8 @@ host, key, url_file, tmp = sys.argv[1:5]
 urls = [u.strip() for u in open(url_file, encoding="utf-8") if u.strip()]
 endpoint = "https://api.indexnow.org/indexnow"
 sent = 0
-for i in range(0, len(urls), 10000):
-    chunk = urls[i:i+10000]
+for i in range(0, len(urls), 1000):
+    chunk = urls[i:i+1000]
     body = json.dumps({
         "host": host, "key": key,
         "keyLocation": f"https://{host}/{key}.txt",
@@ -82,10 +83,10 @@ for i in range(0, len(urls), 10000):
                                  headers={"Content-Type": "application/json; charset=utf-8"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
-            print(f"   批次 {i//10000+1}: HTTP {r.status}, {len(chunk)} 条")
+            print(f"   批次 {i//1000+1}: HTTP {r.status}, {len(chunk)} 条")
             sent += len(chunk)
     except Exception as e:
-        print(f"   批次 {i//10000+1}: 失败 {e}（已发送 {sent} 条）")
+        print(f"   批次 {i//1000+1}: 失败 {e}（已发送 {sent} 条）")
     time.sleep(2)
 print(f"== 完成，成功提交 {sent}/{len(urls)} 条")
 PY
