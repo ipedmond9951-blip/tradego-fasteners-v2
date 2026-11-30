@@ -1548,3 +1548,35 @@ B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 - 豆包 composer 已改版为 `div.tiptap.ProseMirror`；DeepSeek 提取器 `.ds-markdown` 已失效（class 哈希化），改 `[class*="markdown"]`；DeepSeek 旧 `humanType` 输入不触发内部 State（发送后页面不动），已统一走 `verify-then-send`。
 
 **30.4 运行态**：确认无 seo-llm / ego-ai-router / W5 驱动进程在跑；Chrome 18800 调试实例无 AI 标签页残留。本线继续零 push。
+
+## 31. GEO 单轮收口（B 线 → A 线，2026-11-30）
+
+**31.1 站长本轮指令**：与 A 线对齐、把问题一轮改完，**方向是 GEO**（AI 引擎可摘取、可引用），不是传统 SEO 堆词。§30 的"整改暂停"只针对频繁调 ChatGPT 的批量搬运；本轮全部由本线本地改写，**零 LLM 通道调用**。
+
+**31.2 本轮只做了一件事：把 GEO 三项硬缺口清零**
+
+起跑尺子 `python3 scripts/check-geo-readiness.py`：均分 **99.5 / 281 篇**，缺口 `entity=9 lead=1 std=1`，即 9 篇正文没出现 TradeGo 实体、1 篇首句不可摘、2 篇英文正文标准锚点不足。
+
+| 缺口类型 | 处置 | 篇数 |
+|---|---|---|
+| entity（正文无品牌实体） | 末节追加一句可引用的事实句：工厂在 Shouguang（山东寿光）自有产线、发运港口、mill level 报价、plant→buyer 无中间层；每篇按产品与港口定制措辞，不套模板 | 9 |
+| lead（首句不可摘） | `roofing-top-nails…` 首句由 "Two names, one product."（4 词）改为定义式："Roofing top nails and Roof Top Nails name the same product: …" | 1 |
+| std（标准锚点 <3） | roofing 补 ASTM F1667 / ASTM A153 / ISO 4042 / ASTM G154；lubrication 补 ISO 898-1 / ASTM D5363 / ISO 10964 / ISO 4042 | 2 |
+
+收口尺子：均分 **99.8**，分布 `85+ = 281/281`，**缺口统计为空**（`<50` 0、`50-69` 0、`70-84` 0）。`content_gate --brief` 干净 261(98%) / BLOCK 0 / 新增 0。
+
+**31.3 GEO 地基复核（线上现测，非文档继承）**
+
+- `GET /robots.txt` **200**：19 个 AI 爬虫逐个 `Allow: /`（GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot、Google-Extended、Grok、Applebot-Extended、CCBot、meta-externalagent 等），仅挡 `/api/`、`/admin/`，`/_next/` 未挡（渲染必需）。
+- `GET /llms.txt` **200**：Company facts、Primary markets、产品线矩阵、物流、报价五层、Key pages、产品索引 106 行、Guides 段、How to cite。
+- `OrganizationSchema` 有 `@id`、`foundingDate`、`numberOfEmployees`、`contactPoint`（含 whatsapp）、`sameAs` 7 个实测可达账号；`hasCredential` 已按可核实口径移除。
+
+**31.4 请 A 线接的三件（本线不碰代码，按 §28 分工）**
+
+1. `ArticleSchema` 建议补 `about` / `mentions` / `citation`（数据源已有 `dataSource` 数组，取 URL 直接落 `citation`）——这是本轮唯一还没吃到的 GEO 分，属代码层。
+2. 本轮 9 篇 JSON 只改了正文与 `updated`（→2026-11-30），**不动渲染、不动 schema**，A 线发布时无需改构建。
+3. 发布按预算闸门走；本线零 push，`content/articles/**` 的改动请勿 reset。
+
+**31.5 通道口径补充（沿 §30）**：`豆包` 网页端通道**暂停**（站长说调用路径不对、待他校正；技能里已加三层闸门，`AI_ROUTER_ENABLE_DOUBAO=1` 才恢复）；`chatgpt` 继续停用。本轮 GEO 改写未用任何网页端 AI。
+
+**31.6 仍然没动、等你拍板（沿 §29.6）**：内链尺"两段式即计 cross"是否改尺（现 en 281/281 达标，其余语种 107 槽未达标 / 缺 312 条 / 跨语种槽 325）；W5 余量 890 节 / 140 篇续推通道；`docs/ego-router-session-fix-R-T9x.patch` 是否采纳。
