@@ -29,6 +29,11 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
 }
 
+// 2026-11-30: 只有 10 个已知语种是一等公民。关掉动态兜底后，/sitemap-1.xml、
+// /anything.html 这类"带点号但不在代理 matcher 白名单"的路径不再被当成 locale
+// 渲染成 200 首页（软 404），改为落到真正的 404。
+export const dynamicParams = false
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
   const loc = (locale as Locale) || 'en'

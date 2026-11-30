@@ -90,3 +90,4 @@ content/trends/
 
 # 文章写锁（本地并发控制，不进 git）
 /content/.locks/
+public/sitemap-*.xml

@@ -112,6 +112,19 @@ else
   say "本批未触及 src/public/依赖，跳过本地构建"
 fi
 
+# 4) sitemap 与 noindex 一致性（2026-11-30 新增）：GSC 那次"站点地图里的网页被 noindex 排除"
+#    就是 sitemap 过滤逻辑与页面 noindex 判定各走一套造成的，构建完必须对账。
+if [ -f .next/BUILD_ID ]; then
+  if bash scripts/check-sitemap-indexability.sh; then
+    say "sitemap/索引一致性 OK"
+  else
+    say "❌ sitemap/索引一致性未通过（见上方 [sitemap-guard] 输出）"
+    FAIL=1
+  fi
+else
+  say "未跑构建，跳过 sitemap 产物核对"
+fi
+
 if [ "$FAIL" -ne 0 ]; then
   say "❌ 体检未通过，push 中止（修好再跑，或明确 PREFLIGHT_SKIP=1 承担后果）"
   exit 1
