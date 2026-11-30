@@ -23,7 +23,7 @@ const titles: Record<string, string> = {
 }
 
 const descriptions: Record<string, string> = {
-  en: 'Bolt grades, coatings, port clearance documents and China-to-Africa sourcing — from a manufacturer producing to SABS 1195 and DIN/ISO, quoting at mill level.',
+  en: 'Bolt grades, coatings, port clearance and China-to-Africa sourcing — from a manufacturer producing to SABS 1195 and DIN/ISO, quoting at mill level.',
   zh: '螺栓等级、表面处理、非洲港口清关与中国采购的实操指南。按 SABS 1195 / DIN / ISO 规格生产供应商，含落地成本与单证清单。',
   es: 'Guías prácticas sobre grados de pernos, recubrimientos, despacho portuario y compra de fijaciones de China a África. Fabricante que produce según SABS 1195 / DIN / ISO, cotiza a nivel de fábrica.',
   fr: 'Guides pratiques sur les classes de boulons, les revêtements, le dédouanement portuaire et l’achat de fixations de la Chine vers l’Afrique. Fournisseur produisant selon SABS 1195 / DIN / ISO.',
