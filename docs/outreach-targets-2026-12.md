@@ -49,3 +49,15 @@
 
 ## 验收
 - 文章上线后核对：① 链接指向 `https://www.tradego-fasteners.com` 且为 dofollow；② 署名与邮箱正确；③ 页面被 Google 收录（1–2 周后查）。
+
+## 本周发送记录（周上限 5 封）
+
+| 日期 | 渠道 | 收件人 | 主题 | 状态 |
+|---|---|---|---|---|
+| 2026-11-30 | Fastener + Fixing | claire.aldridge@verulammedia.com（cc will.lowry@） | SABS 1195 drywall screw dimensions | sent，待回信 |
+| 2026-11-30 | Construction Review Online | kenya@groupafricapublishing.com（cc chris@） | fastener standardisation in East African roofing | sent，待回信 |
+| 2026-11-30 | Decking Network | advice@deckingnetwork.com | fixings for decking, nail vs screw | sent，待回信 |
+| 2026-11-30 | Fastener Technology International | mcnulty@fastenertech.com | Anchors Roundup contribution | sent，待回信（12/1 月期 deadline 已过，问是否补位） |
+| 2026-11-30 | CREST Africa | editor@crestafrica.com | specification gaps, not steel prices | sent，待回信 |
+
+本周额度已用满 5/5。下一批投稿从 2026-12-07 当周起算。已确认关闭的渠道：Europages（官方回信：中国公司不予注册）。
