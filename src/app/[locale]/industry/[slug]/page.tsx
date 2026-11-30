@@ -8,7 +8,7 @@ import type { ArticleSection } from '@/lib/articles'
 import ShareButtons from '@/components/ShareButtons'
 import { clampDescription } from '@/lib/seo'
 import { optImagePath } from '@/lib/optImages'
-import { backToArticles, pick, articleCta, navLabels } from '@/lib/uiCopy'
+import { backToArticles, pick, articleCta, navLabels, articleSources } from '@/lib/uiCopy'
 import { productNames } from '@/lib/productI18n'
 import { categoryLabel, categorySlug } from '@/lib/categoryLabels'
 import { getFreshness, resolveArticleDates } from '@/lib/freshness'
@@ -300,6 +300,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
     })),
   } : null
 
+  // 2026-12-01 GEO: dataSource 之前只存在 JSON 里、页面与结构化数据都不体现，等于"声称有来源却拿不出来"。
+  // 现在两处都落：JSON-LD citation（机器可核验）+ 文末可见来源区（读者与 AI 爬虫都读得到）。
+  const sources = (article.dataSource || [])
+    .filter((d) => d && typeof d.url === 'string' && d.url.startsWith('http'))
+    .filter((d, i, arr) => arr.findIndex((x) => x.url === d.url) === i)
+    .slice(0, 8)
+
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -318,6 +325,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
       name: categoryLabel(article.category, locale),
     },
     isAccessibleForFree: true,
+    // 引用出处：标准原文与数据源，供回答引擎核对数值与公差
+    citation: sources.length
+      ? sources.map((d) => ({ '@type': 'CreativeWork', name: d.name, url: d.url }))
+      : undefined,
+    isBasedOn: sources.length ? sources.map((d) => d.url) : undefined,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': `https://www.tradego-fasteners.com/${locale}/industry/${slug}/`,
@@ -482,6 +494,29 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
             </div>
           )
         })()}
+        {sources.length > 0 && (
+          <section className="mt-10 border-t border-gray-200 pt-6" aria-labelledby="article-sources">
+            <h2 id="article-sources" className="text-lg font-semibold mb-2">
+              {pick(articleSources.heading, locale)}
+            </h2>
+            <p className="text-sm text-gray-600 mb-3">{pick(articleSources.note, locale)}</p>
+            <ol className="space-y-1 text-sm">
+              {sources.map((d) => (
+                <li key={d.url} className="flex gap-2">
+                  <span className="text-gray-400 shrink-0">{'·'}</span>
+                  <a
+                    href={d.url}
+                    target="_blank"
+                    rel="noopener noreferrer nofollow"
+                    className="text-primary-700 hover:underline break-words"
+                  >
+                    {d.name}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
       </article>
 
       {/* Schema */}

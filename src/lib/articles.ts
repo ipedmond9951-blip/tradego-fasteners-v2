@@ -42,6 +42,9 @@ export interface Article {
     buttonText: Record<string, string>
     link: string
   }
+  /** 正文引用来源（标准/机构/数据源），2026-12-01 起同时进 JSON-LD citation 与页面可见来源区 */
+  dataSource?: Array<{ name: string; url: string; accessDate?: string }>
+  author?: string
 }
 
 

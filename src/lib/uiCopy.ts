@@ -680,3 +680,31 @@ export const legalNoteCopy = L10(
 )
 
 export const lastUpdatedCopy = L10('Last updated: {d}', '最后更新：{d}', 'Última actualización: {d}', 'Dernière mise à jour : {d}', 'Última atualização: {d}', 'آخر تحديث: {d}', 'Обновлено: {d}', '最終更新: {d}', 'Zuletzt aktualisiert: {d}', 'अंतिम अद्यतन: {d}')
+
+// 正文引用来源区（GEO：给回答引擎可核验的出处，同时给读者一个"这篇依据什么写成"的交代）
+export const articleSources = {
+  heading: {
+    en: 'Sources and standards referenced',
+    zh: '参考来源与标准',
+    es: 'Fuentes y normas citadas',
+    fr: 'Sources et normes citées',
+    pt: 'Fontes e normas citadas',
+    ar: 'المصادر والمعايير المشار إليها',
+    ru: 'Источники и стандарты',
+    ja: '参照した出典と規格',
+    de: 'Quellen und Normen',
+    hi: 'संदर्भित स्रोत और मानक',
+  },
+  note: {
+    en: 'Primary documents behind the figures and tolerances in this guide. Standards bodies publish the authoritative text; we quote the clauses our production and inspection teams work to.',
+    zh: '本指南中的数值与公差所依据的一手文件。标准原文以发布机构为准，这里引用的是我们生产与检验实际执行的条款。',
+    es: 'Documentos primarios detrás de las cifras y tolerancias de esta guía. El texto autorizado lo publica el organismo; aquí citamos las cláusulas con las que trabajan producción e inspección.',
+    fr: 'Les documents de référence derrière les chiffres et tolérances de ce guide. Le texte faisant foi est publié par l’organisme ; nous citons les articles appliqués en production et en contrôle.',
+    pt: 'Documentos primários por trás dos números e tolerâncias deste guia. O texto oficial é publicado pelo organismo; citamos as cláusulas aplicadas na produção e na inspeção.',
+    ar: 'الوثائق الأصلية التي تستند إليها الأرقام والتفاوتات في هذا الدليل. النص الرسمي تنشره الجهة المصدِرة، ونحن نستشهد بالبنود التي يعمل بها الإنتاج والفحص لدينا.',
+    ru: 'Первоисточники, на которых основаны цифры и допуски в этом руководстве. Официальный текст публикует орган стандартизации; мы ссылаемся на пункты, по которым работают производство и контроль.',
+    ja: '本ガイドの数値と公差の根拠となる一次資料です。規格の正文は発行機関によります。ここには当社の生産・検査が実際に準拠している条項を挙げています。',
+    de: 'Primärquellen hinter den Werten und Toleranzen dieses Ratgebers. Den verbindlichen Text veröffentlicht die Normungsorganisation; zitiert werden die Abschnitte, nach denen Fertigung und Prüfung arbeiten.',
+    hi: 'इस गाइड के आँकड़ों और सह्यताओं के पीछे के मूल दस्तावेज़। आधिकारिक पाठ मानक निकाय प्रकाशित करता है; यहाँ वे धाराएँ दी गई हैं जिन पर हमारा उत्पादन और निरीक्षण चलता है।',
+  },
+}
