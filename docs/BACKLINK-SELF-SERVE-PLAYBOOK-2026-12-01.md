@@ -77,3 +77,57 @@
 2. 只挑「免费 + 无实名 + 无接码」的渠道，一个渠道打通再下一个。
 3. 每完成一个动作立刻写台账 `docs/backlink-ledger-2026-11.csv` 并 commit。
 4. 渠道判死要写清楚死因和日期，避免下一轮重复劳动。
+
+---
+
+## 七、2026-12-01 第二轮：Medium / Issuu / Google Sites / WordPress.com 全打通
+
+四个渠道全部用 Google 账号 `ipedmond9951@gmail.com` 授权建成，零付费、零实名、零手机验证码。以下按「能不能复用」写，不写流水账。
+
+### 7.1 Medium（已发文，3 条链接 nofollow）
+
+- 注册走 Google OAuth → 会先到 `/unrecognized-account` → 点 “Sign up with Google” 建号。
+- onboarding 的 `/get-started/topics` 是坑：点文本节点无效，Continue 永远 disabled。**直接 `goto https://medium.com/` 即可**，首页出现 `Write` / `Profile` 就代表账号可用，引导可弃。
+- 编辑器 `https://medium.com/new-story`，标题是 `h3` 占位 `Title`，点进去 `keyboard.type` 打标题，`Enter` 后进入正文。
+- **关键：正文必须用 `keyboard.paste({ text, html })`。** 只传纯文本时 markdown 的 `##` 和 `[文字](url)` 会原样进去，粘完还得手工改；带 html 时 `<h2>` 变 H3 小节标题、`<a>` 变真链接。
+- 清空草稿：先 `window.scrollTo(0,0)`（元素 rect 为负时 `mouse.click` 完全无效），再点标题区，**连按两次 `Meta+a`**（Draft.js 第一次只选当前块），`Backspace` 清空。
+- 发布面板：Topics 先打 “Construction” `Enter`，之后占位符会从 `Add a topic...` 变成 `Add more topics...`，**每轮都要重新取元素**，最多 5 个。
+- 站内链接 `rel="noopener ugc nofollow"`，值在品牌曝光与抓取入口，不在权重传递。
+
+### 7.2 Issuu（目录册 flipbook + 资料页官网链接）
+
+- `issuu.com/signup` → “Sign up with Google” → **Google 授权是新弹出的 page（p3）**，选账号用坐标点击，授权页“继续”用 `focus()` + `Enter`，成功后弹窗自己关闭，原页面出现“填 username”步骤。
+- username 一旦定 `tradegofasteners` 就是 `issuu.com/tradegofasteners`，不可改，先想好。
+- onboarding 三步点 Continue 都不前进（目标选择没选），**直接 `goto https://issuu.com/home/publisher` 绕过**。
+- cookie 弹窗按钮是 `Allow All`（不是 Accept），不点掉整页都被遮。
+- 上传：`input[type=file]` 只有一个，赋 id 后 `setInputFiles` 传绝对路径，PDF 秒建草稿。
+- **描述框是受控组件，JS 赋 `value` + dispatch input 不生效**，必须 `focus()` 后 `keyboard.type`。同理其它 React 站点一律用键盘打字。
+- 发布后 URL 不等于标题 kebab（`tradego_fasteners_construction_fastener_catalogu`，末尾还被截断），**真实地址要从 `issuu.com/<username>` 主页的 `/docs/` 链接里取**，别自己拼。
+- 资料页字段在 `issuu.com/home/settings`：Display name / Website / City / About。Website 会渲染成带 “opens in a new tab” 的真链接，这是这个渠道最有价值的一条。
+
+### 7.3 Google Sites（sites.google.com 子站，链接 dofollow）
+
+- `sites.google.com/new` 首页的“欢迎”弹窗必须先点掉（按钮在弹窗里，坐标点击），否则模板卡点不动。
+- “空白网站”卡片**必须点卡片的图像坐标**（左上约 217,80），`evaluate(...).click()` 拿到的不是可点元素。
+- 页头标题默认字号 64，长标题会竖排换行：双击标题 → `Meta+a` → 打新文本 → 点字号下拉 → 输入 `36` + `Enter`。
+- 正文用右侧“插入 → 文本框”，点进框里直接 `keyboard.type`，`Enter` 分段；**Google Sites 会把裸 URL 自动转成链接**，无需手工加。
+- 发布：右上“发布” → 填 slug（`tradego-fasteners`）→ 发布。产出 `https://sites.google.com/view/tradego-fasteners`，站内链接 `rel` 为空（dofollow）。
+- 这个渠道的价值：免费、无审核、可反复加页面，适合做“产品速查页”“规格对照页”这类可被索引的落地页。
+
+### 7.4 WordPress.com（tradegofasteners.wordpress.com，链接 dofollow）
+
+- `wordpress.com/start` 的 Google 登录同样弹新页授权；之后强制走“选域名”，**点页面里的 `Skip`（Skip the domain for now）**，再在套餐页点 `Start with Free`，就落到 `<name>.wordpress.com` 的 wp-admin。
+- 免费站**不能绑自有域名**，也不能装插件；SEO 插件全是付费，别在这上面花时间。
+- 新建文章走 Gutenberg：点标题区打字 → `Enter` → `keyboard.paste({text, html})`，`<h2>` 和 `<a>` 都能正确成块，比逐块手插快一个数量级。
+- 发布按钮有两个同名 `Publish`（顶栏和侧栏），**取最后一个**再点，否则只打开侧栏面板。
+- 默认的 `Hello World!` 要 Trash 掉，否则首页第一条是它；站点标题/副标题在 `wp-admin/options-general.php`（`blogname` / `blogdescription`）。
+- 实测文章内链接 `rel` 为空 = dofollow，这是目前几个免费博客里最“实惠”的一个。
+
+### 7.5 本轮新增的 ego 通用经验（不止这几个站）
+
+1. **元素 rect 为负就是没戏**：页面滚下去以后 `mouse.click(x,y)` 打在视口外，什么都不会发生。先 `scrollIntoView()` 或 `window.scrollTo(0,0)`，再取 rect。
+2. **React/Vue 受控输入框**：`value=` + dispatch 事件基本无效，唯一可靠路径是 `focus()` + `keyboard.type()`。
+3. **占位符会变**：加完第一个 topic/tag 后 placeholder 改名，循环里必须每轮重新查元素，不能缓存。
+4. **OAuth 固定套路**：点 Google 按钮 → 新 page → 坐标选账号 → 授权页 `focus()+Enter` → 弹窗自关闭 → 回原 page 继续。
+5. **同名按钮取最后一个**（Publish / Continue 在顶栏和浮层里经常重名）。
+6. **内容一律先落盘再发布**：正文先写 `/tmp/xxx_article.json`（title + html），发布失败可原样重贴，不用重写。
