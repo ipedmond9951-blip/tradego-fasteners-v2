@@ -1621,3 +1621,31 @@ B 线：`content/articles/**` 与 `docs/**`，零代码零部署。
 **32.6 经验已沉淀**：`docs/CONTENT-CONTRACT.md` 经验 **302–305**（证据字段必须三处落地 / `dataSource` 双形态走读取侧归一 / 部署验收必须带缓存 buster / 每日 3 次部署预算即排期约束）；`docs/skills/seo-ai-pipeline.SKILL.md` 的 GEO 骨架补了「引用要落到三处」一段，三处安装副本 md5 一致（`d17137b4e4c75a65edca3ad27ea993e3`）。
 
 **32.7 仍未动**：内链尺"两段式即计 cross"是否改尺（en 281/281 达标，其余语种 107 槽未达标 / 缺 312 条 / 跨语种槽 325）；W5 余量 890 节 / 140 篇；`docs/ego-router-session-fix-R-T9x.patch` 采纳与否。豆包网页端通道维持暂停，ChatGPT 维持停用，本轮零 LLM 通道调用。
+
+## 33. GEO 线接管后的补漏：口径、模板痕迹、A/B 分工（2026-12-01 北京时间上午）
+
+站长新开了一条「小裂变 GEO」线做整改，本线被授权接管它的工作单，一轮做完。沟通方式仍是这份文档（没有第二条跨会话通道）。
+
+**33.1 那条线已经做掉的（不重复做）**
+
+- `938be38a`：全站产能/年资/MOQ 口径统一到 `public/llms.txt` 的 Canonical facts（成立 2004、产能 50,000+ 吨/年、出货 50+ 柜/月、客户 500+、20+ 非洲国家），并新增 `scripts/check-facts-consistency.py`。
+- `95ef5903`：`deploy-flush.sh` 推送成功后自动调 `scripts/indexnow-auto.sh` 通知 Bing（IndexNow，同 sha 去重、key 未上线则跳过）。**IndexNow 不是"没接"，是"接好了但还没轮到部署"**——key 文件 `public/f549c8…txt` 本地有、线上 404，因为当前预算挡住了发布。
+
+**33.2 它做漏/做坏的，本线补掉（`09942d0b`）**
+
+1. **供应商门槛表被写崩**：批量替换把文章里"评估供应商"的表格最小要求从 `500+ tons/month` 改成了 `50,000+ tons/year (~4,000+ tons/month)`，而那些表的首选值还是 `2,000+ tons/month`——最低要求高于首选值，自相矛盾。12 篇已恢复 500/2,000 的阶梯。**口径统一该统一的是 TradeGo 自己的数字；第三方准入门槛是评估标准，不是我们的自述。**
+2. **闸门误杀**：`check-facts-consistency.py` 原来把任何 `500+ tons/month` 都判 BLOCK，于是上面那张表只能"改成矛盾"才能过闸。已加自述语境判定（命中点前后 260 字符内有 TradeGo / our plant / 我们 / 自有产线 才算自述冲突），供应商基准线放行。
+3. **模板痕迹（14 篇 / 61 个 H2）**：二级标题是同一套模具 `Case 3: Mechanical / Overload Failure in <整条文章标题>`，中文页还夹着英文类型名。已按"案例 N：<本地化的失效类型>"重建十语种标题，不再重复标题。
+4. **Background 模板段（43 篇 / 184 处）**：`<p><strong>Background:</strong> A project in the fastener industry encountered … related to <标题>.</p>` 整段删除，保留后面的 Root cause / Lab verification / 应对措施。
+5. **CTA 塞英文标题（40 篇）**：中文 CTA 变成"需要这类产品的专家指导？…"。
+6. **阿拉伯语正文夹英文类型名（18 处）**：换成阿拉伯语标签。
+7. **新增闸门 `check-template-residue.py`**：扫文章 JSON 的模具指纹（五种斜杠类型名、`typical cost of a`、中文里夹本篇英文标题），已接进 `deploy-preflight.sh`（每批必跑，1 秒）。
+
+**33.3 当前读数**：GEO 均分 **99.8**（281 篇全部 85+）；内容闸门 clean 261(98%) / BLOCK 0；文章 schema 281/281；FAQ 缺口 0；事实口径闸门 ✅；模板残留闸门 ✅；`deploy-preflight.sh` 全绿（含本地 `next build`）。
+
+**33.4 发布状态（如实）**：北京时间 12-01 的 3 次部署预算已用满（早间 1 次 + `dc011c10` + `e83770ae`），本批改动（含对方的 `938be38a`、`95ef5903`、`ffa5b99a`）**全部只在本机 main，未上线**。`com.tradego.deploy-flush` 每 30 分钟带预算/窗口双闸重试，北京时间 12-02 09:00–11:00 窗口会自动推。**没有用 `DEPLOY_BUDGET_BYPASS` 强推。**
+
+**33.5 留给下一条线的两件事**
+
+- 站外检索几乎为零（Reddit / Quora / 第三方清单页都查不到 TradeGo）是 GEO 最大缺口，属 A 线外链范畴；A 线当前已把 Medium / Issuu / Google Sites / WordPress.com 做成 dofollow 位，继续按产品线扩。
+- `check-i18n-leakage.py` 报 281 篇 / 26,466 处（true_leak 2,465），其中大部分是半截译文，不是模板模具；`check-body-len.py` 的 5,225 处同源。这条只能逐篇补译，不在"一轮改完"的范围内。
