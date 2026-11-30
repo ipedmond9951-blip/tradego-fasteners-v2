@@ -113,7 +113,15 @@ if ! bash scripts/deploy-preflight.sh; then
   exit 1
 fi
 
-if ! DEPLOY_FORCE=1 git push -q origin main; then
+# 2026-11-30: 钩子里的预算是硬闸门，只有本脚本 --force 频道能显式放行；
+# 纯 docs/scripts 推送传 DEPLOY_PUSHLESS=1（ignoreCommand 跳过构建，不占额度）。
+PUSH_ENV="DEPLOY_FORCE=1"
+if [ "$FORCE" -eq 1 ] && [ "$WILL_BUILD" -eq 1 ]; then
+  PUSH_ENV="$PUSH_ENV DEPLOY_BUDGET_BYPASS=1"
+fi
+[ "$WILL_BUILD" -eq 0 ] && PUSH_ENV="$PUSH_ENV DEPLOY_PUSHLESS=1"
+
+if ! env $PUSH_ENV git push -q origin main; then
   echo "$LOG_PREFIX ❌ push 失败"
   exit 1
 fi

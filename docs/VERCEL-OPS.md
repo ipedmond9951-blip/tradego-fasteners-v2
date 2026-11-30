@@ -493,3 +493,22 @@ python3 scripts/vercel-mail-watch.py --check --no-notify           # 只落日�
 4. **CI 红多半是 lint 顶破阈值**。`eslint src --max-warnings 4` 下，新增一个 error 直接红。`react-hooks/set-state-in-effect` 的标准修法：把 effect 内的同步 `setState` 改成异步落地（`setTimeout(..., 0)` 并在 cleanup 里 `clearTimeout`），别用 `// eslint-disable`。
 5. **push ≠ 上线**。内容管线（AgentOps content-push）推出来的部署可能没人 promote，域名会停在上一版。每次 push 后跑一次 `bash scripts/vercel-promote.sh`（不带 `--apply` 只读）核对 alias 是否指向最新 READY；不对就 `--apply`。
 6. **窗口闸门拦白天推送是正常行为**。`deploy-flush.sh` 非窗口时段 exit 0 把提交攒本地；紧急上线用 `DEPLOY_WINDOW_FORCE=1`，别去改窗口配置本身。
+
+## 变更记录 2026-11-30（审计 FAIL(2)：预算被裸 DEPLOY_FORCE 绕过 + promote 缺口）
+
+当天审计连续报「当日部署 4 次 / 保留 4 条」，追因是两条独立的闸门漏洞：
+
+1. **裸 `DEPLOY_FORCE=1 git push` 能绕过预算**：pre-push 里 `FORCE=1` 直接 `exit 0`，且调
+   `deploy-budget.sh` 时把继承的 `DEPLOY_FORCE` 一并传进去，budget 自己也跳过检查。
+   08:09 的 `fa82d9b3`（sitemap 单一来源）就是这样把当日推到第 4 次的。
+   修法：钩子里预算检查改为 `env -u DEPLOY_FORCE DEPLOY_BUDGET_READONLY=1`，只有
+   `deploy-flush --force` 自带 `DEPLOY_BUDGET_BYPASS=1` 才放行；纯 docs/scripts 推送由
+   `deploy-flush` 传 `DEPLOY_PUSHLESS=1`（ignoreCommand 跳过构建、不占额度，仍要能推）。
+2. **绕过 deploy-flush 的裸 push 不会挂 promote-wait**：`fa82d9b3` READY 后域名仍钉在
+   `db6937da`，修复内容实际没上线，而审计 9 项看不出来（线上 commit 仍是 origin/main 祖先）。
+   修法：新增 `scripts/vercel-promote-guard.sh` + launchd `com.tradego.vercel-promote-guard`
+   （每 600s）：最新 READY ≠ 域名指向时，且该 commit 已在 origin/main、部署落地 >120s（避让
+   promote-wait），就自动 `vercel-promote.sh --apply`，日志 `logs/promote-guard.log`。
+
+保留数超 3 仍是老问题：`deploy-flush` 的首次 prune 触发时新部署还没出现在 API，需第二次
+`vercel-prune.sh --apply`（CANCELED 记录同理，见记忆 p1_ARip7MWIXDc）。
