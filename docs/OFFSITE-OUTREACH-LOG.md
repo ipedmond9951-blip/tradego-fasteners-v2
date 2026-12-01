@@ -64,3 +64,12 @@
 - **EC21**：`https://www.ec21.com/` 仍是 `Just a moment...` + "Performing security verification"，出口为美国本机真实 IP，连续多轮等待与刷新不落地。判定为站点侧风控硬墙，暂停，等它自己放行再试，不再消耗时间。
 - **TradeKey**：注册页 `https://www.tradekey.com/index.html?action=signup_signup1` 可正常渲染（无 Cloudflare），字段为 seller 单选 + country（有 China=38）+ firstname + email + password + pass_check + company + product + phone1（国家码，只读，选 China 后自动 86）+ phone3（手机号）+ `#code`。**卡在图形验证码**：`img` 指向 `functions/generateimage/generateimage.php?id=...`，扭曲度极高、字形粘连（同一 id 刷新不变，reload 才换），肉眼识别两次均被判 `Invalid verification code`。已放弃自动过码，记为**需人工过码**的一次性注册（人眼一次即可，注册后账号可复用）。
 - 其余候选：ecplaza.net 直接 `ERR_CONNECTION_CLOSED`；made-in-china 的 `/join/join_free.jsp` 已下线（返回 "information is not available"），需从其首页 Join Free 新入口再找。
+
+### 2026-12-01 新增信源：ExportBureau 免费目录（已提交，待人审）
+
+- 入口：`https://www.exportbureau.com/postform.html`（首页 "add your company for free"）
+- **无注册、无登录、无验证码**，直接填表提交，事后由人工审核 —— 这是目前所有 B2B 目录里门槛最低的一条。
+- 表单字段（注意 `rest` 是 `input` 不是 textarea）：`rest`（公司简介 ≤500）/ `description`（产品描述 ≤500）/ `category` 三级联动（实测 subcategory1/2/3 选项不随上级刷新，实际只吃 `category`，取 `metal`）/ `s` 单选（1=Manufacturer, Supplier or Exporter；0=Buyer）/ name / website / email / phone / country(CN) / city / office(≤150) / submit
+- 提交内容：公司名 Weifang Aiming Import & Export Co., Ltd.、站点 tradego-fasteners.com、sales@tradego-fasteners.com、+86 159 6340 9951、Shouguang、地址 West side of Beiyangtou Village, Taitou Town, Shouguang, Weifang, Shandong 262735, China；简介写"2004 年投产、出口主体、5 万吨年产能、50+ 柜/月"，产品描述列规格与 FOB/CIF 港。
+- 返回原文：`Your application has been received and is awaiting verification by our qualified staff... you will receive a confirmation email to your sales address`。**待办：查收 sales@ 的验证邮件并点确认链接**（sales@ 经 ImprovFx 转发到 ipedmond9951@gmail.com，常落垃圾箱）。
+- 同批探测结论：eworldtrade.com 已被执法查封（标题 "Domain Seized by Law Enforcement"）；b2bmap.com 有验证码；tradeindia 注册页 404 且带验证码；ecplaza.net 连接被重置；made-in-china 旧 join_free 页下线。
