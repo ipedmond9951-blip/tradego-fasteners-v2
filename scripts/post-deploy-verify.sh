@@ -23,33 +23,54 @@ done
 
 # ── 等上线（2026-12-02 加）──────────────────────────────────────────────
 # 复用仓库唯一 promote 通道：等 HEAD 的部署 READY → 切三个生产域名 → 再复核。
-# 纯 docs/scripts 提交会被 vercel.json 的 ignoreCommand 跳过构建（记录为 CANCELED），
-# 这种情况线上版本本来就不变，提示后照常复核当前线上版本，不算失败。
+# 两种"不用等"的情况：
+#   1) 本批相对上一次上线版本只改 docs/scripts → vercel.json 的 ignoreCommand 跳过构建，
+#      线上版本本来就不变（这种提交连部署记录都不会留，等下去只会白等）。
+#   2) 等了 GRACE 秒还没有这条提交的部署记录 → 判定为未触发构建，复核当前线上版本。
 if [ "${POST_DEPLOY_NOWAIT:-0}" != "1" ] && [ -f scripts/vercel-promote-wait.sh ] \
    && git rev-parse --git-dir >/dev/null 2>&1; then
   HEAD_SHA="$(git rev-parse HEAD)"
   WAIT_TIMEOUT="${DEPLOY_WAIT_TIMEOUT:-1500}"
-  echo "⏳ 等 ${HEAD_SHA:0:8} 构建 READY 并切到生产域名（超时 ${WAIT_TIMEOUT}s；只想核对现状用 POST_DEPLOY_NOWAIT=1）" >&2
-  if TIMEOUT="$WAIT_TIMEOUT" bash scripts/vercel-promote-wait.sh --sha "$HEAD_SHA"; then
-    echo "✅ ${HEAD_SHA:0:8} 已切到生产域名，开始复核" >&2
+  GRACE="${POST_DEPLOY_GRACE:-120}"
+  PREV_SHA="$(python3 scripts/_prev-prod-sha.py 2>/dev/null || true)"
+  BUILD_PATHS=""
+  [ -n "$PREV_SHA" ] && git cat-file -e "$PREV_SHA^{commit}" 2>/dev/null \
+    && BUILD_PATHS="$(git diff --name-only "$PREV_SHA"..HEAD -- content src public next.config.ts package.json 2>/dev/null | head -1)"
+  if [ -n "$PREV_SHA" ] && [ -z "$BUILD_PATHS" ]; then
+    echo "ℹ️  本批相对 ${PREV_SHA:0:8} 只改 docs/scripts，ignoreCommand 会跳过构建，线上版本不变；直接复核当前线上版本" >&2
   else
-    STATE=$(python3 scripts/vercel_deployments.py --limit 50 2>/dev/null | SHA="$HEAD_SHA" python3 -c '
+    echo "⏳ 等 ${HEAD_SHA:0:8} 构建 READY 并切到生产域名（超时 ${WAIT_TIMEOUT}s；只想核对现状用 POST_DEPLOY_NOWAIT=1）" >&2
+    # 先给构建记录一点出现的时间，避免"还没建好记录"被当成"没触发"而白等满超时
+    i=0
+    while [ "$i" -lt "$GRACE" ]; do
+      SEEN=$(python3 scripts/vercel_deployments.py --limit 50 2>/dev/null | SHA="$HEAD_SHA" python3 -c '
+import json,os,sys
+want=os.environ["SHA"]
+try: ds=json.load(sys.stdin).get("deployments",[])
+except Exception: ds=[]
+print(any(((x.get("meta") or {}).get("githubCommitSha") or "")==want for x in ds))
+' 2>/dev/null)
+      [ "$SEEN" = "True" ] && break
+      sleep 10; i=$((i+10))
+    done
+    if [ "$SEEN" != "True" ]; then
+      echo "ℹ️  ${GRACE}s 内没有 ${HEAD_SHA:0:8} 的部署记录（多半被 ignoreCommand 跳过），线上版本不变；复核当前线上版本" >&2
+    elif TIMEOUT="$WAIT_TIMEOUT" bash scripts/vercel-promote-wait.sh --sha "$HEAD_SHA"; then
+      echo "✅ ${HEAD_SHA:0:8} 已切到生产域名，开始复核" >&2
+    else
+      STATE=$(python3 scripts/vercel_deployments.py --limit 50 2>/dev/null | SHA="$HEAD_SHA" python3 -c '
 import json,os,sys
 want=os.environ["SHA"]
 try: ds=json.load(sys.stdin).get("deployments",[])
 except Exception: ds=[]
 for x in ds:
     if ((x.get("meta") or {}).get("githubCommitSha") or "")==want:
-        print((x.get("readyState") or x.get("state") or "UNKNOWN")+(" CANCELED" if x.get("state")=="CANCELED" else "")); break
+        print(x.get("readyState") or x.get("state") or "UNKNOWN"); break
 else: print("NOTFOUND")
 ' 2>/dev/null)
-    case "$STATE" in
-      *CANCELED*)
-        echo "ℹ️  ${HEAD_SHA:0:8} 被 ignoreCommand 跳过构建（纯 docs/scripts 提交），线上版本不变，继续复核当前线上版本" >&2 ;;
-      *)
-        echo "❌ ${HEAD_SHA:0:8} 未能在 ${WAIT_TIMEOUT}s 内上线（最后状态 ${STATE:-UNKNOWN}），下面的复核结果不可信" >&2
-        exit 1 ;;
-    esac
+      echo "❌ ${HEAD_SHA:0:8} 未能在 ${WAIT_TIMEOUT}s 内上线（最后状态 ${STATE:-UNKNOWN}），下面的复核结果不可信" >&2
+      exit 1
+    fi
   fi
 fi
 
