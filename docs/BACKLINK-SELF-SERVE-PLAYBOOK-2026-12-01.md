@@ -171,3 +171,40 @@
 
 - **WordPress 第二篇**：`self-drilling point types` 已上线，正文 2 条 dofollow（`self-drilling-screws` 产品页 + `/en/`）。Gutenberg 里 `keyboard.paste({text, html})` 一次成块的做法稳定复现，第二篇比第一篇省一半时间。
 - **openPR** 仍按站点规则等北京时间 16:00 后（CET 9:00）自动上线，上午核验只有 404。
+
+---
+
+## 9. 第三轮：GitHub Pages 自建规格站（2026-12-01 09:00–09:15 CST）
+
+### 9.1 为什么值得做
+
+这是目前唯一**完全自己掌控**的一条：静态站、dofollow、可长期更新、可加 sitemap、不吃任何平台审核。而且本机 `gh` 早已用 `ipedmond9951-blip` 登录（keyring），整条链路没有一次网页交互。
+
+产出：`https://ipedmond9951-blip.github.io/fastener-spec-sheets/`（5 页，首页 9 条官网 dofollow，内页各 4–5 条，含 `sitemap.xml` / `robots.txt`）。
+
+### 9.2 一次跑通的命令序列
+
+```
+gh repo create fastener-spec-sheets --public --source=. --push --description "..."
+gh api -X POST /repos/<owner>/fastener-spec-sheets/pages \
+  -f 'source[branch]=main' -f 'source[path]=/'
+gh api /repos/<owner>/fastener-spec-sheets/pages/builds/latest --jq '.status'   # 等到 built
+gh api -X PATCH /repos/<owner>/fastener-spec-sheets -f homepage="<pages url>"
+```
+
+### 9.3 坑与边界
+
+- **`source[path]` 必须写成 `/`**，写空或写 `docs` 会 422；`build_type` 默认 `legacy`，纯静态 HTML 不需要 Actions。
+- **首次构建约 60–90 秒**，`curl` 立刻打会 404，先轮询 `pages/builds/latest` 到 `built` 再验收。
+- **DNS/证书**：`*.github.io` 自带 https，`https_enforced` 默认 true，不用管。
+- **改个人资料 blog 字段会被 scope 挡**：`PATCH /user` 需要 `user` scope，当前 token 只有 repo 权限，返回 404 + 提示 `gh auth refresh -s user`。个人资料那条链接（本身 nofollow）暂时没拿到，不影响站点链接。
+- **内容标准**：github.io 是「我们自己的站」，写错会直接算到品牌头上，所以每页都是可验证的通用规格（钉径/尖型/垫圈/埋深/固化时间），不吹产能、不编认证。
+- **后续维护**：新增产品线就往仓库加一页 HTML + 更新 `sitemap.xml`，`git push` 即发布，不需要进浏览器。
+
+### 9.4 telegra.ph 扩到 4 页
+
+新增「锚栓与化学锚固（埋深/边距/固化）」与「卷钉与普通钉（拼角/杆径/涂层）」两页，各 4 条内链，仍在浏览器里逐条数过。**同一套规格文案可以同时喂 telegra.ph 和 GitHub Pages**，只是前者用 Node JSON、后者用 HTML——写一次内容，两处落地。
+
+### 9.5 Yumpu：判断为重复投入，暂缓
+
+`yumpu.com/en/signup` 实际落到站内搜索页（无注册表单），且免费额度对文档数有限制；Issuu 已经承担了 flipbook 这条线，边际价值低，不再花时间。
