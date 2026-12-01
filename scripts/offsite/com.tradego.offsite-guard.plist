@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.tradego.offsite-guard</string>
+
+    <!-- 每小时被叫醒一次，脚本内部自己判「北京时间是否已过 09:30 且今天没跑过」。
+         这样不受本机 America/Los_Angeles 时区与夏令时切换影响。 -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/zhangming/workspace/tradego-fasteners-v2/scripts/offsite/pipeline.py</string>
+        <string>--daily-guard</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/zhangming/workspace/tradego-fasteners-v2</string>
+
+    <key>StartInterval</key>
+    <integer>3600</integer>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/zhangming/Library/Logs/tradego/offsite-guard.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/zhangming/Library/Logs/tradego/offsite-guard.err</string>
+
+    <key>LowPriorityIO</key>
+    <true/>
+    <key>Nice</key>
+    <integer>10</integer>
+</dict>
+</plist>
