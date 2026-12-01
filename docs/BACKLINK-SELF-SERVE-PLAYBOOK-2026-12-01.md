@@ -215,3 +215,25 @@ gh api -X PATCH /repos/<owner>/fastener-spec-sheets -f homepage="<pages url>"
 - 加页必须同步三处：每页 `<nav>`、`index.html` 的目录与厂商链接、`sitemap.xml`。漏掉 sitemap 等于新页不进索引队列。**这次用脚本统一替换 `<nav>...</nav>` 块**，比逐页手改稳。
 - **IndexNow 给 Bing/Yandex 秒推**：仓库根放 `<uuid>.txt`（文件名=内容=key），push 后访问 `https://<host>/<path>/<key>.txt` 确认可读，再 POST `https://api.indexnow.org/indexnow`，body 为 `{host, key, keyLocation, urlList}`，返回 **202** 即受理。Google 不吃 IndexNow，但 Bing 系会更快抓。
 - 页面验收口径：`curl -o /dev/null -w "%{http_code}"` 逐页 200 + `grep -o "tradego-fasteners.com/en[^\"]*" | sort -u | wc -l` 数去重外链数，比肉眼看可靠。
+
+## 十、中国制造网 MIC（实名台，已跑通，可复现）
+
+**账号**：供应商号 `sales@mail.tradego-fasteners.com`（ImprovMX 别名转发到 Gmail）；注册唯一硬门槛是手机短信码 + 人工拖滑块（老板手动一次即可）。凭据存档 `~/Secure/credentials-archive/made-in-china-account.txt`。
+
+**企业概况（`company.do?xcase=editCompanyGeneralInfo`）三个必踩坑**
+1. 省/市/区字段在页面上是 `disabled`，FormData 带不上 → 必须用真实鼠标点 `.J-selected-cities` 展开 `#city-select`，省 `#city-province`、市 `#city-city`、区县是 **`#city-district`**（不是 `#city-county`）。
+2. 提交不能点按钮（页面 JS 会把 `comName/comAddress/comHomepage/comDescript` 清空）→ 用页内 `fetch` POST `company.do?xcase=doCompanyGeneralInfoEdit`，payload 用 `new FormData(form)` 再补 disabled 字段。
+3. 上传后必须把 `busiLicenseScanId`（临时 id 形如 `4517884901_$_0`）和 `logoTempPicId` 一起 POST，否则执照不落库；落库后会变成纯数字 id。文件 input 索引 0=营业执照、1=Logo。
+4. 关键词 input 的 name 要改成 `keywords`；描述 `urlCheck:true` 禁止外部链接/邮箱，纯文本、总长 100–4000，“请用英文字符”红字是隐藏模板误报。
+
+**贸易信息**：`company.do?xcase=doEditCompanyTradeInfo`，同样 fetch 提交。完善度 ≥60% 即满足会员中心激励条件（当前 64%）。
+
+**产品发布（`productmanage.do?xcase=add`）四个必踩坑**
+1. `prodName` 是 **textarea** 不是 input；关键词 `prodKeyword0` 也是 textarea。
+2. **港口**是必须项：隐藏域 `input[name=productPort]` 是 `display:none`，可见控件是 `.J-port`，必须输入 `Qingdao` 后在联想列表里点 **“Qingdao/青岛”**，隐藏域才会拿到港口 id（61314）。手填字符串会报“请输入正确的港口名称”。
+3. **中心词**：输入产品名后会出现 `input[name=prodCenterWord]` 单选（如 thread/screws/black/drywall），必须点选一个。
+4. **信息发布规则勾选** `input[name=agreeTerms]` 必须真实点击其 label，否则报“请阅读信息发布规则并勾选确认”。
+5. 产品描述是 CKEditor（`iframe.cke_wysiwyg_frame`），写 `iframe.contentDocument.body.innerHTML` 成 `<p>` 段落后，还要在主窗口执行 `CKEDITOR.instances[k].updateElement()`；否则报“产品描述最少需要填写60个字符”。
+6. 提交成功标志：跳到 `productmanage.do?xcase=success&prodId=xxx`，产品列表出现“待审核”。**展示厅 `made-in-china.com/showroom/<id>` 在产品/公司信息审核通过前是 404，不要提前写进外链台账当已上线。**
+
+**免费账号额度**：20 条产品、15 个二级目录；每日更新 30 次。
