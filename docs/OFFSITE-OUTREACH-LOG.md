@@ -24,3 +24,13 @@
   - **Europages**：Cloudflare 间歇页已过，账号 **已创建并通过邮箱验证**（sales@tradego-fasteners.com，密码存 ~/.config/tradego/europages-account.txt）。但进入"Create your company profile"后发现**注册国下拉只有欧洲国家**（Åland→Vatican，无 China），中国主体无法在该站建立公司档案 —— 这条路对中国供应商不成立，不再投入。
   - **TradeBoss**：curl 与浏览器直开均为 `503 Service Temporarily Unavailable`（整站故障，非反爬），等恢复再试。
   - **EC21**：收件箱里发现 2026-11-30 的"[EC21] Your company profile has been registered"通知 —— 已有 TradeGo Fasteners 企业档案，下一步只差登录补全产品与联系方式，不重复注册。
+
+## 2026-12-02 ExportersIndia 注册完成（ego-browser 全程）
+
+- 入口：https://www.exportersindia.com/register-business-online
+- 账号：sales@tradego-fasteners.com（邮箱 + 4 位 OTP 验证，未设密码，OTP 走 Gmail IMAP 取）
+- 业务类别：Manufacturer / Supplier / Exporter
+- 城市 Shouguang、邮编 262735、地址 West side of Beiyangtou Village, Taitou Town
+- 6 条产品：Hex Bolts and Nuts HDG Zinc Plated / Washers and Spring Washers Carbon Steel / Self Drilling Screws C1022 Zinc Plated / Anchor Bolts and U Bolts Hot Dip Galv / Welding Electrodes E6013 and E7018 / Threaded Rods DIN 975 M6-M30
+- 坑：产品名只允许 a-z A-Z 0-9 _ - 空格 % & , ` +，点号和斜杠会被判非法（"Grade 8.8"、"DIN 931/934" 全都过不去）；城市默认按 IP 填了 Los Angeles，要改成 Shouguang
+- 待补：产品图片、价格、详细规格（后台提示 6 条产品均缺）
