@@ -85,3 +85,5 @@
 - 产品：Hot Dip Galvanized Hex Bolts and Nuts DIN 931/933 Grade 8.8，MOQ 1 MT，850–1050 USD/MT，FOB Qingdao。提交返回 `Your Product has been posted successfully! It will be available for display in some time.`，产品 id **12090327**。
 - 公开链接（审核未完成前返回 `Invalid Link`，需回查）：`https://www.tradekey.com/product-free/Hot-Dip-Galvanized-Hex-Bolts-And-Nuts-Din-931-933-Grade-8-8-12090327.html`
 - 备注：`product_postv2` / `product_managev2` 偶发 `ERR_CONNECTION_CLOSED`，重试 1–2 次即过，不是封禁；`profile_view&uid=14898341` 本人视角目前显示 Access denied，审核后需用无痕/第三方视角复验。
+- **第二条产品（Hex Nuts，分类 Fasteners → Nuts）反复被拒：`Detail Description is too short`**。已排除长度因素：1675 / 2275 / 2548 / 2584 字符全被拒，而**同一条 2486 字符文案在 Bolts 分类下能一次通过、在 Nuts 分类下同样被拒**。结论不是字数阈值，而是**非文本的长度校验**（疑似免费账号单账号可发布条数上限、或同账号重复文案去重后判空）。后续若要铺多条，先查免费账号 quota，再考虑逐条改写差异化文案 + 必要时升级/换号。
+- 当前 My Products 只有 1 条：`Hot Dip Galvanized Hex Bolts and Nuts DIN 931 9… [DIN931/933]`，POSTED 12-01-2026，公开链接 `…12090327.html`（审核前 Invalid Link）。
