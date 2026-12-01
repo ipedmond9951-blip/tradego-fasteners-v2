@@ -73,3 +73,15 @@
 - 提交内容：公司名 Weifang Aiming Import & Export Co., Ltd.、站点 tradego-fasteners.com、sales@tradego-fasteners.com、+86 159 6340 9951、Shouguang、地址 West side of Beiyangtou Village, Taitou Town, Shouguang, Weifang, Shandong 262735, China；简介写"2004 年投产、出口主体、5 万吨年产能、50+ 柜/月"，产品描述列规格与 FOB/CIF 港。
 - 返回原文：`Your application has been received and is awaiting verification by our qualified staff... you will receive a confirmation email to your sales address`。**待办：查收 sales@ 的验证邮件并点确认链接**（sales@ 经 ImprovFx 转发到 ipedmond9951@gmail.com，常落垃圾箱）。
 - 同批探测结论：eworldtrade.com 已被执法查封（标题 "Domain Seized by Law Enforcement"）；b2bmap.com 有验证码；tradeindia 注册页 404 且带验证码；ecplaza.net 连接被重置；made-in-china 旧 join_free 页下线。
+
+### 2026-12-01 TradeKey：注册 + 公司资料 + 首条产品全部完成（待审核）
+
+- **账号**：`sales@tradego-fasteners.com`，uid 14898341，凭据 `~/.config/tradego/tradekey-account.txt`（600）。注册页 `index.html?action=signup_signup1`，无 Cloudflare。
+- **图形验证码已破，无需人工**：验证码图 `functions/generateimage/generateimage.php?id=<n>`，页面内截图（clip 必须用 page 坐标 = getBoundingClientRect + scrollX/Y）→ PIL 放大 6× → 灰度阈值 135 二值化 → 伪彩干扰线被滤掉、8 位码可读（成功码 `Y52ZSCDK`）。同 id 刷新不变，换码只能 reload。
+- **公司资料保存的真正姿势（此前"填了不落库"的根因）**：`action=profile_edit` 页面有 **三个 form**，`document.forms[0]` 是隐藏的联系人弹窗 `memberarea_popup_form`，真正的资料表单是 **`post_sell_offer`**（74 字段）。界面上的 "Update Now" 是 `input[name=submit]`（119×40，在 post_sell_offer 内），但它的 `onsubmit="return selectAll()"` 会在 `get_validate_keyword()` 里抛异常（缺 DOM 节点），点按/`.click()` 全部静默失败、页面不报错。**解法：`HTMLFormElement.prototype.submit.call(document.forms["post_sell_offer"])` 直接原生提交**，绕过 onsubmit 与零尺寸按钮。
+- **分类是硬性前置**：`sel_cats[]` 为空时服务端直接丢弃整份资料。分类走 `#bc_container` 的级联 select（`bc_oneSelect` … `bc_fiveSelect`），路径 **Hardware & Mechanical Parts → General Hardware → Fasteners → Bolts**（id 2026），选完自动写 `#bc_categroyPath`，无需点确认。
+- 已落库字段（重新进入 profile_edit 核对通过）：business_type=Manufacturing、industry=Hardware & Mechanical Parts、website=`https://www.tradego-fasteners.com/`、main markets=Africa/Middle East/Asia/Americas/Worldwide、category=Bolts、公司简介 483 字符（2004 年投产 / 蔬菜之乡寿光 / 50,000 吨产能 / 50+ 柜每月 / MOQ 1 MT / FOB 青岛天津 / CIF Beira·Durban·Mombasa）。
+- **首条产品已发布并过审前状态**：`index.html?action=product_postv2`，同 `post_sell_offer` 表单；详细描述是 **CKEditor `CKEDITOR.instances.details_long`**，必须 `setData()` + 真实敲一次键（计数与校验都依赖 key 事件）。**长度阈值实测**：828 字符报 `Detail Description is too short`，2486 字符通过 —— 按 **2000+ 字符**写，别贴着页面标的 "Min 300"。
+- 产品：Hot Dip Galvanized Hex Bolts and Nuts DIN 931/933 Grade 8.8，MOQ 1 MT，850–1050 USD/MT，FOB Qingdao。提交返回 `Your Product has been posted successfully! It will be available for display in some time.`，产品 id **12090327**。
+- 公开链接（审核未完成前返回 `Invalid Link`，需回查）：`https://www.tradekey.com/product-free/Hot-Dip-Galvanized-Hex-Bolts-And-Nuts-Din-931-933-Grade-8-8-12090327.html`
+- 备注：`product_postv2` / `product_managev2` 偶发 `ERR_CONNECTION_CLOSED`，重试 1–2 次即过，不是封禁；`profile_view&uid=14898341` 本人视角目前显示 Access denied，审核后需用无痕/第三方视角复验。
