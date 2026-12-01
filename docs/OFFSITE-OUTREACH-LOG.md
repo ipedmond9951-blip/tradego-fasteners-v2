@@ -41,3 +41,20 @@
 - 行内 `price1/price2/quantity_text` 全部可写，6 行逐行点 Save 后重新加载仍是 "Showing 1-6 of total 6"，价格未落库
 - 判断：行内保存依赖 price_unit / price_measure 两个自绘挂件（无 select 选项、无可提交表单 action），纯 DOM 赋值不会进入它的提交流程
 - 下一步走 my.exportersindia.com/add_product.php 的单品表单，或直接在后台人工补一次再看接口
+
+### 2026-12-01 补价成功（6/6 全部落库，ego-browser）
+
+（注：上两节标题写的 12-02 系日期笔误，实际均为 2026-12-01 完成，内容不变）
+
+- 后台筛选页 `manage_my_products.php?srch_catg_ty=without_price` 从 `Without Price (6)` → **`(0)`**，全部 6 条产品价格 + MOQ 已落库。
+- **真正的卡点不是表单，是单价单位挂件**：每行有 `price1 / price2 / price_per_unit[] / price_unit` + 隐藏 `price_measure`，Save 按钮是 `onclick="update_product_price(<member_classified_slno>)"`；MOQ 走 `update_product_moq(<product_slno>)`。只给 `price_unit` 赋 value 不触发它的 typeahead，`price_measure` 仍为空 → 服务端静默丢弃、页面无任何报错。**必须先 click 输入框再用真实键盘敲单位名**（`page.click` + `page.keyboard.type("Metric Ton")`），让 typeahead 完成选中，再调保存函数，返回文案为 `Price Updated` / `MOQ Updated`（错误信息写在同一行的 `#price_upadte_id_<slno>` / `#moq_upadte_id_<slno>` 里，可直接读）。
+- 生效价格（USD，FOB Qingdao，均 MOQ 1 Metric Ton，螺钉为 500 Pieces）：
+  - Hex Bolts and Nuts 850–1050 / MT
+  - Washers and Spring Washers 700–900 / MT
+  - Self Drilling Screws 8.5–12 / Thousand Pieces
+  - Anchor Bolts and U Bolts 900–1100 / MT
+  - Welding Electrodes 781–950 / MT（实际提交 780–950）
+  - Threaded Rods 820–950 / MT
+- **仍缺**：产品图片 6 条、详细描述 6 条。单品编辑页 `add_product.php?member_classified_slno=<id>` 是两步表单（Products/Service Details → Specification/Additional Details），描述用 TinyMCE iframe（`#detail_ifr`），图片用 `#browseInputDefaultText` → `add_show_manage_products_img_func()`。
+  - 试过三种写法均**未落库**（提交后重载 Product Score 仍 0%、Description 仍空、Without Photo/Description 仍 6）：① 直接改 iframe `body.innerHTML`；② `tinymce.get()[0].setContent()` 再点 Next（能进第二步并弹出 Submit，但提交后描述丢失）；③ `setInputFiles` 传图（页面能出缩略图预览、Score 临时涨到 35%，提交后归零）。
+  - 定性：该页的保存接口对描述/图片另有一套 temp token 流程（Quick Add 行的上传会写 `quick_upload_temp_slno`，实测拿到 7741281，说明上传端点本身是通的），单品编辑页没有把 temp token 串回去。**结论：图片与描述暂不走自动化，留给后台人工补，或改天用 Quick Add 新开产品的方式带图重建。**
