@@ -326,16 +326,16 @@ export const teamText = L10(
 
 export const siteSchemaCopy = {
   description: L10(
-    'Made to SABS 1195 / DIN / ISO China fastener manufacturer. 20+ years exporting to Africa. Mill-direct prices for drywall screws, IBR nails, and construction fasteners.',
-    '按 SABS 1195 / DIN / ISO 规格生产的中国紧固件制造商。20 余年对非出口经验。干墙螺丝、IBR 钉、建筑紧固件工厂直采价。',
-    'Fabricante chino de fijaciones que produce según SABS 1195 / DIN / ISO. Más de 20 años exportando a África. Precios de fábrica para tornillos para placas de yeso, clavos IBR y fijaciones de construcción.',
-    "Fabricant produisant selon SABS 1195 / DIN / ISO. Plus de 20 ans d'export vers l'Afrique. Prix de production pour vis plaque de plâtre, pointes IBR et visserie de construction.",
-    'Fabricante chinês de fixadores que produce según SABS 1195 / DIN / ISO. Mais de 20 anos exportando para a África. Preços de fábrica para parafusos para drywall, pregos IBR e fixadores de construção.',
-    'مصنّع صيني للمثبتات ينتج وفق SABS 1195 / DIN / ISO. أكثر من 20 عاماً من التصدير إلى أفريقيا. أسعار المنشأ لبراغي الجبس ومسامير IBR ومثبتات البناء.',
-    'Китайский производитель крепежа по SABS 1195 / DIN / ISO. Более 20 лет экспорта в Африку. Заводские цены на винты для гипсокартона, гвозди IBR и строительный крепёж.',
-    'SABS 1195 / DIN / ISO 規格で製造する中国ファスナーメーカー。20 年以上アフリカへ輸出。石膏ボード用ねじ、IBR くぎ、建築ファスナーをメーカー価格で供給。',
-    'Chinesischer Befestigungselemente-Hersteller, gefertigt nach SABS 1195 / DIN / ISO. Über 20 Jahre Export nach Afrika. Herstellerpreise für Trockenbauschrauben, IBR-Nägel und Baubefestigungen.',
-    'SABS 1195 / DIN / ISO मानक पर उत्पादन करने वाला चीनी फास्टनर निर्माता। 20+ वर्षों से अफ्रीका को निर्यात। ड्राईवॉल स्क्रू, IBR कील और निर्माण फास्टनर निर्माता मूल्य पर।',
+    'Made to SABS 1195 / DIN / ISO China fastener manufacturer. 20+ years manufacturing, exporting to Africa. Mill-direct prices for drywall screws, IBR nails, and construction fasteners.',
+    '按 SABS 1195 / DIN / ISO 规格生产的中国紧固件制造商。20 余年对非供货经验。干墙螺丝、IBR 钉、建筑紧固件工厂直采价。',
+    'Fabricante chino de fijaciones que produce según SABS 1195 / DIN / ISO. Más de 20 años fabricando y exportando a África. Precios de fábrica para tornillos para placas de yeso, clavos IBR y fijaciones de construcción.',
+    "Fabricant produisant selon SABS 1195 / DIN / ISO. Plus de 20 ans de fabrication, export vers l'Afrique. Prix de production pour vis plaque de plâtre, pointes IBR et visserie de construction.",
+    'Fabricante chinês de fixadores que produce según SABS 1195 / DIN / ISO. Mais de 20 anos fabricando e exportando para a África. Preços de fábrica para parafusos para drywall, pregos IBR e fixadores de construção.',
+    'مصنّع صيني للمثبتات ينتج وفق SABS 1195 / DIN / ISO. أكثر من 20 عاماً من التصنيع والتصدير إلى أفريقيا. أسعار المنشأ لبراغي الجبس ومسامير IBR ومثبتات البناء.',
+    'Китайский производитель крепежа по SABS 1195 / DIN / ISO. Более 20 лет производства и экспорта в Африку. Заводские цены на винты для гипсокартона, гвозди IBR и строительный крепёж.',
+    'SABS 1195 / DIN / ISO 規格で製造する中国ファスナーメーカー。20 年以上アフリカへ製造・輸出。石膏ボード用ねじ、IBR くぎ、建築ファスナーをメーカー価格で供給。',
+    'Chinesischer Befestigungselemente-Hersteller, gefertigt nach SABS 1195 / DIN / ISO. Über 20 Jahre Fertigung, Export nach Afrika. Herstellerpreise für Trockenbauschrauben, IBR-Nägel und Baubefestigungen.',
+    'SABS 1195 / DIN / ISO मानक पर उत्पादन करने वाला चीनी फास्टनर निर्माता। 20+ वर्षों से अफ्रीका को उत्पादन व निर्यात। ड्राईवॉल स्क्रू, IBR कील और निर्माण फास्टनर निर्माता मूल्य पर।',
   ),
   keywords: L10(
     'drywall screws, IBR nails, fastener, China manufacturer, Africa, construction, wholesale',
