@@ -95,7 +95,7 @@ python3 scripts/offsite/pipeline.py --add-url "Platform|https://example.com/page
 
 ## 2026-12-01 首次实跑的六个硬发现
 
-1. **WordPress.com 站点处于 Coming Soon 状态**。curl 和未登录访客都只看到占位页，正文链对人和爬虫都不可见。台账原记 `live-dofollow`，实际零价值。修法：WP 后台「设置 → 常规 → 隐私」改公开。
+1. **WordPress.com 站点处于 Coming Soon 状态，已当场修好**。curl 和未登录访客都只看到占位页，正文链对人和爬虫都不可见；台账原记 `live-dofollow`，实际零价值。修复路径：wp-admin 顶部 `Launch site` → `wordpress.com/setup/launch-site` → `Skip purchase` → `start with a free plan`，发布后文章页正文 3453 字符、2 条 dofollow 链正常。以后建 WP 站必须走完 launch 流程，否则写了等于没写。
 2. **Telegra.ph 的 4 页已全部 nofollow**。台账原记「19 条 dofollow 内链」，实测每一条都是 `rel="nofollow"`。仍算品牌曝光，但不能按权重资产计。
 3. **Issuu 文档页正文 0 条官网链接**。描述里写的链接被平台剥离，资料页的域名命中全在模板里。
 4. **Made-in-China 展示厅确实是 200，但正文没有官网外链**。印证了上一轮的判断：`comHomepage` 存了官网地址，展示厅不渲染。
