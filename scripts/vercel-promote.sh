@@ -43,9 +43,38 @@ echo "域名当前指向: ${cur:-未知}"
 
 if [ "$APPLY" = "1" ]; then
   for d in $DOMAINS; do
-    npx vercel alias set "$url" "$d" --token="$TOKEN" >/dev/null 2>&1 && echo "  ✅ $d -> $sha"
+    if out=$(npx vercel alias set "$url" "$d" --token="$TOKEN" 2>&1); then
+      echo "  ✅ $d -> $sha"
+    else
+      echo "  ❌ $d 切换命令失败：$(printf '%s' "$out" | tail -1)"
+    fi
   done
   sleep 5
+
+  # 2026-12-02: "命令成功" ≠ "域名真的指过去了"。12-02 00:22 那次 promote-guard 只切了
+  # tradego-fasteners.vercel.app，apex 与 www 的 alias set 静默失败却仍记 ✅，
+  # 结果线上继续吃旧版缓存（www 才是 SEO 主域）。这里逐个回读 alias 校验，不齐就 exit 1。
+  MISS=0
+  AJSON=$(curl -s "https://api.vercel.com/v4/aliases?limit=100" -H "Authorization: Bearer $TOKEN")
+  for d in $DOMAINS; do
+    got=$(printf '%s' "$AJSON" | D="$d" python3 -c '
+import json,os,sys
+want=os.environ["D"]
+try: al=json.load(sys.stdin).get("aliases",[])
+except Exception: al=[]
+print(next((a.get("deploymentId") or "" for a in al if a.get("alias")==want), ""))
+')
+    if [ "$got" = "$uid" ]; then
+      echo "  ✅ 校验 $d 已指向 $sha"
+    else
+      echo "  ❌ 校验 $d 仍指向 ${got:-未知}（期望 $uid）"
+      MISS=$((MISS+1))
+    fi
+  done
+  if [ "$MISS" -gt 0 ]; then
+    echo "❌ promote 未全部生效：$MISS 个域名没切，线上仍是旧版本"
+    exit 1
+  fi
 fi
 
 body=$(curl -s "https://tradego-fasteners.vercel.app/en/industry/$SLUG/?promote=$RANDOM")
