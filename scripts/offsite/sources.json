@@ -1,0 +1,67 @@
+{
+  "_comment": "外链资产发现源。indexnow 段只出现在我们自己能放 key 文件的域名上；第三方平台一律不配置，脚本会标注 n/a。",
+  "sources": [
+    {
+      "id": "ghpages",
+      "platform": "GitHub Pages",
+      "discover": "sitemap",
+      "url": "https://ipedmond9951-blip.github.io/fastener-spec-sheets/sitemap.xml",
+      "indexnow": {
+        "host": "ipedmond9951-blip.github.io",
+        "key": "284e7150cc184e80a57a7ccaab698dbe",
+        "keyLocation": "https://ipedmond9951-blip.github.io/fastener-spec-sheets/284e7150cc184e80a57a7ccaab698dbe.txt"
+      }
+    },
+    {
+      "id": "wordpress",
+      "platform": "WordPress.com",
+      "discover": "rss",
+      "url": "https://tradegofasteners.wordpress.com/feed/"
+    },
+    {
+      "id": "medium",
+      "platform": "Medium",
+      "discover": "rss",
+      "url": "https://medium.com/feed/@ipedmond9951"
+    },
+    {
+      "id": "googlesites",
+      "platform": "Google Sites",
+      "discover": "site-nav",
+      "url": "https://sites.google.com/view/tradego-fasteners"
+    },
+    {
+      "id": "issuu",
+      "platform": "Issuu",
+      "discover": "static",
+      "urls": [
+        "https://issuu.com/tradegofasteners/docs/tradego_fasteners_construction_fastener_catalogu"
+      ]
+    },
+    {
+      "id": "mic",
+      "platform": "Made-in-China",
+      "discover": "static",
+      "urls": [
+        "https://www.made-in-china.com/showroom/565e1fe4e5ab4b5e"
+      ]
+    },
+    {
+      "id": "telegra",
+      "platform": "Telegra.ph",
+      "discover": "static",
+      "urls": []
+    },
+    {
+      "id": "telegra-ph",
+      "platform": "Telegra.ph",
+      "discover": "static",
+      "urls": [
+        "https://telegra.ph/TradeGo-Fasteners---IBR-Roofing-Nails-and-Screw-Specification-Reference-11-30",
+        "https://telegra.ph/Drywall-Screw-Thread-and-Self-Drilling-Point-Types---A-Short-Spec-Guide-11-30",
+        "https://telegra.ph/Concrete-Anchors-and-Chemical-Anchoring---Embedment-Edge-Distance-Cure-Time-12-01",
+        "https://telegra.ph/Coil-Nails-and-Common-Nails---Collation-Shank-and-Coating-Checklist-12-01"
+      ]
+    }
+  ]
+}
