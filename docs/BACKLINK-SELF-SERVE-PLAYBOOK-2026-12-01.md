@@ -208,3 +208,10 @@ gh api -X PATCH /repos/<owner>/fastener-spec-sheets -f homepage="<pages url>"
 ### 9.5 Yumpu：判断为重复投入，暂缓
 
 `yumpu.com/en/signup` 实际落到站内搜索页（无注册表单），且免费额度对文档数有限制；Issuu 已经承担了 flipbook 这条线，边际价值低，不再花时间。
+
+### 9.6 第二轮加页 + IndexNow（2026-12-01 08:20–08:40 CST）
+
+- 站点从 5 页扩到 8 页：新增垫圈（DIN 125 尺寸表/DIN 9021/EPDM 粘接垫圈/DIN 127）、六角螺栓螺母（DIN 931/933、8.8/10.9、粗牙螺距、ISO 1461 vs 镀锌、参考扭矩）、木螺钉（DIN 571、导孔 0.6-0.8x、垫圈、防腐）。
+- 加页必须同步三处：每页 `<nav>`、`index.html` 的目录与厂商链接、`sitemap.xml`。漏掉 sitemap 等于新页不进索引队列。**这次用脚本统一替换 `<nav>...</nav>` 块**，比逐页手改稳。
+- **IndexNow 给 Bing/Yandex 秒推**：仓库根放 `<uuid>.txt`（文件名=内容=key），push 后访问 `https://<host>/<path>/<key>.txt` 确认可读，再 POST `https://api.indexnow.org/indexnow`，body 为 `{host, key, keyLocation, urlList}`，返回 **202** 即受理。Google 不吃 IndexNow，但 Bing 系会更快抓。
+- 页面验收口径：`curl -o /dev/null -w "%{http_code}"` 逐页 200 + `grep -o "tradego-fasteners.com/en[^\"]*" | sort -u | wc -l` 数去重外链数，比肉眼看可靠。
