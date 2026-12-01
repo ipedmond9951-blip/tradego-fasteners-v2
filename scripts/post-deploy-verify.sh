@@ -1,9 +1,14 @@
 #!/bin/bash
-# post-deploy-verify.sh - 上线后逐 URL 复核（只读）
+# post-deploy-verify.sh - 上线后逐 URL 复核
 # 用法: bash scripts/post-deploy-verify.sh [--site https://www.tradego-fasteners.com] [--json]
 # 输出: 每个 URL 一行结论；有 FAIL 时退出码 1，只有 WARN 时退出码 0。
 # 检查项: HTTP 状态 / title 长度 / description 长度 / canonical 自指 / hreflang 数量 /
 #         robots 含 max-image-preview:large / 无 meta keywords / JSON-LD 顶层类型
+#
+# 2026-12-02: 复核前先等本次提交真正上线（默认行为，见下方「等上线」段）。
+#   原来 push 完立刻跑：构建还没 READY、三个域名还钉在旧部署上，检查的其实是上一版，
+#   零点部署任务因此看不到新口径（或反过来报假失败）。
+#   只想核对当前线上版本（不等待、不 promote）：POST_DEPLOY_NOWAIT=1 bash scripts/post-deploy-verify.sh
 set -uo pipefail
 
 SITE="${SITE:-https://www.tradego-fasteners.com}"
@@ -15,6 +20,38 @@ while [ $# -gt 0 ]; do
     *) shift ;;
   esac
 done
+
+# ── 等上线（2026-12-02 加）──────────────────────────────────────────────
+# 复用仓库唯一 promote 通道：等 HEAD 的部署 READY → 切三个生产域名 → 再复核。
+# 纯 docs/scripts 提交会被 vercel.json 的 ignoreCommand 跳过构建（记录为 CANCELED），
+# 这种情况线上版本本来就不变，提示后照常复核当前线上版本，不算失败。
+if [ "${POST_DEPLOY_NOWAIT:-0}" != "1" ] && [ -f scripts/vercel-promote-wait.sh ] \
+   && git rev-parse --git-dir >/dev/null 2>&1; then
+  HEAD_SHA="$(git rev-parse HEAD)"
+  WAIT_TIMEOUT="${DEPLOY_WAIT_TIMEOUT:-1500}"
+  echo "⏳ 等 ${HEAD_SHA:0:8} 构建 READY 并切到生产域名（超时 ${WAIT_TIMEOUT}s；只想核对现状用 POST_DEPLOY_NOWAIT=1）" >&2
+  if TIMEOUT="$WAIT_TIMEOUT" bash scripts/vercel-promote-wait.sh --sha "$HEAD_SHA"; then
+    echo "✅ ${HEAD_SHA:0:8} 已切到生产域名，开始复核" >&2
+  else
+    STATE=$(python3 scripts/vercel_deployments.py --limit 50 2>/dev/null | SHA="$HEAD_SHA" python3 -c '
+import json,os,sys
+want=os.environ["SHA"]
+try: ds=json.load(sys.stdin).get("deployments",[])
+except Exception: ds=[]
+for x in ds:
+    if ((x.get("meta") or {}).get("githubCommitSha") or "")==want:
+        print((x.get("readyState") or x.get("state") or "UNKNOWN")+(" CANCELED" if x.get("state")=="CANCELED" else "")); break
+else: print("NOTFOUND")
+' 2>/dev/null)
+    case "$STATE" in
+      *CANCELED*)
+        echo "ℹ️  ${HEAD_SHA:0:8} 被 ignoreCommand 跳过构建（纯 docs/scripts 提交），线上版本不变，继续复核当前线上版本" >&2 ;;
+      *)
+        echo "❌ ${HEAD_SHA:0:8} 未能在 ${WAIT_TIMEOUT}s 内上线（最后状态 ${STATE:-UNKNOWN}），下面的复核结果不可信" >&2
+        exit 1 ;;
+    esac
+  fi
+fi
 
 python3 - "$SITE" "$JSON" <<'PY'
 import sys, re, json, urllib.request, urllib.error, html
