@@ -20,3 +20,7 @@
 - 目录注册进度：**go4worldbusiness 已于 2026-12-01 注册成功（用户本人完成）**，资料：Weifang Aiming Import & Export Co., Ltd. / sales@tradego-fasteners.com / +86 159 6340 9951 / https://www.tradego-fasteners.com/ ；角色为 Supplier，主营 fasteners。该站免费注册页 `https://www.go4worldbusiness.com/member/new` **无密码字段**（只需邮箱+公司名+电话+验证码），注册后走邮件激活。
 - 剩余三家现状（2026-12-01 实测，含换个浏览器复测）：TradeBoss **整站 503 Service Temporarily Unavailable**，浏览器直开同样 503，全站不可用，等它恢复；Europages / Kompass（外加替代候选 EC21）均为 **Cloudflare 挑战页**（正文空、标题只剩域名、或"正在进行安全验证"），机房 IP 一律被拦，只有本机 ego 的真实出口能过；ExportersIndia 可正常渲染并带 "List Your Business" 入口，是最现实的替代目录。
 - 结论：目录注册的卡点不是浏览器，是对方站的反自动化策略 + 注册页的当场人机验证。可自动化的只有 go4worldbusiness 这一家。
+- 2026-12-01 深夜补测（本机真实出口 + Chrome CDP 实驱动）：
+  - **Europages**：Cloudflare 间歇页已过，账号 **已创建并通过邮箱验证**（sales@tradego-fasteners.com，密码存 ~/.config/tradego/europages-account.txt）。但进入"Create your company profile"后发现**注册国下拉只有欧洲国家**（Åland→Vatican，无 China），中国主体无法在该站建立公司档案 —— 这条路对中国供应商不成立，不再投入。
+  - **TradeBoss**：curl 与浏览器直开均为 `503 Service Temporarily Unavailable`（整站故障，非反爬），等恢复再试。
+  - **EC21**：收件箱里发现 2026-11-30 的"[EC21] Your company profile has been registered"通知 —— 已有 TradeGo Fasteners 企业档案，下一步只差登录补全产品与联系方式，不重复注册。
