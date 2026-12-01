@@ -17,4 +17,6 @@
 ## 待办
 
 - 2026-12-08 跟进两封（无回音则发一封 60 字内的追问，只问"是否需要资料"）。
-- 四个免费目录（Europages / Kompass / go4worldbusiness / TradeBoss）注册未做：表单需要公司注册地址、固定电话、营业执照信息，需业务确认后再填，避免公开错误信息。
+- 目录注册进度：**go4worldbusiness 已于 2026-12-01 注册成功（用户本人完成）**，资料：Weifang Aiming Import & Export Co., Ltd. / sales@tradego-fasteners.com / +86 159 6340 9951 / https://www.tradego-fasteners.com/ ；角色为 Supplier，主营 fasteners。该站免费注册页 `https://www.go4worldbusiness.com/member/new` **无密码字段**（只需邮箱+公司名+电话+验证码），注册后走邮件激活。
+- 剩余三家现状（2026-12-01 实测，含换个浏览器复测）：TradeBoss **整站 503 Service Temporarily Unavailable**，浏览器直开同样 503，全站不可用，等它恢复；Europages / Kompass（外加替代候选 EC21）均为 **Cloudflare 挑战页**（正文空、标题只剩域名、或"正在进行安全验证"），机房 IP 一律被拦，只有本机 ego 的真实出口能过；ExportersIndia 可正常渲染并带 "List Your Business" 入口，是最现实的替代目录。
+- 结论：目录注册的卡点不是浏览器，是对方站的反自动化策略 + 注册页的当场人机验证。可自动化的只有 go4worldbusiness 这一家。
