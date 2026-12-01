@@ -17,8 +17,13 @@ export default function LocalBusinessSchema({}: LocalBusinessSchemaProps) {
       height: 512,
     },
     priceRange: '$$',
+    legalName: 'Weifang Aiming Import & Export Co., Ltd.',
     address: {
       '@type': 'PostalAddress',
+      streetAddress: 'West side of Beiyangtou Village, Taitou Town, Shouguang',
+      addressLocality: 'Weifang',
+      addressRegion: 'Shandong',
+      postalCode: '262735',
       addressCountry: 'CN',
     },
     telephone: '+86-159-6340-9951',

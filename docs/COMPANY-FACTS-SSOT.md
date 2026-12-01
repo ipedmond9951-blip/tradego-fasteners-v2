@@ -8,17 +8,20 @@
 | 字段 | 值 | 状态 |
 |---|---|---|
 | 品牌名 | TradeGo Fasteners | 已确认 |
-| 注册全称 | TradeGo Fasteners Co., Ltd. | 待与营业执照核对 |
+| 注册全称 | Weifang Aiming Import & Export Co., Ltd.（潍坊爱明进出口有限公司） | ✅ 营业执照 |
 | 电话 / WhatsApp | +86 159 6340 9951 | ✅ 已与官网、JSON-LD（`+86-159-6340-9951`）核对一致 |
 | 销售邮箱 | sales@tradego-fasteners.com | ✅ |
 | 备用邮箱 | info@tradego-fasteners.com | 站点未使用，如启用需与 sales@ 分用途 |
 | 官网 | https://www.tradego-fasteners.com | ✅ |
-| 街道地址 | **缺**（站点目前只写 "TradeGo Fasteners Co., Ltd. China"） | ❌ 阻塞目录注册 |
-| 邮编 | **缺** | ❌ |
+| 街道地址 | West side of Beiyangtou Village, Taitou Town, Shouguang, Weifang, Shandong | ✅ |
+| 邮编 | 262735（寿光市台头镇，寿光市政府官网口径） | ✅ |
 | 营业时间 | 周一至周六 09:00–18:00 (Asia/Shanghai) | 已在 JSON-LD |
 
-**待补两项**：注册地址（省/市/区/街道门牌 + 邮编）、营业执照上的公司全称。
-补齐后需同步 5 处：官网联系页、`OrganizationSchema`、`LocalBusinessSchema`、四个 B2B 目录、Google Business Profile（若做本地包）。
+**主体信息**：统一社会信用代码 91370783MA7LAGDP41；法定代表人 张明；成立 2022-03-24；注册资本 20 万元；经营范围含货物/技术进出口、五金产品销售（批发业）。
+已完成同步：官网联系页（10 语种）、`OrganizationSchema`、`LocalBusinessSchema`、`public/llms.txt`。
+待做：四个 B2B 目录、Google Business Profile（若做本地包）。
+
+> ⚠️ 口径张力（需业务定夺，我没动）：站点长期表述为「2004 年成立的制造商、自有工厂、年产 5 万吨」，而营业执照主体是 2022 年成立的进出口贸易公司、经营范围无生产。对外说法建议二选一：①「TradeGo 品牌自 2004 年做紧固件出口，现由潍坊爱明进出口有限公司运营，生产由我们在山东的合作工厂完成」；②提供真正的生产主体名称与执照，一并挂上去。
 
 ## 商务口径（与 public/llms.txt 的 Canonical numbers 一致）
 

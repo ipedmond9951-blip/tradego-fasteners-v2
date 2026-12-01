@@ -142,8 +142,9 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="font-semibold text-lg mb-3">{t(loc, 'contact.officeAddress')}</h3>
-                <p className="text-gray-700">TradeGo Fasteners Co., Ltd.</p>
-                <p className="text-gray-600">China</p>
+                <p className="text-gray-700">{t(loc, 'contact.legalName')}</p>
+                <p className="text-gray-600">{t(loc, 'contact.addressLine')}</p>
+                <p className="text-gray-600 mt-2">+86 159 6340 9951 · sales@tradego-fasteners.com</p>
               </div>
               <div>
                 <h3 className="font-semibold text-lg mb-3">{t(loc, 'contact.shipping')}</h3>

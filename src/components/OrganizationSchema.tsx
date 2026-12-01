@@ -36,8 +36,13 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
       value: '50000000',
       unitCode: 'USD',
     },
+    legalName: 'Weifang Aiming Import & Export Co., Ltd.',
     address: {
       '@type': 'PostalAddress',
+      streetAddress: 'West side of Beiyangtou Village, Taitou Town, Shouguang',
+      addressLocality: 'Weifang',
+      addressRegion: 'Shandong',
+      postalCode: '262735',
       addressCountry: 'CN',
     },
     contactPoint: {

@@ -40,6 +40,11 @@ MARKUP = re.compile(r"(no trading markup|无贸易加价|ohne Handelsmarge|sem m
 # 允许语境：写"可按订单申请/on request 的检验"不算过界
 ALLOW = re.compile(r"(可按订单|请办理|按订单申请|申請|ご注文|against your order|against the order|requirements of your order|requirements of their order|按订单要求|требования заказа|меңгер|विनिर्देश|وفق متطلبات|по запросу|अनुरोध|عند الطلب|मांग|申请办理)", re.I)
 
+# 2026-12-01 用户提供营业执照：注册地址成为对外唯一 NAP，地名口径从"只写 China"
+# 放宽到"注册地址这一处可以写全"。除下列语境外的地名表述仍按 geo 规则拦下——
+# 文章正文里不允许出现零散城市/省份声称（历史上出过 Hebei / Shenzhen 互相打架）。
+ALLOW_ADDR = re.compile(r"(262735|Aiming Import|Beiyangtou|北洋头|addressLine|legalName|streetAddress|addressLocality|addressRegion)")
+
 RULES = [("cert", CERT), ("cert-avail", CERT_AVAIL), ("cert-neg", NEG), ("geo", GEO), ("dupgeo", DUP), ("factory", FACTORY), ("markup", MARKUP)]
 
 # 2026-11-27 用户确认：TradeGo 就是工厂直供（自有工厂直供口径，符合事实）。
@@ -70,7 +75,7 @@ def main():
         except Exception:
             continue
         for i, line in enumerate(lines, 1):
-            if ALLOW.search(line):
+            if ALLOW.search(line) or ALLOW_ADDR.search(line):
                 continue
             if HERO_DIRECT.search(line) and FACTORY.search(line):
                 continue
