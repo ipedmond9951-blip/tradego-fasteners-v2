@@ -6,6 +6,16 @@ set -uo pipefail
 FORCE="${DEPLOY_FORCE:-0}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 
+# bare-push-audit 2026-12-02: 谁绕过 deploy-flush.sh 直接推 main，先记账（不拦截）
+# 目的：12-02 00:07 出现过裸推导致"构建 READY 但没 promote"，先定位来源再决定是否硬拦
+if [ "${DEPLOY_FLUSH_TOKEN:-}" != "deploy-flush" ] && [ "${1:-}" = "origin" ]; then
+  mkdir -p "$ROOT/logs" 2>/dev/null || true
+  printf '%s\tppid=%s\t%s\tsha=%s\n' \
+    "$(date '+%F %T')" "${PPID:-?}" \
+    "$(ps -o comm= -p "${PPID:-$$}" 2>/dev/null | tr -d ' ')" \
+    "$(git rev-parse --short=8 HEAD 2>/dev/null)" >> "$ROOT/logs/bare-push.log" 2>/dev/null || true
+fi
+
 # 品牌资产体检（2026-11-25 加，fail-closed，毫秒级）：favicon 的 PNG 帧不是 RGBA 会让
 # Turbopack 直接中止构建（当天挂了两次生产部署）。这一步不受 DEPLOY_FORCE 影响，
 # 也不该被绕过——它不是预算/排队问题，是“推上去必然炸”。

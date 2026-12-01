@@ -73,6 +73,13 @@ if [ -n "$PREV_SHA" ] && git cat-file -e "$PREV_SHA" 2>/dev/null; then
   [ -z "$(git diff --name-only "$PREV_SHA"..HEAD -- content src public next.config.ts package.json 2>/dev/null)" ] && WILL_BUILD=0
 fi
 
+# 零点窗口让路 2026-12-02: 00:00-01:00(CST) 留给零点定时任务，守护进程本轮不抢当日第 1 次额度
+# 调用方是 launchd 守护进程时由 plist 传 DEPLOY_CALLER=daemon
+if [ "${DEPLOY_CALLER:-}" = "daemon" ] && [ "$(TZ=Asia/Shanghai date +%H%M)" -lt 0100 ]; then
+  echo "$LOG_PREFIX ⏸ 零点窗口留给零点定时任务，守护进程本轮跳过"
+  exit 0
+fi
+
 if [ "$FORCE" -eq 0 ]; then
   if [ "$WILL_BUILD" -eq 0 ]; then
     COUNT_FILE="logs/deploy-pushless.json"
@@ -121,7 +128,7 @@ if [ "$FORCE" -eq 1 ] && [ "$WILL_BUILD" -eq 1 ]; then
 fi
 [ "$WILL_BUILD" -eq 0 ] && PUSH_ENV="$PUSH_ENV DEPLOY_PUSHLESS=1"
 
-if ! env $PUSH_ENV git push -q origin main; then
+if ! env $PUSH_ENV DEPLOY_FLUSH_TOKEN=deploy-flush git push -q origin main; then
   echo "$LOG_PREFIX ❌ push 失败"
   exit 1
 fi
