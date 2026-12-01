@@ -237,3 +237,17 @@ gh api -X PATCH /repos/<owner>/fastener-spec-sheets -f homepage="<pages url>"
 6. 提交成功标志：跳到 `productmanage.do?xcase=success&prodId=xxx`，产品列表出现“待审核”。**展示厅 `made-in-china.com/showroom/<id>` 在产品/公司信息审核通过前是 404，不要提前写进外链台账当已上线。**
 
 **免费账号额度**：20 条产品、15 个二级目录；每日更新 30 次。
+
+**批量发产品的稳定套路（2026-12-01 实测一轮 5 条）**
+
+每条固定 3 次调用：
+1. `goto productmanage.do?xcase=add` → 点 `[name=searchKeyword]` 打字 → 点「搜索」→ 在结果里按 `innerText` 精确匹配二级目录全名 → 点该行 → 点可见的「选择」。
+2. 一次 evaluate 填完：`prodName`(textarea)/`prodKeyword0`(textarea)/`prodModel`/`prodStandard`/`prodTrademark`/`prodOrigin`/`prodPacking`/`prodProductivity`，`fobPriceType=1` 点 radio，`prodPaymentType=1`(T/T) 勾选，CKEditor 写 `iframe.cke_wysiwyg_frame` 的 body，再写 `prodMinimumOrderOfLadder/prodPriceNewOfLadder/prodStockNewOfLadder`。
+3. 点 `.J-port` 打字 `Qingdao` → 点联想项「Qingdao/青岛」（隐藏域变 61314）→ 点 `agreeTerms` 的 label → 点「提交」→ URL 变 `xcase=success&prodId=...` 即成功。
+
+**结果（2026-12-01 22:00）**：5 条产品全部提交成功，首条 20 分钟内即「审核通过 / 展示中」，其余 4 条待审核；**展示厅从 404 变 200 并可被索引**，标题自动生成为「Drywall Screws Manufacturer, Self Drilling Screws, Ibr Roofing Nails Supplier - Weifang Aiming Import and Export Co., Ltd.」。
+
+**两个新发现**
+1. **无主图也能过审**：本轮 5 条均未成功传图（ego 下文件选择对话框无法程序化），首条照样审核通过。图片建议后续用真实文件对话框补，不阻塞上线。
+2. **官网外链暂未展示**：`comHomepage` 已存 `https://www.tradego-fasteners.com`，但展示厅 HTML 里既无 `Website` 字段也无该域名。需要确认是“免费版不显示”还是“公司信息未通过审核后才显示”，在确认前台账不得记为 “含官网外链”。
+3. **标题出现 “Manufacturer”**：展示厅 SEO 标题由平台按产品自动生成，写成 “Drywall Screws Manufacturer …”。执照经营范围无制造，这是平台自动措辞，暂不可控；若要改需在展示厅设置里改公司名/主营，或升级会员。
