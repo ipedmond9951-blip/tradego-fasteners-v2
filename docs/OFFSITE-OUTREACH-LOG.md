@@ -34,3 +34,10 @@
 - 6 条产品：Hex Bolts and Nuts HDG Zinc Plated / Washers and Spring Washers Carbon Steel / Self Drilling Screws C1022 Zinc Plated / Anchor Bolts and U Bolts Hot Dip Galv / Welding Electrodes E6013 and E7018 / Threaded Rods DIN 975 M6-M30
 - 坑：产品名只允许 a-z A-Z 0-9 _ - 空格 % & , ` +，点号和斜杠会被判非法（"Grade 8.8"、"DIN 931/934" 全都过不去）；城市默认按 IP 填了 Los Angeles，要改成 Shouguang
 - 待补：产品图片、价格、详细规格（后台提示 6 条产品均缺）
+
+### 2026-12-02 补价尝试（未完）
+
+- 页面：members.exportersindia.com/manage_my_products.php?srch_catg_ty=without_price
+- 行内 `price1/price2/quantity_text` 全部可写，6 行逐行点 Save 后重新加载仍是 "Showing 1-6 of total 6"，价格未落库
+- 判断：行内保存依赖 price_unit / price_measure 两个自绘挂件（无 select 选项、无可提交表单 action），纯 DOM 赋值不会进入它的提交流程
+- 下一步走 my.exportersindia.com/add_product.php 的单品表单，或直接在后台人工补一次再看接口
