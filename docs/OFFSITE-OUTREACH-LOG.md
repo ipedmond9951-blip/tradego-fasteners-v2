@@ -58,3 +58,9 @@
 - **仍缺**：产品图片 6 条、详细描述 6 条。单品编辑页 `add_product.php?member_classified_slno=<id>` 是两步表单（Products/Service Details → Specification/Additional Details），描述用 TinyMCE iframe（`#detail_ifr`），图片用 `#browseInputDefaultText` → `add_show_manage_products_img_func()`。
   - 试过三种写法均**未落库**（提交后重载 Product Score 仍 0%、Description 仍空、Without Photo/Description 仍 6）：① 直接改 iframe `body.innerHTML`；② `tinymce.get()[0].setContent()` 再点 Next（能进第二步并弹出 Submit，但提交后描述丢失）；③ `setInputFiles` 传图（页面能出缩略图预览、Score 临时涨到 35%，提交后归零）。
   - 定性：该页的保存接口对描述/图片另有一套 temp token 流程（Quick Add 行的上传会写 `quick_upload_temp_slno`，实测拿到 7741281，说明上传端点本身是通的），单品编辑页没有把 temp token 串回去。**结论：图片与描述暂不走自动化，留给后台人工补，或改天用 Quick Add 新开产品的方式带图重建。**
+
+### 2026-12-01 夜间复测：EC21 / TradeKey
+
+- **EC21**：`https://www.ec21.com/` 仍是 `Just a moment...` + "Performing security verification"，出口为美国本机真实 IP，连续多轮等待与刷新不落地。判定为站点侧风控硬墙，暂停，等它自己放行再试，不再消耗时间。
+- **TradeKey**：注册页 `https://www.tradekey.com/index.html?action=signup_signup1` 可正常渲染（无 Cloudflare），字段为 seller 单选 + country（有 China=38）+ firstname + email + password + pass_check + company + product + phone1（国家码，只读，选 China 后自动 86）+ phone3（手机号）+ `#code`。**卡在图形验证码**：`img` 指向 `functions/generateimage/generateimage.php?id=...`，扭曲度极高、字形粘连（同一 id 刷新不变，reload 才换），肉眼识别两次均被判 `Invalid verification code`。已放弃自动过码，记为**需人工过码**的一次性注册（人眼一次即可，注册后账号可复用）。
+- 其余候选：ecplaza.net 直接 `ERR_CONNECTION_CLOSED`；made-in-china 的 `/join/join_free.jsp` 已下线（返回 "information is not available"），需从其首页 Join Free 新入口再找。
