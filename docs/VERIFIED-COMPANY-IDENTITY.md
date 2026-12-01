@@ -21,15 +21,20 @@
 ## 二、必须遵守的口径约束
 
 1. **企业类型**：所有实名平台选“贸易公司/进出口商”。选“制造商”会触发生产许可、工厂审核，反而通不过。
-2. **成立年份**：平台表单一律填 2022（执照可核）。站内现有 “founded 2004” 表述与执照不一致，属待统一项，见第三节。
+2. **成立年份**：平台表单一律填 2022（执照可核）；站内一律表述为“工厂 2004 起、出口主体 2022 年成立”，见第三节。
 3. **规模/产能**：可用“101-200 人、年产若干”这类自有数据，但不得写“大型工厂、千人规模、自有冶炼”等与 20 万注册资本 + 贸易主体明显冲突的说法。
 4. **认证/资质**：执照与 ISO 等认证要分开说；没有的认证一个字都不写。
 
-## 三、待统一项：站内 “founded 2004”
+## 三、已裁定：站内 “founded 2004” 的口径（2026-12-01 老板确认）
 
-- 现状：`src/app/[locale]/llms.txt/route.ts`（8 语种）、`src/app/[locale]/faq/page.tsx`、`src/components/OrganizationSchema.tsx`、`AboutPageSchema.tsx`、`TeamCard.tsx`、`src/lib/statisticsI18n.ts`、`src/i18n/*.json` 共 40+ 处写 2004 / 成立于 2004。
-- 冲突点：执照成立日期 2022-03-24，平台审核会拿执照比。
-- 处置：**待老板一句确认**——
-  - 若 2004 = 工厂/前身开始做紧固件的年份 → 统一改成「工厂 2004 年起生产紧固件，出口主体潍坊爱明 2022 年注册」，Schema 里 `foundingDate` 保留 2004、另加 `legalName`；
-  - 若不是 → 全站改 2022，删除所有 “20 年经验” 类衍生表述。
-- 在确认前：**平台侧一律按执照填 2022**，站内文案暂不动（避免在未核实的情况下改动品牌主张）。
+**裁定：2004 = 工厂开始生产紧固件的年份；2022 = 出口法人主体（潍坊爱明进出口有限公司）成立年份。** 两者都要说，且必须说清楚各自指代。
+
+执行口径（已全量落地）：
+
+- 对外一句话模板（中文）：`工厂自 2004 年起生产紧固件，2022 年成立的外贸主体负责出口。`
+- 英文：`Its factory has manufactured fasteners since 2004, and the export entity — Weifang Aiming Import and Export Co., Ltd. — was established in 2022.`
+- `OrganizationSchema` / `AboutPageSchema` 的 `foundingDate` 一律 **2022**（与执照、`legalName` 对齐，避免结构化数据自相矛盾）；2004 只作为“工厂制造起点”出现在正文文案里，不进 `foundingDate`。
+- 已改位置：`llms.txt/route.ts`（10 语种）、`faq/page.tsx`（10 语种）、`OrganizationSchema.tsx`、`AboutPageSchema.tsx`、`TeamCard.tsx`、`statisticsI18n.ts`（10 语种）、`i18n/{en,zh,es,fr}.json`、`content/articles/` 下 2 篇长文（`china-fastener-supplier-price-list-guide`、`china-iso-9001-fastener-manufacturer-directory`，各 10 语种）。
+- 保留 `since 2004` 的两处不是“成立”而是“供货历史”（`south-africa-fastener-market-guide`、`buy-construction-fasteners-wholesale-china`），语义与“工厂 2004 起”一致，不改。
+- 内容契约闸门禁止中文正文出现具体地名绑定（`geo-leak`：潍坊），所以中文改写版用“2022 年成立的外贸主体”而非“潍坊爱明”。
+- 平台表单（MIC 等）仍填 **2022**，不受本条影响。

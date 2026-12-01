@@ -21,7 +21,7 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
     image: 'https://www.tradego-fasteners.com/images/factory.jpg',
     description: pick(orgCopy.description, locale),
     slogan: pick(orgCopy.slogan, locale),
-    foundingDate: '2004',
+    foundingDate: '2022',
     foundingLocation: {
       '@type': 'Place',
       name: 'China',

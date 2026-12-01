@@ -21,16 +21,16 @@ const titles: Record<string, string> = {
 }
 
 const descriptions: Record<string, string> = {
-  en: '18 direct answers on fastener materials, finishes, MOQ, lead times and sea freight to Durban, Beira, Mombasa and Lagos, from a China-based manufacturer exporting to 20+ African markets since 2004.',
-  zh: '18 个直接答案：材质、表面处理、起订量、交期，以及到德班、贝拉、蒙巴萨、拉各斯的海运时效。2004 年起向 20+ 非洲市场出口的中国制造商作答。',
-  es: '18 respuestas directas sobre materiales, acabados, MOQ, plazos y flete marítimo a Durban, Beira, Mombasa y Lagos, de un fabricante chino que exporta a más de 20 mercados africanos desde 2004.',
-  fr: '18 réponses directes sur les matériaux, finitions, MOQ, délais et fret maritime vers Durban, Beira, Mombasa et Lagos, par un fabricant chinois exportant vers plus de 20 marchés africains depuis 2004.',
-  ar: '18 إجابة مباشرة عن المواد والتشطيبات والحد الأدنى للطلب ومُهل التسليم والشحن البحري إلى ديربان وبيرا ومومباسا ولاغوس، من مُصنّع صيني يُصدّر إلى أكثر من 20 سوقًا أفريقية منذ 2004.',
-  pt: '18 respostas diretas sobre materiais, acabamentos, MOQ, prazos e frete marítimo para Durban, Beira, Mombasa e Lagos, de um fabricante chinês que exporta para mais de 20 mercados africanos desde 2004.',
-  ru: '18 прямых ответов о материалах, покрытиях, MOQ, сроках и морской доставке в Дурбан, Бейру, Момбасу и Лагос — от китайского производителя, экспортирующего в более чем 20 африканских рынков с 2004 года.',
-  ja: '材料・表面処理・MOQ・納期・ダーバン／ベイラ／モンバサ／ラゴス向け海上輸送について、2004年からアフリカ20以上の市場へ輸出する中国メーカーによる18の直接回答。',
-  de: '18 direkte Antworten zu Werkstoffen, Oberflächen, MOQ, Lieferzeiten und Seefracht nach Durban, Beira, Mombasa und Lagos – von einem chinesischen Hersteller, der seit 2004 in über 20 afrikanische Märkte exportiert.',
-  hi: 'सामग्री, फिनिश, MOQ, लीड टाइम और डरबन, बेरा, मोम्बासा, लागोस तक समुद्री मालभाड़े पर 18 सीधे उत्तर — 2004 से 20+ अफ्रीकी बाज़ारों में निर्यात करने वाले चीन स्थित निर्माता से।',
+  en: '18 direct answers on fastener materials, finishes, MOQ, lead times and sea freight to Durban, Beira, Mombasa and Lagos, from a China-based factory that has made fasteners since 2004 and now exports through its 2022-established trading entity to 20+ African markets.',
+  zh: '18 个直接答案：材质、表面处理、起订量、交期，以及到德班、贝拉、蒙巴萨、拉各斯的海运时效。工厂自 2004 年起生产紧固件，由 2022 年成立的潍坊爱明出口到 20+ 非洲市场，由此作答。',
+  es: '18 respuestas directas sobre materiales, acabados, MOQ, plazos y flete marítimo a Durban, Beira, Mombasa y Lagos, de una fábrica china que produce fijaciones desde 2004 y exporta a más de 20 mercados africanos a través de su entidad exportadora creada en 2022.',
+  fr: '18 réponses directes sur les matériaux, finitions, MOQ, délais et fret maritime vers Durban, Beira, Mombasa et Lagos, par une usine chinoise qui fabrique des fixations depuis 2004 et exporte vers plus de 20 marchés africains via son entité exportatrice créée en 2022.',
+  ar: '18 إجابة مباشرة عن المواد والتشطيبات والحد الأدنى للطلب ومُهل التسليم والشحن البحري إلى ديربان وبيرا ومومباسا ولاغوس، من مصنع صيني ينتج المثبتات منذ 2004 ويُصدّر عبر شركته المصدّرة المؤسسة عام 2022 إلى أكثر من 20 سوقًا أفريقية.',
+  pt: '18 respostas diretas sobre materiais, acabamentos, MOQ, prazos e frete marítimo para Durban, Beira, Mombasa e Lagos, de uma fábrica chinesa que produz fixadores desde 2004 e exporta para mais de 20 mercados africanos por meio de sua entidade exportadora criada em 2022.',
+  ru: '18 прямых ответов о материалах, покрытиях, MOQ, сроках и морской доставке в Дурбан, Бейру, Момбасу и Лагос — от китайского завода, выпускающего крепёж с 2004 года и экспортирующего через свою экспортную компанию, основанную в 2022 году, более чем на 20 африканских рынков.',
+  ja: '材料・表面処理・MOQ・納期・ダーバン／ベイラ／モンバサ／ラゴス向け海上輸送について、2004年から締結部品を製造し、2022年設立の輸出主体を通じてアフリカ20以上の市場へ輸出する中国工場による18の直接回答。',
+  de: '18 direkte Antworten zu Werkstoffen, Oberflächen, MOQ, Lieferzeiten und Seefracht nach Durban, Beira, Mombasa und Lagos – von einem chinesischen Werk, das seit 2004 Verbindungselemente fertigt und über seine 2022 gegründete Exportgesellschaft in über 20 afrikanische Märkte exportiert.',
+  hi: 'सामग्री, फिनिश, MOQ, लीड टाइम और डरबन, बेरा, मोम्बासा, लागोस तक समुद्री मालभाड़े पर 18 सीधे उत्तर — 2004 से फास्टनर बनाने वाले और 2022 में स्थापित निर्यात इकाई के ज़रिए 20+ अफ्रीकी बाज़ारों में निर्यात करने वाले चीन स्थित कारखाने से।',
 }
 
 const extraLinks: Record<string, { industry: string; products: string; contact: string }> = {
