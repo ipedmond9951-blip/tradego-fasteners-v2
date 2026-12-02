@@ -28,6 +28,8 @@ while [ $# -gt 0 ]; do
   esac; shift
 done
 [ -z "$SHA" ] && SHA=$(git rev-parse HEAD)
+# --sha 传短号时统一展开成 40 位：Vercel 返回的是全号，短号比不中会一直 NOTFOUND 到超时
+SHA=$(git rev-parse --verify "${SHA}^{commit}" 2>/dev/null || echo "$SHA")
 
 echo "[promote-wait $(date '+%F %T')] 等待提交 ${SHA:0:8} 构建完成（超时 ${TIMEOUT}s）" >> "$LOG"
 
