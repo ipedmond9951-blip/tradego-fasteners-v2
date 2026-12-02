@@ -5,7 +5,7 @@
 // 改为 route handler + force-static: 构建时就生成一份静态 XML, 之后由 CDN 直接返回,
 // 内容仍是同一份逻辑(文章/产品/标准/市场/分类页全量), SEO 侧零损失。
 import { locales } from '@/i18n'
-import { getIndexableSlugs, getAllArticles, isThinForLocale } from '@/lib/articles'
+import { getIndexableSlugs, getAllArticles, isIndexableForLocale } from '@/lib/articles'
 import { getFreshness } from '@/lib/freshness'
 import { allProducts } from '@/lib/products'
 import { markets } from '@/lib/markets'
@@ -62,9 +62,10 @@ function buildEntries(): Entry[] {
     }
 
     for (const slug of articleSlugs) {
-      // 该语种正文只有摘要级时不出现在 sitemap（页面同时 robots:noindex），避免薄内容占抓取预算
+      // 与页面 robots 同源判据：薄稿 / 该语种空壳一律不进 sitemap（页面同时 noindex），
+      // 避免薄内容占抓取预算，也避免 sitemap 与 hreflang 互相打架（2026-12-02 统一）
       const article = articleBySlug.get(slug)
-      if (article && isThinForLocale(article, locale)) continue
+      if (article && !isIndexableForLocale(article, locale)) continue
       const encodedSlug = encodeURIComponent(slug)
       // 文章 lastmod 用真实更新日（freshness 缓存，git 最后提交与 JSON 字段取较晚者）；
       // 不再用构建时间戳冒充。缓存缺失时回退文章 JSON 日期，最后才退到构建日。

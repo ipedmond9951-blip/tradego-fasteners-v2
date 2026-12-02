@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import { permanentRedirect, notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
-import { getAllSlugs, getArticleBySlug, getRelatedByCategory, getArticleTitle, humanizeSlug, isThinArticle, isThinForLocale } from '@/lib/articles'
+import { getAllSlugs, getArticleBySlug, getRelatedByCategory, getArticleTitle, humanizeSlug, indexableLocales, isIndexableForLocale, isThinArticle } from '@/lib/articles'
 import { type Locale, t, locales } from '@/i18n'
 import type { ArticleSection } from '@/lib/articles'
 import ShareButtons from '@/components/ShareButtons'
@@ -98,7 +98,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title,
     description: desc,
     // 2026-11-26: 不再输出 meta keywords（Google 忽略，属噪音）；JSON-LD 的 keywords 属性保留
-    ...(isThinArticle(article) || isThinForLocale(article, locale) ? { robots: { index: false, follow: true } } : {}),
+    ...(!isIndexableForLocale(article, locale) ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: fullTitle,
       description: rawDesc,
@@ -108,12 +108,18 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       authors: ['TradeGo Fasteners'],
       images: [{ url: `${SITE_URL}${article.image}`, width: 1200, height: 630, alt: rawTitle }],
     },
+    // 2026-12-02: hreflang 只指向真正可索引的语种。原先无条件输出 10 个语种 + x-default，
+    // 会把 noindex 的空壳页（如 8 篇日语完整度 <20% 的文章）也声明成"同一内容的语言版本"，
+    // 属于明确冲突；Google 遇到指向 noindex 的 hreflang 会打折整组信号。
     alternates: {
       canonical: `${SITE_URL}/${locale}/industry/${slug}/`,
-      languages: Object.fromEntries([
-        ['x-default', `${SITE_URL}/en/industry/${slug}/`],
-        ...locales.map(l => [l, `${SITE_URL}/${l}/industry/${slug}/`])
-      ]),
+      languages: (() => {
+        const ok = indexableLocales(article, locales)
+        const map: Record<string, string> = {}
+        if (ok.includes('en')) map['x-default'] = `${SITE_URL}/en/industry/${slug}/`
+        for (const l of ok) map[l] = `${SITE_URL}/${l}/industry/${slug}/`
+        return map
+      })(),
     },
     twitter: {
       card: 'summary_large_image',

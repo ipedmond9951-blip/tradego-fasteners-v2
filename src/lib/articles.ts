@@ -121,6 +121,22 @@ export function isThinForLocale(article: Article, locale: string): boolean {
   return localeCharCount(article, locale) < 800
 }
 
+/**
+ * 该语种版本是否可以进索引。文章级薄稿（<300 词）与语种级空壳（完整度 <20% 且本地正文 <800 字符）
+ * 都会 robots:noindex，那么它也不能出现在任何页面的 hreflang 与 sitemap 里 ——
+ * 指向 noindex 的 hreflang 是明确的冲突信号，Google 会整组忽略。
+ */
+export function isIndexableForLocale(article: Article, locale: string): boolean {
+  if (article.redirectTo) return false
+  if (isThinArticle(article)) return false
+  return !isThinForLocale(article, locale)
+}
+
+/** 可进索引的语种列表，供 hreflang 与 sitemap 共用，避免两处判据漂移。 */
+export function indexableLocales(article: Article, all: readonly string[]): string[] {
+  return all.filter((l) => isIndexableForLocale(article, l))
+}
+
 /** Stub articles (title + one-line summary only) should not be indexed and should not claim a read time. */
 export function isThinArticle(article: Article, minWords = 300): boolean {
   return countArticleWords(article) < minWords

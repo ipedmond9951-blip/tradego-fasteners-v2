@@ -381,6 +381,37 @@ def check_article(path, project_dir):
                 issues.b("llm-residue", f"{field_path} 含生成残渣（{name}）")
                 break
 
+    # 6.3 英文照搬：非英语正文里出现与本节英文原文逐字相同的长段（≥8 词片段重合 ≥70%）。
+    #     这类整段英文会直接显示给西/法/德/俄/日读者（2026-12-02 在 tunisia 的 ja/ru 上实锤：
+    #     ja 88%、ru 46% 正文是英文原文）。用逐字比对判定，不受语言脚本影响，不会误伤德语、西语。
+    def _shingles(words_list, n=8):
+        return {" ".join(words_list[i:i + n]) for i in range(len(words_list) - n + 1)}
+
+    for i, s in enumerate(sections):
+        if not isinstance(s, dict):
+            continue
+        body = s.get("body") or {}
+        en_raw = body.get("en")
+        if not isinstance(en_raw, str):
+            continue
+        en_sh = _shingles(re.findall(r"[a-z][a-z'\u2019-]*", strip_html(en_raw).lower()))
+        if not en_sh:
+            continue
+        for lg, text in body.items():
+            if lg == "en" or not isinstance(text, str):
+                continue
+            for chunk in re.split(r"(?<=</p>)", text):
+                plain = re.sub(r"\s+", " ", strip_html(chunk)).strip()
+                if len(plain) < 300:
+                    continue
+                mine = _shingles(re.findall(r"[a-z][a-z'\u2019-]*", plain.lower()))
+                # 拉丁词太少时（如日语/印地语的数据表里只有几个英文缩写）重合率没有意义
+                if len(mine) < 40:
+                    continue
+                share = len(mine & en_sh) / len(mine)
+                if share >= 0.7:
+                    issues.w("en-copy", f"sections[{i}].body.{lg} 整段与英文原文重合 {share:.0%}: '{plain[:50]}…'")
+
     if en_body_words and en_body_words < MIN_EN_BODY_WORDS:
         if STRICT:
             issues.b("body-size", f"英文正文 {en_body_words} 词 < 门槛 {MIN_EN_BODY_WORDS}")
