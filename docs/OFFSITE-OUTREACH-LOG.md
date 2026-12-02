@@ -152,3 +152,28 @@
 - **本轮刻意不做登录**：出口还是美国 IP，此刻登录只会再触发一次 fraudwatch 告警、把解封往后推。等解封回信后再登录，且登录前先关 `scripts/net-us.sh`。
 - **ExportBureau**：仍零来信；自 12-01 提交起约 12 小时，**未达 48 小时判定线**，继续等，不重提交。
 - 下一步（48h 后）：① fraudwatch 仍无回信 → 追一封到 `contactus@tradekey.com` 并抄 fraudwatch；② ExportBureau 超 48h 无消息 → 改 `info@exportbureau.com` 或站内重提一次。
+
+### 2026-12-02 站外信源扩容：GitHub Pages 从 9 页扩到 12 页（全站补结构化数据）
+
+**判断**：注册型目录全部卡在人工审核＋反爬，短期拿不到可引用页；唯一"完全可控、当天上线、可被 AI 抓取"的资产是 GitHub Pages。所以动作从"再开一个待审目录号"转向"把可控页做成品类规格库"。
+
+**新增 3 页（补的是三条已有业务线在全站的空白）**
+
+- `threaded-rods.html` — DIN 975 全牙条 vs DIN 976-1 双头螺柱（这是报价最容易错的地方）、M6–M30 粗牙螺距、4.8/8.8/10.9 名义抗拉值表、热镀锌需配过攻螺母、交付检验 4 条。
+- `welding-electrodes.html` — E6013 金红石 vs E7018 低氢（差别是氢不是数字）、Φ2.5–5.0 电流区间表、E7018 复烘 300–350 ℃/1h 与暴露时限、镀锌件焊接除锌 25 mm 与锌蒸气、到货检验（涂层偏心、批号、质保书）。
+- `surface-finishes.html` — HDG(ISO 1461) / 电镀锌(ISO 4042) / 锌铝涂层(ISO 10683) / 不锈钢 A2-A4 四系统对照：厚度 µm、NSS 红锈小时、螺纹过攻、10.9 氢脆烘焙、近海 20 km 与热带选型。这是"非洲沿海用什么紧固件"这类 AI 高频问题的直接答案页。
+
+**全站统一动作**
+
+- 12 页全部加 `rel=canonical` + `TechArticle` JSON-LD（index 用 `CollectionPage`），publisher 内嵌 Organization（法定全称 / 2022 成立 / 262735 地址 / 电话 / 邮箱），与 `company-profile.html` 的 Organization 同一 NAP 口径。
+- 导航栏、`index.html` 清单、`llms.txt`（含产品线补 threaded rods / welding electrodes）、`sitemap.xml`（9→12 条，带 lastmod）全部对齐。
+- 内链：bolts-nuts / washers / anchors 各加 1–2 条指向新页，避免新页成孤岛。
+
+**上线核验**
+
+- commit `bb0f5ff`，push 到 `ipedmond9951-blip/fastener-spec-sheets` main。
+- 线上回读 5 个代表页全部 `200` 且标题正确（index / threaded-rods / welding-electrodes / surface-finishes / company-profile）。
+- IndexNow 双通道（api.indexnow.org、www.bing.com）提交 12 个 URL，均 `200`。
+- 结构自检：12 页 JSON-LD 全部可解析、head/header/table 标签闭合、无"20 年制造并出口"类禁句。
+
+**下一步**：观察 3–7 天 Bing 收录（`site:` + 页面指纹）；再把 6 条 ExportersIndia 产品线里仍无对应页的（自攻钉/膨胀螺栓已有）逐条对齐；目录侧仍等 TradeKey / ExportBureau / 冷邮件三处回音。
