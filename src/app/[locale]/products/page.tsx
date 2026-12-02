@@ -7,6 +7,7 @@ import { navLabels, pick } from '@/lib/uiCopy'
 import { clampDescription } from '@/lib/seo'
 import ProductsContentSection from '@/components/ProductsContentSection'
 import StatisticsSection from '@/components/StatisticsSection'
+import SpecSheetsSection from '@/components/SpecSheetsSection'
 
 import { allProducts } from '@/lib/products'
 const productText: Record<string, Record<string, string>> = {
@@ -92,6 +93,9 @@ export default async function ProductsPage({ params }: { params: Promise<{ local
 
       {/* Unique Content Section - Helps with SEO indexing */}
       <ProductsContentSection locale={locale} />
+
+      {/* 自有规格页（GitHub Pages）：整库入口，给爬虫一条到 12 页规格库的路径 */}
+      <SpecSheetsSection locale={locale} />
 
       {/* 2026-11-26 P2-11: 列表页不再批量输出 Product/Offer 标记——详情页不展示价格、
           站点口径禁写具体报价、无真实库存，offers/price 断言与可见内容不一致，整块移除。 */}

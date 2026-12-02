@@ -12,6 +12,7 @@ import { productGuides } from '@/lib/productGuides'
 import { siblingsOf, categoryOf } from '@/lib/productCategories'
 import ProductBuyingNotes from '@/components/ProductBuyingNotes'
 import { productAsideCopy, navLabels } from '@/lib/uiCopy'
+import { specSheetFor, specSheetCopy } from '@/lib/specSheets'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
@@ -70,6 +71,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const name = pick(productNames[slug], locale)
   const desc = productDescriptions[slug]?.[locale] || productDescriptions[slug]?.en || ''
   const label = (key: string) => pick(uiLabels[key], locale)
+  const sheet = specSheetFor(slug)
+  const sheetCopy = specSheetCopy[locale] || specSheetCopy.en
   const sidebarNote = {
     en: 'SGS/BV inspection on request factory, FOB Qingdao / Tianjin. Sample orders and mixed containers accepted.',
     zh: '按 SABS 1195 / DIN / ISO 规格生产，FOB 青岛 / 天津。接受样品单与混柜装载。',
@@ -257,6 +260,22 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
           {/* 采购决策深化：标准、材质、包装装载、质检、单证、报价要素 */}
           <ProductBuyingNotes specs={product.specs} locale={locale} />
+
+          {/* 出站到自有规格页（GitHub Pages）：给 AI 一条从产品页走到带完整 NAP 的规格页的路径 */}
+          {sheet && (
+            <section className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+              <h2 className="text-lg font-bold text-gray-900 mb-2">{sheetCopy.heading}</h2>
+              <p className="text-sm text-gray-600 mb-3">{sheetCopy.note}</p>
+              <a
+                href={sheet.href}
+                className="text-primary-800 underline underline-offset-2"
+                rel="noopener"
+                target="_blank"
+              >
+                {sheet.title}
+              </a>
+            </section>
+          )}
         </div>
 
         {/* 侧栏 */}
