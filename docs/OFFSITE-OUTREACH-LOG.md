@@ -177,3 +177,11 @@
 - 结构自检：12 页 JSON-LD 全部可解析、head/header/table 标签闭合、无"20 年制造并出口"类禁句。
 
 **下一步**：观察 3–7 天 Bing 收录（`site:` + 页面指纹）；再把 6 条 ExportersIndia 产品线里仍无对应页的（自攻钉/膨胀螺栓已有）逐条对齐；目录侧仍等 TradeKey / ExportBureau / 冷邮件三处回音。
+
+### 2026-12-02 站内反向内链：产品页与产品总览挂上规格库
+
+- **做法**：新增 `src/lib/specSheets.ts`（产品 slug → 规格页的显式映射，只映射确实有页的品类，不做模糊匹配），产品详情页在 `ProductBuyingNotes` 之后渲染「Specification sheet」区块；产品总览页新增 `SpecSheetsSection`，一次列出全部 11 条规格页 + 公司档案页。标题/说明按 10 语种给文案，链接本身指向英文页。
+- **覆盖**：109 条产品 slug 里约 95 条命中（牙条族→threaded-rods、螺栓螺母族→bolts-nuts、锚栓族→anchors、螺钉族→screws、钉类→coil-nails、屋面→roofing-fixings、垫圈→washers、马车螺丝→coach-screws）；未命中的是防水卷材、太阳能支架等没有对应规格页的品类，宁缺不滥。
+- **验收**：`npx tsc --noEmit` 通过；`npm run build` 通过（5127 页静态生成，EXIT=0），预渲染产物里 3560 个文件含规格页链接，抽查 `en/products/threaded-rods.html` 能看到 `Specification sheet` 区块。
+- **发布状态**：commit `dd38eaa9`，**今日部署预算 3/3 已满，未 push**，等北京时间 00:00–01:00 窗口由 `com.tradego.deploy-flush`（每 1800s 一轮）自动推送。线上核验必须等窗口之后回读，不能按本地构建算上线。
+- 下一步：窗口推送后回读 3 个代表页（en 产品页 / zh 产品页 / products 总览）确认链接可见；再看 GSC 里产品页→GitHub Pages 的出站抓取是否出现。
