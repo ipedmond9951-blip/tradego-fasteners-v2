@@ -142,3 +142,13 @@
 - 权限：`gh` 已登录 `ipedmond9951-blip`（scopes: gist/read:org/repo/workflow），可直接 clone + push；注意该 token **没有 user scope**，改个人资料 blog 字段仍然不行。
 
 **本轮未动（等外部条件）**：TradeKey 人工解封、ExportersIndia 产品审核、EC21 CF 放行、ExportBureau 确认信（换 `info@` 或站内表单再试）。
+
+### 2026-12-02 09:55 定时回查（解封核验）：仍未解封
+
+- **出口**：仍是洛杉矶 `67.216.193.185`（IT7 Networks，United States）—— 解封信发出后未切网络。
+- **fraudwatch 回信**：全邮箱（10 个文件夹）检索 `from:fraudwatch` / `subject:fraudwatch`，只有 11-30 与 12-01 两封原始告警（`Attention Zhang Ming Null login from country USA`、`Attention Ming Null login from country USA`），**没有任何人工回复或账号恢复通知**。距解封信（12-02 07:40 左右发出，SES MessageId `010001a233fe2716…`）约 2 小时，属正常等待区间。
+- **公司页**：`profile_view&uid=14898341` 现在返回 `No profile record found!`（此前是 `Access denied`）—— 注意这是**未登录视角**看到的结果，两种文案都表示"对外不可见"，不是放行信号。
+- **产品页**：`product-free/…-12090327.html` 仍返回 `index.html?action=product_cat&msg=Invalid+Link`。
+- **本轮刻意不做登录**：出口还是美国 IP，此刻登录只会再触发一次 fraudwatch 告警、把解封往后推。等解封回信后再登录，且登录前先关 `scripts/net-us.sh`。
+- **ExportBureau**：仍零来信；自 12-01 提交起约 12 小时，**未达 48 小时判定线**，继续等，不重提交。
+- 下一步（48h 后）：① fraudwatch 仍无回信 → 追一封到 `contactus@tradekey.com` 并抄 fraudwatch；② ExportBureau 超 48h 无消息 → 改 `info@exportbureau.com` 或站内重提一次。
