@@ -101,3 +101,44 @@
 - **ExportBureau 零来信**：10 个邮箱文件夹（含垃圾邮件、所有邮件、重要）全量搜索 `from:exportbureau` 与 `subject:exportbureau` 均为 0 —— 提交表单可能没真正落库，或对方根本没发确认信。待办：换去向（`info@`/站内表单）复核一次。
 - 另：TradeKey 的 `Trade Information Required kindly reply` 只是销售推销（问目标市场/是否已出口/要不要买 paid 服务），不是审核门槛，可忽略。
 - **新增铁律**：给 TradeKey 这类"注册地=中国"的平台做自动化，**别用美国出口登录**，否则必触发 fraudwatch 停号；要么先关 `scripts/net-us.sh`，要么接受停号后用注册邮箱回信解封。
+
+### 2026-12-02 站外信源补全：ExportersIndia 6/6 描述 + NAP 补齐、EC21 批准、GitHub Pages 公司档案页
+
+**ExportersIndia（描述从 1/6 → 6/6，后台计数字段可作判据）**
+
+- 6 条产品描述全部落库，`manage_my_products.php` 顶部计数从 `Without Description (2)` → **`(0)`**（此前已补 1 条故起点是 2）。这是本站唯一可靠的"描述是否落库"判据，比逐条重开编辑页快。
+- 描述写法固定为 **TinyMCE 直灌**：`window.tinymce.get("detail").setContent("<p>…</p>")`。`textarea[name="detail"]` 是零尺寸隐藏元素，直接赋值、dispatch input、改 iframe body 三种写法全部无效（提交后长度仍 0）。批量执行可复用同一脚本循环：goto 编辑 URL → setContent → 点文本 `^Next$` 的可见 button → 第二步补 `product_code/hsn_code/ports/delivery_time` → 点 `Submit Your Product`，单条约 25 秒。
+- 编辑 URL 模板：`add_product.php?member_classified_slno=<cls>&src=biz_product&product_slno=<prod>`，6 条对应表（prod / cls / 标题）：
+  - 10770051 / 19853335 / Threaded Rods Din 975 M6-M30
+  - 10770050 / 19853334 / Welding Electrodes E6013 and E7018
+  - 10770049 / 19853333 / Anchor Bolts and U Bolts Hot Dip Galv
+  - 10770048 / 19853332 / 自攻钉系列（列表标题未渲染，按产品线写 self-drilling）
+  - 10770047 / 19853331 / Washers and Spring Washers Carbon Steel
+  - 10770046 / 19853330 / Hex Bolts and Nuts Hdg Zinc Plated
+- 每条描述末尾统一带 supplier 段（公司法定全称 + 2004 年投产 + 寿光 + WhatsApp +86 159 6340 9951 + 邮箱 + 官网），把 NAP 六要素嵌进产品正文，便于目录页被 AI 摘取时带出实体信息。
+- **公司档案 NAP 补齐**：`company_profile.php` 的 Contact 表单此前 `designation / address / postal_code` 全空（Profile 30%）。三处已写入并复核 HEAD OFFICE 区块显示正确：
+  - Designation: Sales Manager｜Address: West side of Beiyangtou Village, Taitou Town, Shouguang｜Postal: 262735
+  - 保存姿势：表单 `onsubmit="return validate_company_form();"`，但该函数在页面上**不存在**（`typeof` 为 undefined），点 Save 静默失败、原生 `form.submit()` 也不落库。可用路径是 `fetch(form.action, {method:"POST", body:new URLSearchParams(new FormData(form)), credentials:"same-origin"})`，返回 200 后 reload 即见值。表单无 id，定位用 `document.querySelector('[name="your_name"]').closest("form")`。
+  - `state_code` 下拉是印度 38 个邦，China 账号下隐藏且不该填，忽略即可。
+- 仍是 `Approved (0) / Approval Pending (6)`，产品图 6 条全缺（上传接口 temp token 问题未解，按前判暂不自动化）。公开 catalog 页因产品未过审未生成，slug 猜测（`/weifang-aiming-…/`）一律 410。
+
+**EC21：profile 已批准，公开页存在但被 Cloudflare 挡**
+
+- 邮件 `[EC21] Your company profile successfully registered.`（msg id `1a231987435732f6`，12-01 21:40 KST）明确写 `your Company Profile has been approved and is now viewable by other members`，公开地址 **`https://tradegofasteners.en.ec21.com/`**。
+- 实测 curl 与 ego 真实浏览器都停在 `Just a moment...` 挑战页（Ray ID 有返回，非 403 硬封）。对 GPTBot 一类爬虫，CF 挑战会挡住抓取，对 Google 白名单放行。**定性：EC21 计入"已批准的信源"，但暂不计入"AI 可引用"**，等其风控放行后再复验。
+
+**TradeKey：封号是 fraudwatch 异地登录风控，解封等人工**
+
+- 收件箱实证：`fraudwatch@tradekey.com`「Attention Ming Null login from country USA」（12-01 23:35 UTC），Logged in Country: USA，要求回信 re-enable。**与"审核中"无关**，此前把 Access denied / Invalid Link 当审核期是误判。
+- 已用 SES 以注册邮箱身份回信说明并附 uid / 法定全称 / 寿光地址 / WhatsApp（MessageId `010001a233fe2716-…`）。截至本轮**尚未收到解封确认**。
+- 复核方式：`index.html?action=profile_view&uid=14898341` 在登录态下会被重定向到目录首页（不是公开页），要验公开可见性必须用无痕/未登录上下文。
+
+**GitHub Pages：新增公司档案页 + 全站地址口径统一（本轮唯一"完全可控且已上线"的产出）**
+
+- 仓库 `ipedmond9951-blip/fastener-spec-sheets`（本地无 clone，用时 `gh repo clone` 临时拉取）。原有 8 页全是产品规格页，**没有一页讲清"公司是谁"**，AI 被问到"中国紧固件供应商"时没有可引用的实体信息页。
+- 新增 `company-profile.html`：注册信息表（法定全称 / 统一社会信用代码 91370783MA7LAGDP41 / 法人 / 出口主体 2022 / 工厂 2004 / 262735 地址 / 电话 / 邮箱 / 官网）、"公司新但工厂不新"的解释段、8 条产品线与规格表、产能与交期、贸易条款、市场、质量文件、FAQ、联系方式。带两段 JSON-LD：`Organization`（foundingDate 2022，description 里写明工厂 2004）与 `FAQPage`（3 问）。sitemap 与首页内链已加。
+- **发现并修正现有口径冲突**：8 个页面的 footer 地址原本是 `No.8 Taitou Town Industrial Zone … 262700` 和 `Shouguang, Weifang … 262700` 两种写法，邮编与 NAP 的 262735 不一致 —— 这正是 AI 做实体校验时最容易判定"信息不可靠"的地方。全站 8 页统一为 `West side of Beiyangtou Village, Taitou Town, Shouguang, Weifang, Shandong 262735`。
+- 已 push（`30392a0`），线上 200 验证通过，IndexNow 双通道（api.indexnow.org / www.bing.com）提交 9 个 URL 均返回 200。Bing 是 ChatGPT 系检索的底座之一，这条比再开一个待审核的目录号更直接。
+- 权限：`gh` 已登录 `ipedmond9951-blip`（scopes: gist/read:org/repo/workflow），可直接 clone + push；注意该 token **没有 user scope**，改个人资料 blog 字段仍然不行。
+
+**本轮未动（等外部条件）**：TradeKey 人工解封、ExportersIndia 产品审核、EC21 CF 放行、ExportBureau 确认信（换 `info@` 或站内表单再试）。
