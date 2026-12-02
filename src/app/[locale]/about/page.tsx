@@ -32,9 +32,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ar: 'TradeGo Fasteners: مصنع ينتج وفق SABS 1195 / DIN / ISO مع أكثر من 20 عامًا من التصنيع، ويصدّر إلى أفريقيا.',
     pt: 'TradeGo Fasteners: Fabricante chinês de fixadores que produce según SABS 1195 / DIN / ISO com mais de 20 anos de fabricação, exportando para África.',
     ru: 'TradeGo Fasteners: китайский производитель крепежа, работающий по SABS 1195 / DIN / ISO, с более чем 20-летним опытом производства, поставками в Африку.',
-    ja: 'TradeGo Fasteners：SABS 1195 / DIN / ISO 規格で製造する中国ファスナーメーカー。20年以上の製造、アフリカ輸出経験。',
+    ja: 'TradeGo Fasteners：SABS 1195 / DIN / ISO 規格で製造する中国ファスナーメーカー。20年以上の製造実績があり、アフリカへ輸出。',
     de: 'TradeGo Fasteners: Hersteller, der nach SABS 1195 / DIN / ISO fertigt mit über 20 Jahren Fertigung, Export nach Afrika.',
-    hi: 'TradeGo Fasteners: SABS 1195 / DIN / ISO मानक पर उत्पादन करने वाला चीनी फास्टनर निर्माता जिसके 20+ वर्षों का उत्पादन और अफ्रीका निर्यात अनुभव है।',
+    hi: 'TradeGo Fasteners: SABS 1195 / DIN / ISO मानक पर उत्पादन करने वाला चीनी फास्टनर निर्माता जिसका 20+ वर्षों का उत्पादन अनुभव है और जो अफ्रीका को निर्यात करता है।',
   }
 
   const siteUrl = 'https://www.tradego-fasteners.com'
