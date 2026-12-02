@@ -19,8 +19,10 @@ import sys
 LOCALES = ["zh", "es", "fr", "pt", "ar", "ru", "ja", "de", "hi"]
 TARGET_FULL = {"q", "text", "heading"}          # 模板型：前缀+主题串 → 前缀+标题
 # 整段替换只开放 imageAlt：meta/description 的英文串后面常跟本地语短语，边界不稳
-TARGET_SPAN = {"imageAlt"}
+TARGET_SPAN = {"imageAlt", "heading"}
 MAX_TAIL = 4                           # 英文串后面只允许标点残留，有粘连尾巴就跳过
+EN_ONLY = {"the", "and", "with", "from", "of", "to", "is", "are", "this", "that",
+           "which", "into", "how", "what", "by", "vs", "for", "your", "our", "you"}
 CONNECTORS = {
     "es": {"de", "del", "en", "para", "con", "por", "sobre", "los", "las", "la", "el", "al"},
     "pt": {"de", "do", "da", "em", "para", "com", "por", "sobre", "os", "as", "o", "a", "ao"},
@@ -111,6 +113,10 @@ def process(value, target_title, sources, locale):
     keep = split_tail(value, end)
     if keep is None:
         return None
+    # 去掉的必须是英文：至少含一个英文专属虚词
+    low = [t.strip(",.;:«»\"?!").lower() for t in value[start:end].split()]
+    if not any(t in EN_ONLY for t in low):
+        return None
     new = f"{stem} {target_title}{keep}"
     return re.sub(r"\s{2,}", " ", new).strip()
 
@@ -130,6 +136,15 @@ def replace_span(value, target_title, sources, locale):
     if difflib.SequenceMatcher(None, frag, target_title, autojunk=False).ratio() > 0.45:
         return None
     if len(frag) < 0.35 * len(value):
+        return None
+    # 被替换段必须是英文：至少含一个英文专属虚词
+    low = [t.strip(",.;:«»\"?!").lower() for t in frag.split()]
+    if not any(t in EN_ONLY for t in low):
+        return None
+    # 匹配段首尾若是本地语连接词，说明边界切进了原句，放弃
+    conn = CONNECTORS.get(locale, set())
+    toks = frag.split()
+    if toks and (toks[0].strip(",.;:«»\"").lower() in conn or toks[-1].strip(",.;:«»\"").lower() in conn):
         return None
     head, tail = value[:start], value[end:]
     if head and not head[-1].isspace() and not head[-1] in "([«\"/-":
