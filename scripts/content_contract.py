@@ -365,6 +365,22 @@ def check_article(path, project_dir):
                     issues.b("dup-para", f"sections[{i}].body.{lg} 同一段出现 {n} 次: '{p[:60]}'")
                     break
 
+    # 6.2 生成残渣：正文里混进模型对话痕迹（引用占位符、私有区包裹、对话尾巴），
+    #     这些东西会原样渲染到线上页面，属硬伤。清扫脚本 scripts/clean_llm_artifacts.py。
+    RESIDUE = [
+        (re.compile(r'"citation"\s*:\s*\{'), "citation-JSON"),
+        (re.compile(r"turn\d+view", re.I), "turn-ref"),
+        (re.compile(r"Is this conversation helpful", re.I), "chat-tail"),
+        (re.compile(r"[\ue000-\uf8ff]"), "private-use-char"),
+    ]
+    for field_path, text in walk_leaves(d):
+        if not text:
+            continue
+        for pat, name in RESIDUE:
+            if pat.search(text):
+                issues.b("llm-residue", f"{field_path} 含生成残渣（{name}）")
+                break
+
     if en_body_words and en_body_words < MIN_EN_BODY_WORDS:
         if STRICT:
             issues.b("body-size", f"英文正文 {en_body_words} 词 < 门槛 {MIN_EN_BODY_WORDS}")
