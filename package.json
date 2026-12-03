@@ -9,7 +9,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint src --max-warnings 4",
+    "lint": "eslint src --max-warnings 0",
     "content:contract": "python3 scripts/content_contract.py",
     "content:contract:fix": "python3 scripts/fix_content_contract.py",
     "content:contract:baseline": "python3 scripts/content_contract.py --write-baseline content/contract-baseline.json",

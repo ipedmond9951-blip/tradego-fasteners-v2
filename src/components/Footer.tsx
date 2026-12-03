@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import { type Locale, t } from '@/i18n'
 import { footerExtra, navLabels, pick } from '@/lib/uiCopy'
 
@@ -15,7 +16,7 @@ export default function Footer({ locale = 'en' }: FooterProps) {
           {/* Company */}
           <div className="col-span-2 lg:col-span-1">
             <h3 className="text-lg md:text-xl font-bold mb-3 flex items-center gap-2">
-              <img src="/brand/logo-mark-white-96.png" alt="TradeGo Fasteners" width={32} height={32} className="h-8 w-8" />
+              <Image src="/brand/logo-mark-white-96.png" alt="TradeGo Fasteners" width={32} height={32} className="h-8 w-8" />
               TradeGo Fasteners
             </h3>
             <p className="text-gray-400 text-xs md:text-sm mb-0">{t(locale, 'footer.companyDesc')}</p>

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Image from 'next/image'
 import { type Locale, t } from '@/i18n'
 import LanguageSwitcher from './LanguageSwitcher'
 import CurrencySwitcher from './CurrencySwitcher'
@@ -39,7 +40,7 @@ export default function Header({ locale = 'en' }: HeaderProps) {
       <nav className="container mx-auto px-4">
         <div className="flex justify-between items-center h-14 md:h-16">
           <a href={`/${locale}/`} className="flex items-center flex-shrink-0">
-            <img
+            <Image
               src="/brand/logo-mark-96.png"
               alt="TradeGo Fasteners"
               width={28}

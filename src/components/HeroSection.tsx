@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { type Locale, t } from '@/i18n'
 
 interface HeroSectionProps { locale?: Locale }
@@ -87,13 +88,12 @@ export default function HeroSection({ locale = 'en' }: HeroSectionProps) {
                   aria-label={t(locale, `hero.${p.nameKey}`)}
                   className="group block bg-white border border-[#E7EAF0] rounded-xl overflow-hidden shadow-[0_6px_18px_rgba(16,42,67,0.05)] hover:shadow-[0_10px_26px_rgba(16,42,67,0.12)] transition-shadow"
                 >
-                  <img
+                  <Image
                     src={p.src}
                     alt={t(locale, `hero.${p.nameKey}`)}
                     width={480}
                     height={480}
-                    loading="eager"
-                    decoding="async"
+                    sizes="(max-width: 640px) 33vw, 200px"
                     className="aspect-square w-full object-cover"
                   />
                   <span className="flex min-h-[2.6em] items-center px-3 py-2 text-[12.5px] font-semibold leading-tight text-[#1B3A50] group-hover:text-primary-900">
