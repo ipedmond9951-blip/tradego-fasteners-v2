@@ -232,4 +232,28 @@
 - 判定成功的方式：提交后回 `/member/dashboard/products` 读 "All Products (N)" 计数，比 URL 判断可靠（新建页 URL 也含 products）。
 - 当前 Junior 免费档上限 15 款，还剩 5 个位；下一步候选：平垫/弹垫（仅 1 张干净图）、六角螺母单列、干壁钉自攻细牙、卷钉/水泥钉（实拍图不足）。
 
-**下一步**：① 等 10 款产品过审，回填各自的公开产品页 URL；② 审核通过后再看是否需要上传营业执照做 MARCO 验证（当前 Junior 免费档，Verified 徽章是付费）。
+
+### 2026-12-03 第三批 5 款上架，产品位用满（15/15）
+
+| Product ID | 产品 | 价格（FOB） | 图片 |
+|---|---|---|---|
+| 2362003 | Flat and Spring Washers DIN 125/127 Zinc | 0.01–0.20 | 站内 flat-washer / spring-washer / lock-washers |
+| 2362004 | Hex Nuts DIN 934 Class 8 Zinc Plated | 0.01–0.12 | AI 生成 3 张（_AI生成/go4批次3） |
+| 2362007 | Chipboard Screws Countersunk Coarse Thread | 0.008–0.05 | AI 生成 3 张 |
+| 2362010 | Concrete Nails Fluted Shank Zinc Plated | 0.01–0.06 | AI 生成 3 张 |
+| 2362012 | Coil Nails 2.1 x 50 mm Bright Steel | 0.006–0.02 | AI 生成 3 张 |
+
+**两个必须记住的发现**
+
+1. **Junior 免费档产品位上限是 15 款**，已用满，页面提示 Upgrade 才能继续加。想再上品，只能先删旧品或升级付费。
+2. **账号里有 5 条历史 "Live" 产品（ID 1964584–1964589），公网全部 404**（`/product/view/<id>/<slug>.html` 返回 "product not found"），卡片提示缺 Image / MOQ / HS Code。它们是早前留下的空壳，不是本批 10 条的产物；本批 10 条仍在 Under review，没有公开 URL。
+
+**踩坑：最低价会被四舍五入**
+
+卷钉初填 min 0.004，前台显示成 **$0.00**，等于挂了个零价格。处理：删除 2362008 → 用 min 0.006 重建为 2362012（显示 $0.01–$0.02）。**以后单价低于 0.005 USD 的一律填 0.006 起**，否则前台归零。
+
+**AI 生图说明**
+
+第三批 12 张图由生图工具产出（白底棚拍风格、无品牌无文字），存在 `~/Desktop/产品素材/产品图片/_AI生成/go4批次3/`，已转真 JPEG、压到 1200px。它们表现的是标准件外观，不是本厂实拍；一旦有实拍图应逐张替换，尤其是客户会核验镀层与头型的品类。
+
+**下一步**：① 等 10 款新品过审并抓公开 URL；② 处理 5 条 404 的历史 Live 空壳（删或补图/HS）；③ 产品位已满，不加付费就先不扩品，回填各自的公开产品页 URL；② 审核通过后再看是否需要上传营业执照做 MARCO 验证（当前 Junior 免费档，Verified 徽章是付费）。
