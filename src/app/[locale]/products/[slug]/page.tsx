@@ -13,6 +13,7 @@ import { siblingsOf, categoryOf } from '@/lib/productCategories'
 import ProductBuyingNotes from '@/components/ProductBuyingNotes'
 import { productAsideCopy, navLabels } from '@/lib/uiCopy'
 import { specSheetFor, specSheetCopy } from '@/lib/specSheets'
+import { googleCategory } from '@/lib/gCategory'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
@@ -94,9 +95,14 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const category = categoryOf(slug)
   const specs = Object.entries(product.specs)
   const moq = product.specs.minOrder || (product.slug === 'ibr-nails' || product.slug === 'drywall-screws' ? '100 kg' : '500 pcs')
-  const guide = productGuides[slug]
-  const guideArticle = guide ? getArticleBySlug(guide) : null
-  const guideTitle = guideArticle ? getArticleTitle(guideArticle, locale) : ''
+  // 2026-12-03: 同品类兄弟产品的攻略文章也一起链出来（原来只链 1 篇，产品页几乎无出站语义关联）。
+  // 数据源复用 productGuides，不新增维护成本；按品类兄弟顺序取，去重后最多 4 篇。
+  const relatedGuides = Array.from(new Set(
+    [slug, ...siblingsOf(slug, 8)].map(s => productGuides[s]).filter((g): g is string => Boolean(g))
+  )).map(g => {
+    const a = getArticleBySlug(g)
+    return a ? { slug: g, title: getArticleTitle(a, locale) } : null
+  }).filter((g): g is { slug: string, title: string } => Boolean(g)).slice(0, 4)
   const canonical = `${SITE_URL}/${locale}/products/${slug}/`
   const inLanguage = locale === 'zh' ? 'zh-CN' : locale
   // 2026-11-29: 主图 alt 由“只有品名”改为“品名 + 规格 + 材质 + 标准”，机器读图与无障碍都能拿到硬信息
@@ -104,10 +110,36 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     .filter(Boolean)
     .join(' — ')
 
-  // 2026-11-26 P2-11: 整块 Product/Offer 标记移除。判定依据：本页正文不展示任何价格，站点口径禁写具体
-  // 报价，也无真实库存数据——若只删 price 保留 offers，GSC 会报"offers 缺 price / 应指定 offers、review
-  // 或 aggregateRating"严重错误；若保留 price 则与可见内容不一致（违反"标记须与正文一致"）。两条都错，
-  // 故整块移除 Product/Merchant 标记；将来上线可见价格页再按 Merchant 规范重建。Breadcrumb 与 FAQPage 保留。
+  // 2026-11-26 P2-11: 曾整块移除 Product/Offer 标记。判定依据：本页不展示任何价格，站点口径禁写具体
+  // 报价，也无真实库存数据——只删 price 保留 offers，GSC 会报"offers 缺 price"；保留 price 又与正文
+  // 不一致（违反"标记须与正文一致"）。
+  // 2026-12-03 修正做法：**只输出 Product 实体标记，不输出 offers**。Product 的 name/sku/brand/
+  // manufacturer/material/category/additionalProperty 全部与本页可见规格一致，不含价格与库存断言，
+  // 既让搜索引擎和 AI 能把"这是一个可采购的 SKU"识别出来（含制造商指向 Organization），
+  // 又不制造任何不可见的报价/库存声明。等上线可见价格页再按 Merchant 规范补 offers。
+  const productSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name,
+    description: desc.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
+    image: [`${SITE_URL}${product.image}`],
+    url: canonical,
+    sku: `TRADEGO-${slug.toUpperCase()}`,
+    mpn: slug.toUpperCase(),
+    brand: { '@type': 'Brand', name: 'TradeGo' },
+    manufacturer: { '@type': 'Organization', name: 'TradeGo Fasteners', url: `${SITE_URL}/${locale}/` },
+    category: googleCategory(slug),
+    material: product.specs.material,
+    inLanguage,
+    additionalProperty: [
+      ['size', product.specs.size],
+      ['finish', product.specs.finish],
+      ['standard', product.specs.standard],
+      ['minimumOrderQuantity', moq],
+    ]
+      .filter(([, v]) => Boolean(v))
+      .map(([k, v]) => ({ '@type': 'PropertyValue', name: k, value: v })),
+  }
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -135,6 +167,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   return (
     <div className="min-h-screen bg-gray-50">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
       {showFaq && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
 
       {/* 面包屑 */}
@@ -249,12 +282,18 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             </div>
           </section>}
 
-          {guide && guideTitle && (
+          {relatedGuides.length > 0 && (
             <section className="bg-primary-50 rounded-xl p-6 border border-primary-100">
-              <h2 className="text-lg font-bold text-primary-900 mb-2">{label('guide')}</h2>
-              <Link href={`/${locale}/industry/${guide}/`} className="text-primary-800 underline underline-offset-2">
-                {guideTitle}
-              </Link>
+              <h2 className="text-lg font-bold text-primary-900 mb-3">{label('guide')}</h2>
+              <ul className="space-y-2">
+                {relatedGuides.map(g => (
+                  <li key={g.slug}>
+                    <Link href={`/${locale}/industry/${g.slug}/`} className="text-primary-800 underline underline-offset-2">
+                      {g.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
 

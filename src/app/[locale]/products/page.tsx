@@ -10,6 +10,22 @@ import StatisticsSection from '@/components/StatisticsSection'
 import SpecSheetsSection from '@/components/SpecSheetsSection'
 
 import { allProducts } from '@/lib/products'
+// 2026-12-03: H1 从「All Products / 全部产品」改为制造+批发定位。
+// 这是全站商业意图最强的一页（产品目录枢纽），原来 H1 只有品类词，浪费了最强的页面语义信号；
+// GSC 实测本页 31 天仅 85 次曝光。副标题（products.subtitle）保持不变。
+const productsH1: Record<string, string> = {
+  en: 'Fastener Manufacturer & Wholesale Supplier',
+  zh: '紧固件制造商与批发供应商',
+  es: 'Fabricante y proveedor mayorista de fijaciones',
+  fr: 'Fabricant et fournisseur grossiste de fixations',
+  pt: 'Fabricante e fornecedor atacadista de fixadores',
+  ar: 'مصنّع ومورّد بالجملة للمثبتات',
+  ru: 'Производитель и оптовый поставщик крепежа',
+  ja: 'ファスナーメーカー・卸売サプライヤー',
+  de: 'Hersteller und Großhandelslieferant für Verbindungselemente',
+  hi: 'फ़ास्टनर निर्माता और थोक आपूर्तिकर्ता',
+}
+
 const productText: Record<string, Record<string, string>> = {
   en: { drywall: 'Drywall Screws', selfdrilling: 'Self-Drilling Screws', bolts: 'Bolts & Nuts', ibr: 'IBR Nails', anchor: 'Anchor Bolts', washers: 'Washers', coach: 'Coach Screws', threaded: 'Threaded Rods' },
   zh: { drywall: '干墙钉', selfdrilling: '自钻螺丝', bolts: '螺栓螺母', ibr: 'IBR钉', anchor: '地脚螺栓', washers: '垫圈', coach: '木螺丝', threaded: '螺杆' },
@@ -42,7 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ru: 'Оптовая продажа болтов из нержавеющей стали 304/316, конструкционных болтов 8.8/10.9, саморезов для ГКЛ и TEK, стопорных гаек и гвоздей IBR. По SABS 1195 / DIN / ISO. Отгрузка в Африку.',
     ja: 'ステンレス304/316ボルト、構造用8.8/10.9ボルト、石膏ボードねじ・TEKねじ、ロックナット、IBR釘の卸売。SABS 1195 / DIN / ISO 規格で製造。アフリカへ出荷。',
     de: 'Großhandel mit Edelstahlschrauben 304/316, Konstruktionsschrauben 8.8/10.9, Trockenbau- und TEK-Schrauben, Sicherungsmuttern und IBR-Nägeln. Gefertigt nach SABS 1195 / DIN / ISO. Versand nach Afrika.',
-    hi: 'स्टेनलेस 304/316 बोल्ट, स्ट्रक्चरल 8.8/10.9 बोल्ट, ड्राईवॉल/TEK स्क्रू, लॉक नट और IBR नेल का थोक। ISO 9001 (ऑर्डर पर)। अफ्रीका तक शिपिंग।',
+    hi: 'स्टेनलेस 304/316 बोल्ट, स्ट्रक्चरल 8.8/10.9 बोल्ट, ड्राईवॉल/TEK स्क्रू, लॉक नट और IBR नेल का थोक। SGS/BV निरीक्षण अनुरोध पर। अफ्रीका तक शिपिंग।',
   }
   
   return {
@@ -74,7 +90,7 @@ export default async function ProductsPage({ params }: { params: Promise<{ local
       {/* Page Header */}
       <section className="bg-gradient-to-br from-primary-800 to-primary-900 text-white py-12 md:py-16">
         <div className="container mx-auto px-4 sm:px-6">
-          <h1 className="text-3xl md:text-4xl font-bold mb-3">{t(locale, 'products.allProducts')}</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-3">{productsH1[locale] || productsH1.en}</h1>
           <p className="text-primary-200 text-base md:text-lg max-w-2xl">{t(locale, 'products.subtitle')}</p>
           {/* Search Section - Client Component */}
           <ProductSearchSection

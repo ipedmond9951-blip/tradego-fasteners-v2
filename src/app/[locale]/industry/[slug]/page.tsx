@@ -323,10 +323,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
   }
   const ctaText = ctaNative(ctaTextMap, articleCta.text)
   const ctaBtn = ctaNative(ctaBtnMap, articleCta.button)
-  // 文章 cta.link 历史上写成 /en/products/xxx，拼上 locale 会变成 /es/en/products/xxx（双语种死链）；
-  // 旧数据 link 尾部常带 `/`，再加末尾斜杠会产生双斜杠，这里统一归一化后补单尾斜杠（trailingSlash: true）
-  const rawCta = (article.cta?.link || '/contact').replace(/^\/en(?=\/|$)/, '')
-  const ctaHref = `/${locale}/${cleanSlug(rawCta)}/`
+  // 2026-12-03 重写 CTA 链接拼装。旧实现三类死链（线上实测）：
+  //   cta.link = '/en#inquiry' → 输出 /en/en/#inquiry/（双语种 + 锚点后又加尾斜杠，锚点直接失效）
+  //   cta.link = '/#inquiry'   → 输出 /en/#inquiry/（锚点 id 变成 "inquiry/"，跳不到表单）
+  //   cta.link = '/quote'      → 输出 /en/quote/，还要多跳一次 308 才到 /contact/
+  // 现按「去语种前缀 → 拆锚点 → 归一化路径 → quote 归并到 contact → 拼 locale + 单尾斜杠 + 锚点」处理。
+  const buildCtaHref = (raw: string | undefined) => {
+    const [pathPart, hash] = (raw || '/contact').split('#')
+    let p = pathPart.replace(/^\/+/, '').replace(/^en(?=\/|$)/, '').replace(/\/+$/, '')
+    if (p === 'quote') p = 'contact'
+    const base = p ? `/${locale}/${p}/` : `/${locale}/`
+    return hash ? `${base}#${hash}` : base
+  }
+  const ctaHref = buildCtaHref(article.cta?.link)
 
   // JSON-LD FAQ Schema
   const faqItems = article.sections

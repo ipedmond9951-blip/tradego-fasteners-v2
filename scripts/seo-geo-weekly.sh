@@ -56,7 +56,13 @@ mkdir -p docs/reports
   echo '```'
   echo
 
-  echo "## 7. 本周要盯的数（需人工从 GSC 导出后填）"
+  echo "## 7. GSC 实测（自动，Search Console API）"
+  echo '```'
+  timeout 120 node scripts/gsc-insight.mjs 31 2>&1 | head -60
+  echo '```'
+  echo
+
+  echo "## 8. 本周要盯的数（人工填历史对比）"
   echo
   echo "| 指标 | 上周 | 本周 | 目标 |"
   echo "|---|---|---|---|"
