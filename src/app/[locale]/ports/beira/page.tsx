@@ -197,6 +197,40 @@ export default async function BeiraCorridorPage({ params }: { params: Promise<{ 
         </div>
       </section>
 
+      {/* 2026-12-03 P3: Corridor field notes —— en 独占页，5 条链接指向真实存在的走廊文章 */}
+      <section className="py-12 px-4 bg-gray-50">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-2xl font-bold mb-4">Corridor field notes</h2>
+          <ul className="space-y-3 text-gray-700">
+            <li>
+              <Link href="/en/industry/china-zimbabwe-fastener-shipping-container-guide/" className="text-[#0A3D62] underline">
+                Fasteners to Zimbabwe: the Beira Corridor route
+              </Link>
+            </li>
+            <li>
+              <Link href="/en/industry/fastener-supply-chain-africa-beira-corridor/" className="text-[#0A3D62] underline">
+                Beira Corridor fastener supply chain
+              </Link>
+            </li>
+            <li>
+              <Link href="/en/industry/zimbabwe-import-duty-fastener-tariff-2026/" className="text-[#0A3D62] underline">
+                Zimbabwe fastener import duty: 2026 tariff codes
+              </Link>
+            </li>
+            <li>
+              <Link href="/en/industry/drc-mining-concession-fastener-logistics/" className="text-[#0A3D62] underline">
+                DRC mining fastener logistics via Beira
+              </Link>
+            </li>
+            <li>
+              <Link href="/en/industry/harare-fastener-distributor-supplier-guide/" className="text-[#0A3D62] underline">
+                Harare fastener distributors and lead times
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <section className="py-12 px-4 bg-white">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-2xl font-bold mb-6">Beira corridor questions</h2>

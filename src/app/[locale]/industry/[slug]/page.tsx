@@ -12,6 +12,7 @@ import { backToArticles, pick, articleCta, navLabels, articleSources } from '@/l
 import { productNames } from '@/lib/productI18n'
 import { categoryLabel, categorySlug } from '@/lib/categoryLabels'
 import { getFreshness, resolveArticleDates } from '@/lib/freshness'
+import { isCorridorArticle } from '@/lib/corridorArticles'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
@@ -468,6 +469,23 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
         </div>
 
         {/* Related Products */}
+        {/* 2026-12-03 P3: Beira Corridor logistics —— 仅 en 且文章属于走廊集群时渲染，放在 Related Products 之前 */}
+        {locale === 'en' && isCorridorArticle(article.slug) && (
+          <div className="mt-8 bg-primary-50 rounded-xl p-6 border border-primary-100">
+            <h3 className="text-lg font-semibold mb-3">Beira Corridor logistics</h3>
+            <p className="text-gray-700 mb-3">
+              This article covers the Zimbabwe / Beira corridor market. Port, transit and document guidance lives on one page:
+            </p>
+            <div className="flex gap-3 flex-wrap">
+              <Link href="/en/ports/beira/" className="px-4 py-2 bg-white rounded-lg text-sm text-primary-800 underline underline-offset-2 hover:text-primary-700 transition-colors">
+                Beira Corridor: ports, transit and documents
+              </Link>
+              <Link href="/en/zimbabwe-fasteners-wholesale/" className="px-4 py-2 bg-white rounded-lg text-sm text-primary-800 underline underline-offset-2 hover:text-primary-700 transition-colors">
+                Fastener wholesale for Zimbabwe
+              </Link>
+            </div>
+          </div>
+        )}
         {article.relatedProducts && article.relatedProducts.length > 0 && (
           <div className="mt-8">
             <h3 className="text-lg font-semibold mb-3">{t(locale, 'industry.relatedProducts')}</h3>
