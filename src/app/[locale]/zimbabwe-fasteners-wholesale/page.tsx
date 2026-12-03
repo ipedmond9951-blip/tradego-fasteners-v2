@@ -22,8 +22,92 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
   // 改为英语独占，其余语种 301 到 /en/，页面内容与声明一致。
   if (locale !== 'en') permanentRedirect('/en/zimbabwe-fasteners-wholesale/')
 
+  // 2026-12-03: 补 FAQPage + BreadcrumbList，与 markets 模板对齐。
+  // 问答文本必须与本页可见 <details> 内容逐字一致，否则会被判结构化数据不一致。
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'What is the minimum order quantity for Zimbabwe wholesale?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'MOQ is 500 pieces for standard items and 1,000-5,000 pieces for OEM, private label or custom packing. Mixed containers are accepted, and 5-10 free samples go out within 3 business days so you can check the finish before committing to a container.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How long does shipping to Zimbabwe take?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Sea freight from China to Durban (South Africa) takes 25-30 days, then overland to Harare takes 5-7 days. Total lead time: 35-45 days. Air freight available for urgent orders (7-10 days) at higher cost.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Do you have made to SABS 1195 spec products?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes, we make fasteners to SABS 1195 dimensions for the South African and Zimbabwean market, and supply mill test certificates and dimensional inspection reports per order.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'What payment methods do you accept?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'We accept T/T (30% deposit, 70% before shipment), L/C at sight, and O/A for established customers. USD, CNY, and ZAR payments accepted.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can you supply fasteners for Zimbabwe mining industry?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: "Yes, we supply mining fasteners including rock bolts, mine support fasteners and corrosion-resistant coatings for Zimbabwe's mining sector, quoted against your drawing or sample.",
+        },
+      },
+    ],
+  }
+
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: 'Home',
+        item: 'https://www.tradego-fasteners.com/en/',
+      },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Zimbabwe',
+        item: 'https://www.tradego-fasteners.com/en/zimbabwe-fasteners-wholesale/',
+      },
+    ],
+  }
+
   return (
     <div className="min-h-screen bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      {/* 可见面包屑：与 BreadcrumbList 一致，避免结构化数据与可见内容不符 */}
+      <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100">
+        <div className="max-w-6xl mx-auto px-4 py-3 text-sm text-gray-500 flex flex-wrap items-center gap-1">
+          <a href="/en/" className="hover:text-[#0A3D62]">Home</a>
+          <span>/</span>
+          <span className="text-gray-800 font-medium">Zimbabwe</span>
+        </div>
+      </nav>
       {/* Hero Section */}
       <section className="relative bg-gradient-to-r from-[#0A3D62] to-[#1A5F7A] text-white py-16 px-4 min-h-[400px] flex items-center">
         {/* Background image */}
@@ -134,6 +218,17 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
         </div>
       </section>
 
+      {/* 港口页内链：贝拉走廊是津巴布韦的主出海通道 */}
+      <section className="px-4 pb-4 bg-white">
+        <div className="max-w-6xl mx-auto text-sm text-gray-600">
+          Shipping through Beira? See the corridor guide for sea transit, the Forbes/Mutare border and documents:{' '}
+          <a href="/en/ports/beira/" className="text-[#0A3D62] underline font-medium">
+            Beira Corridor transit times
+          </a>
+          .
+        </div>
+      </section>
+
       {/* FAQ - AI Loves This Section */}
       <section className="py-12 px-4 bg-gray-50">
         <div className="max-w-6xl mx-auto">
@@ -149,7 +244,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
             </details>
             <details className="bg-white rounded p-4 shadow">
               <summary className="font-semibold cursor-pointer">Do you have made to SABS 1195 spec products?</summary>
-              <p className="mt-2 text-gray-600">Yes, we have fasteners made to SABS 1195 spec available for South African and Zimbabwean market requirements. Contact us for SABS certification documentation and test reports.</p>
+              <p className="mt-2 text-gray-600">Yes, we make fasteners to SABS 1195 dimensions for the South African and Zimbabwean market, and supply mill test certificates and dimensional inspection reports per order.</p>
             </details>
             <details className="bg-white rounded p-4 shadow">
               <summary className="font-semibold cursor-pointer">What payment methods do you accept?</summary>
@@ -157,7 +252,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
             </details>
             <details className="bg-white rounded p-4 shadow">
               <summary className="font-semibold cursor-pointer">Can you supply fasteners for Zimbabwe mining industry?</summary>
-              <p className="mt-2 text-gray-600">Yes, we supply specialized mining fasteners including rock bolts, mine support fasteners, and corrosion-resistant coatings for Zimbabwe&apos;s mining sector. Our products are used by major mining companies in Hwange, Kadoma, and Mutare regions.</p>
+              <p className="mt-2 text-gray-600">Yes, we supply mining fasteners including rock bolts, mine support fasteners and corrosion-resistant coatings for Zimbabwe&apos;s mining sector, quoted against your drawing or sample.</p>
             </details>
           </div>
         </div>
@@ -192,7 +287,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
             <div className="flex gap-4">
               <div className="text-3xl">📦</div>
               <div>
-                <h3 className="font-bold">20ft Container = 28-30 Tons</h3>
+                <h3 className="font-bold">20ft Container = 25-28 Tons</h3>
                 <p className="text-gray-600">Optimized packaging for sea freight cost savings</p>
               </div>
             </div>

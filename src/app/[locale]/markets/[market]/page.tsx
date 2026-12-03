@@ -224,6 +224,17 @@ export default async function MarketPage({ params }: { params: Promise<{ locale:
           </section>
         </div>
 
+        {/* 2026-12-03: 港口页入口。贝拉走廊是津巴布韦/赞比亚/马拉维/莫桑比克的主轴，目标页为英文独占 */}
+        <section className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+          <h2 className="text-lg font-bold text-gray-900 mb-2">Port and corridor guide</h2>
+          <p className="text-sm text-gray-700 leading-relaxed mb-3">
+            Sea leg, border posts, documents and container loading for Beira-routed cargo:
+          </p>
+          <Link href="/en/ports/beira/" className="text-primary-700 underline text-sm font-medium">
+            Beira Corridor transit times (English)
+          </Link>
+        </section>
+
         <section>
           <h2 className="text-xl font-bold text-gray-900 mb-2">{c.linesLabel}</h2>
           <p className="text-sm text-gray-600 mb-5 max-w-3xl">{lines}</p>

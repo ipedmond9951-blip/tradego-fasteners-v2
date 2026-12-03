@@ -100,6 +100,15 @@ function buildEntries(): Entry[] {
       changeFrequency: 'monthly',
       priority: 0.8,
     })
+    // 2026-12-03: 贝拉走廊港页为英文独占（其余语种 301 到 /en/），只在 en 下声明，避免 hreflang 自相矛盾
+    if (locale === 'en') {
+      entries.push({
+        url: `${BASE_URL}/en/ports/beira/`,
+        lastModified: now,
+        changeFrequency: 'monthly',
+        priority: 0.8,
+      })
+    }
     for (const std of standardEntries) {
       entries.push({
         url: `${BASE_URL}/${locale}/standards/${std.slug}/`,
