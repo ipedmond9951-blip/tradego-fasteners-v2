@@ -203,6 +203,15 @@ export default async function MarketPage({ params }: { params: Promise<{ locale:
           </h1>
           <p className="text-primary-100 max-w-3xl leading-relaxed mb-3">{hero}</p>
           <p className="text-primary-200 text-sm mb-6">{c.sub}</p>
+          {/* 2026-12-03 P2: 可摘取三件套 —— 仅 en；与上方 hero 段落错开信息，不复述 hero。
+              品类名取 productI18n，路由句取本市场 ports 字段，不新造数字 */}
+          {locale === 'en' && (
+            <div className="bg-white/10 border border-white/20 rounded-lg p-4 mb-6 max-w-3xl text-sm space-y-1.5">
+              <p><span className="font-semibold text-white">In one line:</span> <span className="text-primary-100">Wholesale fasteners for {country} — {items.slice(0, 3).map(p => pick(productNames[p.slug], locale)).join(', ')} and more.</span></p>
+              <p><span className="font-semibold text-white">Routing:</span> <span className="text-primary-100">{ports}</span></p>
+              <p><span className="font-semibold text-white">Bottom line:</span> <span className="text-primary-100">Tell us the product and tonnage for {country}; we quote FOB plus the port in writing.</span></p>
+            </div>
+          )}
           <div className="flex flex-wrap gap-3">
             <Link href={`/${locale}/contact/`} className="inline-flex items-center rounded-lg bg-white text-primary-800 font-semibold px-5 py-3 hover:bg-primary-50 transition">{c.cta}</Link>
             <Link href={`/${locale}/products/`} className="inline-flex items-center rounded-lg border border-white/40 px-5 py-3 hover:bg-white/10 transition">
