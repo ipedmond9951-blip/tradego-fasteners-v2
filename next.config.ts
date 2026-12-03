@@ -176,6 +176,115 @@ const nextConfig: NextConfig = {
         }
         return rules;
       }),
+      // 2026-12-03 GSC 404 批量收敛（GSC 报告 201 条 404 中 181 条是内容页）
+      // 问题分两族：① 历史产品族 slug（如 /ar/products/lock-nuts/，产品改版后不存在）
+      // ② 旧扁平文章路径（如 /en/quality-control-fasteners/，缺 /industry/ 段）
+      // 产品族按语义就近归并：能对上真实产品的给产品页，对不上的落到产品总览（真实分类页，
+      // 不是首页兜底）；将来给这些品类单独建页时，只需删掉对应映射。
+      ...(() => {
+        const L = ':locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)';
+        const productFamily: Record<string, string | null> = {
+          // → 具体产品页
+          'roofing-nails': 'ring-shank-roofing-nails',
+          'lock-nuts': 'nylon-lock-nuts',
+          'threaded-rod': 'threaded-rods',
+          'hex-bolts': 'din931-hex-bolt-grade-8-8-hdg',
+          'hex-bolts-grade-88': 'din931-hex-bolt-grade-8-8-hdg',
+          'hdg-bolts': 'din931-hex-bolt-grade-8-8-hdg',
+          'galvanized-bolts': 'din931-hex-bolt-grade-8-8-hdg',
+          'high-tensile-bolts': 'astm-a325-structural-bolt-set',
+          'high-strength-structural-bolts': 'astm-a325-structural-bolt-set',
+          'structural-bolts': 'astm-a325-structural-bolt-set',
+          'structural-anchor-bolts': 'astm-a325-structural-bolt-set',
+          'washers-flat': 'washers',
+          'epdm-washers': 'washers',
+          'nylon-washers': 'washers',
+          'isolation-washers': 'washers',
+          'nuts-washers': 'washers',
+          'Nuts-washers-assortment': 'washers',
+          // → 产品总览（暂无对应单品页的品类）
+          'agricultural-fasteners': null,
+          'belt-tools': null,
+          'deck-screws': null,
+          'metal-roofing-fasteners': null,
+          'nuts': null,
+          'stainless-bolts': null,
+          'stainless-nuts': null,
+          'stainless-steel-bolts': null,
+          'stainless-steel-nuts': null,
+          'stainless-fasteners': null,
+          'structural-fasteners': null,
+          'structural-screws': null,
+          'structural-hex-nuts': null,
+          'timber-screws': null,
+          'timber-fasteners': null,
+          'treated-timber-hardware': null,
+          'allen-keys': null,
+          'socket-cap-screws': null,
+          'socket-screws': null,
+          'conveyor-fasteners': null,
+          'dowel-pins': null,
+          'shaft-collars': null,
+          'couplings': null,
+          'base-plates': null,
+          'fasteners': null,
+          'quality-fasteners': null,
+          'astm-a320-l7': null,
+          'iso-3506-bolts': null,
+          'drill-point-screws': null,
+          'nylon-bolts': null,
+          'nylon-nuts': null,
+        };
+        const rules = Object.entries(productFamily).map(([from, to]) => ({
+          source: `/${L}/products/${from}/`,
+          destination: to ? `/${L}/products/${to}/` : `/${L}/products/`,
+          permanent: true,
+        }));
+        // 旧扁平文章路径（缺 industry/ 段，10 语种都会出现）
+        const flatArticle: Array<[string, string | null]> = [
+          ['quality-control-fasteners', 'fastener-quality-control-inspection-procedures'],
+          ['sabs-standards-fasteners', 'south-africa-sabs-fastener-import-requirements'],
+          ['high-tensile-bolts-grade-8-8-10-9', 'high-tensile-bolts-grade-guide'],
+          ['fastener-material-selection-guide', 'fastener-material-selection-guide'],
+          ['fastener-corrosion-resistance-guide', 'fastener-corrosion-resistance-guide'],
+          ['fastener-standards-din-iso-astm-comparison', 'fastener-standards-din-iso-astm-comparison'],
+          ['afcfta-trade-benefits', 'african-ftz-fastener-import-procedures'],
+          ['southern-africa-fastener-market', 'southern-africa-fastener-market-southafrica-botswana'],
+          ['africa-fastener-market-opportunities-2026', 'africa-fastener-market-opportunities-2026'],
+          ['china-fastener-export-guide', 'fastener-export-china-to-africa-guide'],
+          ['durban-port-import-procedures', 'south-africa-fasteners-china-import-guide'],
+          // 无对应文章 → 行业文章列表
+          ['kigali-import-procedures', null],
+          ['zimbabwe-fasteners-wholesale', null],
+        ];
+        rules.push(
+          ...flatArticle.map(([from, to]) => ({
+            source: `/${L}/${from}/`,
+            destination: to ? `/${L}/industry/${to}/` : `/${L}/industry/`,
+            permanent: true,
+          })) as typeof rules,
+        );
+        // 少数 /industry/<slug>/ 本身在该语种不存在（或只有 en 独立页）
+        rules.push(
+          {
+            source: `/${L}/industry/fastener-import-guide-africa/`,
+            destination: `/${L}/industry/south-africa-fasteners-china-import-guide/`,
+            permanent: true,
+          },
+          {
+            source: `/${L}/industry/kigali-import-procedures/`,
+            destination: `/${L}/industry/`,
+            permanent: true,
+          },
+          {
+            // 该页是 en 单语种独立页（不在 /industry/ 下），各语种统一归并到它
+            source: `/${L}/industry/zimbabwe-fasteners-wholesale/`,
+            destination: '/en/zimbabwe-fasteners-wholesale/',
+            permanent: true,
+          },
+        );
+        return rules;
+      })(),
       // 2026-11-26 OBS-2/F9: 无前缀行业文章路径固定 308 到 /en（x-default 语言）。
       // 顺序刻意排在上面所有别名规则（content/articles/*.json 的 redirectTo）与 /products/:slug/、
       // /articles/:slug* 等旧 slug 规则之后——Next redirects 首命中即停，宽泛通配放前面会吞掉别名。

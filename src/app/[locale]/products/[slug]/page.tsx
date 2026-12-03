@@ -14,6 +14,7 @@ import ProductBuyingNotes from '@/components/ProductBuyingNotes'
 import { productAsideCopy, navLabels } from '@/lib/uiCopy'
 import { specSheetFor, specSheetCopy } from '@/lib/specSheets'
 import { googleCategory } from '@/lib/gCategory'
+import { priceLabel, pricePerTonneText, tonneOffer } from '@/lib/pricing'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
@@ -124,6 +125,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     description: desc.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
     image: [`${SITE_URL}${product.image}`],
     url: canonical,
+    // 2026-12-03: 页面上已有可见指示价（按公吨 FOB），标记与正文一致才补 offers
+    offers: tonneOffer(slug, canonical),
     sku: `TRADEGO-${slug.toUpperCase()}`,
     mpn: slug.toUpperCase(),
     brand: { '@type': 'Brand', name: 'TradeGo' },
@@ -191,7 +194,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
               <span className="bg-white/15 rounded-lg px-3 py-2">
                 {label('moq')}: <strong className="text-white">{moq}</strong>
               </span>
+              <span className="bg-white/15 rounded-lg px-3 py-2">
+                {priceLabel(locale).label}:{' '}
+                <strong className="text-white">US${pricePerTonneText(slug)}{priceLabel(locale).unit}</strong>
+              </span>
             </div>
+            <p className="text-xs text-primary-200 mb-6 max-w-xl">{priceLabel(locale).note}</p>
             <div className="flex flex-wrap gap-3">
               <Link
                 href={`/${locale}/contact/`}
