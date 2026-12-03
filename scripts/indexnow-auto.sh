@@ -24,7 +24,7 @@ MARKER="$MARKER_DIR/$SHA.done"
 [[ -f "$KEY_FILE" ]] || exit 0
 KEY="$(tr -d '[:space:]' < "$KEY_FILE")"
 
-echo "[indexnow-auto $(date '+%F %T')] 等 key 文件上线（sha=$SHA）"
+echo "[indexnow-auto $(date '+%F %T')] 等 key 文件上线（sha=${SHA} ）"
 for i in $(seq 1 40); do
   LIVE="$(curl -sS --max-time 15 "https://$HOST/$KEY.txt" 2>/dev/null | tr -d '[:space:]')"
   if [ "$LIVE" = "$KEY" ]; then
