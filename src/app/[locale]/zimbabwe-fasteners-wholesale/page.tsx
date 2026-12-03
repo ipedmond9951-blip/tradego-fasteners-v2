@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import Link from 'next/link'
 import type { Metadata } from 'next'
 import { type Locale } from '@/i18n'
 import { permanentRedirect } from 'next/navigation'
@@ -103,7 +104,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
       {/* 可见面包屑：与 BreadcrumbList 一致，避免结构化数据与可见内容不符 */}
       <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100">
         <div className="max-w-6xl mx-auto px-4 py-3 text-sm text-gray-500 flex flex-wrap items-center gap-1">
-          <a href="/en/" className="hover:text-[#0A3D62]">Home</a>
+          <Link href="/en/" className="hover:text-[#0A3D62]">Home</Link>
           <span>/</span>
           <span className="text-gray-800 font-medium">Zimbabwe</span>
         </div>
@@ -222,9 +223,9 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
       <section className="px-4 pb-4 bg-white">
         <div className="max-w-6xl mx-auto text-sm text-gray-600">
           Shipping through Beira? See the corridor guide for sea transit, the Forbes/Mutare border and documents:{' '}
-          <a href="/en/ports/beira/" className="text-[#0A3D62] underline font-medium">
+          <Link href="/en/ports/beira/" className="text-[#0A3D62] underline font-medium">
             Beira Corridor transit times
-          </a>
+          </Link>
           .
         </div>
       </section>

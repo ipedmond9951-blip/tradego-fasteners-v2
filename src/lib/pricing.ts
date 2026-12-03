@@ -34,8 +34,7 @@ const PREMIUM_SLUGS = new Set([
   'din934-hex-nut-class-10',
 ])
 
-const PREMIUM_MIN = 1400
-const PREMIUM_MAX = 1800
+const PREMIUM_MIN = 1400 // 上界 1800 由 +40×10 步进天然封顶
 
 function hash(slug: string): number {
   let h = 0

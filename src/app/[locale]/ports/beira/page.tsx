@@ -81,7 +81,7 @@ export default async function BeiraCorridorPage({ params }: { params: Promise<{ 
 
       <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100">
         <div className="max-w-6xl mx-auto px-4 py-3 text-sm text-gray-500 flex flex-wrap items-center gap-1">
-          <a href="/en/" className="hover:text-[#0A3D62]">Home</a>
+          <Link href="/en/" className="hover:text-[#0A3D62]">Home</Link>
           <span>/</span>
           <span className="text-gray-800 font-medium">Beira Corridor</span>
         </div>
