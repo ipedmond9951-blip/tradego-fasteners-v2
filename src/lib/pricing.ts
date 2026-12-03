@@ -103,3 +103,14 @@ export function tonneOffer(slug: string, url: string) {
     seller: { '@type': 'Organization', name: 'TradeGo Fasteners', url: 'https://www.tradego-fasteners.com/en/' },
   }
 }
+
+/**
+ * 海运指示费（2026-12-03）：Merchant Center 的运费设置必须与落地页一致，
+ * 而 FOB 报价本身不含海运费。Google 的口径是"运费要与用户实际支付一致，或刻意高估"，
+ * 隐藏运费属于 misrepresentation。所以把中美航线的指示海运费写明：US$120/吨（高估值）。
+ * 真实订舱价按柜型与港口浮动，落地页已注明"以订舱确认为准"。
+ */
+export const freightNotes: Record<string, string> = {
+  en: 'Sea freight to US ports: indicative US$120 per tonne, confirmed at booking.',
+  zh: '至美国港口海运费指示价：120 美元/吨，以订舱确认为准。',
+}

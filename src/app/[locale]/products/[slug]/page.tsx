@@ -14,7 +14,7 @@ import ProductBuyingNotes from '@/components/ProductBuyingNotes'
 import { productAsideCopy, navLabels } from '@/lib/uiCopy'
 import { specSheetFor, specSheetCopy } from '@/lib/specSheets'
 import { googleCategory } from '@/lib/gCategory'
-import { priceLabel, pricePerTonneText, tonneOffer } from '@/lib/pricing'
+import { priceLabel, pricePerTonneText, tonneOffer, freightNotes } from '@/lib/pricing'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
@@ -199,7 +199,10 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                 <strong className="text-white">US${pricePerTonneText(slug)}{priceLabel(locale).unit}</strong>
               </span>
             </div>
-            <p className="text-xs text-primary-200 mb-6 max-w-xl">{priceLabel(locale).note}</p>
+            <p className="text-xs text-primary-200 mb-2 max-w-xl">{priceLabel(locale).note}</p>
+            {freightNotes[locale] && (
+              <p className="text-xs text-primary-200 mb-6 max-w-xl">{freightNotes[locale]}</p>
+            )}
             <div className="flex flex-wrap gap-3">
               <Link
                 href={`/${locale}/contact/`}
