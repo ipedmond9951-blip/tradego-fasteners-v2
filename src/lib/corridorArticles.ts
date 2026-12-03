@@ -1,12 +1,16 @@
-// 服务「津巴布韦 + 贝拉走廊」的英文文章（34 篇）。来源：docs/quick/QUICK-CORRIDOR-INVENTORY-2026-12-03.md A 组 25 + B 组保留 9。
+// 服务「津巴布韦 + 贝拉走廊」的英文文章（36 篇）。来源：docs/quick/QUICK-CORRIDOR-INVENTORY-2026-12-03.md（A 组 25 + B 组 9）。
+// 2026-12-04 整改：盘点中「建议改写」的 2 篇（Zambia Copperbelt 矿业设备、DRC 加丹加铜钴）已改写到位，纳入本清单；
+// 盘点中「建议降级/重新归类」的 5 篇（莫桑比克 LNG 北部 2 篇、马普托 1 篇、博茨瓦纳 2 篇、洛比托走廊 1 篇）不属贝拉走廊，保持在本清单之外。
 export const corridorArticleSlugs = [
   'china-fasteners-zimbabwe-procurement-guide',
   'china-zimbabwe-fastener-shipping-container-guide',
   'dr-congo-drc-mining-fastener-market',
+  'drc-diamond-mining-fasteners',
   'drc-mining-concession-fastener-logistics',
   'fastener-supply-chain-africa-beira-corridor',
   'harare-fastener-distributor-supplier-guide',
   'malawi-fastener-market-case-study',
+  'mining-equipment-fasteners-zambia-southafrica',
   'mozambique-fastener-import-market-guide',
   'mozambique-fastener-market-case-study',
   'mozambique-hardware-supplier',
