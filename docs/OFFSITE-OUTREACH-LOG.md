@@ -185,3 +185,27 @@
 - **验收**：`npx tsc --noEmit` 通过；`npm run build` 通过（5127 页静态生成，EXIT=0），预渲染产物里 3560 个文件含规格页链接，抽查 `en/products/threaded-rods.html` 能看到 `Specification sheet` 区块。
 - **发布状态**：commit `dd38eaa9`，**今日部署预算 3/3 已满，未 push**，等北京时间 00:00–01:00 窗口由 `com.tradego.deploy-flush`（每 1800s 一轮）自动推送。线上核验必须等窗口之后回读，不能按本地构建算上线。
 - 下一步：窗口推送后回读 3 个代表页（en 产品页 / zh 产品页 / products 总览）确认链接可见；再看 GSC 里产品页→GitHub Pages 的出站抓取是否出现。
+
+### 2026-12-03 go4WorldBusiness 账号复核与资料补全（注册成功，但国家被记成 Hong Kong）
+
+**复核结论：注册是成功的，而且有两个号**
+
+- **公司号（保留）**：uid `4832002`，登录名 `sales_e_xr`，邮箱 `sales@tradego-fasteners.com` 状态 **VERIFIED**，会员等级 Junior（2026-12-01 开通）。公开档案 `https://www.go4worldbusiness.com/member/view/4832002/weifang-aiming-import-export-co-ltd-.html` 实测 200。
+- **个人号（误建，待删）**：uid `4831900`，登录名 `user_drZBSg`，邮箱 `ipedmond9951@gmail.com`，姓名 Ming Zhang，国家被记 Singapore——11-30 试注册时留下的重复账号。
+
+**本轮补全内容（公司号）**
+
+- 公司概况：supplier 品类补到 9 类（干壁钉/钻尾/六角螺栓/螺母/垫圈/IBR 屋面钉/锚栓/牙条/焊条），服务写清 OEM、MTC 与 SABS 文件、FOB 青岛/天津、CIF Beira/Durban/Mombasa。
+- 商务身份：Manufacturer/OEM、成立 2004、年销售 5–15M USD、认证（ISO 9001 per order / SABS 1195 / EN 10204 3.1）、出口市场选 **Africa**（该字段只给区域，不给单国）。
+- 联系与 NAP：地址 West side of Beiyangtou Village, Taitou Town ／ Shouguang ／ Shandong ／ 262735，电话改为 `+86-15963409951`（原来是 `+852-` 香港号段），主页 `https://www.tradego-fasteners.com/`。
+- 三栏长文：公司介绍 541 字符、公司概况 533 字符、认证与成绩 250 字符；管理团队 4 段；厂房页 3 段（12,000 m²、6 条线、冷镦+搓丝+热处理、盐雾箱与 SABS/DIN 量规）。
+- 产品：已提交 5 款，状态全部 **Under review**，Product ID：干壁钉 `2361939`、钻尾丝 `2361940`、IBR 屋面钉 `2361942`、六角螺栓螺母 `2361943`、锚栓 `2361944`。每款 3 张产品图（取自桌面「产品素材/产品图片」）、MOQ、交期、包装、产能、HS Code、4 条 Key Specs + 4 条 Key Advantages 均已填。
+
+**已知缺陷（必须走客服）**
+
+1. **国家被记为 Hong Kong**，公开页标题就是 “Supplier from Hong Kong”，公司资料页明示 “Country is based on your company profile and cannot be changed here”。这是注册时按出口 IP 落地的，前端改不了。NAP 与主站（China / Shouguang）不一致，会影响 AI 引用时的实体归并，必须让客服改成 China。
+2. 个人号 `4831900` 与公司号重复，应让客服删除，避免同一品牌出现两个档案。
+
+**价格口径提醒**：产品价格是必填项，本轮填的是 FOB 指示区间（USD/piece），不是报价承诺；正式询盘一律按规格、镀层、数量重新核价。审核通过后需在产品描述里补一句 “Indicative FOB range”。
+
+**下一步**：① 发信 help@go4worldbusiness.com 改国家 + 删重复号；② 等 5 款产品过审，回填各自的公开产品页 URL；③ 审核通过后再看是否需要上传营业执照做 MARCO 验证（当前 Junior 免费档，Verified 徽章是付费）。
