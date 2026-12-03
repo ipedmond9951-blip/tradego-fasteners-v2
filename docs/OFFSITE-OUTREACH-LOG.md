@@ -257,3 +257,36 @@
 第三批 12 张图由生图工具产出（白底棚拍风格、无品牌无文字），存在 `~/Desktop/产品素材/产品图片/_AI生成/go4批次3/`，已转真 JPEG、压到 1200px。它们表现的是标准件外观，不是本厂实拍；一旦有实拍图应逐张替换，尤其是客户会核验镀层与头型的品类。
 
 **下一步**：① 等 10 款新品过审并抓公开 URL；② 处理 5 条 404 的历史 Live 空壳（删或补图/HS）；③ 产品位已满，不加付费就先不扩品，回填各自的公开产品页 URL；② 审核通过后再看是否需要上传营业执照做 MARCO 验证（当前 Junior 免费档，Verified 徽章是付费）。
+
+
+### 2026-12-03 深夜 复检：Live 空壳真相 + 去重收口（15/15 定版）
+
+**推翻前一天结论**：1964584–1964589 不是"早前遗留空壳"，而是第一批 5 款过审后被系统换号生成的 Live 副本。核对价格一一对应（0.01–0.05 / 0.01–0.08 / 0.02–0.09 / 0.05–0.60 / 0.06–0.90），298 字符描述、Trademark、Loading Port 全部一致。同批第二批/第三批也走了同一路径：提交号 2361983 等 → 过审后变 1964615…1964633。
+
+**平台机制（已用三次复现确认）**
+
+1. 过审时系统按"名称+价格+描述+规格"重新签发一个 Live 产品号，**图片、MOQ、HS Code 不掉过来**，卡片显示 40% 完整度，公开页没有图。
+2. 这副本身份下，图片上传是**只读**：`#upload_script` 带 `data-readonly="1"`、`data-images="[]"`，编辑页连 file input 都不渲染；**待审记录（update/edit）也一样只读**，所以补图补不进。
+3. MOQ 输入框在 Live 编辑页是 `disabled`，改不了；HS Code 输入 `maxlength=6`，填 8 位会被截成 6 位且前台仍不显示。
+4. 因此在 Junior 免费档下，产品页只能是**纯文字版**（价格 + 描述 + 规格 + 载荷港 + 商标），图/MOQ/HS 三项无法回填。要带图必须升 Gold/Gold Plus（当前有 10% 首单优惠，剩 1 天倒计时）。
+
+**本次操作**
+
+- 对 5 条 Live 记录逐条点 "Update Product" 后，系统**新建了 5 条待审副本**（2362102–2362106，80% 完整度），Live 原件未变。
+- 删除重复待审副本 2362102–2362106；删除价格归零的重复卷钉壳 1964632。
+- **最终 15 款**：14 条 Live（1964584/85/87/88/89、1964615–1964619、1964628/29/31/33）+ 1 条待审卷钉 2362012。无重复品类，正好卡满免费档上限。
+
+**公开页实测（curl，2026-12-03 夜）**
+
+14 条 Live 产品页全部 **HTTP 200**（此前 404 是因为尚未过审）。逐条：
+1964584 drywall-screws-3-5-4-8mm-black-phosphate / 1964585 self-drilling-screws-hex-washer-head-tek /
+1964587 ibr-roofing-nails-sabs-1195-galvanised / 1964588 hex-bolts-and-nuts-din-931-934-hdg-8-8 /
+1964589 wedge-anchors-and-sleeve-anchors-zinc-plated / 1964615 countersunk-self-drilling-screws-c1022-zinc /
+1964616 plastic-wall-plugs-with-screws-6x35-mm / 1964617 serrated-flange-nuts-din-6923-zinc-plated /
+1964618 blind-rivets-4-8-x-12-mm-aluminium-steel / 1964619 threaded-rods-din-975-976-4-8-and-8-8-hdg /
+1964628 flat-and-spring-washers-din-125-127-zinc / 1964629 hex-nuts-din-934-class-8-zinc-plated /
+1964631 chipboard-screws-countersunk-coarse-thread / 1964633 concrete-nails-fluted-shank-zinc-plated
+
+**遗留口径风险**：公开页仍写 "Supplier from Hong Kong"（国家字段前端锁死，客服邮件用户已决定不发）；免费档无 Verified 徽章。这两点对非洲买家的信任度有折损，是升级付费前唯一的硬伤。
+
+**下一步**：① 卷钉 2362012 过审后补 URL；② 15 位已满，扩品需先删或升级；③ 图/MOQ/HS 若必须补齐，唯一路径是升级付费档，不升级就保持纯文字版。
