@@ -1,0 +1,339 @@
+{
+  "slug": "beira-corridor-prepositioned-stock-vs-order-on-demand-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 8,
+  "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
+  "imageAlt": {
+    "en": "Fastener cartons on warehouse racking, stocked near the Beira Corridor",
+    "zh": "存放在贝拉走廊沿线仓库货架上的紧固件纸箱"
+  },
+  "title": {
+    "en": "Beira Corridor: Prepositioned Stock or Made to Order",
+    "zh": "贝拉走廊：前置库存还是按单生产",
+    "es": "Corredor de Beira: ¿Stock Previo o Fabricación por Pedido?",
+    "fr": "Corridor de Beira : stock prépositionné ou fabrication à la commande",
+    "pt": "Corredor da Beira: Estoque Prévio ou Produção por Encomenda",
+    "ar": "ممر بيرا: مخزون مسبق أم إنتاج حسب الطلب",
+    "ru": "Коридор Бейра: предварительный запас или производство под заказ",
+    "ja": "ベイラ回廊:前置在庫か受注生産か",
+    "de": "Beira-Korridor: Vorratslager oder Fertigung auf Bestellung",
+    "hi": "बेइरा कॉरिडोर: पूर्व-स्टॉक या ऑर्डर पर उत्पादन"
+  },
+  "description": {
+    "en": "Which fastener lines justify holding stock near Harare and which must be made to order, and how to weigh lead time, MOQ and stock-out risk without inventing figures.",
+    "zh": "哪些紧固件品类值得在哈拉雷附近备货，哪些必须按单生产，以及如何在不虚构数字的前提下权衡交期、起订量和缺货风险。",
+    "es": "Qué líneas de fijaciones justifican mantener stock cerca de Harare y cuáles deben fabricarse por pedido, y cómo sopesar plazo, MOQ y riesgo de desabastecimiento sin inventar cifras.",
+    "fr": "Quelles lignes de fixations justifient un stock près de Harare et lesquelles doivent être fabriquées à la commande, et comment peser délai, MOQ et risque de rupture sans inventer de chiffres.",
+    "pt": "Quais linhas de fixadores justificam manter estoque perto de Harare e quais devem ser produzidas por encomenda, e como ponderar prazo, MOQ e risco de ruptura sem inventar números.",
+    "ar": "أي خطوط المثبتات تستحق التخزين قرب هراري وأيها يجب إنتاجه حسب الطلب، وكيف توازن بين مدة التوريد والحد الأدنى للطلب وخطر النفاد دون اختلاق أرقام.",
+    "ru": "Какие группы крепежа стоит держать на складе возле Хараре, а какие делать под заказ, и как соотнести срок поставки, MOQ и риск дефицита без выдуманных цифр.",
+    "ja": "ハラレ近郊で在庫すべきファスナーと受注生産にすべきものの見極め方。数値を創作せず、リードタイム、MOQ、欠品リスクを比較する。",
+    "de": "Welche Befestigungslinien ein Lager nahe Harare rechtfertigen und welche auf Bestellung gefertigt werden müssen, und wie Lieferzeit, MOQ und Fehlmengenrisiko ohne erfundene Zahlen abzuwägen sind.",
+    "hi": "कौन सी फास्टनर श्रेणियाँ हरारे के पास स्टॉक रखने लायक हैं और कौन सी ऑर्डर पर बननी चाहिए, और बिना गढ़े आँकड़ों के लीड टाइम, MOQ और स्टॉक-आउट जोखिम को कैसे तौलें।"
+  },
+  "metaDescription": {
+    "en": "Hold stock for repeat, standard lines; make custom or high-spec lines to order. Weigh the 30-35 day door-to-door lead time against stock-out risk.",
+    "zh": "重复出现的标准品类可以备货，定制或高规格品类应按单生产。把30-35天的门到门交期与缺货风险放在一起权衡。",
+    "es": "Mantenga stock de líneas estándar con demanda repetida; fabrique por pedido las líneas especiales. Compare el plazo de 30-35 días puerta a puerta con el riesgo de desabastecimiento.",
+    "fr": "Stockez les lignes standard récurrentes ; fabriquez à la commande les lignes spéciales. Comparez le délai de 30-35 jours porte à porte au risque de rupture.",
+    "pt": "Mantenha estoque das linhas padrão recorrentes; produza por encomenda as linhas especiais. Compare o prazo de 30-35 dias porta a porta com o risco de ruptura.",
+    "ar": "خزّن الخطوط القياسية المتكررة وأنتج الخطوط الخاصة حسب الطلب. وازن مدة 30-35 يومًا من الباب إلى الباب مع خطر النفاد.",
+    "ru": "Держите на складе стандартные повторяющиеся позиции, нестандартные делайте под заказ. Сопоставьте срок 30-35 дней от двери до двери с риском дефицита.",
+    "ja": "繰り返し需要のある標準品は在庫、特注や高仕様品は受注生産。30-35日のドアツードアのリードタイムと欠品リスクを比べる。",
+    "de": "Wiederkehrende Standardlinien auf Lager halten, Sonder- und Hochspezifikationslinien auf Bestellung fertigen. 30-35 Tage Haus-zu-Haus gegen das Fehlmengenrisiko abwägen.",
+    "hi": "दोहराई जाने वाली मानक श्रेणियाँ स्टॉक में रखें, विशेष या उच्च-विनिर्देश श्रेणियाँ ऑर्डर पर बनवाएँ। 30-35 दिन के डोर-टू-डोर लीड टाइम को स्टॉक-आउट जोखिम से तौलें।"
+  },
+  "keywords": "prepositioned stock Zimbabwe fasteners, order on demand vs stock, Beira corridor inventory planning, fastener reorder point, MOQ stocking decision",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "UNCTAD",
+      "url": "https://unctad.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Two ways to buy time on the corridor",
+        "zh": "在走廊上“买时间”的两种方式"
+      },
+      "body": {
+        "en": "<p>Every fastener buyer on the Beira Corridor makes the same choice, often without naming it: hold stock in advance near the point of use, or wait and have the goods made against an order. Holding stock buys speed and costs cash, space and the risk that the wrong sizes are sitting on the shelf. Ordering on demand protects cash and fits the exact specification, but it exposes the buyer to the full lead time. This article is about how to decide between them line by line, not as a single policy for a whole warehouse.</p><p>The lead time is the starting point. The corridor publishes production at 15-20 or 20-30 days depending on the product, sea freight to Beira at 20-30 days, and the road leg to Harare at 1-3 days in the dry season, which together give a published door-to-door range of 30-35 days. Those are ranges, not promises, and the rainy season from November to March is a reason to plan the upper end. The corridor itself is described on the <a href=\"/en/ports/beira/\">Beira Corridor page</a>. Anything a site needs sooner than the lead time must already be in the country when the need appears.</p><p>Prepositioning is a way of buying that time back, and the real question is which lines are worth the price. Three tests settle most cases. Is the item standard enough that many customers could use it? Does it repeat often enough that the stock will turn? Does the cost of waiting exceed the cost of holding? Where all three answers are yes, hold stock. Where the item is custom, one-off or traceable to a single project, order it to the job. Everything in between is arithmetic the buyer can do with their own figures. We give no prices or carrying costs here, because they depend on the buyer's warehouse, financing and the item.</p>",
+        "zh": "<p>每一个在贝拉走廊上采购紧固件的买家，都在做同一个选择，只是常常没有点明：要么提前在使用地点附近备货，要么等待，让货物按订单生产。备货买到的是速度，付出的是资金、场地，以及货架上放着错误规格的风险。按需下单保护了现金，也贴合确切的规格，但让买家完整承担交期。本文讲的是如何逐个品类在两者之间做出判断，而不是给整个仓库定一条统一政策。</p><p>交期是起点。走廊已发布的区间是：生产根据产品为15-20天或20-30天，到贝拉的海运为20-30天，旱季从贝拉到哈拉雷的公路段为1-3天，合起来是已发布的门到门30-35天。这些是区间，不是承诺，而每年11月至3月的雨季，是按区间上限规划的理由。走廊本身的情况见<a href=\"/en/ports/beira/\">贝拉走廊页面</a>。凡是现场需求早于交期的东西，在需求出现时就必须已经在这个国家。</p><p>前置库存是把这段时间买回来的方式，真正的问题是哪些品类值得付这个代价。三个检验可以解决大多数情况。这个物料是否足够标准，能被许多客户使用？它是否重复出现得足够频繁，使库存能够周转？等待的代价是否超过持有的代价？三个答案都是“是”，就备货。物料是定制的、一次性的，或只对应某一个项目，就按单生产。介于两者之间的，是买家可以用自己的数字完成的算术。我们在此不给出价格或持有成本，因为它们取决于买家的仓库、融资和具体物料。</p>"
+      }
+    },
+    {
+      "id": "categories-table",
+      "heading": {
+        "en": "Which lines to hold and which to order to the job",
+        "zh": "哪些品类备货，哪些按单生产"
+      },
+      "body": {
+        "en": "<p>The table lists common line types, the usual decision for each and the reason. It is a starting point built on the same logic as our <a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">wholesaler stocking guide</a>, which separates lines with a reduced MOQ from lines that default to the standard order size. Treat each row as a default that your own repeat record can overrule, not as a rule.</p><p>The pattern to notice is that a line earns shelf space by repeating, not by belonging to a category. A common bolt size that moves every month can justify stock, while a rarely used size in the same category should wait for a job. Lines tied to one project, one coating or one certificate trail are the clearest cases for ordering to the job, because stock held for a project that changes becomes dead stock.</p>",
+        "zh": "<p>下表列出了常见的品类类型、每种通常的决定及其理由。它建立在与我们的<a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">批发商备货指南</a>相同的逻辑之上，该指南把有降低起订量的品类与按标准订货规模默认的品类区分开来。请把每一行当作默认值，你自己的重复需求记录可以推翻它，而不是当作规则。</p><p>值得注意的规律是：一个品类是靠重复出现赢得货架位置，而不是靠它属于哪一类。一个每月都在走量的常见螺栓规格可以支持备货，而同类中很少用到的规格应等到有项目时再订。与某一个项目、某一种涂层或某一条证书链绑定的品类，是最明确的按单生产情形，因为为一个会变化的项目备下的库存，会变成呆滞库存。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Line type",
+            "Usual decision",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Standard roofing nails and drywall screws on reduced-MOQ lines",
+              "Hold stock",
+              "Repeat demand from many small jobs, and the reduced MOQ makes small replenishment orders possible"
+            ],
+            [
+              "Common anchor bolt sizes",
+              "Hold the common sizes; order custom lengths to the job",
+              "Common sizes repeat, custom lengths do not"
+            ],
+            [
+              "Standard hex bolts and nuts",
+              "Hold only sizes with a repeat record",
+              "A size earns shelf space by repeating, not by category"
+            ],
+            [
+              "Self-drilling screws with project-specific coating or length",
+              "Order to the job",
+              "Coating and length vary by project, so held stock risks being the wrong specification"
+            ],
+            [
+              "Structural bolts that need lot traceability for a named project",
+              "Order to the job",
+              "The mill test certificate and dimensional inspection report should follow the specific lot to the specific project"
+            ],
+            [
+              "Custom lengths, special threads and non-standard shapes",
+              "Order to the job",
+              "Nobody else can use them if the project changes"
+            ],
+            [
+              "Stainless or special-coating parts for aggressive sites",
+              "Order to the job",
+              "Narrow demand and higher exposure to specification change"
+            ],
+            [
+              "Solar mounting hardware for a defined array",
+              "Order to the job",
+              "It is defined by the layout, not by general demand"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "品类类型",
+            "通常的决定",
+            "理由"
+          ],
+          "rows": [
+            [
+              "降低起订量的标准屋面钉和石膏板螺钉",
+              "备货",
+              "来自许多小项目的重复需求，降低的起订量也使小批量补货成为可能"
+            ],
+            [
+              "常见规格的锚栓",
+              "常见规格备货；定制长度按单生产",
+              "常见规格会重复，定制长度不会"
+            ],
+            [
+              "标准六角螺栓和螺母",
+              "只备有重复记录的规格",
+              "规格是靠重复赢得货架位置，而不是靠品类"
+            ],
+            [
+              "带有项目专用涂层或长度的自钻螺钉",
+              "按单生产",
+              "涂层和长度因项目而异，备下的库存有可能规格不对"
+            ],
+            [
+              "需要为指定项目保持批次可追溯的结构螺栓",
+              "按单生产",
+              "材质检验证书和尺寸检验报告应随具体批次对应到具体项目"
+            ],
+            [
+              "定制长度、特殊螺纹和非标准形状",
+              "按单生产",
+              "项目一变，别人也用不了"
+            ],
+            [
+              "用于腐蚀性场地的不锈钢或特殊涂层件",
+              "按单生产",
+              "需求面窄，且更容易受规格变更的影响"
+            ],
+            [
+              "为既定阵列配套的光伏安装硬件",
+              "按单生产",
+              "由布局决定，而不是由一般需求决定"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "lead-time-arithmetic",
+      "heading": {
+        "en": "The lead-time arithmetic, in words",
+        "zh": "交期算术，用文字讲清楚"
+      },
+      "body": {
+        "en": "<p>The core calculation needs no formula sheet. Take the quantity a site uses in an ordinary week. Multiply it by the number of weeks in the lead time, using the upper end of the published range if the order will ship in the rainy season. Add a safety margin for the weeks when demand runs above ordinary. The result is the stock position at which a replenishment order should already be on the water. It is not the point at which the shelf looks empty.</p><p>The most common mistake is to count only what is on the shelf. A container at sea is stock for planning purposes, because it will arrive within the range. A buyer who adds stock on hand to stock on order sees the true cover. A buyer who reorders only when the shelf is empty has effectively chosen to wait out the whole lead time, and will discover that choice when a site stops.</p><p>The MOQ then shapes the order size. Where the minimum order is larger than the demand during the lead time, the buyer is being asked to hold more stock than the arithmetic suggests. That is a signal to do one of three things: accept the larger holding for a line that truly repeats, combine the line with others in the same 20GP, which carries roughly 25-28 tonnes, or stop holding it and order it to the job. The <a href=\"/en/industry/beira-corridor-multi-country-container-consolidation-2026/\">multi-country consolidation guide</a> explains how mixed containers are planned when no single line fills the box.</p><p>Finally, separate variability from level. Average usage tells you how much to hold, but the weeks when usage jumps tell you how much margin to add. A site with steady maintenance demand needs a thin margin. A site with project-driven bursts needs a thicker one, or a rule that bursts are ordered to the job and only the steady base is held.</p>",
+        "zh": "<p>核心计算不需要公式表。取现场一个普通星期的用量，乘以交期的周数；如果订单在雨季发运，就使用已发布区间的上限。再为需求高于平常的那几周加一个安全余量。得到的结果，就是补货订单应当已经在海上的那个库存水平。它不是货架看上去空了的那个时刻。</p><p>最常见的错误，是只统计货架上有的东西。海上的集装箱就规划目的而言就是库存，因为它会在区间内到达。把现有库存和在途订单加在一起的买家，看到的才是真实的覆盖量。只在货架空了才补货的买家，实际上已经选择了等完整个交期，并会在现场停工时发现这个选择。</p><p>起订量随后决定订货规模。如果最低订货量大于交期内的需求，买家被要求持有的库存就多于算术所建议的。这是一个信号，提示做三件事之一：对真正会重复的品类，接受更大的持有量；把该品类与其他品类合装在同一个约25-28吨的20GP中；或者不再备货，改为按单生产。<a href=\"/en/industry/beira-corridor-multi-country-container-consolidation-2026/\">多国拼柜指南</a>讲了在没有任何单一品类能装满集装箱时，怎样规划混装集装箱。</p><p>最后，把波动与水平分开。平均用量告诉你该持有多少，但用量猛增的那几周告诉你该加多少余量。维护需求稳定的现场只需要薄的余量。由项目驱动、需求时高时低的现场，则需要厚一些的余量，或者规定：突发的需求按单生产，只对稳定的基础需求备货。</p>"
+      }
+    },
+    {
+      "id": "holding-vs-stockout",
+      "heading": {
+        "en": "What holding costs, and what a stock-out costs",
+        "zh": "持有的代价，与缺货的代价"
+      },
+      "body": {
+        "en": "<p>Holding stock costs more than the purchase price. Cash is tied up until the item is used. Floor space, handling and insurance are consumed. Plated parts can corrode in humid storage if they are not kept dry and packed properly, and stock can also become obsolete when a specification changes. If stock from several production lots is mixed on one shelf, the paperwork that proves what a bolt is can get separated from the carton. None of these costs has a published figure on our site, and we do not invent one; the buyer should price them from their own warehouse.</p><p>A stock-out has its own costs. A crew stands idle, a shutdown overruns, or a contractor faces penalties under their own project terms. The usual response is an emergency purchase from a local stockist, which solves the delay but may lose the document chain. The <a href=\"/en/industry/drc-kolwezi-fastener-stockist-network-2026/\">stockist network guide</a> sets out why that trade-off needs checking before the purchase, not after the failure.</p><p>The decision is therefore a comparison, not a rule. If the weekly cost of waiting is small and the item is rarely used, order it to the job. If the weekly cost of waiting is large and the item repeats, hold it. If both costs are large and the item is custom, the answer is neither: lock the specification early, order backward from the need date, and keep a buffer in time rather than in stock.</p>",
+        "zh": "<p>备货的成本不止采购价格。资金在物料被使用之前一直被占用。场地、搬运和保险被消耗。电镀件如果没有保持干燥并妥善包装，在潮湿的仓储环境中可能锈蚀，而规格变更时库存也可能变成过时物料。如果来自多个生产批次的库存被混放在同一个货架上，证明一颗螺栓是什么的文件，也可能与纸箱分离。这些成本在我们网站上都没有已发布的数字，我们也不虚构；买家应当根据自己的仓库自行核算。</p><p>缺货有自己的成本。工班闲置，停机超期，或承包商面临其自身项目条款下的罚则。通常的应对是向本地现货商紧急采购，这解决了延误，却可能丢掉文件链。<a href=\"/en/industry/drc-kolwezi-fastener-stockist-network-2026/\">现货商网络指南</a>说明了为什么这种取舍需要在采购之前核查，而不是等到失效之后。</p><p>所以这个决定是一次比较，而不是一条规则。如果每周等待的代价小，且物料很少用到，就按单生产。如果每周等待的代价大，且物料会重复，就备货。如果两种代价都大，且物料是定制的，答案是两者都不选：尽早锁定规格，从需求日期倒推下单，把缓冲放在时间上，而不是放在库存上。</p>"
+      }
+    },
+    {
+      "id": "where-the-stock-sits",
+      "heading": {
+        "en": "Where prepositioned stock can sit",
+        "zh": "前置库存可以放在哪里"
+      },
+      "body": {
+        "en": "<p>Prepositioning is not only about quantity; it is also about place. Stock can sit in the buyer's own yard, in a distributor's warehouse that serves several buyers, or in a staging warehouse along the corridor. Each location changes who controls the stock, how fast it reaches the site and who is responsible if it is damaged or lost. A buyer's own yard gives the most control and the most responsibility. A distributor spreads the holding across customers but adds a reseller between the mill and the joint. A staging warehouse near the port keeps cargo close to the corridor but still leaves a road leg to the site; the <a href=\"/en/industry/beira-corridor-warehouse-in-transit-storage-2026/\">in-transit warehousing guide</a> explains when that stop earns its place.</p><p>Whichever location is used, three records should follow the stock. First, the lot identity, so that a failure can be traced to a production batch. Second, the document set, meaning the mill test certificate and dimensional inspection report that came with the lot. Third, the date the stock arrived, so that older lots are issued first and plated parts do not sit for years in damp conditions. These records cost little to keep and are very expensive to rebuild after the fact.</p><p>A last point concerns responsibility. If a third party holds the stock, agree in writing who counts it, who insures it, who may issue it and what happens to unsold items. Disputes about stock almost always come from an unwritten assumption. A buyer who writes the rules before the first carton is shelved avoids most of them, whatever the location.</p>",
+        "zh": "<p>前置库存不仅关乎数量，也关乎地点。库存可以放在买家自己的场地、为多个买家服务的经销商仓库，或走廊沿线的暂存仓库。每个地点都会改变谁控制库存、货物多快到达现场，以及货物损坏或丢失时由谁负责。买家自己的场地控制力最强，责任也最重。经销商把持有分摊到多个客户身上，但在工厂和连接点之间多了一个转售方。港口附近的暂存仓库让货物靠近走廊，但到现场仍有一段公路；<a href=\"/en/industry/beira-corridor-warehouse-in-transit-storage-2026/\">中转仓指南</a>说明了什么时候值得增加这样一个停靠点。</p><p>无论使用哪个地点，都应有三份记录跟随库存。第一是批次身份，使失效可以追溯到某个生产批次。第二是文件组合，即随该批次而来的材质检验证书和尺寸检验报告。第三是库存到达的日期，使较旧的批次先发出，电镀件也不会在潮湿环境中放上多年。这些记录保存起来成本很低，事后重建却非常昂贵。</p><p>最后一点涉及责任。如果由第三方持有库存，请书面约定由谁盘点、由谁投保、谁有权发料，以及卖不出去的物料如何处理。关于库存的争议几乎总是源于未写明的假设。买家在第一箱货上架之前就把规则写下来，无论地点在哪里，都能避免大部分争议。</p>"
+      }
+    },
+    {
+      "id": "practical-rules",
+      "heading": {
+        "en": "Practical rules for a small, honest stocking policy",
+        "zh": "一套小而诚实的备货规则"
+      },
+      "body": {
+        "en": "<p>A stocking policy does not need to be large to be useful. The following sequence works for a distributor or contractor starting from nothing:</p><ol><li><strong>Classify each line once.</strong> Mark it hold, order to the job, or review. Use the table above as the default and your own sales or issue records as the override.</li><li><strong>Start with a shallow layer.</strong> Hold a modest quantity of the few lines that clearly repeat, and let the record show whether to deepen it. A policy that starts deep is hard to reverse.</li><li><strong>Count stock on the water.</strong> Add open orders to stock on hand when deciding whether to reorder, so that the position reflects what will arrive.</li><li><strong>Plan the rainy season in advance.</strong> From November to March use the upper end of each published range, and place orders earlier in the month. The <a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">rainy season ordering calendar</a> shows how the planning assumption shifts month by month.</li><li><strong>Keep lot identity.</strong> File the mill test certificate and the dimensional inspection report with the lot, and avoid mixing lots on one shelf where the grade or coating matters.</li><li><strong>Order custom lines backward from the need date.</strong> Lock the grade, size and coating early, because changing them after production starts restarts the production window.</li><li><strong>Review on a fixed rhythm.</strong> A line that stopped repeating should leave the shelf list; a line that began repeating should join it.</li></ol><p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, so held stock can be traced back to its lot. We do not promise stock levels at any warehouse or arrival dates, and we do not quote carrying costs.</p>",
+        "zh": "<p>备货政策不需要很大才有用。对于从零开始的经销商或承包商，下面这个顺序行得通：</p><ol><li><strong>每个品类只分类一次。</strong>把它标记为备货、按单生产或待复核。以上表为默认值，以你自己的销售或领用记录为准来覆盖。</li><li><strong>从浅层开始。</strong>对少数明确会重复的品类，备一个适度的数量，让记录来显示是否要加深。一开始就很深的政策很难撤回。</li><li><strong>把海上的库存算进去。</strong>在决定是否补货时，把在途订单加到现有库存上，使库存状况反映即将到达的货物。</li><li><strong>提前规划雨季。</strong>11月至3月使用每个已发布区间的上限，并在月初就下单。<a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">雨季下单日历</a>展示了规划假设如何逐月变化。</li><li><strong>保持批次身份。</strong>把材质检验证书和尺寸检验报告与批次一起归档，等级或涂层重要时，避免在同一货架上混放不同批次。</li><li><strong>定制品类从需求日期倒推下单。</strong>尽早锁定等级、尺寸和涂层，因为在生产开始后更改，会重新启动生产窗口。</li><li><strong>按固定节奏复核。</strong>不再重复的品类应退出货架清单；开始重复的品类应加入。</li></ol><p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，因此备下的库存可以追溯到其批次。我们不承诺任何仓库的库存水平或到货日期，也不报价持有成本。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Stock or order to the job: frequently asked questions",
+        "zh": "备货还是按单生产：常见问题"
+      },
+      "body": {
+        "en": "<p>These questions cover the points buyers raise most often when deciding whether to hold stock on the corridor. The answers stay at the level of structure and published ranges; prices, carrying costs and stock levels are not stated.</p>",
+        "zh": "<p>下面这些问题涵盖了买家在决定是否在走廊上备货时最常提出的几点。答案只停留在结构和已发布区间层面；价格、持有成本和库存水平不在此说明。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Which lines are the safest to hold as stock?",
+            "zh": "哪些品类最适合作为库存持有？"
+          },
+          "a": {
+            "en": "Standard lines with repeat demand from many small jobs, especially those with a reduced MOQ, are the safest. A line earns its place by repeating, so check your own records before holding it.",
+            "zh": "来自许多小项目的重复需求的标准品类最适合，尤其是起订量较低的。品类是靠重复赢得位置的，所以备货之前请先查自己的记录。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why not hold everything and avoid the lead time?",
+            "zh": "为什么不把所有东西都备货，从而避开交期？"
+          },
+          "a": {
+            "en": "Because holding ties up cash and space and risks wrong specifications for custom lines. The goal is to hold the few lines where waiting costs more than holding.",
+            "zh": "因为备货会占用资金和场地，并让定制品类面临规格不对的风险。目标是只对等待代价高于持有代价的少数品类备货。"
+          }
+        },
+        {
+          "q": {
+            "en": "How long should a reorder be planned before stock runs out?",
+            "zh": "应该在库存用完之前多久规划补货？"
+          },
+          "a": {
+            "en": "Plan to the published door-to-door range of 30-35 days, and the upper end of each range from November to March, then add a margin for weeks of higher demand.",
+            "zh": "按已发布的30-35天门到门区间规划，11月至3月使用每个区间的上限，再为需求较高的周数加余量。"
+          }
+        },
+        {
+          "q": {
+            "en": "Does an order in transit count as stock?",
+            "zh": "在途订单算库存吗？"
+          },
+          "a": {
+            "en": "For planning, yes. It will arrive within the published ranges, so counting it avoids reordering too early or too late. It is not yet usable stock on site.",
+            "zh": "就规划而言算。它会在已发布区间内到达，把它算进去可以避免补货太早或太晚。但它还不是现场可用的库存。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can TradeGo hold stock for me near Harare?",
+            "zh": "TradeGo能为我在哈拉雷附近备货吗？"
+          },
+          "a": {
+            "en": "We do not describe a stockholding programme in this article. Send your line list and delivery pattern and we will say how an order can be structured, without promising stock levels or dates.",
+            "zh": "本文不介绍任何备货方案。请把品类清单和交付节奏发给我们，我们会说明订单可以怎样安排，但不承诺库存水平或日期。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>To see how published MOQ figures separate stock lines from job lines, read <a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">the wholesaler stocking guide</a>. To plan around the wet months, read <a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">the rainy season ordering calendar</a>. For the wider corridor view, read <a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">the Beira Corridor supply chain overview</a>.</p>",
+        "zh": "<p>要了解已发布的起订量如何区分备货品类和按单品类，请阅读<a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">批发商备货指南</a>。要围绕雨季规划，请阅读<a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">雨季下单日历</a>。关于走廊的整体情况，请阅读<a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">贝拉走廊供应链概览</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "ibr-nails",
+    "anchor-bolts",
+    "bolts-nuts",
+    "drywall-screws"
+  ],
+  "relatedArticles": [
+    "zimbabwe-fastener-wholesaler-stocking-sku-list-2026",
+    "beira-corridor-rainy-season-ordering-calendar-2026",
+    "fastener-supply-chain-africa-beira-corridor"
+  ],
+  "cta": {
+    "text": {
+      "en": "Deciding which lines to hold? Send your line list and usage pattern and we will say how an order can be structured.",
+      "zh": "正在决定哪些品类备货？把品类清单和用量情况发给我们，我们会说明订单可以怎样安排。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
