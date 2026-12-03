@@ -255,7 +255,9 @@ const nextConfig: NextConfig = {
           ['durban-port-import-procedures', 'south-africa-fasteners-china-import-guide'],
           // 无对应文章 → 行业文章列表
           ['kigali-import-procedures', null],
-          ['zimbabwe-fasteners-wholesale', null],
+          // 2026-12-04：'zimbabwe-fasteners-wholesale' 原按「旧扁平文章路径」被并到 /{L}/industry/，
+          // 但 /en/zimbabwe-fasteners-wholesale/ 已是独立落地页（en 独占，带 FAQPage/BreadcrumbList），
+          // 别名规则会把落地页 308 走掉、页面永远打不开，故从此表移除（非 en 路径由页面自身 301 到 /en/）。
         ];
         rules.push(
           ...flatArticle.map(([from, to]) => ({
