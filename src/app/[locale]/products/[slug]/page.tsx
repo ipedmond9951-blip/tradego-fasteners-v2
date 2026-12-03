@@ -97,6 +97,33 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const category = categoryOf(slug)
   const specs = Object.entries(product.specs)
   const moq = product.specs.minOrder || (product.slug === 'ibr-nails' || product.slug === 'drywall-screws' ? '100 kg' : '500 pcs')
+
+  // 2026-12-03 P1: "Where this ships" 反向内链目标 —— 仅 en 渲染，按分类分桶，数据来自本页已有 category/slug
+  // 注：任务书原文给的 roofing/IBR/drywall 分桶第三个目的地是 /en/markets/malawi/，
+  // 但站内从未生成过该市场页（markets.ts 无 malawi 条目），会制造新 404，这里改用真实存在的
+  // /en/markets/mozambique/（同属贝拉走廊辐射国家）。津巴布韦统一链到真实的独立页
+  // /en/zimbabwe-fasteners-wholesale/，而非会被 EXCLUDED 挡掉返回 404 的 /en/markets/zimbabwe/。
+  const shipsMarkets: { href: string; label: string }[] = locale !== 'en' ? [] : (() => {
+    const isRoofingNailScrew = category?.key === 'nails' || ['drywall-screws', 'roofing-screws', 'self-drilling-screws'].includes(slug)
+    const isBoltNutAnchor = category?.key === 'bolts' || category?.key === 'nuts' || category?.key === 'anchors'
+    if (isRoofingNailScrew) {
+      return [
+        { href: '/en/zimbabwe-fasteners-wholesale/', label: 'Fastener wholesale for Zimbabwe' },
+        { href: '/en/markets/zambia/', label: 'Fastener wholesale for Zambia mining' },
+        { href: '/en/markets/mozambique/', label: 'Fastener wholesale for Mozambique' },
+      ]
+    }
+    if (isBoltNutAnchor) {
+      return [
+        { href: '/en/zimbabwe-fasteners-wholesale/', label: 'Fastener wholesale for Zimbabwe' },
+        { href: '/en/markets/zambia/', label: 'Fastener wholesale for Zambia mining' },
+      ]
+    }
+    return [
+      { href: '/en/zimbabwe-fasteners-wholesale/', label: 'Fastener wholesale for Zimbabwe' },
+      { href: '/en/markets/south-africa/', label: 'Fastener wholesale for South Africa' },
+    ]
+  })()
   // 2026-12-03: 同品类兄弟产品的攻略文章也一起链出来（原来只链 1 篇，产品页几乎无出站语义关联）。
   // 数据源复用 productGuides，不新增维护成本；按品类兄弟顺序取，去重后最多 4 篇。
   const relatedGuides = Array.from(new Set(
@@ -191,6 +218,14 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           <div>
             <h1 className="text-3xl md:text-4xl font-bold mb-4">{name}</h1>
             <p className="text-primary-100 leading-relaxed mb-6">{desc}</p>
+            {/* 2026-12-03 P1: 可摘取三件套摘要 —— 仅 en 渲染；数字只取 pricing.ts 与本页已有 moq/standard，不新造 */}
+            {locale === 'en' && (
+              <div className="bg-white/10 border border-white/20 rounded-lg p-4 mb-6 text-sm space-y-1.5">
+                <p><span className="font-semibold text-white">In one line:</span> <span className="text-primary-100">{name} is made to {product.specs.standard || 'the standard shown below'}.</span></p>
+                <p><span className="font-semibold text-white">Key numbers:</span> <span className="text-primary-100">{priceLabel(locale).label} US${pricePerTonneText(slug)}{priceLabel(locale).unit.replace('/ ', '/')}; MOQ {moq}.</span></p>
+                <p><span className="font-semibold text-white">Bottom line:</span> <span className="text-primary-100">Send the destination port and tonnage and we confirm FOB price and freight in writing.</span></p>
+              </div>
+            )}
             <div className="flex flex-wrap items-center gap-3 mb-6 text-sm">
               <span className="bg-white/15 rounded-lg px-3 py-2">
                 {label('moq')}: <strong className="text-white">{moq}</strong>
@@ -372,6 +407,29 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           )}
         </aside>
       </div>
+
+      {/* 2026-12-03 P1: Where this ships —— 产品页反向内链到市场页/贝拉港页，仅 en 渲染 */}
+      {locale === 'en' && (
+        <div className="container mx-auto px-4 sm:px-6 pb-10">
+          <section className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+            <h2 className="text-lg font-bold text-gray-900 mb-3">Where this ships</h2>
+            <ul className="flex flex-wrap gap-3 text-sm">
+              <li>
+                <Link href="/en/ports/beira/" className="text-primary-800 underline underline-offset-2">
+                  Beira Corridor transit times
+                </Link>
+              </li>
+              {shipsMarkets.map(m => (
+                <li key={m.href}>
+                  <Link href={m.href} className="text-primary-800 underline underline-offset-2">
+                    {m.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </div>
+      )}
     </div>
   )
 }
