@@ -210,4 +210,26 @@
 
 **决策（2026-12-03）**：用户判断不值得，**不发客服信**——Hong Kong 国家字段与重复个人号 `4831900` 均保持现状，不再追改。后续任何 Agent 不要再代发改国家/删号邮件。
 
-**下一步**：① 等 5 款产品过审，回填各自的公开产品页 URL；② 审核通过后再看是否需要上传营业执照做 MARCO 验证（当前 Junior 免费档，Verified 徽章是付费）。
+
+### 2026-12-03 第二批 5 款产品上架（go4 公司号）
+
+在第一批 5 款基础上再提 5 款，产品总数 5 → 10，全部 Under review，Product completeness 80%。
+
+| Product ID | 产品 | 价格区间（FOB, USD/piece） | 图片 |
+|---|---|---|---|
+| 2361983 | Countersunk Self-Drilling Screws C1022 Zinc | 0.01–0.06 | 桌面「沉头钻尾」2/3/6 |
+| 2361984 | Plastic Wall Plugs with Screws 6x35 mm | 0.008–0.03 | 桌面「塑料膨胀/胀管_绿」0001/0002/0004 |
+| 2361985 | Serrated Flange Nuts DIN 6923 Zinc Plated | 0.02–0.15 | 桌面「螺栓螺母/银白_白底」0167/0170/0169 |
+| 2361986 | Blind Rivets 4.8 x 12 mm Aluminium Steel | 0.006–0.02 | 桌面「铆钉」rivet34/rivet19/rivet26 |
+| 2361987 | Threaded Rods DIN 975/976 4.8 and 8.8 HDG | 0.40–6.00 | **站内** public/images/products 牙条三图 |
+
+**口径与注意事项**
+
+- 牙条三张图取自本站产品页素材（threaded-rods.jpg / din975-grade-4-8 / grade-8-8-hdg），非本批新拍，后续有实拍图应替换。
+- 铆钉第二张 rivet19 是带标签的成品袋图，可用于展示包装；rivet26 为整托库存，用来表达产能。
+- 价格仍是 FOB 指示区间，页面会把 0.006/0.008 显示成 0.01，报价一律重新核。
+- 字段限制沿用：Product Name ≤48、Delivery Time ≤10、Standards ≤60，超长会报 "This value is too long"。
+- 判定成功的方式：提交后回 `/member/dashboard/products` 读 "All Products (N)" 计数，比 URL 判断可靠（新建页 URL 也含 products）。
+- 当前 Junior 免费档上限 15 款，还剩 5 个位；下一步候选：平垫/弹垫（仅 1 张干净图）、六角螺母单列、干壁钉自攻细牙、卷钉/水泥钉（实拍图不足）。
+
+**下一步**：① 等 10 款产品过审，回填各自的公开产品页 URL；② 审核通过后再看是否需要上传营业执照做 MARCO 验证（当前 Junior 免费档，Verified 徽章是付费）。
