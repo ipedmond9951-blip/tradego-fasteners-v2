@@ -62,7 +62,8 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
     },
     // sameAs 只放实测可访问的官方账号（2026-11-25 用已登录真浏览器逐个打开核对，FB/IG/Quora/Reddit 对 curl 有反爬，不能只信状态码）
     sameAs: [
-      'https://www.instagram.com/tradegofasteners/',
+      // 2026-12-04 换新号：老号 @tradegofasteners 已被 Meta 永久停用
+      'https://www.instagram.com/tradego.fasteners/',
       'https://www.facebook.com/profile.php?id=61596617862433',
       'https://x.com/tradego_fast',
       'https://www.youtube.com/@TradeGoFasteners',

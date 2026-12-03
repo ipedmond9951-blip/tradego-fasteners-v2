@@ -24,8 +24,8 @@ const channels: Channel[] = [
   {
     key: 'instagram',
     brand: 'Instagram',
-    handle: '@tradegofasteners',
-    href: 'https://www.instagram.com/tradegofasteners/',
+    handle: '@tradego.fasteners',
+    href: 'https://www.instagram.com/tradego.fasteners/',
     bg: 'hover:bg-fuchsia-600',
     ring: 'border-fuchsia-200',
     icon: (
