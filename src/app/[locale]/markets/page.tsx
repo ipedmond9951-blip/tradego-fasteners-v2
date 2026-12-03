@@ -133,6 +133,26 @@ export default async function MarketsIndexPage({ params }: { params: Promise<{ l
           )
         })}
       </div>
+
+      {/* 2026-12-03: 走廊入口。贝拉走廊是津巴布韦/赞比亚/马拉维/莫桑比克主轴，目标页英文独占 */}
+      {locale === 'en' && (
+        <section className="container mx-auto px-4 sm:px-6 pb-14">
+          <div className="bg-primary-50 border border-primary-100 rounded-xl p-6">
+            <h2 className="text-lg font-bold text-primary-900 mb-2">Beira Corridor</h2>
+            <p className="text-sm text-gray-700 mb-3">
+              Zimbabwe, Zambia, Malawi and central Mozambique are served through Beira. Border posts, transit ranges and the document set are on one page.
+            </p>
+            <div className="flex gap-3 flex-wrap">
+              <Link href="/en/ports/beira/" className="px-4 py-2 bg-white rounded-lg text-sm text-primary-800 underline underline-offset-2 hover:text-primary-700 transition-colors">
+                Beira Corridor: ports, transit and documents
+              </Link>
+              <Link href="/en/zimbabwe-fasteners-wholesale/" className="px-4 py-2 bg-white rounded-lg text-sm text-primary-800 underline underline-offset-2 hover:text-primary-700 transition-colors">
+                Fastener wholesale for Zimbabwe
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
     </div>
   )
 }
