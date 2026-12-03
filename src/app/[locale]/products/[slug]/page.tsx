@@ -11,6 +11,7 @@ import { getArticleBySlug, getArticleTitle } from '@/lib/articles'
 import { productGuides } from '@/lib/productGuides'
 import { siblingsOf, categoryOf } from '@/lib/productCategories'
 import ProductBuyingNotes from '@/components/ProductBuyingNotes'
+import QuoteForm from '@/components/QuoteForm'
 import { productAsideCopy, navLabels } from '@/lib/uiCopy'
 import { specSheetFor, specSheetCopy } from '@/lib/specSheets'
 import { googleCategory } from '@/lib/gCategory'
@@ -204,12 +205,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
               <p className="text-xs text-primary-200 mb-6 max-w-xl">{freightNotes[locale]}</p>
             )}
             <div className="flex flex-wrap gap-3">
-              <Link
-                href={`/${locale}/contact/`}
+              <a
+                href="#quote"
                 className="inline-flex items-center rounded-lg bg-white text-primary-800 font-semibold px-5 py-3 hover:bg-primary-50 transition"
               >
                 {label('quote')}
-              </Link>
+              </a>
               <Link
                 href={`/${locale}/products/`}
                 className="inline-flex items-center rounded-lg border border-white/40 px-5 py-3 hover:bg-white/10 transition"
@@ -330,17 +331,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
         {/* 侧栏 */}
         <aside className="space-y-6">
-          <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
-            <h2 className="text-lg font-bold text-gray-900 mb-3">{label('quote')}</h2>
-            <p className="text-sm text-gray-600 mb-4">
-              {pick(sidebarNote, locale)}
-            </p>
-            <Link
-              href={`/${locale}/contact/`}
-              className="block text-center rounded-lg bg-primary-700 text-white font-semibold px-4 py-3 hover:bg-primary-800 transition"
-            >
-              {label('quote')}
-            </Link>
+          <div id="quote" className="scroll-mt-24">
+            <p className="text-sm text-gray-600 mb-3">{pick(sidebarNote, locale)}</p>
+            <QuoteForm slug={slug} locale={locale} />
           </div>
 
           <div className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
