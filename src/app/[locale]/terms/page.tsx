@@ -68,8 +68,8 @@ const content: Record<string, { title: string; sections: { heading: string; text
         text: 'Prices are subject to change without notice. Payment terms are as agreed upon in writing between TradeGo and the customer. We accept various payment methods including wire transfer, PayPal, and major credit cards.'
       },
       {
-        heading: 'Shipping and Delivery',
-        text: 'Shipping costs are calculated based on weight, dimensions, and destination. Delivery times are estimates and may vary based on location and shipping method chosen. TradeGo is not responsible for delays caused by shipping carriers.'
+        heading: 'Shipping, FOB Terms and Returns',
+        text: 'All export orders are quoted FOB China ports (Qingdao, Tianjin, Shanghai). Ocean freight, insurance, destination duties and customs clearance are arranged and paid by the buyer. Quoted delivery times are production lead times; transit time depends on the vessel booked by the buyer. Bulk B2B goods are made or sourced to order and are not returnable for buyer\'s remorse or for specification changes requested after order confirmation. Quality claims (size, grade, finish or quantity) must be raised within 14 days of container arrival with photos and inspection evidence, and are settled by replacement or credit note. Custom, special-order and cut-to-length items are non-returnable.'
       },
       {
         heading: 'Returns and Refunds',
@@ -113,8 +113,8 @@ const content: Record<string, { title: string; sections: { heading: string; text
         text: '运费根据重量、尺寸和目的地计算。交货时间仅为估计值，可能因地点和选择的运输方式而有所不同。TradeGo对承运商造成的延误不承担责任。'
       },
       {
-        heading: '退货和退款',
-        text: '退货必须提前获得授权。产品必须保持原状才能退货。定制或特殊订货项目不可退货。退款将在收到退回商品后14个工作日内处理。'
+        heading: '运输、FOB 条款与退货',
+        text: '所有出口订单均按中国港口 FOB 报价（青岛、天津、上海）：海运费、保险、目的港关税与清关由买方承担；报价交期为生产周期，运输时间取决于买方订舱船期。B2B 散货按订单生产或采购，不接受因买方自身原因（不再需要、下单后改规格）的无理由退货。质量异议（规格、等级、表面处理或数量不符）须在集装箱到港后 14 天内提供照片与检验证据提出，以补货或折让方式解决。定制、特殊订货与定尺切割产品不可退货。'
       },
       {
         heading: '保修',
@@ -152,8 +152,8 @@ const fallbackContent = {
       text: 'Prices are subject to change without notice. Payment terms are as agreed upon in writing between TradeGo and the customer. We accept various payment methods including wire transfer, PayPal, and major credit cards.'
     },
     {
-      heading: 'Shipping and Delivery',
-      text: 'Shipping costs are calculated based on weight, dimensions, and destination. Delivery times are estimates and may vary based on location and shipping method chosen. TradeGo is not responsible for delays caused by shipping carriers.'
+      heading: 'Shipping, FOB Terms and Returns',
+      text: 'All export orders are quoted FOB China ports (Qingdao, Tianjin, Shanghai). Ocean freight, insurance, destination duties and customs clearance are arranged and paid by the buyer. Quoted delivery times are production lead times; transit time depends on the vessel booked by the buyer. Bulk B2B goods are made or sourced to order and are not returnable for buyer\'s remorse or for specification changes requested after order confirmation. Quality claims (size, grade, finish or quantity) must be raised within 14 days of container arrival with photos and inspection evidence, and are settled by replacement or credit note. Custom, special-order and cut-to-length items are non-returnable.'
     },
     {
       heading: 'Returns and Refunds',
