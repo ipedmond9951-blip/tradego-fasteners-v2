@@ -1,0 +1,160 @@
+{
+  "slug": "site-store-fastener-issue-control-mining-2026",
+  "category": "Operations Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/africa-warehouse-1.jpg",
+  "imageAlt": {
+    "en": "Rows of labeled fastener storage bins inside a mining site store",
+    "zh": "矿区现场库房内整齐标识的紧固件货位"
+  },
+  "title": {
+    "en": "Mine Site Store Fastener Issue and Mix-Up Control",
+    "zh": "矿区现场库房紧固件发放与防混料管控",
+    "es": "Control de emisión y mezcla de fijaciones en el almacén de mina",
+    "fr": "Contrôle des fixations en magasin de site minier : émission et mélange",
+    "pt": "Controlo de emissão e mistura de fixadores no armazém de mina",
+    "ar": "ضبط صرف وخلط المثبتات في مخزن موقع التعدين",
+    "ru": "Контроль выдачи и смешивания крепежа на складе горного участка",
+    "ja": "鉱山サイト倉庫における締結部品の払い出しと混在管理",
+    "de": "Kontrolle von Ausgabe und Vermischung von Befestigern im Minenlager",
+    "hi": "खदान साइट स्टोर में फास्टनर निर्गम और मिश्रण नियंत्रण"
+  },
+  "description": {
+    "en": "How to design bin layout, batch-to-certificate linkage and issue documentation at a mining site fastener store to prevent cross-contamination and wrong issues.",
+    "zh": "如何在矿区现场紧固件库房设计货位布局、批次与证书关联以及领料单据，防止混料与错发。",
+    "es": "Cómo diseñar la distribución de contenedores, el vínculo lote-certificado y la documentación de emisión en un almacén de fijaciones de mina para evitar contaminación cruzada y emisiones erróneas.",
+    "fr": "Comment concevoir l'agencement des bacs, le lien lot-certificat et la documentation d'émission dans un magasin de fixations de site minier pour éviter la contamination croisée et les erreurs d'émission.",
+    "pt": "Como projetar o layout de contentores, a ligação lote-certificado e a documentação de emissão num armazém de fixadores de mina para evitar contaminação cruzada e emissões erradas.",
+    "ar": "كيفية تصميم توزيع الصناديق، وربط الدفعة بالشهادة، وتوثيق الصرف في مخزن مثبتات موقع التعدين لمنع التلوث المتبادل والصرف الخاطئ.",
+    "ru": "Как спроектировать раскладку по ячейкам, привязку партии к сертификату и документацию выдачи на складе крепежа горного участка, чтобы избежать смешивания и ошибочной выдачи.",
+    "ja": "鉱山サイトの締結部品倉庫で、相互汚染と誤払い出しを防ぐためのビン配置、ロットと証明書の紐付け、払い出し文書の設計方法。",
+    "de": "Wie man Behälterlayout, Chargen-Zertifikatsverknüpfung und Ausgabedokumentation in einem Minenlager für Befestiger gestaltet, um Kreuzkontamination und Fehlausgaben zu vermeiden.",
+    "hi": "खदान साइट फास्टनर स्टोर में बिन लेआउट, बैच-प्रमाणपत्र लिंकेज और निर्गम दस्तावेज़ीकरण कैसे डिज़ाइन करें ताकि क्रॉस-संदूषण और गलत निर्गम रोका जा सके।"
+  },
+  "metaDescription": {
+    "en": "Mining site fastener store control: bin layout by specification, batch traceability, issue slips and the chain behind most wrong-issue incidents.",
+    "zh": "矿区紧固件库房管控：按规格划分货位、批次追溯、领料单，以及大多数错发事故背后的链条。",
+    "es": "Control del almacén de fijaciones de mina: distribución de contenedores por especificación, trazabilidad de lotes, vales de emisión y la cadena detrás de la mayoría de errores.",
+    "fr": "Contrôle du magasin de fixations de site minier : agencement des bacs par spécification, traçabilité des lots, bons d'émission et la chaîne derrière la plupart des erreurs.",
+    "pt": "Controlo do armazém de fixadores de mina: layout de contentores por especificação, rastreabilidade de lotes, guias de emissão e a cadeia por detrás da maioria dos erros.",
+    "ar": "ضبط مخزن مثبتات التعدين: توزيع الصناديق حسب المواصفات، تتبع الدفعات، إيصالات الصرف، والسلسلة وراء معظم أخطاء الصرف.",
+    "ru": "Контроль склада крепежа горного участка: раскладка ячеек по спецификации, прослеживаемость партий, расходные ордера и цепочка большинства ошибок выдачи.",
+    "ja": "鉱山サイト締結部品倉庫の管理:仕様別のビン配置、ロット追跡性、払い出し票、そしてほとんどの誤払い事故の背後にある連鎖。",
+    "de": "Kontrolle des Minenlagers für Befestiger: Behälteranordnung nach Spezifikation, Chargenrückverfolgbarkeit, Ausgabescheine und die Kette hinter den meisten Fehlausgaben.",
+    "hi": "खदान फास्टनर स्टोर नियंत्रण: विशिष्टता अनुसार बिन लेआउट, बैच ट्रेसेबिलिटी, निर्गम पर्चियां, और अधिकांश गलत निर्गम घटनाओं के पीछे की श्रृंखला।"
+  },
+  "keywords": "mine store fastener control, fastener bin layout, batch traceability fastener, fastener issue slip, mining site warehouse",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "Mining fastener sourcing",
+      "Batch traceability",
+      "Site store operations",
+      "SADC fastener logistics"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "International Organization for Standardization",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why the Fastener Store Is a Mix-Up Risk, Not Just a Shelving Problem",
+        "zh": "为什么库房问题是混料风险，而不只是货架问题"
+      },
+      "body": {
+        "en": "<p>A mining site store that issues fasteners every shift is a different problem from a city warehouse that ships a few orders a day. The store sits close to maintenance crews who need the right bolt, nut or anchor quickly, it holds many grades and sizes side by side, and a single mix-up between two similar-looking items can end up bolted into equipment that depends on getting it right. The question this guide addresses is not how to build a warehouse, but how to design the layout, the paperwork and the daily routine so that the store issues the correct item every time, and so that a wrong item is caught before it leaves the counter rather than after it is installed.</p><p>The core risk at any fastener store is cross-contamination: two grades or sizes that look alike sitting in bins that are not clearly separated, a used offcut returned to the wrong location, or a batch whose paperwork has been separated from the physical stock. None of these risks are solved by a bigger building or more shelving. They are solved by how bins are laid out, how batches are tracked against their certificates, how issue slips are written and checked, and how returned or leftover material is handled so it does not quietly re-enter circulation in the wrong place.</p><p>This guide sets out a practical approach to bin layout by specification, batch-to-certificate linkage, issue documentation, open-air and damp storage practice, and the typical chain of events behind a mix-up or wrong-issue incident, so that a site can design its own controls around these principles. It gives no numeric stock-holding targets, no counting-cycle frequencies and no humidity figures, because those depend on the site's own operating conditions and inventory policy.</p>",
+        "zh": "<p>矿区现场库房每个班次都要发放紧固件，这与城市仓库每天处理几笔订单完全不是同一类问题。现场库房贴近维修班组，需要快速发对规格的螺栓、螺母或锚栓，同时并排存放着许多牌号与规格，一旦两件外观相似的物料混淆，最终可能被装进设备中，而设备恰恰依赖这个细节不能出错。本指南要回答的不是如何建一座仓库，而是如何设计货位布局、单据流程与日常routine，让库房每一次都发对料，并且在错发的物料离开柜台之前就被发现，而不是等它已经装上设备之后。</p><p>任何紧固件库房最核心的风险是混料：两种外观相似的牌号或规格，被放在没有清楚分隔的货位里；一个用过的余料被放回错误的位置；或者某一批的证书文件与实物分离。这些风险都不会因为建更大的库房或加更多货架而解决。要解决它们，靠的是货位怎样布置、批次如何与证书关联、领料单如何填写与核对，以及退回或余料如何处理，使它不会悄悄地在错误的位置重新流入使用。</p><p>本指南给出一套按规格划分货位、批次与证书关联、领料单据管理、露天与潮湿环境存放做法，以及混料或错发事故典型链条的实用方法，供现场据此设计自己的管控措施。本文不给出具体的库存天数目标、盘点周期的数值，也不给出温湿度数值，因为这些取决于现场自身的运营条件与库存政策。</p>"
+      }
+    },
+    {
+      "id": "bin-layout",
+      "heading": {
+        "en": "Bin Layout by Specification: The First Line of Defence",
+        "zh": "按规格划分货位：第一道防线"
+      },
+      "body": {
+        "en": "<p>The first line of defence against a wrong issue is a bin layout that makes it physically difficult to grab the wrong item. Bins should be organised by specification, not by supplier or arrival date, so that every bolt of a given diameter, length, grade and finish lives in one location and nowhere else. Where two sizes or grades look visually similar, such as adjacent bolt lengths or a zinc-plated item next to a hot-dip galvanized one, the layout should put a clear physical gap or a different shelf level between them rather than relying on a label alone to prevent confusion, because labels can be misread in poor light or in a hurry.</p><p>Each bin location should carry a durable label stating the full specification, not an abbreviated code that only one storeman can interpret from memory. When a storeman moves on or is away, a clear label is what lets another member of staff issue correctly, and a fastener store that depends on one person's memory of \\\"where things are kept\\\" has a structural weakness that shows up the moment that person is absent. Bin labels should be checked against the physical contents on a routine basis as part of ordinary store housekeeping, not only when a discrepancy is already suspected.</p><p>Layout also has to account for the store's own traffic pattern. High-turnover items used in routine maintenance should sit where they can be reached and checked quickly, while slow-moving or specialised items, including spares held against a particular machine, can sit further back, but should never be mixed into a general bin simply because they are infrequently used. Mixing a rarely issued item into a general-purpose bin is one of the easiest ways for an item to become invisible until the day it is needed and found to be missing or wrongly identified.</p>",
+        "zh": "<p>防止错发的第一道防线，是让货位布局在物理上就难以拿错料。货位应按规格而不是按供应商或到货日期来组织，使同一直径、长度、牌号与表面处理的每一种螺栓都只存放在一个位置，别无分号。当两种规格或牌号外观相似，例如相邻长度的螺栓，或镀锌件紧挨着热浸镀锌件，布局就应在它们之间留出明显的物理间隔，或放在不同层架上，而不能只依赖标签来防止混淆，因为标签在光线不足或赶时间时可能被看错。</p><p>每个货位都应贴有耐用的标签，写明完整规格，而不是只有一位理料员凭记忆才能看懂的缩写代码。当理料员调岗或不在场时，清楚的标签正是让另一位员工也能正确发料的保障，一个依赖单一人员记忆“东西放在哪里”的库房，存在结构性的弱点，这个弱点会在那个人不在时立刻暴露出来。货位标签应作为日常库房整理的一部分，定期与实物核对，而不是等到已经怀疑有差异时才去检查。</p><p>布局还要考虑库房自身的流转规律。日常维修中高频使用的品类，应放在便于快速取用与核对的位置；而低频或专用品类，包括为特定设备保留的备件，可以放在更靠里的位置，但绝不应因为使用频率低，就随意混入一个通用货位。把一件很少领用的物料混进通用货位，是最容易让这件物料变得“隐身”的方式，直到需要它的那一天，才发现它已经不见，或者已经被错误辨识。</p>"
+      }
+    },
+    {
+      "id": "batch-certificate-link",
+      "heading": {
+        "en": "Keeping Every Batch Linked to Its Certificate",
+        "zh": "让每一批次始终与证书关联"
+      },
+      "body": {
+        "en": "<p>Every incoming batch of fasteners should arrive with its mill test certificate, and the store's job is to keep that certificate tied to the physical stock for as long as any part of the batch remains on the shelf. The simplest and most reliable method is to mark each carton or pallet with the batch or lot number printed on the certificate, and to file certificates in a way that lets any staff member retrieve the right one by that same number within a short search, not by trying to remember which delivery it came from.</p><p>The link breaks most often at the point where a large batch is broken down into smaller issue quantities. If bolts from one certified batch are repackaged into smaller bins or bags for issue, the batch or lot reference has to travel with them onto the new container, every time, without exception. A store that repacks without re-marking is one bad day away from having stock on the shelf that nobody can trace back to a certificate, which becomes a serious problem if a question about that material ever arises later, whether from the site's own quality team or from a project owner's inspector.</p><p>Where two batches of the same specification arrive at different times, the store should decide and document whether to keep them separate on the shelf or to merge them, and if they are merged, the certificate trail for the combined bin should reference every contributing batch, not just the most recent one. Treating batch traceability as a job that is finished at goods receipt, rather than one that continues until the last piece leaves the shelf, is the most common reason a site cannot answer a straightforward traceability question when asked.</p>",
+        "zh": "<p>每一批到货的紧固件都应随货提供材质检验证书，而库房的职责是在该批次任何部分仍在货架上时，始终把证书与实物关联在一起。最简单可靠的方法，是把证书上印的批号标注在每个纸箱或托盘上，并以同一批号归档证书，使任何员工都能在短时间内检索到对应的那一份，而不是靠回想它是哪一次到货的。</p><p>这种关联最常在大批次被拆分成较小领用数量时断裂。如果某一经证书确认批次的螺栓被重新分装进较小的货箱或袋子以供领用，批号就必须每一次都随之转移到新容器上，没有例外。一个重新分装却不重新标注批号的库房，只要遇上一次疏漏，货架上就会出现无人能追溯到证书的库存，而一旦日后有人——无论是现场自己的质量团队还是项目业主的检验人员——对这批材料提出疑问，这就会变成一个严重的问题。</p><p>当同一规格的两批货在不同时间到达时，库房应决定并记录是在货架上分开存放，还是合并存放；如果合并，合并后货位的证书追溯链应能涵盖每一个参与合并的批次，而不仅是最近的一批。把批次追溯当作一项在收货时就已完成的工作，而不是一项要持续到该批次最后一件离开货架才算完成的工作，这是现场在被问到一个简单的追溯问题时却答不上来的最常见原因。</p>"
+      }
+    },
+    {
+      "id": "issue-slips-returns",
+      "heading": {
+        "en": "Issue Slips, Substitutions and the Danger of Returns",
+        "zh": "领料单、替代与退料的风险"
+      },
+      "body": {
+        "en": "<p>The issue slip is the control point where a wrong item is most often caught, or missed. A slip should specify the full item description, not a generic description such as \\\"bolts\\\", and the person issuing should read the bin label back against the slip before handing the item over, rather than issuing from memory of what a particular job usually needs. Where a maintenance crew requests an item by a part number or description that does not exactly match what is on the shelf, the store should query it rather than substitute a close match without asking, because a \\\"close enough\\\" substitution is exactly how the wrong grade ends up in the wrong place.</p><p>Leftover and returned material is where cross-contamination most commonly happens after the point of issue. An opened pack with a few pieces left over, or an unused item returned from a job, should never be placed back into general stock without the storeman confirming the specification against the bin it is destined for. A returned item without clear identification, such as a bolt removed from its original packaging, should be treated as unidentified stock and set aside for inspection rather than assumed to match whichever bin looks closest, because visual matching between similar grades is unreliable without a proper check.</p><p>The store should also keep a simple written record of what left the premises, when, and to which job or cost centre, so that a question raised later, whether about a shortage, a quality concern or a stock discrepancy, can be traced to a specific transaction rather than relying on memory. A store that issues fasteners against a verbal request with no written slip has no way to reconstruct what actually happened if something later goes wrong.</p>",
+        "zh": "<p>领料单是最容易发现错发、也最容易漏过错发的管控节点。领料单应写明完整的物料描述，而不是像“螺栓”这样的笼统描述，发料人员应把货位标签与领料单逐项核对后再交付，而不是凭对某项工作通常需要什么的记忆直接发料。当维修班组按料号或描述提出的要求，与货架上的实物不完全一致时，库房应主动询问，而不是不问就用“差不多”的相近品替代，因为正是这种“差不多就行”的替代，最常让错误的牌号出现在错误的位置。</p><p>余料与退回物料，是发料之后最常发生混料的环节。一包已开封、剩下几件的物料，或一件从工地退回未使用的物料，在未经理料员核对其规格与目标货位之前，绝不应直接放回通用库存。一件没有清楚标识的退回物料，例如已从原包装中取出的螺栓，应当被当作未识别库存搁置待查，而不应假定它与外观最接近的货位相符，因为在相似牌号之间仅凭外观比对并不可靠。</p><p>库房还应保留一份简单的书面记录，记明什么物料、何时离开库房、发往哪一项工作或成本中心，使日后出现问题——无论是短缺、质量疑虑还是库存差异——时，能够追溯到具体的一次交易，而不是依赖记忆。一个仅凭口头要求发料、没有书面单据的库房，一旦日后出了问题，将无法还原实际发生的情况。</p>"
+      }
+    },
+    {
+      "id": "outdoor-damp-storage",
+      "heading": {
+        "en": "Open-Air and Damp Storage: Keeping Grades Apart Outdoors",
+        "zh": "露天与潮湿环境存放：在室外也要分开牌号"
+      },
+      "body": {
+        "en": "<p>Mining sites often store at least some fastener stock in open-sided sheds, containers or yard areas rather than a fully enclosed warehouse, because of space constraints or because bulk items such as anchor bolts and structural fixings are simply too large for indoor racking. Material kept this way needs protection appropriate to its finish and packaging, and the basic principle is straightforward: keep stock off the ground on pallets or dunnage, keep it under cover from direct rain where the packaging is not designed to be weatherproof, and keep different grades and finishes visually and physically separated even when they sit outdoors.</p><p>Carbon steel fasteners that are not coated or plated are the most exposed to surface rust in damp conditions, and even a protective coating can be compromised if cartons are stacked directly on wet ground or against a leaking roof sheet for an extended period. The store should inspect outdoor stock on a routine basis as part of normal housekeeping, looking for damaged packaging, pooling water, or any sign that a carton has been exposed longer than its packaging was designed for, and should move or repack affected stock promptly rather than leaving the decision until an issue is requested and a problem is discovered at the counter.</p><p>The same separation principle that applies indoors applies outdoors: items of different grades or finishes should not share a pallet or a bay unless they are clearly divided and individually labelled, because an outdoor yard typically has less supervision per square metre than an indoor store, and a mix-up that starts in the yard is harder to catch before it reaches the issue counter.</p>",
+        "zh": "<p>矿区现场往往把至少部分紧固件库存放在敞棚、集装箱或露天场地，而不是完全封闭的仓库，这是因为空间有限，也因为锚栓、结构固定件等大件物料本身太大，无法上室内货架。以这种方式存放的物料，需要与其表面处理和包装相匹配的保护，基本原则很直接：用托盘或垫木让库存离地，在包装本身并非防水设计时遮盖在棚下避免直接淋雨，并使不同牌号与表面处理的物料即便露天存放，也在视觉上和物理上保持分隔。</p><p>未镀层或未电镀的碳钢紧固件，在潮湿条件下最容易出现表面锈蚀，而即便有保护涂层，如果纸箱长时间直接堆放在潮湿地面上，或靠着漏水的屋面板，这层保护也可能失效。库房应把露天库存的检查作为日常整理的一部分，查看包装是否受损、是否有积水，或者是否有纸箱暴露时间已超出其包装设计承受范围的迹象，并及时转移或重新包装受影响的库存，而不要等到有人来领料时，才在柜台发现问题。</p><p>室内适用的分隔原则，同样适用于露天：不同牌号或表面处理的物料，不应共用一个托盘或货位，除非它们被清楚分隔并分别标识，因为露天场地通常比室内库房每平方米能获得的监管更少，而一旦混料从露天场地开始，就更难在送到发料柜台之前被发现。</p>"
+      }
+    },
+    {
+      "id": "mixup-incident-chain",
+      "heading": {
+        "en": "The Chain Behind a Typical Mix-Up Incident",
+        "zh": "典型混料事故背后的链条"
+      },
+      "body": {
+        "en": "<p>Most wrong-issue incidents follow a recognisable chain rather than a single isolated mistake. It typically begins with an ambiguous or incomplete bin label, or two similar items sharing a bin because of a layout shortcut taken when space was tight. It continues when an issue is made under time pressure, such as a breakdown repair where the crew is waiting at the counter, and the storeman issues from a quick visual match rather than checking the full specification against the slip. It is compounded when the item issued is installed without the fitter independently checking the marking on the part itself, trusting that whatever came from the store must be correct.</p><p>Breaking this chain does not require an elaborate system, but it does require that each link be addressed on its own terms: bin labels that remove ambiguity, an issue process that is not skipped even under pressure, and a habit on the installation side of checking markings rather than assuming the store got it right. A site that treats these as separate, mutually reinforcing checks, rather than relying on any single one of them to catch every error, is in a materially better position than one that depends on the storeman's experience alone.</p><p>When a mix-up is discovered, whether at the counter, during installation, or later during an audit, the most useful response is to trace it back through the chain rather than simply correcting the immediate error. Finding which bin, which batch and which issue slip were involved usually reveals whether the cause was a layout weakness, a documentation gap, or a one-off lapse, and that distinction determines whether the fix is a shelf rearrangement, a procedure change, or a conversation with an individual.</p>",
+        "zh": "<p>大多数错发事故，遵循的是一条可以识别的链条，而不是孤立的单一失误。它往往从一个含糊或不完整的货位标签开始，或者因为当时空间紧张而走了布局的捷径，让两件相似物料共用一个货位。接下来，发料往往发生在时间压力之下，例如一次停机抢修，班组正在柜台等候，理料员就凭快速的外观比对发料，而没有把完整规格与领料单逐项核对。当被发物料在安装时，安装人员又没有独立核对零件本身上的标记，只是信任从库房拿出来的东西一定没错，这个链条就被进一步加长了。</p><p>打破这条链条不需要一套复杂的系统，但确实需要逐一处理每一个环节：消除歧义的货位标签，即便在压力下也不被跳过的发料流程，以及安装环节核对标记而不是假定库房一定正确的习惯。一个把这些当作各自独立、相互补强的检查点来对待的现场，而不是依赖理料员个人经验来兜住每一个错误的现场，处境明显更好。</p><p>当一次混料被发现时，无论是在柜台、在安装过程中，还是在日后的审核中，最有用的应对，是沿着这条链条往回追溯，而不只是纠正眼前的这个错误。查清涉及哪个货位、哪个批次、哪张领料单，通常能揭示问题出在布局缺陷、单据缺口，还是一次偶然的疏漏，而这个区分决定了补救措施应该是调整货架、改进流程，还是与具体人员沟通。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "How We Support Site Store Traceability",
+        "zh": "我们如何支持现场库房的可追溯性"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022, and we support mining site stores with batch-marked cartons, mill test certificates and dimensional inspection reports tied to each lot, so that the store's own traceability work starts from a clean, identifiable batch at the point of goods receipt. We package by grade and finish with clear, durable marking suited to yard and shed conditions, and we are glad to discuss carton sizing or repackaging that fits a specific site's bin layout before an order is placed.</p><p>We do not recommend stock-holding quantities, counting-cycle frequencies or humidity and temperature thresholds for storage, because these depend on the site's own operating pattern, equipment criticality and climate, and are properly set by the site's own engineering and inventory teams. What we can support is making sure that what arrives at the gate is correctly identified, consistently packaged and fully traceable to its certificate, which is the foundation that any site-specific storage and issue control system is built on.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口，我们为矿区现场库房提供按批号标注的纸箱、材质检验证书以及与每一批关联的尺寸检验报告，使现场自己的追溯工作，从收货那一刻起，就建立在一个清晰、可识别的批次之上。我们按牌号与表面处理分开包装，并使用适合露天与棚下条件的清晰耐用标识，也愿意在下单前，根据某一现场具体的货位布局，讨论纸箱规格或重新分装方案。</p><p>我们不建议具体的库存持有数量、盘点周期频率，也不建议存放的温湿度阈值，因为这些取决于现场自身的运营方式、设备重要程度与气候条件，应由现场自己的工程与库存团队来设定。我们能做的，是确保到厂那一刻起，物料就被正确识别、一致包装，并能完整追溯到其证书，而这正是任何现场自身存放与发料管控体系的基础。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related Reading",
+        "zh": "延伸阅读"
+      },
+      "body": {
+        "en": "<p>The articles below cover related aspects of site-level fastener stock management: replenishment planning for a mine store, general warehouse best practice, and site fastener control during the rainy season.</p><ul><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">Mine store fastener min-max replenishment</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">Fastener warehouse management best practices</a></li><li><a href=\"/en/industry/zimbabwe-site-fastener-control-rainy-season-2026/\">Zimbabwe site fastener control in the rainy season</a></li></ul>",
+        "zh": "<p>以下文章涵盖现场紧固件库存管理的相关内容：矿区库房的补货规划、紧固件仓库管理的一般最佳实践，以及雨季的现场紧固件管控。</p><ul><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿区库房紧固件最小最大补货法</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">紧固件仓库管理最佳实践</a></li><li><a href=\"/en/industry/zimbabwe-site-fastener-control-rainy-season-2026/\">津巴布韦雨季现场紧固件管控</a></li></ul>"
+      }
+    }
+  ]
+}

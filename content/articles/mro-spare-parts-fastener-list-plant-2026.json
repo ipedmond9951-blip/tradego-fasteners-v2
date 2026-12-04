@@ -1,0 +1,187 @@
+{
+  "slug": "mro-spare-parts-fastener-list-plant-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-industrial-1.jpg",
+  "imageAlt": {
+    "en": "A maintenance planner comparing an equipment drawing with fastener positions on an industrial machine",
+    "zh": "维护计划员在工业设备上对照图纸检查紧固件工位"
+  },
+  "title": {
+    "en": "Building an MRO Fastener List for a Plant",
+    "zh": "工厂 MRO 紧固件备件清单怎么建",
+    "es": "Cómo construir una lista MRO de fijaciones para una planta",
+    "fr": "Construire une liste MRO de fixations pour une usine",
+    "pt": "Como construir uma lista MRO de fixadores para uma fábrica",
+    "ar": "بناء قائمة مثبتات للصيانة والتصليح والتشغيل لمنشأة صناعية",
+    "ru": "Как составить перечень MRO-крепежа для завода",
+    "ja": "工場向けMROファスナーリストの作り方",
+    "de": "Eine MRO-Schraubenliste für ein Werk aufbauen",
+    "hi": "प्लांट के लिए MRO फास्टनर सूची कैसे बनाएँ"
+  },
+  "description": {
+    "en": "How to build an MRO fastener list from equipment, not a catalogue: combing positions, ABC classification with critical items, substitute feasibility, drawing cross-checks and versioning.",
+    "zh": "如何从设备而不是目录出发建立 MRO 紧固件清单：梳理工位、ABC 分类配合关键停机件识别、替代规格的可行性判断、图纸与实物的交叉核对，以及清单维护与版本管理。不含具体数量与金额。",
+    "es": "Cómo construir una lista MRO de fijaciones a partir del equipo, no de un catálogo: recorrido de posiciones, clasificación ABC con ítems críticos, viabilidad de sustitutos, cotejo con planos y control de versiones.",
+    "fr": "Comment construire une liste MRO de fixations à partir des équipements, pas d'un catalogue : recensement des positions, classification ABC avec repérage des pièces critiques, faisabilité des substituts, recoupement avec les plans et gestion des versions.",
+    "pt": "Como construir uma lista MRO de fixadores a partir do equipamento, não de um catálogo: levantamento de posições, classificação ABC com itens críticos, viabilidade de substitutos, cruzamento com desenhos e controlo de versões.",
+    "ar": "كيف تبني قائمة مثبتات للصيانة من المعدات لا من كتالوج: مسح المواضع، والتصنيف ABC مع تحديد القطع الحرجة، وجدوى البدائل، والمطابقة مع الرسومات، وضبط الإصدارات.",
+    "ru": "Как составить перечень MRO-крепежа на основе оборудования, а не каталога: обход позиций, классификация ABC с выделением критичных деталей, оценка заменителей, сверка с чертежами и контроль версий.",
+    "ja": "カタログではなく設備から出発するMROファスナーリストの作り方：ポジションの洗い出し、重要部品識別を組み合わせたABC分類、代替品の実行可能性判断、図面との照合、バージョン管理を解説します。",
+    "de": "So erstellt man eine MRO-Schraubenliste ausgehend vom Anlagenbestand statt vom Katalog: Positionen durchgehen, ABC-Klassifizierung mit kritischen Teilen, Machbarkeit von Ersatzteilen, Zeichnungsabgleich und Versionskontrolle.",
+    "hi": "उपकरण से, कैटलॉग से नहीं, MRO फास्टनर सूची कैसे बनाएँ: स्थितियों की जाँच, महत्वपूर्ण पुर्ज़ों के साथ ABC वर्गीकरण, विकल्प की व्यवहार्यता, ड्रॉइंग से मिलान और संस्करण नियंत्रण।"
+  },
+  "metaDescription": {
+    "en": "Combing equipment positions, ABC classification with critical items, substitute feasibility, drawing cross-checks and version control for an MRO list.",
+    "zh": "梳理设备工位、ABC 分类配合关键停机件识别、替代规格可行性判断、图纸与实物交叉核对，以及清单版本管理。不含具体数量与金额。",
+    "es": "Recorrido de posiciones del equipo, clasificación ABC con ítems críticos, viabilidad de sustitutos, cotejo con planos y control de versiones. Sin cantidades ni importes.",
+    "fr": "Recensement des positions, classification ABC avec pièces critiques, faisabilité des substituts, recoupement avec les plans et contrôle des versions. Sans quantités ni montants.",
+    "pt": "Levantamento de posições, classificação ABC com itens críticos, viabilidade de substitutos, cruzamento com desenhos e controlo de versões. Sem quantidades nem valores.",
+    "ar": "مسح مواضع المعدات، والتصنيف ABC مع القطع الحرجة، وجدوى البدائل، والمطابقة مع الرسومات، وضبط إصدارات القائمة. دون كميات أو مبالغ محددة.",
+    "ru": "Обход позиций оборудования, классификация ABC с критичными деталями, оценка заменителей, сверка с чертежами и контроль версий перечня. Без конкретных количеств и сумм.",
+    "ja": "設備ポジションの洗い出し、重要部品を組み合わせたABC分類、代替品の実行可能性、図面照合、リストのバージョン管理。具体的な数量や金額は記載しません。",
+    "de": "Positionen durchgehen, ABC-Klassifizierung mit kritischen Teilen, Machbarkeit von Ersatzteilen, Zeichnungsabgleich und Versionskontrolle der Liste. Ohne konkrete Mengen oder Beträge.",
+    "hi": "उपकरण स्थितियों की जाँच, महत्वपूर्ण पुर्ज़ों सहित ABC वर्गीकरण, विकल्प व्यवहार्यता, ड्रॉइंग मिलान और सूची संस्करण नियंत्रण। कोई विशिष्ट मात्रा या राशि नहीं।"
+  },
+  "keywords": "MRO fastener list, spare parts list plant maintenance, ABC classification critical spares, substitute part feasibility, drawing cross check fasteners, maintenance list version control",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "An MRO fastener list that works is built from the equipment, not from a catalogue",
+        "zh": "好用的 MRO 紧固件清单是从设备出发建的，不是从目录抄的"
+      },
+      "body": {
+        "en": "<p>Every plant that runs equipment eventually builds a list of fasteners it keeps on hand for maintenance, repair and operations, usually shortened to MRO. Many such lists start the wrong way: someone copies a supplier's catalogue, picks what looks commonly needed, and the list grows haphazardly from there as new requests arrive. A few years later the list is long, half of it is rarely touched, and nobody can say with confidence whether a bolt urgently needed on a Saturday night is actually in the store or was quietly used up months ago and never reordered.</p><p>A list built the right way starts from the equipment itself and the positions on it that actually use fasteners, not from a general sense of what a plant of this kind usually needs. That starting point changes everything that follows: which items make the list at all, how they are grouped by how critical they are, how a substitute is judged acceptable, how the list is checked against the drawings it should match, and how the list itself is kept current as equipment and designs change.</p><p>This guide sets out that method: combing equipment and positions systematically rather than from memory, classifying items by importance using an ABC-style approach paired with identification of parts whose absence would stop equipment, judging when a substitute size or grade is genuinely workable, cross-checking the list against drawings and the physical equipment rather than trusting either alone, and maintaining the list and its version history so it does not quietly drift out of date.</p><p>It gives no specific quantities, no cost figures and no turnover-day numbers, because those depend entirely on your equipment, your failure history and your own risk tolerance, and a figure copied from an article would be a guess dressed up as data. What follows is the method for arriving at your own numbers, built from your own equipment.</p>",
+        "zh": "<p>每一家运营设备的工厂，迟早都会建立一份用于维护、修理和运行（通常简称 MRO）的紧固件常备清单。许多这样的清单一开始就走错了方向：有人抄一份供应商目录，挑一些看起来常用的，清单就随着新的请求不断随意长大。几年之后，清单变得很长，其中一半很少被动用，而没有人能有信心地说出，某颗周六深夜急需的螺栓，到底是在库房里，还是已经在几个月前悄悄用完却从未补货。</p><p>用正确方法建立的清单，是从设备本身、以及设备上真正使用紧固件的工位出发的，而不是从“这种工厂通常需要什么”的笼统印象出发。这个起点改变了之后的一切：哪些品项值得列入清单、如何按关键程度分组、什么时候可以判定一种替代规格可行、清单如何对照应当与之一致的图纸来核对，以及清单本身如何随设备和设计的变化保持更新。</p><p>本文给出这套方法：系统地梳理设备和工位，而不是凭记忆；用 ABC 式分类配合对缺失就会停机的关键件的识别，来界定品项的重要程度；判断什么时候一种替代规格或等级真正可行；把清单与图纸和实物设备交叉核对，而不是只信任其中一方；以及维护清单及其版本历史，使它不会悄悄过时。</p><p>本文不给出具体数量、成本数字，也不给出周转天数，因为这些完全取决于您的设备、您的故障历史和您自己的风险承受能力，从文章里抄来的数字只是一个打扮成数据的猜测。下面讲的是得出您自己数字的方法，建立在您自己的设备之上。</p>"
+      }
+    },
+    {
+      "id": "combing-equipment",
+      "heading": {
+        "en": "Combing equipment and positions to build the list",
+        "zh": "梳理设备与工位来建立清单"
+      },
+      "body": {
+        "en": "<p>The list starts with a walk, not a spreadsheet. Someone has to go through the equipment, position by position, and note what fastener is actually there, rather than assuming it from a general design intent that may not match what was actually installed.</p><h3>Work from the equipment register outward</h3><p>Start from a complete list of the equipment the plant maintains, and for each item, identify the positions where fasteners are used: structural connections, access panels, guards, mounting points, connection flanges and anywhere a bolted or screwed joint exists. A position missed at this stage is a position that will surface later as an unplanned, urgent purchase.</p><h3>Record what is actually installed, not what is assumed</h3><ul><li>Note the size, standard, grade and finish of the fastener actually found at each position, cross-checked against the equipment's own drawing where one exists.</li><li>Where a position has been repaired or modified since the equipment was commissioned, record what is there now rather than what the original drawing specified, since the two can differ after field changes.</li><li>Where several identical positions exist on the same piece of equipment, record them once with a count of how many positions share that specification, rather than listing the same line repeatedly.</li></ul><h3>Group positions by equipment family, not only by fastener type</h3><p>A list organised purely by fastener size makes it hard to see which pieces of equipment depend on a given item. Keep a cross-reference that lets someone look up either direction: from a fastener specification to the equipment that uses it, and from a piece of equipment to the fasteners it needs. Our guide on part-number and SKU coding describes a structure that supports this kind of cross-referencing.</p><h3>Treat this as fieldwork, not a desk exercise</h3><p>A list built entirely from drawings, without confirming what is physically installed, inherits every discrepancy between the drawing and the field that has accumulated over the equipment's working life. The combing exercise is worth doing properly once, because a list built on an unverified assumption fails exactly when it is needed most.</p>",
+        "zh": "<p>清单从一次现场走访开始，而不是从一张表格开始。必须有人逐个工位地过一遍设备，记录那里实际用的是什么紧固件，而不是从一个可能与实际安装不符的笼统设计意图去假设。</p><h3>从设备台账向外展开</h3><p>从工厂维护的设备完整清单开始，对每一台设备，识别使用紧固件的工位：结构连接、检修盖板、护罩、安装点、连接法兰，以及任何存在螺栓或螺钉连接的地方。这一阶段漏掉的一个工位，日后会以一次计划外的紧急采购浮现出来。</p><h3>记录实际安装的内容，而不是假设的内容</h3><ul><li>记录每个工位实际发现的紧固件的规格、标准、等级和表面处理，并在有图纸时与设备自己的图纸交叉核对。</li><li>如果某个工位在设备投产后被修理或改造过，要记录它现在的样子，而不是原始图纸规定的样子，因为现场变更之后两者可能不同。</li><li>如果同一台设备上存在几个相同的工位，把它们记为一条，并注明有多少个工位共用该规格，而不是重复列出同一行。</li></ul><h3>按设备族群分组工位，而不仅仅按紧固件类型</h3><p>纯粹按紧固件规格组织的清单，很难看出哪些设备依赖某个品项。要保留一份能双向查询的对照：从紧固件规格查到使用它的设备，也从一台设备查到它需要的紧固件。我们关于物料编码体系的指南说明了一种支持这种交叉引用的结构。</p><h3>把这当作实地工作，而不是案头工作</h3><p>完全从图纸建立、却没有核实实物安装情况的清单，会继承设备使用年限中图纸与现场之间累积的每一处差异。这次梳理工作值得认真做一次，因为建立在未经核实的假设之上的清单，恰恰会在最需要它的时候失效。</p>"
+      }
+    },
+    {
+      "id": "abc-critical",
+      "heading": {
+        "en": "ABC classification paired with identifying what stops equipment",
+        "zh": "ABC 分类配合识别关键停机件"
+      },
+      "body": {
+        "en": "<p>Not every item on the list deserves the same attention, and sorting them by importance is what makes a long list manageable rather than overwhelming.</p><h3>The ABC idea, applied to importance rather than only to usage</h3><p>A simple way to sort the list is into three groups: a small group of items that matter most, a middle group that matters moderately, and a large group of common, easily replaced items that matter least individually. Many plants apply this grouping based on how often an item is used, which is a reasonable starting point, but importance for a maintenance list should also weigh what happens if the item is not available, not only how often it is drawn.</p><h3>Identify critical items separately from the ABC grouping</h3><ul><li>A fastener whose absence stops a piece of equipment entirely, or that holds a safety-related guard or cover in place, deserves attention regardless of how often it is actually used, because a rarely used critical item is exactly the kind an ABC grouping based on usage alone would wrongly treat as low priority.</li><li>Mark these items distinctly on the list, separate from the ABC letter, so that a reviewer can see at a glance which items are critical for reasons beyond simple usage frequency.</li><li>For each critical item, note briefly why it is critical, such as the equipment it stops or the safety function it serves, so that the reason survives staff changes rather than living only in one person's memory.</li></ul><h3>Use the classification to decide how the item is held and reviewed</h3><p>A critical item, however rarely used, deserves closer attention to its condition and availability than a common, easily sourced item of the same low usage frequency. The classification should drive different handling, not just a different label, and our guides on stock control and on storage describe the kind of handling that matters for items held for a long period before use.</p><h3>Revisit the classification when equipment or operations change</h3><p>A classification set once at the time the list was built can become wrong as equipment ages, as operating patterns shift, or as a once-rare failure mode becomes more common. Treat the classification as something to revisit periodically against actual experience, not as a permanent label fixed at the first pass.</p>",
+        "zh": "<p>清单上的品项并非都值得同等关注，按重要程度分类，才能让一份长清单变得可管理，而不是让人不堪重负。</p><h3>ABC 理念，应用于重要性而不仅仅是用量</h3><p>一种简单的清单分类方法，是分成三组：一小组最重要的品项、一个中等重要的中间组，以及一大组单个来看不太重要、常见且容易替换的品项。许多工厂按一个品项被使用的频繁程度来做这种分组，这是一个合理的起点，但对维护清单而言，重要性还应当权衡这个品项一旦缺货会发生什么，而不只是它被领用的频率。</p><h3>把关键件的识别与 ABC 分组分开来做</h3><ul><li>缺失就会使整台设备停转的紧固件，或者固定着安全相关护罩或盖板的紧固件，无论实际使用频率如何，都值得关注，因为一个很少用到的关键件，恰恰是仅凭用量做的 ABC 分组会错误地当作低优先级的那种。</li><li>在清单上把这些品项单独标出，与 ABC 字母分开，使审核人一眼就能看出哪些品项因为超出单纯使用频率的原因而属于关键件。</li><li>对每个关键件，简要记下它为什么关键，例如它会使哪台设备停转、或承担什么安全功能，使这个原因不会只存在于某一个人的记忆里，而能在人员变动后依然留存。</li></ul><h3>用分类来决定品项如何持有和审查</h3><p>一个关键件，无论多么少用，也比用量同样低、但常见易得的品项，更值得对其状况和可得性加以密切关注。分类应当驱动不同的处理方式，而不仅仅是一个不同的标签，我们关于库存控制和存放的指南说明了长期存放、使用前要留意的那种处理方式。</p><h3>设备或作业变化时要复查分类</h3><p>在清单建立时定下的分类，可能随着设备老化、作业模式转变，或一种曾经罕见的失效模式变得常见，而变得不再正确。要把分类当作需要按实际经验定期复查的东西，而不是第一次设定就永久固定的标签。</p>"
+      }
+    },
+    {
+      "id": "substitute-feasibility",
+      "heading": {
+        "en": "Judging whether a substitute size or grade is genuinely workable",
+        "zh": "判断替代规格或等级是否真正可行"
+      },
+      "body": {
+        "en": "<p>A maintenance list inevitably runs into the question of whether an item not currently in stock can be substituted by something that is, and answering that question carelessly is one of the most common ways an MRO list causes trouble later.</p><h3>Start from function, not from appearance</h3><p>A substitute is only genuinely workable if it serves the same function in the same position, not merely if it fits the same hole. Two fasteners of the same nominal diameter can differ in standard, grade, pitch or finish in ways that matter for how the joint actually performs, as our guides on standard comparisons and on coating selection describe. Judge feasibility against what the position needs, not against whether the substitute will physically go in.</p><h3>Record the direction of substitution, not just that one exists</h3><p>Where a higher-grade item can replace a lower-grade one in a given position but not the reverse, record that direction explicitly on the list, in the same way our guide on part-number coding describes mapping substitute relationships. A substitution recorded without its direction invites someone to use it the wrong way around under time pressure.</p><h3>Treat critical positions differently from common ones</h3><p>For a position already identified as critical, a substitute should only be used with a documented decision from someone with the authority to approve it, not as a routine pick by whoever is on shift. For a common, low-criticality position, a wider range of acceptable substitutes can reasonably be pre-approved on the list itself, since the consequence of a reasonable substitution there is genuinely small.</p><h3>Keep the substitution record visible on the list itself</h3><p>A substitute relationship known only informally, in the memory of one experienced technician, disappears the day that technician is unavailable. Write the approved substitute, its direction and any condition attached directly onto the list entry for the original item, so the information travels with the list rather than with a person.</p><h3>Review substitutions when the original item becomes available again</h3><p>A substitute used during a shortage should not quietly become the new standard without a deliberate decision to make that change permanent. Where the original item returns to normal availability, confirm whether the plant wants to revert to it or formally adopt the substitute, rather than letting the list drift between the two without a record of which is now correct.</p>",
+        "zh": "<p>维护清单不可避免地会遇到这样的问题：当前没有库存的品项，能否用现有的东西替代，而草率地回答这个问题，正是 MRO 清单日后引发麻烦的最常见方式之一。</p><h3>从功能出发，而不是从外观出发</h3><p>只有在同一工位发挥同一功能的替代件，才是真正可行的替代，而不仅仅是能塞进同一个孔。两种公称直径相同的紧固件，可能在标准、等级、螺距或表面处理上存在差异，而这些差异会影响连接实际的表现，正如我们关于标准对照和涂层选型的指南所述。要按该工位的需要来判断可行性，而不是按替代件能否物理装入来判断。</p><h3>记录替代的方向，而不只是记录替代关系的存在</h3><p>当较高等级的品项可以替代较低等级的、而反过来不行时，要在清单上明确记录这个方向，就像我们关于物料编码指南中描述映射替代关系的方式一样。一个没有记录方向的替代关系，会在时间压力下诱使有人反过来用错。</p><h3>把关键工位与常见工位区别对待</h3><p>对已被识别为关键的工位，替代件只应在获得有权批准的人出具书面决定后才使用，而不是由当班的人常规拣选。对常见、关键程度低的工位，可以合理地在清单上预先批准一个较宽的可接受替代范围，因为那里合理替代的后果确实很小。</p><h3>把替代记录直接保留在清单上，让它可见</h3><p>只存在于一位经验丰富的技术员记忆中的非正式替代关系，会在那位技术员不在的那一天消失。把获批的替代件、其方向以及任何附加条件，直接写在原品项的清单条目上，使信息随清单流转，而不是随人流转。</p><h3>原品项重新可得时要复查替代关系</h3><p>在缺货期间使用的替代件，不应在没有慎重决定的情况下，悄悄变成新的标准。当原品项恢复正常供应时，要确认工厂是想改回原品项，还是正式采用该替代件，而不是让清单在两者之间漂移、却没有记录哪一个现在才是正确的。</p>"
+      }
+    },
+    {
+      "id": "drawing-match",
+      "heading": {
+        "en": "Cross-checking the list against drawings and the physical item",
+        "zh": "让清单与图纸和实物相互核对"
+      },
+      "body": {
+        "en": "<p>A list that only ever looks at itself drifts from reality quietly, because nothing forces it to be tested against the equipment or the documents it is supposed to describe.</p><h3>Three things that should agree</h3><ul><li>What the drawing specifies for a given position.</li><li>What is physically installed at that position, as confirmed by the combing exercise described earlier.</li><li>What the MRO list states as the item held for that position.</li></ul><p>Where all three agree, the list can be trusted for that position. Where any one differs from the others, the list entry is not yet reliable, and the discrepancy needs to be resolved rather than quietly carried forward.</p><h3>Common causes of disagreement</h3><ul><li>A field modification was made to the equipment at some point, and the drawing was never updated to reflect it, so the drawing no longer matches what is actually installed.</li><li>A substitute was used during a past shortage and became the de facto installed item, without the list being updated to show that the substitute, not the original specification, is now what should be stocked.</li><li>A supplier's part number changed, or the plant moved to a different numbering system, and old list entries were carried forward without checking whether they still describe the same physical item, as our guide on part-number coding describes can happen during a numbering transition.</li></ul><h3>Resolve discrepancies by deciding what should actually be there</h3><p>When the three sources disagree, the resolution is a decision about what the position should correctly have, taken by someone with the authority and the engineering knowledge to make it, not an automatic preference for whichever source happens to be newest. Record the decision and update all three sources to match it where possible, including requesting a drawing revision if the drawing was the one that was wrong.</p><h3>Build this check into routine maintenance, not only into a one-time audit</h3><p>A cross-check done once, at the time the list is built, will drift again over the following months as field modifications and shortages continue to happen. Build a habit of checking agreement between drawing, physical item and list whenever a position is opened for maintenance, so that drift is caught in small steps rather than discovered all at once during a later audit.</p>",
+        "zh": "<p>只自己看自己的清单，会悄悄与现实脱节，因为没有什么力量强迫它与它本应描述的设备或文件进行对照检验。</p><h3>应当一致的三件事</h3><ul><li>图纸对某个工位的规定。</li><li>该工位实际安装的内容，由前面所述的梳理工作确认。</li><li>MRO 清单上对该工位所列的在用品项。</li></ul><p>当三者一致时，该工位的清单可以被信任。当其中任何一个与其他不同时，该清单条目还不可靠，这种差异需要被解决，而不是悄悄地继续带下去。</p><h3>不一致的常见原因</h3><ul><li>设备在某个时点经过了现场改造，而图纸从未更新以反映它，于是图纸不再与实际安装相符。</li><li>过去缺货期间使用了替代件，它事实上成了已安装的品项，而清单却没有更新来显示现在应当备货的是这个替代件，而不是原规格。</li><li>供应商的料号变了，或工厂换了一套不同的编号体系，旧的清单条目被原样带下来，却没有核对它是否仍描述同一个实物品项，正如我们关于物料编码的指南所述，这种情况可能发生在编号过渡期间。</li></ul><h3>通过决定那里实际应当是什么来解决不一致</h3><p>当这三者不一致时，解决办法是由有权限和工程知识的人，就该工位正确应当配什么作出决定，而不是自动偏向无论哪个来源最新。要记录这个决定，并尽可能更新所有三个来源使其与之相符，如果是图纸出了错，还要据此申请图纸修订。</p><h3>把这项检查纳入常规维护，而不仅仅是一次性审计</h3><p>在清单建立时做一次交叉核对，在接下来的几个月里，随着现场改造和缺货不断发生，又会再次漂移。要养成习惯，每当某个工位因维护被打开时就检查图纸、实物和清单是否一致，使漂移在小步骤中被及时发现，而不是在日后的一次审计中一次性被发现。</p>"
+      }
+    },
+    {
+      "id": "maintenance-versioning",
+      "heading": {
+        "en": "Maintaining the list and managing its version history",
+        "zh": "清单维护与版本管理"
+      },
+      "body": {
+        "en": "<p>A list that is correct the day it is finished and never looked at again is only correct for that one day. Keeping it current is a separate, ongoing task, and it deserves its own owner and its own process.</p><h3>Name an owner for the list</h3><p>A list with no named owner tends to be edited informally by whoever last needed to change something, with no record of who changed what or why. Assign responsibility for the list to a specific role, so that changes go through one consistent point rather than accumulating as scattered, undocumented edits.</p><h3>Version the list, not just the items on it</h3><p>Keep a record of when the list was last revised, what changed in that revision, and who approved the change, in the same way our guide on project quality dossiers describes keeping document revisions clear. A list circulating in several slightly different versions across different teams is as dangerous as a list that was never checked against reality at all, because nobody can be sure which version reflects the true, current state.</p><h3>Build in a trigger for review, not only a fixed habit</h3><p>Rather than relying solely on a routine periodic review, which can lapse under operational pressure, tie a list review to specific events: a drawing revision, an equipment modification, a substitution adopted during a shortage, or a near miss where the wrong item was nearly used. These events are the moments when the list is most likely to have drifted, and they deserve a check regardless of when the last scheduled review happened.</p><h3>Keep the list's structure stable even as its content changes</h3><p>Changing the list's format, columns or coding structure too often makes it harder for anyone to trust or use consistently. Settle on a structure, consistent with the part-number coding approach described in our other guide, and change the content within that structure rather than redesigning the structure itself every time a new need arises.</p><h3>Treat the list as infrastructure, not paperwork</h3><p>A well-maintained MRO fastener list is part of how the plant actually runs, not a document produced to satisfy an audit. Treating it that way, with a named owner, a clear version history and triggers tied to real events, is what keeps it useful years after it was first built rather than quietly useless within the first year.</p>",
+        "zh": "<p>一份在完成那天正确、之后再也没人看过的清单，只在那一天是正确的。保持它的现行性是一项独立、持续的工作，值得拥有自己的负责人和自己的流程。</p><h3>为清单指定一个负责人</h3><p>没有指定负责人的清单，往往由最后一个需要改动的人随意编辑，没有记录谁改了什么、为什么改。要把清单的责任分配给一个具体的角色，使变更经过一个统一的节点，而不是积累成分散、无记录的编辑。</p><h3>给清单做版本管理，不只是给上面的品项</h3><p>要记录清单上一次修订的时间、那次修订改了什么、谁批准的变更，就像我们关于项目质量文件包的指南所述那样保持文件修订清晰。几个团队手里流通着几个略有不同的版本，与从未与现实核对过的清单一样危险，因为没有人能确定哪个版本反映的是真实、当前的状态。</p><h3>建立触发复查的机制，而不只是固定的习惯</h3><p>除了依赖例行的定期复查（在运营压力下容易松懈）之外，还要把复查与具体事件挂钩：一次图纸修订、一次设备改造、一次缺货期间采用的替代，或一次差点用错品项的虚惊事件。这些事件正是清单最可能已经漂移的时刻，无论上一次计划内复查是什么时候，它们都值得一次检查。</p><h3>让清单的结构保持稳定，即使内容在变</h3><p>过于频繁地改变清单的格式、列或编码结构，会让人更难始终信任和使用它。要确定一种结构，与我们另一份指南所述的物料编码方法保持一致，并在该结构内改动内容，而不是每出现一个新需求就重新设计结构本身。</p><h3>把清单当作基础设施，而不是一份文书</h3><p>一份维护良好的 MRO 紧固件清单，是工厂实际运转方式的一部分，不是为了应付审计而制作的文件。以这种方式对待它——有指定的负责人、清晰的版本历史，以及与真实事件挂钩的触发机制——才能让它在建成多年之后仍然有用，而不是在第一年之内就悄悄失去价值。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>Where a plant is building or revising an MRO list, we are glad to help confirm the exact standard, grade and finish for a given position against a drawing or a sample, and to describe which steps of production are in our own plant and which are done by a named partner, so that a list entry describes a real, sourceable item rather than a generic description. We keep the lot number on each delivery tied to its mill test certificate and dimensional inspection report, which supports the kind of cross-checking this guide describes.</p><p>We do not state specific quantities, cost figures or turnover-day numbers in this article, because those depend entirely on your equipment, your failure history and your own risk tolerance. We do not promise shipping dates, and we do not give prices in articles.</p><p>A short brief helps us support your list:</p><ul><li>the drawing or sample for the position in question;</li><li>whether the position is one your plant has classified as critical;</li><li>any substitute currently in use that you want confirmed or reviewed;</li><li>the documents you need attached to each line of the list.</li></ul><p>Send it with your enquiry and we will confirm the item and the documents that support it.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>当工厂正在建立或修订 MRO 清单时，我们乐意帮助对照图纸或样品，确认某个工位准确的标准、等级和表面处理，并说明哪些生产工序在我们自己的工厂完成、哪些由具名的合作方完成，使清单条目描述的是一个真实、可寻源的品项，而不是一个笼统的描述。我们把每次交货的批号与其材质证明书和尺寸检验报告联系起来，这能支持本文所述的那种交叉核对。</p><p>本文不给出具体数量、成本数字或周转天数，因为这些完全取决于您的设备、您的故障历史和您自己的风险承受能力。我们不承诺出货日期，也不在文章中给出价格。</p><p>一份简短的说明有助于我们支持您的清单：</p><ul><li>相关工位的图纸或样品；</li><li>该工位是否被您工厂列为关键；</li><li>目前在用、您想确认或复查的任何替代件；</li><li>您需要随清单每一行附带的文件。</li></ul><p>把它与您的询价一起发给我们，我们会确认该品项以及支持它的文件。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">mine store min-max replenishment guide</a>, the <a href=\"/en/industry/fastener-part-number-sku-coding-system-2026/\">part-number and SKU coding system guide</a> and the <a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">drawing tolerance review checklist</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿山库房最小最大补货指南</a>、<a href=\"/en/industry/fastener-part-number-sku-coding-system-2026/\">物料编码体系指南</a>以及<a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">图纸公差审查清单</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "mine-store-fastener-min-max-replenishment-2026",
+    "fastener-part-number-sku-coding-system-2026",
+    "fastener-drawing-tolerance-review-checklist-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Building or revising an MRO list? Send us the drawing or sample for a position, and we will confirm the item and the documents that support it.",
+      "zh": "正在建立或修订 MRO 清单？把某个工位的图纸或样品发给我们，我们会确认该品项以及支持它的文件。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
