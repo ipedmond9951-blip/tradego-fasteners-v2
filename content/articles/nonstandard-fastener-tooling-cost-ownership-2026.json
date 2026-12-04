@@ -1,0 +1,322 @@
+{
+  "slug": "nonstandard-fastener-tooling-cost-ownership-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
+  "imageAlt": {
+    "en": "Dedicated heading dies and tooling for a custom fastener labelled with the buyer's reference at a supplier's workshop",
+    "zh": "供应商车间里贴有采购方编号的定制紧固件专用冷镦模具"
+  },
+  "title": {
+    "en": "Tooling Cost Ownership for Non-Standard Fasteners",
+    "zh": "非标紧固件的模具费归属",
+    "es": "Propiedad del Costo de Utillaje en Fijaciones No Estándar",
+    "fr": "Propriété des coûts d'outillage pour les fixations spéciales",
+    "pt": "Propriedade do Custo de Ferramental em Fixadores Não Padrão",
+    "ar": "ملكية تكلفة القوالب للمثبتات غير القياسية",
+    "ru": "Чьи затраты на оснастку при нестандартном крепеже",
+    "ja": "特殊ファスナーの金型費の帰属",
+    "de": "Werkzeugkosten und Eigentum bei Sonderbefestigern",
+    "hi": "गैर-मानक फास्टनर के लिए टूलिंग लागत का स्वामित्व"
+  },
+  "description": {
+    "en": "Who pays for tooling on a non-standard fastener, whether it is in the unit price, who owns it if the order is cancelled or moved, and which clauses prevent paying twice.",
+    "zh": "非标紧固件的模具费由谁付、算不算进单价、订单取消或转给其他供应商时模具归谁，以及合同里该写哪几条，避免第二次下单又被收一遍模具费。",
+    "es": "Quién paga el utillaje de una fijación no estándar, si va en el precio unitario, de quién es si se cancela el pedido o se cambia de proveedor y qué cláusulas evitan pagar dos veces.",
+    "fr": "Qui paie l'outillage d'une fixation spéciale, s'il entre dans le prix unitaire, à qui il appartient si la commande est annulée ou transférée et quelles clauses évitent de payer deux fois.",
+    "pt": "Quem paga o ferramental de um fixador não padrão, se entra no preço unitário, a quem pertence se o pedido for cancelado ou mudar de fornecedor e que cláusulas evitam pagar duas vezes.",
+    "ar": "من يدفع ثمن القوالب لمثبت غير قياسي، وهل تدخل في سعر الوحدة، ولمن تعود إذا أُلغي الطلب أو نُقل إلى مورد آخر، وأي بنود عقدية تمنع الدفع مرتين.",
+    "ru": "Кто платит за оснастку нестандартного крепежа, входит ли она в цену единицы, кому принадлежит при отмене заказа или смене поставщика и какие пункты договора не дают платить дважды.",
+    "ja": "特殊ファスナーの金型費は誰が負担するか、単価に含めるか、注文取消や他社移管時の金型の帰属、二重払いを防ぐ契約条項。",
+    "de": "Wer die Werkzeuge für ein Sonderbefestigungsteil bezahlt, ob sie im Stückpreis stecken, wem sie bei Stornierung oder Lieferantenwechsel gehören und welche Klauseln Doppelzahlung verhindern.",
+    "hi": "गैर-मानक फास्टनर की टूलिंग का भुगतान कौन करे, क्या यह इकाई मूल्य में है, ऑर्डर रद्द या दूसरे आपूर्तिकर्ता को जाने पर यह किसकी है, और कौन से अनुबंध खंड दोहरा भुगतान रोकते हैं।"
+  },
+  "metaDescription": {
+    "en": "Who owns tooling for non-standard fasteners? Who pays, unit price, cancellation or a supplier change, and the clauses to write.",
+    "zh": "非标紧固件的模具归谁？谁付费、是否计入单价、取消订单或更换供应商时怎么办，以及合同该写的条款。",
+    "es": "¿De quién es el utillaje de fijaciones no estándar? Quién paga, si va en el precio unitario, qué pasa al cancelar o cambiar de proveedor y qué cláusulas escribir.",
+    "fr": "À qui appartient l'outillage des fixations spéciales ? Qui paie, prix unitaire, annulation ou changement de fournisseur, et clauses à rédiger.",
+    "pt": "De quem é o ferramental de fixadores não padrão? Quem paga, se entra no preço unitário, o que acontece no cancelamento ou mudança de fornecedor e cláusulas a escrever.",
+    "ar": "لمن تعود قوالب المثبتات غير القياسية؟ من يدفع، وهل تدخل في سعر الوحدة، وماذا يحدث عند الإلغاء أو تغيير المورد، والبنود التي تُكتب.",
+    "ru": "Кому принадлежит оснастка нестандартного крепежа? Кто платит, входит ли в цену, что при отмене или смене поставщика и какие пункты договора нужны.",
+    "ja": "特殊ファスナーの金型は誰のものか。誰が払うか、単価に含めるか、取消や供給元変更時の扱い、書くべき契約条項。",
+    "de": "Wem gehören Werkzeuge für Sonderbefestiger? Wer zahlt, Stückpreis, Stornierung oder Lieferantenwechsel und welche Klauseln nötig sind.",
+    "hi": "गैर-मानक फास्टनर की टूलिंग किसकी है? कौन भुगतान करे, इकाई मूल्य, रद्दीकरण या आपूर्तिकर्ता बदलने पर क्या और कौन से खंड लिखें।"
+  },
+  "keywords": "non-standard fastener tooling cost, tooling ownership special fasteners, custom fastener dies, tooling amortised unit price, tooling cancellation clause, supplier change tooling transfer",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A custom part needs a custom tool, and someone has to pay for it",
+        "zh": "定制零件需要定制模具，总得有人为它付钱"
+      },
+      "body": {
+        "en": "<p>A standard fastener is made on tooling that the manufacturer already owns, because the part is made in large numbers for many customers and the cost of the tools is spread across all of them. A non-standard fastener is different. A special head form, an unusual length or thread, a particular flange or a shaped shank usually needs dedicated dies, punches, rolling tools or fixtures, made for that part alone. Those tools cost money and take time to make, they wear, and when the order ends they are worth little to anyone but the customer whose part they were made for. The question of who pays for them, and who owns them afterwards, is one that every buyer of special parts faces, and it is surprisingly often left unanswered until it becomes a dispute.</p><p>The typical dispute has a familiar shape. A buyer places a first order for a custom part and is told the price includes \"tooling\". A second order follows, perhaps a year later, and the supplier quotes a tooling charge again, because the tools were worn, or lost, or \"belong to the factory\". Or the buyer wants to move production to a second supplier and is told the tools stay where they are. Or the order is cancelled after the tools are made and each side believes the other should bear the cost. None of these is inevitable. Each can be prevented by a short, clear set of terms agreed before the tools are made.</p><p>This guide explains how to think about tooling cost and ownership for non-standard fasteners, what the choices are, and which clauses belong in the order or contract. It gives no tooling prices, no percentages, no amortisation numbers and no lead times beyond the published production ranges, because every part and every maker is different, and a number printed here would be useless. It is not legal advice, and a buyer with a significant tooling investment should have the terms reviewed by counsel. For the product side of special parts, see <a href=\"/en/industry/non-standard-special-shape-screws-custom-guide/\">the non-standard special-shape screws guide</a>.</p>",
+        "zh": "<p>标准紧固件是在制造商已经拥有的模具上生产的，因为该零件为许多客户大批量生产，模具的成本由所有客户分摊。非标紧固件则不同。特殊的头型、不寻常的长度或螺纹、特定的法兰或带形状的杆部，通常需要专用的冲模、冲头、搓丝工具或夹具，只为该零件而制作。这些模具要花钱、要花时间制造，会磨损，而订单结束时，除了该零件的客户之外，它们对任何人都没有多少价值。谁来为它们付款、之后谁拥有它们，是每一位特殊零件采购方都面临的问题，而且这个问题出奇地经常被留着不回答，直到它变成争议。</p><p>典型的争议有一个熟悉的形状。采购方为定制零件下了第一笔订单，被告知价格包含“模具”。随后有了第二笔订单，也许是一年之后，供应商再次报了模具费，因为模具磨损了、丢了，或者“属于工厂”。或者采购方想把生产转给第二个供应商，却被告知模具留在原处。或者订单在模具做好之后被取消，各方都认为应当由对方承担费用。这些都不是不可避免的。每一种都可以通过在模具制作之前商定的一套简短而清楚的条款来防止。</p><p>本指南解释如何考虑非标紧固件的模具成本和归属、有哪些选择，以及订单或合同中应当有哪些条款。本文不给出模具价格、百分比、摊销数字，也不给出已公布生产范围之外的交期，因为每个零件和每个制造商都不同，印在这里的数字毫无用处。它不是法律意见，在模具上有重大投入的采购方，应当请律师审查条款。关于特殊零件的产品方面，请参阅<a href=\"/en/industry/non-standard-special-shape-screws-custom-guide/\">非标异形螺钉指南</a>。</p>"
+      }
+    },
+    {
+      "id": "models-table",
+      "heading": {
+        "en": "The usual ways of handling tooling, and what each implies",
+        "zh": "处理模具的常见方式，及各自的含义"
+      },
+      "body": {
+        "en": "<p>The table sets out the arrangements most often used for tooling on special fasteners, what each means for cost and ownership and the risks to watch. None is right for every case. The choice depends on the size of the order, the life of the tools, whether the buyer may want a second source and how much the buyer trusts the relationship.</p><p>The most important column is the last one. A model that looks cheap at the start can be expensive later if the risk it carries is the one that materialises.</p>",
+        "zh": "<p>下表列出了特殊紧固件模具最常使用的安排、每种安排对成本和归属意味着什么，以及需要注意的风险。没有哪一种适合每一种情形。选择取决于订单的大小、模具的寿命、采购方是否可能想要第二来源，以及采购方对这段关系有多信任。</p><p>最重要的是最后一栏。一开始看起来便宜的模式，如果它所带的风险就是实际发生的那一个，日后可能很贵。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Arrangement",
+            "What it means for cost",
+            "What it means for ownership",
+            "Main risk"
+          ],
+          "rows": [
+            [
+              "Tooling charged once, separately, and owned by the buyer",
+              "Buyer pays the tooling cost up front or in stages; unit price excludes it",
+              "Tools belong to the buyer, kept at the maker's site under a stated arrangement",
+              "Tools sit in the supplier's hands; need marking, insurance and a right to collect"
+            ],
+            [
+              "Tooling charged once, separately, but owned by the supplier",
+              "Buyer pays a contribution; unit price excludes tooling",
+              "Supplier owns the tools; buyer has no claim on them",
+              "Buyer may pay again on reorder or cannot move production"
+            ],
+            [
+              "Tooling amortised into the unit price",
+              "No separate charge; the cost is recovered over agreed quantities",
+              "Usually the supplier's, unless the contract says otherwise",
+              "Cancellation before the quantity is reached leaves the unrecovered balance disputed"
+            ],
+            [
+              "Tooling shared between customers",
+              "Cost spread across users of a common tool",
+              "The supplier's",
+              "Little protection against the part being offered to others; confidentiality matters"
+            ],
+            [
+              "Buyer supplies the tooling",
+              "Buyer pays a third party to make it and sends it to the supplier",
+              "The buyer's",
+              "Compatibility with the supplier's machines, wear, maintenance and who repairs it"
+            ],
+            [
+              "Supplier bears the tooling cost entirely",
+              "Recovered through a higher unit price or a minimum order",
+              "The supplier's",
+              "Higher price per piece, and the supplier may refuse small or one-off orders"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "安排",
+            "对成本意味着什么",
+            "对归属意味着什么",
+            "主要风险"
+          ],
+          "rows": [
+            [
+              "模具费单独一次性收取，归采购方所有",
+              "采购方预先或分阶段付模具费；单价不含模具",
+              "模具属于采购方，按规定的安排放在制造商的场地",
+              "模具在供应商手里；需要标记、保险和取回的权利"
+            ],
+            [
+              "模具费单独一次性收取，但归供应商所有",
+              "采购方支付一笔分摊；单价不含模具",
+              "供应商拥有模具；采购方对其没有权利",
+              "采购方可能在重复订货时再付一次，或无法转移生产"
+            ],
+            [
+              "模具摊入单价",
+              "没有单独收费；成本在约定的数量上回收",
+              "通常属于供应商，除非合同另有规定",
+              "在达到数量之前取消，未回收的余额会引起争议"
+            ],
+            [
+              "模具在客户之间共用",
+              "成本分摊给共用模具的使用者",
+              "供应商的",
+              "对零件被提供给其他人几乎没有保护；保密很重要"
+            ],
+            [
+              "采购方提供模具",
+              "采购方向第三方付费制造并送给供应商",
+              "采购方的",
+              "与供应商机器的兼容性、磨损、维护以及由谁修理"
+            ],
+            [
+              "供应商全部承担模具成本",
+              "通过更高的单价或最小起订量回收",
+              "供应商的",
+              "每件的价格更高，供应商可能拒绝小量或一次性订单"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "paying-twice",
+      "heading": {
+        "en": "How buyers end up paying twice, and the questions that prevent it",
+        "zh": "采购方如何付了两次，以及防止它的问题"
+      },
+      "body": {
+        "en": "<p>Most \"paid twice\" cases have one of five causes, and each can be prevented by a question asked at the time of the first order.</p><ol><li><strong>\"Tooling included\" without a definition.</strong> The first quote says the price includes tooling, and nothing says what that covers: the first set, the replacement of worn tools, repairs, or the right to reuse. When a second order arrives, the supplier says the first payment covered only the first batch. Ask: what exactly does the tooling payment buy, for how many pieces and for how long?</li><li><strong>Tool life not discussed.</strong> Dies and rolling tools wear, and a tool made for a first order may be good for a stated amount of production and then need replacement. If the buyer pays for the tool but not for its replacement, the second order may carry a new charge. Ask: how long is the tool expected to last, and who pays for replacement of a worn tool?</li><li><strong>Ownership assumed but not written.</strong> A buyer who paid in full for tooling often assumes it owns the tools. Without a written statement, the supplier may regard them as its own, and the buyer has no right to remove them. Ask: who owns the tools, in writing, and where are they kept?</li><li><strong>Cancellation not addressed.</strong> If the order is cancelled or reduced after the tools are made, there is a cost with no one to bear it. Ask: what happens to the tooling cost if the order is cancelled or not repeated, and is there a stated formula?</li><li><strong>Change of supplier not allowed for.</strong> A buyer who later wants a second source finds the tools are locked in at the first supplier, with no clause allowing collection or transfer. Ask: can the tools be moved on request, in what condition and at whose cost?</li></ol><p>A related trap is a part change. If the drawing is revised, the tools may have to be modified or replaced, and the question of who pays should be asked before the change, not after. Another is a small adjustment, such as a change of length or coating, which may or may not need new tooling, and the supplier should say so before quoting. The change control that applies to the product also applies to the tool, as in <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>.</p><p>Finally, remember that tooling is part of the real cost of a special part. Comparing a quote with tooling included and one with tooling separate, without converting them to the same basis, repeats the problem described in <a href=\"/en/industry/fastener-pricing-per-tonne-vs-per-piece-2026/\">the per-tonne and per-piece pricing guide</a>. Add the tooling to the order cost in a way that is clear, and compare over the expected quantity and life of the part. The fuller cost view is in <a href=\"/en/industry/fastener-cost-analysis-template/\">the fastener cost analysis template</a>. We state no amounts.</p>",
+        "zh": "<p>大多数“付了两次”的案例有五个原因之一，每一个都可以通过在第一笔订单时提出的问题来防止。</p><ol><li><strong>“含模具”而没有定义。</strong>第一次报价说价格包含模具，却没有说明它涵盖什么：第一套、磨损模具的更换、维修，还是再次使用的权利。当第二笔订单到来时，供应商说第一次付款只覆盖第一批。要问：模具付款究竟买到了什么，多少件、多长时间？</li><li><strong>没有讨论模具寿命。</strong>冲模和搓丝工具会磨损，为第一笔订单制作的模具，可能只能用于规定的生产量，然后就需要更换。如果采购方为模具付了款，却没有为其更换付款，第二笔订单可能会带来新的收费。要问：模具预计能用多久，磨损的模具更换由谁付费？</li><li><strong>假定了归属但没有写下来。</strong>为模具全额付款的采购方，往往假定自己拥有模具。没有书面声明，供应商可能把它们视为自己的，而采购方没有权利把它们取走。要问：模具归谁所有，以书面形式，存放在哪里？</li><li><strong>没有处理取消。</strong>如果订单在模具做好之后被取消或减少，就有一笔没有人承担的成本。要问：如果订单被取消或没有重复，模具成本怎么办，是否有规定的公式？</li><li><strong>没有考虑更换供应商。</strong>日后想要第二来源的采购方，发现模具被锁在第一个供应商那里，没有条款允许取回或转移。要问：模具能否应要求移走，以什么状态、由谁承担费用？</li></ol><p>一个相关的陷阱是零件变更。如果图纸被修订，模具可能必须修改或更换，谁来付费的问题，应当在变更之前而不是之后提出。另一个是小的调整，例如长度或镀层的改变，它可能需要也可能不需要新模具，供应商应当在报价之前说明。适用于产品的变更控制，也适用于模具，如<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品承认与首件确认指南</a>所述。</p><p>最后，请记住，模具是特殊零件真实成本的一部分。把含模具的报价与模具另计的报价比较，而不把它们换算到同一基础，会重复<a href=\"/en/industry/fastener-pricing-per-tonne-vs-per-piece-2026/\">按吨与按件计价指南</a>所述的问题。以清楚的方式把模具计入订单成本，并在零件的预期数量和寿命内进行比较。更完整的成本视角见<a href=\"/en/industry/fastener-cost-analysis-template/\">紧固件成本分析模板</a>。我们不陈述金额。</p>"
+      }
+    },
+    {
+      "id": "clauses",
+      "heading": {
+        "en": "The clauses to write into the order or contract",
+        "zh": "订单或合同中应当写入的条款"
+      },
+      "body": {
+        "en": "<p>A short set of clauses, agreed before the tools are made, prevents most tooling disputes. The wording below is a pattern for discussion with the supplier and with counsel. The figures and periods in it belong to the parties, and we do not supply them.</p><ul><li><strong>Scope of the tooling payment.</strong> \"The tooling payment covers [stated tools, for the specified part and drawing revision], including [first set / initial adjustment / stated number of replacements], and does not cover [stated exclusions].\"</li><li><strong>Ownership.</strong> \"The tooling is and remains the property of the buyer [or supplier], from the time of [payment / stated event], regardless of where it is kept.\"</li><li><strong>Marking and records.</strong> \"Each tool shall be marked with the buyer's name or reference, listed in an inventory with photographs and kept separate from other tools.\"</li><li><strong>Use restriction.</strong> \"The tooling shall be used only for orders placed by the buyer, and not for parts supplied to any other party.\"</li><li><strong>Maintenance and replacement.</strong> \"The supplier shall maintain the tools in good order at [its / the buyer's] cost. Replacement of a tool worn out through normal use is at [stated party's] cost, after [stated production] pieces or on notice with evidence.\"</li><li><strong>Insurance and risk.</strong> \"The supplier shall keep the tools insured against loss and damage at its premises, and bears the risk of loss while in its custody.\"</li><li><strong>Cancellation.</strong> \"If the buyer cancels or reduces the order before [stated quantity], the buyer shall pay [stated formula] for the unrecovered tooling cost, and the tooling shall then be [delivered to the buyer / retained as stated].\"</li><li><strong>Transfer.</strong> \"On written request, and subject to payment of undisputed sums, the supplier shall release the tools to the buyer or its nominee within [stated period], in the condition in which they are held.\"</li><li><strong>Design changes.</strong> \"Any change to the drawing that requires new or modified tooling shall be quoted in writing before work begins, and cost allocated by agreement.\"</li><li><strong>Confidentiality.</strong> \"The drawings and the tooling are the buyer's confidential information and shall not be disclosed or used for any other party.\"</li></ul><p>Not every order needs every clause. A small order of a simple special part may carry a short version. A large programme with a heavy tooling investment deserves the full set and a legal review. A useful discipline is to attach a one-page tooling schedule to the order: the tools, their purpose, their cost basis, their owner, their location and the agreed replacement rule. It is easy to update and easy for the next person to read, and it makes the second order simple.</p><p>The timing of tooling matters as well. Tooling for a new special part adds to the production period, because the tools must be made, tried and approved before the first article, and the approval steps are those in <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>. The published ranges are 15 to 20 days for standard items and 20 to 30 days for customised ones, with 20 to 30 days at sea from China to Beira, but tooling may add to these for a genuinely new part, and the supplier should say so in the quotation. These are planning ranges, not promises of dates.</p>",
+        "zh": "<p>在模具制作之前商定的一套简短条款，可以防止大多数模具争议。下面的措辞是一种供与供应商和律师讨论的模式。其中的数字和期限属于双方，我们不提供它们。</p><ul><li><strong>模具付款的范围。</strong>“模具付款涵盖[规定的模具，针对规定的零件和图纸版本]，包括[第一套/初始调整/规定次数的更换]，不涵盖[规定的排除项]。”</li><li><strong>归属。</strong>“模具自[付款/规定的事件]之时起，是并保持为采购方[或供应商]的财产，无论存放在何处。”</li><li><strong>标记和记录。</strong>“每个模具应标有采购方的名称或参考号，列入带照片的清单，并与其他模具分开存放。”</li><li><strong>使用限制。</strong>“模具仅用于采购方下达的订单，而不得用于向任何其他方供应的零件。”</li><li><strong>维护和更换。</strong>“供应商应当以[其/采购方]的费用，使模具保持良好状态。因正常使用而磨损的模具的更换，在[规定的]件数之后，或经附证据通知后，由[规定的一方]承担费用。”</li><li><strong>保险和风险。</strong>“供应商应当为其场所内的模具投保损失和损坏险，并在其保管期间承担损失风险。”</li><li><strong>取消。</strong>“如果采购方在[规定数量]之前取消或减少订单，采购方应按[规定的公式]支付未回收的模具成本，之后模具应[交付给采购方/按规定保留]。”</li><li><strong>转移。</strong>“经书面要求，并在支付无争议款项的前提下，供应商应在[规定期限]内，以所保管时的状态，把模具交给采购方或其指定人。”</li><li><strong>设计变更。</strong>“任何需要新的或修改的模具的图纸变更，应在工作开始之前以书面方式报价，成本由协议分摊。”</li><li><strong>保密。</strong>“图纸和模具是采购方的保密信息，不得向任何其他方披露或为其使用。”</li></ul><p>并非每笔订单都需要每一条。简单特殊零件的小订单，可以采用简短版本。模具投入很大的大型项目，值得采用完整的一套并进行法律审查。一个有用的纪律，是给订单附上一页模具清单：模具、其用途、其成本基础、其所有人、其位置以及约定的更换规则。它很容易更新，也便于下一个人阅读，并使第二笔订单变得简单。</p><p>模具的时间安排同样重要。新特殊零件的模具，会增加生产周期，因为模具必须在首件之前制作、试用并获批准，批准步骤见<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品承认与首件确认指南</a>。已公布的范围是标准品15到20天，定制品20到30天，从中国到贝拉海运20到30天，但对于真正新的零件，模具可能在此基础上增加时间，供应商应当在报价中说明。这些是计划范围，不是日期的承诺。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "How we handle tooling, and what we leave to the contract",
+        "zh": "我们如何处理模具，以及留给合同的部分"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. For a non-standard part, we will say in the quotation whether new tooling is needed, what it is for and how we propose to handle its cost and ownership, and we are glad to put the answers in writing before the tools are made. We do not publish tooling prices, percentages or amortisation figures here, we do not claim third-party certification for our goods, we do not name any customer, and we do not promise delivery dates.</p><p>If you are considering a special part, send us the drawing, the expected quantities and whether you may want a second source, and we will say plainly what tooling the part would need and what arrangements we could offer. The final terms are agreed between buyer and supplier, and legal review remains the buyer's responsibility. A short exchange of that kind before the tools are cut is far cheaper than a dispute afterwards.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。对于非标零件，我们会在报价中说明是否需要新模具、它的用途，以及我们建议如何处理其成本和归属，并乐于在模具制作之前把答案落成书面。我们不在此公布模具价格、百分比或摊销数字，不对我们的产品声称第三方认证，不点名任何客户，也不承诺交货日期。</p><p>如果你正在考虑一个特殊零件，请把图纸、预期数量，以及你是否可能想要第二来源发给我们，我们会直截了当地说明该零件需要什么模具，以及我们可以提供什么安排。最终条款由采购方和供应商商定，法律审查仍然是采购方的责任。在模具开制之前进行这样的简短交流，比事后的争议便宜得多。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Tooling cost and ownership: frequently asked questions",
+        "zh": "模具费与归属：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what buyers most often ask about tooling for special fasteners. They are general guidance, not legal advice, and they give no tooling prices, percentages or periods.</p>",
+        "zh": "<p>下面的回答涵盖了采购方对特殊紧固件模具最常提出的问题。它们是一般性的指导，而不是法律意见，也不给出模具价格、百分比或期限。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Who normally pays for tooling on a non-standard fastener?",
+            "zh": "非标紧固件的模具通常由谁付费？"
+          },
+          "a": {
+            "en": "It varies: the buyer pays separately, the cost is amortised into the unit price, or the supplier absorbs it. Agree it before the tools are made and write it down.",
+            "zh": "因情况而异：采购方单独付费、成本摊入单价，或由供应商吸收。在模具制作之前商定，并写下来。"
+          }
+        },
+        {
+          "q": {
+            "en": "If I paid for the tooling, do I own it?",
+            "zh": "如果我为模具付了款，我就拥有它吗？"
+          },
+          "a": {
+            "en": "Not automatically. Without a written ownership statement the supplier may treat the tools as its own. State the owner, mark the tools and list them in an inventory.",
+            "zh": "不是自动的。没有书面的归属声明，供应商可能把模具视为自己的。写明所有人，给模具做标记，并把它们列入清单。"
+          }
+        },
+        {
+          "q": {
+            "en": "What happens to tooling if I cancel or change supplier?",
+            "zh": "如果我取消订单或更换供应商，模具怎么办？"
+          },
+          "a": {
+            "en": "It depends on the contract. Write a cancellation formula for unrecovered cost and a transfer clause that lets you collect the tools, in what condition and by when.",
+            "zh": "取决于合同。写明未回收成本的取消公式，以及一条使你能够取回模具的转移条款，包括以什么状态、在何时之前。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I avoid paying tooling twice on a reorder?",
+            "zh": "如何避免重复订货时再付一次模具费？"
+          },
+          "a": {
+            "en": "Define what the first payment covers, how long the tool lasts, who pays for replacement of a worn tool and whether the tools are yours, all in a one-page tooling schedule attached to the order.",
+            "zh": "定义第一次付款涵盖什么、模具能用多久、磨损模具的更换由谁付费，以及模具是否归你，全部写在附在订单上的一页模具清单里。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you publish tooling prices?",
+            "zh": "你们公布模具价格吗？"
+          },
+          "a": {
+            "en": "No. They depend on the part. We state in each quotation whether tooling is needed and how we propose to handle cost and ownership, and we supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不公布。它们取决于零件。我们在每份报价中说明是否需要模具，以及建议如何处理成本和归属，并按SABS 1195、DIN或ISO尺寸供货，附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For special parts, read <a href=\"/en/industry/non-standard-special-shape-screws-custom-guide/\">the non-standard special-shape screws guide</a>. For approval, read <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>. For pricing, read <a href=\"/en/industry/fastener-pricing-per-tonne-vs-per-piece-2026/\">the per-tonne and per-piece pricing guide</a>.</p>",
+        "zh": "<p>关于特殊零件，请阅读<a href=\"/en/industry/non-standard-special-shape-screws-custom-guide/\">非标异形螺钉指南</a>。关于承认，请阅读<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品承认与首件确认指南</a>。关于计价，请阅读<a href=\"/en/industry/fastener-pricing-per-tonne-vs-per-piece-2026/\">按吨与按件计价指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "hex-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "non-standard-special-shape-screws-custom-guide",
+    "fastener-sample-approval-first-article-process-2026",
+    "fastener-pricing-per-tonne-vs-per-piece-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Planning a special part? Send the drawing, expected quantities and whether you may want a second source and we will say what tooling it needs.",
+      "zh": "正在规划特殊零件？把图纸、预期数量以及你是否可能想要第二来源发给我们，我们会说明它需要什么模具。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

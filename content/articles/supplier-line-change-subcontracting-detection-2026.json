@@ -1,0 +1,349 @@
+{
+  "slug": "supplier-line-change-subcontracting-detection-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/china-africa-shipping-containers.jpg",
+  "imageAlt": {
+    "en": "A buyer's inspector comparing a production traveller and heat tags with a mill test certificate during an unannounced factory visit",
+    "zh": "买方检验员在突击看厂时，对照生产流转卡和炉号标签核对材质检验证书"
+  },
+  "title": {
+    "en": "Detecting Supplier Line Changes and Subcontracting",
+    "zh": "识别供应商换线与转包",
+    "es": "Cómo Detectar Cambios de Línea y Subcontratación del Proveedor",
+    "fr": "Détecter les changements de ligne et la sous-traitance chez un fournisseur",
+    "pt": "Como Detetar Mudanças de Linha e Subcontratação do Fornecedor",
+    "ar": "كشف تغيير خط الإنتاج والتعاقد من الباطن لدى المورد",
+    "ru": "Как выявить смену линии и субподряд у поставщика",
+    "ja": "サプライヤーのライン変更・外注の見抜き方",
+    "de": "Linienwechsel und Unterauftragsvergabe beim Lieferanten erkennen",
+    "hi": "आपूर्तिकर्ता की लाइन बदलाव और उप-ठेके की पहचान"
+  },
+  "description": {
+    "en": "Why lot numbers and packing change, how an MTC fails to match the goods, what to check on an unannounced visit and how to write a no-subcontracting clause that works.",
+    "zh": "批号与包装为什么会变、MTC与实物对不上的常见形态、突击看厂重点看哪几处，以及合同里怎么约束“不得转包”并使其可执行。",
+    "es": "Por qué cambian los números de lote y el embalaje, las formas habituales en que un certificado de materiales no coincide con la mercancía, qué mirar en una visita sin aviso y cómo redactar una cláusula de no subcontratación exigible.",
+    "fr": "Pourquoi les numéros de lot et l'emballage changent, les façons habituelles dont un certificat matière ne correspond pas aux marchandises, quoi observer lors d'une visite inopinée et comment rédiger une clause de non-sous-traitance applicable.",
+    "pt": "Por que os números de lote e a embalagem mudam, as formas habituais em que um certificado de material não corresponde à mercadoria, o que observar numa visita sem aviso e como redigir uma cláusula de não subcontratação exequível.",
+    "ar": "لماذا تتغير أرقام الدفعات والتغليف، والصور الشائعة لعدم تطابق شهادة المصنع مع البضاعة، وما يُنظر إليه في زيارة مفاجئة للمصنع، وكيف تُكتب مادة منع التعاقد من الباطن قابلة للتنفيذ.",
+    "ru": "Почему меняются номера партий и упаковка, как обычно не совпадают сертификат и товар, на что смотреть при визите без предупреждения и как составить исполнимый пункт о запрете субподряда.",
+    "ja": "ロット番号や梱包が変わる理由、MTCと現物が合わない典型例、抜き打ち工場訪問で見る点、実効性のある外注禁止条項の書き方。",
+    "de": "Warum sich Losnummern und Verpackung ändern, wie Werkstoffzeugnis und Ware typischerweise nicht übereinstimmen, worauf bei einem unangekündigten Werksbesuch zu achten ist und wie ein durchsetzbares Unterauftragsverbot formuliert wird.",
+    "hi": "लॉट नंबर और पैकिंग क्यों बदलते हैं, MTC और माल का मेल न खाना किन रूपों में दिखता है, बिना सूचना फ़ैक्टरी दौरे में क्या देखें, और लागू करने योग्य 'उप-ठेका नहीं' खंड कैसे लिखें।"
+  },
+  "metaDescription": {
+    "en": "Spotting supplier line changes or subcontracting: shifting lots and packing, MTCs that do not match, unannounced visits and a no-subcontracting clause.",
+    "zh": "识别供应商换线或转包：批号和包装为何变化、MTC为何与实物不符、突击看厂检查，以及不得转包条款。",
+    "es": "Detectar cambio de línea o subcontratación del proveedor: por qué cambian lotes y embalaje, cómo un MTC no coincide con la mercancía, visitas sin aviso y cláusula de no subcontratación.",
+    "fr": "Repérer un changement de ligne ou une sous-traitance chez un fournisseur : lots et emballage qui changent, MTC non conformes, visites inopinées et clause de non-sous-traitance.",
+    "pt": "Detetar mudança de linha ou subcontratação do fornecedor: por que mudam lotes e embalagem, como um MTC não coincide com a mercadoria, visitas sem aviso e cláusula de não subcontratação.",
+    "ar": "كشف تغيير خط المورد أو تعاقده من الباطن: لماذا تتغير الدفعات والتغليف، وكيف لا تطابق الشهادة البضاعة، وزيارات مفاجئة ومادة منع التعاقد من الباطن.",
+    "ru": "Как заметить смену линии или субподряд у поставщика: почему меняются партии и упаковка, как MTC не совпадает с товаром, визиты без предупреждения и пункт о запрете субподряда.",
+    "ja": "サプライヤーのライン変更・外注を見抜く:ロットや梱包が変わる理由、MTCと現物の不一致、抜き打ち訪問、外注禁止条項。",
+    "de": "Linienwechsel oder Unterauftragsvergabe beim Lieferanten erkennen: wechselnde Lose und Verpackung, abweichende Werkstoffzeugnisse, unangekündigte Besuche, Klausel zum Unterauftragsverbot.",
+    "hi": "आपूर्तिकर्ता की लाइन बदलाव या उप-ठेके की पहचान: लॉट व पैकिंग क्यों बदलते हैं, MTC और माल का मेल न खाना, बिना सूचना दौरे और उप-ठेका निषेध खंड।"
+  },
+  "keywords": "supplier subcontracting detection fasteners, supplier line change, mill test certificate mismatch, unannounced factory visit, no subcontracting clause, lot number change supplier",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "The supplier you audited is not always the supplier that shipped",
+        "zh": "你审核过的供应商，并不总是发货的那一家"
+      },
+      "body": {
+        "en": "<p>A buyer visits a fastener factory, sees the machines, reviews the records, approves a sample and places an order. Months later a lot arrives that is slightly different from the first: the carton has a different print, the lot numbers follow a new pattern, the finish is a little different in colour and the dimensions sit at the other end of the tolerance. The paperwork looks fine. The buyer asks the supplier and is told that nothing has changed. Sometimes that is true. Sometimes the work has moved to another line in the factory, or to a subcontractor down the road, or to an entirely different factory, because the original line was busy, the price was too tight, a machine broke or a cheaper source came along.</p><p>Subcontracting itself is not wrong. Many legitimate fastener makers send heat treatment, plating or galvanizing to specialists, and some outsource machining or part of the forming. The problem is undisclosed change. A supplier that has told the buyer what is done where, and that controls the work it sends out, is a supplier whose chain can be understood. A supplier that quietly moves production to a source the buyer has never seen has changed the thing the buyer approved, and the paperwork that follows, the mill test certificate, the dimensional report and the lot numbers, may describe a process that did not take place where it says.</p><p>This guide is written for the buyer, the quality person and the procurement officer who has to protect an order from this risk. It explains why lot numbers and packing change, the common ways a mill test certificate and the physical goods fail to match, what to look at on an unannounced factory visit and how to write a clause that restricts subcontracting in a way that can actually be enforced. It makes no accusation against any supplier, and many changes are innocent and fixable. It gives no prices, penalty figures or legal advice, and a buyer with a significant contract should have the clause reviewed by counsel. For the related checks, see <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a> and <a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">the factory audit agenda guide</a>.</p>",
+        "zh": "<p>采购方访问一家紧固件工厂，看到机器，审阅记录，批准样品，然后下单。数月之后到了一个与第一批略有不同的批次：纸箱的印刷不同，批号遵循新的模式，表面处理的颜色略有差异，尺寸落在公差的另一端。文件看起来没问题。采购方询问供应商，被告知什么也没有变。有时这是真的。有时，工作已经转到了工厂里的另一条线，或路那头的一家分包商，或一家完全不同的工厂，因为原来的生产线忙、价格太紧、机器坏了，或出现了更便宜的来源。</p><p>分包本身并没有错。许多正规的紧固件制造商把热处理、电镀或镀锌交给专业厂家，有些还外包机加工或部分成形。问题在于未披露的变更。告诉采购方什么在哪里做、并且控制它外发的工作的供应商，其链条是可以理解的。悄悄把生产转移到采购方从未见过的来源的供应商，改变了采购方所批准的东西，而随后的文件，即材质检验证书、尺寸报告和批号，所描述的过程可能并没有发生在它所说的地方。</p><p>本指南写给必须保护订单免受这种风险的采购人员、质量人员和采购官员。它解释批号和包装为什么会变、材质检验证书与实物不符的常见方式、突击看厂时看什么，以及如何写一条能够真正执行的限制分包的条款。它不对任何供应商作出指控，而且许多变更是无辜的、可以解决的。本文不给出价格、罚款数字或法律意见，合同重大的采购方，应当请律师审查条款。相关的检查，请参阅<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>和<a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">验厂议程指南</a>。</p>"
+      }
+    },
+    {
+      "id": "signals-table",
+      "heading": {
+        "en": "Signals that something has changed, and the innocent explanations",
+        "zh": "出现变化的信号，以及无辜的解释"
+      },
+      "body": {
+        "en": "<p>The table lists the signals a buyer may notice between lots, what each could mean and the innocent explanation that should be ruled out before a conclusion is reached. A single signal is a reason to ask, not a finding. Several together, especially with a supplier that answers questions evasively, justify a closer look.</p><p>The right-hand column matters. Many changes have a harmless cause, and a buyer who treats every difference as an offence will damage a good relationship. The aim is to ask a clear question and judge by the answer.</p>",
+        "zh": "<p>下表列出了采购方可能在各批次之间注意到的信号、每一个可能意味着什么，以及在得出结论之前应当排除的无辜解释。单个信号是询问的理由，而不是发现。几个合在一起，尤其是遇到回答问题闪烁其词的供应商时，则值得更仔细地查看。</p><p>右栏很重要。许多变化有无害的原因，把每一个差异都当作冒犯的采购方，会损害一段良好的关系。目的是提出一个清楚的问题，并根据答案来判断。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Signal between lots",
+            "What it could mean",
+            "Innocent explanation to rule out"
+          ],
+          "rows": [
+            [
+              "Lot numbers follow a new pattern or prefix",
+              "Production moved to a different line, plant or maker",
+              "A change in the supplier's own numbering system, or a new production year"
+            ],
+            [
+              "Carton print, labels or packing style changed",
+              "Packing done by a different party",
+              "A new packaging supplier or a revised standard"
+            ],
+            [
+              "Finish or colour differs from the approved sample",
+              "Different plating or galvanizing source or process",
+              "Bath condition, batch variation or a change disclosed in writing"
+            ],
+            [
+              "Dimensions drift to the other end of the tolerance",
+              "Different tooling, machine or process route",
+              "Tool wear, a scheduled tool change or normal variation"
+            ],
+            [
+              "Head marking or stamping looks different",
+              "Different dies or maker",
+              "A new die set of the same maker"
+            ],
+            [
+              "Certificate format or issuer changed",
+              "Documents prepared by a different source",
+              "A new template or lab"
+            ],
+            [
+              "Certificate details do not match the goods or the lot",
+              "Certificate copied from another lot or from a sample",
+              "A clerical error, which should be corrected promptly"
+            ],
+            [
+              "Lead time shortens or lengthens sharply",
+              "Work moved to spare capacity elsewhere",
+              "A change in the supplier's workload or stock position"
+            ],
+            [
+              "Supplier avoids questions about what is done where",
+              "A chain that the supplier does not want shown",
+              "Commercial caution, which a clear explanation resolves"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "批次之间的信号",
+            "可能意味着什么",
+            "需要排除的无辜解释"
+          ],
+          "rows": [
+            [
+              "批号遵循新的模式或前缀",
+              "生产转移到了不同的生产线、工厂或制造商",
+              "供应商自己的编号体系发生了变化，或进入了新的生产年份"
+            ],
+            [
+              "纸箱印刷、标签或包装风格改变",
+              "包装由不同的一方完成",
+              "新的包装供应商或修订的标准"
+            ],
+            [
+              "表面处理或颜色与批准的样品不同",
+              "不同的电镀或镀锌来源或工艺",
+              "槽液状态、批次差异，或已书面披露的变更"
+            ],
+            [
+              "尺寸漂移到公差的另一端",
+              "不同的模具、机器或工艺路线",
+              "模具磨损、计划的换模或正常变化"
+            ],
+            [
+              "头部标记或印记看起来不同",
+              "不同的模具或制造商",
+              "同一制造商的新模具"
+            ],
+            [
+              "证书的格式或签发方改变",
+              "文件由不同的来源准备",
+              "新的模板或实验室"
+            ],
+            [
+              "证书细节与货物或批次不符",
+              "证书是从另一批次或样品复制的",
+              "文书上的错误，应当及时纠正"
+            ],
+            [
+              "交期急剧缩短或延长",
+              "工作被转移到别处的闲置产能",
+              "供应商工作量或库存状况的变化"
+            ],
+            [
+              "供应商回避关于什么在哪里做的问题",
+              "一条供应商不想展示的链条",
+              "商业上的谨慎，清楚的解释可以解决"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "mtc-mismatch",
+      "heading": {
+        "en": "How a mill test certificate and the goods fail to match",
+        "zh": "材质检验证书与货物不符的方式"
+      },
+      "body": {
+        "en": "<p>A mill test certificate describes a lot of steel and, in a fastener setting, the product made from it. When production has moved without disclosure, the certificate is often the first place the mismatch can be found, because a certificate prepared for one chain of events has to be attached to goods that came from another. The common forms are listed below. Each can also have an honest cause, and none by itself proves a change, but each is a reason to ask for the supporting records.</p><ul><li><strong>Heat number does not trace.</strong> The heat number on the certificate cannot be matched to the steel mill's certificate or to the wire or bar the supplier says it bought. The chain from the steel to the lot is broken or was never established.</li><li><strong>Grade or composition inconsistent with the product.</strong> The certificate describes a steel that does not fit the class or standard of the part ordered, or a composition that is borderline for the class.</li><li><strong>Certificate describes a different lot.</strong> The lot number, date or quantity on the certificate does not match the carton, the packing list or the production date.</li><li><strong>The same certificate for several lots.</strong> One certificate is reused across lots made from different heats or at different times. A certificate belongs to a heat and a lot.</li><li><strong>Mechanical results too perfect or too uniform.</strong> Test values that are identical across lots, or sit suspiciously at the same figure, can mean the numbers were carried across and not measured.</li><li><strong>Dimensional report does not fit the part.</strong> The measured dimensions or the sample size on the report do not correspond to the parts in the carton, or the report is for another size.</li><li><strong>Coating report from a different process.</strong> The coating report names a process or a plant different from the one the goods came from, or is dated before the goods were made.</li><li><strong>Test laboratory or issuer unknown.</strong> The signatory or the lab cannot be identified, or is not connected with the plant the goods are said to come from.</li><li><strong>Markings on the goods do not match the certificate.</strong> The head marking or the property class on the product differs from the class on the certificate. See <a href=\"/en/industry/bolt-grade-markings-guide/\">the bolt grade markings guide</a>.</li></ul><p>How to check without accusing: ask the supplier for the records behind the certificate, such as the steel mill certificate for the heat, the production record for the lot, the heat-treatment batch sheet and the coating record, and ask how the lot number connects them. A supplier with a controlled process can answer in a day, and a supplier without one will struggle. The traceability logic is described in <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the batch traceability guide</a>. Where doubt persists, a laboratory examination of a sample, arranged through an independent party, can examine composition and properties, as in <a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">the third-party inspection guide</a>. We state no test values.</p>",
+        "zh": "<p>材质检验证书描述的是一批钢材，在紧固件语境下，还有由它制成的产品。当生产在未披露的情况下转移，证书往往是最先可以发现不符的地方，因为为一连串事件准备的证书，不得不附在来自另一连串事件的货物上。常见的形式列在下面。每一种也可能有诚实的原因，没有哪一种本身就证明发生了变更，但每一种都是索取佐证记录的理由。</p><ul><li><strong>炉号无法追溯。</strong>证书上的炉号，无法与钢厂的证书，或供应商所说它购买的线材或棒材相匹配。从钢材到批次的链条断了，或者从未建立过。</li><li><strong>牌号或成分与产品不一致。</strong>证书描述的钢材与所订购零件的等级或标准不符，或者成分对该等级来说处于边缘。</li><li><strong>证书描述的是另一个批次。</strong>证书上的批号、日期或数量，与纸箱、打包清单或生产日期不符。</li><li><strong>同一份证书用于多个批次。</strong>一份证书在由不同炉号或在不同时间制造的批次之间重复使用。证书属于一个炉号和一个批次。</li><li><strong>力学结果过于完美或过于一致。</strong>在各批次之间完全相同、或可疑地停在同一数字的试验值，可能意味着数字是被沿用而不是被测量的。</li><li><strong>尺寸报告与零件不符。</strong>报告上测得的尺寸或样本量，与纸箱中的零件不对应，或者报告是针对另一个规格的。</li><li><strong>来自不同工艺的镀层报告。</strong>镀层报告所指明的工艺或工厂，与货物来源的不同，或者日期早于货物制造的时间。</li><li><strong>试验实验室或签发方不明。</strong>签署人或实验室无法识别，或与据称货物来源的工厂没有关联。</li><li><strong>货物上的标记与证书不符。</strong>产品上的头部标记或性能等级，与证书上的等级不同。请参阅<a href=\"/en/industry/bolt-grade-markings-guide/\">螺栓牌号标记指南</a>。</li></ul><p>如何在不指控的情况下检查：向供应商索取证书背后的记录，例如该炉号的钢厂证书、该批次的生产记录、热处理批次单和镀层记录，并询问批号如何把它们联系起来。有受控工艺的供应商，一天就能回答，没有的则会很吃力。追溯逻辑见<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯指南</a>。当疑问仍然存在时，可以通过独立的一方安排对样品进行实验室检查，检查成分和性能，如<a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">第三方验货指南</a>所述。我们不陈述试验数值。</p>"
+      }
+    },
+    {
+      "id": "unannounced-visit",
+      "heading": {
+        "en": "The unannounced factory visit: where to look",
+        "zh": "突击看厂：看哪里"
+      },
+      "body": {
+        "en": "<p>An announced visit shows the factory at its best. An unannounced visit, which a good contract should allow, shows it as it works. Not every buyer can travel, and a third-party inspector or a local representative can make the visit, but the logic is the same. The point is not to catch anyone out. It is to check that what was approved is what is being made, in the place where the paperwork says it is made. The following are the places to look, in order of usefulness. They are not procedures for working on any machine.</p><ol><li><strong>Ask to see the order in production.</strong> Your part number or lot, on the machine, right now. If it is not being made where the supplier said, ask where it is.</li><li><strong>Read the production card or traveller for your lot.</strong> It should list each operation, who did it, which machine and when, tied to the lot number. Compare it with the route you approved.</li><li><strong>Look at the raw material area.</strong> Wire or bar with heat numbers on the bundles, and whether they match the certificate for your lot. A bundle with no tag is a break in the chain.</li><li><strong>Follow the work out of the building.</strong> Ask what leaves the site and where it goes: heat treatment, plating, galvanizing, sorting, packing. Ask to see the outgoing and incoming records, and, if possible, to visit the subcontractor.</li><li><strong>Check the finished goods store.</strong> Cartons for your order, their labels, lot numbers and print, and whether they match the previous lot.</li><li><strong>Look at the laboratory and the gauges.</strong> Calibration labels, records for your lot, and whether the tests on the certificate are actually carried out here.</li><li><strong>Talk to the line supervisor and the quality person.</strong> Ask neutral questions about the order, such as what is hard about this part and what changed since the sample. Answers that are specific and consistent are good signs.</li><li><strong>Photograph and record.</strong> With permission, photograph the production card, the heat tags, the cartons and the machine, and write down what was said, with the time and the people present.</li></ol><p>The contract should say that this kind of visit is allowed, on reasonable notice or without notice during working hours, and that the supplier will cooperate and not delay. A supplier that welcomes it is a good sign. One that stalls, offers a different date or insists on a guided tour has told the buyer something. For the planned version of the visit, see <a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">the factory audit agenda guide</a>, and we welcome buyer-nominated inspectors at our own factory, on the terms set out below.</p><p>Remember also that a visit shows one day. Combine it with document checks, lot comparison and incoming inspection, as in <a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">the AQL sampling guide</a>, so that the picture rests on more than a day's impression.</p>",
+        "zh": "<p>预先通知的访问，显示的是工厂最好的一面。突击访问（良好的合同应当允许），显示的是工厂实际运作的样子。并不是每个采购方都能出差，第三方检验员或当地代表可以进行访问，但逻辑是一样的。目的不是抓住任何人。而是检查所批准的，就是正在制造的，并且是在文件所说的制造地点。下面是应当查看的地方，按有用程度排序。它们不是在任何机器上作业的程序。</p><ol><li><strong>要求查看正在生产的订单。</strong>你的零件号或批次，此刻就在机器上。如果它不是在供应商所说的地方制造的，问它在哪里。</li><li><strong>阅读你的批次的生产卡或流转卡。</strong>它应当列出每道工序、由谁做、在哪台机器上、何时，并与批号相联系。与你批准的路线相比较。</li><li><strong>查看原材料区。</strong>捆上带有炉号的线材或棒材，以及它们是否与你的批次的证书相符。没有标签的一捆，就是链条中的断点。</li><li><strong>跟着工作走出厂房。</strong>询问什么东西离开厂区、去了哪里：热处理、电镀、镀锌、分拣、包装。要求查看外发和返回的记录，并在可能时访问分包商。</li><li><strong>检查成品库。</strong>你的订单的纸箱、它们的标签、批号和印刷，以及它们是否与上一个批次相符。</li><li><strong>查看实验室和量具。</strong>校准标签、你的批次的记录，以及证书上的试验是否真的在这里进行。</li><li><strong>与生产线主管和质量人员交谈。</strong>就订单提出中立的问题，例如这个零件难在哪里、自样品以来有什么变化。具体而一致的回答是好迹象。</li><li><strong>拍照并记录。</strong>经许可，给生产卡、炉号标签、纸箱和机器拍照，并记下所说的话，以及时间和在场的人。</li></ol><p>合同应当规定这类访问是允许的，在合理通知之下或在工作时间内不经通知，并且供应商会配合而不拖延。欢迎这种访问的供应商是好迹象。拖延、提出另一个日期或坚持导览参观的，已经告诉了采购方一些东西。关于有计划的访问版本，请参阅<a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">验厂议程指南</a>，我们欢迎采购方指定的检验员到我们自己的工厂，条件如下所述。</p><p>还要记住，一次访问只显示一天。把它与文件检查、批次比较和到货检验结合起来，如<a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">AQL抽样指南</a>所述，使图景建立在一天的印象之外。</p>"
+      }
+    },
+    {
+      "id": "no-subcontracting-clause",
+      "heading": {
+        "en": "Writing a no-subcontracting clause that can be enforced",
+        "zh": "写一条可以执行的不得转包条款"
+      },
+      "body": {
+        "en": "<p>A blanket ban on subcontracting is easy to write and hard to enforce, because almost every fastener maker uses some outside process, and a supplier will either breach the clause innocently or ignore it. A more useful clause separates what is allowed with disclosure from what needs approval and what is prohibited, and gives the buyer the means to check. The wording below is a pattern for discussion with counsel. The periods and consequences in it belong to the parties.</p><ul><li><strong>Disclosure of the process route.</strong> \"The supplier shall list every operation on the part and say where each is done, and which are subcontracted, with the name and address of each subcontractor, before the first article is approved.\"</li><li><strong>Approved sources.</strong> \"Only the plants and subcontractors listed in the approved route may be used. Any addition or change requires the buyer's prior written approval.\"</li><li><strong>Prohibited changes.</strong> \"Production of the whole part, or of a critical operation named in the route, shall not be moved to another plant or maker without prior written approval.\"</li><li><strong>Flow-down.</strong> \"The supplier remains responsible for the work of its subcontractors, and shall ensure they follow the specification, the lot identification and the document requirements.\"</li><li><strong>Lot identification through the chain.</strong> \"The lot number shall be maintained through every outside process, and the records of goods sent out and received shall be available.\"</li><li><strong>Documents.</strong> \"Each lot shall carry a mill test certificate, a dimensional inspection report and, where a coating is ordered, a coating report, naming the plant where each operation was done.\"</li><li><strong>Access and audit.</strong> \"The buyer or its nominee may visit the plant and any subcontractor on reasonable notice or without notice during working hours, and the supplier shall cooperate.\"</li><li><strong>Notification of change.</strong> \"The supplier shall notify the buyer in writing before any change of route, plant, steel source or equipment that may affect the part.\"</li><li><strong>Consequences.</strong> \"Goods produced in breach may be rejected, and the supplier shall bear [stated consequences], without prejudice to other remedies.\"</li><li><strong>Retained sample and re-approval.</strong> \"A breach or an approved change triggers re-approval of a sample or first article as the buyer decides.\"</li></ul><p>The clause is only as strong as the evidence behind it. A buyer that asks for the route list, keeps it, compares each lot's documents with it and visits from time to time has the means to enforce. A buyer that signs the clause and never looks will find it of little use. Review is also the buyer's part of the bargain. The re-approval trigger is explained in <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>, and the broader contract structure in <a href=\"/en/industry/fastener-frame-agreement-vs-spot-order-total-cost-2026/\">the frame agreement guide</a>. This is not legal advice.</p><p>For the timeline, allow for the time to approve any alternative source. The published production period is 15 to 20 days for standard items and 20 to 30 days for customised ones, with 20 to 30 days at sea from China to Beira and 30 to 35 days door to door, and extra margin in the rainy season from November to March. These are planning ranges, not promises.</p>",
+        "zh": "<p>一刀切地禁止分包很容易写、却很难执行，因为几乎每个紧固件制造商都使用一些外部工艺，而供应商要么无意中违反该条款，要么无视它。一条更有用的条款，把允许并披露的、需要批准的和被禁止的区分开，并给采购方检查的手段。下面的措辞是一种供与律师讨论的模式。其中的期限和后果属于双方。</p><ul><li><strong>披露工艺路线。</strong>“供应商应当在首件被批准之前，列出该零件上的每一道工序，并说明每一道在哪里完成、哪些是分包的，以及每个分包商的名称和地址。”</li><li><strong>批准的来源。</strong>“只可使用批准路线中所列的工厂和分包商。任何增加或变更，都需要采购方事先的书面批准。”</li><li><strong>被禁止的变更。</strong>“未经事先书面批准，整个零件或路线中指明的关键工序的生产，不得转移到另一家工厂或制造商。”</li><li><strong>向下传递。</strong>“供应商仍然对其分包商的工作负责，并应确保他们遵循规格、批次标识和文件要求。”</li><li><strong>整条链条中的批次标识。</strong>“批号应在每一道外部工序中保持，外发和收回货物的记录应当可供查阅。”</li><li><strong>文件。</strong>“每个批次应附带材质检验证书、尺寸检验报告，订购镀层时还有镀层报告，写明每道工序在哪家工厂完成。”</li><li><strong>准入和审核。</strong>“采购方或其指定人，可以在合理通知之下，或在工作时间内不经通知，访问该工厂和任何分包商，供应商应当配合。”</li><li><strong>变更通知。</strong>“在可能影响该零件的路线、工厂、钢材来源或设备的任何变更之前，供应商应当书面通知采购方。”</li><li><strong>后果。</strong>“违反规定生产的货物可被拒收，供应商应当承担[规定的后果]，且不影响其他救济。”</li><li><strong>留样和重新承认。</strong>“违约或获批准的变更，触发按采购方决定的样品或首件的重新承认。”</li></ul><p>条款的强度，只取决于其背后的证据。索取路线清单、保存它、把每个批次的文件与之比较并不时访问的采购方，拥有执行的手段。签了条款却从不查看的采购方，会发现它没有多大用处。审查也是采购方在这笔交易中应尽的部分。重新承认的触发条件，在<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品承认与首件确认指南</a>中有说明，更广泛的合同结构见<a href=\"/en/industry/fastener-frame-agreement-vs-spot-order-total-cost-2026/\">框架协议指南</a>。这不是法律意见。</p><p>关于时间线，请为批准任何替代来源所需的时间留出余量。已公布的生产周期，标准品为15到20天，定制品为20到30天，从中国到贝拉海运20到30天，门到门30到35天，并在11月至3月的雨季增加额外余量。这些是计划范围，不是承诺。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we disclose, and what we ask of buyers",
+        "zh": "我们披露什么，我们对采购方有什么要求"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. Where a coating is ordered, a coating report is supplied with the same lot reference. On request we will say plainly which operations on a part are done on our own site and which are done elsewhere, and where, and we welcome a buyer's inspector or witness at our factory. We do not claim third-party certification for our goods, we give no prices, penalty figures or test values here, we make no accusation against any other supplier, we do not name any customer, and we do not promise delivery dates.</p><p>A buyer who asks for the route list, compares documents between lots and visits from time to time will find that good suppliers answer easily. A supplier that tells you what it does and what it sends out, and tells you before it changes, is a supplier worth building on. The contract wording, the legal consequences and the choice of remedy belong to the buyer and its counsel.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。订购镀层时，随附带有相同批次参考的镀层报告。应要求，我们会直截了当地说明某个零件上的哪些工序在我们自己的场地完成、哪些在别处完成以及在哪里，并欢迎买家的检验员或见证人到我们的工厂。我们不对我们的产品声称第三方认证，不在此给出价格、罚款数字或试验数值，不对任何其他供应商作出指控，不点名任何客户，也不承诺交货日期。</p><p>索取路线清单、在批次之间比较文件并不时访问的采购方，会发现好的供应商回答起来很轻松。告诉你它做什么、外发什么，并在改变之前告诉你的供应商，是值得与之共同发展的供应商。合同措辞、法律后果和救济的选择，属于采购方及其律师。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Line changes and subcontracting: frequently asked questions",
+        "zh": "换线与转包：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what buyers most often ask about hidden changes in a supplier's production. They describe checks and contract logic only, make no accusation against any supplier and are not legal advice.</p>",
+        "zh": "<p>下面的回答涵盖了采购方对供应商生产中隐藏变更最常提出的问题。它们只描述检查和合同逻辑，不对任何供应商作出指控，也不是法律意见。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Is subcontracting always a problem?",
+            "zh": "分包总是一个问题吗？"
+          },
+          "a": {
+            "en": "No. Many good makers send heat treatment or coating to specialists. The problem is undisclosed change, so ask for the route and the names of subcontractors and require approval for changes.",
+            "zh": "不是。许多好的制造商把热处理或镀层交给专业厂家。问题是未披露的变更，所以请索取工艺路线和分包商名称，并要求变更须经批准。"
+          }
+        },
+        {
+          "q": {
+            "en": "What signals suggest production has moved?",
+            "zh": "哪些信号提示生产已经转移？"
+          },
+          "a": {
+            "en": "New lot number patterns, changed carton print, different finish or marking, dimensions drifting, a changed certificate format, mismatched certificate details and evasive answers. Each can have an innocent cause, so ask first.",
+            "zh": "新的批号模式、改变的纸箱印刷、不同的表面处理或标记、尺寸漂移、改变的证书格式、证书细节不符以及回避的回答。每一个都可能有无辜的原因，所以先问。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I check a certificate against the goods?",
+            "zh": "如何把证书与货物对照检查？"
+          },
+          "a": {
+            "en": "Ask for the steel mill certificate for the heat, the production record, the heat-treatment batch sheet and the coating record, and ask how the lot number connects them. Compare the markings on the product with the class on the certificate.",
+            "zh": "索取该炉号的钢厂证书、生产记录、热处理批次单和镀层记录，并询问批号如何把它们联系起来。把产品上的标记与证书上的等级对照。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should a no-subcontracting clause contain?",
+            "zh": "不得转包条款应包含什么？"
+          },
+          "a": {
+            "en": "Disclosure of the route, approved sources, prohibited changes, flow-down, lot identification through the chain, access and audit, notification of change, consequences and re-approval.",
+            "zh": "工艺路线的披露、批准的来源、被禁止的变更、向下传递、整条链条中的批次标识、准入和审核、变更通知、后果以及重新承认。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you subcontract any operations?",
+            "zh": "你们分包任何工序吗？"
+          },
+          "a": {
+            "en": "On request we state plainly which operations are done on our own site and which are done elsewhere, and we welcome buyer inspectors. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "应要求，我们会直截了当地说明哪些工序在我们自己的场地完成、哪些在别处完成，并欢迎采购方的检验员。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For supplier checks, read <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a>. For factory visits, read <a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">the factory audit agenda guide</a>. For traceability, read <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the batch traceability guide</a>.</p>",
+        "zh": "<p>关于供应商核查，请阅读<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>。关于工厂访问，请阅读<a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">验厂议程指南</a>。关于追溯，请阅读<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-supplier-verification-checklist",
+    "beira-corridor-buyer-factory-audit-agenda-china-2026",
+    "drc-mining-fastener-batch-traceability-mtc-consistency-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Writing a no-subcontracting clause? Ask us which operations we do on our own site and we will answer in writing.",
+      "zh": "正在写不得转包条款？问问我们哪些工序在自己场地完成，我们会书面回答。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
