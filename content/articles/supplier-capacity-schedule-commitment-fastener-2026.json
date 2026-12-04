@@ -1,0 +1,187 @@
+{
+  "slug": "supplier-capacity-schedule-commitment-fastener-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-factory-1.jpg",
+  "imageAlt": {
+    "en": "A production floor with heading machines and work-in-progress containers waiting between operations",
+    "zh": "生产车间里的镦制设备，以及在各工序之间等待的在制品容器"
+  },
+  "title": {
+    "en": "Judging a Fastener Supplier's Capacity and Delivery Promise",
+    "zh": "怎么判断供应商的产能与交期承诺可不可信",
+    "es": "Cómo juzgar la capacidad y la promesa de entrega de un proveedor",
+    "fr": "Juger la capacité et l'engagement de délai d'un fournisseur",
+    "pt": "Como avaliar a capacidade e o prazo prometido por um fornecedor",
+    "ar": "كيف تقيّم طاقة المورد ووعده بموعد التسليم",
+    "ru": "Как оценить мощности поставщика и реальность его сроков",
+    "ja": "供給者の生産能力と納期約束の信頼性を見極める",
+    "de": "Kapazität und Lieferzusage eines Lieferanten beurteilen",
+    "hi": "आपूर्तिकर्ता की क्षमता और डिलीवरी वादे को कैसे परखें"
+  },
+  "description": {
+    "en": "How to test a supplier's capacity and lead time promise: bottleneck operations, order load, outside partners, peak-season queues, split deliveries, queue-jumping and delay warnings.",
+    "zh": "如何检验供应商的产能与交期承诺：瓶颈工序、在制订单负荷、外协环节、旺季排队、分批交付与插单规则，以及延误预警的沟通机制。",
+    "es": "Cómo comprobar la capacidad y el plazo prometido por un proveedor: operaciones cuello de botella, carga de pedidos, socios externos, colas en temporada alta, entregas parciales, adelantos de pedidos y avisos de retraso.",
+    "fr": "Comment éprouver la capacité et le délai promis par un fournisseur : goulots d'étranglement, charge de commandes, sous-traitants, files en haute saison, livraisons partielles, priorisation et alertes de retard.",
+    "pt": "Como testar a capacidade e o prazo prometido por um fornecedor: operações de estrangulamento, carga de encomendas, parceiros externos, filas na época alta, entregas parciais, furar a fila e avisos de atraso.",
+    "ar": "كيف تختبر طاقة المورد ووعد مدة التسليم: العمليات الاختناقية، وحمولة الطلبات، والشركاء الخارجيون، وطوابير المواسم، والتسليم الجزئي، وتقديم الطلبات، وإنذارات التأخير.",
+    "ru": "Как проверить мощности и обещанный срок поставщика: узкие операции, загрузка заказами, внешние партнёры, очереди в сезон, частичные поставки, внеочередные заказы и предупреждения о задержке.",
+    "ja": "供給者の能力とリードタイム約束の検証方法：ボトルネック工程、受注残、外注先、繁忙期の待ち行列、分納、割り込み注文、遅延の事前通知を解説します。",
+    "de": "So prüfen Sie Kapazität und Lieferzusage eines Lieferanten: Engpassoperationen, Auftragsbestand, externe Partner, Saisonspitzen, Teillieferungen, Vorzieh-Aufträge und Verzugswarnungen.",
+    "hi": "आपूर्तिकर्ता की क्षमता और लीड टाइम वादे की जाँच कैसे करें: बॉटलनेक प्रक्रिया, ऑर्डर लोड, बाहरी साझेदार, पीक सीज़न कतारें, किश्तों में डिलीवरी, क्यू-जंपिंग और देरी की चेतावनी।"
+  },
+  "metaDescription": {
+    "en": "Bottleneck operations, order load, outside partners, peak-season queues, split deliveries, queue-jumping rules and delay warnings: testing a lead time.",
+    "zh": "瓶颈工序、在制订单负荷、外协环节、旺季排队、分批交付、插单规则与延误预警：如何检验供应商的交期承诺。",
+    "es": "Cuellos de botella, carga de pedidos, socios externos, colas en temporada alta, entregas parciales, adelantos de pedidos y avisos de retraso: cómo comprobar un plazo prometido.",
+    "fr": "Goulots d'étranglement, charge de commandes, sous-traitants, files en haute saison, livraisons partielles, règles de priorisation et alertes de retard : éprouver un délai promis.",
+    "pt": "Estrangulamentos, carga de encomendas, parceiros externos, filas na época alta, entregas parciais, regras de prioridade e avisos de atraso: como testar um prazo prometido.",
+    "ar": "العمليات الاختناقية وحمولة الطلبات والشركاء الخارجيون وطوابير المواسم والتسليم الجزئي وقواعد تقديم الطلبات وإنذارات التأخير: كيف تختبر وعد مدة التسليم.",
+    "ru": "Узкие места, загрузка заказами, внешние партнёры, сезонные очереди, частичные поставки, правила внеочередных заказов и предупреждения о задержке: как проверить обещанный срок.",
+    "ja": "ボトルネック工程、受注残、外注先、繁忙期の待ち行列、分納、割り込みのルール、遅延通知：リードタイム約束の確かめ方をまとめました。",
+    "de": "Engpässe, Auftragsbestand, externe Partner, Saisonspitzen, Teillieferungen, Regeln fürs Vorziehen und Verzugswarnungen: wie man eine Lieferzeitzusage prüft.",
+    "hi": "बॉटलनेक प्रक्रिया, ऑर्डर लोड, बाहरी साझेदार, पीक सीज़न कतारें, किश्तों में डिलीवरी, क्यू-जंपिंग नियम और देरी की चेतावनी: लीड टाइम वादे की जाँच।"
+  },
+  "keywords": "supplier capacity fasteners, lead time promise supplier, bottleneck operation fastener plant, split delivery queue jumping, delay warning supplier, fastener production schedule",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A promised date is a claim about a factory, not a number",
+        "zh": "承诺的交期是对工厂的判断，而不是一个数字"
+      },
+      "body": {
+        "en": "<p>Every supplier gives a lead time. Few buyers know how to test it. A date on a quotation looks precise, and the buyer plans a project, a payment, a shutdown or a customer delivery around it. If the date is wrong, the cost lands on the buyer, not on the person who typed it.</p><p>A production time is not a property of the product. It is the result of the factory's machines, its current load, its habits in scheduling and its use of outside partners. A supplier with a small order book and spare machines can deliver quickly. The same supplier in a busy month, with the same machines, cannot. A date that does not reflect the current state of the plant is a hope.</p><p>This guide explains how to judge whether a supplier's capacity and delivery promise are believable. It looks at equipment and bottleneck operations, the load of orders already in production, the role of subcontracted steps, how peak seasons create queues, how split deliveries and queue-jumping should be handled, and what a good delay warning looks like. It also keeps the distinction between production time and shipping time clear.</p><p>For planning, production time commonly falls in a range of 15 to 20 or 20 to 30 days, depending on the item and the finish, and sea transit from China to Beira commonly falls in a range of 20 to 30 days. These are planning ranges and not promises, and they are not additive in a simple way, since inland steps, clearance, and waiting for a vessel also take time. We do not promise ship dates, and no honest supplier can promise one they do not control.</p><p>The aim of the guide is simple. Replace the question can you deliver by that date with a set of questions that show whether the date is likely.</p>",
+        "zh": "<p>每一家供应商都会给出一个交期。很少有采购方知道如何检验它。报价单上的日期看起来很精确，采购方围绕它安排项目、付款、停机检修或对客户的交货。如果日期是错的，代价落在买方身上，而不是敲下这个日期的人身上。</p><p>生产时间不是产品的属性。它是工厂设备、当前负荷、排产习惯以及外部合作方使用情况的综合结果。订单少、设备有空闲的供应商可以很快交货。同一家供应商在繁忙的月份，设备不变，却做不到。不能反映工厂当前状态的日期，只是一种希望。</p><p>本文说明如何判断供应商的产能和交期承诺是否可信。内容涉及设备和瓶颈工序、已在生产中的订单负荷、外协工序的作用、旺季如何形成排队、分批交货和插单应当如何处理，以及一份好的延误预警是什么样的。本文还把生产时间与运输时间清楚地区分开来。</p><p>作为规划参考，生产时间通常在 15 至 20 天或 20 至 30 天的范围内，视品项和表面处理而定，中国到贝拉的海运通常在 20 至 30 天的范围内。这些是规划范围而不是承诺，也不是简单相加的关系，因为内陆环节、清关和等船也需要时间。我们不承诺出货日期，没有一位诚实的供应商能够承诺自己无法控制的日期。</p><p>本文的目的很简单：用一组能显示日期是否可能实现的问题，来取代“你能在那天交货吗”这个问题。</p>"
+      }
+    },
+    {
+      "id": "equipment-bottleneck",
+      "heading": {
+        "en": "Equipment and the bottleneck operation",
+        "zh": "设备与瓶颈工序"
+      },
+      "body": {
+        "en": "<p>A fastener passes through a sequence of operations, and the slowest one sets the pace for the whole order. Counting machines is not the same as counting capacity. The useful question is which step is the bottleneck for your product, and how busy it is.</p><h3>The usual sequence</h3><p>Wire preparation, cold heading or forging, thread rolling or cutting, heat treatment where the grade requires it, surface finishing and coating, sorting and inspection, and packing. Not every product uses every step, and the bottleneck differs by product.</p><h3>Typical bottlenecks</h3><ul><li>**Heading and forming**: for small, high-volume parts, the number of heading machines of the right size and tooling set the rate. A long or large part may need a machine that the plant has in small numbers.</li><li>**Heat treatment**: for hardened products, the furnace line and the quench and temper steps often limit throughput, and a load cannot be hurried.</li><li>**Coating**: hot-dip, electroplating and flake coating lines run in batches and often serve many customers, which makes them the usual queue. A plant that does its own coating controls the queue, and one that sends parts out depends on a partner's schedule.</li><li>**Special tooling**: non-standard parts need dies or fixtures, and building them takes time before production begins.</li><li>**Inspection and packing**: often forgotten, and a real limit when labels, documents and special packing are required.</li></ul><h3>What to ask</h3><ul><li>Which machines will make my part, and how many of them are there?</li><li>Which operation limits the rate for this item?</li><li>Are those machines in use for other orders, and are any under repair or waiting for tooling?</li><li>Is any operation done outside the plant?</li><li>Does the plant keep spare tooling for the parts it makes often?</li></ul><h3>A realistic answer</h3><p>A supplier who can name the bottleneck, say how many machines serve it and describe the queue in front of it is giving real information. A supplier who answers that everything is available is not.</p><h3>On the floor</h3><p>If you visit, watch. See machines running and machines idle. See stacks of work in progress between steps, which show where the queue builds. See how neat the floor is, and whether the cards on the containers match the orders in the office. Our factory audit guide describes what to look at.</p>",
+        "zh": "<p>紧固件要经过一系列工序，最慢的那道决定了整个订单的节奏。数设备的台数，不等于数产能。有用的问题是，对您的产品而言，哪一道工序是瓶颈，它有多忙。</p><h3>通常的工序顺序</h3><p>线材准备、冷镦或热锻、搓丝或切削螺纹、按等级要求进行的热处理、表面处理和涂覆、分选和检验，以及包装。并非每种产品都经过每一步，瓶颈因产品而异。</p><h3>典型的瓶颈</h3><ul><li>**镦制与成形**：对小而大批量的零件，合适规格的镦制设备数量和模具决定了速率。长零件或大零件可能需要工厂只有少量的设备。</li><li>**热处理**：对于淬硬产品，炉线以及淬火和回火的步骤，往往限制产量，一炉料不能催。</li><li>**涂层**：热浸、电镀和片状涂层线按批次运行，往往服务于许多客户，因此是常见的排队处。自己做涂层的工厂控制排队，把零件外送的工厂则取决于合作方的排期。</li><li>**特殊模具**：非标零件需要模具或夹具，在开始生产之前，制作它们需要时间。</li><li>**检验与包装**：经常被忘记，而当要求标签、文件和特殊包装时，这是真正的限制。</li></ul><h3>该问什么</h3><ul><li>哪些设备会生产我的零件，有多少台？</li><li>对这个品项，哪道工序限制了速率？</li><li>这些设备是否正被用于其他订单，是否有在维修或等待模具的？</li><li>是否有任何工序在厂外完成？</li><li>工厂是否为经常生产的零件备有备用模具？</li></ul><h3>一个现实的回答</h3><p>能说出瓶颈、说明有多少台设备为其服务、并能描述它前面的队列的供应商，给出的是真实的信息。回答一切都可用的供应商则不是。</p><h3>在车间里</h3><p>如果您去参观，要仔细看。看正在运转的设备和停着的设备。看各工序之间堆放的在制品，它们显示了队列在哪里形成。看车间有多整洁，以及容器上的卡片是否与办公室里的订单相符。我们的工厂审核指南说明了应当看什么。</p>"
+      }
+    },
+    {
+      "id": "order-load",
+      "heading": {
+        "en": "Orders already in production, and how queues really form",
+        "zh": "在制订单负荷，以及排队是如何形成的"
+      },
+      "body": {
+        "en": "<p>A quoted production time assumes a place in the queue. The honest answer to when can you deliver depends on what is already ahead of you.</p><h3>Ask about the order book</h3><ul><li>How much work is already scheduled on the machines my part needs?</li><li>What is the earliest start for my order, and what does it depend on?</li><li>Are materials for my order in stock, or must they be bought, and how long does the raw material take to arrive?</li><li>Does the schedule include tooling for my part, and is it already made?</li><li>Which orders ahead of mine are fixed and which are still open?</li></ul><h3>How the queue actually works</h3><p>Production time does not begin at the order. It begins when materials are available, drawings and samples are approved, tooling is ready and the machine is free. The time between order and start is the queue, and it is often the largest part of the delay. A quotation that states only the run time of the machine hides it.</p><h3>Approval steps take time</h3><p>If your order needs a sample or first article approved before bulk production, the clock does not start until approval. Our first article guide explains the steps. Delays in approval, such as waiting for a buyer's comments, are a frequent source of late delivery that nobody planned.</p><h3>The raw material factor</h3><p>A special steel grade, an unusual size or a particular coating may need ordering from outside. The supplier's lead time then starts with the raw material's own delivery. Our raw material guide explains the traceability that goes with it. Ask whether the plant holds stock of the wire, and which grade.</p><h3>Signs of an overloaded plant</h3><ul><li>A very short quoted time for an item that others would quote longer.</li><li>A reluctance to describe the schedule in specific terms.</li><li>A habit of promising before checking.</li><li>A plant that has taken more orders than it can make and sends work to others.</li></ul><p>An unusually quick answer is not always good news. It may mean that the supplier is not planning at all, or that it is relying on outside parties it has not told you about. Our guide on line changes and subcontracting describes the signs.</p><h3>What a good answer sounds like</h3><p>Specific. The supplier says what the schedule looks like, which step it depends on, what must happen before the clock starts, and what could change it. Even when the answer is a longer time than you hoped, it is more useful than a short one that cannot be kept.</p>",
+        "zh": "<p>报价中的生产时间，假设了在队列中的一个位置。对“你什么时候能交货”的诚实回答，取决于您前面已经有什么。</p><h3>询问订单排期</h3><ul><li>我的零件所需的设备上，已经排了多少工作？</li><li>我的订单最早什么时候开始，这取决于什么？</li><li>我订单的材料有库存吗，还是必须采购，原材料到货需要多久？</li><li>排期是否包括我的零件的模具，模具是否已经做好？</li><li>排在我前面的订单中，哪些是确定的、哪些仍是开放的？</li></ul><h3>队列实际上是怎么运作的</h3><p>生产时间不是从下单开始的。它从材料可用、图纸和样品获批、模具就绪、设备有空开始。从下单到开始之间的时间就是队列，往往是延误中最大的部分。只标明设备运行时间的报价，把它隐藏起来了。</p><h3>审批步骤需要时间</h3><p>如果您的订单需要在批量生产之前认可样品或首件，时钟要到获批之后才开始计时。我们的首件指南说明了这些步骤。审批延误，例如等待买方的意见，是意料之外的迟交的常见来源。</p><h3>原材料因素</h3><p>特殊的钢种、不常见的规格或某种涂层，可能需要从外部订购。供应商的交期于是从原材料自身的交付开始。我们的原材料指南说明了随之而来的可追溯性。询问工厂是否备有线材库存，以及是哪种牌号。</p><h3>工厂超负荷的迹象</h3><ul><li>对于别人会报更长时间的品项，报出很短的时间。</li><li>不愿用具体的语言描述排期。</li><li>习惯于先承诺后核实。</li><li>接的订单超过了自己的产能，并把工作转给别人。</li></ul><p>异常快速的答复并不总是好消息。它可能意味着供应商根本没有排计划，或者依赖着没有告诉您的外部方。我们关于识别换线与外协的指南，介绍了相关迹象。</p><h3>好的回答是什么样的</h3><p>是具体的。供应商说明排期是什么样的、取决于哪一步、时钟开始之前必须发生什么，以及什么会改变它。即使答案是比您希望的更长的时间，它也比一个无法兑现的短时间更有用。</p>"
+      }
+    },
+    {
+      "id": "subcontract-peak",
+      "heading": {
+        "en": "Outside partners and peak-season queues",
+        "zh": "外协环节与旺季排队"
+      },
+      "body": {
+        "en": "<p>Two sources of delay catch buyers out repeatedly: steps that happen outside the plant, and times of year when everyone is busy.</p><h3>Outside steps</h3><p>Many fastener plants send parts out for heat treatment, plating, hot-dip coating or special finishing. This is common and can be well managed. The delay risk is that the plant's schedule depends on a partner's schedule, which the plant does not control.</p><ul><li>Ask which steps are outside, and to whom.</li><li>Ask how many days the plant allows for those steps in its plan, and how it checks that the partner is on track. We do not give a figure, because it depends on the partner and the process.</li><li>Ask how parts are identified on the way out and back, as our traceability guide explains.</li><li>Ask what the plant does when the partner is late.</li><li>Remember that the chain is only as strong as its slowest member.</li></ul><h3>Peak seasons</h3><p>Demand is not even through the year. Some periods fill every plant:</p><ul><li>The weeks before and after a major national holiday, when workers leave and return, and many factories slow or stop.</li><li>The run-up to the rainy season, which in the region runs from November to March, when buyers stock up.</li><li>Quarter and year ends, when many projects release orders.</li><li>Times when raw material is short or prices move, and buyers rush to order.</li></ul><p>In those periods, production times stretch and order books fill. A plant that quoted quickly in a quiet month may take longer in a busy one with the same machines. Ask whether the quoted time applies to the season your order will actually be made in.</p><h3>Planning around the peaks</h3><ul><li>Order earlier. The cheapest way to avoid the queue is to be at the front of it.</li><li>Split the order into stages if the project allows, with the urgent items first.</li><li>Agree the delivery period in the contract, with a clear start event.</li><li>Keep communication open. A supplier who knows your latest date can often protect it, and one who does not cannot.</li><li>Avoid last-minute changes, which restart the schedule.</li></ul><h3>The buyer's own part</h3><p>Late drawings, late approvals, late payments and changes in specification delay orders as often as the plant does. A fair timeline lists the buyer's steps as well as the supplier's, with dates for each.</p>",
+        "zh": "<p>有两类延误来源反复让采购方措手不及：发生在工厂之外的工序，以及人人都忙的季节。</p><h3>外部工序</h3><p>许多紧固件工厂把零件送出去做热处理、电镀、热浸镀锌或特殊表面处理。这很常见，也可以管理得很好。延误的风险在于，工厂的排期取决于合作方的排期，而工厂并不能控制后者。</p><ul><li>询问哪些工序在外部、外协给谁。</li><li>询问工厂在其计划中为这些工序留了多少天，以及它如何确认合作方进度正常。我们不给出数字，因为它取决于合作方和工艺。</li><li>询问零件在往返途中如何标识，我们的可追溯性指南对此有说明。</li><li>询问合作方延迟时工厂怎么办。</li><li>记住，链条只和其中最慢的一环一样强。</li></ul><h3>旺季</h3><p>一年中需求并不均匀。有些时期会让每一家工厂都满负荷：</p><ul><li>重大国家节假日前后的几周，工人离开和返回，许多工厂放慢或停产。</li><li>雨季来临之前（该地区雨季为 11 月至 3 月），采购方集中备货。</li><li>季度末和年末，许多项目下达订单。</li><li>原材料短缺或价格变动时，采购方抢着下单。</li></ul><p>在这些时期，生产时间会拉长，订单排满。在淡季报价很快的工厂，在设备不变的旺季可能需要更长时间。要问清所报的时间是否适用于您的订单实际将要生产的季节。</p><h3>围绕高峰做计划</h3><ul><li>提前下单。避开队列最便宜的办法，就是站在队列的最前面。</li><li>如果项目允许，把订单分阶段，急需的品项先做。</li><li>在合同中约定交付期，并明确起算事件。</li><li>保持沟通。知道您最晚日期的供应商，通常能够保护它，不知道的则做不到。</li><li>避免最后一刻的变更，它们会使排期重新开始。</li></ul><h3>买方自己的部分</h3><p>图纸延迟、审批延迟、付款延迟和规格变更，导致订单延迟的次数，与工厂一样多。一份公平的时间表，既列出供应商的步骤，也列出买方的步骤，并为每一步标明日期。</p>"
+      }
+    },
+    {
+      "id": "split-queue-jump",
+      "heading": {
+        "en": "Split deliveries and queue-jumping rules",
+        "zh": "分批交付与插单规则"
+      },
+      "body": {
+        "en": "<p>Two requests change a schedule more than any others: deliver in parts, and deliver this one first. Both are reasonable, and both need rules.</p><h3>Split deliveries</h3><p>A split delivery means the order is made and shipped in more than one part. It helps when the project needs the first items early or the container cannot take everything at once. It also adds cost and complexity.</p><ul><li>Agree the parts in the order: which items, which quantities, in which sequence.</li><li>Ask whether the plant can make parts of the order separately without changing set-ups too often. Frequent changes slow the work.</li><li>Each part should have its own lots, labels, packing list and documents, so it can be received, stored and inspected as a unit.</li><li>Agree how a part is accepted and how a shortage in one part is handled, so that a late part does not hold the others hostage.</li><li>State whether each part is ready on its own date or whether the plant holds finished parts and ships together.</li></ul><h3>Queue-jumping</h3><p>A buyer may ask to move an order ahead of others. The plant may be willing, and the effect falls on someone else. A responsible supplier has a rule.</p><ul><li>Who can approve a change to the queue, and on what basis?</li><li>What does it do to the orders pushed back, and are those buyers told?</li><li>Is there a cost, such as overtime, set-up change or rework of the schedule, and who bears it?</li><li>Does the change mean a different bottleneck, such as moving from one coating batch to another?</li></ul><p>A supplier who will put any order at the front on request has no queue and no schedule. When your order is moved forward, someone else's is moved back, and the same may happen to you in the next month.</p><h3>Insert orders</h3><p>An insert order is a small urgent order placed in the schedule. These are workable for items the plant makes often and has in stock or on hand, and difficult for items that need raw material, tooling or approvals. Be wary of the promise that an urgent special item will be done fast.</p><h3>Written agreement</h3><p>Write down the agreed approach: parts, sequence, documents, acceptance, and what changes the schedule. Include who may order a change and in what form. Verbal changes are the source of most disputes about what was promised.</p><h3>What not to expect</h3><p>We do not promise ship dates and we do not offer to put any order ahead of others without regard to what is already in production. We will say clearly what we can do and what we cannot.</p>",
+        "zh": "<p>有两种请求比其他任何请求都更能改变排期：分批交货，以及这一批先交。两者都合理，也都需要规则。</p><h3>分批交货</h3><p>分批交货是指订单分多次生产和发运。当项目需要早些用到第一批物品，或者集装箱无法一次装下全部时，它很有帮助。它也增加了成本和复杂性。</p><ul><li>在订单中约定各批的内容：哪些品项、哪些数量、什么顺序。</li><li>询问工厂能否分开生产订单中的各部分而不过于频繁地更换调整。频繁更换会减慢工作。</li><li>每一批都应有自己的批号、标签、装箱单和文件，使它能作为一个单元被接收、存放和检验。</li><li>约定每一批如何验收，以及某一批短少如何处理，使迟到的一批不会拖住其他各批。</li><li>说明每一批是在各自的日期完成，还是工厂把已完成的部分留着、合并发运。</li></ul><h3>插单</h3><p>买方可能要求把某个订单排到其他订单前面。工厂可能愿意，而影响落在别人身上。负责任的供应商有规则。</p><ul><li>谁可以批准队列的变更，依据是什么？</li><li>它对被推后的订单有何影响，这些买方是否被告知？</li><li>是否有成本，如加班、调整更换或重排计划，由谁承担？</li><li>这一变更是否意味着另一个瓶颈，例如从一个涂层批次转到另一个批次？</li></ul><p>应要求就会把任何订单放到最前面的供应商，既没有队列，也没有排期。当您的订单被提前，别人的就被推后，下个月同样的情况也可能发生在您身上。</p><h3>紧急插单</h3><p>紧急插单，是指放入排期的小型紧急订单。对于工厂经常生产并有库存或手头现货的品项，这是可行的；对于需要原材料、模具或审批的品项则很困难。要警惕“紧急特殊品项会很快做好”的承诺。</p><h3>书面约定</h3><p>把约定的做法写下来：各批、顺序、文件、验收，以及什么会改变排期。包括谁可以要求变更以及采用什么形式。口头变更是关于“承诺过什么”的大多数争议的来源。</p><h3>不要期待什么</h3><p>我们不承诺出货日期，也不会在不考虑已在生产中订单的情况下，提出把任何订单排到其他订单之前。我们会清楚地说明我们能做什么、不能做什么。</p>"
+      }
+    },
+    {
+      "id": "delay-warning",
+      "heading": {
+        "en": "Delay warnings and the communication routine",
+        "zh": "延误预警与沟通机制"
+      },
+      "body": {
+        "en": "<p>Every schedule meets reality sooner or later. A good supplier is not one that is never late. It is one that tells you early, with facts, and with a plan.</p><h3>What a good warning contains</h3><ul><li>What has changed, in plain words: a machine breakdown, a late raw material, a failed inspection, a partner delay, a change on the buyer's side.</li><li>Which order and which lots are affected, and which are not.</li><li>How long the delay is expected to last, with the basis for the estimate, and what remains uncertain.</li><li>What the supplier is doing about it: repairs, an alternative route, overtime, splitting the order.</li><li>What the buyer can do: adjust the plan, take part of the order first, accept a changed route.</li><li>When the next update will come.</li></ul><h3>Timing</h3><p>A warning given when the supplier first knows is useful. A warning given on the day of the missed date is an apology. Ask the supplier how it will tell you when something slips, and by what time of day and in what form. Agree a routine during the order, such as a short written status at set points: material received, production started, heat treatment and coating complete, inspection done, packing done, ready to ship.</p><h3>Reading the status</h3><p>A status that says in progress for several reports in a row is a warning in itself. A status with specific facts, such as the material has arrived, headed, awaiting threading, tells you where the order stands. Watch whether the dates move and whether the supplier explains why.</p><h3>Escalation</h3><p>Name the persons at each side who can decide. If the order cannot be rescued, someone must be able to agree on a revised plan quickly. Write down the route to the decision-maker.</p><h3>Record and learn</h3><p>Keep a simple log of promised dates and actual dates for each supplier. Over a few orders it shows a pattern. A supplier who is regularly a little late and warns early may be more reliable than one who is sometimes on time and sometimes silent. That record is a better guide to the next quotation than any assurance.</p><h3>Shipping time is separate</h3><p>Once the goods leave the plant, the journey has its own time: sea transit from China to Beira commonly falls in a range of 20 to 30 days, then 1 to 3 days onward to Harare, with door to door commonly in a range of 30 to 35 days, and Durban routes in a range of 35 to 40 days. These are planning ranges only. Delays at sea or at the border are not the plant's to promise or to control, and they should be tracked separately from the production schedule.</p>",
+        "zh": "<p>每一份排期迟早都会遇到现实。好的供应商，不是从不迟到的供应商，而是及早、带着事实、带着方案告诉您的供应商。</p><h3>一份好的预警包含什么</h3><ul><li>用简明的话说明发生了什么变化：设备故障、原材料延迟、检验不合格、合作方延误，或买方一侧的变化。</li><li>哪些订单和批次受影响，哪些不受影响。</li><li>预计延误多久，估计的依据是什么，以及哪些仍不确定。</li><li>供应商正在做什么：维修、替代路线、加班、拆分订单。</li><li>买方可以做什么：调整计划、先接收订单的一部分、接受变更的路线。</li><li>下一次更新什么时候来。</li></ul><h3>时机</h3><p>供应商刚知道时就给出的预警是有用的。错过日期当天才给出的预警，只是一个道歉。询问供应商有事情滑动时将如何、在一天的什么时间、以什么形式告诉您。在订单期间约定一套例行做法，例如在固定节点发一份简短的书面状态：材料到货、开始生产、热处理和涂层完成、检验完成、包装完成、可以发运。</p><h3>解读状态</h3><p>连续几份报告都写着“进行中”的状态，本身就是一个警告。带有具体事实的状态，例如材料已到、已镦制、等待搓丝，则告诉您订单处于什么位置。要留意日期是否在移动，以及供应商是否解释了原因。</p><h3>升级</h3><p>指明双方各自能够做决定的人。如果订单无法挽救，必须有人能迅速同意一个修订的计划。把通往决策人的路径写下来。</p><h3>记录并学习</h3><p>为每家供应商保留一份简单的日志，记录承诺日期和实际日期。经过几张订单，它会显示出规律。经常稍微迟到但早早预警的供应商，可能比有时准时、有时沉默的供应商更可靠。这份记录对下一次报价来说，是比任何保证都更好的指引。</p><h3>运输时间是另一回事</h3><p>货物离开工厂之后，旅程有它自己的时间：中国到贝拉的海运通常在 20 至 30 天的范围内，之后到哈拉雷 1 至 3 天，门到门通常在 30 至 35 天的范围内，走德班路线则在 35 至 40 天的范围内。这些仅是规划范围。海上或边境的延误不是工厂能够承诺或控制的，应与生产排期分开跟踪。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On capacity and schedule, we say plainly what we know and what we do not. For each order we state our own production time, which commonly falls in a range of 15 to 20 or 20 to 30 days depending on the item and finish, and we say what the clock depends on: materials, approvals, tooling and the queue. We tell you which steps are in our own production and which are done by a partner. If something slips, we tell you early, with the facts and a plan.</p><p>We do not promise ship dates, because the voyage and the border are outside our control. We do not offer to put an order ahead of others without regard to what is in production. We do not give prices in articles, and we do not claim a capacity we cannot show in a schedule.</p><p>A short brief helps us give a useful answer:</p><ul><li>the items, sizes, finishes and quantities;</li><li>whether samples or approvals are needed first;</li><li>the date you need the goods at the destination, so we can work back;</li><li>whether split deliveries are acceptable;</li><li>the status updates you want and at which points.</li></ul><p>Send it with your enquiry and we will return a timeline that lists our steps and yours.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在产能和排期方面，我们明确说明我们知道什么、不知道什么。对每一笔订单，我们说明自己的生产时间，视品项和表面处理而定，通常在 15 至 20 天或 20 至 30 天的范围内，并说明时钟取决于什么：材料、审批、模具和队列。我们告诉您哪些工序在我们自己的生产中完成、哪些由合作方完成。如果有事情滑动，我们会及早、带着事实和方案告诉您。</p><p>我们不承诺出货日期，因为航程和边境不在我们的控制之内。我们不会在不考虑生产中订单的情况下，提出把某个订单排到其他订单之前。我们不在文章中给出价格，也不声称具备无法用排期来证明的产能。</p><p>一份简短的说明有助于我们给出有用的答复：</p><ul><li>品项、规格、表面处理和数量；</li><li>是否需要先做样品或审批；</li><li>您需要货物到达目的地的日期，使我们可以倒推；</li><li>是否可以接受分批交货；</li><li>您希望收到哪些状态更新，以及在哪些节点。</li></ul><p>把它与您的询价一起发给我们，我们会返回一份既列出我们的步骤、也列出您的步骤的时间表。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">factory audit agenda guide</a>, the <a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">line change and subcontracting detection guide</a> and the <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">sample approval and first-article process</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">工厂审核议程指南</a>、<a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">换线与外协识别指南</a>以及<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品认可与首件流程</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "beira-corridor-buyer-factory-audit-agenda-china-2026",
+    "supplier-line-change-subcontracting-detection-2026",
+    "fastener-sample-approval-first-article-process-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Need a delivery plan you can rely on? Send us the items, finishes, quantities and the date you need the goods, and we will return a timeline that lists our steps and yours.",
+      "zh": "需要一份可以依靠的交付计划？把品项、表面处理、数量和您需要到货的日期发给我们，我们会返回一份既列出我们的步骤、也列出您的步骤的时间表。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

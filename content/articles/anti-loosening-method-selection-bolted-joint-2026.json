@@ -1,0 +1,187 @@
+{
+  "slug": "anti-loosening-method-selection-bolted-joint-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-industrial-1.jpg",
+  "imageAlt": {
+    "en": "A bolted steel flange joint on industrial plant fitted with a locking device for inspection",
+    "zh": "工业设备上装有防松装置、供检查的钢制螺栓法兰连接"
+  },
+  "title": {
+    "en": "Choosing an Anti-Loosening Method for Bolted Joints",
+    "zh": "防松方案怎么选：预紧、机械、化学与结构防松",
+    "es": "Cómo elegir el método antiaflojamiento en uniones atornilladas",
+    "fr": "Choisir un dispositif anti-desserrage pour assemblages boulonnés",
+    "pt": "Como escolher o método antiafrouxamento em ligações aparafusadas",
+    "ar": "كيفية اختيار طريقة منع الارتخاء في الوصلات المربوطة بالبراغي",
+    "ru": "Как выбрать способ стопорения болтовых соединений",
+    "ja": "ボルト締結部の緩み止め方式の選び方",
+    "de": "Losdrehsicherung für Schraubverbindungen richtig auswählen",
+    "hi": "बोल्टेड जोड़ों के लिए ढीलेपन-रोधी तरीका कैसे चुनें"
+  },
+  "description": {
+    "en": "A decision guide to anti-loosening: why preload comes first, what mechanical, chemical and structural methods really do, four judgement dimensions and why a washer is not an answer.",
+    "zh": "防松方案决策指南：为什么预紧控制最优先、机械/化学/结构三类方法各自真正的作用、四个判断维度，以及为什么加垫圈不是答案。",
+    "es": "Guía de decisión antiaflojamiento: por qué la precarga va primero, qué hacen realmente los métodos mecánicos, químicos y estructurales, cuatro criterios de juicio y por qué una arandela no es la respuesta.",
+    "fr": "Guide de décision anti-desserrage : pourquoi la précontrainte passe d'abord, ce que font vraiment les méthodes mécaniques, chimiques et structurelles, quatre critères et pourquoi une rondelle ne suffit pas.",
+    "pt": "Guia de decisão antiafrouxamento: porque a pré-carga vem primeiro, o que fazem realmente os métodos mecânicos, químicos e estruturais, quatro critérios de juízo e porque uma anilha não é a resposta.",
+    "ar": "دليل قرار لمنع الارتخاء: لماذا يأتي الشد المسبق أولاً، وما الذي تفعله الطرق الميكانيكية والكيميائية والإنشائية فعلاً، وأربعة أبعاد للحكم، ولماذا ليست الحلقة الجواب.",
+    "ru": "Руководство по стопорению: почему сначала предварительная затяжка, что на самом деле дают механические, химические и конструктивные методы, четыре критерия выбора и почему шайба не решает проблему.",
+    "ja": "緩み止めの判断ガイド：なぜ軸力管理が最優先か、機械的・化学的・構造的方法が実際に果たす役割、四つの判断軸、そして座金だけでは解決にならない理由。",
+    "de": "Entscheidungshilfe zur Losdrehsicherung: warum die Vorspannung zuerst kommt, was mechanische, chemische und konstruktive Maßnahmen wirklich leisten, vier Beurteilungsdimensionen und warum eine Scheibe keine Lösung ist.",
+    "hi": "ढीलेपन-रोधी निर्णय गाइड: प्रीलोड पहले क्यों आता है, यांत्रिक, रासायनिक और संरचनात्मक तरीके वास्तव में क्या करते हैं, चार निर्णय आयाम और वॉशर समाधान क्यों नहीं है।"
+  },
+  "metaDescription": {
+    "en": "Why preload comes first, what mechanical, chemical and structural locking really do, four dimensions for choosing and why adding a washer is no answer.",
+    "zh": "为什么预紧控制最优先，机械、化学与结构防松各自的真实作用，选择方法的四个维度，以及为什么加垫圈不是答案。",
+    "es": "Por qué la precarga va primero, qué hacen realmente el bloqueo mecánico, químico y estructural, cuatro criterios de elección y por qué añadir una arandela no es la respuesta.",
+    "fr": "Pourquoi la précontrainte passe d'abord, ce que font vraiment les freinages mécanique, chimique et structurel, quatre critères de choix et pourquoi ajouter une rondelle ne suffit pas.",
+    "pt": "Porque a pré-carga vem primeiro, o que fazem realmente o bloqueio mecânico, químico e estrutural, quatro critérios de escolha e porque acrescentar uma anilha não é a resposta.",
+    "ar": "لماذا يأتي الشد المسبق أولاً، وما الذي يفعله القفل الميكانيكي والكيميائي والإنشائي فعلاً، وأربعة أبعاد للاختيار، ولماذا لا تكفي إضافة حلقة.",
+    "ru": "Почему сначала предварительная затяжка, что реально дают механическое, химическое и конструктивное стопорение, четыре критерия выбора и почему добавление шайбы не решает проблему.",
+    "ja": "軸力管理が先である理由、機械的・化学的・構造的な緩み止めの実際の効果、選定の四つの判断軸、座金を足すだけでは解決しない理由をまとめました。",
+    "de": "Warum die Vorspannung zuerst kommt, was mechanische, chemische und konstruktive Sicherung wirklich leisten, vier Auswahlkriterien und warum eine zusätzliche Scheibe keine Lösung ist.",
+    "hi": "प्रीलोड पहले क्यों, यांत्रिक, रासायनिक और संरचनात्मक लॉकिंग वास्तव में क्या करती है, चुनने के चार आयाम, और वॉशर जोड़ना समाधान क्यों नहीं है।"
+  },
+  "keywords": "anti-loosening bolts, bolted joint locking methods, thread locking compound, self-locking nut selection, double nut, vibration loosening bolts, spring washer myth",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Loosening is a symptom, not a disease",
+        "zh": "松动是症状，不是病因"
+      },
+      "body": {
+        "en": "<p>When a bolt works loose, the common reaction is to add something: a spring washer, a second nut, a drop of thread locking fluid, a tack weld. Sometimes that works and often it does not, because the thing being treated is the symptom. A bolt loosens because the clamp force that held the joint together has been lost, and clamp force is lost for only a few reasons. Understanding which one applies to your joint is the first step in choosing a remedy, and it is a step that most specifications skip.</p><p>A bolted joint stays tight as long as the bolt stays stretched. The stretch acts like a spring pressing the parts together. Loosening is the loss of that stretch. It can happen in two ways. In self-loosening, the nut or bolt rotates backwards under vibration or load, and the joint opens. In non-rotational loosening, the clamp force falls without any turning, because surfaces settle, a gasket creeps, a coating flattens or a thread embeds. Many joints that are described as vibrating loose have simply lost preload to settlement, and a locking device that only stops rotation will not help them.</p><p>This guide sets out a way of choosing an anti-loosening method. It starts with preload control, which is the foundation of everything else, and then moves through mechanical, chemical and structural methods. It gives a judgement logic built on four dimensions: whether the joint must be dismantled, what temperature it works at, whether it will be reassembled many times, and how often it is inspected and maintained. It also deals directly with the most common mistake: believing that anti-loosening means adding a washer.</p><p>The guide gives no torque figures and no preload figures. Those belong to the joint designer and the product standard, and a number taken from an article can mislead.</p>",
+        "zh": "<p>当一颗螺栓松动时，常见的反应是增加点什么：弹簧垫圈、第二个螺母、一滴螺纹锁固胶、一点点焊接。有时有用，往往没有用，因为被处理的只是症状。螺栓松动，是因为把连接夹在一起的夹紧力丢失了，而夹紧力丢失只有为数不多的几种原因。弄清楚哪一种适用于您的连接，是选择补救措施的第一步，而大多数规格书跳过了这一步。</p><p>只要螺栓保持被拉伸，螺栓连接就保持紧固。这种拉伸像弹簧一样把零件压在一起。松动就是这种拉伸的丧失，它有两种发生方式。一种是自松动，螺母或螺栓在振动或载荷下反向转动，连接张开。另一种是非转动性松动，夹紧力在没有任何转动的情况下下降，原因是表面沉降、垫片蠕变、涂层压平或螺纹嵌入。许多被说成是振动松脱的连接，其实只是由于沉降而丢失了预紧力，而仅仅阻止转动的防松装置对它们毫无帮助。</p><p>本文给出选择防松方案的思路。它从预紧控制开始，这是其他一切的基础，然后依次讨论机械、化学和结构方法。它给出了一套基于四个维度的判断逻辑：连接是否必须拆卸、工作温度如何、是否会被多次重复装配，以及检修的频繁程度。本文还直接讨论最常见的误区：认为防松就是加一个垫圈。</p><p>本文不给出扭矩数据，也不给出预紧力数据。这些属于连接的设计者和产品标准，从文章里取来的数字可能会误导人。</p>"
+      }
+    },
+    {
+      "id": "preload-first",
+      "heading": {
+        "en": "Preload control comes first",
+        "zh": "预紧控制是第一位的"
+      },
+      "body": {
+        "en": "<p>Every anti-loosening device depends on the same thing: a joint that was properly clamped to begin with. A device cannot restore clamp force that was never there. Before choosing any locking method, check that the preload is under control.</p><h3>What controls preload</h3><ul><li>The right bolt for the joint, with enough length of thread engaged and a grip length that allows the bolt to stretch. A short, stiff bolt loses a larger share of its clamp force to a small amount of settlement, and a longer one is more forgiving. Our guide on grip length and thread engagement covers the choice.</li><li>Friction at the thread and under the head, which is shaped by coating and lubricant. The same tightening effort gives a different clamp force when the finish changes, as our coating guide explains.</li><li>A tightening method suited to the joint, and a tool that is maintained and checked. We give no values here, because the designer sets them.</li><li>Joint surfaces that are clean, flat and free of paint build-up, burrs and debris.</li><li>Washers of the right type under the part that turns, so that the bearing surface does not embed.</li><li>A joint design that keeps the number of interfaces low, since every interface is a place to settle.</li></ul><h3>Settlement and relaxation</h3><p>In the first hours and days after tightening, surfaces flatten and coatings compress. A portion of the clamp force is lost. For critical joints, a planned re-check after settlement is better than a locking device that hides the loss. Where retightening is practical, build it into the programme.</p><h3>Reuse of bolts</h3><p>A bolt that has been tightened, loosened and tightened again may have changed. Our bolt reuse guide covers when reuse is acceptable and when it is not. Do not rely on a reused bolt for the same joint function without reading it.</p><h3>The first question</h3><p>Before any locking device is chosen, ask: how was the joint tightened, who checked it, and was it checked again after settling? If the answers are vague, a locking device is a plaster over a wound that has not been looked at.</p>",
+        "zh": "<p>每一种防松装置都依赖同一件事：连接一开始就被正确夹紧。装置无法恢复本来就不存在的夹紧力。在选择任何锁紧方法之前，先检查预紧是否受控。</p><h3>什么决定预紧</h3><ul><li>为连接选对螺栓，有足够的螺纹啮合长度，以及允许螺栓伸长的夹持长度。短而硬的螺栓，其夹紧力有较大的比例会因少量沉降而丢失，较长的螺栓则更宽容。我们关于夹持长度与螺纹啮合的指南说明了如何选择。</li><li>螺纹处和头下的摩擦，受涂层和润滑影响。表面处理一变，同样的拧紧力会得到不同的夹紧力，我们的涂层指南对此有说明。</li><li>适合该连接的拧紧方法，以及得到维护和校验的工具。我们在此不给出数值，因为数值由设计者设定。</li><li>清洁、平整、没有漆层堆积、毛刺和碎屑的连接表面。</li><li>在转动零件下使用正确类型的垫圈，使支承面不会被压陷。</li><li>使界面数量保持较少的连接设计，因为每一个界面都是一个会发生沉降的地方。</li></ul><h3>沉降与松弛</h3><p>在拧紧之后的最初数小时和数天里，表面被压平，涂层被压缩，一部分夹紧力会丢失。对关键连接，计划在沉降之后复查，比用防松装置掩盖这种损失更好。在可以重新拧紧的地方，要把它纳入计划。</p><h3>螺栓的重复使用</h3><p>一颗被拧紧、松开、再次拧紧的螺栓，可能已经发生变化。我们的螺栓重复使用指南说明了何时可以复用、何时不可以。在没有评估的情况下，不要让重复使用的螺栓承担同一连接功能。</p><h3>第一个问题</h3><p>在选择任何防松装置之前，先问：这个连接是如何拧紧的、谁检查过、沉降之后是否再检查过？如果答案含糊，防松装置就只是贴在一个没有被检查过的伤口上的创可贴。</p>"
+      }
+    },
+    {
+      "id": "mechanical",
+      "heading": {
+        "en": "Mechanical methods and what each really does",
+        "zh": "机械防松方法及其真实作用"
+      },
+      "body": {
+        "en": "<p>Mechanical methods use shape, friction or a physical barrier to resist rotation. Each solves a particular problem and none solves all of them.</p><h3>Double nuts</h3><p>Two nuts tightened against each other, so that the lower one is held by the upper one. Properly done, the pair can resist rotation well. Done badly, which is common, the outer nut is tightened first and the inner one never carries load. They add height, cost and assembly steps, and the method depends entirely on how it is assembled.</p><h3>Split pins and castle nuts</h3><p>A pin passes through a hole in the bolt and the slots in a castle nut. It does not keep the nut tight. It keeps it from falling off entirely. That is a useful secondary safeguard for joints where loss of the nut would be unacceptable and where the clamp force is provided by other means.</p><h3>Self-locking nuts</h3><p>Nuts with a nylon insert, a distorted thread or an all-metal locking feature add resistance to turning. They suit repeated, moderate vibration. They have temperature limits that depend on the type, and nylon insert types are generally not used where the joint is hot. They can lose locking function after several assemblies, and our guides to lock nuts explain the types and reuse limits.</p><h3>Wedge-type washers</h3><p>Pairs of washers whose faces are cam-shaped, so that any loosening rotation tries to lift the bolt and increase tension. They are designed to resist rotation, and they require hard, flat surfaces under them.</p><h3>Serrated or flange nuts and bolts</h3><p>A ribbed face bites into the surface and resists turning. It suits parts where marking the surface is acceptable and where a coating will not be damaged in a harmful way.</p><h3>Tab washers and lock wire</h3><p>Metal tabs bent against a flat, or wire threaded between bolt heads, prevent rotation by geometry. They are traditional for critical machinery, and they need a skilled fitter and an inspection routine.</p><h3>The spring washer</h3><p>The ordinary split spring washer is the most common device and the most misunderstood. After it is fully compressed, it provides little extra locking effect and can become a flat washer with a gap. Our guide on flat and spring washers describes its limits. Treat it as a bearing washer, not a locking device, unless the specification says otherwise.</p>",
+        "zh": "<p>机械方法利用形状、摩擦或物理屏障来抵抗转动。每种方法解决一个特定问题，没有一种能解决所有问题。</p><h3>双螺母</h3><p>两个螺母相互拧紧，使下面的一个被上面的一个锁住。做得好，这一对可以很好地抵抗转动。做得不好（这很常见），先拧紧外螺母，而内螺母从未承受载荷。它们增加了高度、成本和装配步骤，而方法的成败完全取决于装配的方式。</p><h3>开口销与槽形螺母</h3><p>销钉穿过螺栓上的孔和槽形螺母上的槽口。它并不保持螺母拧紧，而是防止它整个掉落。对于螺母脱落不可接受、并且夹紧力由其他手段提供的连接，这是有用的第二重保障。</p><h3>自锁螺母</h3><p>带尼龙嵌件、变形螺纹或全金属锁紧结构的螺母，增加了转动阻力。它们适合反复发生的中等振动。它们有温度限制，视类型而定，尼龙嵌件型通常不用于连接处发热的场合。它们在若干次装配之后可能丧失锁紧功能，我们关于锁紧螺母的指南说明了各类型及其重复使用的限制。</p><h3>楔形垫圈</h3><p>一对垫圈，其接触面呈凸轮形，使任何松动方向的转动都试图把螺栓顶起而增加拉力。它们的设计是抵抗转动，并且要求下面是硬而平整的表面。</p><h3>锯齿或法兰螺母与螺栓</h3><p>带肋的接触面咬入表面并抵抗转动。它适合表面留下痕迹可以接受、涂层不会被以有害方式损坏的零件。</p><h3>止动垫圈与防松铁丝</h3><p>弯折贴靠平面的金属片，或穿过螺栓头之间的铁丝，通过几何形状防止转动。它们是关键机械的传统做法，需要熟练的装配工和检查程序。</p><h3>弹簧垫圈</h3><p>普通的开口弹簧垫圈，是最常见、也最被误解的装置。完全压平之后，它提供的额外锁紧效果很小，可能变成一个有缺口的平垫圈。我们关于平垫圈与弹簧垫圈的指南说明了它的局限。除非规格书另有规定，要把它当作支承垫圈，而不是锁紧装置。</p>"
+      }
+    },
+    {
+      "id": "chemical-structural",
+      "heading": {
+        "en": "Chemical and structural methods",
+        "zh": "化学防松与结构防松"
+      },
+      "body": {
+        "en": "<h3>Chemical: thread locking compounds</h3><p>A liquid or pre-applied coating cures between the threads and resists turning and fills the gaps through which a joint can leak. The products come in different grades of holding power, and the strength decides whether the joint can be dismantled with hand tools, with heat or not at all. The conditions that decide success are practical.</p><ul><li>Clean, dry threads. Oil and some coatings interfere with curing.</li><li>Compatibility with the coating and the metal. Some finishes slow curing.</li><li>The temperature range of the product, set by the product maker. If the joint is hot, check it.</li><li>The curing time before the joint is loaded, which the data sheet gives.</li><li>Whether the joint must be dismantled. Choose a holding power that allows it.</li></ul><p>Chemical locking resists rotation. It does not restore lost clamp force, and it does not cure a joint that is settling.</p><h3>Pre-applied patches and adhesives</h3><p>Some fasteners come with a locking patch applied at the factory. They save a step and give consistent quantity, and they usually allow limited reuse. Storage and age can affect them, so ask the supplier how the product should be stored.</p><h3>Structural: the long clamp length</h3><p>A longer bolt, spread over a greater grip, stretches more for the same movement at the interface, so it keeps more of its clamp force when the surfaces settle. This is the most reliable anti-loosening feature there is, and it costs nothing in components. Where a design allows, use a longer grip, a reduced bolt shank where the standard allows, or sleeves and spacers that increase the stretched length. Our guide on grip length covers the principle.</p><h3>Structural: thickened nuts and engagement</h3><p>A taller nut gives more thread engagement and a larger bearing area, which improves resistance to stripping and can reduce embedment. It is not a locking device, but it reduces the likelihood of the joint losing clamp force.</p><h3>Structural: joint design</h3><ul><li>Reduce the number of interfaces.</li><li>Use hardened or flat plates under the bolt where the base metal is soft.</li><li>Avoid joints that carry shear through the threads. Use a dowel or a fitted bolt for shear and let the bolt carry tension.</li><li>Prevent the joint from moving by design, for example with a shoulder or a key, so that vibration cannot shake the bolt loose.</li></ul><p>Where the joint design is wrong, no accessory will rescue it.</p>",
+        "zh": "<h3>化学防松：螺纹锁固胶</h3><p>液态胶或预涂层在螺纹之间固化，抵抗转动，并填充连接可能泄漏的缝隙。产品有不同的强度，强度决定连接能用手工具拆开、需要加热才能拆开，还是根本拆不开。决定成败的条件很实际。</p><ul><li>螺纹干净、干燥。油和某些涂层会妨碍固化。</li><li>与涂层和金属的相容性。有些表面处理会减慢固化。</li><li>产品的温度范围，由产品厂家给出。如果连接处发热，要核对。</li><li>连接受载之前的固化时间，由数据表给出。</li><li>连接是否必须拆卸。选择允许拆卸的产品强度。</li></ul><p>化学锁固抵抗的是转动，它不会恢复丢失的夹紧力，也不能治愈正在沉降的连接。</p><h3>预涂胶片与胶粘剂</h3><p>有些紧固件在出厂时就带有预涂的锁固胶片。它们省去一个步骤并给出稳定的用量，通常允许有限次数的重复使用。存放和时间会影响它们，所以要询问供应商应如何存放该产品。</p><h3>结构防松：加长夹持长度</h3><p>更长的螺栓，其夹持长度更大，在界面发生同样位移时伸长更多，因此在表面沉降时保留的夹紧力也更多。这是最可靠的防松特征，而且在零件上不增加任何成本。在设计允许时，使用更长的夹持长度、在标准允许的前提下采用减径杆部，或者采用增加受拉伸长度的套管和隔套。我们关于夹持长度的指南说明了其原理。</p><h3>结构防松：加厚螺母与啮合</h3><p>更高的螺母提供更多的螺纹啮合和更大的支承面积，这能提高抗脱扣能力并减少嵌入。它不是锁紧装置，但能降低连接丢失夹紧力的可能性。</p><h3>结构防松：连接设计</h3><ul><li>减少界面数量。</li><li>在基体金属较软的地方，在螺栓下使用硬化或平整的垫板。</li><li>避免让螺纹承受剪力。剪力用定位销或配合螺栓承担，让螺栓承担拉力。</li><li>通过设计来阻止连接运动，例如采用台肩或键，使振动无法把螺栓震松。</li></ul><p>连接设计错了，任何附件都救不了它。</p>"
+      }
+    },
+    {
+      "id": "choosing",
+      "heading": {
+        "en": "Four dimensions for choosing a method",
+        "zh": "选择方法的四个维度"
+      },
+      "body": {
+        "en": "<p>A usable choice comes from asking four questions about the joint, in order. Together they narrow the field quickly.</p><h3>Dimension one: does the joint need to be dismantled?</h3><ul><li>Never, or rarely: permanent methods are possible, such as a strong chemical product, welding or deformation of the thread, with the understanding that removal will be destructive.</li><li>Sometimes: methods that can be undone with normal tools, such as a medium-strength compound, self-locking nuts that are replaced at each dismantling, or a mechanical key.</li><li>Often: mechanical methods or low-strength compounds that do not damage the thread.</li></ul><h3>Dimension two: what temperature does it work at?</h3><p>Consider the range of the joint and not only its average. Nylon inserts and many chemical products have limits, and all-metal methods or high-temperature products are needed where the joint is hot. Cold conditions affect plastics and some coatings. State the range to the supplier. We give no figures because each product has its own data sheet.</p><h3>Dimension three: how often will it be reassembled?</h3><p>A device that is used up on the first assembly is a poor fit for a joint that is opened every week. Self-locking nuts lose effect with repeated assembly, and compounds need cleaning and re-application. If the joint is reassembled often, choose a method designed for reuse, or plan to replace the part each time.</p><h3>Dimension four: how often is it inspected and maintained?</h3><p>A joint that is looked at regularly, by people who know what to look for, can use a simpler device, because loosening will be found early. A joint in a remote, hard-to-reach or safety-critical place should rely on a method that does not need watching and, where loss of the fastener is unacceptable, carry a secondary safeguard such as a pin or wire. We give no inspection intervals, which depend on the equipment and its risk.</p><h3>Putting them together</h3><p>Write down the four answers for a joint before choosing. Examples of the logic:</p><ul><li>A rarely opened joint in dusty vibration with regular inspection: preload control, long grip, and a medium-strength compound.</li><li>A frequently opened guard on moving machinery: a self-locking nut replaced at service, or a mechanical key.</li><li>A hot flange: all-metal methods, preload control and re-check.</li><li>A joint that cannot afford a lost nut: preload control with a secondary mechanical safeguard.</li></ul><p>Record the choice and the reason, so that the next person who touches the joint does not remove the device because it looks unnecessary.</p>",
+        "zh": "<p>一个可用的选择，来自按顺序对连接提出的四个问题。它们合在一起，能迅速缩小选择范围。</p><h3>维度一：连接是否需要拆卸？</h3><ul><li>从不或很少：可以采用永久性方法，如高强度化学产品、焊接或螺纹变形，但要明白拆除将是破坏性的。</li><li>有时：可以用普通工具拆开的方法，如中等强度的锁固胶、每次拆卸时更换的自锁螺母，或机械键。</li><li>经常：不损伤螺纹的机械方法或低强度锁固胶。</li></ul><h3>维度二：工作温度如何？</h3><p>要考虑连接的温度范围，而不只是平均值。尼龙嵌件和许多化学产品有限制，在连接发热处需要全金属方法或耐高温产品。低温环境会影响塑料和某些涂层。要把范围告诉供应商。我们不给出数值，因为每种产品都有自己的数据表。</p><h3>维度三：会被重复装配多少次？</h3><p>在第一次装配时就被用掉的装置，不适合每周都要打开的连接。自锁螺母随着重复装配而失去效果，锁固胶需要清洁和重新涂覆。如果连接经常被重新装配，要选择为重复使用而设计的方法，或者计划每次都更换零件。</p><h3>维度四：检查与维修的频繁程度如何？</h3><p>被熟悉检查要点的人定期查看的连接，可以使用较简单的装置，因为松动会被及早发现。位于偏远、难以到达或安全关键位置的连接，应当依赖不需要看管的方法，并且在紧固件丢失不可接受之处，加上销或铁丝之类的第二重保障。我们不给出检查间隔，它取决于设备及其风险。</p><h3>把它们合在一起</h3><p>选择之前，为连接写下这四个答案。逻辑举例：</p><ul><li>很少打开、处于粉尘振动环境且定期检查的连接：预紧控制、长夹持长度和中等强度的锁固胶。</li><li>在运动机械上经常打开的防护罩：在维修时更换的自锁螺母，或机械键。</li><li>发热的法兰：全金属方法、预紧控制和复查。</li><li>无法承受螺母丢失的连接：预紧控制加机械第二重保障。</li></ul><p>要记录选择及其理由，使下一个接触该连接的人不会因为装置看起来多余而把它拆掉。</p>"
+      }
+    },
+    {
+      "id": "myths",
+      "heading": {
+        "en": "Common mistakes: why a washer is not an answer",
+        "zh": "常见误区：为什么加垫圈不是答案"
+      },
+      "body": {
+        "en": "<p>Several beliefs about anti-loosening are widespread and wrong. Correcting them saves more than any new product.</p><h3>Adding a spring washer fixes vibration</h3><p>It usually does not. Once flattened, it behaves like a flat washer, and vibration that rotates the nut is not stopped by it. If a spring washer seems to work, the real reason is usually that it was tightened properly.</p><h3>A tighter bolt is a safer bolt</h3><p>Over-tightening can yield the bolt, damage the thread, crush the surface or crack the part. The aim is the right clamp force, and our guides do not give a figure because the right force depends on the joint.</p><h3>A locking device makes up for poor tightening</h3><p>It does not. A device cannot reinstate clamp force that was never created. Poorly tightened joints loosen with or without a device.</p><h3>More devices are better</h3><p>Stacking a spring washer, a double nut and a compound can interfere with each other and can hide the real problem. One well-chosen method, correctly applied, beats three guessed ones. Mixing methods also confuses later maintenance.</p><h3>Thread locking fluid works on any surface</h3><p>It depends on clean threads, compatible finishes, enough curing time and a suitable temperature. Applied on oily or plated threads without checking, it may not cure as expected.</p><h3>A new bolt is always better than a used one</h3><p>Not always, but a used bolt that has been over-stretched or damaged should be replaced. Judge reuse by condition and by the type of joint, as our reuse guide describes.</p><h3>Loosening is always the supplier's fault</h3><p>Sometimes it is a material or dimension issue. More often it is a joint design, a tightening or a settlement matter. If a joint has loosened, keep the parts, record the condition and the history, and look at the evidence. Our failure analysis guide explains how to preserve samples and read the signs.</p><h3>What to do on site</h3><ul><li>Find out how the joint was tightened.</li><li>Check the surfaces for settlement, wear and marks.</li><li>Look for signs of movement between the parts.</li><li>Re-tighten only if the procedure allows, and record it.</li><li>Consider changing the joint design if the problem recurs, instead of adding another device.</li></ul><p>Anti-loosening is a design question first, an assembly question second and a product question third.</p>",
+        "zh": "<p>关于防松，有几种流传很广却不正确的看法。纠正它们，比任何新产品都更省钱。</p><h3>加弹簧垫圈就能解决振动</h3><p>通常不能。一旦被压平，它的表现就像平垫圈，使螺母转动的振动并不会被它阻止。如果弹簧垫圈似乎有效，真正的原因通常是连接被正确拧紧了。</p><h3>螺栓拧得越紧越安全</h3><p>过度拧紧会使螺栓屈服、损伤螺纹、压坏表面或使零件开裂。目标是适当的夹紧力，我们的指南不给出数值，因为合适的力取决于连接。</p><h3>防松装置可以弥补拧紧不良</h3><p>不能。装置无法恢复从未产生的夹紧力。拧紧不良的连接，无论有没有装置，都会松动。</p><h3>装置越多越好</h3><p>把弹簧垫圈、双螺母和锁固胶叠在一起，彼此可能相互干扰，并可能掩盖真正的问题。一种选得好、用得对的方法，胜过三种猜出来的方法。混用多种方法还会让以后的维护变得混乱。</p><h3>螺纹锁固胶对任何表面都有效</h3><p>它取决于螺纹清洁、涂层相容、有足够的固化时间和合适的温度。在没有检查的情况下涂在油污或电镀螺纹上，可能不会按预期固化。</p><h3>新螺栓总是比旧螺栓好</h3><p>并不总是如此，但被过度拉伸或损伤的旧螺栓应当更换。要按状况和连接类型来判断是否复用，我们的重复使用指南对此有说明。</p><h3>松动总是供应商的错</h3><p>有时是材料或尺寸问题，更多时候是连接设计、拧紧或沉降的问题。如果连接发生了松动，要保留零件，记录状况和履历，并查看证据。我们的失效分析指南说明了如何保存样品和判读迹象。</p><h3>在现场该怎么做</h3><ul><li>弄清连接是如何拧紧的。</li><li>检查表面是否有沉降、磨损和痕迹。</li><li>寻找零件之间发生移动的迹象。</li><li>只有在程序允许时才重新拧紧，并做记录。</li><li>如果问题反复出现，考虑改变连接设计，而不是再加一个装置。</li></ul><p>防松首先是设计问题，其次是装配问题，第三才是产品问题。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On anti-loosening, our role is to supply the components you specify and to describe them accurately: the type of lock nut or washer, its material and coating, and whether it is intended for single or repeated use. We can tell you which coating the product carries and how that may affect friction and curing of a thread compound, so that the designer can take it into account. We keep lot numbers on the cartons so that a joint can be traced to its parts.</p><p>We do not give torque or preload values, and we do not give installation parameters for pressure-retaining or lifting joints. The designer of the joint owns those. We do not choose the method for you, and we do not claim that a given device will prevent loosening in a joint we have not seen. We do not promise shipping dates and we do not give prices in articles.</p><p>A short brief helps us supply the right parts:</p><ul><li>the joint's purpose, in general terms, and whether it sees vibration;</li><li>whether it must be dismantled, and how often;</li><li>the temperature range it works in, which you give us in your own units;</li><li>the bolt and nut standard, class and finish;</li><li>the method the designer has chosen, so we quote the right part.</li></ul><p>Send it with your enquiry and we will confirm what we can supply.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在防松方面，我们的作用是供应您指定的零件并准确描述它们：锁紧螺母或垫圈的类型、材质和涂层，以及它是为单次使用还是重复使用而设计的。我们可以告诉您产品带有哪种涂层，以及它可能如何影响摩擦和螺纹锁固胶的固化，使设计者能够把它考虑进去。我们在纸箱上保留批号，使连接可以追溯到它的零件。</p><p>我们不提供扭矩或预紧力数值，也不提供承压或起重连接的安装参数。这些由连接的设计者负责。我们不替您选择方法，也不声称某种装置会在我们没有见过的连接中防止松动。我们不承诺出货日期，也不在文章中给出价格。</p><p>一份简短的说明有助于我们供应正确的零件：</p><ul><li>连接的用途（概括性说明），以及它是否受振动；</li><li>它是否必须拆卸，以及多久拆一次；</li><li>它工作的温度范围，由您用自己的单位提供给我们；</li><li>螺栓和螺母的标准、等级和表面处理；</li><li>设计者选择的方法，使我们报出正确的零件。</li></ul><p>把它与您的询价一起发给我们，我们会确认可以供应什么。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">lock nuts and flange nuts guide</a>, the <a href=\"/en/industry/flat-washers-vs-spring-washers/\">flat washers versus spring washers</a> and the <a href=\"/en/industry/bolt-grip-length-thread-engagement-selection-2026/\">grip length and thread engagement guide</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">锁紧螺母与法兰螺母指南</a>、<a href=\"/en/industry/flat-washers-vs-spring-washers/\">平垫圈与弹簧垫圈对比</a>以及<a href=\"/en/industry/bolt-grip-length-thread-engagement-selection-2026/\">夹持长度与螺纹啮合指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "lock-nuts-flange-nuts-vibration-proof-guide",
+    "flat-washers-vs-spring-washers",
+    "bolt-grip-length-thread-engagement-selection-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Specifying a locking method for a joint? Tell us the bolt standard, finish and the method your designer chose, and we will quote the right parts and say what records come with the lot.",
+      "zh": "正在为连接指定防松方式？告诉我们螺栓标准、表面处理和设计者选定的方法，我们会报出正确的零件，并说明随批次提供哪些记录。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
