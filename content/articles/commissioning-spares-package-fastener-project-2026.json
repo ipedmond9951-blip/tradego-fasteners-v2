@@ -1,0 +1,187 @@
+{
+  "slug": "commissioning-spares-package-fastener-project-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-construction-1.jpg",
+  "imageAlt": {
+    "en": "Labelled spares cartons stacked in a site store beside a newly installed structure at commissioning",
+    "zh": "调试阶段，现场库房里贴有标签的备件纸箱，旁边是新安装的结构"
+  },
+  "title": {
+    "en": "Commissioning Spares Packages for Fastener Projects",
+    "zh": "项目随机备件包怎么配：调试期与质保期备件",
+    "es": "Paquetes de repuestos de puesta en marcha para proyectos de fijaciones",
+    "fr": "Lots de pièces de rechange de mise en service pour projets de fixations",
+    "pt": "Pacotes de sobresselentes de comissionamento para projetos de fixadores",
+    "ar": "حزم قطع الغيار المرافقة للتشغيل في مشاريع المثبتات",
+    "ru": "Комплект запчастей для пусконаладки: как собрать запас крепежа",
+    "ja": "試運転用スペアパーツ（ファスナー）パッケージの組み方",
+    "de": "Inbetriebnahme-Ersatzteilpakete für Schraubenprojekte",
+    "hi": "परियोजनाओं के लिए कमीशनिंग स्पेयर पैकेज कैसे बनाएँ"
+  },
+  "description": {
+    "en": "How to build a fastener spares package for a project: consumable and high-failure parts, sizing from the installed base, commissioning versus warranty spares, and listing.",
+    "zh": "紧固件项目随机备件包怎么配：易损件与高失效件识别、按安装量确定规模的思路、调试期与质保期备件的区别、备件标识与清单，以及备件与质保的边界。",
+    "es": "Cómo armar un paquete de repuestos de fijaciones para un proyecto: piezas consumibles y de alta falla, dimensionado según lo instalado, repuestos de puesta en marcha frente a garantía, listado y límite con la garantía.",
+    "fr": "Comment constituer un lot de pièces de rechange de fixations pour un projet : pièces consommables et à forte défaillance, dimensionnement selon l'installé, mise en service et garantie, liste et frontière avec la garantie.",
+    "pt": "Como montar um pacote de sobresselentes de fixadores para um projeto: peças consumíveis e de alta falha, dimensionamento pelo instalado, comissionamento versus garantia, lista e fronteira com a garantia.",
+    "ar": "كيف تُعدّ حزمة قطع غيار مثبتات لمشروع: القطع الاستهلاكية وعالية العطل، وتحديد الكمية بحسب المركّب، وقطع التشغيل مقابل فترة الضمان، والقوائم، والحد الفاصل مع الضمان.",
+    "ru": "Как собрать комплект запасного крепежа для проекта: расходные и часто выходящие из строя детали, расчёт от установленного объёма, запас для пусконаладки и гарантийного периода, перечень и граница с гарантией.",
+    "ja": "プロジェクト用ファスナー・スペアパッケージの組み方：消耗品と故障多発部品の見分け方、設置数量に基づく規模の考え方、試運転用と保証期間用の違い、リスト化、保証との境界。",
+    "de": "So stellt man ein Ersatzteilpaket für Schraubenprojekte zusammen: Verschleiß- und Ausfallteile, Dimensionierung nach Einbaumenge, Inbetriebnahme- und Gewährleistungsersatz, Listen und Abgrenzung zur Gewährleistung.",
+    "hi": "परियोजना के लिए फास्टनर स्पेयर पैकेज कैसे बनाएँ: उपभोज्य और अधिक विफल होने वाले पुर्ज़े, स्थापित मात्रा के आधार पर आकार, कमीशनिंग बनाम वारंटी अवधि स्पेयर, सूची और वारंटी से सीमा।"
+  },
+  "metaDescription": {
+    "en": "Identify consumable and high-failure fasteners, size spares from the installed base, split commissioning from warranty-period spares and mark the list.",
+    "zh": "识别易损与高失效紧固件，按安装量确定备件规模，区分调试期与质保期备件，并划清备件与质保的边界。",
+    "es": "Identifique fijaciones consumibles y de alta falla, dimensione repuestos según lo instalado, separe puesta en marcha y garantía y trace el límite con la garantía.",
+    "fr": "Repérer les fixations consommables et à forte défaillance, dimensionner les rechanges selon l'installé, séparer mise en service et garantie et tracer la frontière avec la garantie.",
+    "pt": "Identifique fixadores consumíveis e de alta falha, dimensione sobresselentes pelo instalado, separe comissionamento e garantia e trace a fronteira com a garantia.",
+    "ar": "حدّد المثبتات الاستهلاكية وعالية العطل، وقدّر قطع الغيار بحسب المركّب، وافصل قطع التشغيل عن فترة الضمان، وارسم الحد الفاصل مع الضمان.",
+    "ru": "Выявление расходного и часто выходящего из строя крепежа, расчёт запаса от установленного объёма, разделение пусконаладочного и гарантийного запаса и граница с гарантией.",
+    "ja": "消耗品と故障多発のファスナーを見分け、設置数量から規模を決め、試運転用と保証期間用を分け、保証との境界線を引くための考え方。",
+    "de": "Verschleiß- und Ausfallteile erkennen, Ersatzteile nach Einbaumenge dimensionieren, Inbetriebnahme- von Gewährleistungsersatz trennen und die Grenze zur Gewährleistung ziehen.",
+    "hi": "उपभोज्य और अधिक विफल फास्टनर पहचानें, स्थापित मात्रा से स्पेयर का आकार तय करें, कमीशनिंग और वारंटी स्पेयर अलग करें और वारंटी से सीमा खींचें।"
+  },
+  "keywords": "commissioning spares fasteners, project spares package, warranty period spares, consumable fasteners, spares list marking, spares versus warranty",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A spares package is a decision made before the first failure",
+        "zh": "备件包是在第一次失效之前就做出的决定"
+      },
+      "body": {
+        "en": "<p>When a project is commissioned, the people who built it are about to leave and the people who will run it are about to start. In between sits a gap in which the first small failures happen: a bolt that stripped during installation, a nut dropped into a pit, a washer that went missing, a fastener found to be the wrong size on the day the equipment must start. If the right part is in a box on site, the problem costs an hour. If it is not, the problem costs a purchase order, a shipment and, on the corridors that serve inland Africa, many weeks.</p><p>A commissioning spares package is the set of parts delivered with the project to cover that gap and the period that follows. It is not a random addition to the order and it is not a way of selling more. It is a considered answer to a plain question: which parts are likely to be needed, by whom, when, and what happens when they are not there?</p><p>This guide explains how to build that answer. It starts with identifying consumable and high-failure parts, then the logic of sizing a spares package in proportion to what has been installed. It separates two periods that are often confused, commissioning and the warranty period, and shows why the spares for each differ. It covers marking and listing, so that the spares can be found, and it deals with the boundary between spares and warranty, which is where most disagreement arises.</p><p>The guide deliberately gives no ratios, no quantities and no day counts. The right proportions depend on the equipment, the site, the maintenance culture and the cost of waiting, and a ratio lifted from an article is a poor substitute for thinking about the joint in front of you. What it offers is the structure of the decision and the form of the list.</p>",
+        "zh": "<p>项目投产调试时，建造它的人即将离开，运营它的人即将开始。两者之间有一段空档，第一批小故障就发生在这里：安装时滑牙的螺栓、掉进坑里的螺母、不见了的垫圈、在设备必须启动的那一天才发现尺寸不对的紧固件。如果正确的零件就在现场的一个箱子里，问题只花一个小时。如果不在，问题就要花一张采购订单、一次运输，而在通往非洲内陆的走廊上，还要花许多周。</p><p>随机备件包，是随项目一起交付、用来覆盖这段空档以及之后一段时期的一组零件。它不是对订单的随意添加，也不是多卖货的手段。它是对一个朴素问题的深思熟虑的回答：哪些零件可能被需要、被谁需要、什么时候需要，以及当它们不在时会发生什么？</p><p>本文说明如何构建这个答案。它从识别易损件和高失效件开始，然后是按已安装数量确定备件包规模的逻辑。它区分两个常被混淆的时期，即调试期和质保期，并说明为什么两者的备件不同。它涵盖标识与清单，使备件可以被找到，并处理备件与质保之间的边界，这正是大多数分歧产生的地方。</p><p>本文有意不给出比例、数量或天数。合适的比例取决于设备、现场、维护文化和等待的代价，从文章里取来的比例，不能代替对眼前这个连接的思考。本文提供的是决策的结构和清单的形式。</p>"
+      }
+    },
+    {
+      "id": "identify-parts",
+      "heading": {
+        "en": "Identifying consumable and high-failure parts",
+        "zh": "识别易损件与高失效件"
+      },
+      "body": {
+        "en": "<p>Not every fastener in a project deserves a spare. The first step is to sort the installed fasteners by how likely they are to be lost, damaged or replaced, and by how bad it is if one is not available.</p><h3>Parts that are used up</h3><ul><li>Parts that are consumed by design: sealing washers, gaskets, nylon-insert nuts and other single-use locking parts, which should be replaced whenever a joint is opened. Our guides on lock nuts and anti-loosening describe why.</li><li>Parts that are used once and cannot be reused, such as bolts that have been tightened into yield, or pre-applied locking patches.</li><li>Parts that wear in service, such as bolts on moving or abrasive equipment, conveyor fasteners and wear-plate fixings.</li></ul><h3>Parts that are easy to lose or damage</h3><p>Small items such as washers, nuts and short screws are the most frequently lost. Threads are easily damaged on long rods and anchors during handling and installation. Parts that are installed in difficult places, overhead or in confined spaces, are dropped more often.</p><h3>Parts that fail early because of the environment</h3><p>Fasteners in coastal, wet or chemical areas corrode first, and so do those with a mismatched finish or in contact with a dissimilar metal. Our guides on coating selection and galvanic corrosion cover the reasons. Where the environment is hard, expect replacement earlier.</p><h3>Parts that are critical to start-up</h3><p>A fastener whose absence stops the equipment, or which holds a safety-related part, deserves a spare whatever its price or its failure rate. Ask what stops the project if this single part is missing.</p><h3>Parts with long replacement times</h3><p>A special length, a special coating, a non-standard head or a project-specific grade cannot be bought off the shelf in the region. These carry a longer wait. A spare for such an item protects against a delay far out of proportion to its cost. Production time, once the steel is in hand, commonly falls in a range of 15 to 20 or 20 to 30 days depending on the item and finish, and sea transit from China to Beira commonly falls in a range of 20 to 30 days. Those are planning ranges, not promises, and they show how long a missing special part can hold up a site.</p><h3>Parts that are common and easy to buy</h3><p>A standard bolt in a common size, available from local suppliers, needs a smaller spares allowance than a special one. Check the local market honestly. Do not assume that something is available because it is common elsewhere.</p><h3>A simple classification</h3><p>Sort items into groups: consumed by design, likely to be lost or damaged, environment-sensitive, start-up critical, long to replace, and easy to buy. An item can be in more than one group, and the more groups it falls into, the stronger the case for a spare.</p>",
+        "zh": "<p>并非项目中的每一个紧固件都值得备件。第一步，是按紧固件丢失、损坏或更换的可能性，以及一旦没有时后果有多严重，对已安装的紧固件进行分类。</p><h3>被用掉的零件</h3><ul><li>按设计就是消耗的零件：密封垫圈、垫片、尼龙嵌件螺母以及其他一次性防松件，只要连接被打开就应当更换。我们关于锁紧螺母和防松的指南说明了原因。</li><li>只能用一次、无法复用的零件，例如被拧到屈服的螺栓，或预涂的锁固胶片。</li><li>在使用中磨损的零件，例如运动或磨蚀设备上的螺栓、输送带紧固件以及耐磨板固定件。</li></ul><h3>容易丢失或损坏的零件</h3><p>垫圈、螺母和短螺钉之类的小件是最常丢失的。长螺纹杆和锚栓的螺纹在搬运和安装中很容易受损。安装在难处的零件，例如头顶上或狭窄空间里的，更常掉落。</p><h3>因环境而早期失效的零件</h3><p>沿海、潮湿或化学环境中的紧固件最先腐蚀，涂层不匹配的紧固件或与异种金属接触的紧固件也一样。我们关于涂层选择和电偶腐蚀的指南介绍了原因。环境恶劣的地方，要预期更早更换。</p><h3>对启动至关重要的零件</h3><p>缺了它设备就停转、或者它固定着一个与安全相关的零件的紧固件，无论价格或失效率如何，都值得备件。要问：如果缺了这唯一一个零件，项目会因此停下来吗？</p><h3>更换时间长的零件</h3><p>特殊长度、特殊涂层、非标准头型或项目专用等级，在该地区无法从货架上买到，等待时间更长。为这类品项备件，可以防止与其成本极不相称的延误。钢材到位之后，生产时间通常在 15 至 20 天或 20 至 30 天的范围内，视品项和表面处理而定，从中国到贝拉的海运通常在 20 至 30 天的范围内。这些是规划范围而非承诺，它们说明一个缺失的特殊零件可能使现场停滞多久。</p><h3>常见且容易买到的零件</h3><p>可以从当地供应商买到的常见规格标准螺栓，所需的备件余量比特殊件小。要诚实地检查本地市场。不要因为某物在别处常见，就以为它在这里买得到。</p><h3>一个简单的分类</h3><p>把品项分成几组：按设计消耗的、可能丢失或损坏的、对环境敏感的、对启动至关重要的、更换时间长的，以及容易买到的。一个品项可以属于多个组，所属的组越多，备件的理由就越充分。</p>"
+      }
+    },
+    {
+      "id": "sizing-logic",
+      "heading": {
+        "en": "Sizing the package in proportion to what is installed",
+        "zh": "按已安装量确定备件包规模的思路"
+      },
+      "body": {
+        "en": "<p>Spares are sized from the installed base, not from a round number. The reasoning has four steps, and none of them needs a ratio from an article.</p><h3>Step one: count what is installed</h3><p>Take the bill of fasteners for the project, by item: size, grade, finish, quantity installed, location. The installed quantity is the base. Spares are a fraction of the base for common items and a larger share for rare, critical or special ones, because a small total makes even one loss significant.</p><h3>Step two: judge exposure for each item</h3><p>For each item, ask how many are exposed to each cause: loss during installation, damage during commissioning, wear, corrosion, and replacement at each planned opening. An item installed in a joint that is opened at every service is exposed more than one installed once and left.</p><h3>Step three: judge the cost of not having it</h3><p>Consider what happens if the spare is missing: an hour of waiting, a day of lost production, a shutdown, a safety hazard. A part whose absence is cheap can have a thin spares allowance. One whose absence is expensive needs a larger one, even if it is unlikely to be used.</p><h3>Step four: look at the lead time and the route</h3><p>Where the item is available locally, a smaller allowance may do. Where it takes weeks to replace, set the allowance higher. Include the transport leg. Door-to-door transit on the corridor commonly falls in a range of 30 to 35 days, with Durban routes in a range of 35 to 40 days, and onward movement from Beira to Harare commonly takes 1 to 3 days. These are planning ranges and not shipping promises.</p><h3>Combine</h3><p>Write the allowance for each item as a short sentence of reasoning, not just a number. For example: this item is installed in many places, consumed on each opening and slow to replace, so the allowance is generous. Reasoning that is written down can be reviewed, challenged and improved by the next project, whereas a bare figure cannot.</p><h3>Practical points</h3><ul><li>Prefer fewer different items in larger numbers over many items in small numbers. Standardising sizes where the design allows reduces the spares list.</li><li>Ask the designer whether sizes can be rationalised before the order, since a smaller range makes every package easier.</li><li>Review the allowance when the design changes. A late change of size can leave the package matching an earlier drawing.</li><li>Keep the spares in the same lot or batch as the installed items where possible, so the documents match. Mixed lots in a critical joint are a risk.</li></ul><p>We do not give ratios or quantities, since the right ones depend on your equipment and site.</p>",
+        "zh": "<p>备件的规模，要根据已安装的基数确定，而不是凭一个整数。推理有四步，每一步都不需要从文章里借来一个比例。</p><h3>第一步：数清已安装的内容</h3><p>取项目的紧固件清单，按品项列出：规格、等级、表面处理、安装数量、位置。已安装数量就是基数。对常见品项，备件是基数的一小部分；对稀有、关键或特殊品项，则占较大份额，因为总量很小，哪怕丢一个也很显著。</p><h3>第二步：评估每个品项的暴露程度</h3><p>对每个品项，问有多少暴露于每一种原因：安装中的丢失、调试中的损坏、磨损、腐蚀，以及每次计划开启时的更换。安装在每次维修都要打开的连接上的品项，比安装一次后就不管的品项暴露更多。</p><h3>第三步：评估没有它的代价</h3><p>考虑备件缺失时会发生什么：等待一个小时、损失一天的生产、一次停机、一种安全隐患。缺失代价低的零件，备件余量可以很薄；缺失代价高的零件，即使不太可能被用到，也需要更大的余量。</p><h3>第四步：看交期与路线</h3><p>品项在当地可得时，较小的余量可能够用。需要数周才能补充的，要把余量定得更高。要把运输环节算进去。走廊上的门到门运输通常在 30 至 35 天的范围内，走德班路线则在 35 至 40 天的范围内，从贝拉到哈拉雷的后续运输通常需要 1 至 3 天。这些是规划范围，不是运输承诺。</p><h3>合起来</h3><p>把每个品项的余量写成一句简短的推理，而不仅仅是一个数字。例如：该品项安装在许多位置、每次打开都要消耗、更换又慢，因此余量从宽。写下来的推理可以被审查、质疑，并由下一个项目加以改进，而一个光秃秃的数字则不能。</p><h3>实用要点</h3><ul><li>宁可品种少而数量多，也不要品种多而数量少。在设计允许时统一规格，可以减少备件清单。</li><li>在下单之前，询问设计者规格能否合理化，因为品种范围越小，每一个备件包越容易做。</li><li>设计变更时，复核余量。较晚的规格变更，可能使备件包与较早的图纸相符。</li><li>尽可能让备件与已安装品项来自同一批号，使文件相符。关键连接中混用批次是一种风险。</li></ul><p>我们不给出比例或数量，因为合适的数字取决于您的设备和现场。</p>"
+      }
+    },
+    {
+      "id": "two-periods",
+      "heading": {
+        "en": "Commissioning spares and warranty-period spares are different things",
+        "zh": "调试期备件与质保期备件的区别"
+      },
+      "body": {
+        "en": "<p>The word spares covers two quite different purposes, and mixing them leads to packages that are wrong for both.</p><h3>Commissioning spares</h3><p>These are the parts needed to get the project running: replacement of items lost, damaged or found wrong during installation and start-up. They are used quickly, mostly by the installation and commissioning team, and they are consumed in the first weeks. They are typically small parts in modest numbers: the fasteners most likely to go missing, parts for joints that are opened repeatedly during setting and alignment, and a few of the critical or long-lead items.</p><p>Commissioning spares belong with the delivery. They should arrive with, or before, the main goods. A set that arrives after commissioning is of no use for that purpose.</p><h3>Warranty-period spares</h3><p>These are held for the period when the project is in service and the seller or contractor remains responsible for defects. They serve the operator, who will replace worn or consumed items as part of normal operation, and they provide a reserve against defects found in service. They are fewer in number of types and larger in the quantity of wear and consumable items. They are stored for months and must stay in good condition, so packing and storage matter more.</p><h3>How they differ in practice</h3><ul><li><strong>Who uses them</strong>: the project team for commissioning, the operator for the warranty period.</li><li><strong>When they are needed</strong>: immediately, versus gradually.</li><li><strong>What they are</strong>: loss and damage replacements, versus wear and consumables.</li><li><strong>How they are stored</strong>: in a site store for a short time, versus a controlled store for a long time.</li><li><strong>Who pays and how</strong>: commissioning spares are often part of the supply, while warranty-period spares may be a separate line, a recommended list or a contractual obligation. The contract should say which.</li></ul><h3>Make the two lists separately</h3><p>Write two lists, with different titles, so there is no ambiguity about which items are for which purpose. Duplicates are acceptable where an item serves both.</p><h3>Protect the longer-term set</h3><p>Spares held for a long time must be stored properly. Our guides on storage and humidity, and on first-in-first-out stock control, describe what to do. Check the long-term set occasionally, and use the oldest lots first when drawing on it. A spares store neglected for the whole period will deliver corroded parts when they are needed.</p><h3>At the end</h3><p>When the warranty period ends, the spares position should be reviewed. Items consumed need to be replaced by the operator's own procurement, and our guide on the minimum and maximum replenishment of a mine store explains a way to set that up.</p>",
+        "zh": "<p>“备件”这个词涵盖两种截然不同的目的，把它们混在一起，会得到对两者都不对的备件包。</p><h3>调试期备件</h3><p>这是让项目运转起来所需的零件：替换在安装和启动期间丢失、损坏或发现有误的品项。它们很快被使用，主要由安装和调试团队使用，在最初几周被消耗。它们通常是数量不多的小零件：最可能丢失的紧固件、在定位和对中时反复打开的连接所用的零件，以及少数关键品项或长交期品项。</p><p>调试期备件属于交货的一部分。它们应当与主货一起或在主货之前到达。调试结束之后才到的一套，对这个目的毫无用处。</p><h3>质保期备件</h3><p>这些备件在项目投入使用、卖方或承包商仍对缺陷负责的时期持有。它们服务于运营方，运营方会把磨损或消耗的品项作为正常运行的一部分来更换，同时它们也为使用中发现的缺陷提供储备。它们的品种较少，而磨损件和易耗品的数量较多。它们要存放数月，必须保持良好状态，所以包装和存放更为重要。</p><h3>实践中的差别</h3><ul><li><strong>谁使用</strong>：调试期是项目团队，质保期是运营方。</li><li><strong>何时需要</strong>：立即，对比逐步。</li><li><strong>是什么</strong>：丢失和损坏的替换件，对比磨损件和易耗品。</li><li><strong>如何存放</strong>：在现场库房短期存放，对比在受控库房长期存放。</li><li><strong>谁付费、怎么付</strong>：调试期备件通常是供货的一部分，而质保期备件可能是单独一行、一份推荐清单或一项合同义务。合同应当说明是哪一种。</li></ul><h3>分别制作两份清单</h3><p>写两份清单，使用不同的标题，使哪些品项用于哪个目的不会含糊。当某个品项两者都用时，重复是可以接受的。</p><h3>保护长期的那一套</h3><p>长期持有的备件必须妥善存放。我们关于存放和湿度，以及先进先出库存控制的指南，说明了应当怎么做。要偶尔检查长期那一套，并在取用时先用最老的批次。一个在整个期间无人看管的备件库，会在需要时交出已经锈蚀的零件。</p><h3>期末</h3><p>质保期结束时，应复核备件状况。被消耗的品项需要由运营方自己的采购来补充，我们关于矿山库房最小最大补货的指南，介绍了一种设置方法。</p>"
+      }
+    },
+    {
+      "id": "marking-listing",
+      "heading": {
+        "en": "Marking and listing, so spares can be found and trusted",
+        "zh": "标识与清单：让备件找得到、信得过"
+      },
+      "body": {
+        "en": "<p>A spares package is only useful if someone can find the right part quickly, months later, possibly without anyone from the original team present. Marking and listing do that work.</p><h3>The spares list</h3><p>One list per package, with a line for each item. Each line should carry:</p><ul><li>an item number that is stable and refers to the same code in the order, the packing list and the carton label;</li><li>a description in ordinary trade language: product, standard, size, grade, finish;</li><li>the quantity supplied;</li><li>the lot number, tied to the mill test certificate and dimensional inspection report;</li><li>the equipment, location or joint the item is meant for, where known;</li><li>its purpose: commissioning or warranty period;</li><li>its classification: consumed, lost or damaged, environment, start-up critical, long lead;</li><li>any storage condition worth noting, such as finish or sensitivity to moisture.</li></ul><h3>Packing and marking</h3><ul><li>Pack spares in their own cartons or boxes, separate from the main supply, with a clear SPARES mark that cannot be confused with an installation carton.</li><li>Mark each carton with the item number, quantity and lot number, in the same form as on the list, as our labelling guide explains.</li><li>Where a carton holds several items, separate them with inner bags, each labelled.</li><li>Keep the list inside the carton or box set, and a copy with the project documents, so that the list does not travel without the parts.</li></ul><h3>Keep lots together</h3><p>Spares from a lot should stay with their lot documents. If spares are drawn from stock and re-packed without labels, the trace is lost, and a part that cannot be traced is not suitable for a critical joint.</p><h3>Location</h3><p>Record where the spares are stored on site: the store, the shelf, the box. Keep a simple issue record so that the stock on hand can be known. This is the same discipline as any other store, and the guidance in our stock control guide applies.</p><h3>Handover</h3><p>At handover, go through the spares list with the operator, open a sample carton, and agree the location and the responsibility for the store. A signed record of what was handed over is worth more than any amount of goodwill when a part is later found to be missing.</p><h3>Use the list as a learning tool</h3><p>When parts are drawn, the issue record shows which items were used and which were not. After a period, review it. The next project's package should be better because of it.</p>",
+        "zh": "<p>备件包只有在几个月之后、可能没有原团队任何人在场时，仍有人能迅速找到正确的零件，才是有用的。标识和清单就是做这件事的。</p><h3>备件清单</h3><p>每个备件包一份清单，每个品项一行。每一行应当带有：</p><ul><li>稳定的品项号，在订单、装箱单和纸箱标签上指向同一个编码；</li><li>用通行贸易语言写的描述：产品、标准、规格、等级、表面处理；</li><li>所供应的数量；</li><li>批号，与材质证明书和尺寸检验报告相联系；</li><li>该品项所对应的设备、位置或连接（已知时）；</li><li>它的目的：调试期还是质保期；</li><li>它的分类：消耗件、丢失或损坏件、环境敏感件、启动关键件、长交期件；</li><li>任何值得注意的存放条件，例如表面处理或对潮湿的敏感性。</li></ul><h3>包装与标记</h3><ul><li>把备件装在自己的纸箱或盒子里，与主供货分开，并带有不会与安装用纸箱混淆的清晰的“备件（SPARES）”标记。</li><li>在每个纸箱上标注品项号、数量和批号，形式与清单一致，我们的标签指南对此有说明。</li><li>一个纸箱装有多个品项时，用内袋分隔，每个内袋都贴标。</li><li>把清单放在纸箱或箱组内，并在项目文件中保留一份副本，使清单不会离开零件单独流转。</li></ul><h3>保持批次在一起</h3><p>同一批次的备件应与其批次文件放在一起。如果备件从库存中取出后重新包装而没有标签，追溯就丢失了，无法追溯的零件不适合用于关键连接。</p><h3>位置</h3><p>记录备件在现场存放的位置：库房、货架、箱子。保留一份简单的发料记录，使手头库存可以被知道。这与任何其他库房的纪律相同，我们库存控制指南中的做法同样适用。</p><h3>移交</h3><p>移交时，与运营方一起过一遍备件清单，打开一个样品纸箱，并约定库房的位置和责任。当某个零件日后被发现缺失时，一份签字的移交记录，比任何善意都更有价值。</p><h3>把清单当作学习工具</h3><p>当零件被取用时，发料记录显示哪些品项被用了、哪些没有。过一段时间后加以复盘。下一个项目的备件包应当因此更好。</p>"
+      }
+    },
+    {
+      "id": "spares-warranty",
+      "heading": {
+        "en": "Where spares end and warranty begins",
+        "zh": "备件与质保的边界"
+      },
+      "body": {
+        "en": "<p>Spares and warranty are often confused, and the confusion produces disputes. They answer different questions.</p><h3>What spares are</h3><p>A spare is a part supplied in addition to the installed quantity, so that a replacement is available. Supplying a spare does not by itself say anything about defects. It is stock.</p><h3>What warranty is</h3><p>A warranty is the seller's undertaking about the condition of the goods supplied, within defined terms, and the remedy if they do not conform. The terms are written in the contract: what is covered, from when, how a claim is made and what is done about it. Our guide on warranty and claim terms describes the structure.</p><h3>Where the lines blur</h3><ul><li>A defective part is replaced from the spares package. Is the spare then a warranty replacement, and should the package be refilled by the seller? The contract should say.</li><li>A part has been used from the package because it was lost or damaged on site. That is a consumption of stock, not a warranty event, and replenishing it is normally a purchase.</li><li>A spare is found to be defective when it is opened, months later. Whether it falls under warranty depends on the start of the period, the type of defect and the storage conditions. Our guide on hidden and visible defects explains the logic.</li><li>Wear is not a defect. A part that wears out at the normal rate is consumed, not defective. The line between normal wear and early failure needs evidence, such as the inspection and failure records.</li></ul><h3>Making the line clear in the contract</h3><ul><li>State that spares are supplied on the same conditions as the main goods, or on stated different conditions.</li><li>State whether the use of a spare to replace a part during the warranty period affects the claim, and what evidence is needed to show that the replaced part was defective.</li><li>State who is responsible for storing the spares and what happens if storage conditions are not met.</li><li>State whether the seller is obliged to replenish spares, in what circumstances and at whose cost.</li><li>State how a defective spare is reported and replaced.</li></ul><h3>Evidence to keep</h3><p>When a replaced part may later become the subject of a claim, keep it, label it, record where and when it was removed and why, and preserve the fracture or wear surfaces. Our failure analysis guide explains how to protect a sample. A part thrown away at the time of replacement cannot support a claim later.</p><h3>A shared record</h3><p>Keep a simple log of spares used, with date, location, reason and the lot number of the replacement. In a dispute, this log is the best neutral source of what happened.</p><p>We do not state warranty periods or give advice on liability in advance of the facts. Those are terms for the contract and for your adviser.</p>",
+        "zh": "<p>备件和质保常被混淆，混淆会引起争议。它们回答的是不同的问题。</p><h3>什么是备件</h3><p>备件，是在已安装数量之外额外供应的零件，使替换件有货可用。供应备件本身并不说明任何关于缺陷的事情，它只是库存。</p><h3>什么是质保</h3><p>质保是卖方就所供货物的状况在规定条款内作出的承诺，以及货物不符时的救济。条款写在合同里：涵盖什么、从何时开始、如何索赔、如何处理。我们关于质保与索赔条款的指南说明了其结构。</p><h3>界线在哪里变得模糊</h3><ul><li>一个有缺陷的零件被备件包里的零件替换。那么这个备件是质保更换件吗，备件包应当由卖方补满吗？合同应当说明。</li><li>某个零件因为在现场丢失或损坏而从备件包中取用。这是库存的消耗，不是质保事件，补充它通常是一次采购。</li><li>一个备件在数月之后被打开时，发现有缺陷。它是否属于质保，取决于期限的起算点、缺陷的类型和存放条件。我们关于隐蔽缺陷与明显缺陷的指南解释了其逻辑。</li><li>磨损不是缺陷。以正常速度磨损的零件是被消耗了，而不是有缺陷。正常磨损与早期失效之间的界线需要证据，例如检查记录和失效记录。</li></ul><h3>在合同中把界线写清楚</h3><ul><li>说明备件按与主货相同的条件供应，或按所述的不同条件供应。</li><li>说明在质保期内用备件替换零件是否影响索赔，以及需要什么证据来证明被替换的零件有缺陷。</li><li>说明谁负责存放备件，以及存放条件未得到满足时怎么办。</li><li>说明卖方是否有义务补充备件、在什么情况下、费用由谁承担。</li><li>说明有缺陷的备件如何报告和更换。</li></ul><h3>要保留的证据</h3><p>当被替换的零件日后可能成为索赔对象时，要保留它、给它贴标、记录它在何处何时因何被拆下，并保护断口或磨损表面。我们的失效分析指南说明了如何保护样品。在更换时被扔掉的零件，日后无法支持索赔。</p><h3>共同的记录</h3><p>保留一份简单的备件使用日志，记录日期、位置、原因和替换件的批号。发生争议时，这份日志是对所发生事情最好的中立来源。</p><p>我们不给出质保期，也不在事实出来之前就责任提供意见。这些属于合同条款和您的顾问。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>For a project spares package, we can pack the spares separately from the main supply, mark each carton with the item number, quantity and lot number, and tie the lot to the mill test certificate and the dimensional inspection report. Where the buyer provides the spares list, we will follow its numbering. Where the buyer asks for help, we will explain the reasoning in this guide, ask what the equipment and site require, and propose the structure of a list for the buyer's engineer to complete and approve.</p><p>We do not state ratios, quantities or day counts for spares, because they depend on the equipment, the site and the cost of waiting. We do not give warranty periods, and we do not give advice on liability in advance of the facts. We do not promise shipping dates, we do not give prices in articles, and we do not name the projects we have supplied.</p><p>A short brief helps us prepare:</p><ul><li>the bill of fasteners installed, by size, grade and finish;</li><li>which items the engineer regards as start-up critical;</li><li>whether the package is for commissioning, for the warranty period or both;</li><li>where the spares will be stored, and under what conditions;</li><li>the contract wording on spares, if there is any.</li></ul><p>Send it with your enquiry and we will return a draft list structure and the packing and marking we propose.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>对于项目备件包，我们可以把备件与主供货分开包装，在每个纸箱上标注品项号、数量和批号，并把该批次与材质证明书和尺寸检验报告联系起来。买方提供备件清单时，我们会沿用其编号。买方需要帮助时，我们会说明本文的推理，询问设备和现场的要求，并提出一份清单结构，供买方的工程师完成和批准。</p><p>我们不给出备件的比例、数量或天数，因为它们取决于设备、现场和等待的代价。我们不给出质保期，也不在事实出来之前就责任提供意见。我们不承诺出货日期，不在文章中给出价格，也不点名我们曾供货的项目。</p><p>一份简短的说明有助于我们做好准备：</p><ul><li>已安装紧固件的清单，按规格、等级和表面处理列出；</li><li>工程师认为哪些品项对启动至关重要；</li><li>备件包是用于调试期、质保期还是两者；</li><li>备件将存放在哪里、处于什么条件；</li><li>合同中关于备件的措辞（如果有）。</li></ul><p>把它与您的询价一起发给我们，我们会返回一份清单结构草案以及我们建议的包装和标记方式。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">mine store min-max replenishment guide</a>, the <a href=\"/en/industry/purchase-contract-warranty-claim-terms-fastener-2026/\">warranty and claim terms guide</a> and the <a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">first-in-first-out and slow-moving stock guide</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿山库房最小最大补货指南</a>、<a href=\"/en/industry/purchase-contract-warranty-claim-terms-fastener-2026/\">质保与索赔条款指南</a>以及<a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">先进先出与呆滞料治理指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "mine-store-fastener-min-max-replenishment-2026",
+    "purchase-contract-warranty-claim-terms-fastener-2026",
+    "inventory-fifo-slow-moving-fastener-stock-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Planning a spares package? Send us the installed fastener list and the site conditions, and we will return a draft list structure with the packing and marking we propose.",
+      "zh": "正在规划备件包？把已安装紧固件清单和现场条件发给我们，我们会返回一份清单结构草案以及建议的包装和标记方式。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "fastener-part-number-sku-coding-system-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-warehouse-1.jpg",
+  "imageAlt": {
+    "en": "Warehouse shelves of fastener boxes each marked with a structured part code and description label",
+    "zh": "仓库货架上的紧固件盒子，每个都贴有带结构化编码和描述的标签"
+  },
+  "title": {
+    "en": "Fastener Part Number and SKU Coding System Design",
+    "zh": "紧固件物料编码体系怎么建：结构、替代件与新旧过渡",
+    "es": "Diseño de un sistema de códigos y SKU para fijaciones",
+    "fr": "Concevoir un système de références et de SKU pour fixations",
+    "pt": "Desenho de um sistema de códigos e SKU para fixadores",
+    "ar": "تصميم نظام ترميز وأرقام الأصناف SKU للمثبتات",
+    "ru": "Как построить систему артикулов и SKU для крепежа",
+    "ja": "ファスナーの品番・SKUコード体系の設計",
+    "de": "Artikelnummern- und SKU-System für Schrauben aufbauen",
+    "hi": "फास्टनर पार्ट नंबर और SKU कोडिंग प्रणाली कैसे बनाएँ"
+  },
+  "description": {
+    "en": "How to design a fastener part number system: code segments, substitute mapping, moving from old to new codes, linking customer drawing numbers and the habits that cause wrong shipments.",
+    "zh": "紧固件物料编码体系怎么建：编码分段结构、替代件映射、新旧编码过渡、与客户图纸编号的对应，以及哪些编码误用会导致错发货。全文使用占位符示例。",
+    "es": "Cómo diseñar un sistema de números de pieza para fijaciones: segmentos del código, mapeo de sustitutos, transición de códigos antiguos a nuevos, vínculo con números de plano del cliente y hábitos que causan envíos erróneos.",
+    "fr": "Comment concevoir un système de références pour fixations : segments du code, correspondance des substituts, transition ancien-nouveau, lien avec les numéros de plan de l'acheteur et habitudes causes d'erreurs d'expédition.",
+    "pt": "Como desenhar um sistema de números de peça para fixadores: segmentos do código, mapeamento de substitutos, transição de códigos antigos para novos, ligação aos números de desenho do cliente e hábitos que causam envios errados.",
+    "ar": "كيف تصمم نظام أرقام أصناف للمثبتات: مقاطع الرمز، وربط البدائل، والانتقال من الرموز القديمة إلى الجديدة، وربط أرقام رسومات العميل، والعادات التي تسبب الشحن الخاطئ.",
+    "ru": "Как спроектировать систему артикулов для крепежа: сегменты кода, соответствие заменителей, переход со старых кодов на новые, связь с номерами чертежей заказчика и привычки, ведущие к ошибочным отгрузкам.",
+    "ja": "ファスナーの品番体系の設計方法：コードの構成要素、代替品のマッピング、旧コードから新コードへの移行、顧客図番との対応付け、誤出荷を招く運用上の癖。",
+    "de": "So entwirft man ein Artikelnummernsystem für Schrauben: Codesegmente, Ersatzteilzuordnung, Übergang von alten zu neuen Codes, Verknüpfung mit Kundenzeichnungsnummern und Gewohnheiten, die Fehllieferungen verursachen.",
+    "hi": "फास्टनर पार्ट नंबर प्रणाली कैसे डिज़ाइन करें: कोड खंड, विकल्प मैपिंग, पुराने से नए कोड में बदलाव, ग्राहक ड्रॉइंग नंबर से जुड़ाव और वे आदतें जो गलत शिपमेंट कराती हैं।"
+  },
+  "metaDescription": {
+    "en": "Code segments, substitute mapping, old-to-new code transition, linking customer drawing numbers and the misuse that causes wrong shipments, with examples.",
+    "zh": "编码分段结构、替代件映射、新旧编码过渡、与客户图纸编号对应，以及导致错发货的编码误用，全文使用占位符示例。",
+    "es": "Segmentos del código, mapeo de sustitutos, transición de códigos antiguos a nuevos, vínculo con números de plano del cliente y el mal uso que causa envíos erróneos, con ejemplos genéricos.",
+    "fr": "Segments du code, correspondance des substituts, transition des anciens codes, lien avec les numéros de plan de l'acheteur et mauvais usages causant des erreurs d'expédition, avec exemples génériques.",
+    "pt": "Segmentos do código, mapeamento de substitutos, transição de códigos antigos, ligação aos números de desenho do cliente e o mau uso que causa envios errados, com exemplos genéricos.",
+    "ar": "مقاطع الرمز وربط البدائل والانتقال من الرموز القديمة وربط أرقام رسومات العميل وسوء الاستخدام الذي يسبب الشحن الخاطئ، مع أمثلة بعناصر نائبة.",
+    "ru": "Сегменты кода, соответствие заменителей, переход со старых кодов, связь с номерами чертежей заказчика и ошибки, приводящие к неверным отгрузкам; примеры с условными обозначениями.",
+    "ja": "コードの構成、代替品のマッピング、旧コードからの移行、顧客図番との対応付け、誤出荷につながるコードの誤用を、プレースホルダ例で解説します。",
+    "de": "Codesegmente, Ersatzteilzuordnung, Übergang von alten Codes, Verknüpfung mit Kundenzeichnungsnummern und Fehlgebrauch, der zu Fehllieferungen führt, mit Platzhalterbeispielen.",
+    "hi": "कोड खंड, विकल्प मैपिंग, पुराने कोड से बदलाव, ग्राहक ड्रॉइंग नंबर से जुड़ाव और गलत शिपमेंट कराने वाला दुरुपयोग, प्लेसहोल्डर उदाहरणों के साथ।"
+  },
+  "keywords": "fastener part number system, SKU coding fasteners, substitute part mapping, old to new code migration, customer drawing number cross reference, wrong shipment coding errors",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "GS1",
+      "url": "https://www.gs1.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A part number is a promise about what is in the box",
+        "zh": "物料编码是关于箱子里装了什么的承诺"
+      },
+      "body": {
+        "en": "<p>Every fastener business has a way of naming what it sells. In a small shop the name is a phrase: hex bolt, medium length, galvanized. In a growing business it becomes a list of codes, and in a business that has run for years it often becomes a tangle: three codes for the same item, one code used for two items, an old code that nobody dares remove, and a customer's own number that maps to something different in every system it passes through.</p><p>The cost of that tangle is not tidiness. It is wrong goods. A picker reads a code, takes the item that code points to and sends it. If the code is ambiguous, the wrong bolt goes out. If two codes mean the same item, stock is split and one of them looks empty while the other is full. If a customer's drawing number is not linked to your code, a quotation is made against a guess. Each of these mistakes costs a delivery, a return, an argument and a customer's trust.</p><p>A part numbering system, sometimes called an SKU system, is the discipline that prevents that. SKU stands for stock keeping unit, the single identifier of one item that can be bought, stocked and shipped. The aim is simple: one item, one code, one meaning, for ever.</p><p>This guide covers how to build such a system for fasteners: the structure of the code and what each part of it should represent, how substitute parts are mapped, how to move from an old code set to a new one, how customers' drawing numbers are linked to your own, and which misuse of codes leads to wrong shipments.</p><p>It uses placeholders and not real codes. It does not say that any standard prescribes a particular coding rule, and it gives no code lengths, quantities or numbers. Your system should be designed for your products and your customers, then written down and kept.</p>",
+        "zh": "<p>每一家紧固件企业，都有给自己所售之物命名的办法。在小店里，名字是一个短语：六角螺栓，中长，镀锌。在成长中的企业里，它变成一份编码清单；在经营了多年的企业里，它常常变成一团乱麻：同一个品项有三个编码，一个编码用于两个品项，一个没有人敢删的旧编码，以及一个客户自己的编号，在它所经过的每个系统里都对应着不同的东西。</p><p>这团乱麻的代价不是不整洁，而是发错货。拣货员读一个编码，取该编码所指的品项并发出去。如果编码含糊，错误的螺栓就会发出去。如果两个编码指同一品项，库存被分开，一个看起来是空的，另一个却是满的。如果客户的图纸编号没有与您的编码相联系，报价就是对着一个猜测做出的。每一种错误，都会花掉一次交货、一次退货、一场争论和客户的信任。</p><p>物料编码体系，有时称为 SKU 体系，就是防止这些情况的纪律。SKU 是库存单位（stock keeping unit）的缩写，即一个可被购买、存储和发运的品项的唯一标识。目标很简单：一个品项，一个编码，一种含义，永远如此。</p><p>本文涵盖如何为紧固件建立这样一套体系：编码的结构以及其各部分应当代表什么，替代件如何映射，如何从旧编码集过渡到新编码集，客户的图纸编号如何与您自己的编码相联系，以及哪些对编码的误用会导致错发货。</p><p>本文使用占位符而不是真实编码。它并不说任何标准规定了某种具体的编码规则，也不给出编码长度、数量或数字。您的体系应当根据您的产品和客户来设计，然后写下来并坚持使用。</p>"
+      }
+    },
+    {
+      "id": "code-structure",
+      "heading": {
+        "en": "The structure of the code and what each part should carry",
+        "zh": "编码结构：每一段应当承载什么"
+      },
+      "body": {
+        "en": "<p>A good code is built from segments, each carrying one kind of information, in a fixed order. A person who knows the system can read the code. A person who does not can still use it as a key. The segments below are a typical set for fasteners, shown with placeholders.</p><h3>The segments</h3><ul><li><strong>Category</strong>: what kind of product it is, such as bolt, nut, washer, screw, anchor, rod. Placeholder: [CAT].</li><li><strong>Standard</strong>: the dimensional standard it is made to, such as the family of DIN, ISO or SABS 1195. Placeholder: [STD]. This segment should record the standard actually used, because two standards for the same-looking item differ in dimensions.</li><li><strong>Size</strong>: the nominal diameter and, where relevant, the pitch. Placeholder: [DIA].</li><li><strong>Length</strong>: for items with a length. Placeholder: [LEN]. Say whether length is measured under the head or overall.</li><li><strong>Material</strong>: the steel or stainless family. Placeholder: [MAT].</li><li><strong>Coating or finish</strong>: the system applied, such as plain, electroplated, hot-dip, flake or other. Placeholder: [CTG].</li><li><strong>Class or grade</strong>: the property class or grade where it applies. Placeholder: [GRD].</li><li><strong>Variant</strong>: any other feature that changes the item: drive type, head style, thread form, full or partial thread, pack size. Placeholder: [VAR].</li></ul><h3>An example structure with placeholders</h3><p>[CAT]-[STD]-[DIA]-[LEN]-[MAT]-[CTG]-[GRD]-[VAR]</p><p>This is a structure and not a rule from any standard. Write your own, test it on real items and keep a written key explaining each segment and its allowed values.</p><h3>Principles for the design</h3><ul><li><strong>One meaning per segment.</strong> A segment should not carry two kinds of information at once.</li><li><strong>Fixed order and width.</strong> Every code follows the same sequence. Missing values use an agreed filler, not a blank.</li><li><strong>Allowed values from a list.</strong> Each segment draws from a controlled list kept in one place. New values are added through a controlled process, not typed freely.</li><li><strong>No meaning lost to abbreviation.</strong> Letters should be readable enough that a clerk can recognise the item.</li><li><strong>Avoid letters and digits that are easily confused,</strong> such as the letter O and the digit zero, and the letter I and the digit one, in places where they could be misread.</li><li><strong>Never reuse a code.</strong> If an item is retired, its code is retired.</li><li><strong>Keep the code independent of price, supplier and customer.</strong> Those change, and the item does not.</li><li><strong>Do not make it too long.</strong> A code that cannot be read aloud or typed accurately will be shortened by people in their own way.</li></ul><h3>A separate description</h3><p>The code identifies, and the description explains. Every code needs a description in ordinary trade language, built from the segments by rule, so that the same item is always described the same way. This description appears on the quotation, the packing list and the carton label, as our labelling guide explains.</p><h3>Keep it testable</h3><p>Take a sample of existing items, assign codes and ask two people to decode them. If they disagree about what an item is, the structure needs work.</p>",
+        "zh": "<p>好的编码由若干段组成，每段承载一种信息，顺序固定。了解体系的人可以读懂编码，不了解的人也仍然可以把它当作键值使用。下列各段是紧固件的一套典型划分，用占位符表示。</p><h3>各段</h3><ul><li><strong>品类</strong>：是什么类型的产品，例如螺栓、螺母、垫圈、螺钉、锚栓、螺纹杆。占位符：[CAT]。</li><li><strong>标准</strong>：所依据的尺寸标准，例如 DIN、ISO 或 SABS 1195 系列。占位符：[STD]。这一段应记录实际使用的标准，因为两个看似相同的品项，依据不同标准，尺寸会不同。</li><li><strong>规格</strong>：公称直径，以及相关时的螺距。占位符：[DIA]。</li><li><strong>长度</strong>：对有长度的品项。占位符：[LEN]。要说明长度是按头下测量还是总长。</li><li><strong>材质</strong>：钢种或不锈钢系列。占位符：[MAT]。</li><li><strong>涂层或表面处理</strong>：所施加的体系，例如本色、电镀、热浸、片状涂层或其他。占位符：[CTG]。</li><li><strong>等级</strong>：适用时的性能等级或牌号。占位符：[GRD]。</li><li><strong>变体</strong>：改变品项的任何其他特征：驱动型式、头型、螺纹形式、全螺纹或部分螺纹、包装规格。占位符：[VAR]。</li></ul><h3>带占位符的示例结构</h3><p>[CAT]-[STD]-[DIA]-[LEN]-[MAT]-[CTG]-[GRD]-[VAR]</p><p>这是一种结构，而不是任何标准的规则。要写出您自己的结构，在真实品项上试用，并保留一份书面的对照表，解释每一段及其允许的取值。</p><h3>设计原则</h3><ul><li><strong>每段一种含义。</strong>一段不应同时承载两种信息。</li><li><strong>顺序和宽度固定。</strong>每个编码都遵循相同的顺序。缺失的值使用约定的填充符，而不是留空。</li><li><strong>取值来自清单。</strong>每一段从一个集中维护的受控清单中取值。新值通过受控流程加入，而不是随意键入。</li><li><strong>不因缩写而丢失含义。</strong>字母应当足够易读，使文员能认出品项。</li><li><strong>避免容易混淆的字母和数字，</strong>例如字母 O 与数字零、字母 I 与数字一，在可能被误读的位置。</li><li><strong>绝不重复使用编码。</strong>品项一旦退役，它的编码也退役。</li><li><strong>使编码独立于价格、供应商和客户。</strong>这些会变，而品项不变。</li><li><strong>不要太长。</strong>无法读出声或无法准确键入的编码，会被人们用自己的方式缩短。</li></ul><h3>单独的描述</h3><p>编码用于识别，描述用于解释。每个编码都需要一条用通行贸易语言写成的描述，由各段按规则生成，使同一品项总是以同样的方式描述。这条描述出现在报价、装箱单和纸箱标签上，我们的标签指南对此有说明。</p><h3>保持可测试</h3><p>取一批现有品项，分配编码，请两个人去解读。如果他们对某个品项是什么意见不一，说明结构还需要改进。</p>"
+      }
+    },
+    {
+      "id": "substitutes",
+      "heading": {
+        "en": "Substitute part mapping",
+        "zh": "替代件映射"
+      },
+      "body": {
+        "en": "<p>Substitutes are the second source of wrong shipments, after bad codes. A substitute is another item that can be supplied in place of the one ordered. Whether it can is a technical and commercial decision, and the system must record the decision and not leave it to the person at the counter.</p><h3>Types of relationship</h3><ul><li><strong>Identical</strong>: two codes for the same physical item, such as a duplicate created in error, or an item made by two plants to the same specification. These should be merged into one code wherever possible, since the existence of two is a fault.</li><li><strong>Interchangeable one way</strong>: item B can replace item A, but A cannot replace B. For example, a part with a higher rating may replace a lower one in some uses, but the reverse is not allowed. Record the direction.</li><li><strong>Interchangeable both ways</strong>: either may replace the other, within defined conditions.</li><li><strong>Conditional</strong>: a replacement is allowed only with approval, for a certain customer, or for a certain application. State the condition.</li><li><strong>Not interchangeable</strong>: similar-looking items that must never replace each other. Record this too, because it is the warning that stops the error.</li></ul><h3>What a mapping record contains</h3><ul><li>The two codes.</li><li>The direction of substitution.</li><li>The conditions, such as application, customer, approval needed.</li><li>The reason, such as a standard difference, a finish difference or a dimensional difference.</li><li>The person who approved it and the date.</li><li>Any change needed on documents or labels when the substitute is shipped.</li></ul><h3>Rules for use</h3><ul><li>A substitute is shipped only if a mapping record allows it and the conditions are met.</li><li>The packing list and the carton label show the code and description of what is actually in the box, not of what was ordered. The buyer should never find a different item behind the ordered code.</li><li>Where the customer's specification names a particular item, a substitute needs the customer's written approval, through the process described in our approved vendor guide.</li><li>Never substitute a different coating system, a different property class or a different standard silently, however similar it may look.</li></ul><h3>Related risks</h3><p>A bolt with a different thread pitch, a different drive, a different head height or a different finish may look the same in the carton. These differences are the ones that cause site rejections and, in structural or pressure-containing work, failures. The mapping record is where they are written down.</p><h3>Substitutes for supply gaps</h3><p>When an item is out of stock or has a long wait, substitution is tempting. Treat it as a request to the customer, with the facts, not a decision for the warehouse. Production time, once materials are in hand, commonly falls in a range of 15 to 20 or 20 to 30 days depending on the item and finish, so a gap is not always short, and a proper substitute with an approval is often the faster route. Those are planning ranges, not promises.</p>",
+        "zh": "<p>替代件，是继不良编码之后，错发货的第二个来源。替代件是可以代替所订品项供应的另一个品项。它能否替代，是一项技术和商务决定，体系必须记录这一决定，而不是留给柜台前的人去判断。</p><h3>关系的类型</h3><ul><li><strong>相同</strong>：两个编码对应同一个实物品项，例如错误创建的重复项，或两个工厂按同一规格生产的品项。应尽可能把它们合并为一个编码，因为两个并存本身就是一种错误。</li><li><strong>单向可互换</strong>：品项 B 可以替代品项 A，但 A 不能替代 B。例如，在某些用途中，等级更高的零件可以替代较低的，反之则不允许。要记录方向。</li><li><strong>双向可互换</strong>：在规定条件内，任何一个都可以替代另一个。</li><li><strong>有条件的</strong>：只有在获得批准、针对某个客户或某种应用时，才允许替代。要写明条件。</li><li><strong>不可互换</strong>：外观相似、绝不可相互替代的品项。也要记录，因为这是阻止错误的警示。</li></ul><h3>映射记录包含什么</h3><ul><li>两个编码。</li><li>替代的方向。</li><li>条件，例如应用、客户、需要的批准。</li><li>原因，例如标准差异、表面处理差异或尺寸差异。</li><li>批准人和日期。</li><li>发运替代件时，文件或标签上需要的任何变更。</li></ul><h3>使用规则</h3><ul><li>只有映射记录允许并且条件满足时，才发运替代件。</li><li>装箱单和纸箱标签显示实际装在箱子里的东西的编码和描述，而不是所订的。买方绝不应当在所订编码后面发现另一个品项。</li><li>当客户的规范指名了某个特定品项时，替代件需要客户的书面批准，通过我们指定供应商指南所述的流程。</li><li>绝不要悄悄替换为不同的涂层体系、不同的性能等级或不同的标准，无论它们看上去多么相似。</li></ul><h3>相关风险</h3><p>螺距不同、驱动不同、头高不同或表面处理不同的螺栓，在纸箱里可能看起来一样。这些差异正是引发现场拒收的原因，在结构或承压工作中，还可能引发失效。映射记录就是把它们写下来的地方。</p><h3>为供货缺口找替代</h3><p>当某个品项缺货或需要长时间等待时，替代很诱人。要把它当作带着事实向客户提出的请求，而不是仓库的决定。材料到位之后，生产时间通常在 15 至 20 天或 20 至 30 天的范围内，视品项和表面处理而定，所以缺口并不总是很短，一个获得批准的合适替代件，往往是更快的途径。这些是规划范围，不是承诺。</p>"
+      }
+    },
+    {
+      "id": "old-new",
+      "heading": {
+        "en": "Moving from an old code set to a new one",
+        "zh": "新旧编码过渡"
+      },
+      "body": {
+        "en": "<p>Most businesses do not start with a blank sheet. They have thousands of existing codes, stock labelled with them, customers who order by them and systems that depend on them. Replacing the set must be done carefully, because a careless change creates exactly the errors the new system is meant to prevent.</p><h3>Step one: take stock of what exists</h3><p>List all current codes, with descriptions, where they appear and how much stock sits under each. Include the codes found on labels, in the warehouse, in price lists, in customer orders and in supplier documents. Expect duplicates, orphans and codes that mean different things in different places.</p><h3>Step two: clean before converting</h3><p>Group the codes that refer to the same physical item, decide which survives, and record the others as retired aliases. Identify codes that cover more than one item and split them. Do this before mapping to the new structure, because converting a mess produces a new mess.</p><h3>Step three: assign the new codes and build the cross-reference</h3><p>Create a table of old code, new code and description, and have it reviewed by people who know the items: the warehouse, sales and the technical staff. The cross-reference is the core document of the transition. Keep it permanently, because old codes will turn up for years in customers' orders and in old paperwork.</p><h3>Step four: decide the transition rules</h3><ul><li>During the transition, accept orders by either code, and always translate to the new code on receipt.</li><li>Print both codes on labels and documents for a defined period, so that people can recognise the item.</li><li>Choose a date from which the old code is no longer issued, and tell customers and suppliers in good time.</li><li>Do not change a code while an order is open if that could confuse the document set.</li></ul><h3>Step five: handle stock</h3><p>Stock under old labels stays until used, but its record carries the new code. Relabel where it is practical and safe. Do not strip a lot number or traceability marking in the process. Keep lots separate, as our stock guides explain.</p><h3>Step six: update the documents</h3><p>Quotations, order confirmations, packing lists, carton labels, inspection reports and invoices should carry the new code and a description from the same rule. If the old code appears as a reference, mark it clearly as such.</p><h3>Step seven: communicate and train</h3><p>Tell people what is changing, why and from when, and give the warehouse and sales teams the cross-reference in a usable form. A system that only the office understands will be bypassed on the floor.</p><h3>Step eight: monitor</h3><p>For the first period after the change, watch the orders for confusion: codes that do not match, queries about what an item is, picks that were corrected. Fix the cross-reference as errors show up.</p><h3>Do not rush</h3><p>A phased changeover, group by group, is safer than a single day of change. Start with a group that has clear descriptions and a modest volume. Learn from it before the rest.</p>",
+        "zh": "<p>大多数企业并不是从一张白纸开始的。它们有成千上万个现有编码，贴着这些编码的库存，按这些编码下单的客户，以及依赖它们的系统。替换这套编码必须小心，因为草率的变更，会制造出新体系本应防止的那些错误。</p><h3>第一步：摸清现有的东西</h3><p>列出所有当前编码，以及描述、出现的位置和每个编码下的库存量。包括标签上、仓库里、价格表上、客户订单中和供应商文件里发现的编码。要预期会有重复、孤立的编码，以及在不同地方含义不同的编码。</p><h3>第二步：先清理再转换</h3><p>把指向同一实物品项的编码归为一组，决定保留哪一个，把其他的记录为已退役的别名。找出涵盖不止一个品项的编码并拆分它们。在映射到新结构之前做这件事，因为转换一团乱麻，只会产生新的一团乱麻。</p><h3>第三步：分配新编码并建立对照表</h3><p>创建一张旧编码、新编码和描述的表，并由了解这些品项的人来审核：仓库、销售和技术人员。对照表是过渡期的核心文件。要永久保存它，因为旧编码会在多年里不断出现在客户订单和旧文件中。</p><h3>第四步：确定过渡规则</h3><ul><li>过渡期内，接受按任一编码下的订单，并且收到时总是转换为新编码。</li><li>在规定的一段时间内，在标签和文件上同时打印两个编码，使人们能认出品项。</li><li>选定一个日期，从该日起不再使用旧编码，并及时告知客户和供应商。</li><li>订单未结时，如果变更可能使文件组混淆，就不要更改编码。</li></ul><h3>第五步：处理库存</h3><p>旧标签下的库存保持到用完为止，但其记录带有新编码。在可行且安全时重新贴标。在此过程中不要去掉批号或可追溯性标记。保持批次分开，我们的库存指南对此有说明。</p><h3>第六步：更新文件</h3><p>报价、订单确认、装箱单、纸箱标签、检验报告和发票，都应带有新编码以及按同一规则生成的描述。如果旧编码作为参考出现，要清楚地标示出来。</p><h3>第七步：沟通与培训</h3><p>告诉人们什么在变化、为什么、从何时开始，并以可用的形式把对照表交给仓库和销售团队。只有办公室看得懂的体系，会在车间里被绕过。</p><h3>第八步：监控</h3><p>变更之后的第一段时间，观察订单中的混乱：不匹配的编码、关于某品项是什么的询问、被纠正的拣货。随着错误的出现修正对照表。</p><h3>不要仓促</h3><p>分阶段、一组一组地切换，比一天内全部切换更安全。从描述清楚、量不大的一组开始。在做其他组之前，先从中学习。</p>"
+      }
+    },
+    {
+      "id": "customer-drawings",
+      "heading": {
+        "en": "Linking customers' drawing numbers to your codes",
+        "zh": "客户图纸编号与自有编码的对应"
+      },
+      "body": {
+        "en": "<p>Many customers order by their own numbers: a drawing number, a part number from their bill of materials, a catalogue reference or an internal stock code. Their number is not your code, and the link between them is a risk and an asset at the same time.</p><h3>Why the link needs managing</h3><p>A customer's number identifies an item in their system, and what they mean by it may change when their drawing is revised. The same number may point to different items in different projects. Two customers may use the same number for different things. If your order system takes their number as if it were yours, mistakes are certain.</p><h3>The cross-reference</h3><p>Keep a customer cross-reference table:</p><ul><li>the customer;</li><li>their number and its revision or date;</li><li>the description they use;</li><li>your code, for the item you supply against it;</li><li>any difference between what the customer's number says and what you supply, such as a different finish or standard, with the approval;</li><li>the person who confirmed the link and the date;</li><li>the status: active, superseded or on hold.</li></ul><h3>Rules</h3><ul><li>Never link by description alone. Confirm by drawing, specification or sample.</li><li>Record the revision of the customer's drawing that the link was made against. If the drawing changes, the link must be reviewed.</li><li>When the customer sends an order with their number, translate it to your code, show both on your order confirmation and packing list, and ask the customer to confirm.</li><li>Where one customer number could be satisfied by more than one of your items, decide which and record why.</li><li>Where a customer's number covers an item you cannot supply, say so clearly and propose an alternative with the evidence, not a silent substitute.</li><li>Keep customer numbers off your own item codes. Your code identifies the item. The customer's number identifies the demand.</li></ul><h3>Labels and documents</h3><p>Where a customer wants their own number on the carton label, print it in addition to your code, never in place of it. Our labelling guide describes the fields. The lot number and the mill test certificate must still tie to your code.</p><h3>Drawing control</h3><p>For items made to a customer drawing, keep the drawing, the revision and the approval with the order records. Our drawing tolerance guide explains what to check. A customer who changes the drawing mid-order is changing the item, and the code, the quotation and the documents should change with it.</p><h3>Confidentiality</h3><p>Customer numbers and drawings are the customer's information. Keep them within the people who need them, and do not publish a list of customers or projects. We name no customers in our materials.</p><h3>Learn from queries</h3><p>Every query about a customer's number is a sign that the cross-reference is incomplete. Fix the table when the answer is found, so that the same question is not asked twice.</p>",
+        "zh": "<p>许多客户按他们自己的编号订货：图纸编号、物料清单中的料号、目录参考号，或内部库存编码。他们的编号不是您的编码，两者之间的联系既是风险，也是资产。</p><h3>为什么这种联系需要管理</h3><p>客户的编号在他们的系统中标识一个品项，当他们的图纸修订时，他们所指的内容可能改变。同一个编号在不同项目中可能指不同的品项。两个客户可能用相同的编号表示不同的东西。如果您的订单系统把他们的编号当作自己的来用，错误就是必然的。</p><h3>对照表</h3><p>保留一份客户对照表：</p><ul><li>客户；</li><li>他们的编号及其版本或日期；</li><li>他们使用的描述；</li><li>您为此供应的品项的编码；</li><li>客户编号所述内容与您所供应的内容之间的任何差异，例如不同的表面处理或标准，以及批准；</li><li>确认该联系的人和日期；</li><li>状态：有效、已被取代或暂停。</li></ul><h3>规则</h3><ul><li>绝不仅凭描述建立联系。要通过图纸、规范或样品来确认。</li><li>记录建立联系时所依据的客户图纸版本。如果图纸变更，联系必须复核。</li><li>当客户带着他们的编号下单时，把它转换为您的编码，在订单确认和装箱单上同时显示两者，并请客户确认。</li><li>当一个客户编号可以由您的不止一个品项来满足时，决定是哪一个并记录原因。</li><li>当客户的编号涵盖您无法供应的品项时，要明确说明，并提出带证据的替代方案，而不是悄悄替换。</li><li>不要把客户编号放入您自己的品项编码中。您的编码标识品项，客户的编号标识需求。</li></ul><h3>标签与文件</h3><p>如果客户希望在纸箱标签上印他们自己的编号，要在您的编码之外加印，绝不取而代之。我们的标签指南介绍了各字段。批号和材质证明书仍必须与您的编码相联系。</p><h3>图纸控制</h3><p>对按客户图纸制造的品项，把图纸、版本和批准与订单记录放在一起。我们的图纸公差指南说明了该检查什么。在订单进行中更改图纸的客户，实际上是在更改品项，编码、报价和文件也应随之更改。</p><h3>保密</h3><p>客户编号和图纸是客户的信息。要把它们限制在需要的人范围内，不要公布客户或项目清单。我们在资料中不点名任何客户。</p><h3>从询问中学习</h3><p>每一次关于客户编号的询问，都是对照表不完整的信号。找到答案时，修正这张表，使同样的问题不会被问两次。</p>"
+      }
+    },
+    {
+      "id": "misuse-risks",
+      "heading": {
+        "en": "How code misuse causes wrong shipments",
+        "zh": "编码误用如何导致错发货"
+      },
+      "body": {
+        "en": "<p>Most wrong shipments can be traced to a small number of habits. Recognising them is the first step to removing them.</p><h3>Reused codes</h3><p>An item is retired and its code is given to a new item. Old orders, old labels and old stock still carry the code, and the old and the new items get confused. Never reuse a code.</p><h3>One code, two items</h3><p>A code used for more than one item, often because a size or finish was added later without a new code. The picker cannot know which is meant. Split them.</p><h3>Two codes, one item</h3><p>Duplicate codes divide stock and prices. One looks empty while another is full, and orders are placed unnecessarily. Merge them.</p><h3>Codes that carry too much</h3><p>A code that mixes the item's identity with the supplier, the price, the customer or the year will change when those change, and so will its meaning. Keep the code about the item only.</p><h3>Hidden variants</h3><p>Items that differ in a feature not shown in the code: thread pitch, finish or standard. They look the same on a screen, and differ in the carton. The variant segment is there to prevent this.</p><h3>Free-text codes</h3><p>Codes typed by hand, with no list of allowed values, drift. Capital and lower-case, dashes and spaces, and abbreviations multiply, and the system sees them as different codes. Use controlled lists.</p><h3>Descriptions that do not follow the code</h3><p>A code whose description was edited separately, so that the two disagree. Generate descriptions from the code segments by rule.</p><h3>Silent substitutions</h3><p>A different item shipped under the ordered code. The documents say one thing, and the box holds another. This is the single most damaging misuse, because it also breaks the traceability of the lot. Do not do it.</p><h3>Label and document mismatches</h3><p>A carton label that carries a different code or description from the packing list, or the invoice that uses an older description. Our three-way match principle applies: the code, the description and the lot must be the same on each.</p><h3>Unlabelled or relabelled stock</h3><p>Stock moved between locations or repacked without a label, so that the code is lost. Keep the original carton and label as long as possible, and record any relabelling.</p><h3>Weak change control</h3><p>A new code created on the spot by someone at the counter. Control creation: one owner, a form, a review, and an entry in the master list.</p><h3>Checks that catch errors</h3><ul><li>A pick check: the picker scans or reads the code and the description before sealing the carton.</li><li>A pack check: a second person or a scan compares the carton against the order.</li><li>A document check: code, description and lot agree across label, packing list and invoice.</li><li>A review of returns and complaints for coding causes, with fixes fed back into the master list.</li></ul><h3>Records</h3><p>Keep a log of coding errors found, with their cause. Over a few months it shows which of the habits above is costing most, and where to start.</p>",
+        "zh": "<p>大多数错发货，都可以追溯到少数几种习惯。认识它们，是消除它们的第一步。</p><h3>编码被重复使用</h3><p>一个品项退役，它的编码被分配给一个新品项。旧订单、旧标签和旧库存仍然带着这个编码，新旧品项被混淆。绝不要重复使用编码。</p><h3>一码两物</h3><p>一个编码被用于不止一个品项，常见原因是后来增加了规格或表面处理而没有新编码。拣货员无法知道指的是哪一个。要把它们拆开。</p><h3>两码一物</h3><p>重复的编码使库存和价格被分割。一个看起来是空的，另一个却是满的，于是不必要地下了订单。要把它们合并。</p><h3>编码承载太多</h3><p>把品项的身份与供应商、价格、客户或年份混在一起的编码，当这些变化时它会变，含义也会变。编码只应关于品项本身。</p><h3>隐藏的变体</h3><p>品项在编码未显示的特征上有所不同：螺距、表面处理或标准。它们在屏幕上看起来一样，在纸箱里却不同。变体段就是为防止这一点而设的。</p><h3>自由文本编码</h3><p>手工键入、没有允许取值清单的编码，会漂移。大小写、短横线和空格、缩写不断增多，系统把它们视为不同的编码。要使用受控清单。</p><h3>描述不跟随编码</h3><p>编码的描述被单独编辑，使两者不一致。要根据编码各段，按规则生成描述。</p><h3>悄悄替换</h3><p>在所订的编码下，发出了另一个品项。文件说的是一回事，箱子里装的是另一回事。这是危害最大的单一误用，因为它同时破坏了批次的可追溯性。不要这样做。</p><h3>标签与文件不一致</h3><p>纸箱标签上的编码或描述与装箱单不同，或者发票使用了较旧的描述。我们的三方一致原则适用：编码、描述和批号在每一份上都必须相同。</p><h3>无标签或重新贴标的库存</h3><p>库存在库位之间被移动，或被重新包装而没有标签，以致编码丢失。要尽可能长时间保留原纸箱和标签，并记录任何重新贴标。</p><h3>变更控制薄弱</h3><p>在柜台前的某人随手创建的新编码。要控制创建：一个负责人、一张表单、一次审核，以及在主清单中的一条记录。</p><h3>能抓住错误的检查</h3><ul><li>拣货检查：拣货员在封箱前扫描或读出编码和描述。</li><li>打包检查：由第二个人或通过扫描，对照订单检查纸箱。</li><li>文件检查：编码、描述和批号在标签、装箱单和发票上一致。</li><li>对退货和投诉的编码原因进行复盘，并把修正反馈到主清单中。</li></ul><h3>记录</h3><p>保留一份发现的编码错误及其原因的日志。过几个月，它会显示上述习惯中哪一种代价最大，以及应当从哪里开始。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On coding, we describe each item in the same words on the offer, the order confirmation, the dimensional inspection report, the packing list and the carton label, and we tie the lot number to the mill test certificate and the report. Where a customer gives us their own number, we show it beside our own and ask for confirmation of the link, with the drawing revision where there is one. We do not ship a different item under an ordered description, and we state any substitute in writing and wait for approval.</p><p>We do not prescribe a coding rule and we do not say that any standard requires one. The structure in this article is an example with placeholders, to be adapted to your products and written down by you. We give no code lengths, quantities or figures. We do not give prices in articles, we do not promise shipping dates, and we name no customers or projects.</p><p>A short brief helps us fit our documents to your system:</p><ul><li>the code or number you use, and its structure, if you have one;</li><li>the standard, material, finish and class you need to appear in the description;</li><li>whether your drawing numbers or part numbers must appear on labels and documents;</li><li>the drawing revision the numbers refer to;</li><li>any substitutes you will accept, and under what conditions.</li></ul><p>Send it with your enquiry and we will return our description, code mapping and label proposal for you to confirm before we pack.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在编码方面，我们在报价、订单确认、尺寸检验报告、装箱单和纸箱标签上，用相同的措辞描述每个品项，并把批号与材质证明书和报告联系起来。当客户给我们他们自己的编号时，我们会把它显示在我们自己的编码旁边，并请对方确认这一联系（如有图纸版本，一并确认）。我们不在所订描述下发运另一个品项，任何替代件都会以书面说明并等待批准。</p><p>我们不规定编码规则，也不说任何标准要求有这样的规则。本文中的结构是带占位符的示例，由您根据自己的产品来调整并写下来。我们不给出编码长度、数量或数字。我们不在文章中给出价格，不承诺出货日期，也不点名客户或项目。</p><p>一份简短的说明有助于我们使文件适配您的系统：</p><ul><li>您使用的编码或编号及其结构（如果有）；</li><li>需要出现在描述中的标准、材质、表面处理和等级；</li><li>您的图纸编号或料号是否必须出现在标签和文件上；</li><li>编号所对应的图纸版本；</li><li>您接受的任何替代件及其条件。</li></ul><p>把它与您的询价一起发给我们，我们会返回我们的描述、编码映射和标签方案，供您在我们包装之前确认。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">wholesaler stocking SKU list guide</a>, the <a href=\"/en/industry/gs1-labeling-barcode-fastener-shipments-2026/\">labelling and barcode guide</a> and the <a href=\"/en/industry/fastener-glossary-africa-procurement/\">fastener procurement glossary</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">批发商备货 SKU 清单指南</a>、<a href=\"/en/industry/gs1-labeling-barcode-fastener-shipments-2026/\">标签与条码指南</a>以及<a href=\"/en/industry/fastener-glossary-africa-procurement/\">紧固件采购术语表</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "zimbabwe-fastener-wholesaler-stocking-sku-list-2026",
+    "gs1-labeling-barcode-fastener-shipments-2026",
+    "fastener-glossary-africa-procurement"
+  ],
+  "cta": {
+    "text": {
+      "en": "Aligning your codes with ours? Send us your numbering and the standard, finish and class you need in each description, and we will return a code mapping and label proposal to confirm.",
+      "zh": "希望让您的编码与我们对齐？把您的编号方式以及描述中需要出现的标准、表面处理和等级发给我们，我们会返回编码映射和标签方案供您确认。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
