@@ -1,0 +1,309 @@
+{
+  "slug": "aql-sampling-plan-fastener-incoming-inspection-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
+  "imageAlt": {
+    "en": "A receiving inspector drawing random cartons from a pallet of fasteners and logging defects by class",
+    "zh": "收货检验员从紧固件托盘中随机抽取纸箱，并按类别记录缺陷"
+  },
+  "title": {
+    "en": "AQL Sampling for Fastener Incoming Inspection: The Logic",
+    "zh": "紧固件来货检验的AQL抽样：判定逻辑",
+    "es": "Muestreo AQL en la Inspección de Recepción de Fijaciones: La Lógica",
+    "fr": "Échantillonnage AQL pour le contrôle de réception des fixations : la logique",
+    "pt": "Amostragem AQL na Inspeção de Receção de Fixadores: A Lógica",
+    "ar": "أخذ العينات وفق AQL لفحص استلام المثبتات: المنطق",
+    "ru": "Выборочный контроль AQL при входном контроле крепежа: логика",
+    "ja": "ファスナー受入検査のAQL抜取:判定の考え方",
+    "de": "AQL-Stichproben bei der Wareneingangsprüfung von Befestigern: die Logik",
+    "hi": "फास्टनर आगमन निरीक्षण में AQL सैंपलिंग: तर्क"
+  },
+  "description": {
+    "en": "How to form lots, separate critical, major and minor defects, judge a lot from a sample and keep inspection records. Logic and records only, with no AQL tables.",
+    "zh": "如何划分批次、区分致命、严重和轻微缺陷、抽到什么程度才敢判批，以及检验记录应保留什么。只讲逻辑与记录，不给AQL数值表。",
+    "es": "Cómo formar lotes, separar defectos críticos, mayores y menores, decidir cuándo una muestra basta para aceptar o rechazar un lote y qué registros de inspección conservar. Solo lógica y registros, sin tablas AQL.",
+    "fr": "Comment constituer des lots, distinguer défauts critiques, majeurs et mineurs, décider quand un échantillon suffit pour accepter ou refuser un lot et quels enregistrements conserver. Logique et enregistrements seulement, sans tables AQL.",
+    "pt": "Como formar lotes, separar defeitos críticos, maiores e menores, decidir quando uma amostra basta para aceitar ou rejeitar um lote e que registos de inspeção guardar. Apenas lógica e registos, sem tabelas AQL.",
+    "ar": "كيف تكوّن الدفعات وتفصل العيوب الحرجة والرئيسية والثانوية وتقرر متى تكفي العينة لقبول الدفعة أو رفضها وما سجلات الفحص التي تُحفظ. المنطق والسجلات فقط دون جداول AQL.",
+    "ru": "Как формировать партии, разделять критические, значительные и малозначительные дефекты, решать, когда выборки достаточно для приёмки или отказа, и какие записи вести. Только логика и записи, без таблиц AQL.",
+    "ja": "ロットの作り方、致命・重・軽欠陥の区別、サンプルでロットを合否判定できる条件、残すべき検査記録。考え方と記録のみでAQL表は載せません。",
+    "de": "Wie Lose gebildet, kritische, Haupt- und Nebenfehler getrennt, die Stichprobe für Annahme oder Rückweisung beurteilt und Prüfaufzeichnungen geführt werden. Nur Logik und Aufzeichnungen, keine AQL-Tabellen.",
+    "hi": "लॉट कैसे बनाएँ, गंभीर, मुख्य और मामूली दोष कैसे अलग करें, नमूना कब लॉट स्वीकारने या अस्वीकारने के लिए काफ़ी है, और कौन से निरीक्षण रिकॉर्ड रखें। केवल तर्क और रिकॉर्ड, AQL तालिकाएँ नहीं।"
+  },
+  "metaDescription": {
+    "en": "AQL sampling for incoming fastener inspection: forming lots, defect classes, when a sample justifies a lot decision and the records to keep.",
+    "zh": "紧固件来货检验的AQL抽样：划分批次、缺陷类别、何时可凭样品判批，以及应保留的记录。",
+    "es": "Muestreo AQL para la inspección de recepción de fijaciones: formar lotes, clases de defectos, cuándo una muestra justifica decidir sobre el lote y qué registros conservar.",
+    "fr": "Échantillonnage AQL pour le contrôle de réception des fixations : constituer des lots, classes de défauts, quand un échantillon justifie une décision et quels enregistrements conserver.",
+    "pt": "Amostragem AQL para a inspeção de receção de fixadores: formar lotes, classes de defeitos, quando uma amostra justifica decidir sobre o lote e que registos guardar.",
+    "ar": "أخذ العينات وفق AQL لفحص استلام المثبتات: تكوين الدفعات وفئات العيوب ومتى تبرر العينة قرار الدفعة وأي السجلات تُحفظ.",
+    "ru": "Выборочный контроль AQL при входном контроле крепежа: формирование партий, классы дефектов, когда выборка обосновывает решение и какие записи хранить.",
+    "ja": "ファスナー受入検査のAQL抜取:ロット編成、欠陥区分、サンプルでロット判定できる条件、保管すべき記録。",
+    "de": "AQL-Stichproben bei der Wareneingangsprüfung von Befestigern: Losbildung, Fehlerklassen, wann eine Stichprobe die Losentscheidung trägt und welche Aufzeichnungen zu führen sind.",
+    "hi": "फास्टनर आगमन निरीक्षण में AQL सैंपलिंग: लॉट बनाना, दोष वर्ग, नमूना कब लॉट निर्णय का आधार बनता है और कौन से रिकॉर्ड रखें।"
+  },
+  "keywords": "AQL sampling fasteners, incoming inspection fasteners, critical major minor defects, lot acceptance sampling, inspection record fasteners, receiving inspection logic",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why a receiving store needs a sampling rule",
+        "zh": "为什么收货库房需要一条抽样规则"
+      },
+      "body": {
+        "en": "<p>A pallet of fasteners arrives and someone has to decide whether to accept it. Counting every piece, measuring every dimension and testing every property is impossible for a lot of thousands of small, cheap parts, and in some cases the test destroys the part. Looking at the top carton and signing is the other extreme, and it is how a lot with the wrong grade or a short count gets into a store and then into a structure. A sampling plan sits between the two. It is a written rule that says how many pieces to examine, what to look for and how many defects are tolerable before the lot is sent back. It does not prove that every piece is good. It controls the risk of accepting a bad lot and of rejecting a good one to a level the buyer and supplier have agreed in advance, and it turns a judgment call into a documented decision.</p><p>Acceptable quality limit sampling, usually called AQL sampling, is the system most inspection companies and many receiving stores use. This guide is about the logic of using it on fasteners that arrive at a mine, a site or a wholesaler in Zimbabwe, Zambia, Mozambique or the corridor countries. It explains how to form the lot, how to separate critical, major and minor defects, how much a sample has to show before the lot can be judged, and what records to keep. It deliberately gives no AQL values, no sample-size tables and no accept or reject numbers, because those come from the sampling standard the buyer names in the contract and from the agreement with the supplier, and a number printed here could be wrong for a particular order.</p><p>This is also not a substitute for supplier control. Inspection at receipt finds problems after the goods have crossed the sea, which is the most expensive time to find them. It works best alongside a pre-shipment inspection, a sample approval and a supplier qualification, as described in <a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">the third-party inspection guide</a> and <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>. The routine checks are in <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>.</p>",
+        "zh": "<p>一托盘紧固件到货了，必须有人决定是否接收。对于数以千计的小而便宜的零件组成的批次，逐个计数、逐个测量每个尺寸并逐个测试每项性能是不可能的，而且在某些情况下，试验会破坏零件。只看最上面的一箱就签字，是另一个极端，也是牌号错误或数量短缺的批次进入仓库、然后进入结构的途径。抽样方案处于两者之间。它是一条书面规则，说明检查多少件、看什么，以及在批次被退回之前可以容忍多少缺陷。它不能证明每一件都是好的。它把接收坏批次和拒收好批次的风险，控制在买卖双方事先约定的水平，并把一个凭判断的决定，变成有文件记录的决定。</p><p>验收质量限抽样，通常称为AQL抽样，是大多数验货公司和许多收货库房使用的体系。本指南讲的是把它用于到达津巴布韦、赞比亚、莫桑比克或走廊国家的矿山、工地或批发商的紧固件的逻辑。它解释如何组成批次、如何区分致命、严重和轻微缺陷、样品需要显示多少才能判定批次，以及应保留哪些记录。它有意不给出AQL数值、样本量表或接收与拒收数字，因为这些来自采购方在合同中指名的抽样标准以及与供应商的约定，印在这里的数字对某个具体订单可能是错的。</p><p>它也不能代替对供应商的控制。到货时的检验，是在货物已经跨越海洋之后才发现问题，这是发现问题成本最高的时刻。它与装船前验货、样品承认和供应商准入配合使用效果最好，如<a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">第三方验货指南</a>和<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品承认与首件确认指南</a>所述。常规检查见<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>。</p>"
+      }
+    },
+    {
+      "id": "defect-table",
+      "heading": {
+        "en": "Critical, major and minor defects: the classes and what each triggers",
+        "zh": "致命、严重与轻微缺陷：各类及其触发的处理"
+      },
+      "body": {
+        "en": "<p>The table sets out the three classes of defect used in most sampling plans, an example of what falls into each for fasteners and how a receiving store usually treats it. Defining the classes before the order is placed matters more than any number, because an inspector who has to invent the classes at the dock will classify the same defect differently on different days.</p><p>The classes are agreed between buyer and supplier and written into the contract. The examples here are illustrations of the logic and not a standard list, and the buyer's specification decides where each defect belongs.</p>",
+        "zh": "<p>下表列出了大多数抽样方案使用的三类缺陷、每类中紧固件的示例，以及收货库房通常如何处理。在下订单之前就定义这些类别，比任何数字都更重要，因为必须在码头临时发明类别的检验员，会在不同的日子把同一个缺陷分到不同的类别。</p><p>这些类别由买卖双方商定并写入合同。这里的示例是对逻辑的说明，而不是标准清单，每个缺陷属于哪一类，由采购方的规格决定。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Class",
+            "What it means",
+            "Fastener examples",
+            "Usual treatment"
+          ],
+          "rows": [
+            [
+              "Critical",
+              "Makes the part unsafe or unusable, or breaks a legal or contractual requirement",
+              "Wrong property class marking, wrong material, cracked head or thread, thread that will not engage a gauge",
+              "Zero tolerance in most agreements; one finding can condemn the lot or trigger a full sort"
+            ],
+            [
+              "Major",
+              "Reduces usability or performance but is not immediately unsafe",
+              "Dimension outside tolerance, damaged or missing coating areas, burrs that prevent assembly, short count",
+              "A limited number allowed by the plan; above it the lot is rejected or sorted"
+            ],
+            [
+              "Minor",
+              "Cosmetic or does not affect function",
+              "Slight colour variation, light surface marks, carton damage with contents intact",
+              "A higher number allowed; noted and reported"
+            ],
+            [
+              "Documentary",
+              "Missing or inconsistent paperwork rather than a physical fault",
+              "No mill test certificate, lot number that does not match the carton, wrong standard cited",
+              "Handled as a hold on the lot until resolved, not as a sampled defect"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "类别",
+            "含义",
+            "紧固件示例",
+            "通常的处理"
+          ],
+          "rows": [
+            [
+              "致命",
+              "使零件不安全或无法使用，或违反法律或合同要求",
+              "性能等级标记错误、材料错误、头部或螺纹开裂、无法与量规啮合的螺纹",
+              "大多数协议中零容忍；一次发现就可能判整批不合格或触发全数挑选"
+            ],
+            [
+              "严重",
+              "降低可用性或性能，但不会立即不安全",
+              "尺寸超差、镀层损坏或缺失区域、妨碍装配的毛刺、数量短缺",
+              "方案允许有限的数量；超过则拒收批次或挑选"
+            ],
+            [
+              "轻微",
+              "外观上的，或不影响功能",
+              "轻微色差、轻微表面划痕、内容物完好的纸箱破损",
+              "允许较多的数量；记录并报告"
+            ],
+            [
+              "文件类",
+              "缺失或不一致的文件，而不是实物缺陷",
+              "没有材质检验证书、批号与纸箱不符、引用了错误的标准",
+              "作为对批次的扣留处理，直到解决，而不是作为抽样缺陷"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "forming-lots",
+      "heading": {
+        "en": "Forming the lot, and drawing a sample that means something",
+        "zh": "组成批次，并抽取有意义的样品"
+      },
+      "body": {
+        "en": "<p>A sample is only as meaningful as the lot it is drawn from. If cartons from two production lots, two heat numbers or two coating batches are mixed in one pallet, a sample that happens to be drawn from one of them says nothing about the other, and a clean result can hide a bad half. The first step is therefore to define the lot as the supplier produced it, using the lot number marked on the carton and the packing list, and to keep lots apart. Where the packing list and the cartons do not agree, that is a documentary finding to resolve before sampling begins. The traceability logic is in <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the batch traceability guide</a>.</p><p>The sample should then be drawn so that it represents the lot. The following steps are the logic of a representative draw. The numbers come from the sampling plan, and we state none.</p><ol><li><strong>Identify the lot and its size.</strong> Count cartons and note the lot number, the part and the quantity from the packing list, because the plan's sample size depends on the lot size.</li><li><strong>Select cartons at random across the lot.</strong> Take them from different pallets, layers and positions, not just the most accessible ones. The top and front of a pallet are the easiest to reach and the least representative.</li><li><strong>Draw pieces at random from within each carton.</strong> Take from the top, middle and bottom, not from the first handful. Settling during transport can concentrate small or damaged pieces at the bottom.</li><li><strong>Keep the sample identified.</strong> Label the sample with the lot, carton and date, so that findings tie back to the physical goods.</li><li><strong>Inspect each defect class in the way that suits it.</strong> Some features are checked on the whole sample, such as appearance and marking, and others on a subset, such as thread gauging or destructive tests, according to the plan.</li><li><strong>Judge the lot against the plan.</strong> Compare the number of defects found in each class with the accept and reject numbers in the plan the contract names, and record the decision.</li><li><strong>Retain a counter-sample.</strong> Keep a sealed sample from the lot, labelled, for comparison with later lots and for any dispute.</li></ol><p>Two cautions apply. First, a sample cannot reveal a problem that is confined to a part of the lot that was not drawn from, so a lot with a suspicious carton should be examined more closely, not accepted because the sample was clean. Second, a sampling plan assumes that the defects are scattered randomly. Defects that come in bunches, such as a whole production run with the wrong thread, will either be found in the first few pieces or not at all, and an inspector who sees a pattern should stop sampling and treat it as a finding about the lot.</p>",
+        "zh": "<p>样品的意义，只取决于它所取自的批次。如果来自两个生产批次、两个炉号或两个镀层批的纸箱混在一个托盘里，恰好抽自其中之一的样品，对另一个什么也说明不了，而一个干净的结果可能掩盖了坏的一半。因此第一步，是按供应商生产的方式来定义批次，使用纸箱和打包清单上标明的批号，并把批次分开。当打包清单和纸箱不一致时，那是在抽样开始之前要解决的文件类发现。追溯逻辑见<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯指南</a>。</p><p>然后，应当抽取能代表批次的样品。下面的步骤是具有代表性抽样的逻辑。数字来自抽样方案，我们一概不陈述。</p><ol><li><strong>识别批次及其大小。</strong>清点纸箱，并根据打包清单记下批号、零件和数量，因为方案的样本量取决于批量大小。</li><li><strong>在整个批次中随机选取纸箱。</strong>从不同的托盘、不同的层和位置取，而不只是最容易接近的那些。托盘的顶部和正面最容易接近，也最缺乏代表性。</li><li><strong>在每个纸箱内随机抽取零件。</strong>从上、中、下取，而不是从第一把取。运输中的沉降可能使小的或损坏的零件集中在底部。</li><li><strong>保持样品有标识。</strong>在样品上贴上批次、纸箱和日期的标签，使发现可以与实物联系起来。</li><li><strong>按适合的方式检查每一类缺陷。</strong>有些特征在整个样品上检查，例如外观和标记，另一些根据方案在子集上检查，例如螺纹量规检查或破坏性试验。</li><li><strong>对照方案判定批次。</strong>把每一类中发现的缺陷数量，与合同所指名方案中的接收和拒收数字比较，并记录决定。</li><li><strong>保留对照样品。</strong>从该批次保留一份带标签的密封样品，用于与之后的批次比较和任何争议。</li></ol><p>有两点需要注意。第一，样品无法揭示局限于未被抽取的那部分批次的问题，所以有可疑纸箱的批次，应当更仔细地检查，而不是因为样品干净就接收。第二，抽样方案假定缺陷是随机分散的。成片出现的缺陷，例如整个生产批的螺纹都错了，要么在最初几件中就被发现，要么根本发现不了，看到规律的检验员应当停止抽样，并把它当作关于该批次的发现来处理。</p>"
+      }
+    },
+    {
+      "id": "judging-the-lot",
+      "heading": {
+        "en": "When a sample is enough to judge a lot, and when it is not",
+        "zh": "样品在什么情况下足以判批，什么情况下不够"
+      },
+      "body": {
+        "en": "<p>\"How much do I have to inspect before I dare accept?\" is the question inspectors ask most, and the honest answer is that it depends on the plan the contract names, on the lot size and on how much risk the buyer is willing to carry. What can be said in general is how the decision should be structured, so that it does not depend on mood or time pressure.</p><ul><li><strong>Decide the plan before the goods arrive.</strong> The standard, the inspection level, the acceptable quality limit for each class and the accept and reject numbers go into the contract or the purchase order. An inspector who chooses the plan after seeing the goods is fitting the rule to the result.</li><li><strong>Use a stricter approach for critical defects.</strong> Many buyers allow no critical defect in the sample, and some require a full sort of the lot if one is found. The decision belongs in the contract, not at the dock.</li><li><strong>Three outcomes, not two.</strong> Accept, reject, and a third category, hold for sorting or re-inspection, are more useful than a simple pass or fail. A borderline result is treated by tightening the inspection or by sorting, according to the agreement.</li><li><strong>Separate the inspection from the pressure to accept.</strong> The person who signs the acceptance should not be the person whose project is waiting for the parts, or at least should have an independent check, because the pressure to accept is strongest exactly when the lot is most doubtful.</li><li><strong>Escalate on pattern, not only on count.</strong> A cluster of defects in one carton, one position or one feature, even below the reject number, is information about the supplier's process and should be reported.</li><li><strong>Know what a sample cannot do.</strong> A sample of a lot of tens of thousands cannot show that every piece is sound. It can show that the defect rate is probably within an agreed range, with a stated risk of being wrong. That is a statement of probability, not a promise about every piece.</li></ul><p>It also helps to match the effort to the consequence. A box of general-purpose screws for a workshop bench and a lot of structural bolts for a safety-critical joint do not deserve the same plan. For critical applications, inspection at receipt should be added to, not replaced by, document checks and, where the application demands it, independent laboratory tests of properties that a dock inspector cannot check, such as strength or hardness. Those tests are arranged and interpreted by competent people, and the third-party inspection guide explains how to name them in the contract.</p><p>Where a lot fails, the response should follow a defined path: quarantine the lot, notify the supplier in writing with evidence, agree sorting, replacement or return, and re-inspect on the same plan. The time limits for claims and the evidence to gather are covered in <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">the shortage and damage claim guide</a>. We give no time limits or amounts, because they belong to the contract and the transport and insurance documents.</p>",
+        "zh": "<p>“我必须检查多少，才敢接收？”是检验员最常问的问题，诚实的回答是，它取决于合同所指名的方案、批量大小，以及采购方愿意承担多少风险。一般可以说的，是这个决定应当如何构建，使它不取决于情绪或时间压力。</p><ul><li><strong>在货物到达之前决定方案。</strong>标准、检验水平、每一类的验收质量限，以及接收和拒收数字，都写进合同或采购订单。在看到货物之后才选择方案的检验员，是让规则去迎合结果。</li><li><strong>对致命缺陷采用更严的做法。</strong>许多采购方不允许样品中有任何致命缺陷，有些还要求，一旦发现，就对批次进行全数挑选。这个决定属于合同，而不是码头。</li><li><strong>三种结果，而不是两种。</strong>接收、拒收，以及第三类，即扣留以待挑选或重新检验，比简单的合格或不合格更有用。临界结果按协议通过加严检验或挑选来处理。</li><li><strong>把检验与接收的压力分开。</strong>签字接收的人，不应当是项目正在等零件的人，或者至少应当有独立的复核，因为接收的压力，恰恰在批次最可疑时最强。</li><li><strong>按规律而不只是按数量升级。</strong>集中在某一纸箱、某一位置或某一特征上的一簇缺陷，即使低于拒收数字，也是关于供应商工艺的信息，应当被报告。</li><li><strong>知道样品不能做什么。</strong>对几万件批次的样品，无法证明每一件都是完好的。它能显示的是，缺陷率很可能在约定范围之内，并带有一个已说明的出错风险。那是对概率的陈述，而不是对每一件的承诺。</li></ul><p>使投入的精力与后果相匹配也有帮助。车间工作台用的一盒通用螺钉，与安全关键连接用的一批结构螺栓，不值得采用同样的方案。对于关键应用，到货检验应当是在文件检查的基础上增加，而不是代替它们，并且在应用需要时，增加对码头检验员无法检查的性能（例如强度或硬度）进行独立实验室试验。这些试验由有能力的人安排和解读，第三方验货指南解释了如何在合同中指名他们。</p><p>当批次不合格时，应对应当遵循一条明确的路径：隔离该批次，以书面方式附证据通知供应商，约定挑选、更换或退货，并按同样的方案重新检验。索赔的时限和需要收集的证据，见<a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">短装与破损索赔指南</a>。我们不给出时限或金额，因为它们属于合同以及运输和保险文件。</p>"
+      }
+    },
+    {
+      "id": "records",
+      "heading": {
+        "en": "The inspection record: what to keep and why",
+        "zh": "检验记录：应保留什么，为什么"
+      },
+      "body": {
+        "en": "<p>An inspection that leaves no record is a conversation. The record is what lets a buyer defend a rejection, lets a supplier understand a complaint, lets a later inspector compare lots and lets an auditor see that the store follows its own rule. It does not have to be long, but it has to be complete and consistent. A good record has the following content.</p><ul><li><strong>Identification.</strong> The date, the inspector, the supplier, the purchase order, the part description with standard, grade and finish, the lot number and the quantity received.</li><li><strong>The plan used.</strong> The sampling standard, the inspection level and the acceptable quality limits for each defect class, as named in the contract, and the resulting sample size and accept and reject numbers, written in the record.</li><li><strong>How the sample was drawn.</strong> Which cartons and pallets, and a statement that the draw was random across the lot.</li><li><strong>What was checked, with which tool.</strong> Each feature, the gauge or instrument used and its calibration reference, so that a reading can be trusted and repeated.</li><li><strong>Findings by class.</strong> The number and description of defects found in each class, with photographs where useful, with the lot and carton visible.</li><li><strong>The documents.</strong> Whether the mill test certificate, the dimensional inspection report and any coating report were present and consistent with the lot, and any discrepancy.</li><li><strong>The decision.</strong> Accept, reject or hold, with the reason and the name of the person who decided, and what was told to the supplier and when.</li><li><strong>The retained sample.</strong> Where it is kept and for how long, as agreed.</li></ul><p>Keep the record with the lot and the delivery, and keep records of all lots from a supplier in one place so that a trend is visible. A supplier whose lots pass most of the time with a small number of minor defects is behaving differently from one whose lots pass narrowly on the same count, and the trend will show it. A series of results that creeps toward the limit is an early warning that the supplier's process is drifting, as discussed in <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>.</p><p>The record is also the supplier's defence. A supplier shown a rejection with a clear plan, a documented sample and photographs can see what was found and answer it. A supplier shown a rejection that says only \"quality not acceptable\" cannot, and the dispute that follows costs both sides more. We supply a mill test certificate and a dimensional inspection report with every order, tied to the lot number marked on the carton, so that the receiving record has something to compare against. The routine for checking a supplier is in <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a>.</p>",
+        "zh": "<p>没有留下记录的检验，只是一次谈话。记录使采购方可以为拒收辩护，使供应商可以理解投诉，使之后的检验员可以比较批次，也使审计人员可以看到库房遵循了它自己的规则。它不必很长，但必须完整而一致。一份好的记录有以下内容。</p><ul><li><strong>标识。</strong>日期、检验员、供应商、采购订单、带标准、牌号和表面处理的零件描述、批号以及收到的数量。</li><li><strong>所用的方案。</strong>合同中所指名的抽样标准、检验水平和每类缺陷的验收质量限，以及由此得出的样本量和接收、拒收数字，写在记录里。</li><li><strong>样品如何抽取。</strong>哪些纸箱和托盘，以及关于抽样是在整个批次中随机进行的声明。</li><li><strong>检查了什么，用什么工具。</strong>每个特征、所用的量具或仪器及其校准参考，使读数可以被信任并重复。</li><li><strong>按类别的发现。</strong>每一类中发现的缺陷数量和描述，在有用时附上照片，并使批次和纸箱可见。</li><li><strong>文件。</strong>材质检验证书、尺寸检验报告和任何镀层报告是否存在并与批次一致，以及任何不符之处。</li><li><strong>决定。</strong>接收、拒收或扣留，附理由和作出决定的人的姓名，以及何时向供应商通报了什么。</li><li><strong>留样。</strong>保存在哪里，按约定保存多久。</li></ul><p>把记录与批次和交货放在一起，并把某个供应商所有批次的记录放在一处，使趋势可见。批次大多数情况下以少量轻微缺陷通过的供应商，与批次以同样的数量勉强通过的供应商，表现是不同的，趋势会显示出来。一系列向限值爬升的结果，是供应商工艺正在漂移的早期警告，如<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品承认与首件确认指南</a>中所讨论的。</p><p>记录也是供应商的辩护。看到带有明确方案、有记录的样品和照片的拒收的供应商，可以看到发现了什么并作出回应。看到只写着“质量不可接受”的拒收的供应商，则不能，随后的争议使双方付出更多。我们随每笔订单提供材质检验证书和尺寸检验报告，与纸箱上的批号相关联，使收货记录有可以对照的东西。检查供应商的常规做法见<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what stays in the contract",
+        "zh": "我们提供什么，什么留在合同里"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. We keep one lot per carton, show the lot on the packing list and welcome a buyer's inspector or witness at our factory. If the buyer names a sampling plan and defect classes in the order, we will say plainly whether our lot structure and packing suit it. We do not claim third-party certification for our goods, we give no AQL values, sample sizes, accept or reject numbers or time limits here, we do not claim that a sampled lot is free of defects, we do not name any customer, and we do not promise delivery dates.</p><p>The sampling standard, the acceptable quality limits and the defect classes are agreed between buyer and supplier and written into the contract. Send us your intended plan and your list of critical, major and minor defects before the order, and we will say which of them we can work to and where we would suggest a clearer definition. A few minutes spent there is much cheaper than a dispute at the dock.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。我们保持一个纸箱一个批次，在打包清单上显示批次，并欢迎买家的检验员或见证人到我们的工厂。如果采购方在订单中指名了抽样方案和缺陷类别，我们会直截了当地说明，我们的批次结构和包装是否适合。我们不对我们的产品声称第三方认证，不在此给出AQL数值、样本量、接收或拒收数字或时限，不声称经过抽样的批次没有缺陷，不点名任何客户，也不承诺交货日期。</p><p>抽样标准、验收质量限和缺陷类别，由买卖双方商定并写入合同。请在订货之前，把你打算采用的方案和致命、严重、轻微缺陷清单发给我们，我们会说明其中哪些我们可以照此办理，以及我们建议在哪里使定义更清楚。在那里花几分钟，比在码头上的争议便宜得多。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "AQL sampling for incoming fasteners: frequently asked questions",
+        "zh": "来货紧固件的AQL抽样：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what receiving staff and buyers most often ask about sampling. They describe logic only and give no AQL values, sample sizes or accept and reject numbers.</p>",
+        "zh": "<p>下面的回答涵盖了收货人员和采购人员对抽样最常提出的问题。它们只描述逻辑，不给出AQL数值、样本量或接收与拒收数字。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What is AQL sampling?",
+            "zh": "什么是AQL抽样？"
+          },
+          "a": {
+            "en": "A written rule that says how many pieces to inspect from a lot, what defects to look for and how many are tolerable before the lot is rejected. It controls risk and does not prove every piece is good.",
+            "zh": "一条书面规则，说明从批次中检查多少件、看哪些缺陷，以及在批次被拒收之前可以容忍多少。它控制风险，并不证明每一件都是好的。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I tell critical, major and minor defects apart?",
+            "zh": "如何区分致命、严重和轻微缺陷？"
+          },
+          "a": {
+            "en": "Critical makes the part unsafe or unusable, major reduces usability or performance, and minor is cosmetic. Agree the classes with the supplier and write them into the contract before the order.",
+            "zh": "致命缺陷使零件不安全或无法使用，严重缺陷降低可用性或性能，轻微缺陷是外观上的。请与供应商商定类别，并在订货前写入合同。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I draw a sample that means something?",
+            "zh": "如何抽取有意义的样品？"
+          },
+          "a": {
+            "en": "Define the lot by its lot number, choose cartons at random across the whole lot, draw pieces from the top, middle and bottom of each, and label the sample. Stop and escalate if you see a pattern.",
+            "zh": "按批号定义批次，在整个批次中随机选取纸箱，从每个纸箱的上、中、下抽取零件，并给样品贴标签。如果看到规律，就停止并上报。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should the inspection record contain?",
+            "zh": "检验记录应包含什么？"
+          },
+          "a": {
+            "en": "The lot and part, the plan used, how the sample was drawn, what was checked with which tool, findings by class, the documents, the decision and the retained sample.",
+            "zh": "批次和零件、所用的方案、样品如何抽取、用什么工具检查了什么、按类别的发现、文件、决定和留样。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give AQL values or sample sizes?",
+            "zh": "你们提供AQL数值或样本量吗？"
+          },
+          "a": {
+            "en": "No. They come from the sampling standard named in the contract. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and a dimensional report tied to the lot.",
+            "zh": "不提供。它们来自合同中指名的抽样标准。我们按SABS 1195、DIN或ISO尺寸供货，并附与批次相关联的材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For routine checks, read <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>. For pre-shipment inspection, read <a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">the third-party inspection guide</a>. For claims, read <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">the shortage and damage claim guide</a>.</p>",
+        "zh": "<p>关于常规检查，请阅读<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>。关于装船前验货，请阅读<a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">第三方验货指南</a>。关于索赔，请阅读<a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">短装与破损索赔指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-quality-control-inspection-procedures",
+    "zimbabwe-fastener-import-third-party-inspection-arrangement-2026",
+    "beira-corridor-shortage-damage-claim-procedure-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Naming a sampling plan in an order? Send your plan and defect classes and we will say what we can work to.",
+      "zh": "要在订单中指名抽样方案？把你的方案和缺陷类别发给我们，我们会说明可以照此办理的内容。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "slug": "bolted-joint-bolt-reuse-after-disassembly-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/drc-mining-concession-fastener-logistics.jpg",
+  "imageAlt": {
+    "en": "A removed bolt, nut and washer set laid out on a bench for inspection beside a new replacement set",
+    "zh": "摆放在工作台上待检查的拆下的螺栓、螺母和垫圈，旁边是一套新的更换件"
+  },
+  "title": {
+    "en": "Reusing Bolts After Disassembly: The Decision Logic",
+    "zh": "拆装后螺栓能否复用：判定逻辑",
+    "es": "Reutilizar Pernos tras el Desmontaje: La Lógica de Decisión",
+    "fr": "Réutiliser les boulons après démontage : la logique de décision",
+    "pt": "Reutilizar Parafusos após Desmontagem: A Lógica de Decisão",
+    "ar": "إعادة استخدام البراغي بعد الفك: منطق القرار",
+    "ru": "Повторное использование болтов после разборки: логика решения",
+    "ja": "分解後のボルトの再使用:判断の考え方",
+    "de": "Schrauben nach der Demontage wiederverwenden: die Entscheidungslogik",
+    "hi": "खोलने के बाद बोल्ट का पुनः उपयोग: निर्णय तर्क"
+  },
+  "description": {
+    "en": "How to decide whether a bolt goes back into a joint: single-use or reusable, the evidence to look for, and the locations that must always get new bolts.",
+    "zh": "如何判定螺栓能否回装：一次性与可复用的区别、要找的证据（塑性伸长、螺纹损伤、镀层破坏、锁固剂残留），以及哪些部位必须始终换新螺栓。",
+    "es": "Cómo decidir si un perno puede volver a una unión: uso único frente a reutilizable, las evidencias que buscar (alargamiento plástico, daño de rosca, daño de recubrimiento, residuos de fijador) y qué posiciones deben llevar siempre pernos nuevos.",
+    "fr": "Comment décider si un boulon peut retourner dans un assemblage : usage unique ou réutilisable, indices à rechercher (allongement plastique, filet endommagé, revêtement abîmé, résidus de frein-filet) et emplacements exigeant toujours des boulons neufs.",
+    "pt": "Como decidir se um parafuso pode voltar a uma ligação: uso único ou reutilizável, as evidências a procurar (alongamento plástico, dano na rosca, dano no revestimento, resíduos de trava-roscas) e que posições exigem sempre parafusos novos.",
+    "ar": "كيف تقرر ما إذا كان يمكن إعادة البرغي إلى الوصلة: استخدام واحد أم قابل لإعادة الاستخدام، والأدلة التي يُبحث عنها (استطالة لدنة، تلف السن، تلف الطلاء، بقايا مثبّت السن)، وأي المواضع تتطلب براغي جديدة دائماً.",
+    "ru": "Как решить, можно ли вернуть болт в соединение: одноразовый или многоразовый, какие признаки искать (пластическое удлинение, повреждение резьбы и покрытия, остатки фиксатора) и где всегда нужны новые болты.",
+    "ja": "ボルトを継手に戻してよいかの判断:使い捨てか再使用可か、確認すべき証拠(塑性伸び、ねじ損傷、めっき損傷、ねじロック剤の残り)、常に新品が必要な箇所。",
+    "de": "Wie entschieden wird, ob eine Schraube wieder verbaut werden darf: Einmal- oder Mehrfachverwendung, zu suchende Hinweise (plastische Dehnung, Gewinde- und Beschichtungsschäden, Sicherungsreste) und Stellen, die immer neue Schrauben brauchen.",
+    "hi": "बोल्ट को जोड़ में वापस लगाया जा सकता है या नहीं, कैसे तय करें: एकल-उपयोग बनाम पुनः-उपयोग, देखने योग्य प्रमाण (प्लास्टिक खिंचाव, थ्रेड क्षति, कोटिंग क्षति, लॉकिंग अवशेष) और किन स्थानों पर हमेशा नए बोल्ट चाहिए।"
+  },
+  "metaDescription": {
+    "en": "Can a bolt be reused after disassembly? Single-use versus reusable logic, the evidence to inspect and the joints that always need new bolts.",
+    "zh": "螺栓拆装后能否再用？一次性与可复用的判定逻辑、要检查的证据，以及始终需要换新的连接。",
+    "es": "¿Se puede reutilizar un perno tras el desmontaje? Lógica de decisión entre uso único y reutilizable, evidencias que inspeccionar y uniones que siempre requieren pernos nuevos.",
+    "fr": "Un boulon est-il réutilisable après démontage ? Logique de décision entre usage unique et réutilisable, indices à inspecter et assemblages exigeant toujours des boulons neufs.",
+    "pt": "Pode reutilizar-se um parafuso após a desmontagem? Lógica de decisão entre uso único e reutilizável, evidências a inspecionar e ligações que exigem sempre parafusos novos.",
+    "ar": "هل يمكن إعادة استخدام البرغي بعد الفك؟ منطق القرار بين الاستخدام الواحد وإعادة الاستخدام والأدلة المطلوب فحصها والوصلات التي تحتاج دائماً إلى براغي جديدة.",
+    "ru": "Можно ли использовать болт повторно после разборки? Логика решения: одноразовые и многоразовые, что проверять и где всегда нужны новые болты.",
+    "ja": "分解後のボルトは再使用できるか。使い捨てと再使用の判断、確認すべき証拠、常に新品が必要な継手。",
+    "de": "Darf eine Schraube nach der Demontage wiederverwendet werden? Entscheidungslogik Einmal- oder Mehrfachverwendung, zu prüfende Hinweise und Verbindungen, die immer neue Schrauben brauchen.",
+    "hi": "क्या खोलने के बाद बोल्ट का पुनः उपयोग हो सकता है? एकल बनाम पुनः-उपयोग का निर्णय तर्क, जाँचने योग्य प्रमाण और ऐसे जोड़ जिनमें हमेशा नए बोल्ट चाहिए।"
+  },
+  "keywords": "bolt reuse after disassembly, single-use bolts, reusable fasteners decision, bolt stretch yield reuse, locking compound residue, replace bolts critical joints",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "COMESA",
+      "url": "https://www.comesa.int/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A bolt that went into a joint once is not the same bolt",
+        "zh": "一颗装进过连接的螺栓，已不是原来的那颗"
+      },
+      "body": {
+        "en": "<p>When a maintenance crew opens a bolted joint, the bolts that come out look much like the ones that went in. They are clean enough, the threads seem intact, the head is not damaged and the nut runs off by hand. The temptation is to put them back, because new bolts cost money, take time to fetch and are sometimes not in the store. Most of the time nothing happens. Occasionally, a bolt that was reused fails, not at once but weeks later, and the failure is traced to a bolt that had already done its life's work and should never have gone back in.</p><p>The reason is that tightening a bolt changes it. A bolt that is tightened is stretched, and in the first assembly it may be stretched into the region where the steel does not return to its original length. It has been work-hardened at the thread roots, its surface finish has been rubbed, its coating has been scraped at the thread and under the head, and whatever locking compound, lubricant or deforming feature was on it has been used. A reused bolt is therefore not a bolt with a clean slate. It is a bolt with a history, and the question is whether that history is one the joint can tolerate. For some bolts in some joints the answer is yes, and for others it is a clear no, and a good maintenance system decides the matter by rule, not by how the bolt looks.</p><p>This guide sets out that decision logic for the planner, the inspector and the buyer of spares. It explains the difference between single-use and reusable fasteners, the evidence to examine on a removed bolt, the locations where new bolts must always be fitted, and how to write the rule into a maintenance procedure. It gives no tightening values, no elongation limits, no thread measurements and no acceptance numbers, because those come from the equipment maker, the product standard and the engineer, and it describes no procedure for working on a joint, which belongs under the plant's own rules. Nor does it say that any bolt we supply may be reused. For the tightening background, see <a href=\"/en/industry/bolt-tightening-torque-guide/\">the bolt tightening torque guide</a> and <a href=\"/en/industry/torque-tensioning-critical-fasteners/\">the critical fastener tensioning guide</a>.</p>",
+        "zh": "<p>当维修班组打开一个螺栓连接时，拆下来的螺栓看起来与装进去的很像。它们足够干净，螺纹似乎完好，头部没有损坏，螺母可以用手旋下。诱惑是把它们装回去，因为新螺栓要花钱、要花时间去取，有时仓库里还没有。大多数时候什么也不会发生。偶尔，一颗被重复使用的螺栓会失效，不是立即，而是几周之后，而失效被追溯到一颗已经完成了它一生工作、本不该再装回去的螺栓。</p><p>原因在于，拧紧螺栓会改变它。被拧紧的螺栓会伸长，在第一次装配中，它可能被拉伸到钢材无法恢复其原来长度的区域。它在螺纹牙底处已被加工硬化，表面光洁度被磨过，镀层在螺纹处和头部下面被刮伤，而它上面所带的任何锁固剂、润滑剂或变形特征都已用掉。因此，重复使用的螺栓，不是一张白纸的螺栓。它是带有历史的螺栓，问题是这段历史是否是连接可以容忍的。对某些连接中的某些螺栓，答案是可以，对另一些则是明确的不可以，而良好的维护体系，是以规则，而不是以螺栓的外观来决定这件事。</p><p>本指南为计划人员、检验员和备件采购人员阐述这套判定逻辑。它解释一次性与可复用紧固件的区别、在拆下的螺栓上要检查的证据、必须始终装新螺栓的位置，以及如何把规则写入维护程序。本文不给出拧紧数值、伸长限值、螺纹测量值或验收数字，因为这些来自设备制造商、产品标准和工程师，它也不描述在连接上作业的任何程序，那属于工厂自己的规则。它也不说我们供应的任何螺栓可以复用。关于拧紧的背景，请参阅<a href=\"/en/industry/bolt-tightening-torque-guide/\">螺栓拧紧扭矩指南</a>和<a href=\"/en/industry/torque-tensioning-critical-fasteners/\">关键紧固件拉伸指南</a>。</p>"
+      }
+    },
+    {
+      "id": "evidence-table",
+      "heading": {
+        "en": "The evidence on a removed bolt, and what each item suggests",
+        "zh": "拆下螺栓上的证据，及各自提示什么"
+      },
+      "body": {
+        "en": "<p>The table lists the signs an inspector looks for on a bolt, nut and washer that have been removed from a joint, what each one suggests about the bolt's history and the type of decision it leads to. It describes the content of a checklist, not a procedure, and it sets no limits. Any one of the signs in the middle column can be reason enough to scrap the part.</p><p>The most important row is the first. A bolt that has been stretched beyond its elastic range has lost its ability to hold the clamp it was designed for, and it often looks perfectly normal.</p>",
+        "zh": "<p>下表列出了检验员在从连接中拆下的螺栓、螺母和垫圈上寻找的迹象、每一个迹象对螺栓历史提示什么，以及它导向的决定类型。它描述的是检查清单的内容，而不是程序，也不设定限值。中间一栏中的任何一个迹象，都可能足以成为报废该零件的理由。</p><p>最重要的是第一行。被拉伸超过其弹性范围的螺栓，已经丧失了保持其设计夹紧力的能力，而且它往往看起来完全正常。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Evidence",
+            "What it suggests",
+            "Type of decision"
+          ],
+          "rows": [
+            [
+              "Permanent stretch (the bolt is longer than a new one, or the thread has necked)",
+              "The bolt has yielded and will not hold its design clamp",
+              "Scrap; it should not return to service"
+            ],
+            [
+              "Damaged, rolled-over or galled threads",
+              "Wear or seizure; poor engagement next time",
+              "Scrap"
+            ],
+            [
+              "Bent shank or a visibly distorted head",
+              "Overload or misalignment",
+              "Scrap, and look at the joint"
+            ],
+            [
+              "Cracks, however fine, at thread roots, under the head or on the shank",
+              "Fatigue or overload damage",
+              "Scrap and report"
+            ],
+            [
+              "Corrosion, pitting or loss of section",
+              "Reduced capacity, a starting point for cracks",
+              "Scrap if beyond the criteria in the procedure"
+            ],
+            [
+              "Coating worn or scraped through at threads and bearing faces",
+              "Lost protection and a changed friction condition",
+              "Replace; re-coating on site is not a fix"
+            ],
+            [
+              "Locking compound residue or a deformed locking feature",
+              "The locking element has been used",
+              "Replace if the design says the locking is single-use"
+            ],
+            [
+              "Nut that no longer runs freely or has lost its locking grip",
+              "Worn locking function",
+              "Replace the nut, and treat the bolt with suspicion"
+            ],
+            [
+              "Washer dished, cracked or embedded",
+              "Lost bearing function",
+              "Replace"
+            ],
+            [
+              "History unknown (not recorded, mixed in a bin)",
+              "Cannot be judged",
+              "Do not reuse"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "证据",
+            "提示什么",
+            "决定类型"
+          ],
+          "rows": [
+            [
+              "永久伸长（螺栓比新的更长，或螺纹出现颈缩）",
+              "螺栓已屈服，无法保持其设计夹紧力",
+              "报废；不应再回到使用中"
+            ],
+            [
+              "螺纹损坏、卷边或咬伤",
+              "磨损或咬死；下次啮合不良",
+              "报废"
+            ],
+            [
+              "杆部弯曲或头部明显变形",
+              "过载或不对中",
+              "报废，并检查连接"
+            ],
+            [
+              "螺纹牙底、头下或杆部有裂纹，无论多细",
+              "疲劳或过载损伤",
+              "报废并上报"
+            ],
+            [
+              "腐蚀、点蚀或截面损失",
+              "承载能力下降，也是裂纹的起点",
+              "如果超出规程中的判据则报废"
+            ],
+            [
+              "螺纹和承压面上的镀层被磨损或刮穿",
+              "保护丧失，摩擦状态改变",
+              "更换；现场重新涂覆不是解决办法"
+            ],
+            [
+              "锁固剂残留或变形的锁紧特征",
+              "锁紧元件已被使用",
+              "如果设计规定锁紧是一次性的，则更换"
+            ],
+            [
+              "螺母不再能自由旋转，或已失去锁紧夹持",
+              "锁紧功能已磨损",
+              "更换螺母，并对螺栓持怀疑态度"
+            ],
+            [
+              "垫圈变成碟形、开裂或嵌入",
+              "丧失支承功能",
+              "更换"
+            ],
+            [
+              "历史不明（没有记录、混在料箱里）",
+              "无法判断",
+              "不要复用"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "single-use",
+      "heading": {
+        "en": "Single-use and reusable: how the classification is made",
+        "zh": "一次性与可复用：如何分类"
+      },
+      "body": {
+        "en": "<p>Whether a bolt may be reused is first a question about what kind of bolt it is and how it was tightened, and only afterwards a question about how it looks. Some fasteners are designed to be used once. Others tolerate repeated assembly, within limits that the maker or the engineer sets. The classification should be made by the designer of the joint or the equipment maker, written into the maintenance documents and applied by rule, so that the person at the bench is not asked to judge it from scratch.</p><p>Several features push a fastener toward single use.</p><ul><li><strong>Tightening to or beyond yield.</strong> Some joints are designed so that the bolt is deliberately stretched beyond its elastic range at assembly, in order to get a consistent clamp. Such a bolt has been permanently stretched by design and must not go back in. The maker or the designer says which joints are like this, and we give no values.</li><li><strong>Critical joints.</strong> Where failure could injure people or stop a critical machine, such as a winder, a lifting appliance, a rotating shaft coupling or a pressure joint, the rule is usually new bolts every time, as in <a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">the mine winder inspection logic guide</a>.</li><li><strong>Deforming locking devices.</strong> Locking nuts with a deformed section or a polymer insert, self-locking bolts, locking washers that bite and wedge-type locks lose some or all of their locking effect once used, and the maker says how many times they may be reused, if at all.</li><li><strong>Chemical locking.</strong> A bolt locked with an anaerobic compound carries the cured residue in the thread. The compound needs a clean thread to work next time, and cleaning on site may damage the thread or the coating.</li><li><strong>Coatings that were cut or rubbed.</strong> A bolt whose coating is damaged at the thread and under the head has changed friction characteristics, so the same tightening effort will not give the same clamp. Mixed friction among the bolts of a joint produces uneven loading.</li><li><strong>High-strength grades in fatigue service.</strong> Joints that see repeated loading and use the higher strength classes are less tolerant of the small flaws that reuse introduces. The reasoning for rolled threads and fatigue is in <a href=\"/en/industry/thread-rolling-vs-machining-fastener-strength-selection-2026/\">the rolled and machined thread guide</a>.</li></ul><p>Reusable fasteners are those where none of the above applies. They are tightened well within their elastic range, in a joint that is not critical, with a plain nut and no locking compound, in a non-corrosive environment, and they come out undamaged. Even then, the rule should specify how many times and with what checks, and the inspector should look at every one. Where a bolt is reused, it should go back into the same location, not into a general bin, because its history is attached to that position. And where in doubt, replacing is the cheaper path. A bolt costs far less than the work to find out, later, that a reused one has failed.</p><p>The designer's classification should be recorded in the register that lists each joint, the specified fastener and its lot, so that the next crew sees the answer instead of re-deriving it. The register logic is the same as in <a href=\"/en/industry/zimbabwe-mine-conveyor-structure-fastener-inspection-2026/\">the conveyor structure inspection guide</a>.</p>",
+        "zh": "<p>螺栓能否复用，首先是关于它是什么样的螺栓以及如何被拧紧的问题，其次才是关于它看起来怎样的问题。有些紧固件设计为只使用一次。另一些则能承受反复装配，但限度由制造商或工程师设定。分类应当由连接的设计人员或设备制造商作出，写入维护文件并按规则应用，使工作台旁的人不必从头判断。</p><p>有几个特征把紧固件推向一次性使用。</p><ul><li><strong>拧紧到或超过屈服。</strong>有些连接的设计，是在装配时有意把螺栓拉伸超过其弹性范围，以获得一致的夹紧力。这样的螺栓按设计已被永久拉伸，不得再装回去。哪些连接是这样的，由制造商或设计人员说明，我们不给出数值。</li><li><strong>关键连接。</strong>在失效可能伤人或使关键机器停机的地方，例如提升机、起重设备、旋转轴联轴器或承压连接，规则通常是每次都换新螺栓，如<a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">矿井提升机巡检逻辑指南</a>所述。</li><li><strong>变形型锁紧装置。</strong>截面变形或带聚合物嵌件的锁紧螺母、自锁螺栓、带咬合的锁紧垫圈和楔形锁，在使用之后会丧失一部分或全部锁紧效果，制造商会说明它们可以复用几次，如果可以的话。</li><li><strong>化学锁固。</strong>用厌氧型化合物锁固的螺栓，螺纹中带有固化的残留物。该化合物需要清洁的螺纹才能在下次起作用，而在现场清理可能损坏螺纹或镀层。</li><li><strong>被切割或磨过的镀层。</strong>镀层在螺纹处和头部下面受损的螺栓，摩擦特性已经改变，所以同样的拧紧力不会产生同样的夹紧力。连接中各螺栓之间的摩擦不一致，会产生不均匀的载荷。</li><li><strong>疲劳工况中的高强度牌号。</strong>承受反复载荷并使用较高强度等级的连接，对复用所引入的小缺陷容忍度较低。关于搓丝螺纹与疲劳的道理，见<a href=\"/en/industry/thread-rolling-vs-machining-fastener-strength-selection-2026/\">搓丝与车削螺纹指南</a>。</li></ul><p>可复用的紧固件，是上述情形都不适用的那些。它们被拧紧在远低于其弹性范围之内，用于不关键的连接，配普通螺母，没有锁固剂，处于非腐蚀性环境中，并且拆下时完好无损。即使如此，规则也应当规定可以复用几次、做哪些检查，检验员应当查看每一颗。当螺栓被复用时，它应当回到同一位置，而不是放进通用料箱，因为它的历史附着在那个位置上。在有疑问时，更换是更便宜的路径。一颗螺栓的成本，远低于日后才发现复用的螺栓已经失效所需的工作量。</p><p>设计人员的分类，应当记录在列出每个连接、规定紧固件及其批次的登记表中，使下一个班组看到的是答案，而不是重新推导。登记表的逻辑与<a href=\"/en/industry/zimbabwe-mine-conveyor-structure-fastener-inspection-2026/\">输送机结构巡检指南</a>中相同。</p>"
+      }
+    },
+    {
+      "id": "always-new",
+      "heading": {
+        "en": "Locations where new bolts must always be fitted",
+        "zh": "必须始终装新螺栓的位置"
+      },
+      "body": {
+        "en": "<p>Some locations should carry a standing rule: new bolts every time, no judgment at the bench. The reason is not that a reused bolt will always fail. It is that the consequence of failure is high, the inspection that would show a problem is difficult or impossible, or the joint relies on a property of the fastener that is used up on assembly. The list below describes the kinds of location that normally fall into this group. The equipment maker and the plant engineer decide the actual list for each machine, and it is not for us to override.</p><ul><li><strong>Joints in lifting and hoisting equipment, winders and brakes.</strong> A failure releases a load or removes a restraint.</li><li><strong>Rotating and dynamically loaded joints.</strong> Couplings, flywheels, crusher and mill fixings and anything that sees large repeated loads.</li><li><strong>Pressure-containing and gasketed joints.</strong> Flange bolting and similar joints where load scatter and relaxation matter, as in <a href=\"/en/industry/flange-bolting-torque-sequence-leak-prevention-2026/\">the flange bolting guide</a>.</li><li><strong>Joints tightened by a stretch-controlled or angle-controlled method.</strong> The method presupposes a bolt that has not already been stretched.</li><li><strong>Joints with deforming or single-use locking devices.</strong> The device is spent after one assembly unless the maker says otherwise.</li><li><strong>Joints where a bolt has already shown a fault.</strong> A cracked, stripped or corroded bolt in a joint means the neighbours are suspect too, and they should be treated as a set.</li><li><strong>Joints in structures where access for later inspection is poor.</strong> If a failure could not be seen coming, the margin should be built in at assembly.</li><li><strong>High-strength bolts in demanding service.</strong> The combination of high strength, high preload and repeated load has little tolerance for the small flaws that reuse brings. See <a href=\"/en/industry/hydrogen-embrittlement-risk-plated-high-strength-bolts-2026/\">the hydrogen embrittlement risk guide</a> for another reason high-strength bolts need a controlled history.</li></ul><p>When a whole joint is rebuilt, the safest rule is to replace the entire set: bolt, nut and washers together. A new bolt with an old nut, or an old bolt with a new nut, pairs a fresh friction condition with a worn one, and the clamp will be uneven. Order spares as sets and store them by joint type, with the lot number on the carton, so that the right parts are issued without improvising. The way to keep a controlled stock of such parts is described in <a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">the mine store min-max replenishment guide</a>.</p><p>The cost argument is worth making plainly. A new set of bolts is an inexpensive part of any shutdown. The cost of the shutdown, the labour and the risk dwarfs it. A policy of \"replace unless the engineer says otherwise\" for critical locations makes the cost visible, avoids the argument at the bench and avoids the later argument about why the reused bolt failed. We give no costs.</p>",
+        "zh": "<p>有些位置应当有一条长期规则：每次都装新螺栓，不在工作台上判断。原因不是复用的螺栓一定会失效，而是失效的后果很高，可以显示问题的检查很困难或不可能，或者连接依赖的是紧固件在装配中就用掉的某种性能。下面的清单描述了通常属于这一组的位置类型。每台机器的实际清单，由设备制造商和厂区工程师决定，不是我们可以推翻的。</p><ul><li><strong>起重和提升设备、提升机和制动器上的连接。</strong>失效会释放载荷或解除约束。</li><li><strong>旋转和动载荷连接。</strong>联轴器、飞轮、破碎机和磨机的固定件，以及任何承受大的反复载荷的东西。</li><li><strong>承压和带垫片的连接。</strong>载荷离散和松弛很重要的法兰螺栓连接和类似连接，如<a href=\"/en/industry/flange-bolting-torque-sequence-leak-prevention-2026/\">法兰螺栓连接指南</a>所述。</li><li><strong>用控制伸长或控制转角的方法拧紧的连接。</strong>该方法预设螺栓尚未被拉伸过。</li><li><strong>带变形型或一次性防松装置的连接。</strong>除非制造商另有说明，该装置在一次装配之后就用完了。</li><li><strong>螺栓已经显示出故障的连接。</strong>连接中出现开裂、滑牙或锈蚀的螺栓，意味着相邻的螺栓也值得怀疑，应当作为一套来处理。</li><li><strong>日后检查通道不好的结构中的连接。</strong>如果失效无法被预见，余量应当在装配时就建立。</li><li><strong>严苛工况下的高强度螺栓。</strong>高强度、高预紧和反复载荷的组合，对复用所带来的小缺陷容忍度很低。关于高强度螺栓需要受控历史的另一个原因，请参阅<a href=\"/en/industry/hydrogen-embrittlement-risk-plated-high-strength-bolts-2026/\">氢脆风险指南</a>。</li></ul><p>当整个连接被重新装配时，最安全的规则是更换整套：螺栓、螺母和垫圈一起换。新螺栓配旧螺母，或旧螺栓配新螺母，是把全新的摩擦状态与磨损的状态配在一起，夹紧力会不均匀。请成套订购备件，按连接类型存放，纸箱上标明批号，使正确的零件无需临时发挥就能发出。保持这类零件受控库存的方法，在<a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿山库房min-max补货指南</a>中有说明。</p><p>成本方面的论点值得直说。一套新螺栓，在任何停产检修中都是便宜的部分。停产检修的成本、人工和风险，使它相形见绌。对关键位置采用“除非工程师另有说明，否则更换”的政策，使成本可见，避免了在工作台上的争论，也避免了日后关于复用的螺栓为什么失效的争论。我们不给出成本。</p>"
+      }
+    },
+    {
+      "id": "writing-the-rule",
+      "heading": {
+        "en": "Writing the reuse rule into the maintenance procedure",
+        "zh": "把复用规则写进维护程序"
+      },
+      "body": {
+        "en": "<p>A rule that lives only in the head of the senior fitter will not survive his retirement. Writing it down makes the decision repeatable and defensible. A workable rule has the following parts, and the numerical content of each comes from the equipment maker and the engineer.</p><ol><li><strong>A default.</strong> State the default for each joint class: new bolts every time, or reusable under stated conditions. Critical joints default to new.</li><li><strong>The conditions for reuse.</strong> Where reuse is allowed, list the conditions: the joint class, the maximum number of reassemblies if any, the fastener types that qualify, and the environment.</li><li><strong>The inspection to be done.</strong> Say what is looked at on each bolt, nut and washer, drawing on the evidence in the table above, and who does it.</li><li><strong>The scrap criteria.</strong> State plainly which findings mean the part is scrapped, and require that the scrapped part be physically removed from the area, so that it cannot be picked up again.</li><li><strong>The identification rule.</strong> State that reused fasteners return to the same joint position, and that unmarked or unknown-history fasteners are not reused.</li><li><strong>The record.</strong> Note the joint, the date, the decision, the person and, for replacements, the lot of the new parts.</li><li><strong>The escalation.</strong> Say who decides when the inspector is unsure, and require the answer to be recorded.</li><li><strong>The review.</strong> Provide for a periodic review of the rule against findings, so that it improves as the plant learns.</li></ol><p>Ensure that the rule is workable: the new parts must actually be in the store when the crew needs them, or the rule will be broken under time pressure. Plan the spares into the shutdown work package as sets, with a margin, and order them with time to spare. The published production period is 15 to 20 days for standard items and 20 to 30 days for customised ones, with 20 to 30 days at sea from China to Beira and the inland leg to follow, and extra margin in the rainy season from November to March. These are planning ranges, not promises, and a shutdown that has to reuse bolts because the new ones did not arrive is a rule failing for logistical reasons. For the planning approach, see <a href=\"/en/industry/zambia-copperbelt-maintenance-shutdown-fastener-plan-2026/\">the Copperbelt maintenance shutdown plan</a>.</p><p>If a reused fastener later fails, the record is what lets the plant learn. It should show whether the fastener was inspected, who decided, what the history was and whether the rule was followed. A culture in which that record is used to improve the rule, not to blame the fitter, is the one that gets better, and it reduces the temptation to hide a reuse decision.</p>",
+        "zh": "<p>只存在于资深安装工头脑中的规则，不会在他退休后延续下去。把它写下来，使决定可重复、站得住脚。一条可行的规则有下面这些部分，每一部分中的数值内容，来自设备制造商和工程师。</p><ol><li><strong>默认值。</strong>为每类连接说明默认做法：每次都换新螺栓，或在规定条件下可以复用。关键连接默认换新。</li><li><strong>复用的条件。</strong>在允许复用的地方，列出条件：连接类别、重新装配的最大次数（如果有）、符合条件的紧固件类型，以及环境。</li><li><strong>要做的检查。</strong>根据上表中的证据，说明在每颗螺栓、螺母和垫圈上查看什么，以及由谁来做。</li><li><strong>报废判据。</strong>直截了当地说明哪些发现意味着零件要报废，并要求报废的零件被实际清出该区域，使它不会被再次捡起。</li><li><strong>标识规则。</strong>说明被复用的紧固件回到同一连接位置，没有标记或历史不明的紧固件不得复用。</li><li><strong>记录。</strong>记下连接、日期、决定、人员，对于更换件，还有新零件的批次。</li><li><strong>上报。</strong>说明当检验员拿不准时由谁决定，并要求记录答案。</li><li><strong>复审。</strong>规定定期对照发现复审该规则，使它随着工厂的学习而改进。</li></ol><p>确保规则是可行的：当班组需要时，新零件必须真的在仓库里，否则规则会在时间压力下被打破。把备件作为成套件，连同余量，规划进停产检修的工作包，并留有余量地订购。已公布的生产周期，标准品为15到20天，定制品为20到30天，从中国到贝拉海运20到30天，之后是内陆段，并在11月至3月的雨季增加额外余量。这些是计划范围，不是承诺，而因为新螺栓没有到而不得不复用螺栓的停产检修，是规则因后勤原因而失败。关于规划方法，请参阅<a href=\"/en/industry/zambia-copperbelt-maintenance-shutdown-fastener-plan-2026/\">铜带省检修停产计划</a>。</p><p>如果被复用的紧固件日后失效，记录就是使工厂得以学习的东西。它应当显示该紧固件是否被检查过、谁作出的决定、历史是什么，以及规则是否被遵循。把该记录用来改进规则而不是责怪安装工的文化，才是会变得更好的文化，它也减少了隐瞒复用决定的诱惑。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not say",
+        "zh": "我们提供什么，不说什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. We can pack replacement bolts, nuts and washers as sets by joint type in labelled cartons, so that a crew can take the right set and the register can record its lot. We do not claim third-party certification for our goods, we do not say that any bolt we supply may be reused, we give no tightening values, elongation limits, thread measurements or acceptance numbers, we do not name any customer or plant, and we do not promise delivery dates.</p><p>Whether a bolt may go back into a joint is a decision for the equipment maker, the designer and the responsible engineer, applied through the plant's own procedure. If you send us the joint list and the sets you want to hold as spares, we will tell you plainly what we can supply and how we can pack it, and the decision on reuse stays where it belongs.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。我们可以把更换用的螺栓、螺母和垫圈按连接类型成套包装在带标签的纸箱里，使班组可以拿到正确的套件，登记表可以记录其批次。我们不对我们的产品声称第三方认证，不说我们供应的任何螺栓可以复用，不给出拧紧数值、伸长限值、螺纹测量值或验收数字，不点名任何客户或工厂，也不承诺交货日期。</p><p>螺栓能否回装到连接中，是设备制造商、设计人员和责任工程师通过工厂自己的程序所作的决定。如果你把连接清单和你想作为备件持有的套件发给我们，我们会直截了当地告诉你，我们能供应什么以及如何包装，而关于复用的决定，仍然留在它应该在的地方。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Reusing bolts after disassembly: frequently asked questions",
+        "zh": "拆装后复用螺栓：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what planners and fitters most often ask about reusing bolts. They describe decision logic only and give no tightening values, elongation limits or acceptance numbers.</p>",
+        "zh": "<p>下面的回答涵盖了计划人员和安装工对复用螺栓最常提出的问题。它们只描述判定逻辑，不给出拧紧数值、伸长限值或验收数字。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Why can't I just reuse a bolt that looks fine?",
+            "zh": "为什么我不能直接复用看起来完好的螺栓？"
+          },
+          "a": {
+            "en": "Tightening changes a bolt. It may have stretched beyond its elastic range, been work-hardened, lost coating at the threads and used up its locking feature, none of which is visible by eye.",
+            "zh": "拧紧会改变螺栓。它可能已被拉伸超过弹性范围、被加工硬化、螺纹处镀层丢失并用掉了锁紧特征，这些都无法用肉眼看到。"
+          }
+        },
+        {
+          "q": {
+            "en": "Which bolts are single-use?",
+            "zh": "哪些螺栓是一次性的？"
+          },
+          "a": {
+            "en": "Those tightened to or beyond yield by design, those in critical joints, those with deforming locking devices or cured locking compound, and those whose coating was damaged. The maker or designer decides.",
+            "zh": "按设计拧紧到或超过屈服的、关键连接中的、带变形型防松装置或固化锁固剂的，以及镀层受损的。由制造商或设计人员决定。"
+          }
+        },
+        {
+          "q": {
+            "en": "Where must new bolts always be fitted?",
+            "zh": "哪些地方必须始终装新螺栓？"
+          },
+          "a": {
+            "en": "Typically lifting equipment, winders and brakes, rotating and dynamic joints, pressure and gasketed joints, stretch-controlled joints and joints where a bolt has already shown a fault.",
+            "zh": "通常是起重设备、提升机和制动器、旋转和动载荷连接、承压和带垫片的连接、控制伸长的连接，以及螺栓已显示出故障的连接。"
+          }
+        },
+        {
+          "q": {
+            "en": "Should I replace the whole set?",
+            "zh": "应该更换整套吗？"
+          },
+          "a": {
+            "en": "Yes where a joint is rebuilt. A new bolt with an old nut, or the reverse, pairs different friction conditions and gives uneven clamp. Replace bolt, nut and washers together.",
+            "zh": "在连接重新装配时，应该。新螺栓配旧螺母或相反，会把不同的摩擦状态配在一起，使夹紧力不均匀。把螺栓、螺母和垫圈一起更换。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can your bolts be reused?",
+            "zh": "你们的螺栓可以复用吗？"
+          },
+          "a": {
+            "en": "We make no such claim. Reuse is decided by the equipment maker, the designer and the responsible engineer. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "我们不作这样的声称。复用由设备制造商、设计人员和责任工程师决定。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For tightening, read <a href=\"/en/industry/bolt-tightening-torque-guide/\">the bolt tightening torque guide</a>. For critical bolts, read <a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">the mine winder inspection logic guide</a>. For locking, read <a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">the lock nuts and vibration-proof guide</a>.</p>",
+        "zh": "<p>关于拧紧，请阅读<a href=\"/en/industry/bolt-tightening-torque-guide/\">螺栓拧紧扭矩指南</a>。关于关键螺栓，请阅读<a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">矿井提升机巡检逻辑指南</a>。关于防松，请阅读<a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">锁紧螺母与防震指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "bolt-tightening-torque-guide",
+    "zimbabwe-mine-winder-bolt-inspection-cycle-2026",
+    "lock-nuts-flange-nuts-vibration-proof-guide"
+  ],
+  "cta": {
+    "text": {
+      "en": "Writing a reuse rule? Send the joint list and the spare sets you want to hold and we will say what we can supply and how we can pack it.",
+      "zh": "正在编写复用规则？把连接清单和你想持有的备件套件发给我们，我们会说明可以供应什么以及如何包装。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
