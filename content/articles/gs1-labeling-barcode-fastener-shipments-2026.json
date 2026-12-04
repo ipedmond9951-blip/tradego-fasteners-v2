@@ -1,0 +1,187 @@
+{
+  "slug": "gs1-labeling-barcode-fastener-shipments-2026",
+  "category": "Logistics Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-logistics-1.jpg",
+  "imageAlt": {
+    "en": "Palletised cartons with printed labels being scanned at a warehouse receiving dock",
+    "zh": "带有打印标签的托盘装纸箱在仓库收货月台被扫描"
+  },
+  "title": {
+    "en": "Export Labels and GS1-128 Barcodes for Fastener Shipments",
+    "zh": "出口紧固件的标签与 GS1-128 条码体系",
+    "es": "Etiquetas de exportación y códigos GS1-128 para envíos de fijaciones",
+    "fr": "Étiquettes d'export et codes GS1-128 pour expéditions de fixations",
+    "pt": "Etiquetas de exportação e códigos GS1-128 para cargas de fixadores",
+    "ar": "ملصقات التصدير ورموز GS1-128 لشحنات المثبتات",
+    "ru": "Экспортные этикетки и штрихкоды GS1-128 для отгрузок крепежа",
+    "ja": "ファスナー輸出のラベルとGS1-128バーコード体系",
+    "de": "Exportetiketten und GS1-128-Barcodes für Schraubensendungen",
+    "hi": "फास्टनर शिपमेंट के लिए निर्यात लेबल और GS1-128 बारकोड"
+  },
+  "description": {
+    "en": "What an export carton label must show, how GS1-128 and SSCC work, how carton, pallet and container records link, and how to check receipts offline in a weak-network warehouse.",
+    "zh": "出口纸箱标签必须显示什么、GS1-128 与 SSCC 的逻辑、箱托柜三级记录如何对应，以及网络较弱的仓库如何离线核对收货。",
+    "es": "Qué debe mostrar la etiqueta de una caja de exportación, cómo funcionan GS1-128 y SSCC, cómo se enlazan caja, palé y contenedor, y cómo verificar la recepción sin conexión en almacenes con red débil.",
+    "fr": "Ce que doit montrer l'étiquette d'un carton export, fonctionnement de GS1-128 et du SSCC, liens carton-palette-conteneur, et contrôle hors ligne à la réception en entrepôt à faible réseau.",
+    "pt": "O que a etiqueta de uma caixa de exportação deve mostrar, como funcionam GS1-128 e SSCC, como ligar caixa, palete e contentor e como verificar a receção offline num armazém com rede fraca.",
+    "ar": "ما الذي يجب أن يظهر على ملصق كرتونة التصدير، وكيف يعمل GS1-128 وSSCC، وكيف تترابط سجلات الكرتونة والمنصة والحاوية، وكيف يُفحص الاستلام دون اتصال في مستودع ضعيف الشبكة.",
+    "ru": "Что должна показывать этикетка экспортной коробки, как работают GS1-128 и SSCC, как связаны записи по коробке, паллете и контейнеру и как проверять приёмку офлайн на складе со слабой сетью.",
+    "ja": "輸出用カートンラベルに必要な項目、GS1-128とSSCCの仕組み、カートン・パレット・コンテナの記録の連結、通信が弱い倉庫でのオフライン受入照合を解説します。",
+    "de": "Was das Exportkarton-Etikett zeigen muss, wie GS1-128 und SSCC funktionieren, wie Karton-, Paletten- und Containerdaten verknüpft werden und wie man Wareneingang offline in netzschwachen Lagern prüft.",
+    "hi": "निर्यात कार्टन लेबल पर क्या दिखना चाहिए, GS1-128 और SSCC कैसे काम करते हैं, कार्टन-पैलेट-कंटेनर रिकॉर्ड कैसे जुड़ते हैं, और कमज़ोर नेटवर्क वाले गोदाम में ऑफ़लाइन रिसीविंग जाँच कैसे करें।"
+  },
+  "metaDescription": {
+    "en": "Carton label fields, GS1-128 and SSCC logic, carton-pallet-container records, print quality and offline receiving checks for fastener shipments to Africa.",
+    "zh": "纸箱标签要素、GS1-128 与 SSCC 逻辑、箱托柜记录对应、打印质量，以及发往非洲的紧固件在弱网仓库的离线收货核对做法。",
+    "es": "Campos de la etiqueta de caja, lógica GS1-128 y SSCC, registros caja-palé-contenedor, calidad de impresión y controles de recepción sin conexión para envíos de fijaciones a África.",
+    "fr": "Champs de l'étiquette carton, logique GS1-128 et SSCC, registres carton-palette-conteneur, qualité d'impression et contrôles hors ligne à la réception pour fixations vers l'Afrique.",
+    "pt": "Campos da etiqueta de caixa, lógica GS1-128 e SSCC, registos caixa-palete-contentor, qualidade de impressão e verificações offline à receção para fixadores enviados para África.",
+    "ar": "حقول ملصق الكرتونة، ومنطق GS1-128 وSSCC، وسجلات الكرتونة والمنصة والحاوية، وجودة الطباعة، وفحوص الاستلام دون اتصال لشحنات المثبتات إلى أفريقيا.",
+    "ru": "Поля этикетки коробки, логика GS1-128 и SSCC, записи коробка-паллета-контейнер, качество печати и офлайн-проверка приёмки для отгрузок крепежа в Африку.",
+    "ja": "カートンラベルの項目、GS1-128とSSCCの考え方、カートン・パレット・コンテナの記録、印刷品質、アフリカ向けファスナー出荷のオフライン受入チェックをまとめました。",
+    "de": "Etikettenfelder, GS1-128- und SSCC-Logik, Karton-Paletten-Container-Daten, Druckqualität und Offline-Wareneingangsprüfung für Schraubensendungen nach Afrika.",
+    "hi": "कार्टन लेबल फ़ील्ड, GS1-128 और SSCC तर्क, कार्टन-पैलेट-कंटेनर रिकॉर्ड, प्रिंट गुणवत्ता और अफ्रीका जाने वाले फास्टनर शिपमेंट के लिए ऑफ़लाइन रिसीविंग जाँच।"
+  },
+  "keywords": "fastener carton label, GS1-128 barcode, SSCC pallet label, export labelling fasteners, warehouse receiving scan, packing list label match",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "GS1",
+      "url": "https://www.gs1.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A label is the first inspection the goods ever get",
+        "zh": "标签是货物接受的第一次检验"
+      },
+      "body": {
+        "en": "<p>When a container is opened at a warehouse in Harare, Lusaka or Lubumbashi, the first thing anyone checks is not a dimension. It is the carton label. Does it say what the packing list says? Does the lot number match the paper that came with the goods? Can the store clerk find the pallet that belongs to this order among many others? If the answers are yes, receiving takes an afternoon. If not, it takes days, and the doubt it creates tends to follow the goods into the store and onto the site.</p><p>Labels are therefore not decoration. They are the link between a physical carton and the records that describe it: the order line, the lot, the mill test certificate, the dimensional report and the invoice. A fastener is nearly impossible to identify by eye once it is out of its carton, because a bolt of one grade looks like a bolt of another and a coating can hide a marking. The label carries the identity.</p><p>This guide covers what an export carton label should show, the logic of the GS1-128 barcode and the serial shipping container code, how carton, pallet and container records are tied together, why print quality matters more than it seems, and how a receiving team in a weak-network warehouse can check goods against records without a live connection.</p><p>The guide does not quote prices, sampling numbers or container weights. It is about order and consistency. The principle that runs through it is simple: the label, the packing list and the invoice must tell the same story, in the same words, for the same goods. Three documents that disagree on one number are worse than a missing label, because they invite a dispute.</p>",
+        "zh": "<p>当一个集装箱在哈拉雷、卢萨卡或卢本巴希的仓库开箱时，人们最先检查的并不是尺寸，而是纸箱标签。它写的与装箱单一致吗？批号与随货文件吻合吗？库管员能否在众多托盘中找到属于这笔订单的那一个？如果答案都是肯定的，收货只需一个下午；如果不是，就要花上好几天，而由此产生的疑虑，往往会跟着货物进入仓库，再到达工地。</p><p>因此标签不是装饰。它是实物纸箱与描述它的记录之间的纽带：订单行、批号、材质证明书、尺寸检验报告和发票。紧固件一旦离开纸箱，几乎无法凭肉眼识别，因为一种等级的螺栓看上去与另一种等级的一样，涂层还可能遮住标记。身份信息由标签来承载。</p><p>本文涵盖出口纸箱标签应显示什么、GS1-128 条码与系列货运包装箱代码的逻辑、箱、托盘和集装箱的记录如何关联、为什么打印质量比看上去更重要，以及网络较弱的仓库中的收货团队如何在没有实时连接的情况下，对照记录核对货物。</p><p>本文不引用价格、抽样数字或集装箱重量。它讲的是秩序与一致性。贯穿全文的原则很简单：对于同一批货物，标签、装箱单和发票必须以同样的措辞讲述同一个故事。三份文件在一个数字上不一致，比缺少一张标签更糟，因为这会招致争议。</p>"
+      }
+    },
+    {
+      "id": "label-elements",
+      "heading": {
+        "en": "What an export carton label must show",
+        "zh": "出口纸箱标签必须显示什么"
+      },
+      "body": {
+        "en": "<p>A useful carton label is complete, short and legible at arm's length. It carries the same fields on every carton, in the same positions, so that a clerk learns where to look once.</p><h3>The core fields</h3><ul><li>Product name in ordinary trade language, such as hex bolt, hex nut or self-drilling screw, not an internal code alone.</li><li>Grade or property class, and the standard, such as the DIN or ISO designation.</li><li>Size: diameter, pitch where relevant, and length.</li><li>Coating or finish, named the same way as on the order.</li><li>Quantity in the carton, with the unit.</li><li>Lot or batch number, which ties the carton to the mill test certificate and the dimensional inspection report.</li><li>Gross and net weight of the carton.</li><li>Country of origin, stated once and in the same words as on the invoice and other documents. Our origin guide explains why consistency matters, and why origin is never altered to suit a route.</li><li>Order number and line number, and the buyer's own part number if requested.</li><li>Carton number out of the total, for example the sequence within the pallet.</li></ul><h3>What not to do</h3><p>Do not put several products in one carton under a single label. Do not leave the lot number blank or hand-write over a printed one. Do not mix an internal code with a trade name so that the two disagree. Do not use different spellings of the same product on the label and on the packing list.</p><h3>The three-way check</h3><p>Every field on the label should be found, in the same form, on the packing list and the invoice. Before shipment, someone should compare a sample of cartons against both documents. The check is simple, cheap and catches most errors before they cross the sea. It is much more valuable than a complex scheme applied inconsistently.</p>",
+        "zh": "<p>一张有用的纸箱标签，应当完整、简短，并且在一臂之遥处就能看清。每个纸箱上的字段相同、位置相同，使库管员只需学一次该看哪里。</p><h3>核心字段</h3><ul><li>用通行贸易语言写的品名，例如六角螺栓、六角螺母或自钻螺钉，而不仅仅是内部代码。</li><li>强度等级或性能等级，以及标准，例如 DIN 或 ISO 编号。</li><li>规格：直径、相关时的螺距，以及长度。</li><li>涂层或表面处理，用与订单相同的叫法。</li><li>箱内数量及单位。</li><li>批号，它把纸箱与材质证明书和尺寸检验报告联系起来。</li><li>纸箱的毛重和净重。</li><li>原产国，只写一次，措辞与发票和其他文件相同。我们的原产地指南解释了为什么一致性很重要，以及为什么绝不为迎合某条路线而更改产地。</li><li>订单号和行号，以及按要求的买方自己的料号。</li><li>纸箱序号及总数，例如在托盘内的顺序。</li></ul><h3>不应当做的</h3><p>不要把几种产品装在一个纸箱里而只用一张标签。不要让批号空白，也不要在印好的批号上手写涂改。不要把内部代码与贸易名称混用以致两者不符。不要在标签和装箱单上对同一产品使用不同的拼写。</p><h3>三方核对</h3><p>标签上的每个字段，都应当以相同的形式出现在装箱单和发票上。发运之前，应当有人把抽取的纸箱与这两份文件进行对照。这一检查简单、廉价，能在大多数错误漂洋过海之前把它们抓住。它比一套被不一致地执行的复杂方案要有价值得多。</p>"
+      }
+    },
+    {
+      "id": "gs1-sscc",
+      "heading": {
+        "en": "GS1-128 and the serial shipping container code, in plain terms",
+        "zh": "GS1-128 与系列货运包装箱代码的通俗逻辑"
+      },
+      "body": {
+        "en": "<p>A barcode is a way of putting the label's information in a form a scanner can read without typing. GS1-128 is a widely used logistics barcode that carries data in a standard structure: each piece of information is preceded by a short identifying prefix, called an application identifier, which tells the scanner and the receiving system what the following digits mean. A product code, a lot number, a quantity and a date can then travel in one barcode and be read in the right fields.</p><h3>The serial shipping container code</h3><p>The serial shipping container code, usually shortened to SSCC, is the identity number of a logistic unit, such as a pallet or a container load. The idea is that every unit sent has its own unique number that is never reused for another unit. The shipper assigns it, the code is printed on the unit as a barcode and written on the shipping documents, and anyone who scans it can find the record of what is inside.</p><p>The consequence is a useful discipline. If a pallet is scanned at the port, at the transit warehouse and at the destination, each scan refers to the same record, so a missing or damaged pallet is visible at the step where it went missing.</p><h3>What this means for fastener exports</h3><p>For most trade in this region, a full electronic data exchange is not available at both ends. A practical use of the standard is therefore modest and sound:</p><ul><li>print a consistent barcode on the carton label that encodes the lot and the item, so the receiver can scan instead of typing;</li><li>print a unique pallet code and show it on the packing list against the cartons it holds;</li><li>keep the encoded data identical to the printed human-readable line.</li></ul><p>Do not promise a receiver more than they can read. A barcode their warehouse cannot scan is decoration, so agree the scheme with the consignee before the order is packed, and always print the human-readable text under the bars.</p>",
+        "zh": "<p>条码是把标签信息变成扫描器无需键入就能读取的形式的一种方法。GS1-128 是一种广泛使用的物流条码，它以标准结构承载数据：每一项信息之前都有一个简短的识别前缀，称为应用标识符，它告诉扫描器和收货系统后面的数字代表什么。于是产品代码、批号、数量和日期可以放在同一个条码里，并被读入正确的字段。</p><h3>系列货运包装箱代码</h3><p>系列货运包装箱代码，通常简称 SSCC，是一个物流单元的身份编号，例如一个托盘或一整柜货。其理念是，发送的每个单元都有自己独一无二的编号，且不会再被用于其他单元。由发货方分配，把代码以条码形式印在该单元上，并写在运输文件中，任何扫描它的人都能查到里面装了什么的记录。</p><p>由此带来一种有用的纪律。如果一个托盘在港口、中转仓库和目的地各被扫描一次，每次扫描指向的是同一条记录，所以缺失或损坏的托盘，在它丢失的那一步就能看出来。</p><h3>对紧固件出口意味着什么</h3><p>对于这一地区的大多数贸易，两端并不都具备完整的电子数据交换条件。因此，这一标准的实际用法是适度而稳妥的：</p><ul><li>在纸箱标签上印制统一的条码，编码批号和品项，使收货方可以扫描而不必键入；</li><li>印制唯一的托盘代码，并在装箱单上把它与托盘所装的纸箱对应显示；</li><li>使编码数据与印刷的人工可读行保持一致。</li></ul><p>不要向收货方承诺超出其读取能力的内容。仓库扫不了的条码就是装饰，所以要在货物装箱之前，与收货人商定方案，并且始终在条码下方印出人工可读文字。</p>"
+      }
+    },
+    {
+      "id": "carton-pallet-container",
+      "heading": {
+        "en": "Carton, pallet and container: one chain of records",
+        "zh": "箱、托盘、柜：一条记录链"
+      },
+      "body": {
+        "en": "<p>A shipment has three levels, and the paperwork should mirror them. A buyer who can walk from the container down to a single carton, and back up again, can resolve almost any question about what arrived.</p><h3>Carton level</h3><p>Each carton carries the label described above. The label ties it to a lot, to an order line and to a pallet.</p><h3>Pallet level</h3><p>Cartons are stacked on pallets. Each pallet carries its own identity code and a pallet label showing what it holds: the order line or lines, the lot numbers, the number of cartons and the total weight. Mixed pallets, which carry several lines, should say so clearly and list their contents, because a clerk who sees one label on the outside will assume one product inside. Wooden pallets that cross borders must meet the wood packaging treatment rules, as our packing compliance guide explains.</p><h3>Container level</h3><p>The container has its own number and a seal number, and the packing list should show which pallets, by code, are in it. A 20GP container typically carries a load in a range of 25 to 28 tonnes, and if you ship in several containers, each should have its own packing list and its own set of documents. A packing list that covers several containers in one paper is a common source of confusion at the border and at the store.</p><h3>The chain</h3><p>The simplest design is a tree. The container list names the pallets. The pallet list names the cartons and their lots. The carton label names the product. The lot number leads to the mill test certificate and the dimensional report. Each link is a document that can be checked against the next.</p><p>A break in the chain is usually a pallet whose contents changed after the list was made: a carton added, one moved to another pallet, one replaced. Treat any change after the list is issued as a reason to reissue it, not a detail to leave in a note.</p>",
+        "zh": "<p>一票货有三个层级，文件应当与之对应。一位能够从集装箱一路走到单个纸箱、再走回来的买方，几乎可以解决关于到货的任何问题。</p><h3>纸箱层级</h3><p>每个纸箱带有上述标签。标签把它与一个批次、一个订单行和一个托盘联系起来。</p><h3>托盘层级</h3><p>纸箱码放在托盘上。每个托盘带有自己的身份代码和一张托盘标签，显示它装了什么：订单行、批号、纸箱数量和总重。装有多个订单行的混装托盘应当明确说明并列出内容，因为只看到外面一张标签的库管员，会以为里面是一种产品。跨越边境的木托盘必须符合木质包装处理规则，我们的包装合规指南对此有说明。</p><h3>集装箱层级</h3><p>集装箱有自己的箱号和铅封号，装箱单应当显示哪些托盘（按代码）在其中。一个 20GP 集装箱通常装载 25 至 28 吨，如果您分多个集装箱发运，每个集装箱都应有自己的装箱单和自己的一套文件。把几个集装箱写在同一张纸上的装箱单，是边境和仓库混乱的常见来源。</p><h3>链条</h3><p>最简单的设计是一棵树。集装箱清单列出托盘。托盘清单列出纸箱及其批次。纸箱标签写明产品。批号通向材质证明书和尺寸检验报告。每一环都是可以与下一环核对的文件。</p><p>链条的断点，通常是清单做好之后内容发生变化的托盘：加了一个纸箱、把一个纸箱移到另一个托盘、换了一个纸箱。清单发出之后的任何变化，都应被视为重新出具清单的理由，而不是留在备注里的细节。</p>"
+      }
+    },
+    {
+      "id": "print-quality",
+      "heading": {
+        "en": "Print quality: why a barcode that looks fine can still fail",
+        "zh": "打印质量：为什么看上去没问题的条码仍然会失败"
+      },
+      "body": {
+        "en": "<p>Barcodes fail quietly. A label that looks sharp to a person may be unreadable to a scanner, and the problem usually appears only at the destination.</p><h3>Common causes</h3><ul><li>Low contrast. Grey or faded print on a white label, or dark print on a coloured one, reduces the difference the scanner needs.</li><li>Size and quiet zone. Bars that are too small, or labels with no empty margin on either side, cannot be read reliably.</li><li>Smudging. Thermal transfer print is more resistant to rubbing and moisture than direct thermal, which can darken or fade with heat and light.</li><li>Poor label stock. A label that peels in humidity, or in the heat of a closed container, falls off before it is read.</li><li>Curved or creased surfaces. A barcode wrapped around a corner or crossed by tape is hard to read.</li><li>Oil. Oiled fasteners leak onto cartons, and a label on an oily surface lifts.</li></ul><h3>Practical rules</h3><ul><li>Print the label on the carton face that stays outward in the stack, and on two opposite sides if the carton is large.</li><li>Keep tape off the barcode and off the lot number.</li><li>Use label material and print method appropriate for humid, hot transit, and test one before printing the whole order.</li><li>Check a sample of labels with a scanner before shipment. If you do not have one, a phone application will often tell you if a code is readable.</li><li>Print the human-readable line under the bars, so that if the scan fails the clerk can type it.</li></ul><p>The rainy season, November to March, makes moisture the main enemy of labels in the region. Cartons stored outdoors or in a leaking shed will lose labels sooner. Cover and keep pallets off the ground, and re-label from the packing list before the original becomes unreadable, rather than after.</p>",
+        "zh": "<p>条码的失败是悄无声息的。一张在人眼看来很清晰的标签，对扫描器来说可能无法读取，而问题通常只在目的地才暴露。</p><h3>常见原因</h3><ul><li>对比度低。白色标签上的灰色或褪色打印，或彩色标签上的深色打印，会降低扫描器所需的反差。</li><li>尺寸与静区。条太小，或标签两侧没有空白边距，就无法可靠读取。</li><li>污损。热转印比直接热敏更耐摩擦和潮湿，后者会在热和光照下变黑或褪色。</li><li>标签材料差。在潮湿环境或封闭集装箱的高温中脱落的标签，在被读取之前就掉了。</li><li>曲面或褶皱。绕过箱角或被胶带横贯的条码很难读取。</li><li>油污。涂油的紧固件会渗到纸箱上，油污表面的标签会翘起。</li></ul><h3>实用规则</h3><ul><li>把标签打印在码垛后仍朝外的纸箱面上，纸箱较大时在相对的两个侧面各贴一张。</li><li>不要让胶带盖住条码和批号。</li><li>使用适合潮湿、高温运输的标签材料和打印方式，并在打印整单之前先试一张。</li><li>发运前用扫描器抽检一批标签。如果没有扫描器，手机应用通常也能告诉您条码是否可读。</li><li>在条码下方印出人工可读行，这样即使扫描失败，库管员也能键入。</li></ul><p>11 月至 3 月的雨季，使潮湿成为该地区标签的主要敌人。存放在室外或漏雨棚屋中的纸箱会更早丢失标签。要遮盖托盘并让它们离地，并在原标签无法辨认之前，而不是之后，按装箱单重新贴标。</p>"
+      }
+    },
+    {
+      "id": "receiving-discrepancy",
+      "heading": {
+        "en": "Receiving: scan, compare, and handle differences",
+        "zh": "收货：扫描、核对与差异处理"
+      },
+      "body": {
+        "en": "<p>The receiving team is where the label scheme pays off or fails. A routine that works in a warehouse with a weak or absent network has four parts.</p><h3>Before the container arrives</h3><p>Receive the packing list and the document set early, and print or save them in a form that does not need a connection. A team that can see the expected pallets and lots before opening the door can check as it unloads.</p><h3>During unloading</h3><ul><li>Check the seal number against the paper before opening.</li><li>Scan or read each pallet code and tick it against the list.</li><li>Open a sample of cartons from each pallet and compare label, packing list and contents. Where the label and the goods disagree, stop and record it.</li><li>Photograph pallet labels and any damaged cartons before moving them.</li></ul><h3>Working offline</h3><p>A spreadsheet on a tablet or a printed tick-sheet is enough. Record pallet code, lot, expected cartons, counted cartons and remarks. Sync or hand over the sheet when the connection is back. The point is that the check happens at the door, and the record is created at the same moment.</p><h3>Handling differences</h3><p>Keep three kinds of difference apart.</p><ul><li>A shortage or overage, where the count differs from the list.</li><li>A mismatch, where the label, the list and the invoice disagree on a field such as grade, size or lot.</li><li>Damage, where the carton or its contents are physically harmed.</li></ul><p>For each, record what was seen, photograph it, quarantine the affected cartons and give written notice to the supplier and the carrier within the time your contract requires. Do not repack, relabel or discard the evidence before the matter is settled. Our guide to shortage and damage claims describes the procedure on the Beira corridor.</p><p>A clean receiving record is also useful when the goods are fine. It shows where each lot was stored, so that later issues can be traced.</p>",
+        "zh": "<p>收货团队是标签方案收获成效或遭遇失败的地方。在网络较弱或没有网络的仓库中也能运行的流程，有四个部分。</p><h3>集装箱到达之前</h3><p>及早收到装箱单和文件包，并以不需要联网的形式打印或保存。能够在开门之前看到预期托盘和批次的团队，可以边卸货边核对。</p><h3>卸货期间</h3><ul><li>开箱之前，把铅封号与文件核对。</li><li>扫描或读取每个托盘代码，并对照清单打钩。</li><li>从每个托盘打开若干纸箱，把标签、装箱单与内容进行比对。标签与货物不一致时，停下来并记录。</li><li>在移动之前，给托盘标签和任何受损纸箱拍照。</li></ul><h3>离线工作</h3><p>平板电脑上的一张电子表格或一张打印的打钩表就足够。记录托盘代码、批号、应有纸箱数、实点纸箱数和备注。连接恢复后同步或交接这张表。关键在于检查发生在门口，记录在同一时刻产生。</p><h3>处理差异</h3><p>把三类差异分开。</p><ul><li>短少或溢出，即清点数与清单不符。</li><li>不符，即标签、清单和发票在等级、规格或批号等字段上不一致。</li><li>损坏，即纸箱或其内容受到物理损伤。</li></ul><p>对每一种，记录所见并拍照，隔离受影响的纸箱，并在合同要求的时间内向供应商和承运人发出书面通知。在事情了结之前，不要重新包装、重新贴标或丢弃证据。我们关于短少与破损索赔的指南介绍了贝拉走廊上的程序。</p><p>即使货物没有问题，一份干净的收货记录也有用。它显示每个批次存放在哪里，使日后的问题可以追溯。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On labelling, we print the lot number on every carton and keep it the same on the packing list, the invoice, the mill test certificate and the dimensional inspection report. We name the product in trade language, state the grade, size, quantity, weights and country of origin, and we compare the label against the packing list before the container is closed. Where a consignee asks for a barcode scheme, we will agree the fields with them in advance and print the human-readable text under the bars.</p><p>We do not claim that a scheme will be readable at a warehouse we have not been told about. We do not promise shipping dates, and we do not alter the country of origin on any label or document. We do not quote prices, weights or sampling numbers in articles, and we do not describe our labels as meeting any programme or membership we have not been asked to supply.</p><p>A short brief helps us prepare:</p><ul><li>the consignee's receiving method, scanner or manual;</li><li>any part number or barcode content they need;</li><li>whether pallets will be wooden and cross a border;</li><li>how many containers, and whether each needs its own set of documents.</li></ul><p>Send it with the order and we will confirm the label layout before packing.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在标签方面，我们在每个纸箱上印制批号，并使其在装箱单、发票、材质证明书和尺寸检验报告上保持一致。我们用贸易语言写出品名，标明等级、规格、数量、重量和原产国，并在集装箱封闭之前，把标签与装箱单进行核对。如果收货人要求条码方案，我们会事先与其商定字段，并在条码下方印出人工可读文字。</p><p>我们不声称某种方案在我们并未被告知的仓库里一定可读。我们不承诺出货日期，也不在任何标签或文件上更改原产国。我们不在文章中给出价格、重量或抽样数字，也不把我们的标签描述为符合我们并未被要求提供的任何计划或会员资格。</p><p>一份简短的说明有助于我们做好准备：</p><ul><li>收货人的收货方式，是扫描还是人工；</li><li>他们需要的任何料号或条码内容；</li><li>托盘是否为木质并且需要跨越边境；</li><li>有几个集装箱，每个是否需要自己的一套文件。</li></ul><p>把它与订单一起发给我们，我们会在包装之前确认标签版式。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-export-packing-marking-africa-shipment-2026/\">export packing and marking guide</a>, the <a href=\"/en/industry/ispm15-pallet-fastener-export-packing-compliance-2026/\">wood packaging compliance guide</a> and the <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">shortage and damage claim procedure</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-export-packing-marking-africa-shipment-2026/\">出口包装与唛头指南</a>、<a href=\"/en/industry/ispm15-pallet-fastener-export-packing-compliance-2026/\">木质包装合规指南</a>以及<a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">短少与破损索赔程序</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-export-packing-marking-africa-shipment-2026",
+    "ispm15-pallet-fastener-export-packing-compliance-2026",
+    "beira-corridor-shortage-damage-claim-procedure-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Shipping to a warehouse with its own receiving method? Tell us whether the consignee scans or checks by hand, and we will confirm the label layout and lot marking before packing.",
+      "zh": "货物要发往有自己收货方式的仓库？告诉我们收货人是扫码还是人工核对，我们会在包装前确认标签版式和批号标记。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

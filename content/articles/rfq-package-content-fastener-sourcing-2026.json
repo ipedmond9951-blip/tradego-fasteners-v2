@@ -1,0 +1,187 @@
+{
+  "slug": "rfq-package-content-fastener-sourcing-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-factory-1.jpg",
+  "imageAlt": {
+    "en": "A buyer reviewing a fastener size table and quotation sheets side by side at a desk",
+    "zh": "采购人员在桌前并排审阅紧固件规格表和报价单"
+  },
+  "title": {
+    "en": "What a Complete Fastener RFQ Package Should Contain",
+    "zh": "一份合格的紧固件 RFQ 包应该包含什么",
+    "es": "Qué debe incluir un paquete RFQ completo de fijaciones",
+    "fr": "Ce que doit contenir un dossier de demande de prix complet pour fixations",
+    "pt": "O que um pacote RFQ completo de fixadores deve conter",
+    "ar": "ما الذي يجب أن تتضمنه حزمة طلب عرض أسعار كاملة للمثبتات",
+    "ru": "Что должен содержать полный пакет запроса котировки на крепёж",
+    "ja": "ファスナー見積依頼（RFQ）パッケージに含めるべき内容",
+    "de": "Was ein vollständiges Anfragepaket für Schrauben enthalten sollte",
+    "hi": "फास्टनर RFQ पैकेज में क्या-क्या शामिल होना चाहिए"
+  },
+  "description": {
+    "en": "What to put in a fastener RFQ: standard and grade, size table, material, coating, documents, packing, delivery and quote format, plus how a deviation list makes quotes comparable.",
+    "zh": "紧固件询价包里该写什么：标准与等级、规格表、材质、涂层、文件、包装、交付与报价格式，以及偏差清单如何让各家报价可以比较。",
+    "es": "Qué incluir en una RFQ de fijaciones: norma y clase, tabla de medidas, material, recubrimiento, documentos, embalaje, entrega y formato de oferta, y cómo una lista de desviaciones hace comparables las ofertas.",
+    "fr": "Que mettre dans une demande de prix de fixations : norme et classe, tableau de dimensions, matière, revêtement, documents, emballage, livraison et format d'offre, et rôle de la liste d'écarts.",
+    "pt": "O que incluir numa RFQ de fixadores: norma e classe, tabela de medidas, material, revestimento, documentos, embalagem, entrega e formato da proposta, e como a lista de desvios torna as propostas comparáveis.",
+    "ar": "ما الذي يُكتب في طلب عرض أسعار للمثبتات: المعيار والفئة وجدول المقاسات والمادة والطلاء والمستندات والتغليف والتسليم وصيغة العرض، وكيف تجعل قائمة الانحرافات العروض قابلة للمقارنة.",
+    "ru": "Что включать в запрос котировки на крепёж: стандарт и класс, таблицу размеров, материал, покрытие, документы, упаковку, поставку и формат предложения, а также как перечень отклонений делает предложения сопоставимыми.",
+    "ja": "ファスナーの見積依頼に記載すべき事項：規格と強度区分、寸法表、材質、表面処理、書類、梱包、納期、見積書式、そして逸脱リストで見積を比較可能にする方法。",
+    "de": "Was in eine Schraubenanfrage gehört: Norm und Klasse, Maßtabelle, Werkstoff, Beschichtung, Dokumente, Verpackung, Lieferung und Angebotsformat sowie wie eine Abweichungsliste Angebote vergleichbar macht.",
+    "hi": "फास्टनर RFQ में क्या लिखें: मानक और ग्रेड, आकार तालिका, सामग्री, कोटिंग, दस्तावेज़, पैकिंग, डिलीवरी और कोटेशन प्रारूप, तथा विचलन सूची कैसे कोटेशन तुलनीय बनाती है।"
+  },
+  "metaDescription": {
+    "en": "Standard, grade, size table, material, coating, documents, packing and delivery: what an RFQ must contain so quotes compare, plus the deviation list.",
+    "zh": "标准、等级、规格表、材质、涂层、文件、包装与交付：询价包必须包含什么才能让报价可比，以及如何使用技术偏差清单。",
+    "es": "Norma, clase, tabla de medidas, material, recubrimiento, documentos, embalaje y entrega: qué debe contener una RFQ para comparar ofertas y cómo usar la lista de desviaciones.",
+    "fr": "Norme, classe, dimensions, matière, revêtement, documents, emballage et livraison : ce que doit contenir une demande de prix pour comparer les offres et utiliser la liste d'écarts.",
+    "pt": "Norma, classe, tabela de medidas, material, revestimento, documentos, embalagem e entrega: o que uma RFQ deve conter para comparar propostas e como usar a lista de desvios.",
+    "ar": "المعيار والفئة وجدول المقاسات والمادة والطلاء والمستندات والتغليف والتسليم: ما يجب أن يتضمنه الطلب لتكون العروض قابلة للمقارنة وكيفية استخدام قائمة الانحرافات.",
+    "ru": "Стандарт, класс, таблица размеров, материал, покрытие, документы, упаковка и поставка: что включить в запрос, чтобы предложения были сопоставимы, и как применять перечень отклонений.",
+    "ja": "規格、強度区分、寸法表、材質、表面処理、書類、梱包、納期：見積を比較可能にするためにRFQに含めるべき内容と、逸脱リストの使い方をまとめました。",
+    "de": "Norm, Klasse, Maßtabelle, Werkstoff, Beschichtung, Dokumente, Verpackung und Lieferung: Was eine Anfrage enthalten muss, damit Angebote vergleichbar sind, und wie die Abweichungsliste hilft.",
+    "hi": "मानक, ग्रेड, आकार तालिका, सामग्री, कोटिंग, दस्तावेज़, पैकिंग और डिलीवरी: कोटेशन तुलनीय हों इसके लिए RFQ में क्या हो और विचलन सूची का उपयोग कैसे करें।"
+  },
+  "keywords": "fastener RFQ, request for quotation fasteners, RFQ checklist bolts, deviation list quotation, compare supplier quotes, fastener specification sheet",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "An RFQ is the only specification the quotation will ever see",
+        "zh": "询价包是报价所依据的唯一规格"
+      },
+      "body": {
+        "en": "<p>A request for quotation is often written in a hurry: a size list copied from a drawing, a grade, a coating word, a quantity, and a request for the best offer. The supplier answers with what it understands, and the buyer compares the replies as though they described the same goods. They almost never do.</p><p>Every gap in the request is filled by the supplier's assumption, and different suppliers assume different things. One reads zinc to mean a thin electroplated layer, another a thick hot-dip layer. One quotes a plain delivery note, another a mill test certificate and a dimensional report. One assumes cartons on pallets, another bulk bags. The prices that come back are then not offers for one product at different costs. They are offers for several products, and the lowest is often the one that assumed the least.</p><p>A complete RFQ package does three jobs. It makes the quotations comparable, because every supplier is pricing the same thing. It protects the buyer after the order, because what was asked for is on paper, and a delivery that departs from it can be measured against the request. And it saves time, because a supplier who has everything needed answers once instead of sending a list of questions.</p><p>This guide walks through what a sound package contains: standard and grade, a size table with tolerances, material and heat treatment, coating system, inspection and documents, packing and marking, delivery and lots, and the format of the quotation. It then explains how a deviation list turns differences between replies into something a buyer can weigh.</p><p>The guide gives no prices and no numerical values for coating weights, torque or hardness. Those belong in your specification and in the replies, not in an article.</p>",
+        "zh": "<p>询价单常常写得很仓促：从图纸上抄下来的一张规格清单、一个强度等级、一个涂层名称、一个数量，再加上一句请给最优报价。供应商按自己的理解作答，买方则把回复当作描述同一种货物来比较。它们几乎从来不是同一种货物。</p><p>询价中的每一处空白，都由供应商的假设来填补，而不同的供应商会作出不同的假设。有人把镀锌理解为较薄的电镀层，有人理解为较厚的热浸镀锌层。有人只报一份普通送货单，有人报材质证明书和尺寸检验报告。有人假设是纸箱加托盘，有人假设是散装吨袋。于是回来的报价，并不是同一产品在不同成本下的报价，而是几种不同产品的报价，而最低的那一个，往往是假设最少的那一个。</p><p>一份完整的询价包要完成三项工作。它让报价具有可比性，因为每家供应商都在为同一件东西报价。它在下单之后保护买方，因为所要求的内容白纸黑字，与之不符的交货可以对照询价来衡量。它还节省时间，因为拿到全部所需信息的供应商一次作答，而不是发回一长串问题。</p><p>本文逐项说明一份可靠的询价包应当包含什么：标准与强度等级、带公差的规格表、材质与热处理、涂层体系、检验与文件、包装与唛头、交付与分批，以及报价表的格式。然后说明偏差清单如何把各家回复之间的差异，变成买方可以权衡的内容。</p><p>本文不给出价格，也不给出镀层克重、扭矩或硬度的数值。这些属于您的规格书和各家的回复，而不属于一篇文章。</p>"
+      }
+    },
+    {
+      "id": "standard-size-table",
+      "heading": {
+        "en": "Standard, grade and the size table with tolerances",
+        "zh": "标准、等级与带公差的规格表"
+      },
+      "body": {
+        "en": "<p>The first block of an RFQ names what the part is. Three items belong in it and none of them can be left to inference.</p><h3>The standard and the grade</h3><p>State the dimensional standard, such as a DIN, ISO or SABS 1195 designation, and the property class or material grade. A bolt described only by size can be made to several standards that differ in head size, thread length or tolerances, and a grade written loosely, such as high tensile, covers more than one class. If the part is a nut, say which type, and if it is a washer, say which series. The consequence of a missing standard is a quotation for a different part from the one you need, and a dispute later about which was meant.</p><h3>The size table</h3><p>Use a table, one line per item, with a line number the supplier can quote against. For each line give the nominal diameter, pitch where more than one is possible, length, head or drive type and quantity. Say how length is measured for your part. Give the thread class where it matters, and say whether full thread or partial thread is required. Missing pitch is a classic cause of wrong parts, because coarse and fine threads of the same diameter do not mate.</p><h3>Tolerances and drawings</h3><p>If the part is standard, citing the standard sets the tolerances. If the part has a special feature, such as a non-standard length, a shoulder, a special head or an unusual thread, attach a drawing and say which dimensions are critical. A supplier that is not told what is critical will treat everything as ordinary.</p><h3>Quantity and tolerance on quantity</h3><p>State the quantity per line and whether over or under delivery is acceptable, and in which direction. Without that rule, a short shipment may be argued over after arrival.</p><p>Number each line and keep the numbers fixed through every revision, so that quotes, orders, inspection reports and invoices can all be matched against the same line.</p>",
+        "zh": "<p>询价包的第一块，要说明这个零件是什么。其中有三项内容，没有一项可以留给供应商去推测。</p><h3>标准与等级</h3><p>写明尺寸标准，例如 DIN、ISO 或 SABS 1195 的编号，以及性能等级或材质牌号。只用尺寸描述的螺栓，可以按好几种标准制造，它们在头部尺寸、螺纹长度或公差上各不相同，而写得含糊的等级，例如高强度，所涵盖的也不止一个等级。如果零件是螺母，要说明是哪一种类型；如果是垫圈，要说明是哪一个系列。标准缺失的后果，是得到一份针对另一种零件的报价，并在日后为到底指的是哪一种而争执。</p><h3>规格表</h3><p>使用表格，每个品项一行，并给每行一个供应商可以引用的行号。每行写明公称直径、可能有多种时的螺距、长度、头型或驱动型式以及数量。要说明您的零件长度如何测量。需要时给出螺纹公差带，并说明要求全螺纹还是部分螺纹。缺少螺距是造成错件的经典原因，因为同一直径的粗牙与细牙不能互相配合。</p><h3>公差与图纸</h3><p>如果零件是标准件，引用标准即设定了公差。如果零件有特殊特征，例如非标准长度、台肩、特殊头型或特殊螺纹，就要附上图纸并说明哪些尺寸是关键尺寸。没有被告知什么是关键的供应商，会把一切都当作普通要求处理。</p><h3>数量与数量公差</h3><p>写明每行的数量，以及是否接受多交或少交、向哪个方向。没有这条规则，到货后可能会为少交而争执。</p><p>给每一行编号，并在每次修订中保持编号不变，这样报价、订单、检验报告和发票都可以对照同一行来核对。</p>"
+      }
+    },
+    {
+      "id": "material-coating",
+      "heading": {
+        "en": "Material, heat treatment and coating system",
+        "zh": "材质、热处理与涂层体系"
+      },
+      "body": {
+        "en": "<p>The second block names what the part is made of and how it is finished. These are the lines where the largest differences between quotations usually hide.</p><h3>Material and heat treatment</h3><p>State the steel type or grade, whether it is carbon, alloy or stainless, and, for hardened parts, the heat treatment condition required by the property class. If you have a requirement about the origin of the steel or about the mill documents that must come with it, write it. A request that says only steel will be answered with whatever steel is convenient. For stainless parts, name the grade family and say whether magnetic response or passivation matters to you. Leaving these out means the supplier chooses the cheapest option that fits the words, and the consequences appear in the field.</p><h3>Coating</h3><p>Name the coating system, not just a colour or an everyday word. Say whether you mean electroplated zinc, hot-dip zinc, a zinc flake system, a phosphate finish or plain oiled steel, and say whether a top coat is needed. If the site is coastal, humid or abrasive, say so, since that is the reason for the choice. Our guide to coating system selection explains how the options differ. State whether threads must stay free-running after coating, and whether bolts and nuts are to be supplied as matched sets.</p><p>For hardened bolts with a plated finish, ask the supplier to describe the full coating route and its measures against hydrogen embrittlement. A request for a particular coating thickness or weight belongs in your specification with the standard that governs it, and we do not quote figures here.</p><h3>Test requirements</h3><p>If you need a salt spray or other corrosion test, say which test, on what sample, and how the result is to be reported. A requirement stated as a performance wish without a test method cannot be priced or checked.</p><p>The consequence of a missing line in this block is rarely a wrong dimension. It is a part that looks right and behaves differently in service.</p>",
+        "zh": "<p>第二块要说明零件用什么材料制成，以及如何表面处理。报价之间最大的差异，通常就藏在这些行里。</p><h3>材质与热处理</h3><p>写明钢种或牌号，是碳钢、合金钢还是不锈钢，对于淬硬零件，还要写明性能等级所要求的热处理状态。如果您对钢材来源或随货的钢厂文件有要求，也要写明。只写钢材的询价，得到的是方便采购的任何钢材。对于不锈钢零件，要说明牌号族，并说明磁性反应或钝化处理是否对您重要。漏掉这些内容，意味着供应商会选择符合文字描述的最便宜方案，而后果会在现场出现。</p><h3>涂层</h3><p>要写明涂层体系，而不是只写一种颜色或一个日常用语。说明您指的是电镀锌、热浸镀锌、锌铝片体系、磷化处理，还是普通涂油钢件，并说明是否需要面涂层。如果现场是沿海、潮湿或磨蚀环境，要说出来，因为这正是选择的原因。我们的涂层体系选型指南解释了各种方案的差别。要说明涂覆后螺纹是否必须保持顺畅旋合，以及螺栓和螺母是否要作为配套组供应。</p><p>对于电镀处理的淬硬螺栓，请要求供应商说明完整的涂层路线及其防止氢脆的措施。对具体镀层厚度或重量的要求，属于您的规格书及其所依据的标准，我们不在此引用数值。</p><h3>试验要求</h3><p>如果您需要盐雾或其他腐蚀试验，要说明是哪一种试验、在什么样品上、结果如何报告。只写成性能愿望而没有试验方法的要求，既无法定价，也无法检查。</p><p>这一块里缺一行的后果，很少是尺寸错误，而是零件看上去正确，在使用中的表现却不同。</p>"
+      }
+    },
+    {
+      "id": "inspection-documents",
+      "heading": {
+        "en": "Inspection and the documents that come with the goods",
+        "zh": "检验与随货文件"
+      },
+      "body": {
+        "en": "<p>The third block says how the buyer will know the goods are what was ordered. Write down the documents you expect, and the checks behind them.</p><h3>Documents</h3><p>For most orders three papers matter.</p><ul><li>The mill test certificate, which records the steel: chemistry and mechanical properties, tied to a heat or lot.</li><li>The dimensional inspection report, which records what was measured on the finished parts before shipment.</li><li>The test report for any special test you have asked for, such as salt spray, with the sample and method identified.</li></ul><p>State how each is tied to the delivery: by lot number on the carton label, by order line, by the packing list. A document that cannot be matched to the goods is not evidence. Ask that the lot or heat number appear on every document and on every carton.</p><h3>What the checks cover</h3><p>Say which dimensions, features and properties are to be inspected and whether you or a third party will attend. If you will gauge threads on arrival, say so, and say at which stage and with what class, as our thread gauge guide explains. If you want a pre-shipment inspection by an agent of your choice, give notice and say whether the report will be binding.</p><h3>Sampling</h3><p>Do not copy sampling figures from an unrelated source. State that sampling is to follow an agreed plan, name the plan or attach it, and keep the numbers in the agreement between the parties rather than in a general article.</p><h3>Retained samples and approval</h3><p>If you want a pre-production sample approved before bulk production, ask for it in the RFQ, because it affects the schedule. Our first article process guide describes what an approval should record.</p><p>A missing documents line means that the first time the question is asked is after a problem, when the supplier no longer has the easy means to answer it.</p>",
+        "zh": "<p>第三块说明买方如何知道货物就是所订购的东西。把您期望的文件，以及文件背后的检查写下来。</p><h3>文件</h3><p>对大多数订单，有三份文件很重要。</p><ul><li>材质证明书，记录钢材：化学成分和力学性能，并与炉号或批号关联。</li><li>尺寸检验报告，记录出货前对成品所测量的内容。</li><li>您要求做特殊试验的试验报告，例如盐雾试验，并注明样品和方法。</li></ul><p>要说明每份文件如何与交货关联：通过纸箱标签上的批号、订单行、装箱单。无法与货物对应的文件不是证据。要求批号或炉号出现在每份文件和每个纸箱上。</p><h3>检查涵盖什么</h3><p>说明要检验哪些尺寸、特征和性能，以及由您还是由第三方到场。如果您在到货时要用量规检验螺纹，要说明，并说明在哪个阶段、用哪个公差带，我们的螺纹检验体系指南对此有说明。如果您希望由您指定的代理在装运前检验，要提前通知，并说明报告是否具有约束力。</p><h3>抽样</h3><p>不要从无关的来源抄抽样数字。要写明抽样遵循双方约定的方案，点明该方案或把它作为附件，并把数字放在双方的协议里，而不是放在一篇一般性文章里。</p><h3>留样与认可</h3><p>如果您希望在批量生产之前先认可一件产前样品，要在询价中提出，因为它会影响排期。我们的首件认可流程指南说明了认可应当记录什么。</p><p>文件这一行缺失，意味着第一次提出这个问题是在出了问题之后，而那时供应商已经没有简便的办法来回答。</p>"
+      }
+    },
+    {
+      "id": "packing-delivery",
+      "heading": {
+        "en": "Packing, marking, delivery and lots",
+        "zh": "包装、唛头、交付与分批"
+      },
+      "body": {
+        "en": "<p>The fourth block covers how the goods are packed and marked, and when and in what pieces they arrive.</p><h3>Packing and marking</h3><p>Say how each line is packed: carton, bag, drum or bulk, the pieces per inner pack, the outer carton weight your handling can accept, and whether pallets are used. If pallets are wooden and cross a border, they must meet the treatment rules for wood packaging, which our packing guides explain. State what must appear on the label, including product name, grade, size, quantity, lot number, gross and net weight and origin, and whether your own part number must be printed. Mixed lines in one carton or lines without lot numbers cause trouble at receiving, and our labelling guide describes a consistent scheme.</p><h3>Delivery</h3><p>State the trade term you want quoted, and the destination. Give the date you need the goods, not the date you wish to order. For planning on the usual China to Beira route, sea transit to the port typically falls in a range of 20 to 30 days, then 1 to 3 days onward to Harare, and door to door often falls in a range of 30 to 35 days, with Durban routes in a range of 35 to 40 days. These are planning ranges and not a shipping promise, and clearance and inland steps vary. Production lead time, quoted by the supplier per order, commonly falls in a range of 15 to 20 or 20 to 30 days depending on the item and finish. Ask each supplier to state its own production time rather than assume one.</p><h3>Lots and split shipments</h3><p>If you want delivery in more than one shipment, say so, and say how lots are to be separated so that each shipment carries its own documents. A 20GP container commonly carries a load in a range of 25 to 28 tonnes, so say whether you want full containers or consolidated loads. If the rainy season, which runs from November to March, affects your site, mention the date by which goods must be under cover.</p><p>If these items are not in the RFQ, they are decided by default, and the default is the supplier's convenience.</p>",
+        "zh": "<p>第四块涵盖货物如何包装和标记，以及何时、以怎样的批次到达。</p><h3>包装与唛头</h3><p>说明每一行如何包装：纸箱、袋装、桶装还是散装，每个内包装的件数，您的搬运能够接受的外箱重量，以及是否使用托盘。如果托盘是木质的并且要跨越边境，则必须符合木质包装的处理规则，我们的包装指南对此有说明。要说明标签上必须出现什么，包括品名、等级、规格、数量、批号、毛重和净重以及产地，以及是否必须印上您自己的料号。一个纸箱里混装多个品项，或者品项没有批号，会在收货时造成麻烦，我们的标签指南介绍了一套统一的方案。</p><h3>交付</h3><p>写明您希望报价所用的贸易术语以及目的地。要写您需要货物到达的日期，而不是您希望下单的日期。在通常的中国至贝拉路线上，作为规划参考，海运至港口一般在 20 至 30 天的范围内，之后到哈拉雷 1 至 3 天，门到门通常在 30 至 35 天的范围内，走德班路线则在 35 至 40 天的范围内。这些是规划范围而不是船期承诺，清关和内陆环节会有差异。生产周期由供应商按订单报出，视品项和表面处理而定，通常在 15 至 20 天或 20 至 30 天的范围内。请要求每家供应商说明自己的生产时间，而不是想当然。</p><h3>分批与拆分装运</h3><p>如果您希望分多次装运交货，要说明，并说明如何分开批次，使每一票货都带有自己的文件。一个 20GP 集装箱通常装载 25 至 28 吨，所以要说明您需要整柜还是拼装。如果 11 月至 3 月的雨季会影响您的现场，要说明货物必须进入遮蔽场所的日期。</p><p>如果询价中没有这些内容，就由默认值来决定，而默认值是供应商的方便。</p>"
+      }
+    },
+    {
+      "id": "quote-format-deviation",
+      "heading": {
+        "en": "The quotation format and the deviation list",
+        "zh": "报价表格式与技术偏差表"
+      },
+      "body": {
+        "en": "<p>To compare quotes, ask every supplier to answer in the same format. Send a sheet that repeats your line numbers and leaves columns for the supplier to fill. A sound quotation sheet has the following columns, and the supplier should not be allowed to rearrange them.</p><ul><li>Line number and description, copied unchanged from the RFQ.</li><li>Standard and grade offered, as stated by the supplier.</li><li>Coating system offered, and whether it matches the request.</li><li>Unit of price and the quantity basis, so that per piece and per tonne are not mixed.</li><li>Trade term and the point to which the price applies.</li><li>Production time and the earliest shipment readiness.</li><li>Documents to be supplied with the goods.</li><li>Packing and label description.</li><li>Validity of the offer and payment terms requested.</li><li>A remarks column that points to the deviation list.</li></ul><h3>The deviation list</h3><p>Nobody quotes exactly what is requested. A deviation list is a separate sheet on which each supplier writes every point where its offer differs from the RFQ, by line number: a different grade, a different coating route, a missing document, a changed packing, a different delivery basis. The rule is that anything not listed as a deviation is a confirmation that the supplier will meet the request.</p><p>For the buyer, the list does three things. It reveals what has been left out of a low quotation. It lets the technical reviewer decide, line by line, whether each deviation is acceptable, rejected or open to negotiation. And it makes the winning quotation, with its accepted deviations, part of the order.</p><p>To compare fairly, normalise: bring every reply to the same price basis and note the cost of each accepted deviation or its absence. A quotation that is lowest only because of three unacceptable deviations is not the lowest quotation.</p><p>Keep the sheets together as the record. If a dispute follows, the RFQ, the quote and the deviation list show what was asked and what was agreed.</p>",
+        "zh": "<p>要比较报价，就要求每家供应商用同一种格式作答。发出一张重复您行号、并为供应商留出填写栏的表格。一份可靠的报价表有以下各列，并且不应允许供应商重新排列。</p><ul><li>行号与描述，原样照抄询价。</li><li>所报的标准与等级，由供应商填写。</li><li>所报的涂层体系，以及是否与要求一致。</li><li>价格单位和数量基准，避免按件与按吨混在一起。</li><li>贸易术语以及价格适用的交接点。</li><li>生产时间和最早可装运的时间。</li><li>随货提供的文件。</li><li>包装与标签说明。</li><li>报价有效期和所要求的付款条件。</li><li>备注栏，指向偏差清单。</li></ul><h3>偏差清单</h3><p>没有人会完全按照要求报价。偏差清单是一张独立的表，每家供应商在上面按行号写出其报价与询价不同的每一个点：不同的等级、不同的涂层路线、缺少的文件、改变的包装、不同的交付基准。规则是，凡是没有列为偏差的，就是供应商确认会满足要求。</p><p>对买方而言，这张清单有三个作用。它揭示低价报价中被省略的内容。它让技术评审人员逐行决定每一项偏差是可接受、被拒绝还是可以商谈。它还使中标报价连同被接受的偏差，成为订单的一部分。</p><p>要公平比较，就要作归一化：把每家的回复调整到同一价格基准，并记下每项被接受的偏差或其缺失所带来的成本。仅仅因为三项不可接受的偏差而成为最低的报价，并不是最低报价。</p><p>把这些表格一并存档作为记录。如果随后发生争议，询价、报价和偏差清单会显示当初要求了什么、同意了什么。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>When we receive an RFQ, we answer in the sheet format you send, repeat your line numbers and say plainly where our offer differs. We will list what we propose to supply for each line, name the coating route and say which steps are in our own production and which are done by a partner. We will say which documents come with the goods and how lot numbers will appear on cartons and papers. We confirm production time per order and do not give a shipping date we cannot control.</p><p>We do not give prices in articles, and we do not state coating weights, tightening values, hardness or similar figures here. Those belong in the specification you send and the quotation we return. We also do not claim approvals we do not hold, and we do not describe a part as meeting a standard we have not been asked to supply.</p><p>A short list helps us respond well:</p><ul><li>the line list with standard, grade, size, pitch and quantity;</li><li>the coating system and any test you need;</li><li>the documents and labels you expect;</li><li>the destination, the trade term and the date you need the goods;</li><li>whether you want a deviation list in your own format.</li></ul><p>Send it with the enquiry, and we will return a quotation you can compare.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>收到询价时，我们会按您发来的表格格式作答，重复您的行号，并明确说明我们的报价与要求不同之处。我们会列出每一行我们拟供应的内容，写明涂层路线，并说明哪些工序在我们自己的生产中完成、哪些由合作方完成。我们会说明随货提供哪些文件，以及批号如何出现在纸箱和文件上。我们按订单确认生产时间，不给出我们无法控制的出货日期。</p><p>我们不在文章中给出价格，也不在此处给出镀层重量、拧紧数值、硬度或类似数据。这些属于您发来的规格书和我们返回的报价。我们也不声称持有我们并不持有的批准，不把某个零件描述为符合我们并未被要求供应的标准。</p><p>一份简短的清单有助于我们更好地答复：</p><ul><li>带有标准、等级、规格、螺距和数量的行清单；</li><li>涂层体系以及您需要的任何试验；</li><li>您期望的文件和标签；</li><li>目的地、贸易术语和您需要货物到达的日期；</li><li>您是否希望按自己的格式提供偏差清单。</li></ul><p>把它与询价一起发给我们，我们会返回一份可以比较的报价。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">first article and sample approval guide</a>, the <a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">drawing tolerance review checklist</a> and the <a href=\"/en/industry/coating-system-selection-dacromet-zinc-flake-hot-dip-2026/\">coating system selection guide</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">首件与样品认可流程指南</a>、<a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">图纸公差审查清单</a>以及<a href=\"/en/industry/coating-system-selection-dacromet-zinc-flake-hot-dip-2026/\">涂层体系选型指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-sample-approval-first-article-process-2026",
+    "fastener-drawing-tolerance-review-checklist-2026",
+    "coating-system-selection-dacromet-zinc-flake-hot-dip-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Preparing an RFQ? Send us the line list with standard, grade, size and quantity, plus coating, documents and destination, and we will return a quotation in your format with deviations stated.",
+      "zh": "正在准备询价？把带有标准、等级、规格和数量的行清单，以及涂层、文件和目的地发给我们，我们会按您的格式返回报价并注明偏差。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

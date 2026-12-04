@@ -1,0 +1,187 @@
+{
+  "slug": "inventory-fifo-slow-moving-fastener-stock-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-warehouse-1.jpg",
+  "imageAlt": {
+    "en": "Labelled fastener cartons on warehouse racking arranged by lot for first-in-first-out picking",
+    "zh": "仓库货架上按批次排列并贴有标签的紧固件纸箱，便于先进先出拣货"
+  },
+  "title": {
+    "en": "FIFO and Slow-Moving Stock Control for Fastener Stores",
+    "zh": "紧固件库存的先进先出与呆滞料治理",
+    "es": "FIFO y control de stock lento en almacenes de fijaciones",
+    "fr": "FIFO et gestion des stocks dormants de fixations",
+    "pt": "FIFO e controlo de stock parado em armazéns de fixadores",
+    "ar": "الوارد أولاً يصرف أولاً وإدارة المخزون بطيء الحركة للمثبتات",
+    "ru": "FIFO и управление залежавшимся крепежом на складе",
+    "ja": "ファスナー在庫の先入先出と滞留在庫の管理",
+    "de": "FIFO und Ladenhüter-Steuerung im Schraubenlager",
+    "hi": "फास्टनर स्टोर में FIFO और धीमी गति वाले स्टॉक का नियंत्रण"
+  },
+  "description": {
+    "en": "How to run first-in-first-out for fasteners: batch identification, locations and picking order, storage-time risk, how to judge slow-moving stock and the four disposal paths.",
+    "zh": "紧固件库存如何做先进先出：批次标识、库位与拣货顺序、存放时间风险、呆滞料的判定维度，以及转用、改制、折价、报废四条处置路径。",
+    "es": "Cómo aplicar primero en entrar, primero en salir a las fijaciones: identificación de lotes, ubicaciones y orden de picking, riesgo por tiempo de almacenaje, criterios de stock lento y cuatro vías de salida.",
+    "fr": "Appliquer le premier entré, premier sorti aux fixations : identification des lots, emplacements et ordre de prélèvement, risque lié au temps de stockage, critères de stock dormant et quatre voies de sortie.",
+    "pt": "Como aplicar o primeiro a entrar, primeiro a sair a fixadores: identificação de lotes, localizações e ordem de picking, risco do tempo de armazenagem, critérios de stock parado e quatro vias de escoamento.",
+    "ar": "كيف تطبّق مبدأ الوارد أولاً يصرف أولاً على المثبتات: تحديد الدفعات ومواقع التخزين وترتيب الانتقاء، ومخاطر مدة التخزين، ومعايير المخزون بطيء الحركة، وأربعة مسارات للتصرف فيه.",
+    "ru": "Как применять FIFO к крепежу: идентификация партий, места хранения и порядок отбора, риск длительного хранения, критерии залежавшихся запасов и четыре пути их использования или списания.",
+    "ja": "ファスナーで先入先出を運用する方法：ロット識別、保管場所とピッキング順、保管期間のリスク、滞留在庫の判定軸、転用・加工・値引き・廃棄の四つの処分ルート。",
+    "de": "FIFO bei Schrauben richtig umsetzen: Chargenkennzeichnung, Lagerplätze und Kommissionierreihenfolge, Lagerzeitrisiko, Kriterien für Ladenhüter und vier Verwertungswege.",
+    "hi": "फास्टनर पर FIFO कैसे लागू करें: बैच पहचान, स्थान और पिकिंग क्रम, भंडारण समय का जोखिम, धीमे स्टॉक की पहचान के मानदंड और निपटान के चार रास्ते।"
+  },
+  "metaDescription": {
+    "en": "Batch ID, locations, picking order, storage risk for coated and hardened parts, and how to judge and dispose of slow-moving fastener stock.",
+    "zh": "批次标识、库位、拣货顺序、涂层件与淬硬件的存放风险，以及不依赖固定库存天数的呆滞料判定与处置办法。",
+    "es": "Identificación de lotes, ubicaciones, orden de picking, riesgo de almacenaje en piezas recubiertas y templadas, y cómo juzgar y dar salida al stock lento de fijaciones sin reglas de días.",
+    "fr": "Identification des lots, emplacements, ordre de prélèvement, risque de stockage des pièces revêtues et trempées, jugement et écoulement des stocks dormants sans seuil de jours.",
+    "pt": "Identificação de lotes, localizações, ordem de picking, risco de armazenagem em peças revestidas e temperadas, e como avaliar e escoar stock parado de fixadores sem regras de dias.",
+    "ar": "تحديد الدفعات ومواقع التخزين وترتيب الانتقاء ومخاطر تخزين القطع المطلية والمقواة، وكيفية الحكم على المخزون بطيء الحركة والتصرف فيه دون قواعد أيام ثابتة.",
+    "ru": "Идентификация партий, места хранения, порядок отбора, риск хранения покрытого и закалённого крепежа и как оценивать и реализовывать залежавшиеся запасы без жёстких сроков.",
+    "ja": "ロット識別、保管場所、ピッキング順、めっき品・焼入れ品の保管リスク、そして在庫日数の基準に頼らない滞留ファスナーの判定と処分の考え方をまとめました。",
+    "de": "Chargen-ID, Lagerplätze, Kommissionierung, Lagerrisiko bei beschichteten und gehärteten Teilen sowie Beurteilung und Verwertung von Ladenhütern ohne feste Tageregeln.",
+    "hi": "बैच पहचान, स्थान, पिकिंग क्रम, कोटेड और कठोर पुर्ज़ों के भंडारण जोखिम, और बिना स्टॉक-दिन नियमों के धीमे फास्टनर स्टॉक का आकलन व निपटान।"
+  },
+  "keywords": "fastener inventory FIFO, slow-moving fastener stock, fastener batch identification, warehouse picking order bolts, fastener storage shelf life, surplus fastener disposal",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Stock that cannot be identified is stock that cannot be used",
+        "zh": "无法识别的库存就是无法使用的库存"
+      },
+      "body": {
+        "en": "<p>Fastener stock behaves differently from most store items. A bolt does not expire on a date printed on the carton, yet it ages. Coatings wear and sometimes weather in storage, oil dries or runs, cartons soften in damp air, labels peel and, most dangerously, parts from different lots get mixed. A store with ten shelves of fasteners that nobody can trace is worth less than the stock list says, because the first time a lot is questioned, the whole shelf is questioned with it.</p><p>First in, first out, usually shortened to FIFO, is the simplest remedy. The rule is that the oldest lot goes out first, so that stock does not sit while newer lots are used. It sounds trivial, and it fails in practice for a plain reason: the store has no reliable way of knowing which lot is older. FIFO is therefore not only a picking rule. It depends on batch identification, on locations that keep lots apart and on a routine that makes the old lot the easy one to pick.</p><p>The other half of the problem is stock that does not move. Slow-moving items tie up money and space, and, because they age, they are the ones most likely to fail an inspection when they are finally wanted. A store needs a judgement for when an item is slow-moving and a set of routes for dealing with it.</p><p>This guide covers batch identification, locations and picking order, the storage-time risk of coated and heat-treated parts, the dimensions used to decide that stock is slow-moving, and the disposal paths: reuse, rework, discount and scrap. It gives no stock-day thresholds and no turnover figures, because the right numbers depend on the product, the site and the money tied up. What it offers is the logic.</p>",
+        "zh": "<p>紧固件库存的表现与大多数库房物品不同。螺栓不会在纸箱上印的某个日期过期，但它会老化。涂层在存放中磨损，有时会风化，油会变干或流淌，纸箱在潮湿空气中变软，标签脱落，而最危险的是，来自不同批次的零件被混在一起。一个库房里有十个货架的紧固件无人能够追溯，它的价值低于库存清单所显示的，因为只要某个批次第一次受到质疑，整个货架就会一起受到质疑。</p><p>先进先出，通常简称 FIFO，是最简单的补救办法。规则是最老的批次先出，使库存不会在较新批次被使用时一直放着。这听起来微不足道，实际中却常常失效，原因很简单：库房没有可靠的方法知道哪个批次更老。因此，FIFO 不只是一条拣货规则。它依赖于批次标识、使各批次分开的库位，以及一套让旧批次成为最容易拣取的那一个的例行做法。</p><p>问题的另一半是不动的库存。呆滞品占用资金和空间，而且因为会老化，它们是最终被需要时最可能通不过检验的那些。库房需要有一套判断何时算呆滞的方法，以及一组处置它的路径。</p><p>本文涵盖批次标识、库位与拣货顺序、涂层件和热处理件的存放时间风险、判定库存呆滞所用的维度，以及处置路径：转用、改制、折价和报废。文中不给出库存天数阈值，也不给出周转率数字，因为合适的数字取决于产品、场地和被占用的资金。本文提供的是逻辑。</p>"
+      }
+    },
+    {
+      "id": "batch-identification",
+      "heading": {
+        "en": "Batch identification: the lot number has to survive the store",
+        "zh": "批次标识：批号必须在库房里活下来"
+      },
+      "body": {
+        "en": "<p>FIFO begins at the door. If the lot number is not captured when the goods are received, nothing downstream can rely on it.</p><h3>At receiving</h3><ul><li>Record the lot number from the carton label against the delivery, the date received and the location put away. Photograph the label of each pallet.</li><li>Compare the lot number with the mill test certificate and the dimensional report, as our labelling guide explains. A mismatch is dealt with at the door.</li><li>Receive each delivery as its own lot, even if the product and size are the same as stock already on the shelf. Never top up an open carton from a new delivery.</li></ul><h3>In the store</h3><ul><li>Keep the original carton as the unit of storage whenever possible. The label is on the carton, and the carton is the evidence.</li><li>When a carton is opened, mark it with the opening date and keep it with its lot, and ideally keep opened cartons in a separate, marked zone.</li><li>Never decant mixed lots into a bin. A bin of loose bolts without a lot number is stock of unknown origin, and the safest course is to treat it as such.</li><li>Use a consistent card or label on each location: item, size, coating, lot, received date, quantity.</li></ul><h3>Issue</h3><p>Record the lot issued, to which job and on which date. This is the record that lets a site later say which lot sits in which joint. If a lot is ever questioned, the issue record shows where it went and what can be recalled.</p><h3>Retained samples</h3><p>Keep a few unopened pieces from each lot where the product is critical. They are useful for comparison if a later problem arises.</p><p>The system need not be electronic. A paper card and a discipline of filling it in work better than software that nobody updates. In a store with an unreliable network, paper is often the more reliable record.</p>",
+        "zh": "<p>FIFO 从门口开始。如果收货时没有记录批号，下游的一切都无法依赖它。</p><h3>收货时</h3><ul><li>把纸箱标签上的批号，与交货、收货日期和上架位置对应记录下来。给每个托盘的标签拍照。</li><li>把批号与材质证明书和尺寸检验报告核对，我们的标签指南对此有说明。不一致的情况在门口处理。</li><li>每次交货作为独立的批次接收，即使产品和规格与货架上已有的库存相同。绝不要用新到的货给已开封的纸箱补货。</li></ul><h3>在库房里</h3><ul><li>尽可能保留原纸箱作为存放单元。标签在纸箱上，纸箱就是证据。</li><li>当纸箱被打开时，标上开封日期并与其批次放在一起，最好把已开封的纸箱放在单独的、有标识的区域。</li><li>绝不要把混批的货倒进同一个料箱。一个没有批号的散装螺栓料箱，是来源不明的库存，最稳妥的办法就是把它当作来源不明的库存。</li><li>在每个库位上使用统一的卡片或标签：品项、规格、涂层、批号、收货日期、数量。</li></ul><h3>发料</h3><p>记录发出的批次、用于哪项工作以及日期。这份记录使工地日后能说出哪个批次装在哪个连接上。如果某个批次受到质疑，发料记录显示它去了哪里、可以召回什么。</p><h3>留样</h3><p>对于关键产品，从每个批次保留几件未开封的样品。如果日后出现问题，它们对比较很有用。</p><p>系统不必是电子的。一张纸质卡片加上填写它的纪律，比没有人更新的软件更好用。在网络不可靠的库房里，纸质记录往往是更可靠的记录。</p>"
+      }
+    },
+    {
+      "id": "locations-picking",
+      "heading": {
+        "en": "Locations and picking order that make FIFO the easy path",
+        "zh": "让 FIFO 成为最省力路径的库位与拣货顺序"
+      },
+      "body": {
+        "en": "<p>A rule that depends on people remembering to go to the back of a shelf will be broken. The layout should make the right action the easy one.</p><h3>Give each lot its own place</h3><p>One location per lot, not one location per item. If two lots of the same bolt sit in one place, one will be buried behind the other. Where the store cannot afford a location per lot, divide a location clearly with a marker and label each part.</p><h3>Flow design</h3><ul><li>Flow racks or shelves loaded from the back and picked from the front let the old stock move forward naturally.</li><li>On a plain shelf, put new stock behind or beside the old, and mark the old lot as pick-first with a visible tag.</li><li>On pallet racking, keep one pallet per lot per bay, and use a floor marker for the pick-first pallet.</li><li>Keep a clear aisle, since pallets pushed into a corner become permanent stock.</li></ul><h3>Picking order</h3><p>The pick sheet should name the lot as well as the item. A picker who is told only to bring a size will take the nearest carton. A pick sheet that says size, coating and lot in order removes the choice.</p><h3>Exceptions to written rules</h3><p>FIFO is not absolute. Sometimes a job requires a specific lot, because the documents for a certain delivery were tied to the project, or because a joint must use parts from one lot. Record the exception. Sometimes the oldest lot has an open question and must not be issued until it is resolved. Mark such stock as on hold, with a visible tag and a record of why.</p><h3>Separate zones</h3><ul><li>A zone for receiving and inspection, where stock waits before put-away.</li><li>A zone for quarantine, for anything doubtful, damaged or on hold.</li><li>A zone for returns, so that parts brought back from site never rejoin the shelf unchecked.</li></ul><h3>Environment</h3><p>Keep cartons off the floor and away from walls and from leaks. The rainy season, from November to March, raises the humidity and the risk of wet cartons, and our humidity guide covers the corridor conditions. A good location system in a wet shed is still a wet shed.</p>",
+        "zh": "<p>依赖人们记得走到货架后面去的规则，是会被打破的。布局应当让正确的做法成为最省力的做法。</p><h3>给每个批次自己的位置</h3><p>一个批次一个库位，而不是一个品项一个库位。如果同一种螺栓的两个批次放在同一个位置，一个就会被埋在另一个后面。库房负担不起每批一个库位时，要用标记明确地分隔库位，并给每一部分贴标。</p><h3>流向设计</h3><ul><li>从后面装货、从前面取货的流利式货架，让旧库存自然前移。</li><li>在普通货架上，把新库存放在旧库存的后面或旁边，并用醒目的标牌把旧批次标为优先拣取。</li><li>在托盘货架上，每个货位每个批次一个托盘，并用地面标记指示优先拣取的托盘。</li><li>保持通道畅通，因为被推到角落的托盘会变成永久库存。</li></ul><h3>拣货顺序</h3><p>拣货单应当写明批号，而不只是品项。只被告知要拿某个规格的拣货员，会拿最近的那个纸箱。依次写明规格、涂层和批号的拣货单，则消除了选择。</p><h3>书面规则的例外</h3><p>FIFO 不是绝对的。有时某项工作需要某个特定批次，因为某次交货的文件与项目绑定，或者某个连接必须使用同一批次的零件。要记录这种例外。有时最老的批次还有未决问题，在解决之前不得发放。要把这类库存标为冻结，用醒目的标牌并记录原因。</p><h3>分区</h3><ul><li>收货与检验区，库存在上架前等候于此。</li><li>隔离区，用于任何有疑问、受损或被冻结的货物。</li><li>退货区，使从工地退回的零件绝不会未经检查就重回货架。</li></ul><h3>环境</h3><p>让纸箱离开地面，并远离墙壁和漏水处。11 月至 3 月的雨季会提高湿度和纸箱受潮的风险，我们的湿度控制指南介绍了走廊上的情况。在潮湿棚屋里，再好的库位系统也仍然是一个潮湿的棚屋。</p>"
+      }
+    },
+    {
+      "id": "storage-time-risk",
+      "heading": {
+        "en": "Storage-time risk: coated parts and heat-treated parts",
+        "zh": "存放时间风险：涂层件与热处理件"
+      },
+      "body": {
+        "en": "<p>Time in storage is not neutral. Some products tolerate a long shelf life, and others do not, and a store should know which is which.</p><h3>Coated parts</h3><ul><li>Zinc coatings can develop white corrosion products in damp air. Light white deposits are cosmetic in some uses and a concern in others, and the decision belongs to the engineer.</li><li>Oiled or waxed finishes can dry, run or collect dust, and a sticky carton attracts moisture.</li><li>Thicker coatings sit more roughly on threads, and they can chip in repeated handling, so a lot that has been moved around several times is more likely to show damage.</li><li>Zinc flake systems are usually more stable, and the label or data sheet should say what storage conditions are expected.</li><li>Mixed coating systems on one shelf make errors easy.</li></ul><h3>Heat-treated and hardened parts</h3><ul><li>The main risk is not that the heat treatment fades. It is that surface rust forms and attacks thread roots, especially on bare or lightly oiled parts.</li><li>Parts that were plated and then stored can show hydrogen-related problems in service if the original route was poor, and a long shelf life does not remove the issue.</li><li>Parts that have been held, disturbed or returned from site often lose their original packing and labels, and so their trace.</li></ul><h3>Packaging and environment</h3><p>Sealed bags or inner wrappers that protect against moisture are useful, and so are desiccants where the store supports them. A carton that has been wet and dried is a warning sign, even if the contents look fine.</p><h3>What a store should do</h3><ul><li>Note on the location label the date of receipt, so that age is visible.</li><li>Inspect stock periodically by a simple routine: open a sample carton from the oldest lots, look for rust, white deposits, damaged threads and loose coating, and record the result. We do not state a period, because it depends on the site.</li><li>Before issuing stock that has been stored for a long time, check it again at the door of the store, not on site.</li><li>Ask the supplier what storage condition the finish expects.</li></ul><p>No stock should be issued because it is the oldest. It should be issued because it is the oldest and still fit for use. FIFO rotates stock. Inspection decides whether the old stock is still stock.</p>",
+        "zh": "<p>存放的时间不是中性的。有些产品能承受很长的货架期，有些则不能，库房应当知道哪个是哪个。</p><h3>涂层件</h3><ul><li>锌涂层在潮湿空气中可能出现白色腐蚀产物。轻微的白色沉积物在有些用途中只是外观问题，在另一些用途中则令人担忧，决定权属于工程师。</li><li>涂油或打蜡的表面可能变干、流淌或沾灰，发黏的纸箱会吸引水分。</li><li>较厚的涂层在螺纹上较粗糙，在反复搬运中可能崩落，因此被多次搬动的批次更可能出现损伤。</li><li>锌铝片体系通常更稳定，标签或数据表应说明预期的存放条件。</li><li>同一货架上混放多种涂层体系，很容易出错。</li></ul><h3>热处理件与淬硬件</h3><ul><li>主要风险不是热处理效果消退，而是表面生锈并侵蚀螺纹牙底，特别是裸件或轻微涂油的零件。</li><li>经过电镀后存放的零件，如果原始路线不好，在使用中可能出现与氢有关的问题，货架期长并不会消除这个问题。</li><li>被搁置、被翻动或从工地退回的零件，常常失去原有的包装和标签，从而失去可追溯性。</li></ul><h3>包装与环境</h3><p>防潮的密封袋或内包装是有用的，库房条件允许时干燥剂也是。受过潮后又干燥的纸箱是一个警告信号，即使里面的东西看上去没问题。</p><h3>库房应当做什么</h3><ul><li>在库位标签上标注收货日期，使库龄一目了然。</li><li>通过简单的程序定期检查库存：从最老批次中打开一个样品纸箱，查看是否有锈蚀、白色沉积物、受损螺纹和松脱的涂层，并记录结果。我们不给出周期，因为它取决于现场。</li><li>发放长期存放的库存之前，在库房门口再次检查，而不是在工地检查。</li><li>询问供应商，该表面处理预期的存放条件。</li></ul><p>不应当仅仅因为最老就发放库存，而应当因为它最老并且仍适用才发放。FIFO 轮换库存，检查则决定旧库存是否仍然是库存。</p>"
+      }
+    },
+    {
+      "id": "slow-moving",
+      "heading": {
+        "en": "Deciding that stock is slow-moving",
+        "zh": "判定库存呆滞的维度"
+      },
+      "body": {
+        "en": "<p>A single measure, such as nothing issued for a long time, is a poor test, because it treats a rarely used critical spare the same as a surplus item. A sound decision combines several dimensions. We do not give day counts or turnover ratios, because they depend on the product, the site and the cost of holding. The structure is what matters.</p><h3>Dimension one: movement</h3><p>How long since the last issue, how that compares with the usual pattern for this item, and whether demand is genuinely absent or merely irregular. Items that are bought for planned shutdowns may be quiet for long periods and still be right to hold.</p><h3>Dimension two: how general the size is</h3><p>A common size in a common grade can be used by many jobs and is easy to place. A special length, a special coating or a project-specific grade has only a few possible users. The narrower the use, the sooner the item should be reviewed.</p><h3>Dimension three: project status</h3><p>Stock bought for a project that has ended, been cancelled or been redesigned is a different case from stock with live demand. Check with the project team. This is the most common source of surplus, and often the first clear sign.</p><h3>Dimension four: condition and traceability</h3><p>Stock that has lost its label, shows corrosion or has mixed lots is a candidate for review regardless of movement.</p><h3>Dimension five: holding cost and risk</h3><p>Space, handling, loss, the money tied up and the risk of failing inspection when it is finally needed.</p><h3>Using the dimensions</h3><ul><li>Review on a fixed rhythm, such as at each stock count, and record the decision.</li><li>Classify items into groups, for example normal, watch and slow-moving, and give each group a defined action.</li><li>Require a named person to confirm any item before it is written off.</li><li>Keep a short written reason with each classification, so that the next reviewer sees how it was reached.</li></ul><p>Treat the label slow-moving as a prompt for a decision and not as a verdict. Some items are right to keep, and the point is that the keeping is chosen and recorded.</p>",
+        "zh": "<p>单一的衡量标准，例如很长时间没有发料，是一种糟糕的检验，因为它把很少使用的关键备件与过剩品同等对待。可靠的判断结合多个维度。我们不给出天数或周转率，因为它们取决于产品、场地和持有成本。重要的是结构。</p><h3>维度一：流动</h3><p>自上次发料以来过了多久，这与该品项的通常模式相比如何，需求是真的不存在，还是只是不规律。为计划停机而采购的品项，可能长时间无动静，持有它仍然是对的。</p><h3>维度二：规格的通用程度</h3><p>常见规格、常见等级的品项可被许多工作使用，容易找到出路。特殊长度、特殊涂层或项目专用等级的品项，只有少数潜在用户。用途越窄，就越应当尽早审视该品项。</p><h3>维度三：项目状态</h3><p>为已经结束、被取消或被重新设计的项目采购的库存，与有现实需求的库存是不同的情形。要向项目团队核实。这是过剩库存最常见的来源，往往也是最先出现的明确信号。</p><h3>维度四：状况与可追溯性</h3><p>已经失去标签、出现腐蚀或混批的库存，无论流动情况如何，都是需要审视的候选。</p><h3>维度五：持有成本与风险</h3><p>场地、搬运、损耗、被占用的资金，以及最终需要时通不过检验的风险。</p><h3>如何使用这些维度</h3><ul><li>按固定节奏审视，例如每次盘点时，并记录决定。</li><li>把品项分成几个组，例如正常、观察和呆滞，并给每组规定动作。</li><li>要求由指定的人在核销之前确认任何品项。</li><li>为每次分类保留一条简短的书面理由，使下一位审视者能看到它是如何得出的。</li></ul><p>把“呆滞”这一标签当作决策的提示，而不是判决。有些品项保留是对的，关键在于保留是被选择并记录的。</p>"
+      }
+    },
+    {
+      "id": "disposal-paths",
+      "heading": {
+        "en": "Disposal paths: reuse, rework, discount or scrap",
+        "zh": "处置路径：转用、改制、折价或报废"
+      },
+      "body": {
+        "en": "<p>Once stock is judged slow-moving, the question is what to do with it. Four routes cover most cases, and each has conditions.</p><h3>Reuse</h3><p>Move the item to another job, project or site where it fits. The conditions are that the lot is identifiable, the documents are available, and the new use is within what the product was bought for. Reuse across projects may need the engineer's agreement, since a project specification may require documents tied to that project. Parts that cannot show their lot should not go into critical joints.</p><h3>Rework</h3><p>Change the item to another form: cut a threaded rod to length, re-thread, re-coat or sort out good pieces from damaged ones. The conditions are that the rework is possible without harming properties, that someone competent carries it out, and that the result is inspected and documented as a new item. Reworking hardened or plated parts, or re-coating them, raises the hydrogen and property questions covered in our other guides, so seek advice before doing it. Rework that destroys traceability, for example by mixing lots, converts stock into scrap in all but name.</p><h3>Discount</h3><p>Sell the stock at a reduced price to a buyer whose use is less demanding, such as general non-structural use. The conditions are honesty about the condition and the missing documents, a record of the sale, and a decision that the part is not safety-critical. A discount does not turn an unidentified bolt into a structural one. Do not sell unlabelled stock as documented material, whatever the buyer asks.</p><h3>Scrap</h3><p>Remove the item from stock and send it to scrap or recycling. The conditions are written approval, a record of what was scrapped and why, and control so that the parts do not reappear on the market. Mark or cut parts where there is any risk of reuse. Steel recovers value as scrap, and a documented scrap decision is cheaper than a failed joint.</p><h3>Choosing</h3><p>Ask in order: can it be used as it is, can it be made usable, can it be sold honestly, and only then, scrap. Do not leave stock in a corner as a fifth option. Unmanaged stock keeps costing money and gets worse.</p><h3>Learning from the surplus</h3><p>Each disposal decision should feed back into purchasing. Why was too much bought? Was the project change not communicated? Was a minimum order quantity too high? Was a special coating chosen where a standard one would have served? Our min-max replenishment guide shows how a store can set levels that reduce the problem.</p>",
+        "zh": "<p>一旦库存被判定为呆滞，问题就是怎么处理它。四条路径涵盖大多数情形，每一条都有条件。</p><h3>转用</h3><p>把品项转到适合它的其他工作、项目或场地。条件是批次可识别、文件齐全，并且新的用途在该产品采购目的范围之内。跨项目转用可能需要工程师同意，因为项目规格书可能要求文件与该项目绑定。无法证明所属批次的零件不应进入关键连接。</p><h3>改制</h3><p>把品项改成另一种形态：把螺纹杆切割到长度、重新套丝、重新涂覆，或者从受损件中分拣出好件。条件是改制在不损害性能的前提下可行、由有能力的人来做，并且结果作为新品项被检验和形成文件。对淬硬件或电镀件的改制或重新涂覆，会带来我们其他指南中所讨论的氢脆和性能问题，因此做之前应先征求意见。破坏可追溯性的改制，例如混批，实际上是把库存变成废料。</p><h3>折价</h3><p>以较低的价格把库存卖给用途要求较低的买方，例如一般的非结构用途。条件是对状况和缺失的文件如实说明、保留销售记录，并且判定该零件不是安全关键件。折价不会把一颗无法识别的螺栓变成结构用螺栓。无论买方怎么要求，都不要把没有标签的库存当作有文件的材料出售。</p><h3>报废</h3><p>把品项从库存中移出，送去报废或回收。条件是书面批准、报废了什么以及原因的记录，以及控制措施，使这些零件不会重新流入市场。在有任何再利用风险的地方，要给零件打标记或切断。钢材作为废料可以回收价值，而有文件记录的报废决定，比一个失效的连接便宜。</p><h3>如何选择</h3><p>依次提问：能否原样使用，能否使其可用，能否如实出售，最后才是报废。不要把库存放在角落里当作第五种选择。无人管理的库存会继续花钱并变得更糟。</p><h3>从过剩中学习</h3><p>每一个处置决定都应当反馈到采购。为什么买多了？项目变更是否没有传达？最小订货量是否过高？是否在标准涂层就够用的地方选用了特殊涂层？我们关于最小最大补货的指南，说明了库房如何设定能减少这一问题的水平。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>For stock control, we help in the ways that sit with us. We print the lot number on every carton, and keep it the same on the packing list, the mill test certificate and the dimensional inspection report, so that a store can set up FIFO from the moment of receipt. We will tell you, on request, which coating system your order carries and what storage condition we would expect it to need. Where a buyer asks for staged deliveries, we separate the lots and the documents so that each stage can be received and stored as its own lot.</p><p>We do not state stock-day thresholds, turnover figures or a shelf-life period in this article, because they depend on the site and the product. We do not accept returned stock without checking it against our records, and we do not give a view on a lot that has lost its label. We do not promise shipping dates, and we do not give prices in articles.</p><p>A short brief helps us plan with you:</p><ul><li>the items and sizes you hold or expect to hold;</li><li>the coating and finish of each;</li><li>the delivery pattern: single or staged;</li><li>the storage conditions at your site, especially in the rainy season.</li></ul><p>Send it with your enquiry and we will confirm how we propose to mark and separate the lots.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在库存控制方面，我们以属于我们职责的方式提供帮助。我们在每个纸箱上印制批号，并使其在装箱单、材质证明书和尺寸检验报告上保持一致，使库房从收货的那一刻起就能建立 FIFO。我们会应要求告诉您，您的订单带有哪种涂层体系，以及我们预期它需要什么样的存放条件。当买方要求分批交货时，我们会把批次和文件分开，使每一批都可以作为独立批次被接收和存放。</p><p>本文不给出库存天数阈值、周转率或货架期，因为它们取决于现场和产品。我们不会在未对照我们记录核对的情况下接受退回的库存，也不会对已经失去标签的批次发表意见。我们不承诺出货日期，也不在文章中给出价格。</p><p>一份简短的说明有助于我们与您一起规划：</p><ul><li>您持有或预期持有的品项和规格；</li><li>每一项的涂层和表面处理；</li><li>交货方式：一次或分批；</li><li>您现场的存放条件，特别是雨季。</li></ul><p>把它与您的询价一起发给我们，我们会确认我们建议如何标记和分隔批次。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-storage-handling-guide/\">fastener storage and handling guide</a>, the <a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">min-max replenishment guide</a> and the <a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">corridor humidity control guide</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-storage-handling-guide/\">紧固件存储与搬运指南</a>、<a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">最小最大补货指南</a>以及<a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">走廊湿度控制指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-storage-handling-guide",
+    "mine-store-fastener-min-max-replenishment-2026",
+    "fastener-storage-humidity-control-africa-corridor-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Setting up a store for fasteners? Tell us the items, finishes and delivery pattern, and we will confirm how we mark and separate lots so first-in-first-out works from receipt.",
+      "zh": "正在为紧固件设置库房？告诉我们品项、表面处理和交货方式，我们会确认如何标记和分隔批次，使先进先出从收货起就能运转。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

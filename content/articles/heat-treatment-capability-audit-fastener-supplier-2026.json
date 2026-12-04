@@ -1,0 +1,187 @@
+{
+  "slug": "heat-treatment-capability-audit-fastener-supplier-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-steel-1.jpg",
+  "imageAlt": {
+    "en": "Hardened fasteners leaving a heat treatment line during a supplier audit",
+    "zh": "供应商审核期间，淬硬紧固件从热处理线上下来"
+  },
+  "title": {
+    "en": "Auditing a Fastener Supplier's Heat Treatment Capability",
+    "zh": "怎么审供应商的热处理能力",
+    "es": "Cómo auditar la capacidad de tratamiento térmico de un proveedor",
+    "fr": "Auditer la capacité de traitement thermique d'un fournisseur",
+    "pt": "Como auditar a capacidade de tratamento térmico de um fornecedor",
+    "ar": "كيف تدقق قدرة المورد على المعالجة الحرارية للمثبتات",
+    "ru": "Как проверить возможности термообработки поставщика крепежа",
+    "ja": "ファスナー供給者の熱処理能力を監査する方法",
+    "de": "Wärmebehandlung beim Schraubenlieferanten auditieren",
+    "hi": "फास्टनर आपूर्तिकर्ता की हीट ट्रीटमेंट क्षमता का ऑडिट कैसे करें"
+  },
+  "description": {
+    "en": "An auditor's guide to heat treatment at a fastener supplier: furnace types, batch records, hardness check logic, decarburisation, rework and subcontracted furnaces. No process numbers given.",
+    "zh": "面向审核员的紧固件供应商热处理审核指南：炉型与装炉、炉批记录、硬度检查逻辑、脱碳增碳、返工与外协热处理控制，不提供任何工艺数值。",
+    "es": "Guía de auditor sobre el tratamiento térmico en un proveedor de fijaciones: tipos de horno, registros de lote, lógica de ensayos de dureza, descarburación, retrabajo y hornos subcontratados. Sin valores de proceso.",
+    "fr": "Guide d'audit du traitement thermique chez un fournisseur de fixations : types de fours, registres de charge, logique des essais de dureté, décarburation, reprise et fours sous-traités. Sans valeurs de procédé.",
+    "pt": "Guia de auditoria do tratamento térmico num fornecedor de fixadores: tipos de forno, registos de lote, lógica dos ensaios de dureza, descarbonetação, retrabalho e fornos subcontratados. Sem valores de processo.",
+    "ar": "دليل مدقق للمعالجة الحرارية لدى مورد المثبتات: أنواع الأفران وسجلات الدفعات ومنطق فحوص الصلادة وإزالة الكربون وإعادة المعالجة والأفران المتعاقد عليها. دون أي قيم للعملية.",
+    "ru": "Руководство аудитора по термообработке у поставщика крепежа: типы печей, протоколы садок, логика контроля твёрдости, обезуглероживание, переделка и субподрядные печи. Без числовых режимов.",
+    "ja": "ファスナー供給者の熱処理を監査する手引き：炉の種類、バッチ記録、硬さ検査の考え方、脱炭と浸炭、再処理、外注熱処理の管理。工程の数値は記載しません。",
+    "de": "Auditleitfaden zur Wärmebehandlung beim Schraubenlieferanten: Ofentypen, Chargenprotokolle, Logik der Härteprüfung, Entkohlung, Nacharbeit und Lohnhärtung. Ohne Prozesszahlen.",
+    "hi": "फास्टनर आपूर्तिकर्ता में हीट ट्रीटमेंट के लिए ऑडिटर गाइड: भट्ठी के प्रकार, बैच रिकॉर्ड, कठोरता जाँच का तर्क, डीकार्बराइज़ेशन, पुनः कार्य और आउटसोर्स भट्ठियाँ। प्रक्रिया संख्याएँ नहीं दी गई हैं।"
+  },
+  "metaDescription": {
+    "en": "Furnace types, batch records, hardness check logic, decarburisation risk, rework rules and subcontracted heat treatment: what to ask in a supplier audit.",
+    "zh": "炉型、炉批记录、硬度检查逻辑、脱碳风险、返工规则与外协热处理：审核供应商热处理能力时该问什么、要什么记录。",
+    "es": "Tipos de horno, registros de lote, lógica de ensayos de dureza, riesgo de descarburación, reglas de retrabajo y tratamiento térmico subcontratado: qué preguntar al auditar un proveedor.",
+    "fr": "Types de fours, registres de charge, logique des essais de dureté, risque de décarburation, règles de reprise et traitement thermique sous-traité : quoi demander lors d'un audit fournisseur.",
+    "pt": "Tipos de forno, registos de lote, lógica dos ensaios de dureza, risco de descarbonetação, regras de retrabalho e tratamento térmico subcontratado: o que perguntar ao auditar um fornecedor.",
+    "ar": "أنواع الأفران وسجلات الدفعات ومنطق فحوص الصلادة وخطر إزالة الكربون وقواعد إعادة المعالجة والمعالجة الحرارية المتعاقد عليها: ما الذي يُسأل عند تدقيق المورد.",
+    "ru": "Типы печей, протоколы садок, логика контроля твёрдости, риск обезуглероживания, правила переделки и субподрядная термообработка: что спрашивать при аудите поставщика.",
+    "ja": "炉の種類、バッチ記録、硬さ検査の考え方、脱炭リスク、再処理の規則、外注熱処理：供給者監査で何を確認すべきかを整理します。",
+    "de": "Ofentypen, Chargenprotokolle, Logik der Härteprüfung, Entkohlungsrisiko, Nacharbeitsregeln und Lohnhärtung: Was beim Lieferantenaudit zu fragen ist.",
+    "hi": "भट्ठी के प्रकार, बैच रिकॉर्ड, कठोरता जाँच का तर्क, डीकार्बराइज़ेशन जोखिम, पुनः कार्य के नियम और आउटसोर्स हीट ट्रीटमेंट: आपूर्तिकर्ता ऑडिट में क्या पूछें।"
+  },
+  "keywords": "fastener heat treatment audit, supplier audit bolts, furnace batch record, decarburisation fasteners, hardness test sampling logic, subcontracted heat treatment",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why heat treatment is the step you cannot see in the finished bolt",
+        "zh": "为什么热处理是成品螺栓上看不见的那一步"
+      },
+      "body": {
+        "en": "<p>A hardened bolt gets most of its strength from one operation: heat treatment. Cold heading shapes the head and thread rolling forms the thread, and both can be checked with a gauge. Heat treatment changes the internal structure of the steel, and the result cannot be seen on the pallet. Two bolts with the same markings, the same dimensions and the same coating can differ widely in how they behave under load, and the difference lies in what happened in the furnace.</p><p>That is why a supplier audit should spend real time on this step. A buyer cannot measure strength by looking. What a buyer can do is understand how the furnace is run, how loads are identified, what records are kept, how the results are checked, and what happens when something goes wrong. A supplier who runs a controlled process leaves a trail of records. A supplier who does not, leaves explanations.</p><p>This guide is written for the buyer or auditor who is not a metallurgist and needs to know what to look at, what to ask and what records to request. It covers furnace types and charging, batch records and traceability, the logic of hardness checks and their frequency, surface defects known as decarburisation and carburisation, rework and second heat treatment, and the control of subcontracted heat treatment.</p><p>We deliberately give no hardness values, no temperatures and no holding times. Those depend on the steel, the property class and the furnace, and they belong to the supplier's process specification and the product standard. An article that quoted them would invite a buyer to judge a process by a number copied from the wrong place. The questions in this guide are the useful part.</p>",
+        "zh": "<p>淬硬螺栓的大部分强度来自一道工序：热处理。冷镦成形头部，搓丝成形螺纹，两者都可以用量规检查。热处理改变的是钢材的内部组织，其结果在托盘上是看不见的。两颗标记相同、尺寸相同、涂层相同的螺栓，在承载时的表现可能相差很大，而差别就在炉子里发生的事情上。</p><p>这就是为什么供应商审核应当在这一步上花足够的时间。买方无法靠看来测量强度。买方能够做的，是了解炉子如何运行、炉料如何标识、保留哪些记录、结果如何检查，以及出了问题怎么办。运行受控工艺的供应商，会留下一串记录。不这样做的供应商，留下的是解释。</p><p>本文写给不是金相专家、但需要知道看什么、问什么、索要什么记录的买方或审核员。内容涵盖炉型与装炉方式、炉批记录与可追溯性、硬度检查的逻辑及其频次的确定、称为脱碳和增碳的表面缺陷、返工与二次热处理，以及外协热处理的控制。</p><p>我们有意不给出任何硬度数值、温度或保温时间。这些取决于钢材、性能等级和炉子，属于供应商的工艺规范和产品标准。如果文章引用了它们，就会诱使买方按从错误地方抄来的数字去评判工艺。本文中的问题才是有用的部分。</p>"
+      }
+    },
+    {
+      "id": "furnace-loading",
+      "heading": {
+        "en": "Furnace types and how the load is charged",
+        "zh": "炉型与装炉方式"
+      },
+      "body": {
+        "en": "<p>Start the audit on the floor, with the furnace itself. The kind of furnace and the way parts are loaded decide how uniform the treatment can be.</p><h3>Furnace types you may meet</h3><ul><li>Continuous furnaces, in which parts travel on a belt or through zones. They suit high volumes of small and medium fasteners, and the process is steady as long as the belt speed and zone settings are controlled.</li><li>Batch or box furnaces, in which a fixed load is treated and removed. They suit larger parts, lower volumes and special items, and each load is a separate event.</li><li>Controlled-atmosphere furnaces, which protect the surface from the air during heating. The atmosphere is what keeps the surface chemistry stable, and it needs monitoring.</li><li>Quench and temper lines, where the part is hardened by rapid cooling in a medium and then tempered to reach its final property.</li></ul><p>Ask which equipment will treat your order, not which equipment the plant owns.</p><h3>What to look at in loading</h3><ul><li>Is the load spread so that every part sees the same conditions, or heaped so that parts at the centre of the pile lag behind those on the outside?</li><li>Is there a limit on the amount placed in one load, written down and respected?</li><li>Are different sizes or grades ever mixed in one load? Mixing is a red flag, because parts of different thickness heat at different rates.</li><li>How is the load identified, and does the identity travel with it through the furnace, the quench and the temper?</li><li>How are controls checked: calibrated thermocouples, an instrument check schedule, and records of the last check?</li></ul><p>A furnace that is poorly loaded cannot be rescued by a good procedure on paper. Watch a load being charged, and compare what you see with what the procedure says. Note any difference, because it shows how closely the plant follows its own rules.</p>",
+        "zh": "<p>审核从车间里的炉子本身开始。炉型和零件的装炉方式，决定了处理能够多均匀。</p><h3>您可能遇到的炉型</h3><ul><li>连续炉，零件在网带上或穿过各个区域。适合大批量的小型和中型紧固件，只要网带速度和各区设定受控，过程就是稳定的。</li><li>批式炉或箱式炉，固定的一炉料被处理并取出。适合较大的零件、较小批量和特殊品项，每一炉都是独立的事件。</li><li>可控气氛炉，在加热时保护表面不受空气影响。气氛使表面化学成分保持稳定，需要监控。</li><li>淬火回火线，零件在介质中快速冷却而硬化，然后回火以达到最终性能。</li></ul><p>要问的是哪台设备会处理您的订单，而不是工厂拥有哪些设备。</p><h3>装炉时看什么</h3><ul><li>炉料是摊开使每个零件承受相同条件，还是堆成一堆，使堆中心的零件落后于外层的零件？</li><li>一炉可放置的数量是否有限制，是否写明并得到遵守？</li><li>不同规格或等级是否曾混在同一炉中？混炉是危险信号，因为不同厚度的零件升温速度不同。</li><li>炉料如何标识，这种标识是否随它经过加热炉、淬火和回火而保持？</li><li>控制如何校核：校准过的热电偶、仪表检查计划，以及最近一次检查的记录？</li></ul><p>装炉不当的炉子，不能靠纸面上的好程序来挽救。要观察一炉料的装入，并把所见与程序所写对照。记下任何差异，因为它显示了工厂遵循自己规则的程度。</p>"
+      }
+    },
+    {
+      "id": "batch-records",
+      "heading": {
+        "en": "Batch records and traceability from furnace to carton",
+        "zh": "炉批记录与从炉到纸箱的可追溯性"
+      },
+      "body": {
+        "en": "<p>A heat treatment batch record is the document that proves a specific load was treated in a specific way. Without it, the claim that parts were hardened properly is an assertion.</p><h3>What a good record contains</h3><ul><li>The furnace or line used, the date and the operator.</li><li>The product: size, standard, property class and the steel heat or lot that was loaded.</li><li>The quantity, and the load identity or number.</li><li>The settings used and the readings taken during the run, such as zone settings, belt speed or cycle parameters. The record shows them as recorded values, and a reader should be able to compare them with the process specification.</li><li>The quench medium and its condition.</li><li>The tempering record, as a separate entry.</li><li>The results of the checks made after treatment, with the signature of the person who made them.</li><li>Any deviation, alarm or stop during the run, and what was done.</li></ul><h3>How the record connects to the goods</h3><p>Ask the supplier to show you one finished lot and walk backwards. From the carton label to the lot number, from the lot number to the production record, from the production record to the heat treatment batch, from the batch to the steel heat and the mill test certificate. If the walk stops at a verbal statement, the chain is broken.</p><h3>Retention</h3><p>Ask how long records are kept and where. For a buyer, the best proof of retention is a record from an older lot, produced on request.</p><h3>Cross-check against the buyer's documents</h3><p>The lot on your mill test certificate and dimensional report should be the lot in the batch record. A discrepancy, such as a heat treatment record that shows a different size or date from the delivered lot, is a reason to ask questions.</p><p>We do not suggest what numbers should appear in the record. The standard and the supplier's process document decide that. Your job is to see that numbers were recorded, that they were checked against something, and that the record belongs to your lot.</p>",
+        "zh": "<p>热处理炉批记录，是证明某一炉料以某种方式被处理的文件。没有它，零件已被正确硬化的说法只是一种断言。</p><h3>好记录包含什么</h3><ul><li>所使用的炉子或生产线、日期和操作员。</li><li>产品：规格、标准、性能等级，以及所装炉的钢材炉号或批号。</li><li>数量，以及炉料标识或编号。</li><li>所用的设定值和运行期间的读数，例如各区设定、网带速度或周期参数。记录把它们作为记录值显示，读者应当能把它们与工艺规范对照。</li><li>淬火介质及其状态。</li><li>回火记录，作为单独的条目。</li><li>处理之后所做检查的结果，并有检查人的签名。</li><li>运行期间的任何偏差、报警或停机，以及采取的措施。</li></ul><h3>记录如何与货物关联</h3><p>请供应商给您看一个成品批次，并倒着走一遍。从纸箱标签到批号，从批号到生产记录，从生产记录到热处理炉批，从炉批到钢材炉号和材质证明书。如果这一路在口头陈述处中断，链条就是断的。</p><h3>保存期</h3><p>询问记录保存多久、保存在哪里。对买方而言，保存的最佳证明，是应要求拿出的一份较早批次的记录。</p><h3>与买方文件交叉核对</h3><p>您的材质证明书和尺寸检验报告上的批号，应当就是炉批记录中的批号。出现差异，例如热处理记录显示的规格或日期与所交付批次不同，就是提出问题的理由。</p><p>我们不建议记录中应出现什么数字，那由标准和供应商的工艺文件决定。您的任务是看到数字被记录了、被拿去与某个依据核对过，并且这份记录属于您的批次。</p>"
+      }
+    },
+    {
+      "id": "hardness-checks",
+      "heading": {
+        "en": "Hardness checks: what is tested, where and how often",
+        "zh": "硬度检查：检什么、在哪里检、多久检一次"
+      },
+      "body": {
+        "en": "<p>Hardness testing is the routine check that heat treatment worked, because hardness follows strength closely in hardened steel. It is a quick, cheap test that gives an indirect, but useful, signal.</p><h3>Where the test is made</h3><p>Ask what is tested: the head, the shank, the end face, or a section cut through the thread. A surface test and a core test can give different answers when the surface has been altered, so the plan should say which is used for which purpose. Ask for the method named in the standard, and for the test machine's calibration status.</p><h3>The logic of frequency</h3><p>There is no universal frequency, and we state none. A sensible plan ties checks to events that could change the result.</p><ul><li>The first load after a start-up, a change of product or a change of size.</li><li>After a furnace repair, a thermocouple change or a settings change.</li><li>At regular points during a long run, with the spacing set by the supplier according to how steady the process has been.</li><li>On every batch, before it is released from the furnace area.</li><li>More often after a failure, until stability is shown again.</li></ul><p>A plan that says only hardness is checked periodically is not a plan. Ask the supplier to show the written rule, the records that followed it and what the last failure was.</p><h3>What the record should show</h3><p>Lot, part, location tested, method, the reading and the acceptance limits from the standard, the tester and the date. The record should show failures as well as passes. A record in which every reading is perfect, in a plant that makes many thousands of parts, deserves a second look.</p><h3>What hardness does not tell you</h3><p>Hardness is an indicator, not proof. It does not detect every problem, such as surface damage or contamination. Mechanical tests, such as tensile and proof tests, are described in the product standard and are run at a frequency the supplier and buyer agree. Ask which are run in-house and which are sent to an outside laboratory.</p>",
+        "zh": "<p>硬度检测是检验热处理是否有效的常规手段，因为在淬硬钢中，硬度与强度密切相关。这是一种快速、廉价的试验，给出间接但有用的信号。</p><h3>在哪里检测</h3><p>询问检测的部位：头部、杆部、端面，还是穿过螺纹的剖面。当表面被改变时，表面检测和心部检测可能给出不同的答案，因此方案应当说明哪个用于哪个目的。要求提供标准中规定的方法，以及硬度计的校准状态。</p><h3>频次的逻辑</h3><p>不存在通用的频次，我们也不给出。合理的方案把检查与可能改变结果的事件联系起来。</p><ul><li>启动之后、更换产品或更换规格之后的第一炉。</li><li>炉子维修、更换热电偶或更改设定之后。</li><li>长时间运行中的定期节点，间隔由供应商根据过程的稳定程度来设定。</li><li>每一炉，在离开炉区放行之前。</li><li>出现不合格之后增加频次，直到再次证明稳定。</li></ul><p>只写“定期检查硬度”的方案，不算方案。请供应商出示书面规则、按规则形成的记录以及最近一次不合格是什么。</p><h3>记录应当显示什么</h3><p>批号、零件、检测位置、方法、读数和来自标准的验收限值、检测人和日期。记录应当既显示合格也显示不合格。在一家生产成千上万零件的工厂里，每一个读数都完美的记录，值得再看一眼。</p><h3>硬度不能告诉您什么</h3><p>硬度是指标，不是证明。它无法发现所有问题，例如表面损伤或污染。拉伸和保证载荷试验等力学试验，在产品标准中有描述，按供应商与买方约定的频次进行。询问哪些在厂内做、哪些送外部实验室。</p>"
+      }
+    },
+    {
+      "id": "decarb-carb",
+      "heading": {
+        "en": "Decarburisation and carburisation: the surface risk",
+        "zh": "脱碳与增碳：表面风险"
+      },
+      "body": {
+        "en": "<p>Heating steel in an uncontrolled atmosphere can change the carbon content at the surface. The change is small in depth and large in effect.</p><h3>Decarburisation</h3><p>Carbon leaves the surface layer, usually through contact with oxygen at high temperature. The surface becomes softer and weaker than the core, even though the core may test well. In a bolt, the surface is where fatigue cracks start and where the thread root carries its highest stress, so a decarburised thread root is a hazard. The tell-tale is a surface that tests soft while the core tests correctly, or a metallographic section that shows a pale surface layer.</p><h3>Carburisation</h3><p>Carbon enters the surface, usually when the furnace atmosphere is richer in carbon than the steel. The surface becomes harder and more brittle than intended. In a bolt that is meant to be tough, this can increase the risk of surface cracking. It can also make a fastener that tests acceptable on a core reading behave badly in service.</p><h3>How an auditor can check</h3><ul><li>Ask which atmosphere the furnace uses, how it is monitored and how often the monitoring is recorded.</li><li>Ask whether the supplier makes microscopic sections to check surface condition, how often, and who reads them.</li><li>Ask to see recent section records, with photographs where available, and the limits they are judged against, as set by the product standard.</li><li>Ask what the supplier does when a section fails: how many parts are held, how the lot is separated and what the root cause analysis found.</li><li>Ask whether the hardness tests include a surface-sensitive method.</li></ul><p>Do not accept an answer that treats these defects as rare. They are not unusual when atmosphere control slips, which is why the question deserves to be asked. A supplier with controlled atmosphere, a check routine and records of what was found has little to fear from the question. A supplier without them will tell you why the problem does not arise.</p>",
+        "zh": "<p>在不受控的气氛中加热钢材，会改变表面的含碳量。这种变化在深度上很小，在影响上却很大。</p><h3>脱碳</h3><p>碳从表面层逸出，通常是由于高温下与氧接触。表面变得比心部更软、更弱，即使心部检测结果良好。在螺栓中，表面是疲劳裂纹的起源处，螺纹牙底承受最高应力，因此牙底脱碳是一种隐患。典型的迹象是表面检测偏软而心部检测正常，或者金相剖面显示出浅色的表层。</p><h3>增碳</h3><p>碳进入表面，通常是在炉内气氛的碳势高于钢材时。表面变得比预期更硬、更脆。对于本应具有韧性的螺栓，这会增大表面开裂的风险。它还可能使一颗按心部读数检测合格的紧固件在使用中表现不佳。</p><h3>审核员如何检查</h3><ul><li>询问炉子使用哪种气氛、如何监控、监控记录的频次如何。</li><li>询问供应商是否制作显微剖面来检查表面状况、多久做一次、由谁来读。</li><li>要求查看近期的剖面记录，有照片的话一并查看，以及判定所依据的限值，限值由产品标准设定。</li><li>询问当剖面不合格时供应商怎么做：隔离多少零件、如何分开批次，以及根本原因分析发现了什么。</li><li>询问硬度检测中是否包含对表面敏感的方法。</li></ul><p>不要接受把这些缺陷说成罕见的回答。当气氛控制失灵时，它们并不少见，这正是这个问题值得一问的原因。具备受控气氛、检查程序和发现记录的供应商，不会害怕这个问题。没有这些的供应商，则会告诉您为什么这个问题不会出现。</p>"
+      }
+    },
+    {
+      "id": "rework-subcontract",
+      "heading": {
+        "en": "Rework, second heat treatment and subcontracted furnaces",
+        "zh": "返工、二次热处理与外协热处理"
+      },
+      "body": {
+        "en": "<p>Two situations deserve their own rules in an audit.</p><h3>Rework and second heat treatment</h3><p>When a load fails its check, a supplier may re-treat it. That is not always wrong, but it is never routine. Every additional heat cycle can alter the surface, change the structure and add distortion. The right questions are these.</p><ul><li>Is there a written rule on whether a failed load may be re-treated, and how many times?</li><li>Who decides, and on what evidence? A decision by the operator alone is a weak control.</li><li>Is the re-treated lot identified as such, with its own record, and tested again in full rather than on a reduced plan?</li><li>Are parts with a coating, or parts that have already been plated, ever re-treated? Plated high-strength parts raise a hydrogen question, and our guide on plated bolts describes it.</li><li>Does the buyer get told? For a critical order, a re-treated lot should be declared, not hidden.</li></ul><p>A plant that says it never re-treats anything should be asked what it does with failures. The honest answer is a scrapped or sorted lot, with the record to show it.</p><h3>Subcontracted heat treatment</h3><p>Many fastener plants send parts to an outside heat treater. This is not a problem in itself. The problem is losing control of the step. Ask:</p><ul><li>Which operations are subcontracted, to whom, and at which site?</li><li>Is the subcontractor assessed, and when was it last visited?</li><li>What records does the subcontractor return with each load: the batch record, the check results, the load identity?</li><li>How are parts identified on the way out and back, so that lots cannot be mixed?</li><li>How does the plant verify the result on return, with its own test and not only the subcontractor's paper?</li><li>Does the buyer's order permit subcontracting, and has the buyer been told?</li></ul><p>Our guide on detecting line changes and subcontracting describes the signs of work moving elsewhere without notice. Whatever the arrangement, the record for the batch belongs with the lot the buyer receives.</p>",
+        "zh": "<p>审核中有两种情形值得单独设规则。</p><h3>返工与二次热处理</h3><p>当一炉料检查不合格时，供应商可能会重新处理。这并非总是错误，但绝不是常规操作。每增加一个热循环，都可能改变表面、改变组织并增加变形。正确的问题如下。</p><ul><li>对于不合格炉料是否可以重新处理、可以几次，是否有书面规则？</li><li>谁来决定，依据什么证据？仅由操作员决定，是薄弱的控制。</li><li>重新处理的批次是否被标识为重新处理，有自己的记录，并且完整重新检验，而不是按缩减的方案检验？</li><li>带涂层的零件或已经电镀的零件，是否曾被重新处理？电镀的高强度零件会带来氢的问题，我们关于电镀螺栓的指南对此有说明。</li><li>买方是否会被告知？对于关键订单，重新处理的批次应当声明，而不是隐瞒。</li></ul><p>一家声称从不重新处理任何东西的工厂，应当被问到它如何处置不合格品。诚实的答案是报废或分选的批次，并附有记录。</p><h3>外协热处理</h3><p>许多紧固件工厂把零件送到外部热处理厂。这本身不是问题，问题在于失去对这一步的控制。要问的是：</p><ul><li>哪些工序是外协的，外协给谁，在哪个场地？</li><li>外协方是否受到评估，上一次拜访是什么时候？</li><li>外协方随每一炉料返回哪些记录：炉批记录、检查结果、炉料标识？</li><li>零件在往返途中如何标识，使批次不会混淆？</li><li>工厂如何在返回时验证结果，用自己的检验，而不仅仅是外协方的文件？</li><li>买方的订单是否允许外协，买方是否被告知？</li></ul><p>我们关于识别换线与外协的指南，介绍了工作在未经通知下转移到别处的迹象。无论采取何种安排，批次的记录都应当与买方收到的批次放在一起。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>For hardened products, we will tell you on request which steps of the route are carried out in our own production and which by a partner, and we will name the heat treatment route that applies to your order. We keep the batch record behind each lot and tie the lot number to the carton label, the mill test certificate and the dimensional inspection report. If a lot is re-treated, we say so.</p><p>We do not state hardness values, temperatures or holding times in this article, and we do not claim a process capability we cannot show in records. We also do not say that an audit visit can replace an incoming check. The two are complementary. We welcome questions of the kind this guide lists, and we would prefer to be asked them before an order than after a failure.</p><p>A short brief helps us prepare for your audit:</p><ul><li>the product, standard and property class;</li><li>whether the order involves a coating step after heat treatment;</li><li>which records you wish to see: batch records, surface section records, test machine calibration;</li><li>whether an outside laboratory will be used for any check.</li></ul><p>Send it with your enquiry and we will confirm what can be shown and when.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>对于淬硬产品，我们会应要求说明路线中哪些工序在我们自己的生产中完成、哪些由合作方完成，并说明适用于您订单的热处理路线。我们保留每个批次背后的炉批记录，并把批号与纸箱标签、材质证明书和尺寸检验报告联系起来。如果某批次被重新处理，我们会说明。</p><p>本文不给出硬度数值、温度或保温时间，我们也不声称具备无法用记录来证明的工艺能力。我们同样不认为一次审核访问可以代替到货检验，两者是互补的。我们欢迎本文所列这类问题，宁愿在下单之前被问到，也不愿在失效之后。</p><p>一份简短的说明有助于我们为您的审核做准备：</p><ul><li>产品、标准和性能等级；</li><li>订单在热处理之后是否还有涂层工序；</li><li>您希望查看哪些记录：炉批记录、表面剖面记录、硬度计校准；</li><li>是否会使用外部实验室做任何检查。</li></ul><p>把它与您的询价一起发给我们，我们会确认可以展示什么以及何时展示。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/high-strength-bolts-8-8-10-9-12-9-grade-guide/\">high-strength bolt grade guide</a>, the <a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">line change and subcontracting detection guide</a> and the <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">quality control inspection procedures</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/high-strength-bolts-8-8-10-9-12-9-grade-guide/\">高强度螺栓牌号指南</a>、<a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">换线与外协识别指南</a>以及<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "threaded-rods"
+  ],
+  "relatedArticles": [
+    "high-strength-bolts-8-8-10-9-12-9-grade-guide",
+    "supplier-line-change-subcontracting-detection-2026",
+    "fastener-quality-control-inspection-procedures"
+  ],
+  "cta": {
+    "text": {
+      "en": "Planning a supplier audit for hardened fasteners? Tell us the product, property class and records you want to see, and we will confirm what can be shown and when.",
+      "zh": "正在筹划淬硬紧固件的供应商审核？告诉我们产品、性能等级和您想查看的记录，我们会确认可以展示什么以及何时展示。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
