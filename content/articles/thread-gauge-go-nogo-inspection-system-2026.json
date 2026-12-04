@@ -1,0 +1,187 @@
+{
+  "slug": "thread-gauge-go-nogo-inspection-system-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-hardware-1.jpg",
+  "imageAlt": {
+    "en": "Threaded fasteners and gauges laid out on a bench for thread inspection",
+    "zh": "摆放在工作台上用于螺纹检验的螺纹紧固件与量规"
+  },
+  "title": {
+    "en": "Thread Gauge Inspection: Go/No-Go, 6g/6H and Wear",
+    "zh": "螺纹检验体系：通止规、6g/6H 公差带与量规磨损",
+    "es": "Inspección de roscas: calibres pasa/no pasa, 6g/6H y desgaste",
+    "fr": "Contrôle des filetages : calibres entre/n'entre pas, 6g/6H et usure",
+    "pt": "Inspeção de roscas: calibres passa/não passa, 6g/6H e desgaste",
+    "ar": "فحص الأسنان: مقاييس تمرّ/لا تمرّ و6g/6H والتآكل",
+    "ru": "Контроль резьбы: проходные и непроходные калибры, 6g/6H и износ",
+    "ja": "ねじ検査体系：通り・止まりゲージ、6g/6H公差域、ゲージ摩耗",
+    "de": "Gewindeprüfung: Gut-/Ausschusslehren, 6g/6H und Lehrenverschleiß",
+    "hi": "थ्रेड गेज निरीक्षण: गो/नो-गो, 6g/6H और गेज घिसाव"
+  },
+  "description": {
+    "en": "How go/no-go ring and plug gauges work, what 6g and 6H mean, why a nut that turns on is not proof of a good thread, and how coating and gauge wear change the result.",
+    "zh": "通止规的环规与塞规如何工作、6g 与 6H 的含义、为什么螺母能拧上并不能证明螺纹合格，以及涂层和量规磨损如何改变检验结果。",
+    "es": "Cómo funcionan los calibres de anillo y de tapón pasa/no pasa, qué significan 6g y 6H, por qué una tuerca que gira no prueba una buena rosca y cómo influyen el recubrimiento y el desgaste.",
+    "fr": "Fonctionnement des bagues et tampons entre/n'entre pas, sens de 6g et 6H, pourquoi un écrou qui tourne ne prouve pas un bon filetage, et effet du revêtement et de l'usure des calibres.",
+    "pt": "Como funcionam os calibres de anel e de tampão passa/não passa, o que significam 6g e 6H, por que uma porca que roda não prova uma boa rosca e como o revestimento e o desgaste alteram o resultado.",
+    "ar": "كيف تعمل مقاييس الحلقة والسدادة تمرّ/لا تمرّ، وما معنى 6g و6H، ولماذا لا يثبت دوران الصامولة سلامة السن، وكيف يؤثر الطلاء وتآكل المقياس في النتيجة.",
+    "ru": "Как работают калибры-кольца и пробки ПР/НЕ, что означают 6g и 6H, почему гайка, которая навинчивается, не доказывает годность резьбы, и как покрытие и износ калибра влияют на результат.",
+    "ja": "通り・止まりのリングゲージとプラグゲージの仕組み、6gと6Hの意味、ナットが回るだけでは良品の証明にならない理由、めっきとゲージ摩耗が結果に与える影響を解説します。",
+    "de": "Wie Gut-/Ausschuss-Lehrringe und -Lehrdorne funktionieren, was 6g und 6H bedeuten, warum eine drehende Mutter kein Beweis für ein gutes Gewinde ist und wie Beschichtung und Verschleiß wirken.",
+    "hi": "गो/नो-गो रिंग और प्लग गेज कैसे काम करते हैं, 6g और 6H का क्या अर्थ है, नट का चढ़ जाना अच्छे थ्रेड का प्रमाण क्यों नहीं है, और कोटिंग व गेज घिसाव परिणाम कैसे बदलते हैं।"
+  },
+  "metaDescription": {
+    "en": "Go/no-go gauging, 6g and 6H tolerance, inspection after coating, gauge wear and calibration, and the records that settle thread disputes.",
+    "zh": "通止规检验、6g 与 6H 公差带、镀层后的螺纹检验、量规磨损与校准，以及能够解决买卖双方螺纹争议的检验记录。",
+    "es": "Calibración pasa/no pasa, bandas de tolerancia 6g y 6H, inspección tras el recubrimiento, desgaste y calibración de calibres, y los registros que resuelven disputas de roscas.",
+    "fr": "Contrôle entre/n'entre pas, zones de tolérance 6g et 6H, contrôle après revêtement, usure et étalonnage des calibres, et registres qui règlent les litiges de filetage.",
+    "pt": "Calibragem passa/não passa, bandas de tolerância 6g e 6H, inspeção após revestimento, desgaste e calibração de calibres e os registos que resolvem disputas sobre roscas.",
+    "ar": "الفحص بمقاييس تمرّ/لا تمرّ، ونطاقا التفاوت 6g و6H، والفحص بعد الطلاء، وتآكل المقاييس ومعايرتها، والسجلات التي تحسم خلافات الأسنان بين المشتري والمورد.",
+    "ru": "Контроль калибрами ПР/НЕ, поля допусков 6g и 6H, проверка после покрытия, износ и поверка калибров и записи, которые снимают споры по резьбе между покупателем и поставщиком.",
+    "ja": "通り止まりゲージ検査、6gと6Hの公差域、めっき後の検査、ゲージの摩耗と校正、そして買い手と供給者のねじに関する紛争を解決する記録を整理します。",
+    "de": "Prüfung mit Gut-/Ausschusslehren, Toleranzfelder 6g und 6H, Prüfung nach der Beschichtung, Lehrenverschleiß und Kalibrierung sowie Nachweise, die Gewindestreit zwischen Käufer und Lieferant klären.",
+    "hi": "गो/नो-गो गेजिंग, 6g और 6H सहनशीलता बैंड, कोटिंग के बाद निरीक्षण, गेज घिसाव और कैलिब्रेशन, तथा वे रिकॉर्ड जो खरीदार और आपूर्तिकर्ता के थ्रेड विवाद सुलझाते हैं।"
+  },
+  "keywords": "thread gauge go no-go, 6g 6H thread tolerance, thread ring gauge plug gauge, thread inspection after coating, gauge calibration wear, fastener thread acceptance",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why \"it screws on\" is not acceptance",
+        "zh": "为什么“能拧上”不等于合格"
+      },
+      "body": {
+        "en": "<p>Ask a site storeman whether a bolt is good and the answer is often a quick test: take a nut from the pile and turn it on by hand. If it runs, the bolt is fine. It is a natural instinct, and it is the reason many thread defects reach the structure.</p><p>A thread is a precise geometry. It has a pitch diameter, a major and a minor diameter, a pitch, a flank angle and a form at the root and crest. The tolerance on all of these is narrow, and the system that controls them is the gauging system. A go and no-go gauge pair does not measure the thread, it asks two questions in a way that anyone can answer without calculation: does the thread reach the largest size it may have for the joint to assemble, and does it stay above the smallest size it may have for the joint to carry load?</p><p>Hand-fitting a random nut answers neither question. The nut has its own tolerance, its own wear and its own damage, and it may accept a bolt that is out of tolerance simply because the nut is out of tolerance in the other direction. Two wrong parts can fit each other very well.</p><p>This guide explains how a gauging system is built, what the common tolerance classes mean, how coating changes the picture, how gauges go wrong, and what a sensible inspection record contains. We give no sampling numbers and no calibration intervals in days, because those depend on the product, the process and the agreement between buyer and supplier. What matters is that the system is written down and followed.</p>",
+        "zh": "<p>问一位工地库管员某颗螺栓好不好，答案往往是一个快速试验：从料堆里拿一个螺母，用手拧上去，如果能转动，螺栓就没问题。这是一种自然的本能，也是许多螺纹缺陷进入结构的原因。</p><p>螺纹是一种精密的几何形状。它有中径、大径和小径，有螺距、牙型角，以及牙底和牙顶的形状。所有这些的公差都很窄，而控制它们的体系就是量规体系。一对通止规并不测量螺纹，它用一种任何人都能不经计算就回答的方式提出两个问题：螺纹是否能达到为使连接可装配所允许的最大尺寸，又是否保持在为使连接可承载所允许的最小尺寸之上？</p><p>用手随便拧一个螺母，两个问题都回答不了。螺母有自己的公差、自己的磨损和自己的损伤，它可能接受一颗超差的螺栓，仅仅因为螺母向另一个方向超差。两个错误的零件，可以彼此配合得很好。</p><p>本文说明量规体系是如何构成的、常见公差带的含义、涂层如何改变局面、量规如何出错，以及一份合理的检验记录应当包含什么。我们不给出抽样数字，也不给出以天计的校准周期，因为这些取决于产品、工艺以及买卖双方的约定。重要的是体系被写下来并得到执行。</p>"
+      }
+    },
+    {
+      "id": "gauges-classes",
+      "heading": {
+        "en": "Go, no-go, rings, plugs and the 6g and 6H bands",
+        "zh": "通止规、环规、塞规与 6g、6H 公差带"
+      },
+      "body": {
+        "en": "<h3>The principle</h3><p>A go gauge represents the maximum-material condition. A good thread must pass it freely, over its full length, with only light hand force. A no-go gauge represents the minimum-material condition. A good thread must not pass it, beyond the first turns at the end. Pass the go and stop at the no-go, and the thread is within its limits for the features those gauges check.</p><h3>Rings for external threads, plugs for internal threads</h3><p>Bolts, studs and threaded rod are checked with ring gauges, or with adjustable snap gauges that serve the same purpose. Nuts and tapped holes are checked with plug gauges. Because a ring gauge itself needs a setting reference, a setting plug is used to adjust or verify it.</p><h3>What 6g and 6H mean</h3><p>Metric thread tolerance classes are written as a number followed by a letter. The number is the tolerance grade, which sets how wide the band is. The letter gives the position of the band. A lower-case letter is used for external threads, an upper-case one for internal threads. Class 6g on a bolt leaves a small allowance below the nominal size, which gives room for a thin coating and keeps assembly free. Class 6H on a nut places the band at the nominal size with no allowance, so the nut thread is never smaller than nominal. The common pairing of 6g with 6H is the ordinary fit for general-purpose bolts and nuts.</p><p>Always state the class on the drawing or order, and make sure the gauges bought match it. A gauge for another class will pass or reject the wrong parts without anyone noticing.</p><h3>What the gauge does not check</h3><p>A go and no-go pair checks the functional size. It does not tell you pitch error, flank angle or surface damage in detail. For most trade products, that is accepted, and critical work may add further checks.</p>",
+        "zh": "<h3>基本原理</h3><p>通规代表最大实体状态。合格的螺纹必须能在全长上顺畅通过，只需轻微的手力。止规代表最小实体状态。合格的螺纹不能通过，最多只能在端部旋入最初的几圈。通规能过、止规止住，则螺纹在这两种量规所检查的特征上位于其极限之内。</p><h3>外螺纹用环规，内螺纹用塞规</h3><p>螺栓、双头螺柱和螺纹杆用环规检查，也可用起同样作用的可调卡规。螺母和螺纹孔用塞规检查。由于环规本身需要一个设定基准，要用校对塞规来调整或核对它。</p><h3>6g 和 6H 的含义</h3><p>公制螺纹的公差带代号写成一个数字加一个字母。数字是公差等级，决定公差带有多宽。字母给出公差带的位置，小写字母用于外螺纹，大写字母用于内螺纹。螺栓上的 6g 在公称尺寸之下留有一小段间隙量，为较薄的涂层留出空间并保持装配顺畅。螺母上的 6H 则把公差带放在公称尺寸处，没有间隙量，因此螺母螺纹不会小于公称。6g 与 6H 配对，是通用螺栓和螺母的常规配合。</p><p>一定要在图纸或订单上写明公差带，并确保所购量规与之匹配。用于其他公差带的量规，会在无人察觉时放过错误的零件或拒收正确的零件。</p><h3>量规不检查什么</h3><p>一对通止规检查的是功能尺寸，并不能详细告诉您螺距误差、牙型角或表面损伤。对大多数贸易产品，这是被接受的做法，关键场合则可以增加其他检查。</p>"
+      }
+    },
+    {
+      "id": "screws-on",
+      "heading": {
+        "en": "Why a thread can screw on and still be wrong",
+        "zh": "螺纹能拧上却仍然不对的原因"
+      },
+      "body": {
+        "en": "<p>There are several ways for a defective thread to pass a hand test.</p><ul><li>The mating nut is loose. A nut that is tapped on the large side of its band will accept a bolt that is also large, so a bolt that would fail a go ring still turns on.</li><li>The thread is damaged on one side. Crushed or burred threads can still run on a loose partner, and the damage shows only on the gauge or in service.</li><li>The pitch is slightly off. A pitch error shortens the length over which the thread truly engages, so the first turns run and the later ones bind or cross-load.</li><li>The flank angle or form is out of true. The thread then bears on a few points and not on the flank, which shortens fatigue life and lowers the stripping resistance, even though it assembles.</li><li>The part is out of round or bent. A hand test on a short length does not reveal it.</li><li>Coating has built up in the root or thinned at the crest. Threads that run today may bind in the rain season when residue swells or corrosion begins.</li></ul><p>The opposite also happens. A good bolt may bind in a damaged or under-tapped nut and be wrongly condemned. A hand test cannot tell which side is at fault. A gauge can.</p><p>For a buyer, the point is not to forbid hand checks. Quick tests on site are useful for spotting gross faults. The point is that an agreement on acceptance should name the gauge method, the class and the stage at which it is applied, so that a disagreement can be settled by measurement.</p>",
+        "zh": "<p>有缺陷的螺纹通过手感试验，有好几种方式。</p><ul><li>配合的螺母偏松。螺母若攻在其公差带的偏大一侧，就会接受同样偏大的螺栓，所以一颗通不过通规环规的螺栓依然能拧上去。</li><li>螺纹一侧受损。被压伤或有毛刺的螺纹仍然可以在偏松的对手件上转动，损伤只有在量规上或使用中才显现。</li><li>螺距稍有偏差。螺距误差会缩短螺纹真正啮合的长度，因此最初几圈能转，后面几圈则卡滞或受力不均。</li><li>牙型角或牙形失真。螺纹于是只在几个点上承力，而不是在牙侧面上承力，这会缩短疲劳寿命并降低抗脱扣能力，尽管它能装配。</li><li>零件失圆或弯曲。短距离的手感试验无法显示这一点。</li><li>涂层在牙底堆积或在牙顶变薄。今天能转的螺纹，在雨季残留物膨胀或腐蚀开始时，可能卡死。</li></ul><p>相反的情况也会发生。一颗好螺栓，可能在受损或攻得偏小的螺母中卡住，因而被错误地判为不合格。手感试验无法分辨是哪一方的问题，量规可以。</p><p>对买方而言，重点并不是禁止手感检查。现场的快速检查对发现明显故障很有用。重点在于，关于验收的约定应当写明量规方法、公差带和应用的阶段，以便分歧可以靠测量来解决。</p>"
+      }
+    },
+    {
+      "id": "after-coating",
+      "heading": {
+        "en": "Gauging after coating",
+        "zh": "镀层之后的螺纹检验"
+      },
+      "body": {
+        "en": "<p>Coating adds material to the flanks of a thread. Because a thread has two flanks, the effect on the pitch diameter is roughly twice the coating build on one flank. This is why external threads that will be coated are made with an allowance, such as the one in class 6g, and why a thread that was exactly on nominal before coating can fail the go ring afterwards.</p><p>The practical rules are these.</p><ul><li>The maximum-material limit is the one that matters after coating. A coated bolt should still pass its go ring.</li><li>The minimum-material limit is normally judged on the thread before coating, or as the drawing agrees, because coating will have added to it.</li><li>The stage at which each gauge applies should be written in the order, with the coating route named. Without that, a buyer who gauges the finished product against a limit meant for the raw thread will reject good parts, and a supplier who gauges the raw thread will pass parts that fail after coating.</li><li>Thicker coatings need a different arrangement. Hot-dip zinc is too thick for an ordinary class 6g bolt to be assembled with an ordinary 6H nut, so the nut thread is tapped oversize, and the pairing, not the single part, is what must be agreed and checked. Mixing nuts from one source with bolts from another is a risk.</li><li>Zinc flake and electroplated coatings are thin and usually fit the standard allowance, though the actual route should still be named.</li></ul><p>Coating residue also affects gauges. Zinc, paint or flake material can clog the thread or the gauge. Clean gauge, clean part and a consistent method matter more than speed.</p><p>A final tip: gauge samples after coating and after the drying or baking step, not before, since some coatings change as they cure.</p>",
+        "zh": "<p>涂层会给螺纹牙侧增加材料。由于螺纹有两个牙侧，对中径的影响大约是单侧涂层增厚的两倍。这就是为什么要涂覆的外螺纹要留有余量，例如 6g 中的那种余量，也是为什么涂覆前恰好处于公称尺寸的螺纹，涂覆后可能通不过通规。</p><p>实用规则如下。</p><ul><li>涂覆之后起作用的是最大实体极限。涂覆后的螺栓仍应能通过它的通规。</li><li>最小实体极限通常对涂覆前的螺纹来判断，或者按图纸约定来判断，因为涂层会使其增大。</li><li>每种量规适用的阶段应写在订单中，并写明涂层路线。否则，买方用针对毛坯螺纹的极限去检验成品，会拒收好的零件，而供应商只检验毛坯螺纹，则会放过涂覆后超差的零件。</li><li>较厚的涂层需要不同的安排。热浸镀锌太厚，普通 6g 螺栓无法与普通 6H 螺母装配，因此螺母螺纹要攻大一些，必须约定和检查的是配对，而不是单个零件。把来自一处的螺母与来自另一处的螺栓混用，是一种风险。</li><li>锌铝片涂层和电镀层较薄，通常符合标准余量，不过仍应写明实际路线。</li></ul><p>涂层残留物也会影响量规。锌、漆或片状涂料可能堵塞螺纹或量规。干净的量规、干净的零件和一致的方法，比速度更重要。</p><p>最后一个小提示：要在涂覆并经过干燥或烘烤工序之后再对样品做量规检验，而不是之前，因为有些涂层在固化过程中会发生变化。</p>"
+      }
+    },
+    {
+      "id": "gauge-calibration",
+      "heading": {
+        "en": "Gauge wear, calibration and false results",
+        "zh": "量规磨损、校准与误判"
+      },
+      "body": {
+        "en": "<p>A gauge is itself a measured object, and it drifts. The people who rely on it should know the ways it fails.</p><h3>Wear</h3><p>Every use rubs the gauge. A go ring wears larger, and a go plug wears smaller. In both cases the result is a gauge that accepts parts it should reject. Because the go gauge is used on every part and the no-go on few, go gauges wear fastest. The danger is quiet: nothing looks wrong until a thread fails in service.</p><h3>Dirt and damage</h3><p>A burr, a chip, dried coating or a dent changes how a gauge behaves. A dirty go gauge can reject good parts, and a damaged one can accept bad ones. Clean gauges and inspect them before use.</p><h3>Overdue calibration</h3><p>Calibration compares a gauge with a reference and records the result. A gauge past its due date is an unknown. Parts passed with it are not strictly proven, and a dispute over them will be weakened. Expired gauges must be removed, not used with a mental discount. The interval should be set by the user according to the use, the product and the agreement, and recorded on the gauge.</p><h3>Method errors</h3><ul><li>Forcing the gauge. A gauge is applied with light hand force, not with a wrench.</li><li>Cross-threading, so that it binds even on a good part.</li><li>Reading the no-go as a pass when it enters too freely.</li><li>Using a ring gauge on a part with coating still soft.</li></ul><h3>Good practice</h3><p>Give each gauge an identity, keep a record of its checks and wear, store it clean, and segregate any that are doubtful. Use a setting plug to verify rings, and send the setting plug itself for outside calibration.</p>",
+        "zh": "<p>量规本身也是被测量的对象，并且会漂移。依赖它的人应当了解它失效的方式。</p><h3>磨损</h3><p>每次使用都会磨损量规。通规环规会越磨越大，通规塞规会越磨越小。两种情况的结果都是量规会接受它本该拒收的零件。由于通规用于每一件零件而止规只用于少数，通规磨损最快。危险是悄无声息的：在螺纹于使用中失效之前，看上去一切正常。</p><h3>污垢与损伤</h3><p>毛刺、碎屑、干结的涂料或磕碰会改变量规的行为。脏的通规可能拒收好零件，受损的量规则可能接受坏零件。使用前要清洁并检查量规。</p><h3>校准过期</h3><p>校准是把量规与基准比较并记录结果。过了校准有效期的量规是未知的。用它放行的零件在严格意义上没有得到证明，关于它们的争议也会被削弱。过期的量规必须撤下，而不是心里打个折扣继续使用。校准周期应由使用者根据用途、产品和约定来确定，并记录在量规上。</p><h3>方法错误</h3><ul><li>用力硬拧量规。量规应当用轻微的手力旋入，而不是用扳手。</li><li>螺纹错扣，以致即使在好零件上也会卡住。</li><li>止规进入得太顺畅时，却把它读作合格。</li><li>在涂层仍然柔软的零件上使用环规。</li></ul><h3>良好做法</h3><p>给每件量规一个编号，保留其检查和磨损的记录，清洁存放，并把有疑问的量规隔离出来。用校对塞规来核对环规，并把校对塞规本身送外部校准。</p>"
+      }
+    },
+    {
+      "id": "sampling-records",
+      "heading": {
+        "en": "Inspection frequency and the record that supports it",
+        "zh": "检验频次与支撑它的记录"
+      },
+      "body": {
+        "en": "<p>A gauge pair is only useful if it is applied to enough parts at the right moments. There is no universal frequency, and a buyer should be wary of any article that offers one. A sensible plan ties checks to events that make a thread change.</p><ul><li>At the start of a run, on the first parts off the machine, before the lot is released.</li><li>After a tool change, a die change, a machine adjustment or a restart after a stop.</li><li>At intervals during the run, set according to how stable the process has been.</li><li>After heat treatment and after coating, at the stages the order specifies.</li><li>On the final lot before packing, drawn at random from the whole lot and not only from the top layer of the container.</li></ul><p>For each product the plan should say who samples, how many, with what gauge and what happens to a failure. The buyer and the supplier should agree on this before production. We do not state sampling quantities, because the right plan depends on the product, the use and the risk, and a number copied from a different context misleads.</p><p>The record is as important as the check. A useful entry shows the lot, the product and size, the class, the gauge identity and its calibration status, the stage, the result, the inspector and the date. Failures should be recorded with what was done about them.</p><p>A record is also what lets a buyer settle a later disagreement. If a nut will not run on a bolt on site, the first question is what the gauge said at the factory and at which stage. A record that answers it in minutes saves weeks of argument.</p>",
+        "zh": "<p>只有在合适的时刻用到足够多的零件上，一对量规才有用。不存在通用的频次，买方应当对任何给出通用频次的文章保持警惕。合理的方案，把检查与会使螺纹发生变化的事件联系起来。</p><ul><li>在一轮生产开始时，对机床下来的最初几件，在批次放行之前。</li><li>在更换刀具、更换模具、调整设备或停机后重新启动之后。</li><li>在生产过程中按间隔检查，间隔根据工艺的稳定程度来设定。</li><li>在热处理之后和涂层之后，在订单规定的阶段。</li><li>在包装前对最终批次进行检验，从整批中随机抽取，而不仅仅从集装箱或纸箱的顶层抽取。</li></ul><p>对每种产品，方案应当说明由谁抽样、抽多少、用什么量规，以及不合格品如何处理。买方和供应商应当在生产之前就此达成一致。我们不给出抽样数量，因为正确的方案取决于产品、用途和风险，从别的情境抄来的数字会产生误导。</p><p>记录与检查同样重要。一条有用的记录应当显示批次、产品和规格、公差带、量规编号及其校准状态、阶段、结果、检验员和日期。不合格应连同处理措施一并记录。</p><p>记录也是让买方日后解决分歧的依据。如果现场发现螺母拧不上螺栓，第一个问题就是工厂在哪个阶段、量规说了什么。一份能在几分钟内回答该问题的记录，可以省去数周的争论。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>For threads, the practical meaning is this. We work to the thread class named on the order, and where the order says nothing, we say which class we propose and why, and ask for confirmation. The dimensional inspection report that comes with the order records the checks made on the lot. If the order involves coating, we will state the stage at which thread gauging is applied and name the coating route, so that the report can be read in the same sense on both sides.</p><p>We do not state sampling quantities or calibration intervals in this article, and we do not claim a thread class we have not been asked to supply. Where a buyer wants gauge methods written into the order, we are glad to do so, and to confirm which gauges are in use.</p><p>For hot-dip coated work, we will say plainly that the bolt and nut pairing is what has to be matched, and that mixing sources is a risk.</p><p>A short brief helps us prepare the right record:</p><ul><li>the thread class and the standard;</li><li>the coating route, if any;</li><li>the stage at which gauging applies;</li><li>any request for the gauge identity to appear in the report.</li></ul><p>Clear gauging terms prevent most thread disputes before they begin.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>对螺纹而言，实际含义如下。我们按订单上写明的螺纹公差带工作；如果订单没有说明，我们会说明建议采用哪一种及理由，并请您确认。随订单提供的尺寸检验报告，记录了对该批次所做的检查。如果订单涉及涂层，我们会说明螺纹量规检验所处的阶段并写明涂层路线，使双方对报告的理解一致。</p><p>本文不给出抽样数量或校准周期，也不声称我们没有被要求供应的螺纹公差带。如果买方希望把量规方法写入订单，我们乐意照办，并确认正在使用哪些量规。</p><p>对于热浸镀锌件，我们会明确说明，必须匹配的是螺栓与螺母的配对，混用不同来源是一种风险。</p><p>一份简短的说明有助于我们准备正确的记录：</p><ul><li>螺纹公差带和标准；</li><li>涂层路线（如有）；</li><li>量规检验适用的阶段；</li><li>是否要求在报告中写明量规编号。</li></ul><p>清晰的量规检验条款，可以在大多数螺纹争议开始之前就将其化解。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">fastener quality control inspection procedures</a>, the <a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">drawing tolerance review checklist</a> and the <a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">incoming inspection sampling plan guide</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">紧固件质量控制检验程序</a>、<a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">图纸公差审查清单</a>以及<a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">进货检验抽样方案指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "threaded-rods",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-quality-control-inspection-procedures",
+    "fastener-drawing-tolerance-review-checklist-2026",
+    "aql-sampling-plan-fastener-incoming-inspection-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Want gauging terms written into your order? Send us the thread class, the coating route and the stage at which gauging applies, and we will confirm the record we can supply.",
+      "zh": "希望把量规检验条款写入订单？把螺纹公差带、涂层路线和量规检验阶段发给我们，我们会确认可以提供的记录。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

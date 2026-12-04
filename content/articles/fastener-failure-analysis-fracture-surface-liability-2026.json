@@ -1,0 +1,187 @@
+{
+  "slug": "fastener-failure-analysis-fracture-surface-liability-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-industrial-1.jpg",
+  "imageAlt": {
+    "en": "An industrial site where a failed bolted joint is being photographed and recorded for investigation",
+    "zh": "工业现场，失效的螺栓连接正在被拍照并记录以供调查"
+  },
+  "title": {
+    "en": "Fastener Failure Analysis: Fracture Evidence and Liability",
+    "zh": "紧固件失效分析：断口证据链与责任界定",
+    "es": "Análisis de fallos de fijaciones: pruebas de fractura y responsabilidad",
+    "fr": "Analyse de rupture des fixations : preuves de fracture et responsabilité",
+    "pt": "Análise de falhas em fixadores: provas de fratura e responsabilidade",
+    "ar": "تحليل أعطال المثبتات: أدلة سطح الكسر وتحديد المسؤولية",
+    "ru": "Анализ разрушения крепежа: улики излома и ответственность",
+    "ja": "ファスナーの破損解析：破面の証拠と責任の切り分け",
+    "de": "Schadensanalyse bei Schrauben: Bruchflächen und Haftung",
+    "hi": "फास्टनर विफलता विश्लेषण: फ्रैक्चर साक्ष्य और उत्तरदायित्व"
+  },
+  "description": {
+    "en": "How to read a fractured bolt, protect the sample, trace the batch, divide responsibility between buyer, seller and designer, and write the technical language of a claim.",
+    "zh": "如何判读断裂的螺栓、保护送检样品、追溯批次、在买方、卖方与设计选型之间界定责任，以及索赔谈判时使用的技术语言。",
+    "es": "Cómo leer un perno fracturado, proteger la muestra, rastrear el lote, repartir la responsabilidad entre comprador, vendedor y diseñador, y redactar el lenguaje técnico de una reclamación.",
+    "fr": "Comment lire un boulon rompu, protéger l'échantillon, tracer le lot, répartir la responsabilité entre acheteur, vendeur et concepteur, et rédiger le langage technique d'une réclamation.",
+    "pt": "Como ler um parafuso fraturado, proteger a amostra, rastrear o lote, repartir a responsabilidade entre comprador, vendedor e projetista e redigir a linguagem técnica de uma reclamação.",
+    "ar": "كيف تقرأ برغيًا مكسورًا، وتحمي العينة، وتتتبع الدفعة، وتوزع المسؤولية بين المشتري والبائع والمصمم، وتصوغ اللغة الفنية للمطالبة.",
+    "ru": "Как читать излом болта, сохранить образец, отследить партию, распределить ответственность между покупателем, продавцом и проектировщиком и сформулировать техническую часть претензии.",
+    "ja": "破断したボルトの読み方、試料の保護、ロットのトレース、買い手・売り手・設計者の間での責任の整理、そしてクレーム交渉で使う技術的な表現を解説します。",
+    "de": "Wie man eine Bruchfläche liest, die Probe schützt, die Charge zurückverfolgt, Verantwortung zwischen Käufer, Verkäufer und Konstrukteur aufteilt und die technische Sprache einer Reklamation formuliert.",
+    "hi": "टूटे बोल्ट को कैसे पढ़ें, नमूना कैसे सुरक्षित रखें, बैच कैसे ट्रेस करें, खरीदार, विक्रेता और डिज़ाइनर के बीच ज़िम्मेदारी कैसे बाँटें, और दावे की तकनीकी भाषा कैसे लिखें।"
+  },
+  "metaDescription": {
+    "en": "Read ductile, brittle, fatigue and hydrogen fractures, keep the sample intact, trace the batch and write an 8D report: a buyer's evidence chain.",
+    "zh": "判读韧性、脆性、疲劳与氢致断口，保持样品完整，追溯批次并撰写 8D 报告：给采购方的失效螺栓证据链指南。",
+    "es": "Lea fracturas dúctiles, frágiles, por fatiga e hidrógeno, conserve la muestra, rastree el lote y redacte un informe 8D. Una cadena de pruebas para pernos fallidos.",
+    "fr": "Lire les ruptures ductiles, fragiles, de fatigue et d'hydrogène, préserver l'échantillon, tracer le lot et rédiger un rapport 8D : la chaîne de preuves pour boulons défaillants.",
+    "pt": "Leia fraturas dúcteis, frágeis, de fadiga e de hidrogénio, preserve a amostra, rastreie o lote e redija um relatório 8D. Uma cadeia de provas para parafusos que falham.",
+    "ar": "اقرأ الكسر المطيل والهش والإجهادي والهيدروجيني، واحفظ العينة سليمة، وتتبع الدفعة، واكتب تقرير 8D. سلسلة أدلة للمشترين عند فشل البراغي.",
+    "ru": "Чтение вязких, хрупких, усталостных и водородных изломов, сохранение образца, прослеживаемость партии и отчёт 8D: цепочка доказательств для покупателя при разрушении болтов.",
+    "ja": "延性・脆性・疲労・水素による破面の読み方、試料の保全、ロットのトレース、8Dレポートの書き方。破損ボルトに対する買い手向けの証拠の流れ。",
+    "de": "Duktile, spröde, Ermüdungs- und Wasserstoffbrüche lesen, Probe intakt halten, Charge rückverfolgen und einen 8D-Bericht schreiben: die Beweiskette für Käufer bei Schraubenversagen.",
+    "hi": "तन्य, भंगुर, थकान और हाइड्रोजन फ्रैक्चर पढ़ें, नमूना सुरक्षित रखें, बैच ट्रेस करें और 8D रिपोर्ट लिखें। विफल बोल्टों के लिए खरीदार की साक्ष्य श्रृंखला।"
+  },
+  "keywords": "fastener failure analysis, bolt fracture surface, fatigue fracture bolt, hydrogen delayed fracture, 8D report fasteners, bolt failure liability, batch traceability",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A broken bolt is evidence, and evidence can be spoiled",
+        "zh": "断裂的螺栓是证据，而证据会被破坏"
+      },
+      "body": {
+        "en": "<p>When a bolt breaks on site, the first reaction is practical: replace it, restart the machine, get the structure back in service. That reaction is right, but it often destroys the one thing that could answer the question everyone will ask next: why did it break, and whose problem is it?</p><p>A fastener failure is a puzzle with four sets of clues. The first is the fracture surface itself, which records how the metal parted. The second is the surrounding joint: the washers, the mating thread, the condition of the surfaces and the signs of loosening or overload. The third is the history of the part: its lot, its mill documents, its coating route, its storage and its installation. The fourth is the loading and environment the joint actually saw. Any one of them is incomplete without the others.</p><p>This guide sets out a practical evidence chain for a buyer or site engineer who is not a metallurgist. It explains how to read the broad type of a fracture, how to keep samples intact, how traceability connects a broken bolt back to a batch, how responsibility is usually divided between three parties, and what an 8D report should contain.</p><p>It gives no fatigue cycle counts, tightening values or preload figures. Failure analysis depends on the facts of each joint, and the right place for numbers is the laboratory report.</p><p>A word of caution on interpretation. What a person can see with the naked eye on site is a clue, not a conclusion. A trained laboratory examination, with magnification, sectioning and material tests, is what turns a clue into a finding. Nothing in this guide replaces that, and it is written so that your site work does not stand in its way.</p>",
+        "zh": "<p>现场的螺栓一旦断裂，人们的第一反应往往是务实的：换掉它，重启设备，让结构尽快恢复使用。这种反应没有错，但它常常毁掉了能够回答下一个人人都会问的问题的唯一东西：它为什么会断，这是谁的问题？</p><p>紧固件失效是一道有四组线索的谜题。第一组是断口表面本身，它记录了金属是怎样分离的。第二组是周边的连接：垫圈、配合螺纹、表面状态，以及松动或过载的迹象。第三组是零件的履历：批次、钢厂文件、涂层路线、存放和安装情况。第四组是这个连接实际承受过的载荷和环境。其中任何一组离开其他几组都是不完整的。</p><p>本文为不是金相专家的采购方或现场工程师，提供一条实用的证据链。它说明如何判读断口的大致类型、如何保持样品完整、可追溯性如何把断裂的螺栓与批次联系起来、三方责任通常如何划分，以及 8D 报告应当包含什么。</p><p>文中不给出疲劳循环次数、拧紧数值或预紧力数据。失效分析取决于每个连接的具体事实，数字的正确位置是实验室报告。</p><p>关于判读有一句提醒：人在现场用肉眼能看到的是线索，而不是结论。只有经过放大观察、取样切割和材料试验的专业实验室检验，才能把线索变成结论。本文的任何内容都不能取代这一步，并且写作时就考虑了不让现场的工作妨碍它。</p>"
+      }
+    },
+    {
+      "id": "reading-fractures",
+      "heading": {
+        "en": "Reading the broad type of a fracture",
+        "zh": "判读断口的大致类型"
+      },
+      "body": {
+        "en": "<p>A fracture surface falls broadly into one of a few families. Learning to recognise them lets a site engineer describe what they see accurately and photograph it usefully, even if the final reading is left to a laboratory.</p><h3>Ductile overload</h3><p>The bolt stretched before it parted. The shank may show necking, the surface is dull and fibrous, and the edge often shows a lip at an angle. This pattern suggests that the load exceeded what the section could carry, which can point to excess load, a lower grade than intended, or a smaller section than the design assumed.</p><h3>Brittle fracture</h3><p>Little visible deformation, a flat and often bright or granular surface, sometimes with radial marks that point back to the origin. It can arise in hard steel under a sudden load or at low temperature, or from a defect. It does not by itself say why.</p><h3>Fatigue</h3><p>A progressive crack grown by repeated loading. The surface shows an origin, usually at a stress concentration such as the thread root or the fillet under the head, smooth bands that spread from it, sometimes called beach marks, and a rougher final area where the remaining section gave way. A small final area suggests the bolt was lightly loaded at the end, a large one the reverse. Fatigue in bolted joints is often linked to a lack of clamp force that lets the load swing through the bolt.</p><h3>Hydrogen-assisted delayed fracture</h3><p>Failure in hardened steel after a time under sustained tension, with little deformation and a brittle, often intergranular look under magnification. It is connected to hydrogen taken up during processing or service. Our guide to hydrogen embrittlement in plated bolts covers the risk factors.</p><p>Always record where the break occurred: at the thread, in the shank, at the head. Location is a major clue.</p>",
+        "zh": "<p>断口表面大致分为几个类型。学会识别它们，能让现场工程师准确描述所见、拍出有用的照片，即使最终判读交给实验室。</p><h3>韧性过载</h3><p>螺栓在断开之前先被拉长。杆部可能出现颈缩，断面暗淡呈纤维状，边缘常有一圈斜向的唇边。这种形态说明载荷超过了截面所能承受的程度，可能指向载荷过大、强度等级低于预期，或者截面小于设计假定。</p><h3>脆性断裂</h3><p>可见变形很小，断面平坦，常常发亮或呈颗粒状，有时带有指向起源的放射纹。它可能出现在硬钢受突然载荷或低温时，也可能来自缺陷。断口本身并不说明原因。</p><h3>疲劳</h3><p>由反复载荷逐渐扩展的裂纹。断面显示一个起源点，通常在应力集中处，如螺纹牙底或头下圆角，从起源向外扩展的光滑条带有时被称为贝壳纹，以及剩余截面最终撕裂的较粗糙区域。最终断裂区小，说明螺栓在最后阶段受力较轻，区域大则相反。螺栓连接中的疲劳，常与夹紧力不足、使载荷在螺栓中来回摆动有关。</p><h3>氢致延迟断裂</h3><p>淬硬钢在持续拉应力下经过一段时间后发生的失效，变形很小，在放大下呈脆性，常为沿晶外观。它与加工或使用过程中吸收的氢有关。我们关于电镀螺栓氢脆的指南介绍了风险因素。</p><p>一定要记录断裂发生的位置：在螺纹、杆部还是头部。位置是重要线索。</p>"
+      }
+    },
+    {
+      "id": "sample-protection",
+      "heading": {
+        "en": "Protecting the sample: what to do and what not to do",
+        "zh": "保护送检样品：该做什么，不该做什么"
+      },
+      "body": {
+        "en": "<p>The quality of an analysis depends heavily on the first hour after the failure. The rules are simple, and every one of them protects a piece of evidence.</p><h3>Do</h3><ul><li>Photograph the joint in place before anything is moved, including the surroundings, the washers and the nearby bolts.</li><li>Mark orientation and position on the structure and on the bag, so the part can be tied back to its location.</li><li>Keep both halves of the broken bolt, and the nut, washer and any fragments.</li><li>Wrap each fracture face in clean, soft material, such as paper or foam, without pressing, and bag the pieces separately so the faces do not touch.</li><li>Keep samples dry and in a cool place, and record who handled them and when.</li><li>Keep unbroken bolts from the same joint and from the same lot, since a laboratory often needs a comparison.</li></ul><h3>Do not</h3><ul><li>Do not grind, polish, file or wire-brush the fracture surface. Do not try to fit the two halves back together to see whether they match, because rubbing destroys fine features.</li><li>Do not wash the surface with solvent or acid, and do not coat it with oil or paint as a preservative.</li><li>Do not heat the part, whether by cutting torch or in order to free a seized nut. Heat changes the metal.</li><li>Do not discard the rest of the lot or return it to stock until the investigation is settled.</li></ul><p>Record the chain of custody in a simple log: who, when, where and why. If a dispute follows, an unbroken log of how the sample was handled is as valuable as the laboratory result. Where the sample has to travel, agree who will open the package and who will witness it, so that neither side can later say the sample was altered.</p>",
+        "zh": "<p>分析的质量在很大程度上取决于失效发生后的第一个小时。规则很简单，每一条都在保护一份证据。</p><h3>应当做的</h3><ul><li>在移动任何东西之前，先对连接处就地拍照，包括周边环境、垫圈和附近的螺栓。</li><li>在结构上和样品袋上标明方位和位置，使零件能与其位置对应起来。</li><li>保留断裂螺栓的两半，以及螺母、垫圈和任何碎片。</li><li>用干净柔软的材料如纸或泡棉包裹每一个断口面，不要压紧，并把各件分袋放置，使断口面互不接触。</li><li>保持样品干燥并存放在阴凉处，记录由谁在何时经手。</li><li>保留同一连接和同一批次中未断裂的螺栓，因为实验室常常需要对比样品。</li></ul><h3>不应当做的</h3><ul><li>不要打磨、抛光、锉削或用钢丝刷刷断口表面。不要试图把两半对在一起看是否吻合，因为摩擦会破坏细微特征。</li><li>不要用溶剂或酸清洗表面，也不要为了防锈而涂油或涂漆。</li><li>不要加热零件，无论是用切割火焰还是为了松开咬死的螺母。热会改变金属。</li><li>在调查结案之前，不要丢弃该批次的其余部分，也不要把它们退回库存。</li></ul><p>用一份简单的日志记录监管链：谁、何时、何地、为什么。如果随后发生争议，一份完整记录样品如何被处理的日志，与实验室结果同样有价值。样品需要运送时，要约定由谁开箱、由谁见证，使任何一方事后都无法说样品被改动过。</p>"
+      }
+    },
+    {
+      "id": "traceability",
+      "heading": {
+        "en": "Batch traceability: from the broken bolt to the lot",
+        "zh": "批次追溯：从断裂螺栓到批号"
+      },
+      "body": {
+        "en": "<p>Traceability is the ability to start from one broken bolt and walk back to the lot it came from, the steel it was made from, the process it went through and the people who handled it. It is only possible if the links were created at the time, because they cannot be rebuilt later.</p><p>The links usually run as follows.</p><ul><li>The bolt head marking, which shows the grade and often a producer mark. It confirms what the part claims to be.</li><li>The carton or bag label, which carries a lot or batch number.</li><li>The packing list and delivery note, which tie that lot to a shipment and a date.</li><li>The mill test certificate, which ties the heat of steel to the lot, with its chemistry and mechanical properties.</li><li>The production records behind the lot: forming, heat treatment, coating and final inspection.</li><li>The dimensional inspection report, which shows what was measured before shipment.</li><li>The buyer's own records: goods received, storage, issue to site and installation date.</li></ul><p>Where the chain breaks, the question becomes harder. A site that decants bolts from cartons into open bins loses the lot number. A warehouse that mixes two deliveries on one shelf loses the shipment. A project that reuses bolts from an earlier job loses the history altogether.</p><p>Three habits help.</p><ul><li>Keep at least a few labelled, unopened pieces from each lot as retained samples.</li><li>Photograph the carton label on receipt.</li><li>Record the lot used at each critical joint on the installation sheet.</li></ul><p>None of this is expensive. It turns a conversation about opinion into a conversation about records, which both parties can read.</p>",
+        "zh": "<p>可追溯性，是指能够从一颗断裂的螺栓出发，一路走回它所属的批次、制造它的钢材、经历的工艺以及经手的人。只有在当时就建立了环节才有可能做到，因为这些环节事后无法重建。</p><p>这些环节通常如下。</p><ul><li>螺栓头部标记，显示强度等级，通常还有制造商标识。它证实该零件自称是什么。</li><li>纸箱或袋子上的标签，上面有批号。</li><li>装箱单和送货单，它们把该批次与某一票货和某个日期联系起来。</li><li>材质证明书，它把钢的炉号及其化学成分、力学性能与批次联系起来。</li><li>批次背后的生产记录：成型、热处理、涂层和最终检验。</li><li>尺寸检验报告，显示出货前测量了什么。</li><li>买方自己的记录：收货、存放、发放到现场以及安装日期。</li></ul><p>链条在哪里断开，问题就在哪里变难。把螺栓从纸箱倒进敞口料箱的工地会丢失批号。把两次交货混放在同一个货架上的仓库会丢失货次。重复使用前一个项目拆下的螺栓，则会彻底丢失履历。</p><p>有三个习惯会有帮助。</p><ul><li>每个批次至少保留几件有标签、未开封的样品。</li><li>收货时给纸箱标签拍照。</li><li>在安装记录单上记录每个关键连接所用的批次。</li></ul><p>这些都不贵。它把一场关于观点的谈话，变成一场关于记录的谈话，而记录是双方都能阅读的。</p>"
+      }
+    },
+    {
+      "id": "three-parties",
+      "heading": {
+        "en": "Dividing responsibility between three parties",
+        "zh": "责任界定的三方"
+      },
+      "body": {
+        "en": "<p>Most failures involve three parties, and the evidence helps to see which direction to look in. It rarely gives a verdict on its own.</p><h3>The buyer's installation</h3><p>Tightening method, tool condition, lubrication, joint preparation, the use of the right washers, reuse of bolts and the way the joint was loaded in service. Signs: thread damage from forcing, galled or burnt surfaces, uneven bearing marks under the head, and bolts that were clearly loose before they broke.</p><h3>The seller's supply</h3><p>Material and heat treatment, dimensions, thread quality, coating route, marking, packing and the match between what was ordered and what was delivered. Signs: a chemistry or hardness result outside the specified grade, defects originating in forming, a thread out of tolerance, or a coating route that raises a hydrogen question.</p><h3>The design and selection</h3><p>The grade, size and number of bolts, the load assumptions, the environment and the coating chosen for it. Signs: an overload failure in a bolt that is correctly made and correctly installed, or a fatigue crack in a joint with too little clamping for the load swing.</p><p>The same fracture can be consistent with more than one cause, so honest analysis talks in terms of what the evidence is consistent with, what it excludes and what is still unknown. Responsibility is often shared. A fatigue crack may start at a thread defect, grow because the joint was under-tightened and persist because the design left no margin.</p><p>Avoid early blame. Parties who accuse each other before a laboratory has reported tend to harden positions and to weaken the evidence. A better first step is to agree on one independent laboratory, a common sample protocol and a date for sharing results.</p>",
+        "zh": "<p>大多数失效涉及三方，而证据有助于看清应当朝哪个方向查找。它本身很少直接给出裁决。</p><h3>买方的安装</h3><p>拧紧方法、工具状态、润滑、连接面准备、是否使用了正确的垫圈、螺栓的重复使用，以及连接在使用中承载的方式。迹象：强行拧入造成的螺纹损伤、咬死或烧蚀的表面、头下不均匀的支承痕迹，以及在断裂之前明显已经松动的螺栓。</p><h3>卖方的供货</h3><p>材料和热处理、尺寸、螺纹质量、涂层路线、标记、包装，以及订购内容与交付内容是否一致。迹象：化学成分或硬度结果超出规定的强度等级、起源于成型的缺陷、螺纹超差，或者带来氢脆疑问的涂层路线。</p><h3>设计与选型</h3><p>螺栓的强度等级、规格和数量、载荷假设、环境以及为此选择的涂层。迹象：一颗制造正确、安装正确的螺栓发生过载失效，或者在夹紧不足以应对载荷摆动的连接中出现疲劳裂纹。</p><p>同一个断口可能与不止一种原因相符，因此诚实的分析会用证据与什么相符、排除了什么以及还有什么未知来表述。责任往往是共同的。疲劳裂纹可能起源于螺纹缺陷，因拧紧不足而扩展，并因设计没有留余量而持续。</p><p>避免过早追究责任。在实验室出具报告之前就相互指责的各方，往往会固化立场并削弱证据。更好的第一步，是商定一家独立实验室、一套共同的样品处理规程，以及分享结果的日期。</p>"
+      }
+    },
+    {
+      "id": "report-claims",
+      "heading": {
+        "en": "The 8D report and the language of a claim",
+        "zh": "8D 报告与索赔谈判的技术语言"
+      },
+      "body": {
+        "en": "<p>An 8D report is a structured response to a problem. Whoever writes it, the reader should expect it to cover the following in order.</p><ul><li>The team: who is responsible and who contributed.</li><li>The problem described in facts: what failed, where, when, how many parts, and what was observed.</li><li>Containment: what was done at once to protect people and to isolate other parts from the same lot.</li><li>Root cause: the evidence-based reason the failure happened and the reason it was not caught earlier.</li><li>Corrective action chosen and the evidence that it will work.</li><li>Implementation of the correction.</li><li>Prevention of repeat, including changes to procedures and to other products at risk.</li><li>Closure, with acknowledgement of the work done.</li></ul><p>A good 8D rests on laboratory findings, photographs and records, not on assertion. A weak one names a cause without showing the evidence, or stops at operator error without asking why the operator could make it.</p><p>In a claim discussion, language matters. Keep three levels apart: observation, interpretation and conclusion. Say the fracture surface shows a smooth origin region with progressive bands. Say that is consistent with fatigue. Say, only if the evidence supports it, that the failure was caused by insufficient clamp force. Phrases such as consistent with, indicates, does not exclude and cannot be determined from the sample are not weakness. They keep a technical discussion from turning into an argument.</p><p>Separate containment from liability. Quarantining the rest of a lot is prudent for everyone and is not an admission. Agree early on what will be done with the remaining stock, what the laboratory will examine, who pays for testing and how its result will be used. We do not give a view on liability in advance of the evidence.</p>",
+        "zh": "<p>8D 报告是对问题的结构化回应。无论由谁撰写，读者都应预期它依次涵盖以下内容。</p><ul><li>团队：谁负责、谁参与。</li><li>以事实描述问题：什么失效了、在哪里、何时、涉及多少零件、观察到什么。</li><li>围堵措施：为保护人员并隔离同批次其他零件而立即采取了什么行动。</li><li>根本原因：基于证据说明失效为什么发生，以及它为什么没有更早被发现。</li><li>所选的纠正措施，以及它会奏效的证据。</li><li>纠正措施的实施。</li><li>防止再发，包括对程序以及其他有风险产品的更改。</li><li>结案，并确认已完成的工作。</li></ul><p>一份好的 8D 以实验室结果、照片和记录为依据，而不是凭断言。一份糟糕的 8D，要么指出某个原因却不出示证据，要么止步于操作失误而不追问为什么操作者会出这样的错。</p><p>在索赔谈判中，措辞很重要。要把三个层次分开：观察、解释和结论。可以说断口表面显示一个光滑的起源区，带有逐渐扩展的条带。可以说这与疲劳相符。只有在证据支持时，才可以说失效是由夹紧力不足造成的。“与……相符”“表明”“不能排除”“无法从该样品确定”之类的措辞并非软弱，而是避免技术讨论变成争吵。</p><p>把围堵与责任分开。隔离同批次其余货物，对各方都是审慎之举，并不等于认账。要尽早商定剩余库存如何处理、实验室将检验什么、谁来承担检测费用，以及检测结果将如何使用。在证据出来之前，我们不对责任发表意见。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>When a failure is reported, we start from the records. We will look at the lot number on the label, the mill test certificate and the dimensional inspection report for that shipment, the production record we hold and any retained sample. We will tell you what the records show and what they do not show.</p><p>We support independent laboratory examination and will cooperate with a sample protocol agreed by both sides. We do not ask a buyer to send us a cleaned or reassembled sample, and we do not offer a conclusion before the evidence is in.</p><p>We do not give installation parameters, tightening values or preload figures for pressure-retaining or lifting joints, and we do not state a fatigue life. Those belong to the designer of the joint.</p><p>If you are about to order for a critical joint, a short brief helps us prepare the records you may later want:</p><ul><li>grade, size and standard;</li><li>coating requirement;</li><li>the loading and environment, in general terms;</li><li>how lot numbers should appear on the carton label and the documents.</li></ul><p>Good traceability is cheap to build at the start of an order and impossible to build after a failure.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>收到失效报告时，我们从记录入手。我们会查看标签上的批号、该票货的材质证明书和尺寸检验报告、我们持有的生产记录以及任何留样。我们会告诉您记录显示了什么，以及没有显示什么。</p><p>我们支持独立实验室检验，并会配合双方商定的样品处理规程。我们不会要求买方把清洗过或重新装配过的样品寄给我们，也不会在证据到齐之前提供结论。</p><p>我们不提供承压或起重连接的安装参数、拧紧数值或预紧力数据，也不给出疲劳寿命。这些属于连接的设计者。</p><p>如果您即将为关键连接下单，一份简短的说明有助于我们准备您日后可能需要的记录：</p><ul><li>强度等级、规格和标准；</li><li>涂层要求；</li><li>概括性的载荷和环境说明；</li><li>批号应如何出现在纸箱标签和文件上。</li></ul><p>良好的可追溯性在订单开始时建立成本很低，而在失效之后则无法补建。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-failure-analysis-case-studies/\">fastener failure analysis case studies</a>, the <a href=\"/en/industry/hydrogen-embrittlement-risk-plated-high-strength-bolts-2026/\">hydrogen embrittlement guide for plated bolts</a> and the <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">batch traceability and MTC consistency guide</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-failure-analysis-case-studies/\">紧固件失效分析案例</a>、<a href=\"/en/industry/hydrogen-embrittlement-risk-plated-high-strength-bolts-2026/\">电镀螺栓氢脆指南</a>以及<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯与材质证明书一致性指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-failure-analysis-case-studies",
+    "hydrogen-embrittlement-risk-plated-high-strength-bolts-2026",
+    "drc-mining-fastener-batch-traceability-mtc-consistency-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Planning an order for a critical joint? Tell us the grade, size and standard, and we will set out the lot marking and the records we can supply for traceability.",
+      "zh": "正在为关键连接准备订单？告诉我们强度等级、规格和标准，我们会说明批号标记方式以及可用于追溯的记录。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
