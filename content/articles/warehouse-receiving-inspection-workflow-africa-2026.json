@@ -1,0 +1,160 @@
+{
+  "slug": "warehouse-receiving-inspection-workflow-africa-2026",
+  "category": "Operations Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/africa-warehouse-1.jpg",
+  "imageAlt": {
+    "en": "Receiving team checking a container seal and comparing carton labels with a packing list at a warehouse dock",
+    "zh": "收货团队在仓库月台检查集装箱封条，并对照装箱单核对纸箱标签"
+  },
+  "title": {
+    "en": "Receiving and Inspection Workflow for a Corridor Warehouse",
+    "zh": "走廊仓库的到货收货与检验作业流程",
+    "es": "Flujo de recepción e inspección para un almacén del corredor",
+    "fr": "Flux de réception et de contrôle pour un entrepôt du corridor",
+    "pt": "Fluxo de receção e inspeção para um armazém do corredor",
+    "ar": "سير عمل الاستلام والفحص لمخزن الممر",
+    "ru": "Процесс приёмки и контроля для склада на коридоре",
+    "ja": "コリドー倉庫の受入・検査ワークフロー",
+    "de": "Wareneingangs- und Prüfablauf für ein Korridorlager",
+    "hi": "कॉरिडोर वेयरहाउस के लिए प्राप्ति और निरीक्षण कार्यप्रवाह"
+  },
+  "description": {
+    "en": "A receiving and inspection workflow for a corridor fastener warehouse: seal and visual checks, document comparison, sampling or full inspection, quarantine and exception reporting.",
+    "zh": "走廊紧固件仓库的收货与检验流程：封条与外观检查、单据核对、抽检或全检、隔离区、异常上报，以及入库前账实同步。",
+    "es": "Un flujo de recepción e inspección para un almacén de fijaciones del corredor: precintos y revisión visual, comparación de documentos, muestreo o inspección total, cuarentena, informe de excepciones y sincronización contable.",
+    "fr": "Un flux de réception et de contrôle pour un entrepôt de fixations du corridor : scellés et contrôle visuel, comparaison des documents, échantillonnage ou contrôle total, quarantaine, signalement des écarts et synchronisation comptable.",
+    "pt": "Um fluxo de receção e inspeção para um armazém de fixadores do corredor: selos e verificação visual, comparação de documentos, amostragem ou inspeção total, quarentena, comunicação de exceções e sincronização contabilística.",
+    "ar": "سير عمل للاستلام والفحص في مخزن مثبتات الممر: الأختام والفحص البصري، مقارنة المستندات، العينات أو الفحص الكامل، منطقة الحجر، الإبلاغ عن الاستثناءات، ومزامنة السجلات مع المخزون.",
+    "ru": "Процесс приёмки и контроля для склада крепежа на коридоре: пломбы и осмотр, сверка документов, выборочный или сплошной контроль, карантин, сообщение об отклонениях и синхронизация учёта.",
+    "ja": "コリドーの締結部品倉庫の受入・検査フロー:封印と外観確認、書類照合、抜取りか全数検査か、隔離区、例外報告、帳簿と実在庫の同期。",
+    "de": "Ein Wareneingangs- und Prüfablauf für ein Befestigerlager im Korridor: Siegel und Sichtprüfung, Dokumentenabgleich, Stichprobe oder Vollprüfung, Quarantäne, Abweichungsmeldung und Bestandsabgleich.",
+    "hi": "कॉरिडोर फास्टनर वेयरहाउस के लिए प्राप्ति और निरीक्षण कार्यप्रवाह: सील और दृश्य जांच, दस्तावेज़ मिलान, नमूना या पूर्ण निरीक्षण, क्वारंटीन, अपवाद रिपोर्टिंग और खाता-स्टॉक समन्वय।"
+  },
+  "metaDescription": {
+    "en": "Warehouse receiving and inspection: seal checks, document comparison, sampling or full inspection, quarantine, exception reports and stock sync.",
+    "zh": "仓库收货与检验：封条检查、单据核对、抽检或全检、隔离区、异常上报与账实同步。",
+    "es": "Recepción e inspección: precintos, comparación de documentos, muestreo o inspección total, cuarentena, excepciones y sincronización.",
+    "fr": "Réception et contrôle : scellés, comparaison des documents, échantillonnage ou contrôle total, quarantaine, écarts et synchronisation.",
+    "pt": "Receção e inspeção: selos, comparação de documentos, amostragem ou inspeção total, quarentena, exceções e sincronização.",
+    "ar": "الاستلام والفحص: الأختام، مقارنة المستندات، العينات أو الفحص الكامل، الحجر، الاستثناءات، والمزامنة.",
+    "ru": "Приёмка и контроль: пломбы, сверка документов, выборочный или сплошной контроль, карантин, отклонения и синхронизация.",
+    "ja": "受入と検査:封印確認、書類照合、抜取りか全数検査か、隔離、例外報告、同期。",
+    "de": "Wareneingang und Prüfung: Siegel, Dokumentenabgleich, Stichprobe oder Vollprüfung, Quarantäne, Abweichungen und Abgleich.",
+    "hi": "प्राप्ति और निरीक्षण: सील जांच, दस्तावेज़ मिलान, नमूना या पूर्ण निरीक्षण, क्वारंटीन, अपवाद और समन्वय।"
+  },
+  "keywords": "warehouse receiving inspection workflow, container seal check, document versus goods comparison, quarantine nonconforming fasteners, exception reporting claims",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "Warehouse receiving",
+      "Incoming inspection",
+      "SADC fastener logistics",
+      "Fastener documentation"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Customs Organization",
+      "url": "https://www.wcoomd.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Receiving Is the Last Cheap Place to Catch a Problem",
+        "zh": "收货是最后一个低成本发现问题的环节"
+      },
+      "body": {
+        "en": "<p>Every fastener problem that reaches the shelf was once a problem at the receiving dock. A wrong grade, a short count, a damaged carton or a certificate that does not match the batch can all be seen at the moment the truck is opened, and at that moment the correction is cheap. The goods are still on the carrier's vehicle, the evidence is fresh, and the supplier and the carrier can be told while the facts are clear. Once the same goods are put away and mixed into stock, the same problem becomes an investigation.</p><p>This guide sets out a receiving and inspection workflow for a warehouse in the corridor trade. It follows the goods in order: the visual and seal check before unloading, the comparison of documents with the physical goods, the choice between sampling and full inspection, the quarantine area and the identification of nonconforming items, the reporting of exceptions and the time limits that apply to claims, and the synchronisation of the accounting record and the physical stock before goods are put away.</p><p>It gives no sampling plan values and no claim amounts, because the sampling basis belongs to the buyer's own quality plan and the product specification, and the value of a claim depends on the contract and the circumstances. It also states no claim time limits as figures, because these are set by the contract and by the carrier's terms. What it describes is the order of the steps and the reasoning behind each, which a warehouse can adapt to its own conditions.</p><p>The principle is that receiving is a control, not a chore. The people at the dock are the only ones who see the goods in the condition in which they arrived, and their records are the evidence for everything that follows. A warehouse that treats receiving as a hurried transfer from truck to shelf gives up its best chance to protect itself, and a warehouse that does it carefully makes every later step easier.</p>",
+        "zh": "<p>每一个到达货架的紧固件问题，都曾是收货月台上的一个问题。错误的牌号、数量短缺、损坏的纸箱，或与批次不符的证书，都可以在卡车被打开的那一刻看到，而在那一刻，纠正的成本很低。货物仍在承运人的车辆上，证据是新鲜的，并且可以在事实清楚的时候告知供应商与承运人。一旦同样的货物被放入库位并混入库存，同样的问题就变成了一场调查。</p><p>本指南给出走廊贸易仓库的收货与检验作业流程。它按货物的顺序展开：卸货前的外观与封条检查、单据与实物的核对、抽检与全检之间的选择、隔离区以及不合格品的标识、异常的上报与索赔适用的时效，以及货物入库之前账务记录与实物库存的同步。</p><p>本文不给出抽样方案数值，也不给出索赔金额，因为抽样依据属于买方自己的质量计划与产品规格，索赔的金额则取决于合同与具体情形。本文也不以数字形式给出索赔时限，因为这些由合同与承运人的条款决定。本文描述的是步骤的顺序以及每一步背后的推理，仓库可以根据自身条件加以调整。</p><p>原则是：收货是一项管控，而不是一件杂务。月台上的人，是唯一看到货物到达时状态的人，他们的记录，是之后一切的证据。把收货当作从卡车到货架的匆忙转移的仓库，放弃了保护自己的最好机会，而认真做好收货的仓库，会使之后的每一步都更容易。</p>"
+      }
+    },
+    {
+      "id": "before-unloading",
+      "heading": {
+        "en": "The Check Before Anything Is Unloaded",
+        "zh": "卸货之前的检查"
+      },
+      "body": {
+        "en": "<p>The first inspection happens before a single carton is moved. The truck or container is looked at as a whole, and what is seen is recorded, because once unloading starts the original condition cannot be reconstructed.</p><p>Start with the seal. The seal number on the container or the truck should match the number on the shipping documents, and the seal itself should be intact. A broken seal, a seal with a different number, or signs that the seal has been tampered with are findings in their own right and must be recorded and reported before the doors are opened, ideally with a witness and a photograph. A buyer who opens a container with a broken seal without a record may lose the ability to say that the loss or damage occurred before delivery.</p><p>Then look at the vehicle or container. Signs of water, damage to the structure, holes, repairs and disturbed cargo suggest what may be found inside. A wet floor or a smell of damp warns of moisture damage to cartons and to uncoated items, and the inspector should plan to look carefully at the bottom layers.</p><p>When the doors are opened, look before touching. Photograph the cargo as it stands. Note whether it is stacked as expected, whether pallets are intact, whether cartons are crushed or leaning and whether anything has shifted. Check the outside of the cartons for labels, batch marks and carton numbers, and compare a few with the documents before unloading begins.</p><p>Record the time of arrival, the identity of the vehicle and driver, the condition found and who witnessed it. Where the carrier's representative is present, ask for a signature on any exception noted, or note that the representative declined. This guide states no time limits for completing the check. The point is that the findings are made while the goods are still in the carrier's custody, so that the position of each party is clear from the outset.</p>",
+        "zh": "<p>第一次检验发生在任何一个纸箱被移动之前。卡车或集装箱被作为一个整体来查看，所见的一切都被记录，因为一旦卸货开始，原始状态就无法再被重建。</p><p>从封条开始。集装箱或卡车上的封条号，应与运输单据上的编号相符，封条本身应当完好。断裂的封条、编号不同的封条，或封条被动过手脚的迹象，本身就是发现，必须在车门打开之前被记录并上报，最好有见证人与照片。一个在没有记录的情况下打开了封条断裂的集装箱的买方，可能失去说明损失或损坏发生在交货之前的能力。</p><p>然后查看车辆或集装箱。水迹、结构损坏、孔洞、修补痕迹以及被扰动的货物，提示着里面可能会发现什么。潮湿的地板或潮气的气味，警示纸箱与无镀层物品可能受潮损坏，检验员应计划仔细查看底层。</p><p>当车门被打开时，先看，再碰。给货物原样拍照。注意它是否按预期码放、托盘是否完好、纸箱是否被压坏或倾斜，以及是否有任何东西移位。检查纸箱外部的标签、批次标记与箱号，并在卸货开始前，把其中几个与单据比对。</p><p>记录到达时间、车辆与司机的身份、发现的状态以及见证人。在承运人代表在场时，请其对所记录的任何异常签字，或注明该代表拒绝签字。本指南不给出完成检查的时限。要点是，这些发现是在货物仍处于承运人保管之下时做出的，使各方的立场从一开始就清楚。</p>"
+      }
+    },
+    {
+      "id": "documents-vs-goods",
+      "heading": {
+        "en": "Comparing the Documents With the Physical Goods",
+        "zh": "单据与实物的核对"
+      },
+      "body": {
+        "en": "<p>With the goods visible, the next step is to compare what the documents say with what is there. The comparison should be systematic, not impressionistic, and it should use the same documents each time.</p><p>The documents to hand should include the purchase order, the packing list, the commercial invoice, the transport document, and the mill test certificate and dimensional inspection report for each lot. The order says what was bought. The packing list says what was packed and how. The invoice says what is being charged. The certificates say what the lot is and to what standard it was made. These should agree with one another before they are compared with the goods, and any disagreement among them is itself a finding. The article on packing list and invoice discrepancies, listed below, covers how these are handled.</p><p>Against the goods, check the following in order. The number of cartons or pallets against the packing list. The carton numbering sequence and any gaps. The labels and marking on the cartons against the documents, in particular the specification and the batch or lot number. The condition of the packaging. The weight, where a scale is available, against the stated weight, since a large difference suggests a shortage or a wrong item. This guide gives no tolerance figures; the weight tolerance article listed below discusses this subject.</p><p>For each lot, check that the batch marking on the cartons matches the batch on the certificate. A certificate that cannot be tied to a physical batch gives no assurance, and a mismatch should lead to holding the lot until it is resolved.</p><p>Record each comparison as it is made, with the result, even when everything agrees. A record that says agrees, with the date and the name of the checker, is far more useful in a later dispute than a blank. And where something does not agree, the record should state exactly what was expected and what was found, with photographs, so that the supplier and the carrier can see the same facts.</p>",
+        "zh": "<p>货物可见之后，下一步是把单据所说的与实际所有的进行比较。比较应是系统性的，而不是凭印象的，并且每次都应使用同样的单据。</p><p>手边的单据应包括采购订单、装箱单、商业发票、运输单据，以及每一批货的材质检验证书与尺寸检验报告。订单说明买了什么。装箱单说明装了什么、如何装的。发票说明收取什么费用。证书说明该批货是什么、按什么标准制造。在把它们与货物比较之前，这些单据应当彼此一致，它们之间的任何不一致，本身就是一项发现。下面列出的关于装箱单与发票不符的文章，涵盖了如何处理这些问题。</p><p>对照货物，按顺序检查以下内容。纸箱或托盘数量与装箱单相比。箱号顺序以及任何缺号。纸箱上的标签与标记与单据相比，尤其是规格与批号。包装的状态。在有秤的情况下，重量与所述重量相比，因为较大的差异，提示短装或错发。本指南不给出容差数字；下面列出的关于重量容差的文章讨论了这一主题。</p><p>对每一批货，检查纸箱上的批次标记是否与证书上的批次相符。一份无法与实物批次联系起来的证书，不能提供任何保证，不符应导致扣下该批货，直到问题得到解决。</p><p>每一次比较，在进行时就应记录结果，即使一切都相符。一份写着“相符”、附有日期和检查人姓名的记录，在日后的争议中，比一片空白有用得多。而当某些地方不符时，记录应准确说明预期的是什么、发现的是什么，并附上照片，使供应商与承运人能够看到同样的事实。</p>"
+      }
+    },
+    {
+      "id": "sampling-vs-full",
+      "heading": {
+        "en": "Choosing Between Sampling and Full Inspection",
+        "zh": "抽检与全检的取舍"
+      },
+      "body": {
+        "en": "<p>No warehouse can inspect every piece of every delivery to the same depth, and none should try. The question is how much checking is proportionate to the risk, and the answer differs by item, by supplier and by application.</p><p>A sampling approach examines a portion of the lot and draws a conclusion about the whole. It is efficient where the lot is large, the items are uniform and the supplier has a good record. Its weakness is that it can miss a problem that affects only part of the lot, such as a mixed batch, so samples should be drawn from several cartons and several positions, not from the top of one. The sampling basis, meaning how many items and from how many cartons, belongs to the buyer's quality plan, and this guide gives no figures.</p><p>A full inspection examines every piece or every carton. It is appropriate where the consequences of a defect are severe, such as safety-critical or structural items, where the supplier is new or has had problems, where the items are few and valuable, or where a defect would be hard to find later. Full inspection can be of one feature only, such as checking every carton label against the order, which is quick and catches many errors.</p><p>A mixed approach is common. All cartons get a quick identification check against the documents, a sample gets a closer examination of dimensions, marking and appearance, and a smaller group of critical items gets a more detailed check. The article on incoming sampling plans, listed below, discusses how this is structured.</p><p>The decision should take account of the supplier's history. A supplier with a long record of conforming deliveries may justify lighter checks, while one with recent nonconformances justifies heavier ones. But a good record is not a licence to stop looking, since processes change, and a periodic closer look keeps the baseline honest.</p><p>Whatever is decided, it should be written down in an inspection instruction that the receiving team can follow, and any departure from it should be recorded with the reason. Inspectors who are free to decide on the spot, with no instruction, will inspect inconsistently.</p>",
+        "zh": "<p>没有哪家仓库能对每一批交货中的每一件都进行同样深度的检验，也不应当去尝试。问题在于，多少检查与风险是相称的，而答案因品项、供应商与应用而异。</p><p>抽样方法检验批次的一部分，并就整体得出结论。当批量较大、物品统一、且供应商记录良好时，它是高效的。它的弱点在于，可能漏掉只影响批次一部分的问题，例如混批，所以样品应从多个纸箱、多个位置抽取，而不是只取一个纸箱的上层。抽样依据本身，即抽多少件、从多少个纸箱抽，属于买方的质量计划，本指南不给出数字。</p><p>全检则检验每一件或每一个纸箱。当缺陷的后果严重时，例如安全关键或结构性物料、供应商是新的或曾经出过问题、物品数量少而价值高，或缺陷日后难以发现时，全检是合适的。全检也可以只针对一项特征，例如对照订单检查每个纸箱的标签，这很快，并且能发现许多错误。</p><p>混合方法很常见。所有纸箱都对照单据做一次快速的识别检查，一部分样品接受对尺寸、标记与外观更仔细的检验，而一小组关键物品则接受更详细的检查。下面列出的关于来料抽样方案的文章，讨论了如何构建这一做法。</p><p>这一决定应考虑供应商的历史。长期交货合格的供应商，可能适合较轻的检查，而近期有不符的供应商，则适合较重的检查。但良好的记录，并不是停止检查的许可，因为工艺会变，而定期更仔细地看一眼，能使基线保持真实。</p><p>无论决定是什么，都应被写进一份收货团队能够遵循的检验指导书，任何偏离，都应连同理由一起记录。可以在现场自行决定、而没有任何指导书的检验员，检验起来会前后不一致。</p>"
+      }
+    },
+    {
+      "id": "quarantine-identification",
+      "heading": {
+        "en": "The Quarantine Area and Identifying Nonconforming Items",
+        "zh": "隔离区与不合格品标识"
+      },
+      "body": {
+        "en": "<p>When an inspection finds a problem, the goods must not simply be left where they are or moved into the general store. A quarantine area, clearly marked and physically separate, holds goods that are not yet accepted or have been found nonconforming, so that nobody can issue them by mistake.</p><p>The area should be defined and visible, with a marked floor space or a locked cage, and kept apart from the stock that has been accepted. It should have a rule that nothing leaves except by a signed decision, and that the person signing is authorised to do so. A quarantine area that anyone can walk into and take from is not a control.</p><p>Each item or lot in quarantine should carry a tag that says what it is, where it came from, when and why it was set aside, what is wrong, and who decided. A tag that says only hold is not enough, since a month later nobody will remember why. The tag should be attached to the goods themselves, and a matching entry made in a quarantine log, so that the two can be checked against each other.</p><p>The goods should be protected while they wait. A carton held in damp conditions for the investigation may deteriorate and weaken the claim, so the quarantine area should offer the same protection as the main store. Sample items and photographs should be kept as evidence, and the goods should not be opened or altered until the supplier and the carrier have had a chance to inspect, where this is agreed.</p><p>When a decision is made, whether to accept with a concession, return, replace, rework or scrap, it should be recorded, with the authority of the person deciding and the reasoning. Goods released from quarantine should carry a record of the decision. Goods to be returned should be marked and kept apart until collected. Goods to be scrapped should be dealt with by a controlled route, so that they cannot re-enter stock.</p>",
+        "zh": "<p>当检验发现问题时，货物不能被简单地留在原地，或被移入普通库房。一个标识清晰、在实物上独立的隔离区，用来存放尚未被接受、或已被发现不合格的货物，使任何人都不会误发。</p><p>该区域应当是明确且可见的，设有标线的地面或带锁的围笼，并与已被接受的库存分开。它应有一条规则：除非有签字的决定，否则任何东西都不得离开，并且签字的人有权这样做。一个任何人都可以走进去拿东西的隔离区，不是管控。</p><p>隔离中的每件物品或每个批次，都应带有一块标牌，写明它是什么、来自哪里、何时因何被搁置、有什么问题，以及由谁决定。一块只写着“待处理”的标牌是不够的，因为一个月后，没有人会记得为什么。标牌应挂在货物本身上，并在隔离日志中做相应的记录，使两者可以相互核对。</p><p>货物在等待期间应受到保护。为调查而被放在潮湿环境中的纸箱，可能变质，并削弱索赔，所以隔离区应提供与主库房相同的保护。样品与照片应作为证据保存，在已约定的情况下，货物在供应商与承运人有机会检查之前，不应被打开或改动。</p><p>当做出决定时，无论是附让步接受、退回、更换、返工还是报废，都应被记录，包括决定人的权限与理由。从隔离中放行的货物，应带有该决定的记录。要退回的货物，应被标记并分开存放，直到被取走。要报废的货物，应通过受控的路线处理，使其无法重新进入库存。</p>"
+      }
+    },
+    {
+      "id": "exception-reporting-accounting-sync",
+      "heading": {
+        "en": "Reporting Exceptions and Keeping the Books and Stock in Step",
+        "zh": "异常上报，以及账务与实物同步"
+      },
+      "body": {
+        "en": "<p>An exception that is found but not reported helps nobody. The receiving team should know who to tell, how and how fast, and the report should contain what the recipient needs in order to act.</p><p>A good exception report states what was ordered, what was received and what is wrong, with the document references, the batch marking, photographs and the quantities affected. It goes to the buyer's purchasing or quality contact, to the supplier and, where transport damage or shortage is involved, to the carrier or the forwarder. It should be in writing and dated, and it should say what the receiving team has done, such as quarantine, and what it is asking the recipient to do.</p><p>Time matters because claims against carriers and, often, against suppliers carry notice periods set by the transport terms or the contract. A report that arrives after the period may be refused for that reason alone. This guide states no periods as figures, since these differ and must be checked in the contract and the carrier's conditions for each shipment. The receiving team should know where to find them. The article on shortage and damage claims on the Beira corridor, listed below, describes the claim path.</p><p>Before goods are put away, the accounting record and the physical stock must agree. Accepted goods are booked into stock at the quantity actually received, not the quantity on the document. Goods in quarantine are booked to a separate location or status, so that they do not appear as available. Differences between the document and the count are recorded as such, with the reason, and are not absorbed by quietly adjusting a figure. Booking goods in on the strength of the document alone, and discovering the difference later, is the origin of many stock discrepancies.</p><p>When the goods are put away, the location label should carry the specification and batch, so that the identification established at receiving survives into the store. The inventory count accuracy article, listed in this series, explains why this matters later.</p>",
+        "zh": "<p>一个被发现却未被上报的异常，对谁都没有帮助。收货团队应当知道该告诉谁、怎么告诉、多快告诉，而报告应包含接收方采取行动所需要的内容。</p><p>一份好的异常报告，写明订购了什么、收到了什么、哪里有问题，并附有单据编号、批次标记、照片以及受影响的数量。它发给买方的采购或质量联系人、供应商，并在涉及运输损坏或短装时，发给承运人或货代。它应当是书面的、带有日期的，并应说明收货团队已经做了什么，例如隔离，以及它请求接收方做什么。</p><p>时间很重要，因为针对承运人、通常也针对供应商的索赔，带有运输条款或合同所规定的通知期限。一份在期限之后才到达的报告，可能仅因此就被拒绝。本指南不以数字给出期限，因为它们各不相同，必须针对每一票货物，在合同与承运人的条件中核对。收货团队应当知道去哪里找到它们。下面列出的关于贝拉走廊短装与损坏索赔的文章，描述了索赔路径。</p><p>在货物入库之前，账务记录与实物库存必须一致。被接受的货物，按实际收到的数量而不是单据上的数量入账。隔离中的货物，被登记到一个单独的库位或状态，使其不会显示为可用。单据与清点之间的差异，被如实记录并注明原因，而不是通过悄悄调整某个数字来吸收。仅凭单据就入账、事后才发现差异，是许多库存差异的起源。</p><p>当货物上架时，货位标签应带有规格与批次，使收货时确立的识别信息，能延续到库房之中。本系列中所列的关于库存账实相符的文章，解释了这在以后为何重要。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "How We Support Receiving Teams",
+        "zh": "我们如何支持收货团队"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022, and we pack and document each shipment so that a receiving team has something clear to check against: cartons marked by specification and batch, a consistent carton numbering sequence, a packing list and invoice generated from the same order record, and a mill test certificate and a dimensional inspection report for every lot. We produce to SABS 1195, DIN or ISO dimensions as specified for each product.</p><p>When a receiving team reports an exception, we ask for the photographs, the batch marking and the documents, and we respond in writing. We are glad to agree the format of the documents and the marking with a buyer before the first shipment, so that the receiving check is quick. We do not state sampling values or claim amounts in this guide, because they belong to the buyer's quality plan and the contract, we do not name any customer or project, and we do not promise delivery dates.</p><p>If a buyer's receiving instruction asks for information that we can add to the carton marking or to the documents, such as a particular label layout or an additional reference number, we are happy to consider it. Making the receiving check easier is in the interest of both sides, because a problem that is found at the dock, with clear evidence, is resolved faster and with less friction than one discovered weeks later.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口，我们对每一票货物进行包装并配备文件，使收货团队有清晰的东西可以核对：按规格与批次标识的纸箱、一致的箱号顺序、由同一份订单记录生成的装箱单与发票，以及每一批货的材质检验证书和尺寸检验报告。我们按各产品规定的SABS 1195、DIN或ISO尺寸生产。</p><p>当收货团队报告异常时，我们会请对方提供照片、批次标记与单据，并以书面方式回应。我们愿意在第一票货物之前，就单据与标记的格式与买方达成一致，使收货检查变得快捷。本文不给出抽样数值或索赔金额，因为它们属于买方的质量计划与合同，我们也不点名任何客户或项目，并且不承诺交付日期。</p><p>如果买方的收货指导书要求的信息，是我们可以加在纸箱标记或单据上的，例如某种特定的标签布局或一个额外的参考编号，我们乐意考虑。让收货检查变得更容易，对双方都有利，因为在月台上、带着清晰证据发现的问题，比几周之后才发现的问题，解决得更快，摩擦也更少。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related Reading",
+        "zh": "延伸阅读"
+      },
+      "body": {
+        "en": "<p>The articles below cover related aspects of receiving and inspection: incoming sampling plans, weight tolerance and shortage claims, and packing list and invoice discrepancies.</p><ul><li><a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">Sampling plans for fastener incoming inspection</a></li><li><a href=\"/en/industry/weight-tolerance-fastener-shipment-shortage-2026/\">Weight tolerance and shortage claims for fastener shipments</a></li><li><a href=\"/en/industry/packing-list-invoice-discrepancy-fastener-import-2026/\">Handling packing list vs invoice discrepancies in imports</a></li></ul>",
+        "zh": "<p>以下文章涵盖收货与检验的相关内容：来料抽样方案、重量容差与短装索赔，以及装箱单与发票不符的处理。</p><ul><li><a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">紧固件来料检验抽样方案</a></li><li><a href=\"/en/industry/weight-tolerance-fastener-shipment-shortage-2026/\">紧固件发货重量容差与短装索赔</a></li><li><a href=\"/en/industry/packing-list-invoice-discrepancy-fastener-import-2026/\">紧固件进口装箱单与发票不符的处理</a></li></ul>"
+      }
+    }
+  ]
+}
