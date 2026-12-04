@@ -1,0 +1,349 @@
+{
+  "slug": "zimbabwe-mine-conveyor-structure-fastener-inspection-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/drc-mining-concession-fastener-logistics.jpg",
+  "imageAlt": {
+    "en": "An inspector reviewing bolted truss connections along a mine conveyor gantry",
+    "zh": "检验员在矿山输送机栈桥上查看桁架的螺栓连接"
+  },
+  "title": {
+    "en": "Mine Conveyor Structure Fasteners: Inspection and Shutdown",
+    "zh": "矿山输送机桁架紧固件：巡检与停机检修清单",
+    "es": "Fijaciones de Estructuras de Transportadores Mineros: Inspección y Lista de Parada",
+    "fr": "Fixations de charpentes de convoyeurs miniers : inspection et liste d'arrêt",
+    "pt": "Fixadores de Estruturas de Transportadores Mineiros: Inspeção e Lista de Paragem",
+    "ar": "مثبتات هياكل ناقلات المناجم: الفحص وقائمة التوقف",
+    "ru": "Крепёж ферм шахтных конвейеров: осмотр и перечень для остановки",
+    "ja": "鉱山コンベヤ架構のファスナー:点検と停止時チェックリスト",
+    "de": "Befestiger an Förderband-Gerüsten im Bergbau: Inspektion und Stillstands-Checkliste",
+    "hi": "खदान कन्वेयर गैन्ट्री फास्टनर: निरीक्षण और शटडाउन चेकलिस्ट"
+  },
+  "description": {
+    "en": "What to inspect on bolted joints of mine conveyor trusses and idler supports: early loosening signals, dust and water corrosion, and writing a shutdown checklist.",
+    "zh": "矿山输送机桁架与托辊支架螺栓连接巡检看什么：振动松动的早期信号、粉尘与水联合腐蚀，以及停机检修清单怎么写。",
+    "es": "Qué inspeccionar en las uniones atornilladas de cerchas y soportes de rodillos de transportadores mineros: señales tempranas de aflojamiento, corrosión combinada de polvo y agua y cómo redactar una lista de parada en Zimbabue.",
+    "fr": "Que contrôler sur les assemblages boulonnés des fermes et supports de rouleaux de convoyeurs miniers : signes précoces de desserrage, corrosion combinée poussière-eau et rédaction d'une liste d'arrêt au Zimbabwe.",
+    "pt": "O que inspecionar nas ligações aparafusadas de treliças e suportes de rolos de transportadores mineiros: sinais precoces de afrouxamento, corrosão combinada de pó e água e como redigir uma lista de paragem no Zimbabué.",
+    "ar": "ما الذي يُفحص في الوصلات المثبتة بالبراغي لجسور ودعامات بكرات ناقلات المناجم: إشارات الارتخاء المبكرة والتآكل المشترك للغبار والماء وكيفية كتابة قائمة التوقف في زيمبابوي.",
+    "ru": "Что осматривать на болтовых соединениях ферм и опор роликов шахтных конвейеров: ранние признаки ослабления, совместная коррозия от пыли и воды и как составить перечень работ на остановку в Зимбабве.",
+    "ja": "鉱山コンベヤのトラスとアイドラー支持の締結部で何を点検するか:振動による緩みの初期兆候、粉塵と水による複合腐食、ジンバブエでの停止時チェックリストの書き方。",
+    "de": "Was an den Schraubverbindungen von Fachwerken und Rollenstützen von Bergbau-Förderbändern zu prüfen ist: frühe Lockerungssignale, kombinierte Korrosion durch Staub und Wasser und wie eine Stillstandsliste in Simbabwe entsteht.",
+    "hi": "खदान कन्वेयर ट्रस और आइडलर सपोर्ट के बोल्ट जोड़ों में क्या जाँचें: कंपन से ढीलेपन के शुरुआती संकेत, धूल व पानी का संयुक्त क्षरण, और ज़िम्बाब्वे में शटडाउन चेकलिस्ट कैसे लिखें।"
+  },
+  "metaDescription": {
+    "en": "Inspecting mine conveyor truss and idler support bolts: early loosening signals, dust and water corrosion, and a practical shutdown checklist for Zimbabwe.",
+    "zh": "矿山输送机桁架与托辊支架螺栓巡检：松动的早期信号、粉尘与水的腐蚀，以及津巴布韦停机检修清单。",
+    "es": "Inspección de pernos de cerchas y soportes de rodillos de transportadores mineros: señales de aflojamiento, corrosión por polvo y agua y lista de parada para Zimbabue.",
+    "fr": "Inspection des boulons de fermes et supports de rouleaux de convoyeurs miniers : signes de desserrage, corrosion poussière-eau et liste d'arrêt pour le Zimbabwe.",
+    "pt": "Inspeção de parafusos de treliças e suportes de rolos de transportadores mineiros: sinais de afrouxamento, corrosão por pó e água e lista de paragem para o Zimbabué.",
+    "ar": "فحص براغي جسور ودعامات بكرات ناقلات المناجم: إشارات الارتخاء والتآكل بالغبار والماء وقائمة توقف عملية لزيمبابوي.",
+    "ru": "Осмотр болтов ферм и опор роликов шахтных конвейеров: признаки ослабления, коррозия от пыли и воды и практический перечень для остановки в Зимбабве.",
+    "ja": "鉱山コンベヤのトラス・アイドラー支持ボルトの点検:緩みの兆候、粉塵と水による腐食、ジンバブエ向け停止時チェックリスト。",
+    "de": "Inspektion von Schrauben an Fachwerken und Rollenstützen von Bergbau-Förderbändern: Lockerungssignale, Korrosion durch Staub und Wasser, Stillstands-Checkliste für Simbabwe.",
+    "hi": "खदान कन्वेयर ट्रस और आइडलर सपोर्ट बोल्ट का निरीक्षण: ढीलेपन के संकेत, धूल-पानी से क्षरण और ज़िम्बाब्वे के लिए शटडाउन चेकलिस्ट।"
+  },
+  "keywords": "mine conveyor truss fasteners inspection, idler support bolts, conveyor gantry bolted connections, dust and water corrosion bolts, shutdown checklist fasteners, Zimbabwe mining conveyor",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "COMESA",
+      "url": "https://www.comesa.int/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A long structure that nobody can see all at once",
+        "zh": "一座没有人能一眼看全的长结构"
+      },
+      "body": {
+        "en": "<p>A mine conveyor is a long steel structure, often hundreds of metres from loading point to discharge, built from trusses or gantries, supports, walkways, transfer chutes, drive frames and thousands of idler brackets. All of it is held together by bolts. It runs under vibration from the belt, the idlers and the drive, is covered by dust that is often abrasive, and is wetted by rain, washdown or spillage. The structure is also long enough that nobody sees all of it on a normal day, and the joints that matter are often under walkways, behind guards, inside transfer towers or at the foot of columns, where inspection is least convenient.</p><p>This guide is written for the maintenance planner, the inspector and the buyer of spares for conveyor structures at mines in Zimbabwe and the surrounding region. It explains what to look for on the bolted connections of trusses and idler supports, what the early signals of loosening are, how dust and water combine to corrode joints, and how to write a shutdown checklist that is specific enough to be used and short enough to be finished. It gives no torque values, no preload figures, no inspection intervals and no replacement years, because those are set by the conveyor maker, the mine's engineer and the mine's safety rules. It also gives no procedure for working on a conveyor, which is governed by the mine's isolation, lock-out and access rules and by competent persons.</p><p>It is a companion to our guides on other critical bolted structures, in particular <a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">the mine winder inspection logic guide</a>, which treats a safety-critical case, and <a href=\"/en/industry/zambia-cement-plant-fastener-wear-replacement-2026/\">the cement plant wear and replacement guide</a>, which treats a similar dusty, vibrating environment. A conveyor structure is usually not in the same consequence class as a winder, but a collapsed gantry or a failed idler frame can stop production for days and injure people, so the same discipline of classifying, recording and acting on evidence applies.</p>",
+        "zh": "<p>矿山输送机是一座长钢结构，从装载点到卸料点常常长达数百米，由桁架或栈桥、支撑、走道、转运溜槽、驱动架和成千上万个托辊支架构成。所有这一切都靠螺栓连在一起。它在皮带、托辊和驱动装置的振动下运行，被往往具有磨蚀性的粉尘覆盖，并被雨水、冲洗或撒料所润湿。这个结构也长到没有人在平常的一天里能看到它的全部，而重要的连接往往位于走道下方、护罩后面、转运塔内或柱脚处，那里检查最不方便。</p><p>本指南写给津巴布韦及周边地区矿山输送机结构的维护计划人员、检验员和备件采购人员。它解释桁架和托辊支架的螺栓连接要看什么、松动的早期信号是什么、粉尘和水如何共同腐蚀连接，以及如何编写一份既具体到能够使用、又短到能够完成的停机检修清单。本文不给出扭矩值、预紧力数值、巡检周期或更换年限，因为这些由输送机制造商、矿山工程师和矿山安全规则确定。它也不给出在输送机上作业的任何程序，那由矿山的隔离、挂锁和进入规则以及胜任人员来管辖。</p><p>它是我们关于其他关键螺栓结构的指南的配套，特别是处理安全关键情形的<a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">矿井提升机巡检逻辑指南</a>，以及处理类似多尘振动环境的<a href=\"/en/industry/zambia-cement-plant-fastener-wear-replacement-2026/\">水泥厂磨损与更换指南</a>。输送机结构通常与提升机不在同一后果等级，但倒塌的栈桥或失效的托辊架，可能使生产停止数天并伤人，所以同样的分类、记录并根据证据采取行动的纪律适用。</p>"
+      }
+    },
+    {
+      "id": "signals-table",
+      "heading": {
+        "en": "Early signals of loosening, and what each one suggests",
+        "zh": "松动的早期信号，及各自提示什么"
+      },
+      "body": {
+        "en": "<p>The table lists the signals that a competent inspector looks for on bolted connections of conveyor trusses and idler supports. It describes the content of a checklist, not a procedure for carrying it out, and it sets no thresholds. A single signal is a prompt to look closer; several together are a stronger case.</p><p>The earliest signals are usually small and easy to miss, such as a ring of clean metal around a nut or a trail of reddish dust, and they are exactly what a routine walk-by with the right habits can catch.</p>",
+        "zh": "<p>下表列出了胜任的检验员在输送机桁架和托辊支架螺栓连接上寻找的信号。它描述的是检查清单的内容，而不是执行检查的程序，也不设定任何门槛。单个信号是促使你进一步查看的提示；几个合在一起，则是更有力的证据。</p><p>最早的信号通常很小，容易被错过，例如螺母周围一圈干净的金属，或一道红褐色粉尘痕迹，而它们正是具有正确习惯的例行巡视能够发现的。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Signal",
+            "What it suggests",
+            "Type of response"
+          ],
+          "rows": [
+            [
+              "Witness mark across nut and plate out of line",
+              "Nut or bolt has moved relative to the joint",
+              "Refer to the maker's procedure; investigate cause before any action"
+            ],
+            [
+              "Ring of clean or bright metal at the nut or washer",
+              "Rotation or rubbing under load",
+              "Escalate for engineering assessment"
+            ],
+            [
+              "Reddish dust or staining at faces",
+              "Fretting; relative movement between parts",
+              "Treat as an early warning and record location"
+            ],
+            [
+              "Missing nut, bolt or washer",
+              "Complete loss of a fastener",
+              "Replace with the specified part; look for others nearby"
+            ],
+            [
+              "Elongated or oval holes, shifted plates",
+              "Long-term movement in the joint",
+              "Engineering review; the joint may need redesign"
+            ],
+            [
+              "Cracks at welds or near holes",
+              "Fatigue or overload in the structure",
+              "Remove from service under the mine's procedure and assess"
+            ],
+            [
+              "Corrosion, pitting or section loss on bolts and plates",
+              "Loss of capacity and a starting point for cracks",
+              "Assess against the criteria; replace if beyond them"
+            ],
+            [
+              "Packed dust or standing water around a joint",
+              "A site where corrosion and seizure will start",
+              "Clean and improve drainage or sealing as engineering allows"
+            ],
+            [
+              "Unusual noise or vibration at one location",
+              "Loose or damaged component",
+              "Investigate before the next run, under the mine's rules"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "信号",
+            "提示什么",
+            "响应类型"
+          ],
+          "rows": [
+            [
+              "螺母与板之间的合位标记错位",
+              "螺母或螺栓相对于连接发生了移动",
+              "参照制造商规程；在采取任何行动之前调查原因"
+            ],
+            [
+              "螺母或垫圈周围一圈干净或光亮的金属",
+              "载荷下的转动或摩擦",
+              "上报进行工程评估"
+            ],
+            [
+              "表面的红褐色粉尘或污渍",
+              "微动磨损；零件之间的相对运动",
+              "视为早期警示并记录位置"
+            ],
+            [
+              "螺母、螺栓或垫圈缺失",
+              "紧固件完全丢失",
+              "更换为规定的零件；查看附近是否还有其他缺失"
+            ],
+            [
+              "孔变长或变椭圆、板件移位",
+              "连接中长期的移动",
+              "工程复查；该连接可能需要重新设计"
+            ],
+            [
+              "焊缝处或孔附近有裂纹",
+              "结构中的疲劳或过载",
+              "按矿山规程使其退出使用并评估"
+            ],
+            [
+              "螺栓和板上的腐蚀、点蚀或截面损失",
+              "承载能力下降，也是裂纹的起点",
+              "对照判据评估；超出则更换"
+            ],
+            [
+              "连接周围有压实的粉尘或积水",
+              "腐蚀和咬死将要开始的地方",
+              "在工程允许的情况下清理并改善排水或密封"
+            ],
+            [
+              "某处出现异常噪声或振动",
+              "部件松动或损坏",
+              "按矿山规则，在下次运行前调查"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "dust-and-water",
+      "heading": {
+        "en": "Dust and water together: how joints corrode and seize",
+        "zh": "粉尘与水共同作用：连接如何腐蚀和咬死"
+      },
+      "body": {
+        "en": "<p>Dust alone is mostly an abrasion and fretting problem. Water alone is a corrosion problem. On a conveyor, the two together are worse than either. Fine ore or coal dust settles on every horizontal surface, around every bolt head and in every gap, and when it gets wet it becomes a damp paste that holds moisture against the steel for long periods. Some dusts carry salts or acidic compounds that make the paste more aggressive, and in a mine the material being carried and the water used for dust suppression or washdown both matter. The paste works into threads, under washers and into the space between faceplates, and it makes the fasteners hard to turn, hard to inspect and quick to corrode.</p><p>Three consequences are worth planning for. First, packed material hides the joint. A bolt that is buried in dust cannot be inspected, and a nut that is seized with it cannot be removed. Cleaning access is part of inspection, and a joint that cannot be cleaned will not be checked. Second, corrosion begins in crevices and under deposits, where the oxygen is low and the moisture is long-lived, which is often under the washer or in the thread engagement, where nobody looks. Third, seizure takes away the option of controlled replacement. A seized nut has to be cut off, and cutting on a structure that carries a belt, and often has nothing to take the load while the joint is open, is a task for the mine's procedures and the structural engineer.</p><p>The design and specification response is to choose finishes that suit the environment, to seal or drain joints where the structure allows it, and to avoid creating traps. Hot-dip galvanized fasteners are common on conveyor structures, and stainless steel is chosen in more aggressive spots, with attention to the galvanic pairing and the risk of galling. The principles are in <a href=\"/en/industry/fastener-corrosion-resistance-guide/\">the corrosion resistance guide</a>, <a href=\"/en/industry/galvanic-corrosion-fastener-selection/\">the galvanic corrosion selection guide</a> and <a href=\"/en/industry/stainless-fastener-galling-prevention-assembly-2026/\">the stainless galling prevention guide</a>. The galvanizing requirement itself is covered in <a href=\"/en/industry/africa-tender-hot-dip-galvanizing-thickness-control-2026/\">the galvanizing tender guide</a>, and we state no coating values.</p><p>The rainy season, from November to March, increases the wet half of this problem, and dry-season dust increases the other half, so the same joint can see both extremes in a single year. Consider a plan that increases attention at the turn of the seasons, set by the mine's engineer rather than by this guide. Finally, spares matter. A replacement fastener that is a different grade or finish from the original, placed in a wet and dusty joint, can start a corrosion problem that was not there before, so controlled spares of the same specification are part of the corrosion strategy.</p>",
+        "zh": "<p>单独的粉尘，主要是磨蚀和微动磨损问题。单独的水，是腐蚀问题。在输送机上，两者合在一起比任何一个都更糟。细小的矿石或煤尘落在每一个水平表面上、每个螺栓头周围和每个缝隙里，一旦被打湿，就变成潮湿的糊状物，长时间把水分压在钢材上。有些粉尘带有盐类或酸性化合物，使糊状物更具侵蚀性，而在矿山，所运输的物料以及用于抑尘或冲洗的水，都有影响。糊状物渗入螺纹、垫圈下面和面板之间的空隙，使紧固件难转、难检查、腐蚀快。</p><p>有三个后果值得规划。第一，压实的物料遮住了连接。被埋在粉尘里的螺栓无法检查，与之咬死的螺母无法拆下。清理出通道是检查的一部分，无法清理的连接就不会被检查。第二，腐蚀始于缝隙和沉积物下面，那里氧气少、水分持续时间长，往往在垫圈下面或螺纹啮合处，没有人去看的地方。第三，咬死使受控更换的选择消失。咬死的螺母必须被切掉，而在承载皮带、并且连接打开时往往没有别的东西承担载荷的结构上进行切割，是矿山程序和结构工程师处理的任务。</p><p>设计和规格上的应对，是选择适合环境的表面处理，在结构允许时密封或排水，并避免制造积存的陷阱。热浸镀锌紧固件在输送机结构上很常见，在更苛刻的地方选用不锈钢，同时注意电偶搭配和咬死的风险。原则见<a href=\"/en/industry/fastener-corrosion-resistance-guide/\">耐腐蚀指南</a>、<a href=\"/en/industry/galvanic-corrosion-fastener-selection/\">电偶腐蚀选型指南</a>和<a href=\"/en/industry/stainless-fastener-galling-prevention-assembly-2026/\">不锈钢咬死预防指南</a>。镀锌要求本身在<a href=\"/en/industry/africa-tender-hot-dip-galvanizing-thickness-control-2026/\">镀锌招标指南</a>中有介绍，我们不陈述镀层数值。</p><p>11月至3月的雨季加重了这个问题潮湿的一半，旱季的粉尘则加重了另一半，所以同一个连接在一年中可能经历这两个极端。可以考虑一个在季节交替时增加关注的计划，由矿山工程师而不是本指南来设定。最后，备件很重要。放在潮湿多尘连接中的、牌号或表面处理与原件不同的替换紧固件，可能引发原本不存在的腐蚀问题，所以相同规格的受控备件，是防腐策略的一部分。</p>"
+      }
+    },
+    {
+      "id": "shutdown-checklist",
+      "heading": {
+        "en": "Writing a shutdown checklist that gets used",
+        "zh": "编写一份真正会被使用的停机检修清单"
+      },
+      "body": {
+        "en": "<p>A shutdown is the one time the structure is isolated and the crews can get at the joints, and it is usually short. A checklist that tries to cover everything will be abandoned halfway. One that is specific, ordered by location and tied to a register will be finished. The following is a pattern for writing it. The mine's isolation, permit and access rules govern how any item is carried out, and the checklist lists what to check, not how to work.</p><ol><li><strong>Divide the structure into short sections.</strong> Give each a code, so that a finding can be recorded against a place and a crew can be assigned to it.</li><li><strong>List the joint types in each section.</strong> Truss node joints, column base plates and anchor bolts, walkway and handrail fixings, idler bracket fixings, drive frame and transfer chute joints, each with its specified fastener.</li><li><strong>Define the checks per joint type.</strong> Witness mark, missing parts, condition of threads and washers, signs of fretting, corrosion, cracks at welds or holes, packed dust, condition of the grout or base under column plates.</li><li><strong>Say what is a record and what is an action.</strong> A mark out of line is recorded and escalated. A missing fastener is replaced. A crack leads to the mine's procedure for removing a member from service. The engineer sets the thresholds.</li><li><strong>Mark joints as they are checked.</strong> A witness mark or a coloured mark on checked joints shows what has been done and lets the next inspector see movement.</li><li><strong>Stage the spares by section.</strong> Bring the specified bolts, nuts and washers to the section, in labelled cartons by joint type, with a margin for those that will be damaged on removal.</li><li><strong>Plan for the seized and the inaccessible.</strong> Decide in advance which method the mine's rules allow for a seized bolt, and allow time for it. Mark the joints that could not be reached, so that they are not recorded as checked.</li><li><strong>Close out with a register.</strong> Record each section, what was found, what was done, which fasteners were replaced and from which lot.</li></ol><p>Keep the checklist short enough to be completed in the available time, and prioritise by consequence. A structural node under a walkway matters more than a handrail post, and an anchor bolt at a column foot matters more than a cover plate. If the time runs out, the register should show which sections were done and which were not, so that the gap is visible and is carried into the next window. We state no intervals, because they belong to the conveyor maker and the mine.</p><p>Allow for the logistics of spares. Published production is 15 to 20 days for standard items and 20 to 30 days for customised ones, with 20 to 30 days at sea from China to Beira and 1 to 3 days from Beira to Harare, a door-to-door total of 30 to 35 days, and extra margin in the rainy season. These are planning ranges and not promises of dates. Plan critical spares well ahead of the shutdown, as in <a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">the Zimbabwe mining fastener grade selection guide</a>.</p>",
+        "zh": "<p>停机是结构被隔离、班组能够接触到连接的唯一时机，而且通常很短。试图涵盖一切的清单，会被半途放弃。具体、按位置排序并与登记表相联系的清单，才会被完成。下面是编写它的一种模式。矿山的隔离、许可和进入规则管辖任何项目如何执行，清单列出的是检查什么，而不是怎么作业。</p><ol><li><strong>把结构划分为短的区段。</strong>给每个区段一个编码，使发现可以按位置记录，班组可以被分配到该区段。</li><li><strong>列出每个区段中的连接类型。</strong>桁架节点连接、柱脚底板和锚栓、走道和扶手固定件、托辊支架固定件、驱动架和转运溜槽连接，每种附带其规定的紧固件。</li><li><strong>按连接类型定义检查项目。</strong>合位标记、缺失的零件、螺纹和垫圈的状况、微动磨损的迹象、腐蚀、焊缝或孔处的裂纹、压实的粉尘、柱底板下灌浆或基础的状况。</li><li><strong>说明什么是记录，什么是行动。</strong>错位的标记被记录并上报。缺失的紧固件被更换。裂纹导致矿山使构件退出使用的程序。门槛由工程师设定。</li><li><strong>检查时标记连接。</strong>检查过的连接上的合位标记或彩色标记，显示做过什么，并使下一个检验员能够看出移动。</li><li><strong>按区段备好备件。</strong>把规定的螺栓、螺母和垫圈运到该区段，按连接类型装在带标签的纸箱里，并为拆卸时会损坏的那部分留出余量。</li><li><strong>为咬死的和够不着的做计划。</strong>事先决定矿山规则对咬死的螺栓允许哪种方法，并为之留出时间。标记那些无法到达的连接，使它们不被记录为已检查。</li><li><strong>以登记表收尾。</strong>记录每个区段、发现了什么、做了什么、更换了哪些紧固件以及来自哪个批次。</li></ol><p>请使清单足够短，能在可用时间内完成，并按后果排优先级。走道下方的结构节点，比扶手立柱更重要，柱脚处的锚栓，比盖板更重要。如果时间用完，登记表应当显示哪些区段做了、哪些没做，使缺口可见并带入下一个窗口。我们不陈述周期，因为它们属于输送机制造商和矿山。</p><p>为备件的物流留出余量。已公布的生产周期，标准品为15到20天，定制品为20到30天，从中国到贝拉海运20到30天，贝拉到哈拉雷1到3天，门到门共计30到35天，雨季需要额外的余量。这些是计划范围，不是日期的承诺。请像<a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">津巴布韦矿山紧固件牌号选择指南</a>中那样，在停机之前很早就规划关键备件。</p>"
+      }
+    },
+    {
+      "id": "records-and-spares",
+      "heading": {
+        "en": "Records, spares control and what a supplier can responsibly provide",
+        "zh": "记录、备件控制，以及供应商可以负责任地提供什么"
+      },
+      "body": {
+        "en": "<p>The checklist is only as good as the register behind it. For each joint type, the register records the specified fastener: part, dimensional standard, grade, finish and locking method, with the supplier lot of what is installed. It records every finding and every replacement. Over a few shutdowns, patterns appear: this column base always shows fretting, that bracket always loses its nuts, this section corrodes first. Those patterns are the evidence for changing a specification, a locking method or a drainage detail, and they are worth more than any general rule.</p><p>Spares need the same control. A mixed bin of bolts and nuts in the store is how the wrong grade ends up in the right place. Keep spares by joint type, in labelled cartons with the lot number, in a dry and clean store, and issue them only against the register. Never return a removed bolt to stock. For how to check an incoming lot, see <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>, and for the traceability principle, <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the mining batch traceability guide</a>.</p><p>The role of a supplier is limited and clear. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, we supply a mill test certificate and a dimensional inspection report with every order, tied to the lot number marked on the cartons, and we pack by joint type if you give us the schedule. We do not decide which fastener is suitable for a conveyor structure, we do not claim that any fastener will prevent loosening or structural failure, and we give no torque, inspection interval or service-life values. Suitability for a given joint is for the conveyor maker and the mine's engineer. If a fastener from one of our lots shows a problem, send us the lot number and photographs and we will review the records and the dimensional report and tell you plainly what we find.</p><p>Where the conveyor maker specifies a proprietary or maker-specific part, such as a bracket fixing or a drive frame bolt, the replacement should come from the maker or a source the maker approves in writing. Where the specification is a standard fastener, record the standard, grade and finish, and check that what arrives matches. The supplier checks in <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a> apply here as to any critical supply.</p>",
+        "zh": "<p>清单的质量，只取决于其背后的登记表。对每种连接类型，登记表记录规定的紧固件：零件、尺寸标准、牌号、表面处理和防松方法，以及所安装件的供应商批次。它记录每一项发现和每一次更换。经过几次停机之后，规律就会显现：这个柱脚总是出现微动磨损，那个支架总是丢螺母，这个区段最先腐蚀。这些规律，是改变规格、防松方法或排水细节的证据，比任何一般规则都更有价值。</p><p>备件需要同样的控制。仓库里混杂的螺栓和螺母箱，就是错误牌号出现在正确位置的原因。按连接类型保存备件，装在带批号标签的纸箱里，存放在干燥清洁的仓库里，并且只凭登记表发放。绝不要把拆下的螺栓退回库存。关于如何检查进货批次，请参阅<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>，关于追溯原则，请参阅<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">矿区批次追溯指南</a>。</p><p>供应商的角色是有限而清楚的。我们按各自规定的SABS 1195、DIN或ISO尺寸生产，随每笔订单提供材质检验证书和尺寸检验报告，与纸箱上的批号相关联，如果你给我们清单，我们按连接类型包装。我们不决定哪种紧固件适合输送机结构，不声称任何紧固件能防止松动或结构失效，也不给出扭矩、巡检周期或使用寿命数值。某个连接的适用性，由输送机制造商和矿山工程师决定。如果我们某个批次的紧固件出现问题，请把批号和照片发给我们，我们会复查记录和尺寸报告，并直截了当地告诉你我们的发现。</p><p>当输送机制造商规定了专有零件或制造商专用零件时，例如支架固定件或驱动架螺栓，更换件应当来自制造商，或来自制造商书面批准的来源。当规格是标准紧固件时，记录标准、牌号和表面处理，并检查到货是否与之相符。<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>中的供应商检查，在这里与任何关键供应一样适用。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply for conveyor structures",
+        "zh": "我们为输送机结构提供什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. For conveyor structures, send us the joint schedule, with the specified bolt, nut, washer, finish and quantity for each joint type, and we will tell you plainly what we can supply to that specification, how we can pack it by section or joint type and where a maker-specific part would have to come from the conveyor maker. We do not claim third-party certification for our goods, we give no torque, interval or service-life values, we do not claim that any fastener will prevent loosening or collapse, we do not name any mine or company as a customer, and we do not promise delivery dates.</p><p>Decisions about which joints are critical, what the thresholds are and how work is done safely remain with the conveyor maker, the mine's engineer and the mine's safety system.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。对于输送机结构，请把连接清单，包括每种连接类型的规定螺栓、螺母、垫圈、表面处理和数量，发给我们，我们会直截了当地告诉你，我们能按该规格供应什么、如何按区段或连接类型包装，以及哪些制造商专用的零件必须来自输送机制造商。我们不对我们的产品声称第三方认证，不给出扭矩、周期或使用寿命数值，不声称任何紧固件能防止松动或倒塌，不点名任何矿山或公司为客户，也不承诺交货日期。</p><p>关于哪些连接是关键的、门槛是什么以及如何安全作业的决定，仍然属于输送机制造商、矿山工程师和矿山安全体系。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Mine conveyor structure fasteners: frequently asked questions",
+        "zh": "矿山输送机结构紧固件：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what planners and inspectors most often ask about fasteners on conveyor trusses and idler supports. They describe checklist logic only and give no torque, interval or service-life values.</p>",
+        "zh": "<p>下面的回答涵盖了计划人员和检验员对输送机桁架和托辊支架上紧固件最常提出的问题。它们只描述清单逻辑，不给出扭矩、周期或使用寿命数值。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What are the earliest signs of a loose bolt on a conveyor structure?",
+            "zh": "输送机结构上螺栓松动最早的迹象是什么？"
+          },
+          "a": {
+            "en": "A witness mark out of line, a ring of clean metal at the nut, reddish fretting dust, a missing washer or nut, and elongated holes. Several together are a stronger signal than one.",
+            "zh": "合位标记错位、螺母周围一圈干净的金属、红褐色微动磨损粉尘、垫圈或螺母缺失，以及孔变长。几个合在一起，比单个更强烈。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why do dust and water together cause such trouble?",
+            "zh": "为什么粉尘和水一起会造成这么大的麻烦？"
+          },
+          "a": {
+            "en": "Wet dust forms a paste that holds moisture against the steel, packs threads and hides joints. Corrosion starts in crevices and under deposits, and seized nuts remove the option of controlled replacement.",
+            "zh": "潮湿的粉尘形成糊状物，把水分压在钢材上、填塞螺纹并遮住连接。腐蚀始于缝隙和沉积物下面，咬死的螺母使受控更换的选择消失。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I write a shutdown checklist that gets finished?",
+            "zh": "如何写一份能完成的停机清单？"
+          },
+          "a": {
+            "en": "Split the structure into coded sections, list joint types and checks per section, say what is a record and what is an action, mark checked joints, stage spares by section and prioritise by consequence.",
+            "zh": "把结构分成有编码的区段，按区段列出连接类型和检查项，说明什么是记录、什么是行动，标记已检查的连接，按区段备好备件，并按后果排优先级。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give inspection intervals or torque values?",
+            "zh": "你们提供巡检周期或扭矩值吗？"
+          },
+          "a": {
+            "en": "No. They are set by the conveyor maker, the mine's engineer and the mine's safety rules. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不提供。它们由输送机制造商、矿山工程师和矿山安全规则确定。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can your fasteners prevent structural failure?",
+            "zh": "你们的紧固件能防止结构失效吗？"
+          },
+          "a": {
+            "en": "We make no such claim. Suitability for a joint is decided by the conveyor maker and the responsible engineer, and we supply the specified parts with documents tied to the lot.",
+            "zh": "我们不作这样的声称。连接的适用性由输送机制造商和责任工程师决定，我们供应规定的零件，并附与批次相关联的文件。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For critical bolt inspection logic, read <a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">the mine winder inspection logic guide</a>. For mining grades, read <a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">the Zimbabwe mining fastener grade selection guide</a>. For dusty vibrating environments, read <a href=\"/en/industry/zambia-cement-plant-fastener-wear-replacement-2026/\">the cement plant wear and replacement guide</a>.</p>",
+        "zh": "<p>关于关键螺栓巡检逻辑，请阅读<a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">矿井提升机巡检逻辑指南</a>。关于矿山牌号，请阅读<a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">津巴布韦矿山紧固件牌号选择指南</a>。关于多尘振动环境，请阅读<a href=\"/en/industry/zambia-cement-plant-fastener-wear-replacement-2026/\">水泥厂磨损与更换指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "hex-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "zimbabwe-mine-winder-bolt-inspection-cycle-2026",
+    "zimbabwe-mining-fastener-grade-selection",
+    "zambia-cement-plant-fastener-wear-replacement-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Writing a shutdown checklist? Send the joint schedule and we will say what we can supply and how we can pack it.",
+      "zh": "正在编写停机清单？把连接清单发给我们，我们会说明可以供应什么以及如何包装。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

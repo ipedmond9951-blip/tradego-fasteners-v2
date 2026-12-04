@@ -1,0 +1,349 @@
+{
+  "slug": "flange-bolting-torque-sequence-leak-prevention-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/beira-corridor-fastener-supply-chain.jpg",
+  "imageAlt": {
+    "en": "A bolted pipe flange with a gasket and a ring of studs and nuts in a plant",
+    "zh": "工厂中带垫片和一圈螺柱螺母的螺栓连接管道法兰"
+  },
+  "title": {
+    "en": "Flange Bolting Sequence and Leak Prevention: The Logic",
+    "zh": "法兰拧紧顺序与泄漏预防：判定逻辑",
+    "es": "Secuencia de Apriete de Bridas y Prevención de Fugas: La Lógica",
+    "fr": "Séquence de serrage des brides et prévention des fuites : la logique",
+    "pt": "Sequência de Aperto de Flanges e Prevenção de Fugas: A Lógica",
+    "ar": "تسلسل شد الشفات ومنع التسرب: المنطق",
+    "ru": "Порядок затяжки фланцев и предотвращение протечек: логика",
+    "ja": "フランジの締付順序と漏れ防止:考え方",
+    "de": "Flanschverschraubung: Anzugsfolge und Leckageprävention – die Logik",
+    "hi": "फ्लैंज बोल्टिंग क्रम और रिसाव रोकथाम: तर्क"
+  },
+  "description": {
+    "en": "The logic of cross-pattern staged tightening, how gasket compression and re-tightening timing relate, and the common reasons a flange leaks more the harder it is tightened.",
+    "zh": "十字对称分级拧紧的逻辑、垫片压缩量与复紧时机的关系，以及法兰常见的“拧得越紧越漏”的原因。",
+    "es": "La lógica del apriete escalonado en cruz, cómo se relacionan la compresión de la junta y el momento del reapriete y las causas habituales por las que una brida gotea más cuanto más se aprieta.",
+    "fr": "La logique du serrage progressif en croix, le lien entre compression du joint et moment du resserrage, et les causes courantes d'une bride qui fuit davantage quand on serre plus fort.",
+    "pt": "A lógica do aperto escalonado em cruz, como se relacionam a compressão da junta e o momento do reaperto e as causas habituais de um flange vazar mais quanto mais se aperta.",
+    "ar": "منطق الشد المتدرج المتقاطع، وعلاقة ضغط الحشية بتوقيت إعادة الشد، والأسباب الشائعة لتسرب الشفة أكثر كلما زاد الشد.",
+    "ru": "Логика ступенчатой затяжки крест-накрест, связь обжатия прокладки с моментом подтяжки и частые причины, по которым фланец течёт сильнее при более сильной затяжке.",
+    "ja": "対角・段階締めの考え方、ガスケットの圧縮と増し締めの時期の関係、締めるほど漏れる典型的な原因。",
+    "de": "Die Logik des gestuften Kreuzanziehens, der Zusammenhang zwischen Dichtungspressung und Nachziehzeitpunkt und die häufigen Gründe, warum ein Flansch bei festerem Anziehen stärker leckt.",
+    "hi": "क्रॉस-पैटर्न चरणबद्ध कसने का तर्क, गैस्केट संपीड़न और पुनः कसने के समय का संबंध, और 'जितना कसो उतना रिसे' के सामान्य कारण।"
+  },
+  "metaDescription": {
+    "en": "Flange bolting sequence and leaks: the logic of cross-pattern staged tightening, gasket compression, re-tightening timing and why tighter can leak more.",
+    "zh": "法兰拧紧顺序与泄漏预防：十字对称分级拧紧的逻辑、垫片压缩与复紧时机，以及为什么拧得越紧反而越漏。",
+    "es": "Secuencia de apriete de bridas y prevención de fugas: lógica del apriete escalonado en cruz, compresión de la junta, reapriete y por qué apretar más puede gotear más.",
+    "fr": "Séquence de serrage des brides et prévention des fuites : logique du serrage en croix par étapes, compression du joint, resserrage et pourquoi trop serrer fuit plus.",
+    "pt": "Sequência de aperto de flanges e prevenção de fugas: lógica do aperto escalonado em cruz, compressão da junta, reaperto e por que apertar mais pode vazar mais.",
+    "ar": "تسلسل شد الشفات ومنع التسرب: منطق الشد المتدرج المتقاطع وضغط الحشية وإعادة الشد ولماذا قد يزيد الشد من التسرب.",
+    "ru": "Порядок затяжки фланцев и предотвращение протечек: ступенчатая затяжка крест-накрест, обжатие прокладки, подтяжка и почему сильнее не значит герметичнее.",
+    "ja": "フランジ締付順序と漏れ防止:対角段階締めの考え方、ガスケット圧縮と増し締め、締めすぎで漏れる理由。",
+    "de": "Flanschverschraubung und Leckageprävention: gestuftes Kreuzanziehen, Dichtungspressung, Nachziehen und warum fester Anziehen stärker lecken kann.",
+    "hi": "फ्लैंज बोल्टिंग क्रम और रिसाव रोकथाम: क्रॉस-पैटर्न चरणबद्ध कसना, गैस्केट संपीड़न, पुनः कसना और ज़्यादा कसने से ज़्यादा रिसाव क्यों।"
+  },
+  "keywords": "flange bolting sequence, cross pattern tightening, gasket compression re-tightening, flange leak causes, bolted flange joint integrity, over-tightening leak",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A flange is a gasket problem before it is a bolt problem",
+        "zh": "法兰首先是垫片问题，然后才是螺栓问题"
+      },
+      "body": {
+        "en": "<p>A bolted flange looks like a simple thing: two faces, a gasket between them, a ring of bolts and nuts. Yet flanges are one of the most common sources of leaks in process and utility plants, and a leak that starts at a flange often ends in a shutdown, a clean-up and a discussion about who tightened what. Many such leaks are not caused by bad bolts. They are caused by the way the joint was brought together: faces that were not parallel, a gasket that was crushed on one side, bolts tightened in an order that rocked the flange, a joint that was never revisited after the gasket settled, or a loading far above what the gasket could take. The bolts did their job. The method failed.</p><p>This guide explains the logic of tightening a flange so that it seals, in terms that a buyer, an engineer or a maintenance planner can use. It covers why a cross-pattern, staged sequence is used, how gasket compression and the timing of re-tightening relate, and the common reasons a flange leaks more the harder it is tightened. It deliberately gives no torque values, no preload figures, no stress numbers and no re-tightening intervals, because the correct figures depend on the flange class and size, the gasket type, the bolt grade and the lubricant, and come from the gasket and flange manufacturers and the plant's own joint-integrity procedure. It is not a procedure for opening, closing or tightening a flange on a live or pressurised line, which is controlled by the plant's permit, isolation and competent-person rules.</p><p>It also does not promise that following the logic will keep a joint from leaking. A flange seals when the whole joint, including the faces, the gasket, the bolts, the alignment, the assembly method and the service conditions, is right. We supply bolts and nuts, and we make no claim that any fastener will stop a flange from leaking. For the bolting background, see <a href=\"/en/industry/bolt-tightening-torque-guide/\">the bolt tightening torque guide</a>, <a href=\"/en/industry/torque-tensioning-critical-fasteners/\">the critical fastener tensioning guide</a> and <a href=\"/en/industry/gaskets-specialty-washers-high-temp-guide/\">the gaskets and specialty washers guide</a>.</p>",
+        "zh": "<p>法兰连接看起来很简单：两个面，中间一个垫片，一圈螺栓和螺母。然而法兰是工艺和公用工程装置中最常见的泄漏源之一，而始于法兰的泄漏，往往以停产、清理和关于谁拧了什么的讨论而告终。许多这类泄漏并非由坏螺栓引起。它们是由连接被合拢的方式引起的：面不平行、垫片一侧被压坏、螺栓按使法兰晃动的顺序拧紧、垫片沉降之后连接从未被重新检查，或者载荷远远超过垫片所能承受的。螺栓完成了它的工作。是方法出了问题。</p><p>本指南用采购人员、工程师或维护计划人员可以使用的语言，解释如何拧紧法兰使其密封的逻辑。它涵盖为什么采用十字对称、分级的顺序，垫片压缩与复紧时机之间的关系，以及法兰常见的“拧得越紧越漏”的原因。本文有意不给出扭矩值、预紧力数值、应力数值或复紧周期，因为正确的数值取决于法兰等级和尺寸、垫片类型、螺栓牌号和润滑剂，来自垫片和法兰制造商以及工厂自己的连接完整性程序。它不是在带压或运行中的管线上打开、关闭或拧紧法兰的程序，那由工厂的许可、隔离和胜任人员规则控制。</p><p>它也不承诺遵循这套逻辑就能防止泄漏。当整个连接，包括面、垫片、螺栓、对中、装配方法和使用条件都正确时，法兰才会密封。我们供应螺栓和螺母，并不声称任何紧固件能阻止法兰泄漏。关于螺栓连接的背景，请参阅<a href=\"/en/industry/bolt-tightening-torque-guide/\">螺栓拧紧扭矩指南</a>、<a href=\"/en/industry/torque-tensioning-critical-fasteners/\">关键紧固件拉伸指南</a>和<a href=\"/en/industry/gaskets-specialty-washers-high-temp-guide/\">垫片与特种垫圈指南</a>。</p>"
+      }
+    },
+    {
+      "id": "causes-table",
+      "heading": {
+        "en": "Why a flange leaks: causes and what each one points to",
+        "zh": "法兰为什么泄漏：成因及各自指向什么"
+      },
+      "body": {
+        "en": "<p>The table lists common causes of flange leaks, how each one shows itself and what it points to. It is a diagnostic aid for planning and review, not a repair procedure, and it sets no values. Reading the cause matters because the wrong response, usually tightening harder, makes several of them worse.</p><p>A flange that leaks again and again at the same location is telling the plant about alignment, faces, gasket choice or the assembly method, not about bad luck with the bolts.</p>",
+        "zh": "<p>下表列出了法兰泄漏的常见成因、每一种如何表现，以及它指向什么。它是用于计划和复查的诊断辅助，而不是修理程序，也不设定任何数值。读懂成因很重要，因为错误的应对，通常是拧得更紧，会使其中几种更糟。</p><p>在同一位置一再泄漏的法兰，是在告诉工厂关于对中、密封面、垫片选择或装配方法的问题，而不是螺栓运气不好。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Cause",
+            "How it shows",
+            "What it points to"
+          ],
+          "rows": [
+            [
+              "Uneven bolt loading",
+              "Leak on one side; gasket crushed more at some bolts than others",
+              "Tightening order or method that rocked the flange; no staged sequence"
+            ],
+            [
+              "Misalignment or non-parallel faces",
+              "Gap on one side; bolts pulled to close it",
+              "Pipe stress, fit-up error or poor support; fix alignment, not bolts"
+            ],
+            [
+              "Gasket over-compressed",
+              "Crushed, extruded or thinned gasket",
+              "Loading above what the gasket type can take; wrong gasket for the duty"
+            ],
+            [
+              "Gasket under-compressed",
+              "Gasket still thick, weeping at low load",
+              "Insufficient assembly load for the gasket; wrong gasket or method"
+            ],
+            [
+              "Gasket relaxation and creep",
+              "Leak appears after hours or days, after the joint was tight",
+              "Load lost as the gasket settles; re-tightening timing and gasket type"
+            ],
+            [
+              "Damaged or dirty sealing faces",
+              "Scratches, pitting, debris or old gasket residue",
+              "Preparation of faces before assembly"
+            ],
+            [
+              "Thermal cycling",
+              "Leaks that follow heat-up and cool-down",
+              "Load lost or gained with temperature; bolt material and gasket"
+            ],
+            [
+              "Bolt friction and lubrication variation",
+              "Same nominal tightening gives different bolt loads",
+              "Thread condition, lubricant and nut face; scatter between bolts"
+            ],
+            [
+              "Wrong or mixed fasteners",
+              "Bolts of different grade, length or finish in one flange",
+              "Poor spares control and identification"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "成因",
+            "表现",
+            "指向什么"
+          ],
+          "rows": [
+            [
+              "螺栓载荷不均",
+              "一侧泄漏；某些螺栓处的垫片比其他处压得更紧",
+              "使法兰晃动的拧紧顺序或方法；没有分级顺序"
+            ],
+            [
+              "不对中或面不平行",
+              "一侧有缝隙；螺栓被拉紧以合拢它",
+              "管道应力、组对误差或支撑不良；应当解决对中，而不是螺栓"
+            ],
+            [
+              "垫片过度压缩",
+              "垫片被压坏、挤出或变薄",
+              "载荷超过该垫片类型所能承受的；垫片对该工况选错"
+            ],
+            [
+              "垫片压缩不足",
+              "垫片仍然很厚，在低载荷下渗漏",
+              "装配载荷对垫片不足；垫片或方法错误"
+            ],
+            [
+              "垫片松弛与蠕变",
+              "连接拧紧之后数小时或数天才出现泄漏",
+              "垫片沉降时载荷丢失；复紧时机和垫片类型"
+            ],
+            [
+              "密封面损坏或脏污",
+              "划痕、点蚀、碎屑或旧垫片残留",
+              "装配前对密封面的准备"
+            ],
+            [
+              "热循环",
+              "泄漏随升温和降温出现",
+              "载荷随温度丢失或增加；螺栓材料和垫片"
+            ],
+            [
+              "螺栓摩擦与润滑差异",
+              "同样的名义拧紧得到不同的螺栓载荷",
+              "螺纹状况、润滑剂和螺母支承面；螺栓之间的离散"
+            ],
+            [
+              "错误或混杂的紧固件",
+              "同一法兰上有不同牌号、长度或表面处理的螺栓",
+              "备件控制和标识不良"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "sequence-logic",
+      "heading": {
+        "en": "Cross-pattern, staged tightening: why it is done that way",
+        "zh": "十字对称、分级拧紧：为什么这样做"
+      },
+      "body": {
+        "en": "<p>The reason for a cross-pattern, staged sequence is geometric. A flange is a stiff ring clamping a soft gasket. If one bolt is tightened fully before the others, the flange tilts toward it, the gasket on that side is crushed and the opposite side opens. Every later bolt then has to pull the flange back against the first, and the final load distribution is uneven. A cross pattern, in which each bolt is followed by the one roughly opposite it, keeps the flange from tilting. A staged approach, in which every bolt is brought to a fraction of the final load in several passes and then to the final load, lets the gasket settle evenly and gives each bolt a chance to share the load as its neighbours tighten. The detailed numbers of passes, the fractions and the final loads come from the flange and gasket makers and the plant's procedure, and we state none.</p><p>The logic can be described in plain steps, as a pattern to be adapted to the plant's own procedure.</p><ol><li><strong>Prepare before assembly.</strong> Clean and inspect the sealing faces, check the gasket against the specification and its condition, check that bolts, nuts and washers are the specified ones, in good condition and lubricated as the procedure says.</li><li><strong>Align the flange.</strong> Bring the faces parallel and concentric by adjusting the pipe, not by drawing the flange together with the bolts. If it cannot be aligned without force, the cause is pipe stress or fit-up, and it is not a bolting matter.</li><li><strong>Seat the gasket and run nuts up by hand.</strong> Make sure the gasket sits correctly and the nuts run freely, so that the first tightening starts from an even position.</li><li><strong>Tighten in a cross pattern.</strong> Work through the bolts in a sequence that alternates across the flange, so that no two adjacent bolts are tightened one after the other.</li><li><strong>Tighten in stages.</strong> Bring all bolts up in several passes to progressively higher fractions of the specified final load, following the same sequence each pass.</li><li><strong>Finish with a circular pass.</strong> After the final cross-pattern pass, go around the flange in order until no nut turns further, so that every bolt carries the same load. Without this step the last bolts tightened can be at a different load from the first.</li><li><strong>Record.</strong> Note the flange, the gasket, the fastener lot, the method and the date, so that a later leak can be reviewed against the record.</li></ol><p>This sequence is the logic of the work and not an instruction to carry it out on a live line. The competent person following the plant's joint-integrity procedure decides the pattern, the passes and the values. Because friction between thread and nut face varies with lubricant, surface condition and the finish of the fastener, tightening effort does not map directly onto bolt load, which is why the same nominal effort gives different results. See <a href=\"/en/industry/fastener-lubrication-thread-locking-guide/\">the lubrication and thread locking guide</a> and <a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">the preload and torque calculation guide</a>.</p>",
+        "zh": "<p>采用十字对称、分级顺序的原因是几何性的。法兰是一个夹紧柔软垫片的刚性环。如果一颗螺栓在其他螺栓之前被完全拧紧，法兰就会向它倾斜，那一侧的垫片被压坏，而对侧张开。之后每一颗螺栓都必须把法兰拉回来对抗第一颗，最终的载荷分布是不均匀的。十字对称模式，即每颗螺栓之后紧跟大致对面的那一颗，使法兰不会倾斜。分级的做法，即所有螺栓分几遍先拧到最终载荷的一部分，再拧到最终载荷，使垫片均匀沉降，并使每颗螺栓在邻近螺栓拧紧时有机会分担载荷。具体的遍数、分数和最终载荷，来自法兰和垫片制造商以及工厂的程序，我们一概不陈述。</p><p>这套逻辑可以用平实的步骤来描述，作为一种应当按工厂自己的程序加以调整的模式。</p><ol><li><strong>装配前准备。</strong>清理并检查密封面，对照规格和状况检查垫片，检查螺栓、螺母和垫圈是规定的那些，状况良好，并按程序所说进行润滑。</li><li><strong>使法兰对中。</strong>通过调整管道，而不是用螺栓把法兰拉拢，使两个面平行且同心。如果不用力就无法对中，原因是管道应力或组对，而不是螺栓问题。</li><li><strong>放好垫片并用手旋上螺母。</strong>确保垫片坐落正确、螺母能自由旋入，使第一次拧紧从均匀的位置开始。</li><li><strong>按十字对称拧紧。</strong>按照在法兰上交替跨越的顺序依次拧紧螺栓，使相邻的两颗螺栓不会一颗接着一颗被拧紧。</li><li><strong>分级拧紧。</strong>分几遍把所有螺栓逐步拧到规定最终载荷的更高比例，每一遍都遵循同样的顺序。</li><li><strong>以环向一遍收尾。</strong>在最后一遍十字对称之后，沿法兰依次转一圈，直到没有螺母再转动，使每颗螺栓承担同样的载荷。没有这一步，最后拧紧的几颗螺栓，载荷可能与最先拧的不同。</li><li><strong>记录。</strong>记下法兰、垫片、紧固件批次、方法和日期，使日后的泄漏可以对照记录来复查。</li></ol><p>这个顺序是工作的逻辑，而不是在运行管线上执行它的指令。按工厂连接完整性程序行事的胜任人员，决定模式、遍数和数值。由于螺纹与螺母支承面之间的摩擦，随润滑剂、表面状态和紧固件的表面处理而变化，拧紧的力不能直接换算成螺栓载荷，这就是为什么同样的名义力会得到不同的结果。请参阅<a href=\"/en/industry/fastener-lubrication-thread-locking-guide/\">润滑与螺纹锁固指南</a>和<a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">预紧力与扭矩计算指南</a>。</p>"
+      }
+    },
+    {
+      "id": "gasket-and-retightening",
+      "heading": {
+        "en": "Gasket compression and when to re-tighten",
+        "zh": "垫片压缩与复紧时机"
+      },
+      "body": {
+        "en": "<p>Gaskets are not rigid. Whatever the type, a gasket compresses when the flange is tightened, and then it relaxes: it creeps and settles under load, and the bolt load falls as it does. Some of the loss happens in the first minutes after assembly, some in the first hours, and some more with each heat-up and cool-down. If nothing is done, a joint that was tight on day one can be at a lower bolt load a week later, and a leak that \"appeared from nowhere\" is often this slow relaxation reaching the point where the gasket can no longer seal. Compression-sensitive gaskets and some soft materials relax more than others, and the maker's data governs.</p><p>The question of re-tightening follows from this, and there is no single answer. Some gasket types and joint designs are intended to be re-tightened after a defined time or after the first thermal cycle, and the maker or the plant procedure says when and how. Others should not be re-tightened, because further compression can crush the gasket or because the design relies on a controlled initial load and a stable material. Re-tightening a joint that is already in service is a hazardous task on any line that carries a pressurised or hazardous fluid, and it must be done only under the plant's permit, isolation and competent-person rules. We give no timing and no values.</p><p>What a buyer or planner can do is specify and record, so that decisions are made on evidence. The following points make the difference.</p><ul><li><strong>Specify the gasket, not just the flange.</strong> The gasket type and material belong in the specification, and a substitute with a different compression behaviour changes the answer to every other question.</li><li><strong>Specify the bolting.</strong> The bolt and nut grade, length, finish and the washers, so that the fasteners can provide and keep the load the gasket needs. Longer, properly selected bolts retain load better than short ones because they stretch more for the same movement, and the design engineer decides.</li><li><strong>Record the assembly.</strong> The date, the method, the fastener lot and the gasket, so that a leak can be tied to a joint history.</li><li><strong>Define the re-tightening policy in the procedure.</strong> State which joints are to be revisited, when and by what method, based on the gasket maker's instructions and the plant's experience.</li><li><strong>Look at leaks as data.</strong> A pattern of leaks after thermal cycles, or on one gasket type, or on joints assembled by one crew, tells the plant what to change.</li></ul><p>Fastener quality matters because load scatter between bolts is part of the problem. Bolts and nuts of consistent dimensions, with consistent thread finish, behave more predictably under the same effort. We produce to SABS 1195, DIN or ISO dimensions as specified for each product and supply a mill test certificate and a dimensional inspection report with every order, with one lot per carton, so that the fasteners on a joint can be matched to a record. That supports a controlled assembly, and it does not replace it.</p>",
+        "zh": "<p>垫片不是刚性的。无论哪种类型，垫片在法兰被拧紧时都会被压缩，然后松弛：它在载荷下蠕变并沉降，螺栓载荷随之下降。一部分损失发生在装配后的最初几分钟，一部分在最初几小时，并随每次升温和降温而进一步增加。如果什么都不做，第一天很紧的连接，一周之后螺栓载荷可能更低，而“凭空出现”的泄漏，往往就是这种缓慢的松弛，达到了垫片再也无法密封的点。对压缩敏感的垫片和某些软材料，比其他垫片松弛得更多，制造商的数据起主导作用。</p><p>复紧的问题由此而来，并且没有唯一的答案。有些垫片类型和连接设计，意在经过规定时间或首次热循环之后复紧，制造商或工厂程序会说明何时和如何做。另一些则不应复紧，因为进一步的压缩可能压坏垫片，或者因为设计依赖受控的初始载荷和稳定的材料。对已在使用中的连接复紧，在任何输送带压或危险流体的管线上，都是一项有危险的任务，只能在工厂的许可、隔离和胜任人员规则下进行。我们不给出时间和数值。</p><p>采购方或计划人员能做的，是规定并记录，使决定基于证据。下面几点会带来差异。</p><ul><li><strong>规定垫片，而不只是法兰。</strong>垫片类型和材料属于规格，压缩行为不同的替代品，会改变其他每一个问题的答案。</li><li><strong>规定螺栓连接。</strong>螺栓和螺母的牌号、长度、表面处理以及垫圈，使紧固件能够提供并保持垫片所需的载荷。长度合适的较长螺栓，比短螺栓更能保持载荷，因为同样的移动它们伸长得更多，由设计工程师决定。</li><li><strong>记录装配。</strong>日期、方法、紧固件批次和垫片，使泄漏可以与连接的历史相联系。</li><li><strong>在程序中定义复紧政策。</strong>根据垫片制造商的说明和工厂的经验，说明哪些连接要重新检查、何时以及用什么方法。</li><li><strong>把泄漏当作数据。</strong>热循环之后、某种垫片类型上，或某个班组装配的连接上的泄漏规律，会告诉工厂该改变什么。</li></ul><p>紧固件质量之所以重要，是因为螺栓之间的载荷离散是问题的一部分。尺寸一致、螺纹表面处理一致的螺栓和螺母，在同样的力下表现更可预测。我们按各自规定的SABS 1195、DIN或ISO尺寸生产，随每笔订单提供材质检验证书和尺寸检验报告，一个纸箱一个批次，使一个连接上的紧固件可以与记录相对应。这支持受控的装配，而不能代替它。</p>"
+      }
+    },
+    {
+      "id": "tighter-leaks-more",
+      "heading": {
+        "en": "Why tighter often means leakier",
+        "zh": "为什么拧得越紧往往越漏"
+      },
+      "body": {
+        "en": "<p>\"Tighten it a bit more\" is the reflex response to a weeping flange, and it is wrong often enough to deserve its own section. There are several reasons why more load can make a leak worse, and each is a recognised failure mode, not a curiosity.</p><ul><li><strong>Crushing the gasket.</strong> Every gasket has a limit to the load it can carry. Beyond it, the material is crushed, thinned or extruded, and when it can no longer recover or fill the face, the joint leaks more than before. A crushed gasket cannot be restored by loosening.</li><li><strong>Deforming the flange.</strong> A thin or lightly rated flange, or one with insufficient support, can dish or bend under excess bolt load, so that the faces are no longer parallel and the sealing line moves. The leak path opens at the rim.</li><li><strong>Making the unevenness worse.</strong> If the leak is on one side because the flange is out of alignment or the bolts are unevenly loaded, tightening the bolts near the leak increases the tilt and may open the opposite side.</li><li><strong>Over-stressing bolts.</strong> Bolts loaded beyond what they and the joint are designed for can yield or develop cracks, especially where the bolt is also taking bending from a misaligned flange, and a bolt that has yielded no longer holds load. The bolt that was meant to fix the leak becomes the new weakness.</li><li><strong>Damaging the faces.</strong> Excess load can emboss the gasket pattern into the flange face or damage a raised face, so that the next gasket does not seal either.</li><li><strong>Disturbing a stable joint.</strong> A joint that has settled and is weeping slightly because of a face defect or a gasket flaw may be made worse by disturbing it, while the real cause, such as a scratched face, remains.</li></ul><p>The sensible response to a weeping flange is to find the cause, not to add load. Is the flange aligned? Are the faces clean and undamaged? Is the gasket the right one? Is the bolting what the specification says, and were the bolts assembled by the procedure? Has the joint been through thermal cycles that explain the loss of load? What a competent person does about it, and whether it involves isolation, depressurising and re-making the joint, is for the plant's own procedure. It is not for us to say, and it is not a matter of general advice.</p><p>It also helps to review how the plant handles leaks. A culture in which leaks are quietly tightened without recording leaves the plant without data. A culture in which each leak is logged with its joint, gasket, fastener lot and assembly record produces the evidence that identifies recurring causes. For the broader view of how failures are analysed, see <a href=\"/en/industry/fastener-failure-analysis-case-studies/\">the fastener failure analysis case studies</a>.</p>",
+        "zh": "<p>“再拧紧一点”是对渗漏法兰的本能反应，它错得足够频繁，值得单独一节。更大的载荷会使泄漏更糟，有几个原因，每一个都是公认的失效模式，而不是奇闻。</p><ul><li><strong>压坏垫片。</strong>每个垫片所能承受的载荷都有极限。超过它，材料会被压坏、变薄或挤出，当它无法恢复或填充密封面时，连接比以前泄漏得更多。被压坏的垫片无法通过松开来恢复。</li><li><strong>使法兰变形。</strong>薄的或额定值较低的法兰，或支撑不足的法兰，在过大的螺栓载荷下可能碟形变形或弯曲，使两个面不再平行，密封线移动。泄漏路径在边缘处打开。</li><li><strong>使不均匀更严重。</strong>如果泄漏在一侧，是因为法兰不对中或螺栓载荷不均，拧紧泄漏处附近的螺栓会增加倾斜，并可能使对侧张开。</li><li><strong>使螺栓过应力。</strong>载荷超过螺栓和连接设计所能承受的程度，螺栓可能屈服或产生裂纹，特别是在螺栓还承受着来自不对中法兰的弯曲时，而屈服了的螺栓不再保持载荷。本来要修复泄漏的螺栓，成了新的薄弱点。</li><li><strong>损伤密封面。</strong>过大的载荷可能把垫片的花纹压印到法兰面上，或损坏凸面，使下一个垫片也无法密封。</li><li><strong>扰动稳定的连接。</strong>已经沉降、因为密封面缺陷或垫片瑕疵而轻微渗漏的连接，可能因扰动而变得更糟，而真正的原因，例如划伤的密封面，依然存在。</li></ul><p>对渗漏法兰的合理反应，是找出原因，而不是增加载荷。法兰是否对中？密封面是否清洁且无损伤？垫片是否是正确的那一种？螺栓连接是否符合规格所说，螺栓是否按程序装配？连接是否经历了可以解释载荷丧失的热循环？胜任人员对此做什么，以及是否涉及隔离、泄压和重新做连接，属于工厂自己的程序。这不是我们该说的，也不是一般建议的事项。</p><p>复查工厂如何处理泄漏，也有帮助。悄悄把泄漏拧紧而不记录的文化，使工厂没有数据。把每一次泄漏连同其连接、垫片、紧固件批次和装配记录一起登记的文化，会产生识别反复出现的原因的证据。关于如何分析失效的更广泛视角，请参阅<a href=\"/en/industry/fastener-failure-analysis-case-studies/\">紧固件失效分析案例</a>。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply for flange bolting",
+        "zh": "我们为法兰螺栓连接提供什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. For flange bolting, send us the bolting specification, including the bolt and nut standard and grade, length, finish and the washers, and we will tell you plainly what we can supply to that specification and how we can pack it by flange or joint type. We do not claim third-party certification for our goods, we give no torque, preload, stress or re-tightening values, we do not claim that any fastener will prevent a flange leaking, we do not name any plant or company as a customer, and we do not promise delivery dates.</p><p>The tightening method, the gasket, the sequence and the policy for re-tightening belong to the flange and gasket manufacturers, the plant engineer and the plant's joint-integrity procedure. What we can provide is controlled, documented supply of the bolts and nuts they specify.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。对于法兰螺栓连接，请把螺栓连接规格，包括螺栓和螺母的标准和牌号、长度、表面处理和垫圈，发给我们，我们会直截了当地告诉你，我们能按该规格供应什么，以及如何按法兰或连接类型包装。我们不对我们的产品声称第三方认证，不给出扭矩、预紧力、应力或复紧数值，不声称任何紧固件能防止法兰泄漏，不点名任何工厂或公司为客户，也不承诺交货日期。</p><p>拧紧方法、垫片、顺序和复紧政策，属于法兰和垫片制造商、厂区工程师和工厂的连接完整性程序。我们能够提供的，是对他们所规定的螺栓和螺母的受控、有文件的供应。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Flange bolting and leaks: frequently asked questions",
+        "zh": "法兰螺栓连接与泄漏：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what engineers, planners and buyers most often ask about flange tightening and leaks. They describe logic only and give no torque, preload, stress or interval values.</p>",
+        "zh": "<p>下面的回答涵盖了工程师、计划人员和采购人员对法兰拧紧和泄漏最常提出的问题。它们只描述逻辑，不给出扭矩、预紧力、应力或周期数值。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Why is a flange tightened in a cross pattern and in stages?",
+            "zh": "为什么法兰要十字对称、分级拧紧？"
+          },
+          "a": {
+            "en": "To keep the flange from tilting and crushing the gasket on one side, and to let the gasket settle evenly so that every bolt shares the load. A final circular pass evens out the last bolts.",
+            "zh": "为了使法兰不倾斜并避免一侧压坏垫片，并使垫片均匀沉降，使每颗螺栓分担载荷。最后一遍环向拧紧使最后几颗螺栓趋于均匀。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why can a flange leak after it was tight?",
+            "zh": "为什么法兰拧紧之后还会泄漏？"
+          },
+          "a": {
+            "en": "Gaskets relax and creep, so bolt load falls over hours or days and with thermal cycles. Whether and when to re-tighten depends on the gasket and the plant procedure.",
+            "zh": "垫片会松弛和蠕变，所以螺栓载荷在数小时或数天内、并随热循环而下降。是否以及何时复紧，取决于垫片和工厂程序。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why does tightening harder sometimes make a leak worse?",
+            "zh": "为什么拧得更紧有时反而使泄漏更严重？"
+          },
+          "a": {
+            "en": "It can crush the gasket, deform the flange, worsen unevenness, over-stress bolts or damage the faces. Find the cause before adding load.",
+            "zh": "它可能压坏垫片、使法兰变形、加重不均匀、使螺栓过应力或损伤密封面。在增加载荷之前，先找出原因。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can fasteners alone stop a flange leaking?",
+            "zh": "仅靠紧固件能阻止法兰泄漏吗？"
+          },
+          "a": {
+            "en": "No. A flange seals only when faces, gasket, alignment, bolting, assembly method and service conditions are all right. We make no claim that any fastener will keep a flange from leaking.",
+            "zh": "不能。只有当密封面、垫片、对中、螺栓连接、装配方法和使用条件都正确时，法兰才会密封。我们不声称任何紧固件能防止泄漏。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give torque values or re-tightening intervals?",
+            "zh": "你们提供扭矩值或复紧周期吗？"
+          },
+          "a": {
+            "en": "No. They come from the flange and gasket makers and the plant's procedure. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不提供。它们来自法兰和垫片制造商以及工厂的程序。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For tightening, read <a href=\"/en/industry/bolt-tightening-torque-guide/\">the bolt tightening torque guide</a>. For critical fasteners, read <a href=\"/en/industry/torque-tensioning-critical-fasteners/\">the critical fastener tensioning guide</a>. For gaskets, read <a href=\"/en/industry/gaskets-specialty-washers-high-temp-guide/\">the gaskets and specialty washers guide</a>.</p>",
+        "zh": "<p>关于拧紧，请阅读<a href=\"/en/industry/bolt-tightening-torque-guide/\">螺栓拧紧扭矩指南</a>。关于关键紧固件，请阅读<a href=\"/en/industry/torque-tensioning-critical-fasteners/\">关键紧固件拉伸指南</a>。关于垫片，请阅读<a href=\"/en/industry/gaskets-specialty-washers-high-temp-guide/\">垫片与特种垫圈指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "threaded-rods",
+    "hex-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "bolt-tightening-torque-guide",
+    "torque-tensioning-critical-fasteners",
+    "gaskets-specialty-washers-high-temp-guide"
+  ],
+  "cta": {
+    "text": {
+      "en": "Specifying flange bolting? Send the bolting specification and we will say what we can supply and how we can pack it.",
+      "zh": "正在规定法兰螺栓连接？把螺栓规格发给我们，我们会说明可以供应什么以及如何包装。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

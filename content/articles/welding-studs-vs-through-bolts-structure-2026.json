@@ -1,0 +1,339 @@
+{
+  "slug": "welding-studs-vs-through-bolts-structure-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
+  "imageAlt": {
+    "en": "A welded threaded stud on a thin steel plate beside a through bolt and nut on a closed box section",
+    "zh": "薄钢板上的焊接螺柱与封闭箱形截面上的穿装螺栓和螺母"
+  },
+  "title": {
+    "en": "Welded Studs vs Through Bolts for Plate and Closed Sections",
+    "zh": "焊接螺柱与穿装螺栓：薄板与封闭截面的取舍",
+    "es": "Pernos Soldados frente a Pernos Pasantes: Elección en Chapa Fina y Secciones Cerradas",
+    "fr": "Goujons soudés ou boulons traversants : choix pour tôles minces et sections fermées",
+    "pt": "Pernos Soldados ou Parafusos Passantes: Escolha em Chapa Fina e Secções Fechadas",
+    "ar": "المسامير الملحومة مقابل البراغي النافذة: الاختيار للألواح الرقيقة والمقاطع المغلقة",
+    "ru": "Приварные шпильки или сквозные болты: выбор для тонких листов и замкнутых профилей",
+    "ja": "溶接スタッドと貫通ボルト:薄板と閉断面での選択",
+    "de": "Schweißbolzen oder Durchsteckschrauben: Wahl bei dünnen Blechen und Hohlprofilen",
+    "hi": "वेल्डेड स्टड बनाम थ्रू बोल्ट: पतली प्लेट और बंद सेक्शन में चयन"
+  },
+  "description": {
+    "en": "When welded studs make sense on thin plate and closed cavities, how weld quality is verified by bend, hammer and sample checks, and the risks of rework and base-metal damage.",
+    "zh": "薄板与封闭腔体上何时适合焊接螺柱，如何通过弯折、敲击和抽检验证焊接质量，以及返修和母材损伤的风险。",
+    "es": "Cuándo tienen sentido los pernos soldados en chapa fina y cavidades cerradas, cómo se verifica la calidad de la soldadura con ensayos de doblado, golpe y muestreo, y los riesgos de retrabajo y daño al metal base.",
+    "fr": "Quand les goujons soudés ont du sens sur tôle mince et cavités fermées, comment la qualité de soudure se vérifie par essais de pliage, de martelage et d'échantillonnage, et les risques de reprise et d'endommagement du métal de base.",
+    "pt": "Quando os pernos soldados fazem sentido em chapa fina e cavidades fechadas, como a qualidade da soldadura se verifica por ensaios de dobragem, martelo e amostragem, e os riscos de retrabalho e dano ao metal base.",
+    "ar": "متى تكون المسامير الملحومة منطقية في الألواح الرقيقة والتجاويف المغلقة، وكيف يُتحقق من جودة اللحام بالثني والطرق والعينات، ومخاطر إعادة العمل وتلف المعدن الأساسي.",
+    "ru": "Когда приварные шпильки оправданы на тонком листе и в замкнутых полостях, как проверяют качество сварки изгибом, ударом и выборочно, и риски переделки и повреждения основного металла.",
+    "ja": "薄板や閉断面で溶接スタッドが適する場面、曲げ・ハンマー・抜取による溶接品質の確認、手直しと母材損傷のリスク。",
+    "de": "Wann Schweißbolzen bei dünnem Blech und geschlossenen Hohlräumen sinnvoll sind, wie die Schweißqualität durch Biege-, Hammer- und Stichprobenprüfung belegt wird und welche Risiken Nacharbeit und Grundwerkstoffschäden bergen.",
+    "hi": "पतली प्लेट और बंद गुहाओं में वेल्डेड स्टड कब उपयुक्त हैं, वेल्ड गुणवत्ता की जाँच मोड़, हथौड़ा और नमूना परीक्षण से कैसे होती है, और मरम्मत व आधार धातु क्षति के जोखिम।"
+  },
+  "metaDescription": {
+    "en": "Welded studs or through bolts? Trade-offs on thin plate and closed sections, how weld quality is checked by bend, hammer and sample tests, and rework.",
+    "zh": "焊接螺柱还是穿装螺栓？薄板与封闭截面上的取舍、弯折/敲击/抽检如何验证焊接质量，以及返修风险。",
+    "es": "¿Pernos soldados o pasantes? Compromisos en chapa fina y secciones cerradas, verificación de la soldadura por doblado, golpe y muestreo, y riesgos de retrabajo.",
+    "fr": "Goujons soudés ou boulons traversants ? Arbitrages sur tôle mince et sections fermées, contrôle de soudure par pliage, martelage et échantillonnage, risques de reprise.",
+    "pt": "Pernos soldados ou passantes? Compromissos em chapa fina e secções fechadas, verificação da soldadura por dobragem, martelo e amostragem, e riscos de retrabalho.",
+    "ar": "مسامير ملحومة أم براغي نافذة؟ المفاضلات في الألواح الرقيقة والمقاطع المغلقة والتحقق من اللحام بالثني والطرق والعينات ومخاطر إعادة العمل.",
+    "ru": "Приварные шпильки или сквозные болты? Компромиссы для тонкого листа и замкнутых профилей, контроль сварки изгибом, ударом и выборкой, риски переделки.",
+    "ja": "溶接スタッドか貫通ボルトか。薄板・閉断面でのトレードオフ、曲げ・ハンマー・抜取による溶接検証、手直しのリスク。",
+    "de": "Schweißbolzen oder Durchsteckschrauben? Abwägungen bei dünnem Blech und Hohlprofilen, Prüfung durch Biegen, Hämmern und Stichproben, Nacharbeitsrisiken.",
+    "hi": "वेल्डेड स्टड या थ्रू बोल्ट? पतली प्लेट और बंद सेक्शन में समझौते, मोड़/हथौड़ा/नमूना जाँच से वेल्ड सत्यापन और मरम्मत जोखिम।"
+  },
+  "keywords": "welded studs vs through bolts, stud welding thin plate, closed section fasteners, weld stud bend hammer test, stud weld inspection sampling, base metal damage repair",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Two ways to put a thread on a plate",
+        "zh": "在板上做出螺纹的两种方式"
+      },
+      "body": {
+        "en": "<p>When a designer needs a threaded connection point on a steel plate or a hollow section, there are two common ways to make it. One is to drill a hole and pass a bolt right through, clamped with a nut on the far side. The other is to weld a threaded stud to the surface, so that the thread stands up from the plate and the mating part is clamped over it. Both work, and both are used widely in fabricated steelwork, equipment frames, platforms, covers, brackets and machine bases. They fail in different ways, they are inspected in different ways and they cost time in different places, and the right choice depends on access, plate thickness, loading and what happens when the joint has to be opened again.</p><p>The question becomes sharper on thin plate and on closed sections. A through bolt needs access to both sides, and a closed box or tube offers only one. A welded stud needs only one side, but it puts heat into a thin plate and relies on the weld, which is a process whose quality cannot be seen from the outside by eye. A stud that is poorly welded can look perfect and still pull out, and a plate that has been overheated can distort or lose strength around the weld.</p><p>This guide is written for the fabricator, the engineer or the buyer who has to decide between the two and then specify and check the parts. It sets out how to think about the choice, how stud weld quality is usually verified by bend, hammer and sample checks, and what the risks are when a stud has to be repaired or replaced. It gives no welding parameters, no qualification numbers, no bend angles, no pull-out or torque values and no inspection intervals, because they come from the welding procedure, the stud maker and the project specification. It is not welding instruction, and welding is done by qualified people under a qualified procedure. For the bolting side, see <a href=\"/en/industry/structural-steel-connection-fasteners/\">the structural steel connection fasteners guide</a> and <a href=\"/en/industry/welding-nuts-square-nut-special-nut-guide/\">the welding nuts and special nuts guide</a>.</p>",
+        "zh": "<p>当设计人员需要在钢板或空心截面上设置螺纹连接点时，有两种常见的做法。一种是钻孔并让螺栓穿过，在另一侧用螺母夹紧。另一种是把带螺纹的螺柱焊到表面上，使螺纹从板面竖起，配合件在其上被夹紧。两种方法都有效，都在钢结构制造、设备框架、平台、盖板、支架和机座中被广泛使用。它们以不同的方式失效，以不同的方式检查，在不同的地方花费时间，正确的选择取决于通道、板厚、载荷，以及连接必须再次打开时会发生什么。</p><p>在薄板和封闭截面上，问题变得更尖锐。穿装螺栓需要两侧都能接近，而封闭的箱体或管子只提供一侧。焊接螺柱只需要一侧，但它向薄板中输入热量，并依赖焊缝，而焊接是一个其质量无法从外面用肉眼看到的工艺。焊得不好的螺柱可能看起来完美，却仍然被拔出，而被过热的板可能在焊缝周围变形或丧失强度。</p><p>本指南写给需要在两者之间作出决定、然后规定并检查零件的制造商、工程师或采购人员。它说明如何考虑这个选择，螺柱焊接质量通常如何通过弯折、敲击和抽检来验证，以及螺柱必须修复或更换时有哪些风险。本文不给出焊接参数、资质编号、弯折角度、拔出或扭矩数值或巡检周期，因为它们来自焊接程序、螺柱制造商和项目规格。它不是焊接教程，焊接由合格人员按合格程序进行。关于螺栓连接方面，请参阅<a href=\"/en/industry/structural-steel-connection-fasteners/\">钢结构连接紧固件指南</a>和<a href=\"/en/industry/welding-nuts-square-nut-special-nut-guide/\">焊接螺母与特殊螺母指南</a>。</p>"
+      }
+    },
+    {
+      "id": "comparison-table",
+      "heading": {
+        "en": "Welded studs and through bolts side by side",
+        "zh": "焊接螺柱与穿装螺栓对比"
+      },
+      "body": {
+        "en": "<p>The table compares the two methods on points that matter in practice. It is a general comparison, not a rating of any product, and the project specification and the welding procedure always govern. Use it to open the conversation between the designer, the fabricator and the buyer before parts are ordered.</p><p>The rows on access, verification and rework are usually decisive. On a closed section, access settles the matter before strength is even considered.</p>",
+        "zh": "<p>下表就实际中重要的几点，对两种方法进行比较。这是一个一般性的比较，而不是对任何产品的评级，项目规格和焊接程序始终起主导作用。请在订购零件之前，用它来展开设计人员、制造商和采购人员之间的讨论。</p><p>关于通道、验证和返修的各行，通常是决定性的。在封闭截面上，通道问题在强度被考虑之前就已经决定了结果。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Point",
+            "Welded stud",
+            "Through bolt"
+          ],
+          "rows": [
+            [
+              "Access needed",
+              "One side only",
+              "Both sides"
+            ],
+            [
+              "Suitability for closed sections",
+              "Often the only practical option",
+              "Needs an access hole, a captive nut or a different joint design"
+            ],
+            [
+              "Effect on thin plate",
+              "Heat input can distort or weaken the plate; needs a suitable process",
+              "No heat; the hole removes some section and can need a washer or backing"
+            ],
+            [
+              "How the load is carried",
+              "Through the weld into the plate; depends on weld quality and plate thickness",
+              "Through clamp and bearing on both sides of the plate"
+            ],
+            [
+              "Verification of the joint",
+              "Weld quality is checked by test and sampling, not by looking",
+              "Bolt, nut and clamp can be checked directly, including tightening"
+            ],
+            [
+              "Rework",
+              "Repair means removing the stud and re-welding, risking base-metal damage",
+              "Replace bolt and nut; the hole stays intact if it is not damaged"
+            ],
+            [
+              "Coating and corrosion",
+              "Weld zone needs cleaning and re-protecting after welding",
+              "Coating of the hole edge and bolt must be considered"
+            ],
+            [
+              "Effect of reopening the joint",
+              "A broken stud may need to be cut off and redone",
+              "A bolt can be removed and replaced easily"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "要点",
+            "焊接螺柱",
+            "穿装螺栓"
+          ],
+          "rows": [
+            [
+              "所需通道",
+              "仅一侧",
+              "两侧"
+            ],
+            [
+              "对封闭截面的适用性",
+              "往往是唯一实际可行的选择",
+              "需要检修孔、带保持架的螺母或不同的连接设计"
+            ],
+            [
+              "对薄板的影响",
+              "热输入可能使板变形或削弱；需要合适的工艺",
+              "没有热量；孔会去掉一些截面，可能需要垫圈或背板"
+            ],
+            [
+              "载荷如何传递",
+              "通过焊缝进入板；取决于焊接质量和板厚",
+              "通过板两侧的夹紧和承压"
+            ],
+            [
+              "连接的验证",
+              "焊接质量靠试验和抽检来检查，而不是靠看",
+              "螺栓、螺母和夹紧力可以直接检查，包括拧紧"
+            ],
+            [
+              "返修",
+              "修复意味着去掉螺柱并重新焊接，有损伤母材的风险",
+              "更换螺栓和螺母；如果孔没有损坏，孔保持完整"
+            ],
+            [
+              "涂层和腐蚀",
+              "焊接区域在焊后需要清理并重新保护",
+              "需要考虑孔边和螺栓的涂层"
+            ],
+            [
+              "重新打开连接的影响",
+              "折断的螺柱可能需要切掉并重做",
+              "螺栓可以很容易地拆下并更换"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "choosing",
+      "heading": {
+        "en": "Deciding between them on thin plate and closed sections",
+        "zh": "在薄板与封闭截面上如何取舍"
+      },
+      "body": {
+        "en": "<p>Five questions settle most of the choice. They are asked of the actual joint, not in the abstract, and the answers go into the drawing note and the order.</p><ol><li><strong>Can both sides be reached?</strong> If not, a through bolt needs a captive nut, an access hole or a blind fastener, and those add cost and have their own limits. A welded stud is often the simplest answer. See <a href=\"/en/industry/rivets-blind-rivet-nut-guide/\">the blind rivet nut guide</a> for the alternatives where welding is not wanted.</li><li><strong>How thick is the plate, and what is behind it?</strong> Thin plate is more sensitive to heat input, and anything on the back face, such as paint, a lining, insulation, a pipe or wiring, can be damaged by the weld. The designer or the welding engineer decides whether the process suits the plate, and we give no thickness limits.</li><li><strong>What loading does the joint see?</strong> Static, repeated, shear or tension, and whether it vibrates. Repeated loading puts the weld and the plate around it at risk of fatigue, and the engineer needs to confirm that a stud is acceptable for it. Through bolts with proper clamp have well-understood behaviour here.</li><li><strong>How will quality be checked?</strong> A through bolt can be inspected directly. A welded stud needs a test plan agreed before work starts, and the buyer must be sure that someone will actually carry it out.</li><li><strong>What happens at repair or replacement?</strong> If the joint will be opened often, or the stud may be knocked or sheared in service, how a failed stud is replaced must be settled in advance, because that operation can damage the plate it was meant to serve.</li></ol><p>The answers often point in different directions. A closed box with thin walls and a requirement for repeated loading may rule out both options in their simplest form and call for a design change, such as a reinforced boss, a doubler plate, a different section or an internal nut plate. That is a conversation to have in design, not on site. It is also worth noting that standard weld studs, nuts and bolts are different families of product with different standards, and the specification must name the correct one, as described in <a href=\"/en/industry/structural-steel-connections-guide/\">the structural steel connections guide</a>.</p><p>One more check concerns coatings. Welding through or near zinc coating releases fumes and damages the coating, and a plate that is galvanized or painted may need preparation, local removal and re-protection. The order of operations, welding before or after coating, belongs in the fabrication procedure and has consequences for the corrosion protection of the finished joint. The galvanic and corrosion guides, <a href=\"/en/industry/fastener-corrosion-resistance-guide/\">the corrosion resistance guide</a> and <a href=\"/en/industry/fastener-galvanic-corrosion-prevention-guide/\">the galvanic corrosion prevention guide</a>, explain what to ask.</p>",
+        "zh": "<p>五个问题决定了大部分的选择。它们是针对实际连接提出的，而不是抽象的，答案进入图纸备注和订单。</p><ol><li><strong>两侧都能接近吗？</strong>如果不能，穿装螺栓就需要带保持架的螺母、检修孔或盲孔紧固件，而这些会增加成本，并有自己的限制。焊接螺柱往往是最简单的答案。在不想焊接的地方的替代方案，请参阅<a href=\"/en/industry/rivets-blind-rivet-nut-guide/\">盲孔铆螺母指南</a>。</li><li><strong>板有多厚，背面有什么？</strong>薄板对热输入更敏感，背面的任何东西，例如油漆、衬里、保温层、管子或电线，都可能被焊接损坏。工艺是否适合该板，由设计人员或焊接工程师决定，我们不给出厚度限值。</li><li><strong>连接承受什么载荷？</strong>静载、反复载荷、剪切还是拉伸，以及它是否振动。反复载荷使焊缝及其周围的板面临疲劳风险，工程师需要确认螺柱对此是可接受的。夹紧良好的穿装螺栓，在这里的行为是被充分理解的。</li><li><strong>如何检查质量？</strong>穿装螺栓可以直接检查。焊接螺柱需要在工作开始之前商定一份试验计划，采购方必须确保有人会真正执行它。</li><li><strong>修复或更换时会发生什么？</strong>如果连接会经常打开，或者螺柱在使用中可能被撞击或剪断，那么失效螺柱如何更换，必须事先解决，因为该操作可能损坏它所服务的板。</li></ol><p>答案常常指向不同的方向。壁薄且要求承受反复载荷的封闭箱体，可能使两种选择的最简形式都行不通，需要改变设计，例如加强凸台、加强板、不同的截面，或内部螺母板。这是设计阶段而不是现场应当进行的讨论。同样值得注意的是，标准焊接螺柱、螺母和螺栓是不同系列的产品，有不同的标准，规格必须写明正确的那一种，如<a href=\"/en/industry/structural-steel-connections-guide/\">钢结构连接指南</a>所述。</p><p>还有一项检查涉及镀层。在锌镀层上或附近焊接，会释放烟雾并损坏镀层，镀锌或涂漆的板可能需要准备、局部去除和重新保护。操作顺序，即焊接在镀层之前还是之后，属于制造程序，并对成品连接的防腐保护有影响。电偶腐蚀和耐腐蚀指南，即<a href=\"/en/industry/fastener-corrosion-resistance-guide/\">耐腐蚀指南</a>和<a href=\"/en/industry/fastener-galvanic-corrosion-prevention-guide/\">电偶腐蚀预防指南</a>，解释了应当问什么。</p>"
+      }
+    },
+    {
+      "id": "verification",
+      "heading": {
+        "en": "Verifying stud weld quality: bend, hammer and sampling checks",
+        "zh": "验证螺柱焊接质量：弯折、敲击与抽检"
+      },
+      "body": {
+        "en": "<p>A stud weld cannot be fully judged by looking at it. The collar of weld metal around the base, if present and even, is a useful sign, but it does not prove that the stud is bonded to the plate throughout. Verification therefore rests on a test plan, agreed in advance and written into the fabrication procedure, which usually combines the following elements. The numerical details, such as how far a stud is bent, how hard it is struck and how many are tested, belong to the project specification and the welding procedure, and we give none.</p><ul><li><strong>Visual check of every stud.</strong> Look at the weld collar, the stud length and height, alignment and any visible defects. This catches gross problems quickly, and every stud gets it.</li><li><strong>Hammer or ring test.</strong> A light strike on the stud and a listen or feel for a sound or a looseness that suggests a poor bond. It is a quick screening, not a measurement.</li><li><strong>Bend test on a sample.</strong> A sample of studs is bent in a controlled way to see whether the weld holds and the failure, if any, occurs in the stud or the plate rather than in the weld. The method, the sample and the acceptance rule come from the specification, and a bent stud that has passed is usually not put into service in a critical position unless the specification allows it.</li><li><strong>Setup or first-off tests.</strong> At the start of a shift or after a change of equipment, material or settings, test studs are welded and checked before production starts, so that the process is shown to work on that day, with that plate and that stud.</li><li><strong>Periodic production sampling.</strong> A defined proportion of production studs is tested during the work, with results recorded against the location.</li><li><strong>Records and traceability.</strong> The stud lot, the welder or operator, the equipment, the date and the test results are written down, so that if a problem appears, the affected studs can be identified.</li></ul><p>It matters that the person checking is independent enough to report a bad result. The buyer or its inspector should be able to witness set-up tests and sampling, and the order should say so. For incoming stud material, the same principles as for any fastener lot apply: a mill test certificate and a dimensional inspection report tied to the lot number, with the lot marked on the carton. See <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a> for how to check an incoming lot and <a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">the third-party inspection guide</a> for arranging a witness.</p><p>Remember what verification cannot do. It shows that tested studs met the test, not that every stud in a structure is sound, and it does not replace a competent welding procedure. We make no claim that any stud will not pull out or fail, because that depends on the weld, the plate and the loading, which are outside the supplier's control.</p>",
+        "zh": "<p>螺柱焊接不能仅凭观察来完全判断。底部周围的焊缝金属环，如果存在且均匀，是一个有用的迹象，但它不能证明螺柱在整个范围内与板结合。因此，验证依赖于事先商定并写入制造程序的试验计划，通常结合以下要素。数值细节，例如螺柱弯折多远、敲击多重和测试多少个，属于项目规格和焊接程序，我们不给出。</p><ul><li><strong>对每个螺柱目视检查。</strong>查看焊缝环、螺柱长度和高度、对中以及任何可见缺陷。这能快速发现明显的问题，每个螺柱都要做。</li><li><strong>敲击或听音检查。</strong>轻敲螺柱，听声音或感受是否有松动，提示结合不良。这是一种快速筛查，而不是测量。</li><li><strong>对样品进行弯折试验。</strong>以受控的方式弯折一批螺柱样品，看焊缝是否保持住，失效（如果有）发生在螺柱或板而不是焊缝。方法、样品和接受规则来自规格，已通过试验的弯折螺柱，通常不会用在关键位置，除非规格允许。</li><li><strong>调试或首件试验。</strong>在班次开始时，或设备、材料或设置变更之后，在生产开始之前焊接并检查试验螺柱，使工艺被证明在当天、用该板和该螺柱是有效的。</li><li><strong>定期生产抽检。</strong>在工作期间对规定比例的生产螺柱进行测试，并按位置记录结果。</li><li><strong>记录与可追溯性。</strong>写下螺柱批次、焊工或操作者、设备、日期和试验结果，使问题出现时，可以确定受影响的螺柱。</li></ul><p>检查者要足够独立，能够报告不好的结果，这一点很重要。采购方或其检验员应当能够见证调试试验和抽检，订单应当这样写明。对于进厂的螺柱材料，适用与任何紧固件批次相同的原则：与批号相关联的材质检验证书和尺寸检验报告，批号印在纸箱上。关于如何检查进货批次，请参阅<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>，关于安排见证，请参阅<a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">第三方验货指南</a>。</p><p>请记住验证不能做什么。它显示的是被测试的螺柱通过了试验，而不是结构中的每个螺柱都是完好的，它也不能代替合格的焊接程序。我们不声称任何螺柱不会被拔出或失效，因为这取决于焊缝、板和载荷，它们不在供应商的控制之内。</p>"
+      }
+    },
+    {
+      "id": "rework-and-damage",
+      "heading": {
+        "en": "Rework and base-metal damage: the risks of getting it wrong",
+        "zh": "返修与母材损伤：出错的风险"
+      },
+      "body": {
+        "en": "<p>A failed through bolt is a nuisance. A failed welded stud can be an injury to the plate. When a stud is found to be badly welded, bent, sheared or loose, it has to be removed and replaced, and that process can leave a pit, a burn, a distorted area or a heat-affected zone in the plate that is worse than the original problem. On thin plate and closed sections, where there is no backing and no second chance, the margin for error is small.</p><p>The risks are best managed in advance. The most useful measures are practical and cheap.</p><ul><li><strong>Get the first stud right.</strong> The set-up tests and the visual check at the start of the work prevent most of the studs that would otherwise need to be redone.</li><li><strong>Protect the studs after welding.</strong> Studs are hit by tools, trolleys and falling parts. Caps or guards, and a rule about not using studs as handles or anchor points, prevent most of the damage that leads to replacement.</li><li><strong>Define the repair method in the procedure.</strong> Say how a defective stud is removed, how the surface is dressed and checked, whether a replacement stud can go in the same place or must be offset, and who must approve the repair. The method belongs to the welding engineer.</li><li><strong>Check the plate after removal.</strong> Look for cracks, pits, distortion or loss of coating, and decide whether the location can be reused or has to be abandoned in favour of a through-bolt solution or a patch.</li><li><strong>Re-protect the surface.</strong> Repair of the coating or paint in the weld zone is part of the repair, not an afterthought.</li><li><strong>Record each repair.</strong> A register of replaced studs with location and reason shows whether a problem is random or systematic.</li></ul><p>A pattern of repairs is a message. If studs keep failing at one location, the cause may be the plate condition, the load or an operator or equipment problem, and replacing the same stud again will not fix it. A review of the joint, possibly with a design change to a through-bolt or reinforced detail, is more effective. If the problem is in the stud lot itself, such as the wrong dimensions or mixed material, send us the lot number and photographs and we will review the records and the dimensional report and tell you plainly what we find.</p><p>Timing for replacement stock matters as well. Studs and associated nuts for a shutdown or an installation window should be ordered with margin. The published production period is 15 to 20 days for standard items and 20 to 30 days for customised ones, with 20 to 30 days at sea from China to Beira and the inland leg to follow. These are planning ranges, not promises, and the rainy season from November to March needs extra margin.</p>",
+        "zh": "<p>失效的穿装螺栓只是一个麻烦。失效的焊接螺柱，则可能是对板的一次伤害。当发现螺柱焊接不良、弯曲、剪断或松动时，必须拆除并更换，而这个过程可能在板上留下凹坑、烧伤、变形区域或热影响区，比原来的问题更糟。在薄板和封闭截面上，没有背板，也没有第二次机会，容错的余地很小。</p><p>风险最好事先管理。最有用的措施既实用又便宜。</p><ul><li><strong>第一个螺柱就做对。</strong>工作开始时的调试试验和目视检查，可以防止大部分本来需要重做的螺柱。</li><li><strong>焊后保护螺柱。</strong>螺柱会被工具、手推车和掉落的零件撞到。护帽或护罩，以及禁止把螺柱当作把手或锚点的规定，可以防止大部分导致更换的损坏。</li><li><strong>在程序中定义修复方法。</strong>说明有缺陷的螺柱如何拆除、表面如何打磨和检查、替换螺柱能否装在同一位置还是必须错开，以及谁必须批准修复。方法属于焊接工程师。</li><li><strong>拆除后检查板。</strong>查看是否有裂纹、凹坑、变形或镀层损失，并决定该位置是否可以重复使用，还是必须放弃并改用穿装螺栓方案或补板。</li><li><strong>重新保护表面。</strong>焊接区域涂层或油漆的修补，是修复的一部分，而不是事后的补充。</li><li><strong>记录每一次修复。</strong>带有位置和原因的已更换螺柱登记表，显示问题是随机的还是系统性的。</li></ul><p>修复的规律是一种信息。如果螺柱在某个位置不断失效，原因可能是板的状况、载荷或操作者或设备的问题，再次更换同一个螺柱无法解决它。复查连接，可能通过设计变更改为穿装螺栓或加强细节，更为有效。如果问题出在螺柱批次本身，例如尺寸错误或材料混杂，请把批号和照片发给我们，我们会复查记录和尺寸报告，并直截了当地告诉你我们的发现。</p><p>备用库存的时机同样重要。为停产或安装窗口准备的螺柱和相关螺母，应当留有余量地订购。已公布的生产周期，标准品为15到20天，定制品为20到30天，从中国到贝拉海运20到30天，之后是内陆段。这些是计划范围，不是承诺，11月至3月的雨季需要额外的余量。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we leave to the welding procedure",
+        "zh": "我们提供什么，把什么留给焊接程序"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. For both stud and through-bolt solutions, send us the drawing or specification with the dimensional standard, grade, finish and quantities, and we will tell you plainly what we can supply and how we can pack it by location. We do not claim third-party certification for our goods, we give no welding parameters, bend angles, pull-out or torque values, we do not claim that any stud will not pull out or fail, we do not name any fabricator or customer, and we do not promise delivery dates.</p><p>The choice between a stud and a through bolt, the welding procedure, the test plan and the repair method belong to the engineer and the welding specialist. What we can offer is controlled, documented supply of the parts they specify.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。无论是螺柱方案还是穿装螺栓方案，请把带有尺寸标准、牌号、表面处理和数量的图纸或规格发给我们，我们会直截了当地告诉你，我们能供应什么，以及如何按位置包装。我们不对我们的产品声称第三方认证，不给出焊接参数、弯折角度、拔出或扭矩数值，不声称任何螺柱不会被拔出或失效，不点名任何制造商或客户，也不承诺交货日期。</p><p>螺柱与穿装螺栓之间的选择、焊接程序、试验计划和修复方法，属于工程师和焊接专家。我们能够提供的，是对他们所规定零件的受控、有文件的供应。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Welded studs and through bolts: frequently asked questions",
+        "zh": "焊接螺柱与穿装螺栓：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what fabricators and buyers most often ask about the choice between welded studs and through bolts. They describe logic only and give no welding parameters, bend angles or load values.</p>",
+        "zh": "<p>下面的回答涵盖了制造商和采购人员对焊接螺柱与穿装螺栓之间的选择最常提出的问题。它们只描述逻辑，不给出焊接参数、弯折角度或载荷数值。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "When is a welded stud the better choice?",
+            "zh": "什么时候焊接螺柱是更好的选择？"
+          },
+          "a": {
+            "en": "When only one side can be reached, such as a closed box or tube, and when the plate and loading suit the welding process. The engineer confirms this.",
+            "zh": "当只能接近一侧时，例如封闭的箱体或管子，并且板和载荷适合焊接工艺时。由工程师确认。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why not just look at the weld to check it?",
+            "zh": "为什么不能直接看焊缝来检查？"
+          },
+          "a": {
+            "en": "A stud can look perfect and still pull out. Quality is shown by a test plan: visual check, hammer test, bend test on a sample, set-up tests and recorded sampling.",
+            "zh": "螺柱可能看起来完美，却仍然被拔出。质量靠试验计划来证明：目视检查、敲击检查、对样品的弯折试验、调试试验和有记录的抽检。"
+          }
+        },
+        {
+          "q": {
+            "en": "What is the risk on thin plate?",
+            "zh": "薄板上的风险是什么？"
+          },
+          "a": {
+            "en": "Heat input can distort or weaken the plate, and removing a failed stud can leave pits or burns. The welding engineer decides whether the process suits the plate.",
+            "zh": "热输入可能使板变形或削弱，而拆除失效的螺柱可能留下凹坑或烧伤。由焊接工程师决定工艺是否适合该板。"
+          }
+        },
+        {
+          "q": {
+            "en": "What if a stud is found loose or bent?",
+            "zh": "如果发现螺柱松动或弯曲怎么办？"
+          },
+          "a": {
+            "en": "Follow the repair method in the welding procedure, inspect the plate after removal, re-protect the surface and record the repair. Repeated failures at one location call for a joint review.",
+            "zh": "遵循焊接程序中的修复方法，拆除后检查板，重新保护表面，并记录修复。同一位置反复失效，需要复查连接。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give welding parameters or pull-out values?",
+            "zh": "你们提供焊接参数或拔出数值吗？"
+          },
+          "a": {
+            "en": "No. They come from the welding procedure, the stud maker and the project specification. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不提供。它们来自焊接程序、螺柱制造商和项目规格。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For steel connections, read <a href=\"/en/industry/structural-steel-connection-fasteners/\">the structural steel connection fasteners guide</a>. For weld nuts, read <a href=\"/en/industry/welding-nuts-square-nut-special-nut-guide/\">the welding nuts and special nuts guide</a>. For blind options, read <a href=\"/en/industry/rivets-blind-rivet-nut-guide/\">the blind rivet nut guide</a>.</p>",
+        "zh": "<p>关于钢结构连接，请阅读<a href=\"/en/industry/structural-steel-connection-fasteners/\">钢结构连接紧固件指南</a>。关于焊接螺母，请阅读<a href=\"/en/industry/welding-nuts-square-nut-special-nut-guide/\">焊接螺母与特殊螺母指南</a>。关于盲孔方案，请阅读<a href=\"/en/industry/rivets-blind-rivet-nut-guide/\">盲孔铆螺母指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "threaded-rods",
+    "hex-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "structural-steel-connection-fasteners",
+    "welding-nuts-square-nut-special-nut-guide",
+    "rivets-blind-rivet-nut-guide"
+  ],
+  "cta": {
+    "text": {
+      "en": "Choosing between studs and through bolts? Send the drawing and specification and we will say what we can supply.",
+      "zh": "在螺柱与穿装螺栓之间做选择？把图纸和规格发给我们，我们会说明可以供应什么。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
