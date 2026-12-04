@@ -1,0 +1,340 @@
+{
+  "slug": "zimbabwe-zambia-legacy-bsw-unc-thread-matching-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/harare-fastener-distributor-supplier-guide.jpg",
+  "imageAlt": {
+    "en": "A fitter checking a legacy bolt with a thread pitch gauge and calipers beside a bin of mixed inch and metric spares",
+    "zh": "安装工用螺距规和卡尺检查老旧螺栓，旁边是一箱混杂的英制和公制备件"
+  },
+  "title": {
+    "en": "BSW and UNC Thread Matching for Legacy Equipment in Africa",
+    "zh": "非洲老旧设备的BSW与UNC螺纹识别与匹配",
+    "es": "Identificación de Roscas BSW y UNC en Equipos Antiguos en África",
+    "fr": "Identification des filets BSW et UNC sur équipements anciens en Afrique",
+    "pt": "Identificação de Roscas BSW e UNC em Equipamentos Antigos em África",
+    "ar": "مطابقة سنون BSW وUNC للمعدات القديمة في أفريقيا",
+    "ru": "Подбор резьб BSW и UNC для старого оборудования в Африке",
+    "ja": "アフリカの旧型設備におけるBSWとUNCねじの識別と適合",
+    "de": "BSW- und UNC-Gewinde an Altanlagen in Afrika erkennen und zuordnen",
+    "hi": "अफ्रीका में पुराने उपकरणों के लिए BSW और UNC थ्रेड की पहचान"
+  },
+  "description": {
+    "en": "How to identify BSW and UNC threads on old inch-pattern equipment in Zimbabwe and Zambia, measure them on site, avoid forcing a near match, and manage mixed spares.",
+    "zh": "如何识别津巴布韦和赞比亚老旧英制设备上的BSW和UNC螺纹、如何现场测量、避免硬拧近似的螺纹，以及如何管理混装备件。",
+    "es": "Cómo identificar roscas BSW y UNC en equipos antiguos de pulgadas en Zimbabue y Zambia, medirlas en obra, evitar forzar un ajuste aproximado y gestionar repuestos mezclados.",
+    "fr": "Comment identifier les filets BSW et UNC sur de vieux équipements en pouces au Zimbabwe et en Zambie, les mesurer sur site, éviter de forcer un montage approximatif et gérer des pièces de rechange mélangées.",
+    "pt": "Como identificar roscas BSW e UNC em equipamentos antigos em polegadas no Zimbabué e na Zâmbia, medi-las em obra, evitar forçar um encaixe aproximado e gerir sobressalentes misturados.",
+    "ar": "كيف تحدد سنون BSW وUNC في المعدات القديمة بالبوصة في زيمبابوي وزامبيا، وتقيسها في الموقع، وتتجنب إجبار تركيب تقريبي، وتدير قطع الغيار المختلطة.",
+    "ru": "Как определять резьбы BSW и UNC на старом дюймовом оборудовании в Зимбабве и Замбии, измерять их на месте, не навёртывать «почти подходящие» и управлять смешанными запчастями.",
+    "ja": "ジンバブエとザンビアの旧型インチ系設備でBSWとUNCねじを識別し、現場で測定し、近似ねじを無理にねじ込まず、混在した補修部品を管理する方法。",
+    "de": "Wie BSW- und UNC-Gewinde an alten Zollanlagen in Simbabwe und Sambia erkannt, vor Ort gemessen, nicht mit fast passenden Teilen erzwungen und gemischte Ersatzteile verwaltet werden.",
+    "hi": "ज़िम्बाब्वे और ज़ाम्बिया के पुराने इंच-पैटर्न उपकरणों पर BSW और UNC थ्रेड कैसे पहचानें, साइट पर कैसे मापें, लगभग-मेल को जबरन न कसें, और मिश्रित स्पेयर कैसे सँभालें।"
+  },
+  "metaDescription": {
+    "en": "Identifying BSW and UNC threads on legacy equipment in Zimbabwe and Zambia: how to measure, why close is not a match, and what mixed spares cause.",
+    "zh": "识别津巴布韦和赞比亚老旧设备上的BSW与UNC螺纹：如何测量、为什么接近不等于匹配，以及混装备件会造成什么。",
+    "es": "Identificar roscas BSW y UNC en equipos antiguos de Zimbabue y Zambia: cómo medir, por qué parecido no es igual y qué causan los repuestos mezclados.",
+    "fr": "Identifier les filets BSW et UNC sur équipements anciens au Zimbabwe et en Zambie : comment mesurer, pourquoi proche ne veut pas dire compatible et effets des pièces mélangées.",
+    "pt": "Identificar roscas BSW e UNC em equipamentos antigos no Zimbabué e na Zâmbia: como medir, por que parecido não é igual e o que causam sobressalentes misturados.",
+    "ar": "تحديد سنون BSW وUNC في المعدات القديمة في زيمبابوي وزامبيا: كيفية القياس، ولماذا القريب ليس مطابقاً، وما تسببه قطع الغيار المختلطة.",
+    "ru": "Определение резьб BSW и UNC на старом оборудовании в Зимбабве и Замбии: как измерять, почему «близко» не значит «подходит» и к чему ведут смешанные запчасти.",
+    "ja": "ジンバブエとザンビアの旧型設備のBSW・UNCねじの識別:測定方法、近いことが適合ではない理由、混在部品の問題。",
+    "de": "BSW- und UNC-Gewinde an Altanlagen in Simbabwe und Sambia erkennen: Messen, warum nah nicht passend heißt und was gemischte Ersatzteile verursachen.",
+    "hi": "ज़िम्बाब्वे और ज़ाम्बिया के पुराने उपकरणों पर BSW और UNC थ्रेड की पहचान: कैसे मापें, पास का मतलब मेल क्यों नहीं, और मिश्रित स्पेयर से क्या होता है।"
+  },
+  "keywords": "BSW UNC thread identification, Whitworth thread legacy equipment, imperial thread matching Zimbabwe Zambia, thread pitch gauge measuring, mixed spares inch metric, legacy machinery fasteners",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "COMESA",
+      "url": "https://www.comesa.int/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Old machines, old threads, and a bin that does not tell the truth",
+        "zh": "老机器、老螺纹，以及一个不说真话的料箱"
+      },
+      "body": {
+        "en": "<p>Walk through a mine workshop, a sugar mill, a railway yard or a power station in Zimbabwe or Zambia and a good deal of the equipment on the floor was built to British practice. It was supplied decades ago, often second-hand, and it has been maintained ever since with whatever fasteners were available. Its threads are inch-based, and many of them follow the British Standard Whitworth form, known as BSW, or its fine-pitch relative BSF. Alongside them, equipment of American origin and later British machines use the Unified form, UNC and UNF. Newer additions, and most replacement parts sold today, are metric. A single machine can carry three or four thread systems, because it has been repaired, adapted and extended over its life.</p><p>The result is a recurring problem for anyone who orders spares. A bolt that looks right and starts into the hole is not necessarily the right bolt. Thread systems that are close in diameter and pitch, but different in form, can be turned together far enough to seem acceptable, and then bind, wear or strip under load. A store that holds all of them in mixed bins, labelled by size alone, makes it more likely that the wrong one is fitted. The cost shows up as damaged tapped holes, loosening joints, snapped bolts and machines that stand idle while a thread is repaired.</p><p>This guide is for the planner, the storekeeper and the buyer who has to identify and order fasteners for legacy equipment in Zimbabwe, Zambia and the neighbouring corridor countries. It explains how the main thread systems differ, how to measure a thread on site so that the identification rests on evidence, why \"it looks like it will fit\" is not an acceptable test, what mixed spares do to a joint and how to write an order that gets the right part. It gives no diameter and pitch tables, no tolerance values and no tightening values, because the correct references are the standards and the equipment maker's data, and a table printed here could be wrong for a particular machine. For general thread background, see <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a> and <a href=\"/en/industry/imperial-metric-hex-nut-export-guide/\">the imperial and metric hex nut guide</a>.</p>",
+        "zh": "<p>走进津巴布韦或赞比亚的矿山车间、糖厂、铁路场站或电站，地面上相当多的设备是按英国做法制造的。它们几十年前供货，往往是二手的，并且此后一直用手头可得的紧固件维护。它们的螺纹以英寸为基础，其中许多遵循英国标准惠氏牙型，称为BSW，或其细牙对应型BSF。与它们并存的，是美国来源的设备和后来的英国机器，使用统一制螺纹，即UNC和UNF。较新的增加件和如今销售的大多数更换零件是公制的。一台机器可能带有三四种螺纹体系，因为它在整个寿命期内被修理、改装和扩展过。</p><p>结果是，对任何订购备件的人来说，这是一个反复出现的问题。看起来对、也能拧进孔里的螺栓，不一定是正确的螺栓。直径和螺距接近、但牙型不同的螺纹体系，可以被拧在一起足够远，看起来可以接受，然后在载荷下卡死、磨损或滑牙。把它们全部混放在仅按尺寸标记的料箱里的仓库，使错误的那个更可能被装上。成本表现为螺纹孔损坏、连接松动、螺栓折断，以及在修理螺纹期间闲置的机器。</p><p>本指南写给需要为津巴布韦、赞比亚和邻近走廊国家的老旧设备识别和订购紧固件的计划人员、库管员和采购人员。它解释主要螺纹体系有什么不同、如何在现场测量螺纹，使识别基于证据、为什么“看起来能配上”不是可接受的测试、混装备件对连接有什么影响，以及如何写一份能得到正确零件的订单。本文不给出直径和螺距表、公差数值或拧紧数值，因为正确的参考是标准和设备制造商的数据，而印在这里的表对某台特定机器可能是错的。关于一般螺纹背景，请参阅<a href=\"/en/industry/thread-types-guide-metric-imperial/\">螺纹类型指南</a>和<a href=\"/en/industry/imperial-metric-hex-nut-export-guide/\">英制与公制六角螺母指南</a>。</p>"
+      }
+    },
+    {
+      "id": "systems-table",
+      "heading": {
+        "en": "The thread systems you will meet, and how they differ",
+        "zh": "你会遇到的螺纹体系及其区别"
+      },
+      "body": {
+        "en": "<p>The table lists the thread systems most often found on legacy equipment in the region and how each differs in the features that matter for identification. It describes general characteristics and gives no sizes, because the sizes and pitches are in the standards. Use it to know what to look for and what could be confused with what, not to identify a thread without measuring it.</p><p>The most dangerous confusions are the pairs that are nearly the same: Whitworth and Unified form at sizes where the pitch matches, and pipe threads that use a Whitworth form but are named by bore rather than outside diameter.</p>",
+        "zh": "<p>下表列出了本地区老旧设备上最常见的螺纹体系，以及每种在与识别有关的特征上有何不同。它描述一般特征，不给出尺寸，因为尺寸和螺距在标准中。请用它来了解要找什么、什么可能与什么混淆，而不是在不测量的情况下识别螺纹。</p><p>最危险的混淆，是几乎相同的那些配对：螺距一致的尺寸上的惠氏牙型和统一制牙型，以及采用惠氏牙型、却按孔径而不是外径命名的管螺纹。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "System",
+            "What it is",
+            "How it differs and what it is confused with"
+          ],
+          "rows": [
+            [
+              "BSW",
+              "British Standard Whitworth, the coarse inch series, with a rounded thread form",
+              "Flank angle differs from Unified; at some sizes the pitch matches UNC, so only the form tells them apart"
+            ],
+            [
+              "BSF",
+              "British Standard Fine, the fine inch series in Whitworth form",
+              "Pitch finer than BSW at the same diameter; can be mistaken for UNF or a fine metric"
+            ],
+            [
+              "UNC",
+              "Unified National Coarse, the American coarse inch series",
+              "Flank angle differs from Whitworth; at some sizes the pitch is the same as BSW"
+            ],
+            [
+              "UNF",
+              "Unified National Fine, the American fine inch series",
+              "Finer than UNC; can be mistaken for BSF or a fine metric"
+            ],
+            [
+              "BA",
+              "British Association, small screws in metric-based sizes with a distinct form",
+              "Very small instrument-type screws; not interchangeable with any of the above"
+            ],
+            [
+              "BSP",
+              "British Standard Pipe, Whitworth form, named by nominal bore, not outside diameter",
+              "Its outside diameter is larger than the name suggests; used on pipe fittings, not on bolts"
+            ],
+            [
+              "Metric (ISO)",
+              "Millimetre diameters and pitches, with a Unified-type thread form",
+              "Some metric and inch sizes are near enough to start together, which is the main source of damage"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "体系",
+            "它是什么",
+            "区别以及它与什么易混淆"
+          ],
+          "rows": [
+            [
+              "BSW",
+              "英国标准惠氏牙，英制粗牙系列，牙型带圆角",
+              "牙侧角与统一制不同；在某些尺寸上螺距与UNC一致，所以只能靠牙型区分"
+            ],
+            [
+              "BSF",
+              "英国标准细牙，惠氏牙型的英制细牙系列",
+              "同样直径下螺距比BSW更细；可能被误认为UNF或细牙公制"
+            ],
+            [
+              "UNC",
+              "统一制粗牙，美国英制粗牙系列",
+              "牙侧角与惠氏不同；在某些尺寸上螺距与BSW相同"
+            ],
+            [
+              "UNF",
+              "统一制细牙，美国英制细牙系列",
+              "比UNC更细；可能被误认为BSF或细牙公制"
+            ],
+            [
+              "BA",
+              "英国协会螺纹，以公制为基础尺寸的小螺钉，牙型独特",
+              "非常小的仪表型螺钉；与上述任何一种都不能互换"
+            ],
+            [
+              "BSP",
+              "英国标准管螺纹，惠氏牙型，按公称孔径而非外径命名",
+              "其外径比名称所暗示的更大；用于管件，不用于螺栓"
+            ],
+            [
+              "公制（ISO）",
+              "毫米直径和螺距，带统一制类型的牙型",
+              "某些公制和英制尺寸足够接近而可以拧到一起，这是造成损坏的主要来源"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "measuring",
+      "heading": {
+        "en": "Measuring a thread on site so that the identification rests on evidence",
+        "zh": "在现场测量螺纹，使识别基于证据"
+      },
+      "body": {
+        "en": "<p>Identification starts with a measurement, not a guess. The tools are simple and cheap, and a storekeeper or fitter can learn to use them in an afternoon. The aim is to establish three things: the diameter, the pitch and the form. Only when all three agree with a recognised system is the identification reliable. The steps below describe the logic of measuring a thread on a removed or spare part, with no instruction for working on equipment that is in service, which is governed by the plant's own rules.</p><ol><li><strong>Clean the thread.</strong> Remove dirt, paint, rust and old thread compound so that the measurement is made on the metal.</li><li><strong>Pick an undamaged length.</strong> Measure where the thread is still sound. A worn, crushed or corroded thread gives a smaller diameter and a distorted pitch, and a damaged thread is one of the commonest reasons for a wrong identification. If the whole thread is worn, note it and measure another part, or use the mating thread.</li><li><strong>Measure the outside diameter.</strong> Use calipers across the crests of a male thread and record the reading in both millimetres and inches. Compare with a reference chart for the standard in question. Do not round the reading to the nearest convenient size before checking.</li><li><strong>Measure the pitch.</strong> Use a thread pitch gauge. A gauge for inch threads counts threads per inch and a gauge for metric counts the distance between threads. Try the leaves until one fits the thread flush, with no light showing and no rocking. Check the whole gauge set, not only the one that seems nearest.</li><li><strong>Check the form.</strong> Use gauge leaves or a profile gauge that shows the thread form, because diameter and pitch can match between two systems that differ in flank angle and root shape. If the form does not seat properly in the thread, the system is not the one you think it is.</li><li><strong>Compare with the reference.</strong> Match diameter, pitch and form against the standard's table, not against another bolt in the bin. If two systems remain possible, the form decides.</li><li><strong>Test fit by hand with a known-good part.</strong> Where a female thread needs identifying, try a known, identified gauge bolt or plug by hand. It should run freely along the thread with finger force only. If it binds, stops or needs a spanner, stop and reconsider. Never force a trial part.</li><li><strong>Record the result.</strong> Write the identified system, the size, the pitch, the date and who measured it on a tag, on the machine file and in the item master, so the next person does not have to repeat it.</li></ol><p>If the result is still uncertain, send the part itself and a clear photograph with a ruler beside it to the supplier, with the machine type and the location of the thread. A reputable supplier will tell you plainly what it can identify from the sample and what it cannot, and the equipment maker, if it still exists, may have the original drawing. The quality discipline in <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a> applies to identification as much as to inspection.</p>",
+        "zh": "<p>识别从测量开始，而不是从猜测开始。工具简单而便宜，库管员或安装工一个下午就能学会使用。目标是确定三件事：直径、螺距和牙型。只有三者都与某个公认的体系相符，识别才是可靠的。下面的步骤描述的是在已拆下的或备用的零件上测量螺纹的逻辑，不涉及在运行设备上作业的任何指令，那由工厂自己的规则管辖。</p><ol><li><strong>清洁螺纹。</strong>去除污垢、油漆、锈蚀和旧螺纹胶，使测量在金属上进行。</li><li><strong>选择完好的一段。</strong>在螺纹仍然完好的地方测量。磨损、被压坏或锈蚀的螺纹，直径会偏小、螺距会失真，而螺纹损坏是识别错误最常见的原因之一。如果整段螺纹都已磨损，记下来，并测量另一部分，或使用配合的螺纹。</li><li><strong>测量外径。</strong>用卡尺跨过外螺纹的牙顶测量，并同时以毫米和英寸记录读数。与相关标准的参考表比较。在核对之前，不要把读数四舍五入到最方便的尺寸。</li><li><strong>测量螺距。</strong>使用螺距规。英制螺纹的规数的是每英寸牙数，公制的规量的是牙与牙之间的距离。逐片试用，直到有一片与螺纹完全贴合，没有透光，也不晃动。检查整套规，而不是只检查看起来最接近的那一片。</li><li><strong>检查牙型。</strong>使用能显示牙型的规片或轮廓规，因为直径和螺距可能在两种牙侧角和牙底形状不同的体系之间一致。如果牙型无法正确坐进螺纹，那么该体系就不是你认为的那一种。</li><li><strong>与参考比较。</strong>把直径、螺距和牙型对照标准的表，而不是对照料箱里的另一颗螺栓。如果仍有两种体系可能，由牙型决定。</li><li><strong>用已知良好的零件手工试配。</strong>需要识别内螺纹时，用一个已知的、已识别的规栓或塞规用手试配。它应当仅靠手指的力沿螺纹自由旋进。如果卡住、停住或需要扳手，就停下来重新考虑。绝不要强行试配。</li><li><strong>记录结果。</strong>把识别出的体系、尺寸、螺距、日期以及测量者写在标签上、机器档案里和物料主数据中，使下一个人不必重复。</li></ol><p>如果结果仍不确定，请把零件本身和一张旁边放着尺子的清晰照片，连同机器型号和螺纹的位置，发给供应商。可信的供应商会直截了当地告诉你，它能从样品中识别什么、不能识别什么，而设备制造商，如果它还存在，可能有原始图纸。<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>中的质量纪律，对识别与对检验同样适用。</p>"
+      }
+    },
+    {
+      "id": "close-is-not-a-match",
+      "heading": {
+        "en": "Why \"it looks like it will fit\" is not a test",
+        "zh": "为什么“看着能配上”不是测试"
+      },
+      "body": {
+        "en": "<p>The trouble with thread mismatches is that they are forgiving at first. A bolt that is slightly the wrong system will often start in the hole, turn for a few turns and then tighten, and the person turning it concludes that it fits. The thread is doing something else. The flanks do not seat against each other along their length, so the load is carried on small areas of contact near the crests, where the metal is thinnest and the pressure is highest. The mating threads are being deformed, and the first few threads may be damaged beyond repair before the joint is even loaded. In service, the joint carries its load on a fraction of the contact it was designed to have, and it is likelier to loosen, to wear and to strip.</p><p>Several specific traps account for most of the damage.</p><ul><li><strong>Same pitch, different form.</strong> At some sizes the pitch of a Whitworth thread is the same as its Unified equivalent. The two will start into each other, and only the flank angle is different. The result is a joint that feels fine and bears on the crests.</li><li><strong>Metric and inch near-misses.</strong> A few metric and inch sizes are close enough in diameter and pitch that they can be started by hand and even tightened, then bind or strip under load. The nominal size on the bin does not tell you which you have.</li><li><strong>Pipe thread mistaken for a bolt thread.</strong> A Whitworth-form pipe thread is named by the bore of the pipe, so the outside diameter is larger than the name suggests, and measuring and comparing with a bolt chart gives the wrong answer.</li><li><strong>Worn threads that give the wrong reading.</strong> A thread that has lost metal reads smaller and can suggest a smaller size. Measuring a damaged part is the most common cause of a wrong identification.</li><li><strong>Repairs by earlier owners.</strong> Previous fitters may have re-tapped a hole to a different size or fitted an oversize or metric stud in an inch hole. The machine's original system may not be the system in the hole you are looking at, which is why the measurement must be of the actual thread.</li><li><strong>Head size and spanner size.</strong> Older British bolts can have head across-flats dimensions that follow older conventions. A modern spanner that appears to fit may sit loosely and round the corners, damaging the head.</li></ul><p>The rule that follows is simple. Identify by measurement, not by appearance. Fit by hand first, and treat any resistance as a stop sign. Never use a power tool or a long handle to start a thread, and never \"pull it up\" to see whether it will seat. The grade matters too. Old bolts carry strength markings that differ from the current ones, so a modern class marking cannot be assumed equivalent to an old one without the maker's data or a test. For markings, see <a href=\"/en/industry/bolt-grade-markings-guide/\">the bolt grade markings guide</a>. For mining equipment grades, see <a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">the Zimbabwe mining fastener grade selection guide</a>.</p>",
+        "zh": "<p>螺纹不匹配的麻烦在于，起初它们是宽容的。体系略有不对的螺栓，往往能拧进孔里，转几圈，然后变紧，转动它的人就得出结论说它配得上。而螺纹所做的是另一回事。牙侧沿长度方向并没有相互贴合，所以载荷由靠近牙顶的小块接触面积承担，那里金属最薄，压力最高。配合的螺纹正在变形，前几圈螺纹，可能在连接尚未加载之前就已经损坏到无法修复。在使用中，连接以设计接触面积的一小部分承担载荷，更可能松动、磨损和滑牙。</p><p>几个具体的陷阱，造成了大部分损坏。</p><ul><li><strong>螺距相同，牙型不同。</strong>在某些尺寸上，惠氏螺纹的螺距与其统一制的对应型相同。两者可以相互拧入，只有牙侧角不同。结果是一个手感良好、却靠牙顶承压的连接。</li><li><strong>公制与英制的近似。</strong>少数公制和英制尺寸，在直径和螺距上足够接近，可以用手拧入甚至拧紧，然后在载荷下卡死或滑牙。料箱上的公称尺寸，不能告诉你手上是哪一种。</li><li><strong>把管螺纹误认为螺栓螺纹。</strong>惠氏牙型的管螺纹按管子的孔径命名，所以外径比名称所暗示的更大，测量并与螺栓表比较，会得到错误的答案。</li><li><strong>磨损的螺纹给出错误的读数。</strong>失去金属的螺纹读数偏小，可能暗示更小的尺寸。测量损坏的零件，是识别错误最常见的原因。</li><li><strong>前任的修理。</strong>以前的安装工可能把孔重新攻丝到不同的尺寸，或者在英制孔里装了加大的或公制的螺柱。机器的原始体系可能不是你所看的孔里的体系，这就是为什么测量必须针对实际的螺纹。</li><li><strong>头部尺寸和扳手尺寸。</strong>较老的英国螺栓，其头部对边尺寸可能遵循较老的惯例。看起来合适的现代扳手，可能松动并磨圆棱角，损坏头部。</li></ul><p>由此得出的规则很简单。通过测量而不是外观来识别。先用手拧，把任何阻力都当作停止信号。绝不要用电动工具或长手柄来起螺纹，也绝不要为了看它是否就位而“硬拧上去”。牌号也很重要。旧螺栓带有与现行标记不同的强度标记，所以没有制造商的数据或试验，不能假定现代的等级标记与旧的等效。关于标记，请参阅<a href=\"/en/industry/bolt-grade-markings-guide/\">螺栓牌号标记指南</a>。关于矿山设备的牌号，请参阅<a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">津巴布韦矿山紧固件牌号选择指南</a>。</p>"
+      }
+    },
+    {
+      "id": "mixed-spares",
+      "heading": {
+        "en": "What mixed spares do, and how to keep the store honest",
+        "zh": "混装备件会造成什么，以及如何让仓库保持诚实"
+      },
+      "body": {
+        "en": "<p>A store that holds several thread systems in one set of bins creates two kinds of cost. The visible one is the wrong part being fitted, with damaged holes, stripped bolts and a machine down. The invisible one is time: the storekeeper who has to measure every bolt before issuing it, the planner who orders the same item twice under different names, and the fitter who carries three candidates to the job and tries them one by one. Neither cost is inevitable. Both can be reduced by treating thread identification as a controlled piece of data rather than an opinion.</p><ol><li><strong>One part number per identified item.</strong> Give each bolt, nut and washer a part number that includes the system, size, pitch, length, grade and finish, so that two different threads can never share a number.</li><li><strong>Bin by system, not by nominal size.</strong> Keep BSW, UNC, metric and others in separate, clearly labelled locations, with the system name in large letters, and keep similar sizes of different systems apart rather than next to each other.</li><li><strong>Build a thread register by machine.</strong> For each item of legacy equipment, record the thread system of each fastener position that has been identified by measurement, and add to it every time someone measures another.</li><li><strong>Tag, do not trust, loose bolts.</strong> A loose bolt in a bin with no label has lost its history. Return unlabelled items to a quarantine bin until they are measured.</li><li><strong>Issue against the register.</strong> The storekeeper issues the item named in the register for the machine and position, not an item chosen by looks.</li><li><strong>Measure at receipt.</strong> When spares arrive, check a sample for diameter, pitch, form and length against the order and the dimensional report, and put the lot number on the bin.</li><li><strong>Record problems.</strong> When a wrong part is found, record where it was found, where it came from and what the consequence was, so that the cause can be closed.</li></ol><p>The question that arises with legacy equipment is whether to keep supplying inch-pattern parts or to convert the machine to metric. There is no general answer. Converting a tapped hole to a different system, by re-tapping, by fitting an insert or by sleeving, is a repair that changes the machine, and whether it is acceptable belongs to the equipment maker, if it can be consulted, or to the responsible engineer, and to the plant's own rules. We do not describe how to do it. For machines that are to stay in service for years, the cheapest long-term position is usually a controlled supply of the original system, measured and recorded, rather than a mixture that depends on what was in the bin. The structure of controlled supply for remote sites is discussed in <a href=\"/en/industry/zambia-copperbelt-fastener-consignment-stock-2026/\">the Copperbelt consignment stock guide</a>.</p>",
+        "zh": "<p>把几种螺纹体系放在同一套料箱里的仓库，会造成两种成本。看得见的那种，是装错了零件，带来孔损坏、螺栓滑牙和机器停机。看不见的那种是时间：发料前必须测量每颗螺栓的库管员，以不同名称把同一物品订购两次的计划人员，以及带着三个候选件去现场、逐个试装的安装工。两种成本都不是不可避免的。把螺纹识别当作受控的数据，而不是一种意见，可以减少这两种成本。</p><ol><li><strong>每个已识别的物品一个零件号。</strong>给每颗螺栓、螺母和垫圈一个包含体系、尺寸、螺距、长度、牌号和表面处理的零件号，使两种不同的螺纹永远不会共用一个编号。</li><li><strong>按体系而不是按公称尺寸分箱。</strong>把BSW、UNC、公制和其他体系分别放在清楚标记的不同位置，用大字写上体系名称，并把不同体系的相近尺寸分开，而不是放在一起。</li><li><strong>按机器建立螺纹登记表。</strong>对每台老旧设备，记录已通过测量识别的每个紧固件位置的螺纹体系，并在每次有人测量另一个时补充。</li><li><strong>给散落的螺栓贴标签，不要信任它们。</strong>料箱里没有标签的散落螺栓，已经丢失了它的历史。把没有标签的物品退回隔离箱，直到它们被测量。</li><li><strong>凭登记表发料。</strong>库管员发出的是登记表中为该机器和位置指定的物品，而不是凭外观挑选的物品。</li><li><strong>收货时测量。</strong>备件到货时，对照订单和尺寸报告，抽样检查直径、螺距、牙型和长度，并把批号写在料箱上。</li><li><strong>记录问题。</strong>发现错误零件时，记录它在哪里被发现、来自哪里以及后果如何，使原因可以被关闭。</li></ol><p>老旧设备引出的问题，是继续供应英制零件，还是把机器改为公制。没有一般性的答案。把螺纹孔改为不同的体系，无论是通过重新攻丝、安装嵌件还是加衬套，都是改变机器的修理，是否可以接受，属于设备制造商（如果能联系到），或责任工程师，以及工厂自己的规则。我们不描述如何做。对于要继续服役多年的机器，最便宜的长期立场，通常是受控地供应原来的体系，经过测量并有记录，而不是取决于料箱里有什么的混合。偏远场地受控供应的结构，在<a href=\"/en/industry/zambia-copperbelt-fastener-consignment-stock-2026/\">铜带省寄售库存指南</a>中有讨论。</p>"
+      }
+    },
+    {
+      "id": "ordering",
+      "heading": {
+        "en": "Writing an order that gets the right legacy part",
+        "zh": "写一份能得到正确老旧零件的订单"
+      },
+      "body": {
+        "en": "<p>Ordering legacy parts from a supplier in China, or from anyone, goes wrong when the order says only \"half-inch bolt\". Every word in that phrase leaves a decision to the supplier. A good order identifies the thread system by name, gives the measured values and attaches the evidence. The following checklist works for most legacy items.</p><ul><li><strong>Name the thread system.</strong> BSW, BSF, UNC, UNF or another, and say how you identified it: measured with a gauge, taken from the maker's drawing, or matched to a sample.</li><li><strong>Give the measured values.</strong> Diameter in inches and millimetres, the pitch as threads per inch, the length under the head and the thread length, and the head type and size.</li><li><strong>Send the sample or a drawing.</strong> A physical sample, or a clear photograph with a ruler and the machine type, is worth more than a description.</li><li><strong>State the grade and finish.</strong> Say what strength the position requires, from the maker's data, and the finish. Do not assume the old bolt's marking is the target.</li><li><strong>Say which standard governs the dimensions.</strong> If the supplier's product follows a different standard from the original, say that the thread form and the head dimensions must match the measured part, and ask the supplier to confirm in writing.</li><li><strong>Ask for verification.</strong> Ask that a sample from the lot be checked with thread gauges for the system named and that the dimensional inspection report record the result, tied to the lot number marked on the carton.</li><li><strong>Pack by machine and position.</strong> Ask that each item be packed in its own labelled carton, with the machine and position, so the store does not have to sort.</li><li><strong>Plan the time.</strong> Legacy items are often customised, with production of 20 to 30 days instead of 15 to 20 for standard items, followed by 20 to 30 days at sea from China to Beira and the inland leg, with extra margin in the rainy season from November to March. These are planning ranges and not promises.</li></ul><p>It is also worth being honest about what a supplier can do. Inch-pattern and Whitworth items are not all standard stock for every maker, and whether a given item can be made, to which standard and in what quantity, is a question to put to the supplier with the sample. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and for a legacy item we will tell you plainly whether we can make it, to what standard, and where the order would need a different approach, such as a maker-specific part. We do not claim to cover every legacy system. For items that are outside regular standards, see <a href=\"/en/industry/non-standard-special-shape-screws-custom-guide/\">the non-standard and special screws guide</a>, and for the route, <a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">the Beira corridor supply chain guide</a>.</p>",
+        "zh": "<p>向中国的供应商或任何人订购老旧零件，当订单只写“半英寸螺栓”时就会出错。这个短语中的每个词，都把一个决定留给了供应商。好的订单按名称识别螺纹体系，给出测量值，并附上证据。下面的清单适用于大多数老旧物品。</p><ul><li><strong>写明螺纹体系。</strong>BSW、BSF、UNC、UNF或其他，并说明你是如何识别它的：用规测量、取自制造商图纸，还是与样品比对。</li><li><strong>给出测量值。</strong>以英寸和毫米表示的直径、以每英寸牙数表示的螺距、头下长度和螺纹长度，以及头部类型和尺寸。</li><li><strong>发送样品或图纸。</strong>实物样品，或者带有尺子和机器型号的清晰照片，比描述更有价值。</li><li><strong>写明牌号和表面处理。</strong>根据制造商的数据，说明该位置需要什么强度，以及表面处理。不要假定旧螺栓的标记就是目标。</li><li><strong>说明由哪个标准管辖尺寸。</strong>如果供应商的产品遵循与原件不同的标准，要说明螺纹牙型和头部尺寸必须与测量的零件一致，并请供应商书面确认。</li><li><strong>要求验证。</strong>要求用所指明体系的螺纹规检查该批次的一个样品，并要求尺寸检验报告记录结果，与纸箱上的批号相关联。</li><li><strong>按机器和位置包装。</strong>要求每个物品装在各自带标签的纸箱里，标明机器和位置，使仓库不必分拣。</li><li><strong>规划时间。</strong>老旧物品往往是定制品，生产周期为20到30天，而不是标准品的15到20天，之后是从中国到贝拉的20到30天海运和内陆段，并在11月至3月的雨季增加额外余量。这些是计划范围，不是承诺。</li></ul><p>对供应商能做什么保持诚实，也是值得的。英制和惠氏物品并不是每个制造商的标准库存，某个物品能否制造、按哪个标准、以什么数量，是应当连同样品一起向供应商提出的问题。我们按各自规定的SABS 1195、DIN或ISO尺寸生产，对于老旧物品，我们会直截了当地告诉你，我们能否制造、按哪个标准，以及订单在哪里需要不同的方法，例如制造商专用零件。我们不声称涵盖每一种老旧体系。对于常规标准之外的物品，请参阅<a href=\"/en/industry/non-standard-special-shape-screws-custom-guide/\">非标和异形螺钉指南</a>，关于路线，请参阅<a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">贝拉走廊供应链指南</a>。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. For legacy equipment, send us the sample or a clear photograph with a ruler, the measured values and the machine type, and we will say plainly whether we can supply the item, to what standard and what we could not confirm without the maker's data. We can pack by machine and position in labelled cartons. We do not claim that we can supply every inch-pattern or Whitworth item, we do not claim third-party certification for our goods, we give no diameter and pitch tables, tolerances or tightening values here, we do not name any customer or project, and we do not promise delivery dates.</p><p>The identification of a thread, and the decision to keep or change a machine's thread system, stay with the plant, the equipment maker and the responsible engineer. What we can provide is a controlled, documented supply of the part you have identified.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。对于老旧设备，请把样品或带尺子的清晰照片、测量值和机器型号发给我们，我们会直截了当地说明，我们能否供应该物品、按哪个标准，以及没有制造商数据我们无法确认什么。我们可以按机器和位置分装在带标签的纸箱里。我们不声称能供应每一种英制或惠氏物品，不对我们的产品声称第三方认证，不在此给出直径和螺距表、公差或拧紧数值，不点名任何客户或项目，也不承诺交货日期。</p><p>螺纹的识别，以及保留还是改变机器螺纹体系的决定，仍然属于工厂、设备制造商和责任工程师。我们能够提供的，是对你所识别的零件的受控、有文件的供应。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Legacy BSW and UNC threads: frequently asked questions",
+        "zh": "老旧BSW和UNC螺纹：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what planners, storekeepers and buyers most often ask about legacy inch-pattern threads. They describe method only and give no diameter, pitch or tolerance tables.</p>",
+        "zh": "<p>下面的回答涵盖了计划人员、库管员和采购人员对老旧英制螺纹最常提出的问题。它们只描述方法，不给出直径、螺距或公差表。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How do I identify a thread on old equipment?",
+            "zh": "如何识别老旧设备上的螺纹？"
+          },
+          "a": {
+            "en": "Measure the diameter with calipers, the pitch with a thread gauge and the form with profile leaves, on an undamaged length, then compare all three with the standard's reference.",
+            "zh": "在完好的一段上，用卡尺测量直径、用螺纹规测量螺距、用轮廓规片检查牙型，然后把三者与标准的参考对照。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why can't I just fit the one that looks right?",
+            "zh": "为什么不能直接装看起来对的那个？"
+          },
+          "a": {
+            "en": "Near matches start and tighten, but the flanks do not seat, so load sits on the crests. The joint wears, loosens and strips, and the holes are damaged.",
+            "zh": "近似的匹配可以拧进去并拧紧，但牙侧没有贴合，所以载荷落在牙顶上。连接会磨损、松动和滑牙，孔也会损坏。"
+          }
+        },
+        {
+          "q": {
+            "en": "What do mixed spares in a store cause?",
+            "zh": "仓库里的混装备件会造成什么？"
+          },
+          "a": {
+            "en": "Wrong parts being fitted, damaged holes and stripped bolts, and time lost in measuring, double ordering and trial fitting. Bin by system and issue against a register.",
+            "zh": "装错零件、孔损坏和螺栓滑牙，以及在测量、重复订购和试装上损失的时间。按体系分箱，并凭登记表发料。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should I send a supplier to order a legacy part?",
+            "zh": "订购老旧零件时应该向供应商发送什么？"
+          },
+          "a": {
+            "en": "The system name, measured diameter, pitch, length and thread length, head type, the grade needed, a sample or photograph with a ruler, and a request for gauge verification of the lot.",
+            "zh": "体系名称、测得的直径、螺距、长度和螺纹长度、头部类型、所需牌号、样品或带尺子的照片，以及对批次进行螺纹规验证的要求。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can you supply every BSW and UNC item?",
+            "zh": "你们能供应每一种BSW和UNC物品吗？"
+          },
+          "a": {
+            "en": "No. We say plainly whether we can make a given item, to what standard, and what needs the maker's data. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不能。我们会直截了当地说明某个物品能否制造、按哪个标准，以及什么需要制造商的数据。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For thread forms, read <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>. For inch and metric hex nuts, read <a href=\"/en/industry/imperial-metric-hex-nut-export-guide/\">the imperial and metric hex nut guide</a>. For mining equipment, read <a href=\"/en/industry/mining-equipment-fasteners-zambia-southafrica/\">the mining equipment fasteners guide</a>.</p>",
+        "zh": "<p>关于螺纹形式，请阅读<a href=\"/en/industry/thread-types-guide-metric-imperial/\">螺纹类型指南</a>。关于英制与公制六角螺母，请阅读<a href=\"/en/industry/imperial-metric-hex-nut-export-guide/\">英制与公制六角螺母指南</a>。关于矿山设备，请阅读<a href=\"/en/industry/mining-equipment-fasteners-zambia-southafrica/\">矿山设备紧固件指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "threaded-rods",
+    "washers"
+  ],
+  "relatedArticles": [
+    "thread-types-guide-metric-imperial",
+    "imperial-metric-hex-nut-export-guide",
+    "mining-equipment-fasteners-zambia-southafrica"
+  ],
+  "cta": {
+    "text": {
+      "en": "Ordering a legacy part? Send the sample or a photo with a ruler, the measured values and the machine type and we will say whether we can supply it.",
+      "zh": "订购老旧零件？把样品或带尺子的照片、测量值和机器型号发给我们，我们会说明能否供应。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

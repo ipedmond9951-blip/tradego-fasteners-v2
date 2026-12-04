@@ -1,0 +1,359 @@
+{
+  "slug": "mine-store-fastener-min-max-replenishment-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
+  "imageAlt": {
+    "en": "A storekeeper at a mine spares store checking labelled cartons of fasteners against a min-max stock list",
+    "zh": "矿山备件库的库管员对照 min-max 库存清单检查带标签的紧固件纸箱"
+  },
+  "title": {
+    "en": "Mine Store Fastener Min-Max Replenishment: The Formulas",
+    "zh": "矿山备件库紧固件 min-max 补货：公式",
+    "es": "Reposición Mín-Máx de Fijaciones en el Almacén Minero: Las Fórmulas",
+    "fr": "Réapprovisionnement min-max des fixations au magasin minier : les formules",
+    "pt": "Reposição Mín-Máx de Fixadores no Armazém Mineiro: As Fórmulas",
+    "ar": "إعادة تخزين المثبتات بنظام الحد الأدنى والأقصى في مخزن المنجم: المعادلات",
+    "ru": "Пополнение крепежа на шахтном складе по min-max: формулы",
+    "ja": "鉱山倉庫のファスナー最小・最大補充:計算式",
+    "de": "Min-Max-Nachschub für Befestiger im Minenlager: die Formeln",
+    "hi": "खदान स्टोर में फास्टनर का मिन-मैक्स पुनःपूर्ति: सूत्र"
+  },
+  "description": {
+    "en": "A min-max replenishment model for a mine spares store: how to set safety stock, calculate the reorder point and adjust for busy seasons and planned shutdowns. Formulas and variables only.",
+    "zh": "矿山备件库的 min-max 补货模型：如何设定安全库存、计算补货点，并针对旺季和计划停产检修进行调整。只给公式与变量。",
+    "es": "Un modelo de reposición mín-máx para un almacén de repuestos minero: cómo fijar el stock de seguridad, calcular el punto de pedido y ajustar por temporadas altas y paradas planificadas. Solo fórmulas y variables.",
+    "fr": "Un modèle de réapprovisionnement min-max pour un magasin de pièces de mine : stock de sécurité, point de commande et ajustement pour les pics saisonniers et les arrêts planifiés. Formules et variables seulement.",
+    "pt": "Um modelo de reposição mín-máx para um armazém de sobressalentes mineiro: como definir o stock de segurança, calcular o ponto de encomenda e ajustar para épocas altas e paragens planeadas. Apenas fórmulas e variáveis.",
+    "ar": "نموذج إعادة تخزين بالحد الأدنى والأقصى لمخزن قطع غيار المنجم: كيفية تحديد مخزون الأمان وحساب نقطة إعادة الطلب والتعديل للمواسم المزدحمة وفترات التوقف المخططة. معادلات ومتغيرات فقط.",
+    "ru": "Модель пополнения min-max для склада запчастей шахты: как задать страховой запас, рассчитать точку заказа и скорректировать для пиковых сезонов и плановых остановок. Только формулы и переменные.",
+    "ja": "鉱山の補修部品倉庫向けの最小・最大補充モデル:安全在庫の設定、発注点の計算、繁忙期と計画停止への調整。式と変数のみ。",
+    "de": "Ein Min-Max-Nachschubmodell für ein Minen-Ersatzteillager: Sicherheitsbestand festlegen, Bestellpunkt berechnen und für Hochsaison und geplante Stillstände anpassen. Nur Formeln und Variablen.",
+    "hi": "खदान स्पेयर स्टोर के लिए मिन-मैक्स पुनःपूर्ति मॉडल: सुरक्षा स्टॉक कैसे तय करें, पुनः-ऑर्डर बिंदु कैसे निकालें, और व्यस्त मौसम व नियोजित शटडाउन के लिए कैसे समायोजित करें। केवल सूत्र और चर।"
+  },
+  "metaDescription": {
+    "en": "How a mine store can set safety stock and reorder points for fasteners and adjust for peak season and shutdowns, using formulas and variables only.",
+    "zh": "矿山备件库如何为紧固件设定安全库存和补货点，并针对旺季和停产检修进行调整，只用公式与变量。",
+    "es": "Cómo un almacén minero puede fijar stock de seguridad y puntos de pedido para fijaciones y ajustar por temporada alta y paradas, solo con fórmulas y variables.",
+    "fr": "Comment un magasin de mine peut fixer stock de sécurité et points de commande pour les fixations et s'adapter aux pics et arrêts, avec formules et variables seulement.",
+    "pt": "Como um armazém mineiro pode definir stock de segurança e pontos de encomenda para fixadores e ajustar para época alta e paragens, apenas com fórmulas e variáveis.",
+    "ar": "كيف يحدد مخزن المنجم مخزون الأمان ونقاط إعادة الطلب للمثبتات ويعدّل للموسم المزدحم وفترات التوقف، بالمعادلات والمتغيرات فقط.",
+    "ru": "Как шахтный склад задаёт страховой запас и точки заказа для крепежа и учитывает пик и остановки, только формулы и переменные.",
+    "ja": "鉱山倉庫がファスナーの安全在庫と発注点を設定し、繁忙期と停止に調整する方法。式と変数のみ。",
+    "de": "Wie ein Minenlager Sicherheitsbestand und Bestellpunkte für Befestiger festlegt und für Hochsaison und Stillstände anpasst, nur mit Formeln und Variablen.",
+    "hi": "खदान स्टोर फास्टनर के लिए सुरक्षा स्टॉक और पुनः-ऑर्डर बिंदु कैसे तय करे और व्यस्त मौसम व शटडाउन के लिए कैसे समायोजित करे, केवल सूत्र और चर।"
+  },
+  "keywords": "mine store fastener min-max, reorder point safety stock formula, spare parts replenishment mining, shutdown fastener requirement, seasonal demand adjustment, fastener inventory model",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "COMESA",
+      "url": "https://www.comesa.int/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why a mine store needs a model, and why it should not need numbers from us",
+        "zh": "为什么矿山备件库需要模型，又为什么不该用我们的数字"
+      },
+      "body": {
+        "en": "<p>A mine spares store holds thousands of items, and fasteners are among the cheapest and the most numerous. They are also among the most embarrassing to run out of. A conveyor that cannot be returned to service because the right bolts are not on the shelf, a shutdown that overruns because a few hundred nuts were never ordered, an emergency air shipment for a part that costs less than its freight: these are familiar stories, and they are almost always stories of a store that reordered by feel. The usual alternative, a rule that every item gets the same cover, fails in the opposite direction by tying up money in slow-moving stock while the critical lines still run short.</p><p>A min-max model is the simplest rigorous alternative. For each item it defines two levels: a minimum, the reorder point, at which a new order is triggered, and a maximum, the level to which stock is brought back when the order arrives. Between the two, the item is left alone. The model works because the reorder point is calculated from the item's own consumption and its own replenishment lead time, and not from a general rule. It also works because it is simple enough for a store to run daily, and for an auditor to check.</p><p>This guide gives the structure of that model as formulas and named variables, shows where each variable comes from, and explains how to adjust the model for busy seasons and for planned maintenance shutdowns. It deliberately gives no day counts of stock, no service-level factors, no safety factors and no example quantities, because any figure we printed would be wrong for some mine, and a store that adopted it without its own data would be misled. The values must come from the store's own issue history, the published lead times and a decision by the mine's management about how much risk it will tolerate for each class of item. For supply planning in the corridor, see <a href=\"/en/industry/zambia-copperbelt-fastener-consignment-stock-2026/\">the Copperbelt consignment stock guide</a> and <a href=\"/en/industry/beira-corridor-prepositioned-stock-vs-order-on-demand-2026/\">the prepositioned stock guide</a>.</p>",
+        "zh": "<p>矿山备件库有成千上万个物品，紧固件是其中最便宜、也最多的之一。它们也是最令人尴尬地缺货的物品之一。输送机因为货架上没有合适的螺栓而无法恢复运行，停产检修因为几百个螺母从未被订购而超期，为一个价值比运费还低的零件紧急空运：这些都是熟悉的故事，而且几乎总是凭感觉补货的仓库的故事。通常的替代办法，即对每个物品给予同样覆盖的规则，则在相反的方向上失败，它把资金占用在动销慢的库存上，而关键品种仍然短缺。</p><p>min-max模型是最简单而严谨的替代方案。对每个物品，它定义两个水平：最小值，即补货点，达到时触发新订单；以及最大值，即订单到货时库存被补回的水平。在两者之间，该物品不用管。模型之所以有效，是因为补货点是根据该物品自己的消耗和自己的补货交期计算的，而不是根据一般规则。它之所以有效，还因为它足够简单，库房可以每天运行，审计人员也可以检查。</p><p>本指南以公式和命名变量的形式给出该模型的结构，说明每个变量从哪里来，并解释如何针对旺季和计划性维修停产调整模型。它有意不给出库存天数、服务水平系数、安全系数或示例数量，因为我们印出的任何数字，对某些矿山都是错的，在没有自己数据的情况下采用它的库房会被误导。数值必须来自库房自己的发料历史、已公布的交期，以及矿山管理层对每一类物品愿意承受多少风险的决定。关于走廊中的供应规划，请参阅<a href=\"/en/industry/zambia-copperbelt-fastener-consignment-stock-2026/\">铜带省寄售库存指南</a>和<a href=\"/en/industry/beira-corridor-prepositioned-stock-vs-order-on-demand-2026/\">前置库存指南</a>。</p>"
+      }
+    },
+    {
+      "id": "variables-table",
+      "heading": {
+        "en": "The variables, and where each one comes from",
+        "zh": "变量及其来源"
+      },
+      "body": {
+        "en": "<p>The table lists the variables of the model, what each one means and where to get it. Collect every variable from a named record before calculating anything. A variable that is guessed is a hidden risk, and the table makes it visible. Later sections combine the variables into formulas.</p><p>Keep the table with the item master. Years later, when someone asks why an item is held at a particular level, the variables and their sources are the explanation, and a change in any of them is a reason to review the level.</p>",
+        "zh": "<p>下表列出了模型的变量、每个变量的含义以及从哪里获得。在计算任何东西之前，先从有名称的记录中收集每个变量。猜测的变量是隐藏的风险，而这张表使它可见。后面的各节把这些变量组合成公式。</p><p>请把这张表与物料主数据放在一起。多年之后，当有人问某个物品为什么保持在某个水平时，变量及其来源就是解释，而其中任何一个的变化，都是复查该水平的理由。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Variable",
+            "Meaning",
+            "Where it comes from"
+          ],
+          "rows": [
+            [
+              "d",
+              "Average consumption per day or week of routine demand for the item",
+              "Store issue history, with project and shutdown issues removed"
+            ],
+            [
+              "sd",
+              "Variation in that consumption from period to period",
+              "Same history; the spread of issues around the average"
+            ],
+            [
+              "L",
+              "Replenishment lead time, from placing the order to stock being usable",
+              "Published ranges for production, sea freight and the inland leg, plus receiving and inspection time"
+            ],
+            [
+              "sL",
+              "Variation in lead time from order to order",
+              "Your own record of promised against actual receipt dates"
+            ],
+            [
+              "z",
+              "Service factor chosen by management for the item's class",
+              "A management decision based on the cost of a stock-out, not a number from this article"
+            ],
+            [
+              "SS",
+              "Safety stock held to cover variation in demand and lead time",
+              "Calculated from sd, sL, d, L and z"
+            ],
+            [
+              "ROP (min)",
+              "Reorder point, the level at which a new order is raised",
+              "Calculated: d times L, plus SS"
+            ],
+            [
+              "R",
+              "Review period, the interval between stock checks if checks are periodic",
+              "The store's own routine"
+            ],
+            [
+              "Q",
+              "Order quantity, rounded to the packing unit and any minimum order",
+              "Supplier's packing and minimum order; container or carton fill"
+            ],
+            [
+              "Max",
+              "Maximum level to which stock is brought on receipt",
+              "Calculated: ROP plus Q, or a cap set by space, cash and shelf life"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "变量",
+            "含义",
+            "来源"
+          ],
+          "rows": [
+            [
+              "d",
+              "该物品常规需求每天或每周的平均消耗",
+              "库房发料历史，剔除项目和停产检修的发料"
+            ],
+            [
+              "sd",
+              "该消耗在各期之间的波动",
+              "同一份历史；发料围绕平均值的离散"
+            ],
+            [
+              "L",
+              "补货交期，从下订单到库存可用",
+              "已公布的生产、海运和内陆段范围，加上收货和检验时间"
+            ],
+            [
+              "sL",
+              "交期在各订单之间的波动",
+              "你自己记录的承诺日期与实际收货日期"
+            ],
+            [
+              "z",
+              "管理层为该物品类别选择的服务系数",
+              "基于缺货成本的管理决定，而不是本文中的数字"
+            ],
+            [
+              "SS",
+              "为覆盖需求和交期波动而持有的安全库存",
+              "由sd、sL、d、L和z计算"
+            ],
+            [
+              "ROP（最小值）",
+              "补货点，即发出新订单的水平",
+              "计算：d乘以L，再加SS"
+            ],
+            [
+              "R",
+              "盘点周期，如果是定期盘点则为两次盘点的间隔",
+              "库房自己的惯例"
+            ],
+            [
+              "Q",
+              "订货量，按包装单位和任何最小起订量取整",
+              "供应商的包装和最小起订量；集装箱或纸箱的装满程度"
+            ],
+            [
+              "Max（最大值）",
+              "到货时库存补到的最高水平",
+              "计算：ROP加Q，或由空间、资金和保质期设定的上限"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "formulas",
+      "heading": {
+        "en": "The model as formulas",
+        "zh": "以公式表达的模型"
+      },
+      "body": {
+        "en": "<p>With the variables known, the calculation is short. It is written here in words and symbols, with no values, and each line can be put into a spreadsheet with the variables in labelled cells.</p><ol><li><strong>Demand during the lead time.</strong> Multiply the routine consumption d by the lead time L, taking both in the same unit of time. This is the stock that will be used while the replenishment order is on its way.</li><li><strong>Safety stock.</strong> Safety stock is the service factor z multiplied by the square root of two terms added together: the lead time L multiplied by the demand variation sd squared, and the average demand d squared multiplied by the lead-time variation sL squared. In words, safety stock covers the chance that demand runs above average, the chance that delivery runs late, and the chance of both together, with z setting how much of that chance the store chooses to cover.</li><li><strong>Reorder point, the minimum.</strong> ROP equals the demand during the lead time plus the safety stock. When the stock on hand plus anything already on order falls to ROP, a new order is raised.</li><li><strong>Order quantity.</strong> Q is chosen from the supplier's packing unit, any minimum order and the container or carton fill, and it is rounded up to whole packs. For a high-turnover item, Q may be set by a planned number of weeks of demand, decided by the store.</li><li><strong>Maximum.</strong> Max equals ROP plus Q for continuous review. For periodic review with review period R, Max equals the demand over the lead time plus the review period, plus the safety stock, so that one review cycle plus the lead time is covered.</li><li><strong>Cap by constraints.</strong> If the formula gives a level that exceeds the shelf space, the cash limit or the shelf life of the item, the cap rules and the service factor is revisited.</li></ol><p>The key discipline is to feed the formula with clean data. Routine demand d must be separated from project demand and from shutdown demand, because including them inflates the reorder point and turns a normal item into a stockpile. Variation sd should be calculated over a period long enough to include a normal range of weeks. The lead time L must be built from real stages: production of 15 to 20 days for standard items and 20 to 30 days for customised ones, 20 to 30 days at sea from China to Beira, then the inland leg, with Beira to Harare 1 to 3 days for the Zimbabwe route and 30 to 35 days door to door, plus the store's own time to receive, inspect and put away. For critical items, use the upper end of each range. These are planning ranges, not promises of dates.</p><p>The z factor deserves its own conversation, because it is the one number that management, not the data, decides. It reflects how much a stock-out of the item would cost, in downtime, in emergency freight and in risk, and so it should be higher for items whose absence stops the plant and lower for items that can wait or be replaced locally. Choosing z by class, rather than item by item, keeps the model manageable. We give no values for z, since a value that is right for one mine is wrong for another.</p>",
+        "zh": "<p>变量已知后，计算很短。它在这里用文字和符号写出，不含数值，每一行都可以放进电子表格，变量放在带标签的单元格中。</p><ol><li><strong>交期内的需求。</strong>把常规消耗d乘以交期L，两者采用同样的时间单位。这是补货订单在途期间将被用掉的库存。</li><li><strong>安全库存。</strong>安全库存是服务系数z乘以两项之和的平方根：交期L乘以需求波动sd的平方，加上平均需求d的平方乘以交期波动sL的平方。用文字说，安全库存覆盖需求高于平均的可能性、交货延迟的可能性，以及两者同时发生的可能性，而z决定库房选择覆盖多少这种可能性。</li><li><strong>补货点，即最小值。</strong>ROP等于交期内的需求加上安全库存。当在手库存加上任何已在途的订单降到ROP时，就发出新订单。</li><li><strong>订货量。</strong>Q根据供应商的包装单位、任何最小起订量以及集装箱或纸箱的装满程度来选择，并向上取整到整包。对于周转快的物品，Q可以由库房决定的计划需求周数来设定。</li><li><strong>最大值。</strong>对于连续盘点，Max等于ROP加Q。对于盘点周期为R的定期盘点，Max等于交期加盘点周期内的需求，再加安全库存，使一个盘点周期加交期都被覆盖。</li><li><strong>按约束设上限。</strong>如果公式给出的水平超过货架空间、资金限额或物品的保质期，则以上限为准，并重新审视服务系数。</li></ol><p>关键的纪律是用干净的数据来喂公式。常规需求d必须与项目需求和停产检修需求分开，因为包括它们会抬高补货点，把正常物品变成囤货。波动sd应当在足够长、包含正常范围周数的时期内计算。交期L必须由真实的阶段构成：标准品生产15到20天，定制品20到30天，从中国到贝拉海运20到30天，然后是内陆段，津巴布韦路线贝拉到哈拉雷1到3天，门到门30到35天，再加上库房自己收货、检验和上架的时间。对于关键物品，使用每个范围的上限。这些是计划范围，不是日期的承诺。</p><p>z系数值得单独谈一谈，因为它是由管理层而不是数据决定的那一个数字。它反映该物品缺货会花费多少成本，包括停机、紧急运费和风险，因此，对于缺货会使工厂停产的物品，它应当更高，对于可以等待或可以在当地替换的物品，则更低。按类别而不是逐个物品选择z，使模型易于管理。我们不给出z的数值，因为对一个矿山正确的数值，对另一个矿山是错的。</p>"
+      }
+    },
+    {
+      "id": "classes-and-criticality",
+      "heading": {
+        "en": "Classes of item, and the items that min-max should not decide",
+        "zh": "物品类别，以及不应由 min-max 决定的物品"
+      },
+      "body": {
+        "en": "<p>Not every fastener belongs in the same model, and a min-max rule applied blindly to every line will either overstock the cheap ones or understock the critical ones. A simple classification sorts the range into three groups and assigns each its own service factor and its own review habit. The classification should be done from the plant's own risk assessment, not from the price of the item.</p><ul><li><strong>Class A, stoppage items.</strong> Fasteners whose absence stops a critical machine or delays a safety-relevant repair, such as the specified bolts for structural joints, conveyor frames, crushers and lifting equipment. Give them the highest service factor, review them most often and hold them on a conservative lead time. Where a part is specified by the equipment maker, hold it to the maker's specification, as in <a href=\"/en/industry/zimbabwe-mine-conveyor-structure-fastener-inspection-2026/\">the conveyor structure inspection guide</a>.</li><li><strong>Class B, routine items.</strong> Common consumables that a substitute can cover for a short time, such as general-purpose bolts, nuts, washers and screws in standard sizes. Use a moderate service factor and a regular review.</li><li><strong>Class C, low-value, low-risk items.</strong> Cheap items whose absence causes inconvenience, not stoppage. Hold them by a simple two-bin or visual rule and spend little effort on them.</li></ul><p>Two kinds of item are better handled outside the formula. The first is insurance spares: items that are rarely used but would take a long time to replace and would stop a critical machine, such as a special-length bolt set for a major joint. Their demand history says \"almost never\", so min-max would hold none, which is exactly wrong. The correct rule is a criticality-driven minimum, a set held regardless of consumption, decided by the engineer. The second is project and shutdown demand, treated in the next section. Both should be recorded in the item master with a note that explains why they are held.</p><p>Item master hygiene matters as much as the formula. Each item needs a unique part number that includes the standard, grade, finish and length, so that near-duplicates do not split the demand history across two numbers and hide the true consumption. Units of measure must be consistent, pieces or cartons but not both. Every issue must be booked against the item, because a store that lets people take bolts without a record is running its model on false data. For the layout and handling of the store itself, see <a href=\"/en/industry/fastener-warehouse-management-best-practices/\">the warehouse management best practices guide</a>, and for storage in humid conditions, <a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">the humidity control guide</a>.</p>",
+        "zh": "<p>并非每种紧固件都属于同一个模型，对每个品种盲目应用min-max规则，要么使便宜的货囤积过多，要么使关键的货储备不足。一种简单的分类把品种分成三组，并为每组分配各自的服务系数和各自的盘点习惯。分类应当根据工厂自己的风险评估，而不是物品的价格来进行。</p><ul><li><strong>A类，停产物品。</strong>缺货会使关键机器停机或延误与安全有关的维修的紧固件，例如结构连接、输送机框架、破碎机和起重设备的规定螺栓。给它们最高的服务系数，最频繁地盘点，并按保守的交期持有。当零件由设备制造商规定时，按制造商的规格持有，如<a href=\"/en/industry/zimbabwe-mine-conveyor-structure-fastener-inspection-2026/\">输送机结构巡检指南</a>所述。</li><li><strong>B类，常规物品。</strong>替代品可以短时间覆盖的普通消耗品，例如标准尺寸的通用螺栓、螺母、垫圈和螺钉。使用适度的服务系数和定期盘点。</li><li><strong>C类，低价值、低风险物品。</strong>缺货只造成不便、不会造成停产的便宜物品。用简单的双箱或目视规则持有，不花什么精力。</li></ul><p>有两类物品，最好在公式之外处理。第一类是保险备件：很少使用、但更换需要很长时间并会使关键机器停机的物品，例如重要连接的特殊长度螺栓套件。它们的需求历史说“几乎没有”，所以min-max会什么都不留，而这恰恰是错的。正确的规则是由关键性驱动的最小值，即不论消耗如何都持有一套，由工程师决定。第二类是项目和停产检修需求，在下一节处理。两者都应当在物料主数据中记录，并附上解释为什么持有它们的备注。</p><p>物料主数据的整洁，与公式同样重要。每个物品需要一个包含标准、牌号、表面处理和长度的唯一零件号，使近似的重复项不会把需求历史拆分到两个编号上而隐藏真实的消耗。计量单位必须一致，要么件、要么箱，不能两者并用。每一次发料都必须登记到该物品上，因为让人们不留记录就取走螺栓的库房，其模型运行在虚假的数据上。关于库房本身的布局和处理，请参阅<a href=\"/en/industry/fastener-warehouse-management-best-practices/\">仓库管理最佳实践指南</a>，关于潮湿条件下的储存，请参阅<a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">防潮控制指南</a>。</p>"
+      }
+    },
+    {
+      "id": "season-and-shutdown",
+      "heading": {
+        "en": "Adjusting for the busy season and for planned shutdowns",
+        "zh": "针对旺季和计划停产检修的调整"
+      },
+      "body": {
+        "en": "<p>The basic model assumes that demand is roughly steady and that lead times behave. Mines are not like that. Demand rises when plant runs hard, falls when it is idle, and spikes in a planned shutdown when hundreds of joints are opened at once. Lead times lengthen in the rainy season, from November to March, when port, road and border delays are more likely. A store that ignores these swings will be right on average and wrong at the moments that matter.</p><p><strong>The busy season.</strong> If routine demand rises predictably at certain times of year, set the demand variable by period instead of by one annual average. Calculate d and sd for the busy period from the issue history of that period, and let the reorder point rise before the season starts, by raising the order early enough that the larger stock is on the shelf in time. Because replenishment takes weeks, the adjustment has to be made one lead time ahead of the change in demand, not at the time of it. The rainy season is the clearest case, in which L and sL both rise, so that the safety stock rises for two reasons at once. The logic is explained for the corridor in <a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">the rainy-season ordering calendar</a>.</p><p><strong>The planned shutdown.</strong> Shutdown demand should be handled outside min-max, as a planned requirement. The procedure is backward scheduling from the date the work starts.</p><ol><li><strong>Build the requirement list from the work scope.</strong> For each joint to be opened, list the specified fastener, the quantity, and an allowance for those that will be damaged on removal, taken from the plant's own records of past shutdowns.</li><li><strong>Net against stock.</strong> Subtract what is already held, after setting aside the routine stock that the shutdown must not consume.</li><li><strong>Work back from the start date.</strong> Subtract the lead time L, using the upper end for critical items, then subtract the time to receive, inspect and stage the goods, and a buffer decided by the planner. The result is the latest date to place the order.</li><li><strong>Order as a project, not as routine.</strong> Place the order against the shutdown, keep the lots labelled by joint type, and do not feed the consumption into d.</li><li><strong>Return and record.</strong> After the shutdown, record what was used and what is left, put the surplus back under the right part numbers and note the damage allowance actually experienced, so that the next shutdown's list is better.</li></ol><p>For the logic of the shutdown plan itself, see <a href=\"/en/industry/zambia-copperbelt-maintenance-shutdown-fastener-plan-2026/\">the Copperbelt maintenance shutdown plan</a>, and for the inspection and replacement checks that generate the requirement list, <a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">the mine winder inspection logic guide</a>. A shutdown that is fed from a stock that is already at its reorder point is a fast way to create a stock-out in the following month, which is why the separation matters.</p>",
+        "zh": "<p>基本模型假定需求大致平稳，并且交期表现正常。矿山并不是这样。当工厂高负荷运行时需求上升，闲置时下降，在计划停产检修时，数百个连接同时被打开，需求出现尖峰。在11月至3月的雨季，交期会变长，那时港口、道路和边境的延误更有可能发生。忽视这些波动的库房，平均而言是对的，在关键时刻却是错的。</p><p><strong>旺季。</strong>如果常规需求在一年中的某些时间可预测地上升，就按时期而不是按一个年度平均值来设定需求变量。根据该时期的发料历史，计算旺季的d和sd，并让补货点在季节开始之前上升，办法是足够早地提高订货，使更大的库存及时在货架上。因为补货需要数周，调整必须在需求变化之前一个交期作出，而不是在需求变化的当时。雨季是最明显的情形，那时L和sL都上升，所以安全库存因两个原因同时上升。针对走廊的逻辑，在<a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">雨季下单日历</a>中有说明。</p><p><strong>计划停产检修。</strong>停产检修需求应当在min-max之外，作为计划性需求来处理。程序是从工作开始的日期往回倒排。</p><ol><li><strong>根据工作范围建立需求清单。</strong>对每个要打开的连接，列出规定的紧固件、数量，以及根据工厂自己过去停产检修的记录，为拆卸时会损坏的那部分留出的余量。</li><li><strong>与库存净额对冲。</strong>减去已持有的数量，并事先留出停产检修不得消耗的常规库存。</li><li><strong>从开始日期往回推。</strong>减去交期L（关键物品使用上限），再减去收货、检验和备料的时间，以及由计划人员决定的缓冲。结果就是下订单的最晚日期。</li><li><strong>作为项目订货，而不是作为常规订货。</strong>针对该次停产检修下订单，按连接类型给批次贴标签，并且不要把消耗计入d。</li><li><strong>退库并记录。</strong>停产检修之后，记录用了多少、剩了多少，把剩余部分按正确的零件号放回，并记下实际经历的损坏余量，使下一次停产检修的清单更好。</li></ol><p>关于停产检修计划本身的逻辑，请参阅<a href=\"/en/industry/zambia-copperbelt-maintenance-shutdown-fastener-plan-2026/\">铜带省检修停产计划</a>，关于产生需求清单的检查和更换检查，请参阅<a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">矿井提升机巡检逻辑指南</a>。由已经处于补货点的库存来供应的停产检修，是在下个月制造缺货的快捷方式，这就是分离很重要的原因。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply for mine stores, and what we leave to you",
+        "zh": "我们为矿山库房提供什么，把什么留给你"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. For a mine store, we can pack each item in its own labelled carton under the part number you give us, keep one lot per carton, and show the lot on the packing list, so that receipts match the item master. We do not claim third-party certification for our goods, we give no stock-day counts, service factors, safety factors or example quantities, we do not name any mine or company as a customer, and we do not promise delivery dates.</p><p>The levels in a min-max model are the store's own, because they come from its consumption, its risk decisions and its lead-time record. If you send us the item list, the packing units you want and the minimum orders that cause difficulty, we will tell you plainly where the supplier's minimums conflict with the order quantities your formula gives, and where a combined order could fill a container sensibly. A short exchange of that kind before the reorder point is set is usually worth more than adjusting it afterwards.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。对于矿山库房，我们可以把每个物品按你给我们的零件号，装在各自带标签的纸箱里，保持一个纸箱一个批次，并在打包清单上显示批次，使收货与物料主数据相符。我们不对我们的产品声称第三方认证，不给出库存天数、服务系数、安全系数或示例数量，不点名任何矿山或公司为客户，也不承诺交货日期。</p><p>min-max模型中的水平是库房自己的，因为它们来自它自己的消耗、它自己的风险决定和它自己的交期记录。如果你把物品清单、你想要的包装单位和造成困难的最小起订量发给我们，我们会直截了当地告诉你，供应商的最小起订量与你的公式给出的订货量在哪里冲突，以及哪里的合并订单可以合理地装满一个集装箱。在设定补货点之前进行这样的简短交流，通常比事后调整更有价值。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Min-max replenishment for mine stores: frequently asked questions",
+        "zh": "矿山库房的 min-max 补货：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what storekeepers and planners most often ask about min-max replenishment for fasteners. They describe the model only and give no stock-day counts, service factors or safety factors.</p>",
+        "zh": "<p>下面的回答涵盖了库管员和计划人员对紧固件min-max补货最常提出的问题。它们只描述模型，不给出库存天数、服务系数或安全系数。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How is the reorder point calculated?",
+            "zh": "补货点如何计算？"
+          },
+          "a": {
+            "en": "Demand during the lead time, which is routine consumption d times lead time L, plus safety stock. When stock on hand plus stock on order falls to that level, a new order is raised.",
+            "zh": "交期内的需求，即常规消耗d乘以交期L，再加上安全库存。当在手库存加在途库存降到该水平时，就发出新订单。"
+          }
+        },
+        {
+          "q": {
+            "en": "How is safety stock set?",
+            "zh": "安全库存如何设定？"
+          },
+          "a": {
+            "en": "From a service factor chosen by management for the item's class, combined with the variation in demand and in lead time. The factor is a management decision, not a number from this guide.",
+            "zh": "根据管理层为该物品类别选择的服务系数，结合需求和交期的波动。该系数是管理层的决定，而不是本指南中的数字。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I handle a planned shutdown?",
+            "zh": "如何处理计划停产检修？"
+          },
+          "a": {
+            "en": "Keep it out of routine demand. Build the requirement list from the work scope, net it against stock, work back from the start date using the lead time and place a project order.",
+            "zh": "把它排除在常规需求之外。根据工作范围建立需求清单，与库存对冲，利用交期从开始日期往回推，并下达项目订单。"
+          }
+        },
+        {
+          "q": {
+            "en": "What about rarely used but critical items?",
+            "zh": "罕见使用但关键的物品怎么办？"
+          },
+          "a": {
+            "en": "Use a criticality-driven minimum set by the engineer, not the formula. Their demand history says almost never, so min-max alone would hold none.",
+            "zh": "使用由工程师设定的、由关键性驱动的最小值，而不是公式。它们的需求历史说几乎没有，所以单靠min-max什么都不会留。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give stock-day counts or safety factors?",
+            "zh": "你们提供库存天数或安全系数吗？"
+          },
+          "a": {
+            "en": "No. They depend on each mine's own consumption, risk decisions and lead-time record. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不提供。它们取决于每个矿山自己的消耗、风险决定和交期记录。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For shutdown planning, read <a href=\"/en/industry/zambia-copperbelt-maintenance-shutdown-fastener-plan-2026/\">the Copperbelt maintenance shutdown plan</a>. For consignment stock, read <a href=\"/en/industry/zambia-copperbelt-fastener-consignment-stock-2026/\">the Copperbelt consignment stock guide</a>. For store practice, read <a href=\"/en/industry/fastener-warehouse-management-best-practices/\">the warehouse management best practices guide</a>.</p>",
+        "zh": "<p>关于停产检修规划，请阅读<a href=\"/en/industry/zambia-copperbelt-maintenance-shutdown-fastener-plan-2026/\">铜带省检修停产计划</a>。关于寄售库存，请阅读<a href=\"/en/industry/zambia-copperbelt-fastener-consignment-stock-2026/\">铜带省寄售库存指南</a>。关于仓库实践，请阅读<a href=\"/en/industry/fastener-warehouse-management-best-practices/\">仓库管理最佳实践指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "hex-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "zambia-copperbelt-maintenance-shutdown-fastener-plan-2026",
+    "zambia-copperbelt-fastener-consignment-stock-2026",
+    "fastener-warehouse-management-best-practices"
+  ],
+  "cta": {
+    "text": {
+      "en": "Setting reorder levels for a mine store? Send the item list, packing units and minimum orders and we will say where they conflict with your order quantities.",
+      "zh": "正在为矿山库房设定补货水平？把物品清单、包装单位和最小起订量发给我们，我们会说明它们在哪里与你的订货量冲突。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

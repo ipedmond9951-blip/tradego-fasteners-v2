@@ -1,9 +1,9 @@
-// 服务「津巴布韦 + 贝拉走廊」的英文文章（69 篇）。来源：docs/quick/QUICK-CORRIDOR-INVENTORY-2026-12-03.md（A 组 25 + B 组 9）。
+// 服务「津巴布韦 + 贝拉走廊」的英文文章（70 篇）。来源：docs/quick/QUICK-CORRIDOR-INVENTORY-2026-12-03.md（A 组 25 + B 组 9）。
 // 2026-12-04 整改：盘点中「建议改写」的 2 篇（Zambia Copperbelt 矿业设备、DRC 加丹加铜钴）已改写到位，纳入本清单；
 // 盘点中「建议降级/重新归类」的 5 篇（莫桑比克 LNG 北部 2 篇、马普托 1 篇、博茨瓦纳 2 篇、洛比托走廊 1 篇）不属贝拉走廊，保持在本清单之外。
 // 2026-12-04 P6：新增 4 篇缺口选题产出（走廊缺口清单 QUICK-CORRIDOR-GAPS-2026-12-03.md 的雨季日历、多国拼柜、贝拉vs德班、贝拉到卢本巴希最后一公里），36→40。
 // 2026-12-04 P7：新增 5 篇（边境排队管理、津巴布韦批发商SKU清单、赞比亚铜带检修停机计划、莫桑比克Nacala vs贝拉北部路线、矿业营地光伏支架），40→45。
-// 2026-12-04 P8：新增 5 篇（贝拉中转仓、科卢韦齐现货商网络、Kasumbalesa 边境进口、万基电站改造、进口付款与单证），45→50（当日因内容契约暂缓 5 篇，实际 45）。2026-12-04 P9：5 篇补齐 10 语种与中文正文后重新入库，45→50（暂缓 5 篇后实际 45）。2026-12-04 P9 5 篇补齐后 50；P10 新增 4 篇走廊选题（滞港费、前置库存、寄售库存、三国单据对比），50→54；P11 再加 3 篇走廊向（雨季仓储防潮、贝拉报关行、卢本巴希经销商），54→57；P12 再加 3 篇（矿区批次追溯、第三方验货、五金零售补货），57→60；P13 再加 3 篇（短装索赔、账期结构、光伏微网），60→63；P14 再加 2 篇走廊向（来华验厂议程、农产加工防腐），63→65；P15 再加 3 篇（输电铁塔镀锌、水处理厂不锈钢、屋面算量），65→68；P16 再加 1 篇（矿山输送机桁架巡检），68→69。
+// 2026-12-04 P8：新增 5 篇（贝拉中转仓、科卢韦齐现货商网络、Kasumbalesa 边境进口、万基电站改造、进口付款与单证），45→50（当日因内容契约暂缓 5 篇，实际 45）。2026-12-04 P9：5 篇补齐 10 语种与中文正文后重新入库，45→50（暂缓 5 篇后实际 45）。2026-12-04 P9 5 篇补齐后 50；P10 新增 4 篇走廊选题（滞港费、前置库存、寄售库存、三国单据对比），50→54；P11 再加 3 篇走廊向（雨季仓储防潮、贝拉报关行、卢本巴希经销商），54→57；P12 再加 3 篇（矿区批次追溯、第三方验货、五金零售补货），57→60；P13 再加 3 篇（短装索赔、账期结构、光伏微网），60→63；P14 再加 2 篇走廊向（来华验厂议程、农产加工防腐），63→65；P15 再加 3 篇（输电铁塔镀锌、水处理厂不锈钢、屋面算量），65→68；P16 再加 1 篇（矿山输送机桁架巡检），68→69；P17 再加 1 篇（英制遗留设备 BSW/UNC），69→70。
 export const corridorArticleSlugs = [
   'africa-corridor-customs-document-set-three-country-comparison-2026',
   'beira-corridor-border-post-queue-management-2026',
@@ -69,6 +69,7 @@ export const corridorArticleSlugs = [
   'zimbabwe-import-duty-fastener-tariff-2026',
   'zimbabwe-transmission-line-tower-fastener-galvanizing-2026',
   'zimbabwe-mine-conveyor-structure-fastener-inspection-2026',
+  'zimbabwe-zambia-legacy-bsw-unc-thread-matching-2026',
   'zimbabwe-mining-camp-solar-mounting-fasteners-2026',
   'zimbabwe-mining-fastener-grade-selection',
   'zimbabwe-road-bridge-rehabilitation-fastener-supply',

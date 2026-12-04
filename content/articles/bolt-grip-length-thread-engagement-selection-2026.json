@@ -1,0 +1,339 @@
+{
+  "slug": "bolt-grip-length-thread-engagement-selection-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/fastener-applications-construction-solar-telecom.jpg",
+  "imageAlt": {
+    "en": "A bolted joint in section showing grip length, nut engagement and thread protrusion beyond the nut",
+    "zh": "展示夹紧长度、螺母啮合和螺母外螺纹露出量的螺栓连接剖面"
+  },
+  "title": {
+    "en": "Bolt Grip Length and Thread Engagement: What to Specify",
+    "zh": "螺栓夹紧长度与螺纹啮合：图纸该标注什么",
+    "es": "Longitud de Agarre y Engrane de Rosca del Perno: Qué Especificar",
+    "fr": "Longueur de serrage et engagement du filet : que spécifier",
+    "pt": "Comprimento de Aperto e Engate da Rosca do Parafuso: O Que Especificar",
+    "ar": "طول الإمساك وتعشيق السن في البرغي: ما الذي يجب تحديده",
+    "ru": "Длина зажима болта и зацепление резьбы: что указывать",
+    "ja": "ボルトのグリップ長とねじ込み長さ:何を指定すべきか",
+    "de": "Klemmlänge und Gewindeeingriff bei Schrauben: Was festzulegen ist",
+    "hi": "बोल्ट ग्रिप लंबाई और थ्रेड एंगेजमेंट: क्या निर्दिष्ट करें"
+  },
+  "description": {
+    "en": "Why a nut run to the end of the thread is a hidden risk, what a bolt that is too short or too long does to the joint, and what a buyer should state on the drawing.",
+    "zh": "为什么螺母拧到螺纹末端是隐患、螺栓过短或过长对连接有什么后果，以及采购方应当在图纸上标注什么。",
+    "es": "Por qué una tuerca llevada al final de la rosca es un riesgo oculto, qué provoca un perno demasiado corto o largo y qué debe indicar el comprador en el plano.",
+    "fr": "Pourquoi un écrou en bout de filetage est un risque caché, ce que provoque un boulon trop court ou trop long et ce que l'acheteur doit porter sur le plan.",
+    "pt": "Por que uma porca levada ao fim da rosca é um risco oculto, o que causa um parafuso demasiado curto ou longo e o que o comprador deve indicar no desenho.",
+    "ar": "لماذا تُعد الصامولة المُدارة حتى نهاية السن خطراً خفياً، وما أثر برغي قصير أو طويل جداً على الوصلة، وما الذي يجب أن يذكره المشتري في المخطط.",
+    "ru": "Почему гайка, доведённая до конца резьбы, скрытый риск, что делает слишком короткий или длинный болт и что покупателю указать на чертеже.",
+    "ja": "ナットがねじ部の端まで来る状態がなぜ潜在リスクか、短すぎ・長すぎるボルトの影響、購入者が図面に記載すべき事項。",
+    "de": "Warum eine bis zum Gewindeende gedrehte Mutter ein verdecktes Risiko ist, was zu kurze oder zu lange Schrauben bewirken und was der Käufer auf der Zeichnung angeben sollte.",
+    "hi": "नट का थ्रेड के अंत तक पहुँचना छिपा जोखिम क्यों है, बहुत छोटा या लंबा बोल्ट जोड़ पर क्या असर डालता है, और खरीदार को ड्रॉइंग में क्या लिखना चाहिए।"
+  },
+  "metaDescription": {
+    "en": "Grip length and thread engagement: why a nut at the thread end is a risk, what a short or long bolt causes, and what to put on the drawing.",
+    "zh": "螺栓夹紧长度与螺纹啮合：螺母到螺纹末端为什么有风险、螺栓过短过长的影响，以及图纸上该写什么。",
+    "es": "Longitud de agarre y engrane de rosca: por qué una tuerca al final de la rosca es un riesgo, efectos de un perno corto o largo y qué poner en el plano.",
+    "fr": "Longueur de serrage et engagement du filet : pourquoi un écrou en bout de filet est risqué, effets d'un boulon trop court ou long et mentions du plan.",
+    "pt": "Comprimento de aperto e engate da rosca: por que uma porca no fim da rosca é um risco, efeitos de um parafuso curto ou longo e o que pôr no desenho.",
+    "ar": "طول الإمساك وتعشيق السن: لماذا تُعد الصامولة عند نهاية السن خطراً، وآثار البرغي القصير أو الطويل، وما يُكتب في المخطط.",
+    "ru": "Длина зажима и зацепление резьбы: чем опасна гайка в конце резьбы, последствия слишком короткого или длинного болта и что указать на чертеже.",
+    "ja": "グリップ長とねじ込み長さ:ねじ部端のナットのリスク、短すぎ・長すぎの影響、図面への記載事項。",
+    "de": "Klemmlänge und Gewindeeingriff: warum eine Mutter am Gewindeende riskant ist, Folgen zu kurzer oder langer Schrauben und Zeichnungsangaben.",
+    "hi": "ग्रिप लंबाई और थ्रेड एंगेजमेंट: थ्रेड के अंत पर नट का जोखिम, छोटे या लंबे बोल्ट का असर और ड्रॉइंग में क्या लिखें।"
+  },
+  "keywords": "bolt grip length, thread engagement, nut at end of thread, bolt length specification, thread run-out, bolt too short too long, drawing requirement bolt length",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "The length of a bolt is not a detail",
+        "zh": "螺栓的长度不是细节"
+      },
+      "body": {
+        "en": "<p>When a buyer orders a bolt, the length is usually the first number written down and the last one checked. It is treated as a matter of catalogue sizes: the plates are this thick, so the bolt is about that long. Yet the length of a bolt decides three things at once. It decides how many threads of the nut are actually engaged, it decides how much of the bolt is free to stretch when the joint is tightened, and it decides whether the part of the bolt that sits inside the clamped plates is the plain shank or the threaded section. All three affect whether the joint holds its clamp, resists loosening and survives repeated loading. A bolt that is a few millimetres too long or too short can look perfectly acceptable on site and still behave very differently from the bolt the designer assumed.</p><p>The problem is most visible in a single, common observation: a nut that has been run right up to the end of the threaded part of the bolt, or a bolt whose thread barely shows beyond the nut. Fitters see it every day, and it is often accepted because the nut \"is on\". This guide explains why that observation is a warning, what too short and too long each do to a joint, and what a buyer can put on a drawing or an order so that the right length arrives. It gives no engagement counts, no minimum protrusion, no tightening values and no safety factors, because they come from the product standard, the designer and the equipment manual, and we do not invent them. For the thread forms themselves, see <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>, and for the load and clamp background, <a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">the preload and torque calculation guide</a>.</p><p>The audience is the buyer, the engineer or the maintenance planner who has to specify or replace bolts in structures, equipment and plant. The principles are the same whether the bolt is a standard hexagon bolt, a stud, an anchor or a length of threaded rod cut on site, though the details differ, and where a part is made to a manufacturer's own drawing, the manufacturer's requirement governs.</p>",
+        "zh": "<p>采购方订购螺栓时，长度通常是第一个写下来的数字，也是最后一个被检查的数字。它被当成目录尺寸的问题：板有这么厚，所以螺栓大约这么长。然而螺栓的长度同时决定了三件事。它决定螺母的螺纹究竟啮合了多少，决定拧紧时螺栓有多少长度可以自由伸长，也决定位于被夹紧板件内部的那一段螺栓是光杆还是带螺纹的部分。这三者都影响连接能否保持夹紧、抵抗松动并经受反复载荷。长了或短了几毫米的螺栓，在现场看上去完全可以接受，却可能与设计人员所假定的螺栓表现得大不相同。</p><p>这个问题在一个常见的现象中最为明显：螺母被拧到螺栓带螺纹部分的末端，或者螺栓的螺纹在螺母之外几乎看不到。安装工每天都能看到它，并且常因为螺母“已经上去了”而被接受。本指南解释为什么这种现象是一个警告、过短和过长各自对连接有什么影响，以及采购方可以在图纸或订单上写什么，使正确的长度到货。本文不给出啮合圈数、最小露出量、拧紧数值或安全系数，因为它们来自产品标准、设计人员和设备手册，我们不虚构。关于螺纹形式本身，请参阅<a href=\"/en/industry/thread-types-guide-metric-imperial/\">螺纹类型指南</a>，关于载荷与夹紧的背景，请参阅<a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">预紧力与扭矩计算指南</a>。</p><p>本文的读者，是需要为结构、设备和工厂规定或更换螺栓的采购人员、工程师或维护计划人员。无论螺栓是标准六角螺栓、双头螺柱、锚栓，还是现场截断的一段螺纹杆，原则都是一样的，尽管细节不同，而当零件按制造商自己的图纸制造时，以制造商的要求为准。</p>"
+      }
+    },
+    {
+      "id": "terms-table",
+      "heading": {
+        "en": "The terms, and what each one controls",
+        "zh": "术语，以及每个术语控制什么"
+      },
+      "body": {
+        "en": "<p>The table sets out the terms that appear in any conversation about bolt length, what each one means in plain language and what it controls in the joint. Agreeing the words first prevents most of the arguments about the numbers later. Fill the right-hand column from the product standard and the design, not from this article.</p><p>The most commonly confused pair is grip length and bolt length. The grip is a property of the joint, the thickness of what is clamped, while the bolt length is a property of the part, and the buyer has to connect the two with allowances.</p>",
+        "zh": "<p>下表列出了任何关于螺栓长度的谈话中都会出现的术语、每个术语用平实语言表示什么，以及它在连接中控制什么。先就用词达成一致，可以避免之后关于数字的大部分争论。请根据产品标准和设计填写右栏，而不是根据本文。</p><p>最常被混淆的一对，是夹紧长度和螺栓长度。夹紧长度是连接的属性，即被夹紧部分的厚度，而螺栓长度是零件的属性，采购方必须通过余量把两者联系起来。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Term",
+            "Plain meaning",
+            "What it controls"
+          ],
+          "rows": [
+            [
+              "Grip length",
+              "Total thickness of the clamped parts, including any washers and gaskets",
+              "How much of the bolt lies between the head and the nut"
+            ],
+            [
+              "Bolt length",
+              "Length of the bolt under the head, as the standard defines it",
+              "Whether the thread reaches the nut with enough left over"
+            ],
+            [
+              "Thread length",
+              "The part of the bolt that carries the thread, fixed by the product standard for each size and length",
+              "Whether threads lie inside the grip or beyond it"
+            ],
+            [
+              "Unthreaded shank",
+              "The plain part of the bolt between the head and the thread",
+              "Stiffness, shear area and where the load is carried"
+            ],
+            [
+              "Thread run-out",
+              "The short transition between full thread and shank",
+              "A stress-raising change of section that should not sit in the load path"
+            ],
+            [
+              "Thread engagement",
+              "How much of the nut's thread is actually in contact with the bolt thread",
+              "Whether the nut or the bolt strips first, and the strength of the joint"
+            ],
+            [
+              "Protrusion",
+              "How much bolt thread shows beyond the nut",
+              "Evidence of engagement and room for tolerance"
+            ],
+            [
+              "Free length",
+              "The part of the bolt that is free to stretch under tightening",
+              "How well preload is kept when the joint settles"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "术语",
+            "平实含义",
+            "它控制什么"
+          ],
+          "rows": [
+            [
+              "夹紧长度",
+              "被夹紧零件的总厚度，包括任何垫圈和垫片",
+              "头部与螺母之间有多少螺栓长度"
+            ],
+            [
+              "螺栓长度",
+              "按标准定义的头下长度",
+              "螺纹是否到达螺母并且还有余量"
+            ],
+            [
+              "螺纹长度",
+              "带螺纹的那部分螺栓，由产品标准对每种尺寸和长度规定",
+              "螺纹是位于夹紧范围之内还是之外"
+            ],
+            [
+              "光杆部分",
+              "头部与螺纹之间的光滑部分",
+              "刚度、剪切面积以及载荷在哪里传递"
+            ],
+            [
+              "螺纹收尾",
+              "完整螺纹与杆部之间的短过渡",
+              "一个增加应力的截面变化，不应处于传力路径上"
+            ],
+            [
+              "螺纹啮合",
+              "螺母螺纹与螺栓螺纹实际接触的程度",
+              "是螺母还是螺栓先滑牙，以及连接的强度"
+            ],
+            [
+              "露出量",
+              "螺母之外露出的螺栓螺纹",
+              "啮合的证据以及公差的余量"
+            ],
+            [
+              "自由长度",
+              "在拧紧时可以自由伸长的那部分螺栓",
+              "连接沉降时预紧力保持得多好"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "nut-at-the-end",
+      "heading": {
+        "en": "Why a nut at the end of the thread is a warning",
+        "zh": "为什么螺母到了螺纹末端是一个警告"
+      },
+      "body": {
+        "en": "<p>A nut that reaches the end of the thread tells the inspector several things at once, and none of them is good. First, if the bolt is short, the nut may have only a few threads of the bolt available, or the end of the bolt may sit flush with or below the nut face. The nut's thread has a chamfer at each end, so the effective engagement is less than the nut's thickness suggests, and a bolt that does not come through far enough may be engaging fewer working threads than the design assumed. Under load, the engaged threads carry the force, and when too few of them are doing it the nut or the bolt can strip, usually without warning, well below the load the bolt itself could carry. The number of threads that is enough comes from the product standard and the designer, which is why we state none.</p><p>Second, if the nut has been run up to the end of the threaded section from the other direction, so that it sits against the thread run-out or against the unthreaded shank, the nut is not clamping on a full thread. The change of section at the run-out is a natural stress raiser, and putting the nut bearing face or the thread engagement into that region puts the load path through the weakest part of the thread. A joint assembled like this may pass a visual check and a quick torque check and still be much less reliable in service.</p><p>Third, the case where the threads lie inside the grip. If the threaded section of the bolt extends into the clamped plates, the bolt's free length is shortened, its shear area at the joint interface is reduced and the load in shear passes through the thread rather than the plain shank. For joints designed to carry shear on the shank, such as many structural and bearing-type connections, this is a significant departure from the design. For joints that rely on clamp and friction, a short free length also means the bolt loses a larger share of its preload for a given settlement of the joint, so it loosens sooner.</p><p>None of this makes a protruding bolt automatically better. The correct amount of thread beyond the nut is defined by the standard and the design, and the next section explains what excess length does. The point is that the nut's position on the thread is evidence about what the joint is actually doing, and it should be read, not just accepted. Training fitters and inspectors to notice \"nut at the end of the thread\" and report it is a cheap form of quality control. The logic of reading marks and records is also used in <a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">the mine winder inspection logic guide</a> and <a href=\"/en/industry/zimbabwe-mine-conveyor-structure-fastener-inspection-2026/\">the conveyor structure inspection guide</a>.</p>",
+        "zh": "<p>螺母到了螺纹末端，同时向检验员说明了几件事，而且没有一件是好事。第一，如果螺栓太短，螺母可能只有几圈螺纹可用，或者螺栓末端与螺母端面齐平或低于它。螺母螺纹两端有倒角，所以有效啮合比螺母的厚度所暗示的要少，没有穿出足够长度的螺栓，其参与工作的螺纹可能比设计所假定的更少。在载荷下，由啮合的螺纹承担力，当承担的螺纹太少时，螺母或螺栓可能滑牙，通常没有预兆，而且远低于螺栓自身所能承受的载荷。多少圈螺纹才够，来自产品标准和设计人员，这就是我们不陈述数字的原因。</p><p>第二，如果螺母是从另一个方向被拧到带螺纹部分的末端，使它靠在螺纹收尾处或无螺纹的杆部上，那么螺母并不是夹在完整的螺纹上。收尾处的截面变化是天然的应力集中点，把螺母支承面或螺纹啮合放到这个区域，就使传力路径经过螺纹最薄弱的部分。这样装配的连接，可能通过目视检查和快速的扭矩检查，但在使用中可靠性却差得多。</p><p>第三，螺纹位于夹紧范围之内的情形。如果螺栓的带螺纹部分延伸到被夹紧的板件中，螺栓的自由长度就缩短了，其在连接界面处的剪切面积减小，剪切载荷通过螺纹而不是光杆传递。对于设计成由光杆承担剪切的连接，例如许多结构连接和承压型连接，这是对设计的重大偏离。对于依赖夹紧和摩擦的连接，较短的自由长度还意味着，对于同样的连接沉降，螺栓丧失更大比例的预紧力，所以它更快松动。</p><p>这并不意味着凸出得多的螺栓就自动更好。螺母之外的正确螺纹量，由标准和设计规定，下一节说明多余的长度会造成什么。要点是，螺母在螺纹上的位置，是关于连接实际在做什么的证据，应当被读懂，而不只是被接受。培训安装工和检验员注意并报告“螺母在螺纹末端”，是一种廉价的质量控制。读取标记和记录的逻辑，也用于<a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">矿井提升机巡检逻辑指南</a>和<a href=\"/en/industry/zimbabwe-mine-conveyor-structure-fastener-inspection-2026/\">输送机结构巡检指南</a>。</p>"
+      }
+    },
+    {
+      "id": "short-and-long",
+      "heading": {
+        "en": "Too short and too long: what each does to the joint",
+        "zh": "过短与过长：各自对连接的影响"
+      },
+      "body": {
+        "en": "<p>Too short is the case most people worry about, and the consequences are the ones described above: too little engagement, a nut that cannot be seated properly, a thread that is sometimes inside the grip, and a joint that looks assembled but carries its load on fewer threads than designed. Too short also leaves no margin for tolerance in the plate thickness, a gasket, a coating build-up or a washer that was added later, so the same part may be acceptable on one joint and inadequate on the next.</p><p>Too long has its own problems, and they are less often discussed. A bolt that is much longer than the grip leaves a long tail of thread beyond the nut. That tail is exposed to damage and to corrosion, it can foul adjacent parts and it is a hazard to people working beside it. Where a long bolt has unthreaded shank in the wrong place, the nut may bottom on the thread run-out before it clamps the parts, which has the same effect as a short bolt from the opposite direction: the nut is on, and the plates are not clamped. In joints where the plain shank is meant to sit in the shear plane, a bolt that is too long moves the threads into it. Longer bolts are not always wrong, and a longer free length can help a joint keep its preload, but the length has to be a design decision, not an accident of stocking.</p><p>In many plant and mining joints, the commonest cause of the wrong length is substitution. A bolt of the right diameter and grade, but a different length, is taken from a bin because it fits, and it is used because it fits. Another cause is assuming the standard length that appears first in the catalogue. A third is mixing bolts from different standards, where the thread length for a given nominal length is different. The thread length is set by the product standard for each size and length, and two bolts that look the same in length can have different thread lengths, which changes where the thread begins relative to the grip. The identification of the standard and the class is covered in <a href=\"/en/industry/bolt-grade-markings-guide/\">the bolt grade markings guide</a> and in <a href=\"/en/industry/hex-nuts-selection-guide/\">the hex nuts selection guide</a>, which explains how the nut and the bolt are paired.</p><p>For studs and threaded rod, the logic changes slightly, because the thread may run the whole length and the engagement at each end is a separate question. <a href=\"/en/industry/threaded-rod-studding-guide/\">The threaded rod and studding guide</a> describes this, and the same attention to the length that sits in each nut applies. Where a rod is cut to length on site, the cut ends should be checked for the same engagement and protrusion as any other bolt.</p>",
+        "zh": "<p>过短是大多数人担心的情形，其后果正是上面所述的那些：啮合太少、螺母不能正确就位、螺纹有时位于夹紧范围之内，以及一个看起来已经装配好、但承载的螺纹比设计更少的连接。过短还使板厚、垫片、镀层增厚或之后加上的垫圈的公差没有任何余量，所以同一个零件，在一个连接上可以接受，到了下一个连接上就不够了。</p><p>过长也有自己的问题，只是较少被讨论。比夹紧长度长得多的螺栓，在螺母之外留下一条长长的螺纹尾巴。这条尾巴容易受到损坏和腐蚀，可能与相邻零件相碰，并对在旁边工作的人构成危险。当较长的螺栓在不该有的地方带有光杆时，螺母可能在夹紧零件之前就顶到螺纹收尾，这与短螺栓从相反方向造成的效果相同：螺母上去了，板件却没有被夹紧。在光杆应当位于剪切面内的连接中，过长的螺栓使螺纹移入其中。较长的螺栓并不总是错的，较长的自由长度可以帮助连接保持预紧力，但长度必须是设计的决定，而不是库存的偶然。</p><p>在许多工厂和矿山连接中，长度错误最常见的原因是替换。直径和牌号正确、但长度不同的螺栓，因为合适而从料箱里拿出来，因为合适而被使用。另一个原因是假定目录中排在第一位的标准长度。第三个是混用来自不同标准的螺栓，在那里，同一公称长度的螺纹长度是不同的。螺纹长度由产品标准对每种尺寸和长度规定，两颗长度看起来相同的螺栓，可能有不同的螺纹长度，这会改变螺纹相对于夹紧范围从哪里开始。关于标准和等级的识别，见<a href=\"/en/industry/bolt-grade-markings-guide/\">螺栓牌号标记指南</a>和<a href=\"/en/industry/hex-nuts-selection-guide/\">六角螺母选择指南</a>，后者解释了螺母和螺栓如何配对。</p><p>对于双头螺柱和螺纹杆，逻辑略有变化，因为螺纹可能贯通全长，而每一端的啮合是一个单独的问题。<a href=\"/en/industry/threaded-rod-studding-guide/\">螺纹杆与双头螺柱指南</a>对此有说明，对每个螺母内的长度同样要给予关注。当螺纹杆在现场截断时，切断的端部应当像任何其他螺栓一样，检查啮合和露出量。</p>"
+      }
+    },
+    {
+      "id": "what-to-specify",
+      "heading": {
+        "en": "What a buyer should put on the drawing and the order",
+        "zh": "采购方应当在图纸和订单上写什么"
+      },
+      "body": {
+        "en": "<p>A good length requirement can be written without a single engagement number, because it points to the standard and the design and says what must be checked. The list below is a pattern. Fill each item from the drawing and the product standard.</p><ol><li><strong>State the grip length and its variation.</strong> Give the nominal thickness of the clamped parts, including washers, gaskets and any coating or paint build-up, and say how much it can vary, so that the supplier and the fitter know the range the bolt must cover.</li><li><strong>State the bolt length by the standard's definition.</strong> Name the dimensional standard, so that \"length\" means the same thing to everyone, and state the length itself.</li><li><strong>Say where the thread must and must not be.</strong> Say whether the plain shank must lie in the shear plane, whether threads may lie inside the grip, and whether a fully threaded bolt is acceptable. Where the design requires the shank to carry shear, say so in words, not only by implication.</li><li><strong>Define the engagement and protrusion rule by reference.</strong> Write that the engagement and the protrusion beyond the nut shall comply with the product standard and the design requirement, and name the standard. Do not leave the sentence at \"full engagement\".</li><li><strong>Specify the nut and washers with the bolt.</strong> The nut standard and class, the washers and any locking device, because they change the stack and therefore the length needed.</li><li><strong>Name what may not be substituted.</strong> State that a different length, a different thread length or a different standard may not be used without approval, and ask the supplier to mark and pack by length.</li><li><strong>Ask for the documents.</strong> A dimensional inspection report that records the length and thread length of the delivered lot, and a mill test certificate, tied to the lot number marked on the carton.</li><li><strong>Check on arrival.</strong> Measure the length and thread length on a sample against the order, and keep the record with the lot.</li></ol><p>Where the joint is critical, the drawing should also carry an assembly note: the bolt, the nut and the washers shown as a stack with the dimensions that matter, so that the fitter can see what the finished joint should look like. A picture of a correct joint is a far better inspection aid than a sentence about engagement. In practice, the best way to avoid substitution is to make the correct part easy to find, by labelling the bin or the carton with the part, the length and the joint it belongs to, and to make the wrong part hard to use, by not stocking near-matches in the same place.</p><p>Plan the lead time with the length in mind. A length that is not a standard stock item may be a customised item, with a production period of 20 to 30 days rather than 15 to 20 for standard items, followed by 20 to 30 days at sea from China to Beira and the inland leg, with extra margin in the rainy season from November to March. These are planning ranges and not promises of dates. Ordering a handful of slightly different lengths because the grip was not confirmed is a common and avoidable cause of delay.</p>",
+        "zh": "<p>一份好的长度要求，可以不写一个啮合数字，因为它指向标准和设计，并说明必须检查什么。下面的清单是一种模式。请根据图纸和产品标准填写每一项。</p><ol><li><strong>写明夹紧长度及其变化。</strong>给出被夹紧零件的公称厚度，包括垫圈、垫片以及任何镀层或油漆增厚，并说明它可以有多大变化，使供应商和安装工知道螺栓必须覆盖的范围。</li><li><strong>按标准的定义写明螺栓长度。</strong>写明尺寸标准，使“长度”对每个人都意味着同样的东西，并写明长度本身。</li><li><strong>说明螺纹必须在哪里、不得在哪里。</strong>说明光杆是否必须位于剪切面内、螺纹是否可以位于夹紧范围之内，以及全螺纹螺栓是否可以接受。当设计要求由光杆承担剪切时，用文字说明，而不只是靠暗示。</li><li><strong>通过引用来定义啮合和露出量规则。</strong>写明啮合和螺母之外的露出量应符合产品标准和设计要求，并写明标准。不要把这句话停留在“完全啮合”。</li><li><strong>螺母和垫圈与螺栓一起规定。</strong>螺母标准和等级、垫圈以及任何防松装置，因为它们改变叠层，因而改变所需的长度。</li><li><strong>写明什么不得替换。</strong>写明未经批准，不得使用不同的长度、不同的螺纹长度或不同的标准，并要求供应商按长度标记和包装。</li><li><strong>索取文件。</strong>记录所交付批次的长度和螺纹长度的尺寸检验报告，以及材质检验证书，与纸箱上的批号相关联。</li><li><strong>到货检查。</strong>对照订单抽样测量长度和螺纹长度，并把记录与批次一起保存。</li></ol><p>当连接是关键的时候，图纸还应当带有一个装配注释：把螺栓、螺母和垫圈画成一个叠层，标出重要的尺寸，使安装工能够看到完成的连接应当是什么样子。一张正确连接的图片，比一句关于啮合的话，是好得多的检验辅助。在实践中，避免替换的最好方法，是使正确的零件容易找到，办法是在料箱或纸箱上标明零件、长度和它所属的连接，并使错误的零件难以使用，办法是不把近似的零件存放在同一个地方。</p><p>请把长度考虑在内来规划交期。不是标准库存的长度，可能是定制品，生产周期为20到30天，而不是标准品的15到20天，之后是从中国到贝拉的20到30天海运和内陆段，并在11月至3月的雨季增加额外余量。这些是计划范围，不是日期的承诺。因为夹紧长度没有确认，而订购几种略有不同的长度，是常见且可以避免的延误原因。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what stays with the designer",
+        "zh": "我们提供什么，什么留给设计人员"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. The dimensional report records the length and the thread length of the lot, so that the delivered bolt can be checked against the order. We pack by length in labelled cartons where you give us the schedule. We do not claim third-party certification for our goods, we give no engagement counts, tightening values or safety factors, we do not name any customer or project, and we do not promise delivery dates.</p><p>The decision about how much thread must engage, where the shank must sit and what length a joint needs belongs to the designer and the equipment maker. If you send us the joint drawing, the grip and the standard, we will tell you plainly which lengths we can supply to that standard and where the order looks inconsistent, such as a length that would put the thread inside the grip. That conversation is much cheaper before the order than after the bolts are in the structure.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。尺寸报告记录该批次的长度和螺纹长度，使所交付的螺栓可以对照订单检查。如果你给我们清单，我们按长度分装在带标签的纸箱里。我们不对我们的产品声称第三方认证，不给出啮合圈数、拧紧数值或安全系数，不点名任何客户或项目，也不承诺交货日期。</p><p>关于多少螺纹必须啮合、光杆必须位于哪里，以及一个连接需要多长的决定，属于设计人员和设备制造商。如果你把连接图纸、夹紧长度和标准发给我们，我们会直截了当地告诉你，我们能按该标准供应哪些长度，以及订单在哪里看起来不一致，例如使螺纹位于夹紧范围之内的长度。这样的交流，在订货之前，比螺栓已经装进结构之后便宜得多。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Grip length and thread engagement: frequently asked questions",
+        "zh": "夹紧长度与螺纹啮合：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what buyers and fitters most often ask about bolt length. They describe logic only and give no engagement counts, protrusion limits, tightening values or safety factors.</p>",
+        "zh": "<p>下面的回答涵盖了采购人员和安装工对螺栓长度最常提出的问题。它们只描述逻辑，不给出啮合圈数、露出量限值、拧紧数值或安全系数。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Why is a nut at the end of the thread a warning?",
+            "zh": "为什么螺母到了螺纹末端是一个警告？"
+          },
+          "a": {
+            "en": "It can mean too few threads are engaged, or that the nut is bearing on the thread run-out or the shank instead of a full thread. Either way the load path is not what the design assumed.",
+            "zh": "它可能意味着啮合的螺纹太少，或者螺母是靠在螺纹收尾或杆部上，而不是完整的螺纹上。无论哪种，传力路径都不是设计所假定的。"
+          }
+        },
+        {
+          "q": {
+            "en": "What goes wrong if a bolt is too long?",
+            "zh": "螺栓过长会出什么问题？"
+          },
+          "a": {
+            "en": "A long tail of thread is exposed to damage and corrosion and can foul parts. A nut may also bottom on the thread run-out before clamping, and threads may be moved into the shear plane.",
+            "zh": "一条很长的螺纹尾巴容易受损和腐蚀，并可能与零件相碰。螺母也可能在夹紧之前顶到螺纹收尾，螺纹也可能被移入剪切面。"
+          }
+        },
+        {
+          "q": {
+            "en": "Is a longer bolt always safer?",
+            "zh": "更长的螺栓总是更安全吗？"
+          },
+          "a": {
+            "en": "No. A longer free length can help a joint keep preload, but length is a design decision. Excess length brings exposure and fouling problems, and the thread position changes.",
+            "zh": "不是。较长的自由长度可以帮助连接保持预紧力，但长度是设计的决定。过多的长度会带来暴露和相碰的问题，而且螺纹位置也会改变。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should the drawing say about engagement?",
+            "zh": "图纸应当怎么写啮合？"
+          },
+          "a": {
+            "en": "Refer to the product standard and the design requirement by name, state the grip and its variation, say where the shank must lie, and specify the nut and washers with the bolt.",
+            "zh": "按名称引用产品标准和设计要求，写明夹紧长度及其变化，说明光杆必须位于哪里，并把螺母和垫圈与螺栓一起规定。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give engagement counts or safety factors?",
+            "zh": "你们提供啮合圈数或安全系数吗？"
+          },
+          "a": {
+            "en": "No. They come from the product standard, the designer and the equipment manual. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and a dimensional report recording length and thread length.",
+            "zh": "不提供。它们来自产品标准、设计人员和设备手册。我们按SABS 1195、DIN或ISO尺寸供货，并附记录长度和螺纹长度的材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For thread forms, read <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>. For thread length options, read <a href=\"/en/industry/full-thread-half-thread-coarse-fine-thread-guide/\">the full, half, coarse and fine thread guide</a>. For preload, read <a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">the preload and torque calculation guide</a>.</p>",
+        "zh": "<p>关于螺纹形式，请阅读<a href=\"/en/industry/thread-types-guide-metric-imperial/\">螺纹类型指南</a>。关于螺纹长度选项，请阅读<a href=\"/en/industry/full-thread-half-thread-coarse-fine-thread-guide/\">全螺纹、半螺纹、粗牙与细牙指南</a>。关于预紧力，请阅读<a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">预紧力与扭矩计算指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "threaded-rods",
+    "washers"
+  ],
+  "relatedArticles": [
+    "thread-types-guide-metric-imperial",
+    "full-thread-half-thread-coarse-fine-thread-guide",
+    "fastener-preload-torque-calculation-methods"
+  ],
+  "cta": {
+    "text": {
+      "en": "Specifying bolt lengths? Send the joint drawing, grip and standard and we will say which lengths we can supply and where the order looks inconsistent.",
+      "zh": "正在规定螺栓长度？把连接图纸、夹紧长度和标准发给我们，我们会说明可以供应哪些长度以及订单哪里看起来不一致。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
