@@ -1,0 +1,339 @@
+{
+  "slug": "fastener-salt-spray-report-interpretation-buyer-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/africa-port-1.jpg",
+  "imageAlt": {
+    "en": "A salt spray test chamber with coated bolt samples being inspected for white and red rust",
+    "zh": "盐雾试验箱中的镀层螺栓样品正在被检查白锈和红锈"
+  },
+  "title": {
+    "en": "How to Read a Fastener Salt Spray Test Report as a Buyer",
+    "zh": "采购方如何读紧固件盐雾试验报告",
+    "es": "Cómo Leer un Informe de Niebla Salina de Fijaciones como Comprador",
+    "fr": "Comment lire un rapport de brouillard salin sur des fixations en tant qu'acheteur",
+    "pt": "Como Ler um Relatório de Névoa Salina de Fixadores como Comprador",
+    "ar": "كيف يقرأ المشتري تقرير اختبار رذاذ الملح للمثبتات",
+    "ru": "Как покупателю читать отчёт об испытании крепежа в солевом тумане",
+    "ja": "購入者のための締結部品塩水噴霧試験報告書の読み方",
+    "de": "Salzsprühnebel-Prüfbericht für Befestiger als Einkäufer richtig lesen",
+    "hi": "खरीदार के रूप में फास्टनर साल्ट स्प्रे टेस्ट रिपोर्ट कैसे पढ़ें"
+  },
+  "description": {
+    "en": "How to read a neutral salt spray report for fasteners: duration classes, rating methods, white versus red rust, the details that decide if it is usable and how samples tie to batches.",
+    "zh": "如何读紧固件中性盐雾试验报告：试验时长档位与评级方法、白锈与红锈的判定差别、报告中哪些信息决定它能否使用，以及送样与批次的对应关系。",
+    "es": "Cómo leer un informe de niebla salina neutra de fijaciones: clases de duración y métodos de clasificación, óxido blanco frente a rojo, qué datos lo hacen utilizable y cómo se vinculan las muestras con los lotes.",
+    "fr": "Comment lire un rapport de brouillard salin neutre sur des fixations : classes de durée et méthodes de notation, rouille blanche et rouge, détails décisifs et lien entre échantillons et lots.",
+    "pt": "Como ler um relatório de névoa salina neutra de fixadores: classes de duração e métodos de classificação, ferrugem branca versus vermelha, que detalhes o tornam utilizável e como as amostras se ligam aos lotes.",
+    "ar": "كيف تقرأ تقرير رذاذ الملح المحايد للمثبتات: فئات المدة وطرق التصنيف، الصدأ الأبيض مقابل الأحمر، التفاصيل التي تحدد صلاحيته، وربط العينات بالدفعات.",
+    "ru": "Как читать отчёт о нейтральном солевом тумане для крепежа: классы длительности и методы оценки, белая и красная коррозия, какие сведения делают отчёт пригодным и как образцы связаны с партиями.",
+    "ja": "締結部品の中性塩水噴霧試験報告書の読み方:試験時間の区分と評価方法、白錆と赤錆の判定の違い、報告書の有効性を決める情報、試料とロットの対応。",
+    "de": "Wie man einen neutralen Salzsprühnebel-Prüfbericht für Befestiger liest: Dauerklassen und Bewertung, Weißrost und Rotrost, entscheidende Angaben und die Zuordnung von Proben zu Chargen.",
+    "hi": "फास्टनर के न्यूट्रल साल्ट स्प्रे टेस्ट रिपोर्ट को कैसे पढ़ें: अवधि श्रेणियाँ और रेटिंग विधियाँ, सफ़ेद बनाम लाल जंग, रिपोर्ट की उपयोगिता तय करने वाले विवरण, और नमूनों का बैच से संबंध।"
+  },
+  "metaDescription": {
+    "en": "Read a fastener salt spray report like a buyer: duration classes, white versus red rust, the details that make it usable and how samples tie to batches.",
+    "zh": "像采购方一样读紧固件盐雾报告：时长档位、白锈与红锈、决定报告能否使用的细节，以及样品与批次的对应。",
+    "es": "Lea un informe de niebla salina como comprador: clases de duración, óxido blanco y rojo, los datos que lo hacen utilizable y cómo se vinculan muestras y lotes.",
+    "fr": "Lisez un rapport de brouillard salin en acheteur : classes de durée, rouille blanche et rouge, détails qui le rendent exploitable et lien entre échantillons et lots.",
+    "pt": "Leia um relatório de névoa salina como comprador: classes de duração, ferrugem branca e vermelha, os detalhes que o tornam utilizável e a ligação de amostras e lotes.",
+    "ar": "اقرأ تقرير رذاذ الملح كمشتري: فئات المدة، الصدأ الأبيض والأحمر، التفاصيل التي تجعله صالحاً، وربط العينات بالدفعات.",
+    "ru": "Читайте отчёт о солевом тумане как покупатель: классы длительности, белая и красная коррозия, ключевые детали и связь образцов с партиями.",
+    "ja": "購入者の視点で塩水噴霧試験報告書を読む:時間区分、白錆と赤錆、報告書を有効にする情報、試料とロットの対応。",
+    "de": "Salzsprühbericht aus Einkäufersicht lesen: Dauerklassen, Weiß- und Rotrost, entscheidende Angaben und die Zuordnung von Proben zu Chargen.",
+    "hi": "खरीदार की नज़र से साल्ट स्प्रे रिपोर्ट पढ़ें: अवधि श्रेणियाँ, सफ़ेद व लाल जंग, उपयोगिता तय करने वाले विवरण और नमूनों का बैच से संबंध।"
+  },
+  "keywords": "fastener salt spray test report, ISO 9227 neutral salt spray, white rust red rust fasteners, salt spray report interpretation, coating test batch traceability, buyer guide",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "What a salt spray report can and cannot tell a buyer",
+        "zh": "盐雾报告能告诉采购方什么，不能告诉什么"
+      },
+      "body": {
+        "en": "<p>Salt spray reports are among the most requested and the most misread documents in fastener buying. A report arrives with a supplier's offer, the buyer sees a pass, a long duration and a tidy photograph, and the box is ticked. Months later a coated bolt on a coastal site shows red rust well before the structure's planned life, and the buyer asks how a part that \"passed\" could fail. The usual answer is that the report was never testing what the buyer assumed. A neutral salt spray test is a comparative laboratory test of a coating under one severe and artificial condition. It is useful for comparing coatings and for checking that a production lot matches a reference. It is not a prediction of how many years a bolt will last outdoors.</p><p>This guide is for the buyer, the engineer or the procurement officer who has to decide whether a report is usable. It explains the structure of the test, how the duration classes and the rating methods work, how white rust differs from red rust and why the difference matters, which details in the report decide its value, and how the samples in a report are tied to the batch that is actually delivered. It gives no test hours, no pass thresholds and no prices, because the correct hours depend on the coating and on the specification the buyer is working to, and we do not invent them. The test method referred to is the neutral salt spray method in ISO 9227, and the report is read against whatever coating specification the order cites.</p><p>Throughout, the principle is that a salt spray report is evidence about a sample of a coating, in a stated test, on a stated date. It becomes evidence about the goods on your pallet only when the report is tied to your lot. For the general topic of corrosion resistance by environment and material, see <a href=\"/en/industry/fastener-corrosion-resistance-guide/\">the corrosion resistance guide</a>.</p>",
+        "zh": "<p>盐雾报告是紧固件采购中被索取最多、也被误读最多的文件之一。报告随供应商的报价一起到达，采购方看到合格、很长的时长和一张整洁的照片，就把这一项打了勾。几个月后，沿海现场的一颗镀层螺栓，在结构计划寿命之前很久就出现红锈，采购方问，一个“合格”的零件怎么会失效。通常的答案是，这份报告从来没有在测试采购方所假设的东西。中性盐雾试验是在一种严苛而人为的条件下，对镀层进行的比较性实验室试验。它适用于比较镀层，以及检查某个生产批次是否与参考样相符。它不是对螺栓在户外能用多少年的预测。</p><p>本指南写给需要判断一份报告是否可用的采购方、工程师或采购人员。它解释试验的结构、时长档位和评级方法如何运作、白锈与红锈有何不同以及这种区别为何重要、报告中哪些细节决定其价值，以及报告中的样品如何与实际交付的批次相对应。它不给出试验小时数、合格门槛或价格，因为正确的小时数取决于镀层和采购方所依据的规格，我们不虚构。所引用的试验方法是ISO 9227中的中性盐雾法，报告则对照订单所引用的任何镀层规格来阅读。</p><p>始终贯穿的原则是：盐雾报告是关于镀层样品在规定试验、规定日期下的证据。只有当报告与你的批次相关联时，它才成为关于你托盘上货物的证据。关于按环境和材料划分的耐腐蚀的总体话题，请参阅<a href=\"/en/industry/fastener-corrosion-resistance-guide/\">耐腐蚀指南</a>。</p>"
+      }
+    },
+    {
+      "id": "report-table",
+      "heading": {
+        "en": "The fields of a report and what each one decides",
+        "zh": "报告各字段及其决定的内容"
+      },
+      "body": {
+        "en": "<p>The table lists the fields that should appear in a usable report, what each one tells the buyer and what is wrong if it is missing. Treat the table as a checklist when a report arrives. A report that lacks several of these fields cannot be relied on, however good the photograph looks.</p><p>Of all the fields, the ones that tie the report to the goods are the most important. A perfectly executed test on an unidentified sample is of no use to the buyer.</p>",
+        "zh": "<p>下表列出了一份可用的报告中应当出现的字段，每个字段告诉采购方什么，以及缺失时意味着什么问题。当报告到达时，请把这张表当作核对清单。缺少其中几个字段的报告是不可信的，无论照片看起来有多好。</p><p>在所有字段中，把报告与货物联系起来的那些最重要。一次执行得完美、但样品没有标识的试验，对采购方毫无用处。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Field",
+            "What it tells the buyer",
+            "If it is missing"
+          ],
+          "rows": [
+            [
+              "Test method and standard",
+              "Which procedure was followed, for example neutral salt spray under ISO 9227",
+              "The conditions are unknown and results cannot be compared"
+            ],
+            [
+              "Test duration class",
+              "How long the samples were exposed, as one of the usual duration classes",
+              "The result cannot be set against the specification"
+            ],
+            [
+              "Sample description",
+              "Part type, size, material, coating type, and whether threads were included",
+              "The sample may not represent the part ordered"
+            ],
+            [
+              "Sample identification and lot",
+              "Lot or batch reference and how samples were taken from it",
+              "The report cannot be tied to the delivered goods"
+            ],
+            [
+              "Pre-test condition",
+              "Whether samples were fresh, aged, or post-treated, and how they were cleaned",
+              "A treated or cleaned sample can look better than production"
+            ],
+            [
+              "Rating method and criteria",
+              "What was counted as a failure: first white rust, first red rust, a percentage of surface",
+              "The word pass has no definite meaning"
+            ],
+            [
+              "Result and photographs",
+              "Observations at stated intervals, with photographs with sample ID visible",
+              "The result cannot be checked"
+            ],
+            [
+              "Laboratory and date",
+              "Who tested and when, and how the chamber was controlled",
+              "The test cannot be verified"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "字段",
+            "告诉采购方什么",
+            "缺失时意味着什么"
+          ],
+          "rows": [
+            [
+              "试验方法和标准",
+              "遵循了哪种程序，例如按ISO 9227的中性盐雾",
+              "试验条件未知，结果无法比较"
+            ],
+            [
+              "试验时长档位",
+              "样品暴露了多长时间，属于常规时长档位中的哪一档",
+              "结果无法对照规格书"
+            ],
+            [
+              "样品描述",
+              "零件类型、尺寸、材料、镀层类型，以及是否包含螺纹",
+              "样品可能不代表所订购的零件"
+            ],
+            [
+              "样品标识和批次",
+              "批次或批号参考，以及样品是如何从中抽取的",
+              "报告无法与所交付货物相关联"
+            ],
+            [
+              "试验前状态",
+              "样品是新的、老化的还是经过后处理的，以及如何清洁",
+              "经过处理或清洁的样品，看起来可能比生产件更好"
+            ],
+            [
+              "评级方法和判据",
+              "什么被算作失效：出现首个白锈、首个红锈，还是某个表面百分比",
+              "“合格”一词没有明确含义"
+            ],
+            [
+              "结果和照片",
+              "按规定间隔的观察，以及能看清样品编号的照片",
+              "结果无法核查"
+            ],
+            [
+              "实验室和日期",
+              "谁做的试验、何时做的，以及试验箱如何控制",
+              "试验无法被验证"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "duration-rating",
+      "heading": {
+        "en": "Duration classes and rating methods",
+        "zh": "时长档位与评级方法"
+      },
+      "body": {
+        "en": "<p>A neutral salt spray test exposes samples to a continuous fine mist of salt solution in a controlled chamber, and the usual practice is to run it for one of several standard duration classes, then inspect. The duration is chosen to suit the coating and the specification, and a longer class is not automatically \"better\" for the buyer, because it has to be matched to what the order requires. Standards and coating specifications describe which class applies to which coating. We state no hours here, because they belong to the specification that the buyer cites, and a number copied out of context can mislead more than it helps.</p><p>What matters just as much as the duration is the rating method, which defines what counts as a failure. Some specifications look for the first appearance of a corrosion product of the coating itself, which for zinc-based coatings is white rust. Others look for the first appearance of corrosion of the base steel, which is red rust. Others judge by the percentage of the surface affected, or by a pass or fail inspection at a fixed interval. Two reports that both say \"passed\" can be speaking about completely different events. The buyer should ask which criterion was used and should check that it matches the requirement in the order.</p><p>Inspection intervals and the condition of the samples at each interval give more information than a single verdict. A report that shows photographs at stated intervals lets the buyer see whether the coating performed steadily or failed suddenly. A report that shows only the end state hides this.</p><p>It is also worth remembering what the test is for. Salt spray is a continuous wet, salty condition that rarely occurs in service, and real environments are made of wet and dry cycles, ultraviolet exposure, pollutants, temperature changes and mechanical damage. A coating that does well in the chamber can do badly in a certain real environment, and the reverse is also possible. For anchor bolts and structures where service life matters, our <a href=\"/en/industry/zim-construction-anchor-bolts-lifecycle-cost-salt-spray/\">anchor bolt lifecycle and salt spray guide</a> discusses how to put test results in the context of expected service.</p>",
+        "zh": "<p>中性盐雾试验在受控的试验箱内，使样品持续暴露于盐溶液的细雾中，通常的做法是按几个标准时长档位之一运行，然后检查。时长的选择要适合镀层和规格书，较长的档位并不自动对采购方“更好”，因为它必须与订单的要求相匹配。标准和镀层规格书规定了哪个档位适用于哪种镀层。我们在这里不陈述小时数，因为它们属于采购方所引用的规格书，脱离上下文抄来的数字，误导往往大于帮助。</p><p>与时长同样重要的是评级方法，它定义什么算作失效。有些规格书寻找镀层本身腐蚀产物的首次出现，对锌基镀层来说就是白锈。另一些寻找基体钢腐蚀的首次出现，即红锈。还有一些按受影响表面的百分比判定，或在固定间隔进行合格与否的检查。两份都写着“合格”的报告，可能说的是完全不同的事件。采购方应当询问采用了哪种判据，并检查它是否与订单中的要求相符。</p><p>检查间隔以及每个间隔时样品的状态，比一个单一的结论提供更多信息。显示规定间隔照片的报告，可以让采购方看出镀层是表现稳定，还是突然失效。只显示最终状态的报告则隐藏了这一点。</p><p>同样值得记住的是这项试验的目的。盐雾是一种在使用中很少出现的持续潮湿、含盐的条件，而真实环境是由干湿循环、紫外线暴露、污染物、温度变化和机械损伤组成的。在试验箱里表现良好的镀层，可能在某种真实环境中表现很差，反过来也有可能。对于使用寿命很重要的锚栓和结构，我们的<a href=\"/en/industry/zim-construction-anchor-bolts-lifecycle-cost-salt-spray/\">锚栓生命周期与盐雾指南</a>讨论了如何把试验结果放在预期使用情况的背景下。</p>"
+      }
+    },
+    {
+      "id": "white-vs-red",
+      "heading": {
+        "en": "White rust versus red rust: what each one means",
+        "zh": "白锈与红锈：各自意味着什么"
+      },
+      "body": {
+        "en": "<p>On a zinc-coated or galvanized fastener, the two colours tell very different stories, and a buyer who confuses them will either reject good parts or accept bad ones. White rust is the white, powdery or waxy corrosion product of zinc itself. It means the zinc coating is doing its job by sacrificing itself to protect the steel beneath, and it appears first. A small amount of white rust after exposure is normal and does not mean the base steel is attacked. White rust that forms in storage, when parts are packed damp and sealed, is a separate issue and is mainly cosmetic, though it indicates a storage problem that should be fixed. Our <a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">humidity control guide</a> explains how to prevent it.</p><p>Red rust is the reddish-brown corrosion product of iron. When it appears on a zinc-coated part, it means the zinc has been used up or breached at that point and the steel is corroding. It is the more serious sign, and in most specifications, the appearance of red rust within the required duration is the usual criterion for failure. Red rust staining that is rubbed off from a neighbouring surface and is not coming from the sample is a false alarm, so the report should say where the rust originated.</p><p>For the buyer, the practical consequences are as follows. First, check which criterion the order requires, since a rating based on the first white rust is a different bar from one based on the first red rust. Second, look at where the rust appeared: on a flat, on the thread, at an edge or at a point of damage. Rust on the thread and at edges is common and tells you about coating coverage on those features. Third, check whether the sample was a finished bolt or a flat test panel, because a panel says nothing about the thread. Finally, be wary of reports where the photographs are cropped, undated or lack sample identification.</p><p>A coating that matches a specification can still be unsuitable for a particular environment. For galvanized material, see <a href=\"/en/industry/zinc-plated-vs-galvanized/\">the zinc plated versus galvanized guide</a>, and for how to specify the coating in a tender, see <a href=\"/en/industry/africa-tender-hot-dip-galvanizing-thickness-control-2026/\">the galvanizing tender guide</a>.</p>",
+        "zh": "<p>在镀锌或热浸镀锌的紧固件上，这两种颜色讲述的是非常不同的故事，混淆它们的采购方，要么拒收好零件，要么接受坏零件。白锈是锌本身的白色粉状或蜡状腐蚀产物。它意味着锌镀层正在发挥作用，牺牲自己来保护下面的钢，并且它先出现。暴露之后出现少量白锈是正常的，并不意味着基体钢受到了侵蚀。零件在潮湿状态下被密封包装、在储存中形成的白锈，是另一个问题，主要是外观方面的，尽管它表明存在需要纠正的储存问题。我们的<a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">防潮控制指南</a>解释了如何预防。</p><p>红锈是铁的红褐色腐蚀产物。当它出现在镀锌件上时，意味着锌在该点已被耗尽或被穿透，钢正在腐蚀。这是更严重的迹象，在大多数规格书中，在要求的时长内出现红锈，就是通常的失效判据。从相邻表面蹭过来、并非来自样品本身的红锈污渍是虚警，所以报告应当说明锈是从哪里产生的。</p><p>对采购方来说，实际的后果如下。第一，检查订单要求哪种判据，因为以首个白锈为基础的评级，与以首个红锈为基础的评级是不同的标准。第二，看锈出现在哪里：平面、螺纹、边缘还是损伤点。螺纹和边缘上的锈很常见，说明这些部位的镀层覆盖情况。第三，检查样品是成品螺栓还是平板试片，因为试片对螺纹什么也说明不了。最后，对照片被裁剪、没有日期或缺少样品标识的报告保持警惕。</p><p>符合规格书的镀层，对于特定的环境仍然可能不合适。关于热浸镀锌材料，请参阅<a href=\"/en/industry/zinc-plated-vs-galvanized/\">电镀锌与镀锌指南</a>，关于如何在招标中规定镀层，请参阅<a href=\"/en/industry/africa-tender-hot-dip-galvanizing-thickness-control-2026/\">镀锌招标指南</a>。</p>"
+      }
+    },
+    {
+      "id": "tying-to-batch",
+      "heading": {
+        "en": "Tying the report to the batch you receive",
+        "zh": "把报告与你收到的批次联系起来"
+      },
+      "body": {
+        "en": "<p>The most valuable question a buyer can ask of a salt spray report is whether it describes the goods that will arrive. The following steps give a practical way to answer it, using documents that a supplier can reasonably provide:</p><ol><li><strong>Read the sample description.</strong> Confirm the part, size, material, coating type and process match the order, and whether the sample included threads.</li><li><strong>Find the lot reference.</strong> Check that the report names the production lot or batch from which the samples were taken, and that this is the lot, or one of the lots, on the packing list.</li><li><strong>Check dates.</strong> A report that is much older than the production of the goods may describe a previous process. Ask what has changed since.</li><li><strong>Compare with the coating report.</strong> The coating report for the lot, supplied with the mill test certificate and dimensional report, should be consistent with the type and class of coating tested.</li><li><strong>Look at the criteria.</strong> Confirm the rating criterion and the duration class match what the specification requires.</li><li><strong>Decide what is still needed.</strong> If the report is a type test of a coating process rather than a test of the lot, ask for the lot-level documents as well, and say in the order which is required.</li><li><strong>Keep the record.</strong> File the report with the lot and the delivery, so that a later query can be answered from documents.</li></ol><p>It is important to understand the difference between a type test and a lot test. A type test shows that a coating process, on a reference part, can reach a stated result. A lot test, or a periodic check within production, shows that the delivered batch is consistent with it. Both have value, and the purchase specification should say which is required. A supplier who supplies only a type test from some time ago should be asked how lot consistency is controlled. The traceability principles in <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the batch traceability guide</a> apply here as well.</p>",
+        "zh": "<p>采购方可以对盐雾报告提出的最有价值的问题是：它描述的是否是将要到达的货物。下面的步骤提供了一种实用的回答方法，使用的是供应商可以合理提供的文件：</p><ol><li><strong>阅读样品描述。</strong>确认零件、尺寸、材料、镀层类型和工艺与订单相符，以及样品是否包括螺纹。</li><li><strong>找到批次参考。</strong>检查报告是否写明抽取样品的生产批次或批号，以及这是否就是打包清单上的批次或其中之一。</li><li><strong>检查日期。</strong>比货物生产早得多的报告，可能描述的是以前的工艺。问一问此后有什么变化。</li><li><strong>与镀层报告比较。</strong>随材质检验证书和尺寸报告提供的该批次的镀层报告，应当与所测试的镀层类型和等级一致。</li><li><strong>查看判据。</strong>确认评级判据和时长档位与规格书的要求相符。</li><li><strong>确定还需要什么。</strong>如果报告是镀层工艺的型式试验，而不是对该批次的试验，请同时索取批次层面的文件，并在订单中说明需要哪一种。</li><li><strong>保存记录。</strong>把报告与批次和交货一起归档，使日后的疑问可以凭文件回答。</li></ol><p>重要的是理解型式试验与批次试验之间的区别。型式试验表明，某种镀层工艺在参考零件上能够达到所述的结果。批次试验，或生产过程中的定期检查，则表明所交付的批次与之一致。两者都有价值，采购规格书应当说明需要哪一种。只提供一份早先的型式试验的供应商，应当被问到如何控制批次一致性。<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯指南</a>中的追溯原则在这里同样适用。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report. Where galvanizing or another coating is ordered, we supply a coating report tied to the lot. If an order calls for a neutral salt spray test to ISO 9227, tell us the duration class, the rating criterion and the sample description in the enquiry, so that the test can be arranged and the report tied to the lot. We do not claim third-party certification for our goods, we do not state test hours or pass thresholds in this article, we do not name any customer or project, and we do not promise delivery dates.</p><p>If you hold a salt spray report from another supplier and want a second opinion on whether it is usable, send it to us. We will read it against the fields in the table above and tell you plainly what it does and does not show.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告。订购镀锌或其他镀层时，我们会提供与批次相关联的镀层报告。如果订单要求按ISO 9227进行中性盐雾试验，请在询价中告诉我们时长档位、评级判据和样品描述，以便安排试验并把报告与批次相关联。我们不对我们的产品声称任何第三方认证，不在本文中陈述试验小时数或合格门槛，不点名任何客户或项目，也不承诺交货日期。</p><p>如果你手上有另一家供应商的盐雾报告，想就它是否可用听听第二意见，请发给我们。我们会对照上表的字段阅读它，并直截了当地告诉你它显示了什么、没有显示什么。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Salt spray reports: frequently asked questions",
+        "zh": "盐雾报告：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover the questions buyers most often raise about salt spray reports. They describe how to read a report and state no test hours, pass thresholds or prices.</p>",
+        "zh": "<p>下面的回答涵盖了采购方对盐雾报告最常提出的问题。它们描述如何阅读报告，不涉及试验小时数、合格门槛或价格。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Does a salt spray pass tell me how many years a bolt will last?",
+            "zh": "盐雾合格能告诉我螺栓能用多少年吗？"
+          },
+          "a": {
+            "en": "No. It is a comparative test under one severe, artificial condition. It helps compare coatings and check lot consistency, but it does not predict outdoor life.",
+            "zh": "不能。它是在一种严苛的人为条件下的比较性试验。它有助于比较镀层和检查批次一致性，但不能预测户外寿命。"
+          }
+        },
+        {
+          "q": {
+            "en": "What is the difference between white rust and red rust?",
+            "zh": "白锈和红锈有什么区别？"
+          },
+          "a": {
+            "en": "White rust is the corrosion product of the zinc itself, so the coating is working. Red rust means the steel beneath is corroding, and is usually the failure criterion.",
+            "zh": "白锈是锌本身的腐蚀产物，说明镀层正在起作用。红锈意味着下面的钢在腐蚀，通常是失效判据。"
+          }
+        },
+        {
+          "q": {
+            "en": "Which details make a report usable?",
+            "zh": "哪些细节让报告可用？"
+          },
+          "a": {
+            "en": "The test method such as ISO 9227, the duration class, sample description, lot reference, rating criterion, dated photographs with sample ID, and the laboratory.",
+            "zh": "试验方法（如ISO 9227）、时长档位、样品描述、批次参考、评级判据、带样品编号和日期的照片，以及实验室。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I tie a report to my delivery?",
+            "zh": "如何把报告与我的交货联系起来？"
+          },
+          "a": {
+            "en": "Check that it names the production lot on your packing list, that its date is consistent with production, and that it is consistent with the coating report for the lot.",
+            "zh": "检查它是否写明你打包清单上的生产批次，日期是否与生产一致，以及是否与该批次的镀层报告一致。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you state test hours or pass thresholds?",
+            "zh": "你们给出试验小时数或合格门槛吗？"
+          },
+          "a": {
+            "en": "No. They belong to the specification the buyer cites. We supply a coating report with the lot and can arrange an ISO 9227 test if the order specifies the class and criterion.",
+            "zh": "不给出。它们属于采购方所引用的规格书。我们随批次提供镀层报告，如果订单规定了档位和判据，可以安排ISO 9227试验。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For corrosion by environment, read <a href=\"/en/industry/fastener-corrosion-resistance-guide/\">the corrosion resistance guide</a>. For finishes, read <a href=\"/en/industry/zinc-plated-vs-galvanized/\">the zinc plated versus galvanized guide</a>. For lifecycle, read <a href=\"/en/industry/zim-construction-anchor-bolts-lifecycle-cost-salt-spray/\">the anchor bolt lifecycle and salt spray guide</a>.</p>",
+        "zh": "<p>关于按环境划分的腐蚀，请阅读<a href=\"/en/industry/fastener-corrosion-resistance-guide/\">耐腐蚀指南</a>。关于表面处理，请阅读<a href=\"/en/industry/zinc-plated-vs-galvanized/\">电镀锌与镀锌指南</a>。关于生命周期，请阅读<a href=\"/en/industry/zim-construction-anchor-bolts-lifecycle-cost-salt-spray/\">锚栓生命周期与盐雾指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "threaded-rods",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-corrosion-resistance-guide",
+    "zinc-plated-vs-galvanized",
+    "zim-construction-anchor-bolts-lifecycle-cost-salt-spray"
+  ],
+  "cta": {
+    "text": {
+      "en": "Hold a salt spray report you are unsure about? Send it and we will read it against the checklist and say what it shows.",
+      "zh": "手上有拿不准的盐雾报告？发给我们，我们会对照清单阅读并告诉你它显示了什么。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "slug": "stainless-fastener-galling-prevention-assembly-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/fastener-applications-construction-solar-telecom.jpg",
+  "imageAlt": {
+    "en": "A fitter tightening a stainless steel bolt by hand wrench on a bolted structural joint",
+    "zh": "安装工用手动扳手拧紧结构连接上的不锈钢螺栓"
+  },
+  "title": {
+    "en": "Stainless Fastener Galling: Causes and Assembly Prevention",
+    "zh": "不锈钢紧固件咬死：成因与装配预防",
+    "es": "Gripado en Fijaciones de Acero Inoxidable: Causas y Prevención",
+    "fr": "Grippage des fixations en inox : causes et prévention à l'assemblage",
+    "pt": "Gripagem em Fixadores de Aço Inoxidável: Causas e Prevenção",
+    "ar": "التصاق مثبتات الفولاذ المقاوم للصدأ: الأسباب والوقاية أثناء التركيب",
+    "ru": "Задиры на крепеже из нержавеющей стали: причины и профилактика при сборке",
+    "ja": "ステンレスファスナーのかじり:原因と組立時の予防",
+    "de": "Fressen bei Edelstahl-Befestigern: Ursachen und Vorbeugung bei der Montage",
+    "hi": "स्टेनलेस स्टील फास्टनर गैलिंग: कारण और असेंबली में रोकथाम"
+  },
+  "description": {
+    "en": "Why stainless bolts seize on the thread, and how material pairing, thread surface, tightening speed, lubrication and a field recovery routine keep an assembly from galling.",
+    "zh": "不锈钢螺栓为什么会在螺纹上咬死，以及材质搭配、螺纹表面、拧紧速度、润滑和现场返修流程如何防止装配咬死。",
+    "es": "Por qué los pernos inoxidables se agarrotan en la rosca y cómo el emparejamiento de materiales, la superficie, la velocidad de apriete, la lubricación y un protocolo de recuperación evitan el gripado.",
+    "fr": "Pourquoi les boulons inox grippent sur le filet, et comment l'appariement des matériaux, l'état de surface, la vitesse de serrage, la lubrification et une procédure de reprise évitent le grippage.",
+    "pt": "Por que os parafusos inox gripam na rosca e como o emparelhamento de materiais, a superfície, a velocidade de aperto, a lubrificação e um procedimento de recuperação evitam a gripagem.",
+    "ar": "لماذا تلتصق براغي الفولاذ المقاوم للصدأ في السنون، وكيف يمنع اختيار المواد وسطح السن وسرعة الشد والتشحيم وإجراء الإصلاح الميداني التصاق التجميع.",
+    "ru": "Почему болты из нержавеющей стали заедают по резьбе и как сочетание материалов, поверхность резьбы, скорость затяжки, смазка и порядок ремонта на месте предотвращают задиры.",
+    "ja": "ステンレスボルトがねじ部でかじる理由と、材質の組合せ、ねじ表面、締付速度、潤滑、現場復旧手順による予防。",
+    "de": "Warum Edelstahlschrauben im Gewinde fressen und wie Materialpaarung, Gewindeoberfläche, Anzugsgeschwindigkeit, Schmierung und ein Reparaturablauf vor Ort das Fressen verhindern.",
+    "hi": "स्टेनलेस बोल्ट थ्रेड पर क्यों जाम होते हैं, और सामग्री जोड़ी, थ्रेड सतह, कसने की गति, स्नेहन और साइट पर मरम्मत प्रक्रिया गैलिंग कैसे रोकती है।"
+  },
+  "metaDescription": {
+    "en": "Stainless bolts seize from galling, not rust. Learn how material pairing, thread finish, tightening speed and lubrication prevent it, and how to recover.",
+    "zh": "不锈钢螺栓咬死是粘着磨损，不是生锈。了解材质搭配、螺纹表面、拧紧速度和润滑如何预防，以及如何现场处理。",
+    "es": "Los pernos inoxidables se agarrotan por gripado, no por óxido. Vea cómo evitarlo con emparejamiento de materiales, acabado de rosca, velocidad de apriete y lubricación.",
+    "fr": "Les boulons inox grippent par adhérence, pas par rouille. Voyez comment éviter le grippage : appariement, état du filet, vitesse de serrage, lubrification et reprise.",
+    "pt": "Os parafusos inox gripam por adesão, não por ferrugem. Veja como evitar com emparelhamento de materiais, acabamento da rosca, velocidade de aperto e lubrificação.",
+    "ar": "تلتصق براغي الفولاذ المقاوم للصدأ بسبب الالتصاق لا الصدأ. تعرّف على الوقاية بحسن اختيار المواد وتشطيب السن وسرعة الشد والتشحيم.",
+    "ru": "Нержавеющие болты заедают из-за задиров, а не ржавчины. Как предотвратить: сочетание материалов, состояние резьбы, скорость затяжки, смазка и восстановление.",
+    "ja": "ステンレスボルトの固着はかじりが原因でサビではない。材質の組合せ、ねじ仕上げ、締付速度、潤滑による予防と復旧方法。",
+    "de": "Edelstahlschrauben fressen durch Kaltverschweißen, nicht durch Rost. So beugen Materialpaarung, Gewindeoberfläche, Anzugsgeschwindigkeit und Schmierung vor.",
+    "hi": "स्टेनलेस बोल्ट जंग से नहीं, गैलिंग से जाम होते हैं। सामग्री जोड़ी, थ्रेड फिनिश, कसने की गति और स्नेहन से रोकथाम व मरम्मत जानें।"
+  },
+  "keywords": "stainless steel fastener galling, galling prevention bolts, stainless bolt seizing, anti-seize stainless assembly, 304 316 thread galling, stainless bolt installation",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Galling is a seizure of the thread, not corrosion",
+        "zh": "咬死是螺纹的粘着，不是腐蚀"
+      },
+      "body": {
+        "en": "<p>A stainless steel bolt that will not turn, or that stops halfway down a nut and then refuses to move in either direction, is usually described on site as \"rusted in\". In most cases it is not rust at all. It is galling, a form of adhesive wear in which the surfaces of the thread, under pressure and sliding, tear tiny pieces of metal from each other and weld them together. The more the fitter pushes, the more the surfaces are damaged, until the bolt and the nut become one piece. The usual result is a stripped tool, a sheared bolt or a nut that has to be cut off, on a joint that may have been designed to be opened again.</p><p>The cause is built into the metal. Stainless steel resists corrosion because it carries a thin, tough oxide film on its surface. When two stainless surfaces slide against each other under load, as they do during tightening, that film is rubbed away, and the bare metal underneath sticks. Because stainless steel is also a poor conductor of heat, the sliding contact heats up and the damage spreads. Austenitic grades such as 304 and 316, which are the common choices for corrosion resistance, are particularly prone to this behaviour because they are soft and work-harden at the point of contact. The problem therefore appears most often in exactly the places where stainless is chosen for its durability: outdoor structures, food plant, marine and coastal installations, and solar supports.</p><p>This guide explains how to prevent galling at the stages where it can be prevented: when choosing the materials, when specifying the thread and its surface, when assembling, and when a fastener has already started to seize. It states no torque values, no prices and no coating figures, because the right values depend on the size, the grade and the lubricant, and should come from the engineer's specification and the lubricant maker's data. We concentrate on the principles and the sequence, which are the same in Zimbabwe, Zambia, Mozambique or anywhere else. For the grades themselves, see <a href=\"/en/industry/stainless-steel-fasteners-304-316/\">the 304 and 316 stainless steel fasteners guide</a>.</p>",
+        "zh": "<p>一颗拧不动的不锈钢螺栓，或者拧到螺母中途就停住、朝哪个方向都不动的螺栓，在现场通常被说成“锈死了”。在大多数情况下，这根本不是生锈，而是咬死，一种粘着磨损：螺纹表面在压力和滑动之下，相互撕下微小的金属碎片并把它们焊在一起。安装工越用力，表面损伤就越重，直到螺栓和螺母变成一个整体。常见的结果是工具滑牙、螺栓被扭断，或者螺母只能被切掉，而这个连接原本可能是设计成要再次拆开的。</p><p>原因就在金属本身。不锈钢之所以耐腐蚀，是因为表面有一层薄而坚韧的氧化膜。当两个不锈钢表面在载荷下相互滑动，就像拧紧时那样，这层膜被磨掉，下面的裸金属就会粘在一起。又因为不锈钢导热性差，滑动接触处会升温，损伤随之扩大。像304和316这样常用于耐腐蚀的奥氏体牌号，尤其容易出现这种行为，因为它们较软，并在接触点发生加工硬化。因此这个问题最常出现在正是因为耐久性而选用不锈钢的地方：户外结构、食品工厂、海洋和沿海设施以及光伏支架。</p><p>本指南讲解在咬死可以被预防的各个阶段如何预防它：选择材料时、规定螺纹及其表面时、装配时，以及紧固件已经开始咬住时。本文不涉及扭矩值、价格或镀层数据，因为正确的数值取决于规格、牌号和润滑剂，应当来自工程师的规格书和润滑剂厂家的资料。我们集中讲原则和顺序，它们在津巴布韦、赞比亚、莫桑比克或任何别处都是一样的。关于牌号本身，请参阅<a href=\"/en/industry/stainless-steel-fasteners-304-316/\">304和316不锈钢紧固件指南</a>。</p>"
+      }
+    },
+    {
+      "id": "prevention-table",
+      "heading": {
+        "en": "Prevention at each stage: what to do and why",
+        "zh": "各阶段的预防措施：做什么、为什么"
+      },
+      "body": {
+        "en": "<p>The table summarises the levers a buyer, a designer or a fitter has at each stage. No single measure is enough on its own, and the strongest protection is the combination of several. Read the right-hand column as the reason, so that when a measure is not possible on a particular job, you know what risk has been taken on.</p><p>The earlier in the chain a measure is applied, the cheaper it is. Choosing a better material pairing costs nothing on the day, while recovering a seized bolt on a roof costs a great deal.</p>",
+        "zh": "<p>下表概括了买家、设计人员或安装工在每个阶段可以使用的手段。没有任何单一措施是足够的，最强的保护来自几种措施的组合。请把右栏当作理由来读，这样当某项措施在某项工作中无法采用时，你就知道承担了什么风险。</p><p>措施在链条中应用得越早，成本就越低。选择更好的材质搭配，在当天不花一分钱，而在屋顶上处理一颗咬死的螺栓则代价高昂。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Stage",
+            "Measure",
+            "Why it helps"
+          ],
+          "rows": [
+            [
+              "Material choice",
+              "Avoid pairing identical austenitic stainless grades on the thread where the joint will be opened again; use a different but compatible grade, or a different hardness, for the nut",
+              "Dissimilar or harder surfaces adhere less readily than two identical soft ones"
+            ],
+            [
+              "Thread form",
+              "Prefer rolled threads of good finish and a fit with adequate clearance",
+              "Rough or tight threads raise friction and local pressure"
+            ],
+            [
+              "Surface",
+              "Keep threads clean, undamaged and free from burrs and dirt; protect them in transport",
+              "Debris and burrs start the tearing that spreads"
+            ],
+            [
+              "Lubrication",
+              "Apply a suitable lubricant or anti-seize compound to the thread and bearing face as specified",
+              "Separates the metal surfaces and lowers friction"
+            ],
+            [
+              "Tightening speed",
+              "Run nuts on by hand first, then tighten slowly and steadily; do not use high-speed impact tools on stainless",
+              "Heat from fast sliding is a main trigger of seizure"
+            ],
+            [
+              "Alignment",
+              "Start threads square and check the fit before applying load",
+              "Cross-threading and misalignment concentrate pressure"
+            ],
+            [
+              "Recovery",
+              "Stop at the first sign of tightness, back off, clean and re-lubricate before continuing",
+              "Forcing a tight nut turns local damage into a seizure"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "阶段",
+            "措施",
+            "为什么有效"
+          ],
+          "rows": [
+            [
+              "材料选择",
+              "在将要再次拆开的连接中，避免在螺纹上搭配相同的奥氏体不锈钢牌号；螺母采用不同但相容的牌号或不同的硬度",
+              "相异或更硬的表面，比两个相同的软表面更不容易粘着"
+            ],
+            [
+              "螺纹形式",
+              "优先选用表面质量良好的滚压螺纹，并保证有足够间隙的配合",
+              "粗糙或过紧的螺纹会提高摩擦和局部压力"
+            ],
+            [
+              "表面",
+              "保持螺纹清洁、无损伤，无毛刺和污物；运输时加以保护",
+              "碎屑和毛刺是引发并扩大撕裂的起点"
+            ],
+            [
+              "润滑",
+              "按规定在螺纹和支承面上涂适当的润滑剂或防咬合剂",
+              "隔开金属表面，降低摩擦"
+            ],
+            [
+              "拧紧速度",
+              "先用手把螺母旋上，再缓慢而平稳地拧紧；不要在不锈钢上使用高速冲击工具",
+              "快速滑动产生的热量是咬死的主要诱因"
+            ],
+            [
+              "对中",
+              "螺纹起旋要端正，在加载之前检查配合",
+              "错扣和不对中使压力集中"
+            ],
+            [
+              "处理",
+              "一旦出现发紧的迹象就停下，退回，清洁并重新润滑，然后再继续",
+              "硬拧发紧的螺母，会把局部损伤变成咬死"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "materials-threads",
+      "heading": {
+        "en": "Material pairing, thread finish and fit",
+        "zh": "材质搭配、螺纹表面与配合"
+      },
+      "body": {
+        "en": "<p>Galling is a property of a pair of surfaces, not of a single bolt, so the first decision is what the bolt will run against. Two parts of the same austenitic grade, with the same hardness and the same soft surface, are the most likely to adhere. Where a joint is expected to be opened again, a designer can reduce the risk by pairing the bolt with a nut of a different but compatible grade, or with different hardness, or by using a coating or a surface treatment on one member that the specification allows. The correct pairing depends on the environment, because the corrosion resistance of the whole joint must not be lowered by the change, and because dissimilar metals can create their own corrosion cell. This is the reason to read <a href=\"/en/industry/galvanic-corrosion-fastener-selection/\">the galvanic corrosion selection guide</a> alongside this one, and to ask the supplier which pairings it can supply.</p><p>Thread form and finish come next. A rolled thread is smoother than a cut thread of poor quality, and a smoother surface slides with less friction and less tearing. The fit class matters because a thread that is too tight has high contact pressure over its whole length, while one with adequate clearance leaves room for lubricant and for small deviations. These are matters of manufacture, and they are why we produce to SABS 1195, DIN or ISO dimensions and supply a dimensional inspection report with each order, so that the buyer can check the thread against the specification. The principles of thread types are covered in <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>.</p><p>Surface condition is easily overlooked. Burrs on the first thread, grit picked up on a dusty site, a crushed thread from a dropped box or a thread that has been run over by a power tool all provide the starting point for tearing. The simplest precaution is to keep fasteners in their cartons until they are used, to keep threads clean, and to reject any that are visibly damaged. A stainless fastener is not a more careful product than a plain one; it simply shows the consequences of rough handling in a more dramatic way.</p><p>Finally, remember that stainless steel is not a single material. Hardness and strength vary with grade and property class, and a harder bolt in a softer nut or a softer bolt in a harder nut will behave differently. State the grade and the property class of both members in the order, so that what arrives on site is what the engineer expected.</p>",
+        "zh": "<p>咬死是一对表面的属性，而不是单颗螺栓的属性，所以第一个决定是螺栓将与什么相配。同一奥氏体牌号、相同硬度、相同软表面的两个零件，最有可能粘着。当一个连接预计要再次拆开时，设计人员可以通过为螺栓搭配不同但相容牌号的螺母、不同的硬度，或者在规格书允许的情况下对其中一个构件采用镀层或表面处理，来降低风险。正确的搭配取决于环境，因为整个连接的耐腐蚀性不得因这种改变而降低，也因为异种金属可能产生自己的腐蚀电池。这就是为什么应当把<a href=\"/en/industry/galvanic-corrosion-fastener-selection/\">电偶腐蚀选型指南</a>与本指南一起阅读，并询问供应商能够提供哪些搭配。</p><p>其次是螺纹形式和表面。滚压螺纹比质量差的切削螺纹更光滑，更光滑的表面滑动时摩擦更小、撕裂更少。配合等级之所以重要，是因为过紧的螺纹在整个长度上接触压力都很高，而有足够间隙的螺纹则为润滑剂和小的偏差留出了空间。这些是制造方面的事情，也是我们按SABS 1195、DIN或ISO尺寸生产，并随每笔订单提供尺寸检验报告的原因，这样买家就可以对照规格书检查螺纹。螺纹类型的原则见<a href=\"/en/industry/thread-types-guide-metric-imperial/\">螺纹类型指南</a>。</p><p>表面状态很容易被忽视。第一扣上的毛刺、在多尘现场沾上的砂粒、掉落的纸箱压坏的螺纹，或者被电动工具碾过的螺纹，都为撕裂提供了起点。最简单的预防措施，是在使用之前把紧固件留在纸箱里，保持螺纹清洁，并剔除任何明显损坏的。不锈钢紧固件并不是比普通紧固件更精细的产品；它只不过是以更戏剧化的方式显现了粗暴操作的后果。</p><p>最后，请记住不锈钢不是单一的材料。硬度和强度随牌号和性能等级而变化，较硬的螺栓配较软的螺母，或较软的螺栓配较硬的螺母，其表现会不同。请在订单中写明两个构件的牌号和性能等级，使到达现场的东西就是工程师所预期的东西。</p>"
+      }
+    },
+    {
+      "id": "assembly",
+      "heading": {
+        "en": "Assembly: speed, lubrication and sequence",
+        "zh": "装配：速度、润滑与顺序"
+      },
+      "body": {
+        "en": "<p>Even a well-chosen pair can gall if it is assembled badly. The most reliable protection is a short, disciplined routine at the point of use. A routine that has worked on many sites is set out below, and it can be given to every crew as a one-page instruction:</p><ol><li><strong>Inspect.</strong> Look at the thread of the bolt and the nut. Reject anything that is damaged, dirty or burred.</li><li><strong>Clean.</strong> Wipe off dust and moisture, and remove any residue from transport.</li><li><strong>Lubricate.</strong> Apply the lubricant or anti-seize compound that the specification names to the thread and, where the design calls for it, to the bearing face. Check that the compound is suitable for the environment and the metals, and that it does not conflict with the torque method.</li><li><strong>Start by hand.</strong> Turn the nut on by hand for as many turns as it will go freely. If it does not run freely, stop and check alignment.</li><li><strong>Tighten slowly.</strong> Use a hand wrench or a tool set to a low speed. Avoid high-speed impact tools, because the heat of fast sliding is the commonest trigger of seizure.</li><li><strong>Do not stop and start.</strong> Tighten in one continuous motion where possible, because a pause allows the surfaces to cool and bond.</li><li><strong>Stop at resistance.</strong> If the nut suddenly becomes much harder to turn before it reaches its seat, stop and back off.</li><li><strong>Record.</strong> Note any fasteners that showed tightness, with the batch, so that a pattern can be traced to a lot.</li></ol><p>The most common single mistake is using an impact wrench for speed. It is understandable, because stainless joints can have a great many fasteners, but it is also the surest way to turn a good pair into a seized one. Where the programme requires speed, the better remedy is to organise more crews or to plan the work earlier. For torque, preload and lubrication factors, <a href=\"/en/industry/fastener-lubrication-thread-locking-guide/\">the lubrication and thread locking guide</a> and <a href=\"/en/industry/bolt-tightening-torque-guide/\">the bolt tightening torque guide</a> give the background. We publish no torque values here. Lubricant changes the relationship between torque and preload considerably, so a torque value taken from a table for dry threads can overload a lubricated bolt.</p>",
+        "zh": "<p>即使选得很好的一对，如果装配不当，也可能咬死。最可靠的保护，是在使用现场执行一套简短而严格的常规流程。下面列出的流程在许多现场都行之有效，可以作为一页纸的说明发给每个班组：</p><ol><li><strong>检查。</strong>查看螺栓和螺母的螺纹。剔除任何损坏、脏污或有毛刺的。</li><li><strong>清洁。</strong>擦去灰尘和水分，清除运输中留下的残留物。</li><li><strong>润滑。</strong>把规格书指定的润滑剂或防咬合剂涂在螺纹上，并在设计要求时涂在支承面上。检查该化合物是否适合环境和所涉金属，并且不与扭矩方法冲突。</li><li><strong>用手起旋。</strong>用手把螺母旋上去，直到它不能自由转动为止。如果它不能自由转动，停下来检查对中。</li><li><strong>缓慢拧紧。</strong>使用手动扳手或设定为低速的工具。避免使用高速冲击工具，因为快速滑动产生的热量是咬死最常见的诱因。</li><li><strong>不要走走停停。</strong>尽可能一次连续地拧紧，因为停顿会让表面冷却并粘结。</li><li><strong>遇阻即停。</strong>如果螺母在到达支承面之前突然变得难转得多，停下来并退回。</li><li><strong>记录。</strong>记下出现发紧的紧固件及其批次，以便把规律追溯到某个批次。</li></ol><p>最常见的单一错误，是为了速度而使用冲击扳手。这是可以理解的，因为不锈钢连接可能有大量紧固件，但它也是把一对好的搭配变成咬死的最可靠的办法。当进度要求速度时，更好的补救办法是组织更多的班组，或者更早地规划工作。关于扭矩、预紧力和润滑系数，<a href=\"/en/industry/fastener-lubrication-thread-locking-guide/\">润滑与螺纹锁固指南</a>和<a href=\"/en/industry/bolt-tightening-torque-guide/\">螺栓拧紧扭矩指南</a>提供了背景。我们在这里不公布扭矩值。润滑剂会显著改变扭矩与预紧力之间的关系，所以取自干螺纹表格的扭矩值，可能会使涂了润滑剂的螺栓过载。</p>"
+      }
+    },
+    {
+      "id": "recovery",
+      "heading": {
+        "en": "When a fastener has started to seize",
+        "zh": "紧固件已经开始咬住时怎么办"
+      },
+      "body": {
+        "en": "<p>The best moment to respond to galling is the first sign of it. A nut that suddenly tightens, a squeak, a rough or grating feel and a rise in the force needed to turn it are all warnings. The rule is to stop immediately, because every additional turn under force makes the damage worse. What happens next depends on whether the bolt is still moving.</p><p>If the nut is still moving, back it off slowly by a small amount, clean the thread of any debris and residue, inspect it, apply fresh lubricant and try again with a slower, steadier motion. A thread with only light marking will often recover, and the joint can be completed. Mark the fastener and the batch so that it can be reviewed. If the nut does not move or the thread shows visible tearing, do not force it. The thread is damaged, and the pair must be treated as scrap.</p><p>If a seized pair has to be removed, the options are limited and depend on the access. Penetrating fluid and gentle heat sometimes help, but heat on stainless must be used with care and is not suitable where there are coatings, plastics or sensitive structures nearby. Cutting the nut with a nut splitter or an abrasive tool is often the cleanest answer, followed by replacing both members. The cost of a replacement pair is trivial compared with the cost of a damaged bolt hole or a second visit to a working-at-height location. Record what was cut, the position and the batch.</p><p>It is also wise to ask what the failure says about the rest of the job. One seized pair in a hundred may be an unlucky fastener, but a cluster in the same area, or from the same carton, suggests a problem with a lot, a lubricant, a tool or a method. Stop, review, and change the method before continuing. Pause the work and look for the cause, because the same cause will repeat across the joints that follow. If the evidence points to the product, send us the lot number and photographs, and we will review the lot records and the dimensional report and tell you plainly what we find.</p>",
+        "zh": "<p>应对咬死的最佳时机，是它出现的第一个迹象。螺母突然变紧、发出吱吱声、手感粗糙或有摩擦感，以及转动所需的力增大，都是警告。规则是立即停下，因为每多用力转一圈，损伤就更严重一分。接下来怎么办，取决于螺栓是否仍在转动。</p><p>如果螺母仍在转动，缓慢地把它退回一小段，清除螺纹上的碎屑和残留物，检查它，涂上新的润滑剂，然后以更慢、更平稳的动作再试。只有轻微划痕的螺纹，往往能恢复，连接可以完成。标记该紧固件及其批次，以便复查。如果螺母不动，或者螺纹出现明显的撕裂，不要硬来。螺纹已经损坏，这一对必须当作废品处理。</p><p>如果必须拆除已咬死的一对，选择有限，并取决于操作空间。渗透液和温和加热有时有帮助，但对不锈钢加热必须小心，并且在附近有镀层、塑料或敏感结构的地方不适用。用破螺母器或砂轮工具切开螺母，往往是最干净的办法，然后更换两个构件。更换一对的成本，与损坏螺栓孔或再去一次高空作业地点的成本相比微不足道。请记录被切开的东西、位置和批次。</p><p>同样明智的是问一问，这次失败对整个工作说明了什么。一百对中有一对咬死，可能是运气不好的紧固件，但同一区域或同一纸箱中出现一簇，则说明批次、润滑剂、工具或方法有问题。停下来，复查，并在继续之前改变方法。暂停工作，寻找原因，因为同样的原因会在后面的连接中重复出现。如果证据指向产品，请把批号和照片发给我们，我们会复查批次记录和尺寸报告，并直截了当地告诉你我们的发现。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply for stainless fasteners",
+        "zh": "我们为不锈钢紧固件提供什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report. For stainless orders, state the grade and property class of both the bolt and the nut, and tell us if the joint will be opened again, so that we can discuss pairings. We do not claim third-party certification for our goods, we do not name any customer or project, and we do not promise delivery dates.</p><p>We give no torque values and no lubricant recommendations here, because they depend on the size, the grade and the specification. If you have a recurring galling problem, send us photographs of the damaged threads, the batch number and a description of how the fasteners were assembled, and we will respond with what the evidence suggests.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告。对于不锈钢订单，请写明螺栓和螺母的牌号和性能等级，并告诉我们该连接是否会再次拆开，以便我们讨论搭配。我们不对我们的产品声称任何第三方认证，不点名任何客户或项目，也不承诺交货日期。</p><p>我们在这里不给出扭矩值，也不推荐润滑剂，因为它们取决于规格、牌号和规格书。如果你有反复出现的咬死问题，请把损坏螺纹的照片、批号和紧固件如何装配的说明发给我们，我们会根据证据给出回应。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Stainless galling: frequently asked questions",
+        "zh": "不锈钢咬死：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what buyers, engineers and fitters most often ask about seized stainless fasteners. They describe method only and state no torque values, lubricant brands or prices.</p>",
+        "zh": "<p>下面的回答涵盖了买家、工程师和安装工对咬死的不锈钢紧固件最常提出的问题。它们只描述方法，不涉及扭矩值、润滑剂品牌或价格。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Is a seized stainless bolt rusted?",
+            "zh": "咬死的不锈钢螺栓是生锈了吗？"
+          },
+          "a": {
+            "en": "Usually not. It is galling, an adhesive wear in which the thread surfaces tear and weld together under load and sliding.",
+            "zh": "通常不是。它是咬死，一种粘着磨损，螺纹表面在载荷和滑动下撕裂并焊在一起。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why does stainless gall more than carbon steel?",
+            "zh": "为什么不锈钢比碳钢更容易咬死？"
+          },
+          "a": {
+            "en": "Its protective oxide film is rubbed away during sliding, the bare metal adheres, and its low heat conduction lets the contact heat up. Austenitic grades are soft and work-harden at the contact.",
+            "zh": "它的保护性氧化膜在滑动中被磨掉，裸金属粘着，而它较低的导热性使接触处升温。奥氏体牌号较软，并在接触处加工硬化。"
+          }
+        },
+        {
+          "q": {
+            "en": "What is the most common assembly mistake?",
+            "zh": "最常见的装配错误是什么？"
+          },
+          "a": {
+            "en": "Using a high-speed impact tool. The heat of fast sliding is the commonest trigger of seizure, so run nuts on by hand and tighten slowly and steadily.",
+            "zh": "使用高速冲击工具。快速滑动产生的热量是咬死最常见的诱因，所以先用手旋上螺母，然后缓慢而平稳地拧紧。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should I do at the first sign of tightness?",
+            "zh": "一出现发紧的迹象应该怎么办？"
+          },
+          "a": {
+            "en": "Stop, back off a little, clean, inspect, re-lubricate and try again more slowly. If the thread is visibly torn, do not force it and treat the pair as scrap.",
+            "zh": "停下，稍微退回，清洁、检查、重新润滑，然后更慢地再试。如果螺纹明显撕裂，不要硬来，把这一对当作废品。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give torque values or lubricant recommendations?",
+            "zh": "你们提供扭矩值或润滑剂推荐吗？"
+          },
+          "a": {
+            "en": "No. They depend on size, grade and the engineer's specification. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不提供。它们取决于规格、牌号和工程师的规格书。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For grades, read <a href=\"/en/industry/stainless-steel-fasteners-304-316/\">the 304 and 316 stainless steel fasteners guide</a>. For lubrication, read <a href=\"/en/industry/fastener-lubrication-thread-locking-guide/\">the lubrication and thread locking guide</a>. For torque, read <a href=\"/en/industry/bolt-tightening-torque-guide/\">the bolt tightening torque guide</a>.</p>",
+        "zh": "<p>关于牌号，请阅读<a href=\"/en/industry/stainless-steel-fasteners-304-316/\">304和316不锈钢紧固件指南</a>。关于润滑，请阅读<a href=\"/en/industry/fastener-lubrication-thread-locking-guide/\">润滑与螺纹锁固指南</a>。关于扭矩，请阅读<a href=\"/en/industry/bolt-tightening-torque-guide/\">螺栓拧紧扭矩指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "stainless-steel-fasteners",
+    "threaded-rods",
+    "washers"
+  ],
+  "relatedArticles": [
+    "stainless-steel-fasteners-304-316",
+    "fastener-lubrication-thread-locking-guide",
+    "bolt-tightening-torque-guide"
+  ],
+  "cta": {
+    "text": {
+      "en": "Seeing galling on site? Send photos, the batch number and how the fasteners were assembled and we will review the lot records.",
+      "zh": "现场出现咬死？把照片、批号和装配方式发给我们，我们会复查批次记录。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
