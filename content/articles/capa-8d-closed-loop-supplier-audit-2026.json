@@ -1,0 +1,187 @@
+{
+  "slug": "capa-8d-closed-loop-supplier-audit-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-industrial-1.jpg",
+  "imageAlt": {
+    "en": "An auditor reviewing corrective action records and floor documents beside a production line",
+    "zh": "审核员在生产线旁查阅纠正措施记录和车间文件"
+  },
+  "title": {
+    "en": "CAPA and 8D Closed-Loop Audit of Fastener Suppliers",
+    "zh": "供应商 CAPA / 8D 闭环审核怎么做",
+    "es": "Auditoría de cierre de ciclo CAPA y 8D de proveedores de fijaciones",
+    "fr": "Audit de boucle fermée CAPA et 8D des fournisseurs de fixations",
+    "pt": "Auditoria de ciclo fechado CAPA e 8D de fornecedores de fixadores",
+    "ar": "تدقيق إغلاق الحلقة CAPA و8D لدى موردي المثبتات",
+    "ru": "Аудит замкнутого цикла CAPA и 8D у поставщиков крепежа",
+    "ja": "ファスナー供給者のCAPA・8D閉ループ監査",
+    "de": "CAPA- und 8D-Regelkreis beim Schraubenlieferanten auditieren",
+    "hi": "फास्टनर आपूर्तिकर्ता के CAPA और 8D क्लोज़्ड-लूप का ऑडिट"
+  },
+  "description": {
+    "en": "How to audit a supplier's CAPA or 8D loop: problem description, temporary versus permanent action, root cause, effectiveness evidence, recurrence and spotting template reports.",
+    "zh": "如何审核供应商的 CAPA / 8D 闭环：问题描述（5W2H）、临时与永久措施、根因判定、有效性验证看什么数据、复发与横向展开，以及如何识别样板 8D。只讲流程与判据。",
+    "es": "Cómo auditar el ciclo CAPA u 8D de un proveedor: descripción del problema, acción temporal frente a permanente, causa raíz, evidencia de eficacia, recurrencia y cómo detectar informes de plantilla.",
+    "fr": "Comment auditer la boucle CAPA ou 8D d'un fournisseur : description du problème, action provisoire et permanente, cause racine, preuves d'efficacité, récurrence et repérage des rapports modèles.",
+    "pt": "Como auditar o ciclo CAPA ou 8D de um fornecedor: descrição do problema, ação temporária e permanente, causa raiz, evidência de eficácia, recorrência e deteção de relatórios de modelo.",
+    "ar": "كيف تدقق حلقة CAPA أو 8D لدى المورد: وصف المشكلة، والإجراء المؤقت مقابل الدائم، وتحديد السبب الجذري، وأدلة الفعالية، وتكرار المشكلة، وكشف التقارير النمطية.",
+    "ru": "Как проверять цикл CAPA или 8D поставщика: описание проблемы, временные и постоянные меры, определение первопричины, доказательства эффективности, повторение и признаки шаблонных отчётов.",
+    "ja": "供給者のCAPA／8Dの閉ループを監査する方法：問題記述、暫定処置と恒久処置、真因の判断、有効性の証拠、再発防止、ひな形だけの報告の見抜き方。",
+    "de": "So auditieren Sie den CAPA- oder 8D-Regelkreis eines Lieferanten: Problembeschreibung, Sofort- und Dauermaßnahmen, Ursachenbewertung, Wirksamkeitsnachweis, Wiederholung und Erkennen von Schablonenberichten.",
+    "hi": "आपूर्तिकर्ता के CAPA या 8D लूप का ऑडिट कैसे करें: समस्या विवरण, अस्थायी बनाम स्थायी कार्रवाई, मूल कारण का निर्णय, प्रभावशीलता के प्रमाण, पुनरावृत्ति और टेम्पलेट रिपोर्ट की पहचान।"
+  },
+  "metaDescription": {
+    "en": "Problem statement, containment versus permanent action, root cause judgement, effectiveness evidence and spotting a template 8D in a supplier audit.",
+    "zh": "问题描述、临时与永久措施、根因判定、有效性证据，以及审核供应商时如何识别样板 8D：只讲流程与判据，不含统计数值。",
+    "es": "Enunciado del problema, contención frente a acción permanente, causa raíz, evidencia de eficacia y cómo detectar un 8D de plantilla al auditar a un proveedor.",
+    "fr": "Énoncé du problème, confinement et action permanente, cause racine, preuves d'efficacité et repérage d'un 8D modèle lors de l'audit d'un fournisseur.",
+    "pt": "Descrição do problema, contenção e ação permanente, causa raiz, evidência de eficácia e como detetar um 8D de modelo ao auditar um fornecedor.",
+    "ar": "وصف المشكلة، والاحتواء مقابل الإجراء الدائم، والسبب الجذري، وأدلة الفعالية، وكيفية كشف تقرير 8D نمطي عند تدقيق المورد.",
+    "ru": "Формулировка проблемы, локализация и постоянные меры, определение первопричины, доказательства эффективности и как распознать шаблонный 8D при аудите поставщика.",
+    "ja": "問題記述、封じ込めと恒久処置、真因の判断、有効性の証拠、そして供給者監査でひな形だけの8Dを見抜く方法。",
+    "de": "Problemformulierung, Eindämmung und Dauermaßnahme, Ursachenbewertung, Wirksamkeitsnachweis und Erkennen eines Schablonen-8D beim Lieferantenaudit.",
+    "hi": "समस्या विवरण, रोकथाम बनाम स्थायी कार्रवाई, मूल कारण निर्णय, प्रभावशीलता के प्रमाण और आपूर्तिकर्ता ऑडिट में टेम्पलेट 8D की पहचान।"
+  },
+  "keywords": "CAPA 8D supplier audit, corrective action fasteners, 8D report review, root cause analysis supplier, effectiveness verification, template 8D red flags",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "A closed loop is a claim that can be checked",
+        "zh": "闭环是一个可以被核查的说法"
+      },
+      "body": {
+        "en": "<p>Every supplier says it handles problems. Few can show it. When a delivery goes wrong, the supplier replies with a report, usually called an 8D or a corrective and preventive action report, and abbreviated CAPA. The report arrives, the buyer reads it, and the matter is declared closed. Months later the same defect turns up again, in another lot, with a new report that reads almost the same as the last.</p><p>The report is not the problem. A report is only a document, and documents can be written to satisfy a reader rather than to fix a cause. What matters is whether the loop actually closed: whether the problem was described precisely, contained, traced to a cause that the evidence supports, corrected in a way that removes that cause, shown to work, and prevented from recurring elsewhere. Each of those steps leaves evidence, and an audit is the occasion to look for it.</p><p>This guide is for a buyer or auditor who receives these reports and must decide whether to believe them. It covers how a problem should be described, the difference between temporary and permanent measures, how root cause is judged using the five factors of people, machine, material, method and environment together with measurement, what evidence shows that a fix worked, how recurrence and wider spread are handled, and how to recognise a template report that has been filled in to close a case.</p><p>It gives no statistical values and no day counts for response times. Those belong in the agreement between you and your supplier, and a number copied from an article suits nobody. What it offers is a way of reading a report and of asking for the evidence behind it. Our failure analysis guide explains how to protect samples when a failure occurs, and this guide picks up when the supplier answers.</p>",
+        "zh": "<p>每一家供应商都说自己会处理问题，很少有人能证明。当一次交货出了问题，供应商用一份报告回复，通常称为 8D 或纠正与预防措施报告，缩写为 CAPA。报告到了，采购方读完，事情被宣布结案。几个月后，同样的缺陷又出现在另一个批次中，附带一份读起来与上一份几乎一样的新报告。</p><p>问题不在报告本身。报告只是一份文件，而文件可以是为了让读者满意而写，而不是为了解决原因。重要的是，闭环是否真的闭合了：问题是否被精确描述、被围堵、被追溯到证据所支持的原因、以一种消除该原因的方式被纠正、被证明有效，并被阻止在其他地方重现。每一步都会留下证据，而审核就是去寻找它的机会。</p><p>本文写给收到这类报告、必须决定是否相信它们的采购方或审核员。内容涵盖如何描述问题、临时措施与永久措施的区别、如何用人、机、料、法、环五个因素再加测量来判断根本原因、什么证据表明纠正措施有效、复发与横向展开如何处理，以及如何识别为了结案而填写的模板式报告。</p><p>本文不给出统计数值，也不给出响应时间的天数。这些属于您与供应商之间的约定，从文章里抄来的数字对谁都不合适。本文提供的是阅读报告以及索要其背后证据的方法。我们的失效分析指南说明了失效发生时如何保护样品，而本文从供应商作出答复时开始。</p>"
+      }
+    },
+    {
+      "id": "problem-description",
+      "heading": {
+        "en": "Describing the problem: 5W2H and the discipline of facts",
+        "zh": "描述问题：5W2H 与事实的纪律"
+      },
+      "body": {
+        "en": "<p>A corrective action can be no better than the problem statement it starts from. A vague description produces a vague fix. The 5W2H method asks seven questions, and a report that cannot answer them has not yet understood the problem.</p><h3>The seven questions</h3><ul><li>What is wrong? The defect, named precisely, with the standard or drawing it departs from.</li><li>Where was it found? At receipt, in assembly, in service, in which location, on which line.</li><li>When was it found, and when was it made? Detection date and production date or lot are different facts.</li><li>Who found it? The inspector, the assembler, the end user, and who confirmed it.</li><li>Why is it a problem? The effect on function, safety, schedule or cost.</li><li>How was it found? By which method, gauge or test, so that the finding can be repeated.</li><li>How many are affected? The quantity found, the quantity checked, and the quantity at risk.</li></ul><h3>Facts, not conclusions</h3><p>A good statement describes what was observed. It does not state the cause. Writing operator error or machine fault in the problem description closes the question before it is investigated.</p><h3>Scope and boundaries</h3><p>A precise description also says what is not affected. Which lots are known good, how that was shown, and which are unknown. The boundary of the problem sets the size of the containment.</p><h3>Evidence attached</h3><p>Photographs with scale, gauge readings, the failed part, the lot records, the label. Our traceability guides explain how the lot number links them. A report with no evidence attached is a story.</p><h3>What to look for as a reader</h3><ul><li>Does the statement match the buyer's own complaint, using the same terms?</li><li>Is the quantity consistent with the delivery documents?</li><li>Does the report distinguish detection from occurrence?</li><li>Does it avoid blaming a person or a department in the description?</li></ul><p>If the supplier's problem statement differs from the buyer's complaint, resolve that first. Two sides working on two different problems will never close the loop.</p>",
+        "zh": "<p>纠正措施的质量，不会超过它所依据的问题陈述。含糊的描述产生含糊的纠正。5W2H 方法提出七个问题，一份答不出这些问题的报告，说明还没有理解问题。</p><h3>七个问题</h3><ul><li>什么出了问题？缺陷，用精确的名称，并说明它偏离了哪个标准或图纸。</li><li>在哪里发现？在收货时、装配中、使用中，哪个位置、哪条线。</li><li>何时发现，何时生产？发现日期与生产日期或批次是不同的事实。</li><li>谁发现的？检验员、装配工、最终用户，以及谁确认的。</li><li>为什么是问题？对功能、安全、进度或成本的影响。</li><li>如何发现的？用什么方法、量规或试验，使发现可以重复。</li><li>多少受影响？发现的数量、检查的数量，以及处于风险中的数量。</li></ul><h3>事实，而不是结论</h3><p>好的陈述描述的是观察到的现象，不陈述原因。在问题描述中写“操作失误”或“设备故障”，等于在调查之前就把问题关上了。</p><h3>范围与边界</h3><p>精确的描述还要说明什么没有受到影响：哪些批次已知良好、如何证明的，哪些尚不清楚。问题的边界决定了围堵的规模。</p><h3>附上证据</h3><p>带比例尺的照片、量规读数、失效零件、批次记录、标签。我们的可追溯性指南说明了批号如何把它们联系起来。没有附带证据的报告，只是一个故事。</p><h3>作为读者要看什么</h3><ul><li>陈述是否与采购方自己的投诉相符，使用相同的术语？</li><li>数量是否与交货文件一致？</li><li>报告是否区分了发现与发生？</li><li>描述中是否避免了指责某个人或某个部门？</li></ul><p>如果供应商的问题陈述与采购方的投诉不同，要先解决这一点。双方在两个不同的问题上工作，永远无法闭环。</p>"
+      }
+    },
+    {
+      "id": "containment-permanent",
+      "heading": {
+        "en": "Temporary and permanent measures are not the same thing",
+        "zh": "临时措施与永久措施的区别"
+      },
+      "body": {
+        "en": "<p>A report often lists many actions and calls them all corrective. They belong to two different kinds, and confusing them is the commonest way to close a case without fixing it.</p><h3>Containment, the temporary measure</h3><p>Containment protects the customer and the supply while the cause is still being sought. Examples: stopping shipment of the suspect lot, sorting the stock held at the plant and at the customer, inspecting or re-inspecting the affected product, replacing the delivered goods, or adding a temporary check. Containment does not remove the cause. When it is lifted, the problem can return.</p><p>What a reader looks for:</p><ul><li>Which lots and locations were covered, and how the boundary was set.</li><li>Who did the sorting, by what method and with which gauge, and what they found.</li><li>What happened to the rejected product: scrapped, reworked or held, and how it was identified so that it could not re-enter supply.</li><li>When containment started and when it will end, and what condition ends it.</li></ul><h3>Permanent corrective action</h3><p>This changes the process so that the cause cannot act again. Examples: a tooling change, a revised setting or its control, a changed supplier of material, a new check built into the process, a modified instruction with training, a change in the design of a fixture. A permanent action addresses the cause in the report. If the cause is a worn die and the action is retrain the operator, the action does not match.</p><p>Test the link</p><ul><li>For each action, which cause does it address?</li><li>Does it remove the cause, or only improve the chance of detecting the result?</li><li>Is it a change to the system, or an instruction to people to be more careful?</li></ul><p>Instructions alone rarely hold. A change that depends on someone remembering is weaker than one that makes the error difficult.</p><h3>Preventive action</h3><p>Addresses similar causes elsewhere, before they cause a problem. It is a separate item from correction and is covered below under horizontal deployment.</p><h3>Dates and owners</h3><p>Each action should carry a named owner and a completion date, and a record of whether it was done. We do not state time limits, because they are agreed between the parties.</p><h3>A common failure</h3><p>The report lists containment in detail and permanent action in a sentence. The loop has not closed, only the shipment has been protected.</p>",
+        "zh": "<p>一份报告常常列出许多措施，并把它们都称为纠正措施。它们属于两种不同的类型，混淆它们，是在没有解决问题的情况下结案的最常见方式。</p><h3>围堵，即临时措施</h3><p>围堵在寻找原因期间保护客户和供应。例子：停止发运可疑批次、分选工厂和客户处的库存、检验或复检受影响的产品、更换已交付的货物，或增加一项临时检查。围堵并不消除原因。一旦解除，问题可能重现。</p><p>读者要看什么：</p><ul><li>涵盖了哪些批次和位置，边界是如何设定的。</li><li>谁做了分选、用什么方法、什么量规，发现了什么。</li><li>被拒收的产品怎么处理了：报废、返工还是扣留，以及如何标识使其无法重新进入供应。</li><li>围堵何时开始、何时结束，以及什么条件使其结束。</li></ul><h3>永久纠正措施</h3><p>它改变过程，使原因无法再次起作用。例子：更换模具、修订某项设定或对其的控制、更换材料供应商、在过程中加入新的检查、修改作业指导并培训，或者改变夹具的设计。永久措施针对的是报告中的原因。如果原因是模具磨损，而措施是“重新培训操作员”，措施与原因就不匹配。</p><p>检验这种联系</p><ul><li>对每一项措施，它针对哪个原因？</li><li>它是消除了原因，还是只是提高了发现结果的可能性？</li><li>它是对系统的更改，还是要求人们更加小心的指示？</li></ul><p>单靠指示很少能持久。依赖某人记得的更改，比使错误难以发生的更改要弱。</p><h3>预防措施</h3><p>针对别处类似的原因，在它们引起问题之前就处理。它与纠正是不同的条目，在下面的横向展开中说明。</p><h3>日期与负责人</h3><p>每项措施都应带有具名的负责人和完成日期，并记录是否已经完成。我们不给出时限，因为时限由双方约定。</p><h3>一种常见的失败</h3><p>报告把围堵写得很详细，而把永久措施写成一句话。闭环并没有闭合，只是这一票货得到了保护。</p>"
+      }
+    },
+    {
+      "id": "root-cause",
+      "heading": {
+        "en": "Judging the root cause",
+        "zh": "判断根本原因"
+      },
+      "body": {
+        "en": "<p>Root cause is the heart of the report, and the part most often written to order. A real root cause is the thing that, if removed, stops the problem from happening again. A plausible-sounding cause that was never tested is only a guess.</p><h3>The five factors and measurement</h3><p>A thorough analysis looks across people, machine, material, method and environment, and adds measurement, since the means of checking can itself be wrong.</p><ul><li>People: training, instruction, workload, fatigue. Look at the system the person worked in before the person.</li><li>Machine: wear, setting, maintenance, tooling condition.</li><li>Material: the steel, the coating chemicals, packaging, incoming lots.</li><li>Method: the procedure, its clarity, whether it was followed and whether it was adequate.</li><li>Environment: temperature, humidity, cleanliness, storage.</li><li>Measurement: the gauge, its calibration, the method, the person reading it. Our gauge guide explains how this fails.</li></ul><h3>Whys, not a single answer</h3><p>A useful technique asks why repeatedly. The thread was out of tolerance. Why? The die had worn. Why was the wear not noticed? Because the check was done only at start-up. Why only then? Because the instruction did not require a mid-run check. The last answer, a gap in the system, is nearer to the root than the first.</p><h3>Testing the cause</h3><ul><li>Does the cause explain every observed feature of the defect, including where and when it occurred?</li><li>Does it explain why it did not occur on other lots?</li><li>Was it confirmed by an experiment, a measurement or a reproduction, rather than assumed?</li><li>Is there a second cause that explains why the defect escaped detection? A defect has two causes: why it occurred and why it was not caught.</li></ul><h3>Red flags</h3><ul><li>Operator error as the sole root cause, with no question about why the system allowed it.</li><li>A cause that cannot be tested.</li><li>A cause that conveniently lies outside the supplier's control, such as an upstream supplier, with no evidence or follow-up.</li><li>The same root cause in successive reports on different problems.</li><li>No mention of why detection failed.</li></ul><h3>What a good section contains</h3><p>The analysis method, the data examined, the causes considered and ruled out, the tests done, and the conclusion that remains. Ruled-out causes are as informative as the one chosen.</p>",
+        "zh": "<p>根本原因是报告的核心，也是最常被“按需”写出来的部分。真正的根本原因，是那个一旦消除就能阻止问题再次发生的东西。一个听起来合理却从未经过检验的原因，只是猜测。</p><h3>五个因素与测量</h3><p>全面的分析要从人、机、料、法、环五个方面查看，并加上测量，因为检查的手段本身也可能出错。</p><ul><li>人：培训、作业指导、工作负荷、疲劳。先看这个人所处的系统，再看这个人。</li><li>机：磨损、设定、维护、模具状态。</li><li>料：钢材、涂层化学品、包装、入厂批次。</li><li>法：程序、其清晰度、是否被遵守、是否足够。</li><li>环：温度、湿度、清洁度、存放。</li><li>测量：量规、其校准、方法、读数的人。我们的量规指南说明了这方面是如何出错的。</li></ul><h3>追问为什么，而不是单一答案</h3><p>一种有用的技术是反复追问为什么。螺纹超差，为什么？模具磨损了。为什么没发现磨损？因为只在开机时检查。为什么只在那时？因为作业指导没有要求中途检查。最后的答案，即系统中的一处缺口，比第一个答案更接近根源。</p><h3>检验这个原因</h3><ul><li>它能否解释缺陷的每一个被观察到的特征，包括它发生的位置和时间？</li><li>它能否解释为什么没有发生在其他批次？</li><li>它是通过实验、测量或再现得到确认的，还是被假定的？</li><li>是否还有第二个原因，解释为什么缺陷没有被发现？一个缺陷有两个原因：为什么发生，以及为什么没有被拦住。</li></ul><h3>危险信号</h3><ul><li>把操作失误作为唯一的根本原因，而不追问为什么系统允许它发生。</li><li>无法检验的原因。</li><li>方便地落在供应商控制之外的原因，例如上游供应商，却没有证据或后续跟进。</li><li>在针对不同问题的连续报告中出现相同的根本原因。</li><li>没有提及检测为什么失败。</li></ul><h3>好的章节包含什么</h3><p>分析方法、检查的数据、考虑并排除的原因、做过的试验，以及剩下的结论。被排除的原因与被选中的原因同样有信息量。</p>"
+      }
+    },
+    {
+      "id": "effectiveness",
+      "heading": {
+        "en": "Verifying effectiveness: what data to look at",
+        "zh": "有效性验证：看什么数据"
+      },
+      "body": {
+        "en": "<p>A corrective action is not complete until it has been shown to work. This is the step most often skipped, because the answer takes time and the report is due now.</p><h3>What counts as evidence</h3><ul><li>Production records after the change showing the defect did not recur, covering enough output and enough time to be meaningful. We give no figures, because the amount depends on the product and the rate of the defect.</li><li>Inspection and gauge records for lots made after the action, compared with those before it.</li><li>Evidence that the change was actually made: the revised instruction in use on the floor, the new tool in the machine, the added check being recorded.</li><li>Results from the buyer's own incoming inspection of later deliveries.</li><li>Where the cause was tested by experiment, the repeat of that experiment under the new condition.</li></ul><h3>What does not count</h3><ul><li>A statement that the action has been implemented, with no record.</li><li>A single good lot following a defect that occurred in one lot in many. Absence of a defect in one sample says little if the defect is intermittent.</li><li>Reassurance, such as the operators have been told.</li><li>A re-inspection that uses the same weak method that missed the defect the first time.</li></ul><h3>Define success in advance</h3><p>When the action is chosen, agree what result would show it worked. Success defined after the data is in drifts to whatever the data shows.</p><h3>Look at the detection too</h3><p>If the problem escaped because a check failed, the effectiveness review includes whether the check now works: for example, a deliberately defective sample placed through the check to see if it is caught. Do not do this on live product without agreement.</p><h3>Follow-up and closure</h3><p>Closure is a decision, with a date and a name, made after the evidence. A report can be marked provisionally closed pending data, then fully closed. Record the verification and the person who accepted it.</p><h3>Time</h3><p>Verification needs production to happen. Production time commonly falls in a range of 15 to 20 or 20 to 30 days depending on the item and finish, so evidence from new lots does not appear overnight. Plan for that, and do not accept closure before there is something to look at. These are planning ranges, not promises.</p>",
+        "zh": "<p>纠正措施在被证明有效之前，就不算完成。这一步最常被跳过，因为答案需要时间，而报告现在就要交。</p><h3>什么算证据</h3><ul><li>变更之后的生产记录，显示缺陷没有再次出现，并涵盖足够的产量和足够的时间以具有意义。我们不给出数字，因为数量取决于产品和缺陷的发生率。</li><li>措施之后所生产批次的检验和量规记录，与措施之前的比较。</li><li>变更确实已经实施的证据：车间里在用的修订后的作业指导、装在机器上的新工具、被记录的新增检查。</li><li>买方自己对后续交货进行进货检验的结果。</li><li>当原因是通过实验检验的，则在新条件下重复该实验的结果。</li></ul><h3>什么不算</h3><ul><li>一句措施已经实施的声明，却没有记录。</li><li>在许多批次中只在一个批次出现的缺陷之后，出现的一个良好批次。如果缺陷是间歇性的，一个样品没有缺陷并不能说明什么。</li><li>安抚性的话，例如“已经告诉操作员了”。</li><li>使用第一次漏掉缺陷的同一种薄弱方法进行的复检。</li></ul><h3>事先定义成功</h3><p>在选择措施的时候，就约定什么结果表明它有效：哪项指标、什么范围、持续多久。在数据出来之后才定义成功的报告，可能会随数据漂移。</p><h3>也要看检测</h3><p>如果问题是因为检查失效而漏过，有效性审查就包括该检查现在是否有效：例如把一个故意制造缺陷的样品放过检查，看是否被发现。未经同意，不要在在线产品上这样做。</p><h3>跟进与结案</h3><p>结案是一项决定，有日期和姓名，在证据之后作出。报告可以先标记为暂时结案、等待数据，然后再完全结案。记录验证过程以及接受它的人。</p><h3>时间</h3><p>验证需要生产发生。生产时间通常在 15 至 20 天或 20 至 30 天的范围内，视品项和表面处理而定，所以来自新批次的证据不会一夜之间出现。要为此做计划，并且在没有可看的东西之前不要接受结案。这些是规划范围，不是承诺。</p>"
+      }
+    },
+    {
+      "id": "recurrence-template",
+      "heading": {
+        "en": "Recurrence, horizontal deployment and spotting a template 8D",
+        "zh": "复发、横向展开，以及识别样板 8D"
+      },
+      "body": {
+        "en": "<h3>Preventing recurrence</h3><p>A closed loop includes prevention. The standard questions are:</p><ul><li>Where else could the same cause act: other products, other lines, other plants, other partners?</li><li>Which documents change: the control plan, the instruction, the drawing, the training record, the audit checklist?</li><li>Was a similar report written before? A repeated cause means the earlier action was not effective or not extended.</li><li>Has what was learned reached the people who need it?</li></ul><p>This is horizontal deployment. A report that fixes one die and never asks about the others has fixed one die. Ask for a list of the other items checked, and what was found.</p><h3>The audit sample</h3><p>In an audit, choose a closed report and trace it, rather than reading the polished summary.</p><ul><li>Ask for the evidence behind each action.</li><li>Ask to see the changed instruction on the floor.</li><li>Ask to see the record that shows the check being done.</li><li>Ask to see the later lots and their inspection data.</li><li>Ask who accepted the closure.</li></ul><p>Do this for a report you select, not one the supplier prepares.</p><h3>Signs of a template report</h3><ul><li>The same wording appears across different problems, with only the nouns changed.</li><li>Root cause and action are generic: operator carelessness, retrained staff, increased inspection.</li><li>No photographs, data or lot numbers, or the same photographs reused.</li><li>All actions have the same completion date, often just before the response was due.</li><li>The problem statement is shorter than the list of actions.</li><li>Closure is declared with no verification data.</li><li>The report never mentions why detection failed.</li><li>Nothing is ever attributed to the supplier's system. Every cause is a person or a partner.</li><li>The report is perfectly tidy, with no ruled-out causes and no open points.</li></ul><h3>Escalation</h3><p>If the same defect keeps returning, move from reports to a visit: watch the process, look at the records and agree the actions in person. Our factory audit guide describes what to look at, and our supplier line-change guide describes the signs of work moving elsewhere.</p><h3>Keep a log</h3><p>Record each report, the cause given, the action and whether the problem returned. Over time the log tells you which suppliers close loops and which close files.</p>",
+        "zh": "<h3>防止复发</h3><p>闭合的环包含预防。标准问题有：</p><ul><li>同样的原因还可能在哪里起作用：其他产品、其他生产线、其他工厂、其他合作方？</li><li>哪些文件需要变更：控制计划、作业指导、图纸、培训记录、审核检查表？</li><li>以前是否写过类似的报告？重复出现的原因，意味着先前的措施无效或没有推广。</li><li>学到的东西是否已经传达给需要的人？</li></ul><p>这就是横向展开。只修了一个模具、从不问其他模具的报告，只修了一个模具。要求提供所检查的其他品项的清单，以及发现了什么。</p><h3>审核抽样</h3><p>在审核中，选一份已结案的报告并追溯它，而不是读那份精心整理的摘要。</p><ul><li>索要每项措施背后的证据。</li><li>要求在车间里看到修改后的作业指导。</li><li>要求看到显示检查正在进行的记录。</li><li>要求看到后续批次及其检验数据。</li><li>询问是谁接受了结案。</li></ul><p>对您自己选的报告这样做，而不是供应商准备好的那一份。</p><h3>样板报告的迹象</h3><ul><li>不同的问题使用相同的措辞，只换了名词。</li><li>根本原因和措施很笼统：操作员粗心、重新培训员工、加强检验。</li><li>没有照片、数据或批号，或者重复使用同样的照片。</li><li>所有措施的完成日期都相同，往往就在答复到期之前。</li><li>问题陈述比措施清单还短。</li><li>宣布结案，却没有验证数据。</li><li>报告从不提及检测为什么失败。</li><li>从不把任何事归因于供应商的系统，每个原因都是某个人或某个合作方。</li><li>报告整洁得完美，没有被排除的原因，也没有未决事项。</li></ul><h3>升级</h3><p>如果同一缺陷不断重现，就从看报告转为实地访问：观察过程、查看记录并当面商定措施。我们的工厂审核指南说明了应当看什么，我们关于识别换线的指南说明了工作被转移到别处的迹象。</p><h3>保留日志</h3><p>记录每份报告、所给出的原因、措施以及问题是否重现。随着时间推移，日志会告诉您哪些供应商在闭环，哪些只是在关档案。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>When a buyer reports a problem, we start from the records: the lot number on the carton, the mill test certificate, the dimensional inspection report and the production record we hold. We describe what we found as observations first and conclusions second, say which steps were in our own production and which were done by a partner, and tell you what we do not yet know. We support independent laboratory examination and a sample protocol agreed by both sides.</p><p>We do not give statistical values or time limits in this article, because those belong in the agreement between the parties. We do not treat a report as a replacement for evidence, and we do not close a case until the later lots have been looked at. We do not promise shipping dates, and we do not give prices in articles.</p><p>If you are setting up a supplier audit, a short brief helps us prepare:</p><ul><li>the product and lots concerned;</li><li>the form of report you expect;</li><li>the evidence you wish to see: records, later lot data, floor documents;</li><li>whether a visit or a joint review is wanted.</li></ul><p>Send it with your enquiry and we will confirm what we can show.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>当买方反映问题时，我们从记录入手：纸箱上的批号、材质证明书、尺寸检验报告以及我们持有的生产记录。我们先把所发现的内容作为观察结果来描述，其次才是结论，说明哪些工序在我们自己的生产中完成、哪些由合作方完成，并告诉您我们尚不知道什么。我们支持独立实验室检验，以及双方商定的样品规程。</p><p>本文不给出统计数值或时限，因为这些属于双方之间的约定。我们不把报告当作证据的替代品，在查看过后续批次之前，我们不结案。我们不承诺出货日期，也不在文章中给出价格。</p><p>如果您正在筹划供应商审核，一份简短的说明有助于我们做好准备：</p><ul><li>涉及的产品和批次；</li><li>您期望的报告形式；</li><li>您希望看到的证据：记录、后续批次数据、车间文件；</li><li>是否需要访问或联合评审。</li></ul><p>把它与您的询价一起发给我们，我们会确认可以展示什么。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-failure-analysis-fracture-surface-liability-2026/\">failure analysis and liability guide</a>, the <a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">line change and subcontracting detection guide</a> and the <a href=\"/en/industry/fastener-supplier-verification-checklist/\">supplier verification checklist</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-failure-analysis-fracture-surface-liability-2026/\">失效分析与责任界定指南</a>、<a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">换线与外协识别指南</a>以及<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核实清单</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "washers"
+  ],
+  "relatedArticles": [
+    "fastener-failure-analysis-fracture-surface-liability-2026",
+    "supplier-line-change-subcontracting-detection-2026",
+    "fastener-supplier-verification-checklist"
+  ],
+  "cta": {
+    "text": {
+      "en": "Setting up a supplier audit? Tell us the product, the lots and the evidence you want to see, and we will confirm what we can show and when.",
+      "zh": "正在筹划供应商审核？告诉我们产品、批次以及您想查看的证据，我们会确认可以展示什么以及何时展示。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

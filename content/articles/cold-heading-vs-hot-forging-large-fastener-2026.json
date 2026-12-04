@@ -1,0 +1,187 @@
+{
+  "slug": "cold-heading-vs-hot-forging-large-fastener-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/africa-factory-1.jpg",
+  "imageAlt": {
+    "en": "A multi-station forming machine producing bolt blanks beside containers of headed parts waiting for threading",
+    "zh": "多工位成形机生产螺栓坯件，旁边是等待搓丝的已镦头零件容器"
+  },
+  "title": {
+    "en": "Cold Heading vs Hot Forging for Large Fasteners",
+    "zh": "冷镦与热锻的工艺边界：大规格与异形紧固件怎么选",
+    "es": "Estampado en frío frente a forja en caliente en fijaciones grandes",
+    "fr": "Frappe à froid ou forge à chaud pour les grosses fixations",
+    "pt": "Estampagem a frio ou forja a quente em fixadores grandes",
+    "ar": "الطرق على البارد مقابل الحدادة على الساخن للمثبتات الكبيرة",
+    "ru": "Холодная высадка или горячая ковка для крупного крепежа",
+    "ja": "冷間圧造と熱間鍛造：大型・異形ファスナーの選び方",
+    "de": "Kaltstauchen oder Warmschmieden bei großen Verbindungselementen",
+    "hi": "बड़े फास्टनर के लिए कोल्ड हेडिंग बनाम हॉट फोर्जिंग"
+  },
+  "description": {
+    "en": "Where cold heading ends and hot forging begins: size range, tooling and equipment, surface and grain flow, head defects, choosing for large and special parts, and matching later processes.",
+    "zh": "冷镦与热锻的工艺边界：规格与形变能力、模具与设备、表面与流线差异、头部成形缺陷、大规格与异形件的取舍逻辑，以及与后续热处理和表面处理的匹配。不含任何工艺数值。",
+    "es": "Dónde termina el estampado en frío y empieza la forja en caliente: rango de tamaños y formas, utillaje y equipos, superficie y fibra, defectos de cabeza, elección para piezas grandes y especiales y encaje con procesos posteriores.",
+    "fr": "Où s'arrête la frappe à froid et où commence la forge à chaud : plage de tailles et de formes, outillage et machines, surface et fibrage, défauts de tête, choix pour pièces grandes et spéciales, enchaînement avec les procédés suivants.",
+    "pt": "Onde termina a estampagem a frio e começa a forja a quente: gama de tamanhos e formas, ferramentas e equipamentos, superfície e fibra, defeitos de cabeça, escolha para peças grandes e especiais e ligação aos processos seguintes.",
+    "ar": "أين ينتهي الطرق على البارد وتبدأ الحدادة على الساخن: نطاق المقاسات والأشكال، والقوالب والمعدات، والسطح وتدفق الألياف، وعيوب الرأس، واختيار القطع الكبيرة والخاصة، وملاءمة العمليات اللاحقة.",
+    "ru": "Где заканчивается холодная высадка и начинается горячая ковка: диапазон размеров и форм, оснастка и оборудование, поверхность и волокно, дефекты головки, выбор для крупных и особых деталей, согласование с последующими операциями.",
+    "ja": "冷間圧造と熱間鍛造の境界：寸法・形状の範囲、金型と設備、表面と鍛流線、頭部成形の欠陥、大型・特殊品の選定、後工程との整合を解説します。",
+    "de": "Wo Kaltstauchen endet und Warmschmieden beginnt: Größen- und Formbereich, Werkzeuge und Maschinen, Oberfläche und Faserverlauf, Kopffehler, Wahl für große und Sonderteile sowie Abstimmung mit Folgeprozessen.",
+    "hi": "कोल्ड हेडिंग कहाँ खत्म होती है और हॉट फोर्जिंग कहाँ शुरू होती है: आकार व रूप की सीमा, टूलिंग और उपकरण, सतह और ग्रेन फ़्लो, हेड दोष, बड़े और विशेष पुर्ज़ों का चयन और बाद की प्रक्रियाओं से मेल।"
+  },
+  "metaDescription": {
+    "en": "Size range, tooling, surface, grain flow and head defects, and how to choose between cold heading and hot forging for large or special fasteners.",
+    "zh": "规格范围、模具、表面、流线、头部缺陷，以及大规格或异形紧固件在冷镦与热锻之间的取舍。不含任何工艺数值。",
+    "es": "Rango de tamaños, utillaje, superficie, fibra, defectos de cabeza y cómo elegir entre estampado en frío y forja en caliente para fijaciones grandes o especiales. Sin valores de proceso.",
+    "fr": "Plage de tailles, outillage, surface, fibrage, défauts de tête et choix entre frappe à froid et forge à chaud pour fixations grandes ou spéciales. Sans valeurs de procédé.",
+    "pt": "Gama de tamanhos, ferramentas, superfície, fibra, defeitos de cabeça e como escolher entre estampagem a frio e forja a quente para fixadores grandes ou especiais. Sem valores de processo.",
+    "ar": "نطاق المقاسات والقوالب والسطح وتدفق الألياف وعيوب الرأس وكيفية الاختيار بين الطرق على البارد والحدادة على الساخن للمثبتات الكبيرة أو الخاصة. دون أرقام العملية.",
+    "ru": "Диапазон размеров, оснастка, поверхность, волокно, дефекты головки и выбор между холодной высадкой и горячей ковкой для крупного или особого крепежа. Без числовых режимов.",
+    "ja": "寸法範囲、金型、表面、鍛流線、頭部欠陥、大型・特殊ファスナーで冷間圧造と熱間鍛造をどう選ぶか。工程の数値は記載しません。",
+    "de": "Größenbereich, Werkzeuge, Oberfläche, Faserverlauf, Kopffehler und die Wahl zwischen Kaltstauchen und Warmschmieden für große oder Sonderteile. Ohne Prozesszahlen.",
+    "hi": "आकार सीमा, टूलिंग, सतह, ग्रेन फ़्लो, हेड दोष और बड़े या विशेष फास्टनर के लिए कोल्ड हेडिंग और हॉट फोर्जिंग के बीच चयन। प्रक्रिया संख्याएँ नहीं।"
+  },
+  "keywords": "cold heading vs hot forging, large bolt forging, fastener head forming defects, grain flow bolts, special shape fastener process, forming route heat treatment coating",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production, exporting under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Two ways to make a head, and why the choice matters to a buyer",
+        "zh": "做出一个头部的两种方式，为什么这个选择对采购方重要"
+      },
+      "body": {
+        "en": "<p>A bolt head is not machined from a bar in most cases. It is formed by pushing metal into shape. There are two broad ways to do that. In cold heading, the steel is formed at room temperature, from wire fed into a machine that cuts a blank and strikes it in a series of dies. In hot forging, the steel is first heated until it is soft, then pressed or hammered into shape in dies. Most small and medium fasteners are cold headed. Large diameters, long heavy shapes and some special heads are hot forged. Between them lie combinations, such as warm forming, that borrow from both.</p><p>A buyer rarely chooses the process directly. The supplier does, based on the part. But the choice leaves marks on what arrives: the surface, the grain pattern under it, the dimensional consistency, the kinds of defect that can occur and the way the part responds to heat treatment and coating. It also decides whether a quotation is plausible. A supplier who offers to cold head a part that is too large for its machines, or to hot forge a part that would normally be cold headed, is telling you something about its capability.</p><p>This guide explains the process boundary: what size and shape range each route suits, what each needs in tooling and equipment, how the surface and the flow of metal differ, which head defects belong to which process, how to decide for large and non-standard parts, and how the process matches the later heat treatment and surface treatment.</p><p>It deliberately gives no temperatures, pressures, press capacities, hardness values or compositions. Those depend on the steel, the part and the plant, and they belong to the supplier's process documents and the product standard. The logic is what a buyer needs, and it is what follows.</p>",
+        "zh": "<p>在大多数情况下，螺栓的头部不是用棒料切削出来的，而是把金属推压成形。做到这一点，有两种大的方式。冷镦，是钢在室温下成形：线材送入机器，被切断成坯料，并在一系列模具中被击打成形。热锻，是钢先被加热到变软，然后在模具中被压制或锤打成形。大多数小型和中型紧固件是冷镦的。大直径、长而重的形状以及一些特殊头型是热锻的。两者之间还有一些组合方式，例如温成形，借用了两者的特点。</p><p>采购方很少直接选择工艺，那是供应商根据零件作出的决定。但这一选择会在到货的产品上留下痕迹：表面、表面下的纤维组织、尺寸的一致性、可能发生的缺陷类型，以及零件对热处理和涂层的反应。它还决定了一份报价是否可信。声称要冷镦一个对其设备而言过大的零件、或把通常冷镦的零件改为热锻的供应商，是在告诉您它的能力情况。</p><p>本文说明工艺的边界：每条路线适合什么尺寸和形状范围、各自需要什么模具和设备、表面和金属流线有何不同、哪些头部缺陷属于哪种工艺、对大规格和非标零件如何取舍，以及工艺如何与后续的热处理和表面处理相匹配。</p><p>本文有意不给出温度、压力、压机能力、硬度值或成分。这些取决于钢材、零件和工厂，属于供应商的工艺文件和产品标准。采购方需要的是逻辑，下面讲的就是逻辑。</p>"
+      }
+    },
+    {
+      "id": "size-shape",
+      "heading": {
+        "en": "Size and deformation capability: which route suits which part",
+        "zh": "规格与形变能力：哪条路线适合哪种零件"
+      },
+      "body": {
+        "en": "<h3>What cold heading does well</h3><p>Cold heading suits parts that can be formed by moderate deformation in a few die strikes: standard bolts, screws, nuts, rivets, studs and many special shapes within the machine's reach. It gives high output with little waste, because the blank is cut from wire to the volume the part needs. It is the economical route for large quantities of small and medium parts, and it is where most roofing screws, self-drilling screws and common structural bolts come from.</p><h3>Where it runs out</h3><ul><li>Size: every machine has a limit on the diameter and the volume of blank it can handle, and a limit on the force it can apply. Large diameters demand machines that few plants have.</li><li>Length: long parts are harder to feed, hold and strike without bending.</li><li>Deformation: a head that needs a large change of shape from a small wire is formed in several stages, and each stage adds work to the steel. Beyond what the steel can accept without cracking, the route fails.</li><li>Material: harder steels and some alloys resist cold forming, and stainless grades work-harden quickly, which limits the shape.</li><li>Complex shapes: undercuts, heavy flanges and unusual profiles may be beyond the dies.</li></ul><h3>What hot forging does well</h3><p>Heating the steel makes it much easier to move, so hot forging reaches large diameters, long and heavy parts, large heads, thick flanges and shapes that need a big change of form in one or two operations. It suits low and medium quantities of large parts, special items and materials that would crack if worked cold.</p><h3>Where it has limits</h3><p>Hot forged parts usually need more stock removal afterwards, such as machining or thread cutting, because dimensional control is looser than in cold forming. Scale forms on the surface at high temperature, and the surface finish and tolerances are generally coarser. The process is slower per piece and uses more energy and labour.</p><h3>The buyer's use of this</h3><p>Ask the supplier which route it proposes for your part, on which equipment, and what the largest part it routinely makes on that equipment looks like. If your part is at or beyond that, ask for evidence such as a sample or a record of a similar part.</p>",
+        "zh": "<h3>冷镦擅长什么</h3><p>冷镦适合在少数几次模具击打中通过适度变形就能成形的零件：标准螺栓、螺钉、螺母、铆钉、双头螺柱，以及设备能力范围内的许多特殊形状。它产量高、浪费少，因为坯料是从线材上按零件所需体积切下来的。它是大批量中小型零件的经济路线，大多数屋面螺钉、自钻螺钉和常见结构螺栓都出自这里。</p><h3>它在哪里到头</h3><ul><li>规格：每台设备对它所能处理的坯料直径和体积都有限制，对所能施加的力也有限制。大直径需要很少有工厂拥有的设备。</li><li>长度：长零件更难送料、夹持和击打而不弯曲。</li><li>形变：需要从细线材发生大幅形状变化的头部，要分几个阶段成形，每个阶段都给钢材增加加工量。超出钢材在不开裂前提下所能接受的程度，这条路线就失败了。</li><li>材料：较硬的钢和一些合金抵抗冷成形，不锈钢牌号则很快加工硬化，从而限制形状。</li><li>复杂形状：倒扣、厚重的法兰和不寻常的轮廓，可能超出模具的能力。</li></ul><h3>热锻擅长什么</h3><p>加热使钢材更容易流动，因此热锻能够达到大直径、长而重的零件、大头部、厚法兰，以及需要在一两道工序中大幅改变形状的零件。它适合中小批量的大零件、特殊品项，以及冷加工会开裂的材料。</p><h3>它的局限</h3><p>热锻件之后通常需要更多的去除余量，例如切削或车螺纹，因为尺寸控制比冷成形更松。高温下表面会生成氧化皮，表面状态和公差一般更粗。这种工艺每件更慢，耗能和人工也更多。</p><h3>采购方如何运用</h3><p>询问供应商为您的零件提出哪条路线、用哪台设备，以及它在该设备上常规生产的最大零件是什么样的。如果您的零件处于或超出这一范围，请要求提供证据，例如样品或类似零件的记录。</p>"
+      }
+    },
+    {
+      "id": "tooling-equipment",
+      "heading": {
+        "en": "Tooling and equipment: what the process asks of the plant",
+        "zh": "模具与设备：工艺对工厂提出什么要求"
+      },
+      "body": {
+        "en": "<p>The process needs equipment, and equipment tells a buyer a good deal about what a supplier can truly do.</p><h3>Cold heading equipment</h3><p>Cold heading uses multi-station formers: machines that cut the blank and move it through several dies in sequence, each station performing one stage of the shaping. The number of stations and the size of the machine set how complex and how large a part can be. A wire is fed from a coil, often straightened and sometimes pre-treated for lubrication. The operation is fast, and a machine runs a large number of parts between adjustments. Thread rolling usually follows as a separate step, and it is not the same as heading.</p><h3>Hot forging equipment</h3><p>Hot forging needs a furnace or induction heater to bring the blank to working condition, and a press or hammer to form it, with dies that withstand heat and repeated impact. Handling hot blanks needs fixtures and often operators, so the line is more labour-intensive. Trimming, cleaning of scale and sometimes straightening follow.</p><h3>Tooling</h3><ul><li>Cold heading dies and punches are precision parts, made from tool materials and shaped for each size and head form. A new item may need new tooling for several stations. Tooling takes time to design, make and prove, and it wears. A supplier with a tooling shop and spare dies can respond faster than one without.</li><li>Hot forging dies are larger, carry the heat and wear quickly at their working surfaces, and are reworked or replaced over time.</li><li>In both processes, the number of stages and the tooling for each are what make a non-standard part costly to start. Our guide on tooling cost ownership explains who pays and who owns the tools. We give no tooling costs here.</li></ul><h3>What to look for on a visit</h3><ul><li>The machines: type, size, condition and how many are available for your size.</li><li>The tool room: whether dies are made and repaired in-house, and whether spare sets exist for common items.</li><li>Wear control: how worn dies are detected and changed, and whether first-off parts are checked after each change.</li><li>Wire and lubrication handling for cold heading, and heating control and scale handling for hot forging.</li><li>How blanks and parts are identified through the line, so lots do not mix. Our traceability guide describes the chain.</li></ul><h3>The honest question</h3><p>Ask: on which machine will you make this part, and is that machine free in the time we need? A plant that cannot name the machine has not planned the job.</p>",
+        "zh": "<p>工艺需要设备，而设备能让采购方对供应商究竟能做什么有相当多的了解。</p><h3>冷镦设备</h3><p>冷镦使用多工位成形机：切断坯料，并依次把它送过若干个模具，每个工位完成成形的一个阶段。工位数量和设备大小，决定了零件能有多复杂、多大。线材从线卷上送入，常常经过矫直，有时还预先做了润滑处理。操作很快，一台设备在两次调整之间能生产大量零件。搓丝通常作为单独的工序紧随其后，它与镦头不是一回事。</p><h3>热锻设备</h3><p>热锻需要加热炉或感应加热器，把坯料加热到工作状态，需要压力机或锻锤成形，还要有能承受高温和反复冲击的模具。处理热坯料需要夹具，通常还需要操作员，所以生产线更依赖人工。随后是切边、清除氧化皮，有时还有校直。</p><h3>模具</h3><ul><li>冷镦的模具和冲头是精密零件，由工具材料制成，按每种规格和头型成形。一个新品项可能需要多个工位的新模具。模具的设计、制造和验证需要时间，并且会磨损。有模具车间和备用模具的供应商，比没有的响应更快。</li><li>热锻模具更大，承受热量，工作表面磨损很快，并且会随时间被修整或更换。</li><li>在两种工艺中，工序阶段数量及每个阶段的模具，使非标零件在起步时成本较高。我们关于模具费用归属的指南说明了谁付费、谁拥有模具。我们在此不给出模具费用。</li></ul><h3>参观时看什么</h3><ul><li>设备：类型、大小、状态，以及有多少台可用于您的规格。</li><li>模具车间：模具是否在厂内制造和修理，常用品项是否有备用模具套。</li><li>磨损控制：磨损的模具如何被发现和更换，更换后首件是否被检查。</li><li>冷镦的线材和润滑处理，以及热锻的加热控制和氧化皮处理。</li><li>坯料和零件在整条线上如何标识，使批次不混。我们的可追溯性指南介绍了这条链。</li></ul><h3>诚实的问题</h3><p>问：这个零件在哪台设备上做，这台设备在我们需要的时间内有空吗？说不出设备的工厂，没有为这项工作做计划。</p>"
+      }
+    },
+    {
+      "id": "surface-flow",
+      "heading": {
+        "en": "Surface condition and grain flow",
+        "zh": "表面状态与金属流线"
+      },
+      "body": {
+        "en": "<h3>Surface</h3><p>Cold formed parts come out of the die with a clean, smooth, dimensionally consistent surface, close to the finished size. That is helpful for coating, because plating and flake coatings follow the surface they are given. Hot forged parts carry scale and a rougher skin, which must be removed by cleaning, blasting or machining before coating. The surface is also where hot forging introduces its own risks, such as scale pressed into the skin, and decarburisation of the outer layer, which our heat treatment audit guide describes.</p><h3>Dimensional consistency</h3><p>Cold heading holds close repeatability over long runs, as long as dies are controlled. Hot forging has more scatter from die wear, thermal effects and scale, and relies more on later machining to reach final dimensions. For parts where head height, bearing face and thread fit must be consistent, the route matters.</p><h3>Grain flow</h3><p>Metal has a fibrous structure from rolling and drawing. When a head is formed by upsetting, the fibres bend to follow the shape of the head and the shank. This continuous flow, well formed, is a source of strength where the head joins the shank, a place of high stress. A head machined from bar cuts across the fibres and loses that advantage. Both cold heading and hot forging produce flow, and a good forging has flow that follows the part, while a poor one can have laps and folds.</p><h3>Where flow goes wrong</h3><ul><li>Folds and laps, where metal folds over itself and leaves a seam.</li><li>Flow lines that run out at a surface, creating a starting point for a crack.</li><li>A sharp transition between head and shank, which concentrates stress.</li><li>Uneven flow from poor billet positioning or die wear.</li></ul><h3>Why a buyer cares</h3><p>These features decide where a fastener is likely to fail under load, and our failure analysis guide shows how fracture surfaces reveal origins. Flow quality is not visible from outside. It can be checked by sectioning and etching a sample, which a supplier can do and report. We give no acceptance limits.</p>",
+        "zh": "<h3>表面</h3><p>冷成形的零件从模具中出来时，表面干净、光滑、尺寸一致，接近成品尺寸。这对涂层有利，因为电镀和片状涂层会顺着所给的表面分布。热锻件带有氧化皮和较粗糙的表皮，在涂覆之前必须通过清理、喷砂或切削去除。表面也是热锻引入自身风险的地方，例如氧化皮被压入表皮，以及外层脱碳，我们的热处理审核指南对此有说明。</p><h3>尺寸一致性</h3><p>只要模具受控，冷镦在长时间生产中能保持很好的重复性。热锻由于模具磨损、热效应和氧化皮，分散度更大，更多依赖后续切削来达到最终尺寸。对于头部高度、支承面和螺纹配合必须一致的零件，路线很重要。</p><h3>金属流线</h3><p>金属因轧制和拉拔而具有纤维组织。当头部通过镦粗成形时，纤维会弯曲，以跟随头部和杆部的形状。这种连续的流线如果形成良好，就是头杆连接处（高应力部位）强度的来源。由棒料切削出的头部会切断纤维，失去这一优势。冷镦和热锻都会产生流线，好的锻件流线顺着零件，而差的则可能有折叠和重皮。</p><h3>流线在哪里出问题</h3><ul><li>折叠和重皮，金属自身折叠而留下一道缝。</li><li>流线在表面处中断，成为裂纹的起点。</li><li>头与杆之间过渡尖锐，使应力集中。</li><li>因坯料定位不良或模具磨损造成的流线不均匀。</li></ul><h3>采购方为什么关心</h3><p>这些特征决定了紧固件在载荷下可能在哪里失效，我们的失效分析指南说明了断口如何揭示起源。流线的质量从外面看不见。可以通过对样品剖切和腐蚀来检查，供应商可以做并出具报告。我们不给出验收限值。</p>"
+      }
+    },
+    {
+      "id": "head-defects",
+      "heading": {
+        "en": "Head forming defects and what each suggests",
+        "zh": "头部成形缺陷及其指向"
+      },
+      "body": {
+        "en": "<p>Different processes make different mistakes. Knowing which defect belongs where helps a buyer read a rejected part and ask the right question.</p><h3>Typical of cold heading</h3><ul><li><strong>Head cracks</strong>: splits across the head or at its edge, often from too much deformation in one stage, a steel with too little ductility, a seam in the wire, or poor lubrication. They are among the most serious head defects, because they can open in service.</li><li><strong>Off-centre heads and eccentricity</strong>: the head not aligned with the shank, from machine alignment, die wear or wire feed problems.</li><li><strong>Underfilled or incomplete heads</strong>: the die cavity not completely filled, leaving a corner rounded or a face short, from too little volume in the blank or a wrong setting.</li><li><strong>Flash or burrs</strong>: thin fins of metal squeezed between dies, from die wear or misalignment.</li><li><strong>Wire surface defects carried into the head</strong>: seams and scratches in the wire that open into cracks when the metal is moved.</li><li><strong>Bent shanks</strong>: damage during ejection or handling.</li><li><strong>Die marks and chatter</strong>: surface features from tool condition.</li></ul><h3>Typical of hot forging</h3><ul><li><strong>Laps and folds</strong>: surface seams formed when metal folds over itself during forging.</li><li><strong>Scale pits and embedded scale</strong>: pressed into the skin.</li><li><strong>Underfill</strong> at corners where the metal did not reach.</li><li><strong>Mismatch</strong>: displacement between upper and lower die halves.</li><li><strong>Overheating or poor temperature control effects</strong>: coarse structure or surface damage. We give no temperatures.</li><li><strong>Decarburisation</strong> of the surface layer from heating in air.</li></ul><h3>What to ask the supplier</h3><p>Which head defects do you see most on this part, and how do you detect and prevent them? A supplier who names real defects and real controls knows its process. One who says there are none does not.</p>",
+        "zh": "<p>不同的工艺会犯不同的错误。知道哪种缺陷属于哪里，有助于采购方解读被拒收的零件，并提出正确的问题。</p><h3>冷镦的典型缺陷</h3><ul><li><strong>头部裂纹</strong>：横穿头部或在其边缘的裂开，常因一道工序中变形过大、钢材塑性不足、线材上有折叠，或润滑不良。它们是最严重的头部缺陷之一，因为可能在使用中扩展。</li><li><strong>偏心头与同轴度偏差</strong>：头部与杆部未对准，由设备对中、模具磨损或送线问题引起。</li><li><strong>欠充满或头部不完整</strong>：模腔没有完全充满，使某个角是圆的或某个面不足，由坯料体积太小或设定错误引起。</li><li><strong>飞边或毛刺</strong>：被挤在模具之间的薄金属翅，由模具磨损或不对中引起。</li><li><strong>带入头部的线材表面缺陷</strong>：线材上的折叠和划痕，在金属流动时张开成裂纹。</li><li><strong>弯曲的杆部</strong>：顶出或搬运时造成的损伤。</li><li><strong>模具痕迹与颤纹</strong>：由工具状态引起的表面特征。</li></ul><h3>热锻的典型缺陷</h3><ul><li><strong>重皮与折叠</strong>：锻造时金属自身折叠而形成的表面缝。</li><li><strong>氧化皮坑和压入的氧化皮</strong>：被压入表皮。</li><li><strong>欠充满</strong>：金属未能到达的角部。</li><li><strong>错模</strong>：上下模半之间的错位。</li><li><strong>过热或温度控制不良的影响</strong>：组织粗大或表面损伤。我们不给出温度。</li><li><strong>脱碳</strong>：在空气中加热造成的表层脱碳。</li></ul><h3>向供应商问什么</h3><p>在这个零件上，您最常看到哪些头部缺陷，如何发现和预防？能说出真实缺陷和真实控制措施的供应商，了解自己的工艺。说没有缺陷的，则不然。</p>"
+      }
+    },
+    {
+      "id": "choice-downstream",
+      "heading": {
+        "en": "Choosing for large and special parts, and matching later processes",
+        "zh": "大规格与异形件的取舍，以及与后续工序的匹配"
+      },
+      "body": {
+        "en": "<h3>A decision logic, not a table</h3><p>For a large or non-standard part, there is no formula. A sound decision runs through five questions.</p><ul><li>Can the part be reached by the cold route on available machines, in a few stages, without pushing the steel past what it accepts? If yes, cold forming usually gives better consistency and lower cost per piece at volume.</li><li>If not, is a hot forged blank followed by machining the practical route, and which dimensions need the machining?</li><li>How many pieces are needed? At small quantities, the cost of dies for a cold route may outweigh the gain, and a machined or hot forged route may be better. Our tooling guide explains the cost of starting.</li><li>What does the part do? Where fatigue, impact or high stress at the head matters, grain flow and surface quality favour a formed head over a machined one.</li><li>What do the standard and the specification say? Some require a stated forming route. Ask.</li></ul><h3>Special shapes</h3><p>Non-standard heads, shoulders, flanges and long shanks should be shown to the supplier with a drawing. Ask for a feasibility answer in writing, with the proposed route, number of stages and the first sample plan. Our guides on special-shape screws and first article approval explain the steps.</p><h3>Matching heat treatment</h3><p>The forming route affects what follows.</p><ul><li>Cold formed parts carry work hardening from the forming. Depending on the grade, they may be treated as formed, stress relieved or fully hardened.</li><li>Hot forged parts have been heated and have a different starting structure, and often go to heat treatment after cleaning and sometimes after machining.</li><li>The surface condition entering the furnace matters. Scale, oil and residues affect the result, and decarburisation risk rises when parts are heated in air. Our heat treatment audit guide explains the controls.</li></ul><h3>Matching surface treatment</h3><p>Coating follows surface. A clean, smooth cold formed surface suits electroplating and flake coatings well. A hot forged surface needs preparation, and thick coatings such as hot-dip are more forgiving of a rough surface. Where hardened parts are plated, the hydrogen question applies whichever forming route was used, and our hydrogen embrittlement guide explains it.</p><h3>Documentation to ask for</h3><ul><li>The forming route for each item.</li><li>The heat treatment route and which steps are outside the plant.</li><li>The mill test certificate and dimensional inspection report, tied to the lot number.</li><li>For critical parts, a flow check on a sectioned sample.</li></ul>",
+        "zh": "<h3>一套决策逻辑，而不是一张表</h3><p>对于大规格或非标零件，没有公式。稳妥的决定要经过五个问题。</p><ul><li>这个零件能否在可用的设备上，通过冷成形路线在少数几个阶段内达成，而不把钢材推过它所能接受的程度？如果可以，冷成形在批量时通常有更好的一致性和更低的单件成本。</li><li>如果不能，热锻坯件加后续切削是否是可行的路线，哪些尺寸需要切削？</li><li>需要多少件？数量小的时候，冷成形路线的模具成本可能超过收益，切削或热锻路线可能更好。我们的模具指南说明了起步成本。</li><li>零件的作用是什么？在头部的疲劳、冲击或高应力重要时，流线和表面质量使成形头部优于切削头部。</li><li>标准和规范怎么说？有些要求规定成形路线。要问清楚。</li></ul><h3>特殊形状</h3><p>非标头型、台肩、法兰和长杆部，应当连同图纸一起交给供应商看。要求书面的可行性答复，包括所建议的路线、阶段数和首件样品方案。我们关于异形螺钉和首件认可的指南说明了这些步骤。</p><h3>与热处理的匹配</h3><p>成形路线会影响后续工序。</p><ul><li>冷成形零件带有成形产生的加工硬化。视牌号而定，它们可能按成形状态使用、做去应力处理，或完全硬化。</li><li>热锻件经过加热，起始组织不同，通常在清理之后、有时在切削之后进入热处理。</li><li>进入炉子时的表面状态很重要。氧化皮、油和残留物会影响结果，零件在空气中加热时，脱碳风险会上升。我们的热处理审核指南说明了控制措施。</li></ul><h3>与表面处理的匹配</h3><p>涂层跟随表面。干净、光滑的冷成形表面，非常适合电镀和片状涂层。热锻表面需要处理，而较厚的涂层，例如热浸镀锌，对粗糙表面更宽容。当淬硬零件被电镀时，无论用的是哪种成形路线，氢的问题都适用，我们的氢脆指南对此有说明。</p><h3>应当索要的文件</h3><ul><li>每个品项的成形路线。</li><li>热处理路线，以及哪些工序在厂外。</li><li>与批号相联系的材质证明书和尺寸检验报告。</li><li>对关键零件，对剖切样品做的流线检查。</li></ul>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>For each item, we will state the forming route we propose, say which steps are in our own production and which are done by a partner, and name the heat treatment and coating route that follows. For a large or non-standard part, we will answer feasibility in writing before quoting, and propose a first sample. We tie the lot number on the carton to the mill test certificate and the dimensional inspection report.</p><p>We do not state temperatures, pressures, press capacities, hardness values or compositions in this article, and we do not claim a capability that we cannot show with a machine, a sample or a record. We do not give tooling costs in articles, and we do not promise shipping dates.</p><p>A short brief helps us answer:</p><ul><li>the drawing, standard, grade and finish;</li><li>the quantity you expect, and whether it will repeat;</li><li>what the part does, in general terms;</li><li>the documents you need, such as a flow check on a sectioned sample;</li><li>whether you want the forming route stated on the order.</li></ul><p>Send it with your enquiry and we will return the route we propose, with the questions still open.</p>",
+        "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>对每个品项，我们会说明我们建议的成形路线，说明哪些工序在我们自己的生产中完成、哪些由合作方完成，并写明随后的热处理和涂层路线。对于大规格或非标零件，我们会在报价之前书面答复可行性，并建议先做首件样品。我们把纸箱上的批号与材质证明书和尺寸检验报告联系起来。</p><p>本文不给出温度、压力、压机能力、硬度值或成分，我们也不声称具备无法用设备、样品或记录来证明的能力。我们不在文章中给出模具费用，也不承诺出货日期。</p><p>一份简短的说明有助于我们答复：</p><ul><li>图纸、标准、等级和表面处理；</li><li>您预期的数量，以及是否会重复下单；</li><li>零件的作用（概括性说明）；</li><li>您需要的文件，例如对剖切样品的流线检查；</li><li>您是否希望在订单上写明成形路线。</li></ul><p>把它与您的询价一起发给我们，我们会返回我们建议的路线，以及仍待回答的问题。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">heat treatment capability audit guide</a>, the <a href=\"/en/industry/nonstandard-fastener-tooling-cost-ownership-2026/\">non-standard fastener tooling cost and ownership guide</a> and the <a href=\"/en/industry/thread-rolling-vs-machining-fastener-strength-selection-2026/\">thread rolling versus machining guide</a>.</p>",
+        "zh": "<p>站内延伸阅读：<a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">热处理能力审核指南</a>、<a href=\"/en/industry/nonstandard-fastener-tooling-cost-ownership-2026/\">非标紧固件模具费用与归属指南</a>以及<a href=\"/en/industry/thread-rolling-vs-machining-fastener-strength-selection-2026/\">搓丝与切削螺纹选择指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "hex-bolts",
+    "anchor-bolts",
+    "threaded-rods"
+  ],
+  "relatedArticles": [
+    "heat-treatment-capability-audit-fastener-supplier-2026",
+    "nonstandard-fastener-tooling-cost-ownership-2026",
+    "thread-rolling-vs-machining-fastener-strength-selection-2026"
+  ],
+  "cta": {
+    "text": {
+      "en": "Need a large or non-standard part? Send us the drawing, grade, finish and quantity, and we will answer feasibility in writing and propose the forming route and a first sample.",
+      "zh": "需要大规格或非标零件？把图纸、等级、表面处理和数量发给我们，我们会书面答复可行性，并建议成形路线和首件样品。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
