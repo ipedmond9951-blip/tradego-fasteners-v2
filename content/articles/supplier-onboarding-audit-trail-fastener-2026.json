@@ -1,0 +1,160 @@
+{
+  "slug": "supplier-onboarding-audit-trail-fastener-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/africa-factory-1.jpg",
+  "imageAlt": {
+    "en": "Auditor reviewing a documented supplier onboarding file against factory equipment",
+    "zh": "审核员对照工厂设备审阅供应商导入文件"
+  },
+  "title": {
+    "en": "Structuring a Supplier Onboarding Audit Trail",
+    "zh": "供应商导入审核留痕的构建方法",
+    "es": "Cómo estructurar un registro de auditoría de incorporación de proveedores",
+    "fr": "Structurer une piste d'audit d'intégration des fournisseurs",
+    "pt": "Estruturar um registo de auditoria de integração de fornecedores",
+    "ar": "بناء سجل تدقيق تأهيل المورد",
+    "ru": "Структурирование аудиторского следа онбординга поставщика",
+    "ja": "サプライヤー導入審査の記録構築方法",
+    "de": "Aufbau eines Prüfpfads für das Lieferanten-Onboarding",
+    "hi": "सप्लायर ऑनबोर्डिंग ऑडिट ट्रेल की संरचना"
+  },
+  "description": {
+    "en": "How to structure a fastener supplier onboarding audit trail: scope and evidence types, capacity cross-checks, sample records, issue archiving and re-audit triggers.",
+    "zh": "如何构建紧固件供应商导入审核留痕：范围与证据类型、产能交叉核对、样品记录、问题归档与复审触发条件。",
+    "es": "Cómo estructurar un registro de auditoría de incorporación de proveedores de fijaciones: alcance y tipos de evidencia, verificación de capacidad, registros de muestras, archivo de incidencias y disparadores de reauditoría.",
+    "fr": "Comment structurer une piste d'audit d'intégration de fournisseur de fixations : périmètre et types de preuves, vérification de capacité, registres d'échantillons, archivage des incidents et déclencheurs de réaudit.",
+    "pt": "Como estruturar um registo de auditoria de integração de fornecedores de fixadores: âmbito e tipos de evidência, verificação de capacidade, registos de amostras, arquivo de problemas e gatilhos de reauditoria.",
+    "ar": "كيفية بناء سجل تدقيق تأهيل مورد المثبتات: النطاق وأنواع الأدلة، مطابقة القدرة، سجلات العينات، أرشفة المشكلات، ومحفزات إعادة التدقيق.",
+    "ru": "Как структурировать аудиторский след онбординга поставщика крепежа: объём и типы доказательств, проверка мощностей, записи образцов, архивирование проблем и триггеры повторного аудита.",
+    "ja": "締結部品サプライヤー導入審査の記録構築方法:範囲と証拠の種類、能力の相互確認、サンプル記録、問題のアーカイブ、再審査のトリガー。",
+    "de": "Wie man einen Prüfpfad für das Onboarding von Befestiger-Lieferanten strukturiert: Umfang und Nachweisarten, Kapazitätsabgleich, Probenaufzeichnungen, Problemarchivierung und Re-Audit-Auslöser.",
+    "hi": "फास्टनर सप्लायर ऑनबोर्डिंग ऑडिट ट्रेल कैसे संरचित करें: दायरा और प्रमाण प्रकार, क्षमता क्रॉस-चेक, नमूना रिकॉर्ड, समस्या संग्रहण, और पुन-ऑडिट ट्रिगर।"
+  },
+  "metaDescription": {
+    "en": "Structuring a supplier onboarding audit trail: evidence types, capacity cross-checks, sample records, corrective action archiving and re-audit triggers.",
+    "zh": "构建供应商导入审核留痕：证据类型、产能交叉核对、样品记录、整改归档与复审触发条件。",
+    "es": "Estructurar un registro de auditoría de incorporación: tipos de evidencia, verificación de capacidad, registros de muestras, archivo de correcciones y disparadores de reauditoría.",
+    "fr": "Structurer une piste d'audit d'intégration : types de preuves, vérification de capacité, registres d'échantillons, archivage des correctifs et déclencheurs de réaudit.",
+    "pt": "Estruturar um registo de auditoria de integração: tipos de evidência, verificação de capacidade, registos de amostras, arquivo de correções e gatilhos de reauditoria.",
+    "ar": "بناء سجل تدقيق التأهيل: أنواع الأدلة، مطابقة القدرة، سجلات العينات، أرشفة الإجراءات التصحيحية، ومحفزات إعادة التدقيق.",
+    "ru": "Структурирование аудиторского следа онбординга: типы доказательств, проверка мощностей, записи образцов, архив корректирующих действий и триггеры повторного аудита.",
+    "ja": "導入審査記録の構築:証拠の種類、能力の相互確認、サンプル記録、改善措置のアーカイブ、再審査トリガー。",
+    "de": "Aufbau eines Onboarding-Prüfpfads: Nachweisarten, Kapazitätsabgleich, Probenaufzeichnungen, Archivierung von Korrekturmaßnahmen und Re-Audit-Auslöser.",
+    "hi": "ऑनबोर्डिंग ऑडिट ट्रेल संरचना: प्रमाण प्रकार, क्षमता क्रॉस-चेक, नमूना रिकॉर्ड, सुधारात्मक कार्रवाई संग्रहण, और पुन-ऑडिट ट्रिगर।"
+  },
+  "keywords": "supplier onboarding audit trail, fastener supplier audit documentation, capacity cross-check supplier, corrective action archive, re-audit trigger conditions",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "Supplier audit documentation",
+      "Fastener quality verification",
+      "SADC fastener logistics",
+      "Africa project tendering"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "International Organization for Standardization",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why Audit Trail Structure Matters as Much as the Evidence",
+        "zh": "为什么审核留痕的结构与证据本身同样重要"
+      },
+      "body": {
+        "en": "<p>Onboarding a new fastener supplier generates a trail of documents and decisions, and how that trail is structured determines whether the business can later answer a simple question: why was this supplier approved, and on what evidence. An onboarding file assembled casually, with documents added in whatever order they arrived and no consistent structure, answers that question poorly even when every individual document in it is perfectly sound, because the record as a whole does not show how the pieces connect to the decision that was made. This guide sets out how to structure a supplier onboarding audit trail properly: what scope and evidence types the audit should cover, how to cross-check capacity and equipment claims against what the supplier actually has, how to record samples and trial orders, how to archive issues found and the corrective actions that closed them, and what conditions should trigger a re-audit of a supplier already onboarded.</p><p>This guide addresses the structure and archiving logic of the audit record itself, not the supplier's qualification criteria in general, which is covered elsewhere. It makes no claims about certification and gives no audit pass rate, because the threshold for approving a supplier is a business decision specific to each company's own risk tolerance and the criticality of what that supplier will provide, and a generic number stated here would not reflect any real company's actual standard.</p><p>The value of this structure shows up months or years later, when a question arises about a supplier that was onboarded long ago and the people who conducted the original audit may have moved on. A well-structured trail lets a new reviewer reconstruct the basis for approval without having to rely on anyone's memory, while a poorly structured one leaves even the original auditor struggling to reconstruct their own reasoning after enough time has passed.</p>",
+        "zh": "<p>导入一个新的紧固件供应商，会产生一连串的文件与决定，而这条留痕如何组织，决定了企业日后能否回答一个简单的问题：这家供应商当初是基于什么证据被批准的。一份随意拼凑的导入档案，文件按到手的先后顺序随意添加、没有一致的结构，即便其中每一份文件本身都完全扎实，也很难回答好这个问题，因为整体记录并没有显示这些零散的部分是如何连接到最终那个决定的。本指南给出如何正确构建一份供应商导入审核留痕：审核应覆盖什么范围与证据类型、如何把产能与设备声明与供应商实际情况交叉核对、如何记录样品与试订单、如何归档发现的问题与关闭它们的整改措施，以及什么条件应触发对已导入供应商的复审。</p><p>本指南讨论的是审核记录本身的结构与归档逻辑，而不是供应商资质标准本身的一般性问题，那部分内容在别处讨论。本文不对任何认证做出承诺，也不给出审核通过率，因为批准供应商的门槛，是每家企业根据自身风险承受能力和该供应商所供物料的关键程度做出的具体业务决定，在这里给出一个通用数字，不会反映任何一家真实企业实际采用的标准。</p><p>这种结构的价值，会在几个月甚至几年之后显现出来——当有人对一个很久以前导入的供应商提出疑问，而当初开展审核的人可能已经不在岗位上。一份结构良好的留痕，让新的审阅者无需依赖任何人的记忆，就能重建当初批准的依据，而一份结构松散的留痕，即便是当初的审核人自己，在足够长的时间之后，也很难重建自己当初的推理过程。</p>"
+      }
+    },
+    {
+      "id": "scope-evidence-types",
+      "heading": {
+        "en": "Defining Audit Scope and Evidence Types",
+        "zh": "界定审核范围与证据类型"
+      },
+      "body": {
+        "en": "<p>Defining the audit scope before starting the onboarding process avoids the common failure of an audit that drifts to cover whatever documents the supplier happens to volunteer rather than what the buyer actually needs to verify. The scope should specify which areas the audit covers, typically including the supplier's production capability, quality system and inspection practice, and should state explicitly which areas are excluded from this particular audit and why, so that a later reviewer does not mistake an unaudited area for one that was checked and found acceptable.</p><p>Evidence types should be classified consistently across every supplier onboarded, so that the same category of claim is always supported by the same category of evidence. A capacity claim should be supported by a specific type of evidence, such as a production schedule or equipment list, a quality claim by inspection records or certificates, and a historical performance claim by documented examples, rather than leaving the evidence type for each category of claim to vary supplier by supplier depending on what happened to be offered.</p><p>Every piece of evidence collected should be dated and attributed to a specific claim it supports, because an audit file full of documents with no stated connection to what they are meant to prove forces a later reviewer to reconstruct that connection from scratch, which is slow and error-prone compared with a file where each document's purpose was recorded at the time it was collected.</p><p>It also helps to agree the scope and evidence categories as a standard template used across every supplier onboarded, rather than deciding scope fresh for each one, because a consistent template makes it possible to compare audit files across suppliers later, which an ad hoc structure makes needlessly difficult.</p>",
+        "zh": "<p>在开始导入流程之前就界定审核范围，能避免一种常见的失效模式：审核的内容渐渐变成供应商恰好愿意主动提供什么文件，而不是买家真正需要核实什么。范围应明确审核覆盖哪些领域，通常包括供应商的生产能力、质量体系与检验实践，也应明确说明这次审核排除了哪些领域以及为什么，这样日后的审阅者就不会把一个未被审核的领域，误认为是经过检查并被判定合格的领域。</p><p>证据类型应在导入的每一家供应商之间保持一致的分类，使同一类声明始终由同一类证据来支撑。产能声明应由特定类型的证据支撑，例如生产排期表或设备清单；质量声明应由检验记录或证书支撑；历史业绩声明应由有记录的实例支撑，而不要让每一类声明对应的证据类型，随每家供应商碰巧提供了什么而各不相同。</p><p>收集到的每一份证据，都应标注日期，并关联到它所支撑的那项具体声明，因为一份文件堆满、却没有说明它们与要证明的内容之间关系的审核档案，会迫使日后的审阅者从零开始重建这种关系，比起一份在收集当时就记录下每份文件用途的档案，这既慢又容易出错。</p><p>同样有帮助的是，把范围与证据类别约定为适用于每一家导入供应商的标准模板，而不是每次都重新决定范围，因为一致的模板，使日后在不同供应商之间比较审核档案成为可能，而临时拼凑的结构会让这件事变得不必要地困难。</p>"
+      }
+    },
+    {
+      "id": "capacity-equipment-crosscheck",
+      "heading": {
+        "en": "Cross-Checking Capacity and Equipment Claims",
+        "zh": "交叉核对产能与设备声明"
+      },
+      "body": {
+        "en": "<p>Cross-checking a supplier's stated capacity and equipment list against physical reality is where many onboarding audits are weakest, because it is far easier to accept a written claim than to verify it against what is actually on the factory floor. The cross-check should confirm that equipment listed as available is physically present, is of the type and scale claimed, and is actually used for the product categories the supplier proposes to supply, rather than equipment that exists but sits idle or is dedicated to an entirely different product line.</p><p>Where a supplier's capacity claim depends on equipment shared across multiple customers or product lines, the audit should record how that shared capacity is allocated and what assurance exists that the buyer's own orders will not be squeezed out when demand from other customers peaks. A capacity figure that assumes exclusive access to equipment that is, in practice, shared and contended, overstates what the buyer can actually rely on.</p><p>The cross-check should be documented with enough specificity that a later reviewer can tell exactly what was verified: which equipment was observed, by whom, on what date, and against what claim. A cross-check recorded only as \\\"capacity confirmed\\\" with no supporting detail gives a future reviewer no way to judge how thorough that confirmation actually was, or whether it remains valid if conditions at the supplier have since changed.</p><p>Where a physical visit is not practical for every supplier, a documented remote cross-check, such as reviewing time-stamped equipment photographs or a video walkthrough against the claimed equipment list, is a reasonable substitute, provided the limitations of a remote check compared with a physical visit are noted in the record rather than presented as equivalent.</p>",
+        "zh": "<p>把供应商声明的产能与设备清单与物理实际情况交叉核对，是许多导入审核中最薄弱的环节，因为接受一份书面声明，远比对照工厂车间实际情况去核实它容易得多。交叉核对应确认清单上列出的设备确实在物理上存在、是声明所说的类型与规模，并且确实被用于供应商打算供应的产品品类，而不是设备确实存在，但闲置不用，或专用于一条完全不同的产品线。</p><p>当供应商的产能声明依赖于多个客户或多条产品线共用的设备时，审核应记录这种共用产能如何被分配，以及有什么保证能确保买家自己的订单，不会在其他客户需求高峰时被挤出去。一个假设独占使用某台设备、而实际上这台设备被共用且存在争用的产能数字，高估了买家实际能依赖的产能。</p><p>交叉核对应被记录得足够具体，使日后的审阅者能确切知道当时核实了什么：观察了哪些设备、由谁观察、在哪一天、针对的是哪项声明。一次只记为“产能已确认”、没有任何支撑细节的交叉核对，无法让未来的审阅者判断当时的确认究竟有多彻底，也无法判断如果供应商那边的情况此后发生了变化，这个确认是否依然有效。</p><p>当并非每家供应商都能安排实地走访时，一次有记录的远程交叉核对，例如核对带时间戳的设备照片，或对照声明的设备清单审看一段视频巡查，是一个合理的替代方案，前提是记录中要注明远程核查相对于实地走访的局限性，而不是把两者当作等同呈现。</p>"
+      }
+    },
+    {
+      "id": "sample-trial-records",
+      "heading": {
+        "en": "Recording Samples and Trial Orders",
+        "zh": "记录样品与试订单"
+      },
+      "body": {
+        "en": "<p>Sample and trial order records should capture more than the fact that a sample was received and found acceptable. The record should state what was specifically evaluated, against what specification, with what result, and should retain a physical reference sample where practical so that a later question about whether current production still matches the originally approved sample can be checked against something concrete rather than relying on memory or a written description alone.</p><p>A trial order's record should document not only the outcome but the process: how the trial quantity was packed and marked, what documentation accompanied it, and whether any issue arose during the trial that was resolved before full qualification was granted. A trial order that encountered and resolved a minor issue, with that resolution properly recorded, is often a stronger piece of evidence than a trial that reported no issues at all, because it demonstrates how the supplier actually responds under a real test rather than simply that nothing went wrong on one occasion.</p><p>Where a supplier is qualified for more than one product category, sample and trial records should be kept separately per category rather than treated as a single blanket approval, because qualification demonstrated for one product category does not necessarily extend to another, even from the same supplier, and a file that blends them together obscures which specific categories the evidence actually supports.</p>",
+        "zh": "<p>样品与试订单的记录，不应只记下“收到样品并判定合格”这个事实。记录应说明具体评估了什么、对照哪项规格、结果如何，并在可行的情况下保留实物留样，使日后有人问起当前生产是否仍与最初批准的样品一致时，能对照一个具体的东西来核查，而不只是依赖记忆或一段文字描述。</p><p>试订单的记录应不仅记录结果，还要记录过程：试订数量如何打包与标识、随货附带了哪些文件，以及试订过程中是否出现过什么问题、并在正式批准资质之前得到了解决。一次遇到并解决了小问题、且该解决方案被妥善记录下来的试订单，往往比一次报告“完全没有问题”的试订单，是更有力的证据，因为前者展示了供应商在真实测试中实际如何应对，而不仅仅是说明某一次没出什么差错。</p><p>当一家供应商被批准供应不止一个产品品类时，样品与试订记录应按品类分开保存，而不要当作一次笼统的批准来处理，因为对一个产品品类展示出的资质，未必自动延伸到另一个品类，即便是来自同一个供应商，而一份把它们混在一起的档案，会使人看不清证据究竟支撑的是哪些具体品类。</p>"
+      }
+    },
+    {
+      "id": "issue-corrective-action-archive",
+      "heading": {
+        "en": "Archiving Issues and Their Corrective Actions",
+        "zh": "归档问题与其整改措施"
+      },
+      "body": {
+        "en": "<p>Issues found either during onboarding or in the course of ongoing supply should be archived with a clear link to the corrective action that closed them, not simply logged and left open-ended. The archive entry should state what the issue was, what corrective action the supplier proposed and implemented, how that action was verified as effective, and the date the issue was formally closed, so that a later reviewer can see not just that a problem occurred but how it was actually resolved and confirmed resolved.</p><p>An issue closed without verification that the corrective action actually worked is a common weak point in supplier audit trails. Recording that a supplier promised a fix is not the same as recording that the fix was checked and confirmed, and an archive that does not distinguish between the two gives a false impression of resolution when what actually happened was only a promise.</p><p>Archived issues should also be reviewable in aggregate, not only individually, because a pattern of recurring issues in the same area, even if each one was individually closed, is itself a signal worth noticing that a single closed-issue record would not surface on its own. A supplier with several separately closed issues in the same process area deserves a different level of attention than one with a single isolated issue, and an archive structured only as a list of individually resolved items, with no way to see the pattern across them, misses that signal.</p><p>The archive should also note who verified the corrective action's effectiveness and by what method, because a verification performed by the same person who raised the original issue carries less independent weight than one performed by someone else, and recording who did the verification lets a later reviewer judge how much confidence to place in the closure.</p>",
+        "zh": "<p>无论是在导入期间，还是在后续持续供货过程中发现的问题，都应被归档，并清楚链接到关闭它的整改措施，而不是只被记录下来、没有明确结论。归档条目应说明问题是什么、供应商提出并实施了什么整改措施、这项措施的有效性是如何被核实的，以及问题正式关闭的日期，使日后的审阅者不仅能看到发生过一个问题，还能看到它实际上是如何被解决、并被确认已解决的。</p><p>一个未经核实整改措施是否真正有效就被关闭的问题，是供应商审核留痕中常见的薄弱环节。记录供应商承诺了一项整改，与记录这项整改已被检查并确认有效，并不是一回事，而一份不区分这两者的档案，会给人留下问题已解决的错误印象，而实际发生的只是一个承诺。</p><p>归档的问题还应能被汇总审视，而不只是逐条孤立地看，因为同一领域反复出现的问题模式，即便每一次都被单独关闭了，本身就是一个值得注意的信号，而单条已关闭问题的记录不会单独显现出这一点。一家在同一工艺领域有多次各自关闭的问题的供应商，理应得到与只出现过一次孤立问题的供应商不同程度的关注，而一份只按逐条已解决条目列表构建、看不出它们之间模式的档案，会错过这个信号。</p><p>归档还应记录是谁核实了整改措施的有效性、用什么方法核实的，因为由提出原始问题的同一人进行核实，其独立性权重低于由另一人进行核实，而记录下核实人是谁，能让日后的审阅者判断对这次关闭应赋予多大的信任。</p>"
+      }
+    },
+    {
+      "id": "reaudit-triggers",
+      "heading": {
+        "en": "Conditions That Should Trigger a Re-Audit",
+        "zh": "应触发复审的条件"
+      },
+      "body": {
+        "en": "<p>A supplier onboarded once does not stay verified indefinitely, and the audit trail should define the conditions that trigger a re-audit rather than leaving re-audit timing to informal judgment. Reasonable triggers include a significant change in the supplier's own production process or equipment, a change in ownership or management, a pattern of recurring issues identified through the archive described above, or simply the passage of a defined review interval since the last audit, so that even a supplier with no apparent problems is periodically re-confirmed rather than assumed to remain exactly as it was at onboarding.</p><p>Where a re-audit is triggered, the record should note which trigger applied and compare findings against the original onboarding audit specifically, not conduct a generic fresh review disconnected from what was originally approved. This comparison is what reveals whether the supplier has drifted from its original qualified state, which is the entire purpose of a re-audit rather than a repeat of the first audit from scratch.</p><p>The re-audit trigger conditions themselves should be reviewed periodically as a policy, because a trigger list set once when the supplier relationship began may no longer reflect what actually matters once the relationship has been running for some time, and a trigger list that is never revisited can quietly stop matching the real risk profile of the supplier it was meant to monitor.</p>",
+        "zh": "<p>一家只被导入过一次的供应商，并不会永久保持验证有效，审核留痕应明确界定触发复审的条件，而不是把复审的时点留给非正式的判断。合理的触发条件包括：供应商自身生产工艺或设备发生重大变化、所有权或管理层发生变化、通过上述归档发现的反复出现的问题模式，或者简单地自上次审核以来已经过了一个约定的复审周期，使即便一家看起来没有明显问题的供应商，也会被定期重新确认，而不是被假定一直保持导入当时的状态不变。</p><p>当复审被触发时，记录应说明当时适用的是哪个触发条件，并明确将本次发现与最初导入审核进行对比，而不是进行一次与原本批准内容脱节的、笼统的全新复核。正是这种对比，才能揭示供应商是否已经偏离了其最初被批准时的资质状态，而这正是复审存在的全部意义，而不是把第一次审核从头再做一遍。</p><p>复审触发条件本身也应作为一项政策定期复核，因为供应商关系刚建立时设定的一套触发条件，在合作持续一段时间之后，未必还能反映真正重要的东西，而一套从不被重新审视的触发条件清单，会悄悄地不再与它本应监控的供应商的真实风险状况相符。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "How We Support a Buyer's Own Onboarding Audit",
+        "zh": "我们如何支持买家自身的导入审核"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022, and we support project teams conducting their own onboarding audit by providing clear documentation of our production capability, quality system and inspection practice, with a mill test certificate and dimensional inspection report for every lot so that evidence collected during an audit can be verified against real, traceable records rather than general statements. We are glad to support a factory visit or capacity cross-check as part of a buyer's own onboarding process.</p><p>We do not claim certification we cannot substantiate on request, and we do not quote an audit pass rate, because the threshold for approving a supplier is a decision that belongs to each buyer's own risk policy. What we can offer is a transparent, verifiable basis for whatever audit process a buyer chooses to run.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口，我们支持正在开展自己导入审核的项目团队，提供关于我们生产能力、质量体系与检验实践的清晰文件，每一批都提供材质检验证书和尺寸检验报告，使审核过程中收集的证据能对照真实、可追溯的记录来核实，而不是对照泛泛的陈述。我们也愿意支持买家自身导入流程中的工厂走访或产能交叉核对。</p><p>我们不声称任何无法按要求证实的认证，也不给出审核通过率，因为批准供应商的门槛，是每个买家自身风险政策所决定的事情。我们能提供的，是无论买家选择采用什么样的审核流程，都能提供一个透明、可核实的基础。</p>"
+      }
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related Reading",
+        "zh": "延伸阅读"
+      },
+      "body": {
+        "en": "<p>The articles below cover related aspects of supplier qualification and audit: heat treatment capability audits, closed-loop CAPA and 8D processes for supplier issues, and the first-article sample approval process.</p><ul><li><a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">Heat treatment capability audit for a fastener supplier</a></li><li><a href=\"/en/industry/capa-8d-closed-loop-supplier-audit-2026/\">CAPA and 8D closed-loop supplier audit process</a></li><li><a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">Fastener sample approval and first-article process</a></li></ul>",
+        "zh": "<p>以下文章涵盖供应商资质与审核的相关内容：热处理能力审核、针对供应商问题的CAPA与8D闭环流程，以及首件样品批准流程。</p><ul><li><a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">紧固件供应商热处理能力审核</a></li><li><a href=\"/en/industry/capa-8d-closed-loop-supplier-audit-2026/\">CAPA与8D供应商闭环审核流程</a></li><li><a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">紧固件样品批准与首件流程</a></li></ul>"
+      }
+    }
+  ]
+}
