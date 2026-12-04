@@ -1,0 +1,321 @@
+{
+  "slug": "drc-mining-fastener-batch-traceability-mtc-consistency-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/drc-mining-concession-fastener-logistics.jpg",
+  "imageAlt": {
+    "en": "Cartons of fasteners labelled by lot number being checked against a mill test certificate",
+    "zh": "按批号标记的紧固件纸箱正在与材质检验证书核对"
+  },
+  "title": {
+    "en": "Batch Traceability and MTC Consistency for DRC Mining Bolts",
+    "zh": "刚果（金）矿区紧固件的批次追溯与MTC一致性",
+    "es": "Trazabilidad de Lotes y Coherencia del MTC en Pernos para Minería en la RDC",
+    "fr": "Traçabilité des lots et cohérence du MTC pour la boulonnerie minière en RDC",
+    "pt": "Rastreabilidade de Lotes e Coerência do MTC em Fixadores para Mineração na RDC",
+    "ar": "تتبع الدفعات واتساق شهادة المصنع لمثبتات التعدين في الكونغو الديمقراطية",
+    "ru": "Прослеживаемость партий и согласованность MTC для крепежа горнодобычи в ДРК",
+    "ja": "コンゴ民主共和国の鉱山向けファスナーのロット追跡とMTC整合性",
+    "de": "Chargenrückverfolgung und MTC-Konsistenz bei Bergbau-Befestigern in der DR Kongo",
+    "hi": "डीआरसी खनन फास्टनरों के लिए बैच ट्रेसबिलिटी और MTC की संगति"
+  },
+  "description": {
+    "en": "How a mine audit links heat number, heat-treatment batch, coating batch and carton, how MTC dimensions relate to measured parts, and why mixed lots fail outright.",
+    "zh": "矿山审厂如何把炉号、热处理批、镀层批和箱号串联起来，MTC上的尺寸如何与实测对应，以及为什么混批会直接判为不合格。",
+    "es": "Cómo una auditoría minera enlaza colada, lote de tratamiento térmico, lote de recubrimiento y caja, cómo las dimensiones del MTC se relacionan con las piezas medidas y por qué los lotes mezclados fallan.",
+    "fr": "Comment un audit minier relie numéro de coulée, lot de traitement thermique, lot de revêtement et carton, comment les cotes du MTC se rapportent aux pièces mesurées et pourquoi les lots mélangés échouent.",
+    "pt": "Como uma auditoria mineira liga corrida, lote de tratamento térmico, lote de revestimento e caixa, como as dimensões do MTC se relacionam com as peças medidas e por que lotes misturados falham.",
+    "ar": "كيف يربط تدقيق المنجم رقم الصهر ودفعة المعالجة الحرارية ودفعة الطلاء والكرتون، وكيف ترتبط أبعاد الشهادة بالقطع المقاسة، ولماذا تفشل الدفعات المختلطة.",
+    "ru": "Как аудит рудника связывает номер плавки, партию термообработки, партию покрытия и ящик, как размеры в MTC соотносятся с измеренными деталями и почему смешанные партии бракуются.",
+    "ja": "鉱山の監査が溶解番号・熱処理ロット・めっきロット・カートンをどう結びつけるか、MTCの寸法と実測の関係、混合ロットが不合格になる理由。",
+    "de": "Wie ein Minen-Audit Schmelznummer, Wärmebehandlungscharge, Beschichtungscharge und Karton verknüpft, wie MTC-Maße zu Messwerten passen und warum gemischte Lose durchfallen.",
+    "hi": "खदान ऑडिट हीट नंबर, हीट-ट्रीटमेंट बैच, कोटिंग बैच और कार्टन को कैसे जोड़ता है, MTC के आयाम मापे गए पुर्जों से कैसे मेल खाते हैं, और मिश्रित लॉट क्यों फेल होते हैं।"
+  },
+  "metaDescription": {
+    "en": "Mine audits trace fasteners from heat number to carton. Learn how to chain the records, match MTC data to measured parts and avoid mixed-lot rejection.",
+    "zh": "矿山审厂会把紧固件从炉号追溯到箱号。了解如何串联记录、让MTC数据与实测零件对应，并避免混批被拒收。",
+    "es": "Las auditorías mineras rastrean los pernos de la colada a la caja. Aprenda a encadenar registros, vincular el MTC con piezas medidas y evitar rechazos por lotes mezclados.",
+    "fr": "Les audits miniers tracent la boulonnerie de la coulée au carton. Apprenez à chaîner les registres, relier le MTC aux pièces mesurées et éviter le rejet des lots mélangés.",
+    "pt": "As auditorias mineiras rastreiam fixadores da corrida à caixa. Aprenda a encadear registos, ligar o MTC às peças medidas e evitar a rejeição de lotes misturados.",
+    "ar": "تتبع تدقيقات المناجم المثبتات من رقم الصهر إلى الكرتون. تعلم ربط السجلات ومطابقة الشهادة بالقطع المقاسة وتجنب رفض الدفعات المختلطة.",
+    "ru": "Аудит рудника прослеживает крепёж от номера плавки до ящика. Узнайте, как связать записи, сопоставить MTC с измеренными деталями и избежать отказа из-за смешанных партий.",
+    "ja": "鉱山の監査は溶解番号からカートンまで追跡する。記録の連鎖、MTCと実測品の照合、混合ロットによる不合格の回避を解説。",
+    "de": "Minen-Audits verfolgen Befestiger von der Schmelznummer bis zum Karton. So verketten Sie Aufzeichnungen, gleichen MTC mit Messteilen ab und vermeiden Ablehnung gemischter Lose.",
+    "hi": "खदान ऑडिट फास्टनरों को हीट नंबर से कार्टन तक ट्रेस करते हैं। रिकॉर्ड जोड़ना, MTC को मापे पुर्जों से मिलाना और मिश्रित लॉट की अस्वीकृति से बचना सीखें।"
+  },
+  "keywords": "fastener batch traceability, mill test certificate consistency, heat number traceability bolts, DRC mining fasteners audit, mixed lot rejection, MTC dimensional report",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "COMESA",
+      "url": "https://www.comesa.int/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "What a mine audit actually checks",
+        "zh": "矿山审厂实际检查什么"
+      },
+      "body": {
+        "en": "<p>When a mining company in the Democratic Republic of the Congo audits a fastener supplier, or reviews a delivery before it goes into a shaft, a mill or a conveyor, the question behind the paperwork is simple: can every bolt on this pallet be tied back to a specific piece of steel and a specific set of tests? The auditor is not trying to read the mill test certificate as a formality. The auditor is trying to find the point at which the chain between the steel, the processing and the box in front of them breaks, because a bolt whose history cannot be shown is, for a safety-critical joint, treated as a bolt of unknown quality.</p><p>This guide explains how that chain is built and checked, in the language the people doing the checking use. It does not state prices, coating values, inspection fees or delivery dates. It describes the records that should exist, how they should connect, how the dimensions on the certificate relate to what is measured on the parts, and why a mixed lot is usually rejected outright rather than argued over. The route from China to the Katanga mines is described in our <a href=\"/en/industry/drc-mining-concession-fastener-logistics/\">DRC mining concession logistics guide</a>, and the long overland leg from the port is covered in <a href=\"/en/industry/beira-to-lubumbashi-last-mile-fastener-logistics-2026/\">the Beira to Lubumbashi last-mile guide</a>; here we concentrate on the documents that must survive that journey intact.</p><p>A practical way to think about it is that traceability is a set of promises made at four moments: when the steel is melted, when the part is formed and heat treated, when it is coated, and when it is packed. Each moment creates an identifier. The audit asks whether the identifiers connect, whether they appear on the documents and on the goods, and whether anything in the box could have come from outside the chain.</p>",
+        "zh": "<p>当刚果民主共和国的一家矿业公司审核紧固件供应商，或者在货物进入竖井、选厂或输送机之前复核一批交货时，纸面文件背后的问题很简单：这个托盘上的每一颗螺栓，能否追溯到具体的一批钢材和一套具体的试验？审核员并不是在把材质检验证书当作一种形式来读。审核员是在寻找，钢材、加工过程与眼前的箱子之间的链条，究竟在哪个点上断了，因为对于安全关键的连接来说，一颗无法证明其来历的螺栓，会被当作质量未知的螺栓。</p><p>本指南用实际执行检查的人所用的语言，讲解这条链条是如何建立和检查的。它不涉及价格、镀层数值、检验费用或交货日期。它描述应该存在哪些记录、它们应如何衔接、证书上的尺寸与零件上实测的尺寸如何对应，以及为什么混批通常被直接拒收，而不是被拿来争论。从中国到加丹加矿区的路线，在我们的<a href=\"/en/industry/drc-mining-concession-fastener-logistics/\">刚果（金）矿区物流指南</a>中有介绍，而港口出发后的漫长陆路，则在<a href=\"/en/industry/beira-to-lubumbashi-last-mile-fastener-logistics-2026/\">贝拉到卢本巴希最后一公里指南</a>中；本文集中讲那些必须在旅途中保持完好的文件。</p><p>一种实用的思路是：可追溯性是在四个时刻作出的一组承诺——钢材熔炼时、零件成形和热处理时、镀层时以及装箱时。每个时刻都产生一个标识。审核要问的是：这些标识是否衔接，是否同时出现在文件和货物上，以及箱子里有没有任何东西可能来自链条之外。</p>"
+      }
+    },
+    {
+      "id": "chain-table",
+      "heading": {
+        "en": "The traceability chain, link by link",
+        "zh": "追溯链条：逐环节说明"
+      },
+      "body": {
+        "en": "<p>The table shows the four links of the chain, the identifier each one creates, where that identifier should appear and what an auditor does with it. Read it from top to bottom as the life of a bolt. A real order may merge or split some of these steps, for example when a supplier buys headed blanks, but each link still needs a record and an identifier.</p><p>The most common weakness is not a missing document but a missing connection: the certificate shows a heat number, the carton shows a batch number, and nothing on paper says that the two refer to the same parts.</p>",
+        "zh": "<p>下表展示了链条的四个环节、每个环节产生的标识、该标识应出现在哪里，以及审核员如何使用它。请从上到下，把它当作一颗螺栓的一生来阅读。实际订单可能会合并或拆分其中某些步骤，例如当供应商外购带头坯件时，但每个环节仍然需要一份记录和一个标识。</p><p>最常见的弱点并不是缺少文件，而是缺少连接：证书上有炉号，纸箱上有批号，而纸面上没有任何东西说明这两者指的是同一批零件。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Link",
+            "Identifier created",
+            "Where it should appear",
+            "What the auditor does with it"
+          ],
+          "rows": [
+            [
+              "Steel melting and rolling",
+              "Heat number from the steel mill",
+              "Mill test certificate for the wire or bar; supplier's incoming record",
+              "Checks that the grade and composition on the certificate match the part specification"
+            ],
+            [
+              "Forming and heat treatment",
+              "Production lot and heat-treatment batch",
+              "Process record; the certificate for the finished part",
+              "Checks that the batch was treated as one load and that mechanical results belong to it"
+            ],
+            [
+              "Coating",
+              "Coating batch or lot",
+              "Coating report, tied to the production lot",
+              "Checks that the coated parts are the same parts that were tested"
+            ],
+            [
+              "Packing and marking",
+              "Carton and pallet marks",
+              "Carton label, packing list, shipping marks",
+              "Checks that every carton can be traced back to a lot on the report"
+            ],
+            [
+              "Delivery and receiving",
+              "Consignment and lot records at the site",
+              "Receiving inspection record",
+              "Checks that nothing was added, removed or mixed on the way"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "环节",
+            "产生的标识",
+            "应出现的位置",
+            "审核员如何使用"
+          ],
+          "rows": [
+            [
+              "钢材熔炼与轧制",
+              "钢厂炉号",
+              "线材或棒材的材质检验证书；供应商的来料记录",
+              "检查证书上的牌号和成分是否与零件规格相符"
+            ],
+            [
+              "成形与热处理",
+              "生产批和热处理批",
+              "工艺记录；成品零件的证书",
+              "检查该批是否作为一炉处理，力学结果是否属于该批"
+            ],
+            [
+              "镀层",
+              "镀层批或批次",
+              "镀层报告，与生产批相关联",
+              "检查被镀的零件是否就是被测试的零件"
+            ],
+            [
+              "包装与标记",
+              "纸箱和托盘标记",
+              "纸箱标签、打包清单、唛头",
+              "检查每个纸箱是否都能追溯到报告上的某个批次"
+            ],
+            [
+              "交货与收货",
+              "现场的托运和批次记录",
+              "收货检验记录",
+              "检查途中是否有东西被添加、取走或混合"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "mtc-vs-measured",
+      "heading": {
+        "en": "How MTC data relates to measured dimensions",
+        "zh": "MTC数据与实测尺寸如何对应"
+      },
+      "body": {
+        "en": "<p>A mill test certificate is a statement of results for a stated lot, not a guarantee about every individual part. The composition and mechanical values on it belong to the heat and the heat-treatment batch. The dimensional inspection report, which we supply separately, belongs to the production lot and records what was measured on a sample of parts. An auditor will read the two together and ask whether the dimensions measured on the sample are consistent with the dimensions the certificate or the drawing claims, and whether the standard cited on each document is the same.</p><p>The usual mismatches are easy to avoid once they are known. The certificate may cite a standard or a grade designation different from the one in the purchase order, for example a dimensional standard in one place and a different edition elsewhere. The sample on the report may have been drawn from a different lot than the one shipped. The measured thread or head dimensions may be close to a limit, so that a few parts outside the sample could fail. The most useful discipline is to put the same lot number, the same standard and the same part description on every document, and to say plainly which results come from which lot.</p><p>The distinction between chemical or mechanical properties and dimensions matters in practice. Properties come from the steel and the heat treatment, and are normally tested on samples at the factory or in a laboratory. Dimensions come from forming and threading, and are measured with gauges on the production line and again on a sample. A certificate may be genuine and fully consistent and still describe parts that do not fit a nut, if the dimensional report was never compared with the drawing. For that reason we send the dimensional report with the certificate, and ask the buyer to check them against each other and against the specification before accepting the lot.</p><p>For background on what the standards require and how they differ, see <a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">the DIN, ISO and ASTM comparison</a>. For a practical check of a supplier's own routine, <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a> sets out what a sensible factory does at each stage.</p>",
+        "zh": "<p>材质检验证书是对某个声明批次的结果说明，而不是对每一个单独零件的保证。证书上的成分和力学数值，属于炉号和热处理批。尺寸检验报告由我们另行提供，属于生产批，记录的是在一部分零件样品上测得的结果。审核员会把两者放在一起阅读，并问：样品上测得的尺寸，是否与证书或图纸所声称的尺寸一致，以及每份文件所引用的标准是否相同。</p><p>常见的不一致，一旦知道，就很容易避免。证书可能引用了与采购订单不同的标准或牌号表述，例如在一处是一项尺寸标准，在别处是另一个版本。报告上的样品，可能取自与所发货批次不同的批次。实测的螺纹或头部尺寸可能接近极限，因此样品之外的少数零件可能不合格。最有用的做法，是在每一份文件上写上同样的批号、同样的标准和同样的零件描述，并清楚地说明哪些结果来自哪个批次。</p><p>化学或力学性能与尺寸之间的区别在实践中很重要。性能来自钢材和热处理，通常在工厂或实验室对样品进行测试。尺寸来自成形和滚丝，在生产线上用量具测量，并再对样品测量一次。一份证书可能是真实的、完全一致的，但如果尺寸报告从未与图纸比较过，它所描述的零件仍然可能配不上螺母。因此我们把尺寸报告与证书一起发送，并请买家在接受该批货之前，把两者相互核对，并对照规格书进行核对。</p><p>关于标准有什么要求以及它们有什么不同，请参阅<a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">DIN、ISO与ASTM对比</a>。对于供应商自身常规做法的实际核查，<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>列出了一家合理的工厂在每个阶段应该做什么。</p>"
+      }
+    },
+    {
+      "id": "mixed-lots",
+      "heading": {
+        "en": "Why mixed lots are rejected outright",
+        "zh": "为什么混批会被直接拒收"
+      },
+      "body": {
+        "en": "<p>A mixed lot is any consignment in which parts from more than one heat, heat-treatment batch or coating batch are packed so that they cannot be separated by the records. It is the single most common reason a mining buyer rejects a delivery without even measuring it, and the reasoning is straightforward. If the lot is mixed, the certificate can describe at most one of its components, so for the rest of the parts there is no evidence at all. The buyer cannot choose to test the whole lot, because a good result on a sample says nothing about the parts that came from elsewhere. The only safe response is to reject the lot or to ask for a complete re-test and re-identification.</p><p>Mixing happens in ordinary ways. A factory tops up a short carton from another lot to meet a count. A pallet is rebuilt after a damaged carton is repacked. A part number is made over two production runs and shipped as one line. A forwarder consolidating several small orders opens and repacks cartons. None of these is dishonest, but every one of them breaks the chain. The preventive measure is dull and effective: one lot per carton, one carton label per lot, and a packing list that gives the lot number for each carton and pallet.</p><p>The next common failure is a mismatch between what is marked on the head of the part and what the certificate says. Property class and manufacturer marks on bolts are a form of traceability in themselves, and an auditor will compare the marking on the sample to the grade on the certificate. A bolt with the wrong head marking is a finding even if it would pass every test.</p><p>If the order is for several part numbers or a consolidated shipment, say so at the time of the enquiry, so that the lots can be planned separately. Our <a href=\"/en/industry/beira-corridor-multi-country-container-consolidation-2026/\">multi-country consolidation guide</a> explains how to arrange cartons and documents when one container serves more than one buyer.</p><p>A practical test of any mixed-lot risk is to ask the factory a single question before shipment: if one carton were opened at random, could you tell from its label alone which heat, which heat-treatment batch and which coating batch its contents came from? If the honest answer takes more than a minute, the chain is too fragile for a mining order, and the cartons should be relabelled and the records reconciled before the goods leave the factory.</p>",
+        "zh": "<p>混批是指这样一批货：来自不止一个炉号、热处理批或镀层批的零件被装在一起，以致无法凭记录把它们区分开。矿业买家甚至不测量就拒收一批货，最常见的原因就是它，其道理很直接。如果该批是混合的，证书最多只能描述其中一个组成部分，所以对其余的零件来说根本没有证据。买家无法选择去测试整批货，因为样品上的好结果，对来自别处的零件什么也说明不了。唯一安全的做法是拒收该批货，或者要求完整的重新测试和重新标识。</p><p>混批以平常的方式发生。工厂为凑够数量，从另一批补满一个不足的纸箱。一个受损纸箱被重新包装后，托盘被重新堆码。一个零件编号分两次生产，却作为一行发货。货代合并几个小订单时拆开并重新包装纸箱。这些都不是不诚实的行为，但每一个都使链条断裂。预防措施平淡而有效：一个纸箱一个批次，一个批次一个纸箱标签，打包清单上给出每个纸箱和托盘的批号。</p><p>另一个常见的失误，是零件头部的标记与证书上所述不符。螺栓上的性能等级和制造商标记，本身就是一种可追溯性，审核员会把样品上的标记与证书上的牌号进行比较。头部标记错误的螺栓，即使能通过每一项测试，也是一项发现。</p><p>如果订单涉及多个零件编号或拼柜发运，请在询价时说明，以便把各批次分开规划。我们的<a href=\"/en/industry/beira-corridor-multi-country-container-consolidation-2026/\">多国拼柜指南</a>解释了当一个集装箱服务不止一个买家时，如何安排纸箱和文件。</p><p>检验任何混批风险的一个实用办法，是在发货之前向工厂问一个问题：如果随机打开一个纸箱，你能否仅凭它的标签，就说出里面的货来自哪个炉号、哪个热处理批和哪个镀层批？如果诚实的回答需要一分钟以上，那么这条链条对矿业订单来说就太脆弱了，应当在货物离开工厂之前，重新贴标并核对记录。</p>"
+      }
+    },
+    {
+      "id": "audit-steps",
+      "heading": {
+        "en": "A pre-shipment traceability check you can run",
+        "zh": "可在发货前自行执行的追溯核查"
+      },
+      "body": {
+        "en": "<p>Before a consignment leaves, a buyer or a buyer's inspector can run the following short check from the documents alone, which takes a fraction of the time of re-testing the goods:</p><ol><li><strong>List the lots.</strong> From the packing list, list every lot number and the cartons and pallets that belong to it.</li><li><strong>Match each lot to a certificate.</strong> Confirm that every lot has a mill test certificate with the same lot or heat reference, and that the standard cited is the one in the order.</li><li><strong>Match each lot to a dimensional report.</strong> Confirm that the report is for the same lot and that the sample was drawn from it.</li><li><strong>Match coated lots to coating reports.</strong> Where a coating was ordered, confirm the coating report refers to the same production lot.</li><li><strong>Compare markings.</strong> Check the head or package marking on photographs of the sample against the grade on the certificate.</li><li><strong>Check for mixing.</strong> Ask the factory in writing to confirm that no carton contains parts from more than one lot.</li><li><strong>Keep the file.</strong> Store the documents with the lot numbers on a single index, so that a later query can be answered within a day rather than a month.</li></ol><p>This check does not replace third-party inspection, and it does not guarantee that the parts meet the specification. What it does is to show whether the chain exists at all. If the answer to any step is no, it is much cheaper to fix the paperwork before shipping than to explain the gap to a mine inspector after the goods have crossed the border.</p>",
+        "zh": "<p>货物发出之前，买家或买家的检验员可以仅凭文件进行下面这项简短的核查，所花的时间只是重新检测货物所需时间的一小部分：</p><ol><li><strong>列出批次。</strong>根据打包清单，列出每一个批号以及属于该批的纸箱和托盘。</li><li><strong>把每个批次与证书对应。</strong>确认每个批次都有一份带有相同批号或炉号参考的材质检验证书，并且所引用的标准就是订单中的标准。</li><li><strong>把每个批次与尺寸报告对应。</strong>确认报告针对的是同一批次，并且样品取自该批次。</li><li><strong>把已镀层的批次与镀层报告对应。</strong>如果订购了镀层，确认镀层报告指向同一个生产批。</li><li><strong>比对标记。</strong>在样品的照片上，把头部或包装上的标记与证书上的牌号相比对。</li><li><strong>检查有无混批。</strong>请工厂书面确认没有任何纸箱含有来自一个以上批次的零件。</li><li><strong>保存档案。</strong>把文件和批号存放在同一个索引下，以便日后的疑问可以在一天之内而不是一个月之内得到回答。</li></ol><p>这项核查并不取代第三方检验，也不保证零件符合规格。它的作用，是显示这条链条究竟存不存在。如果任何一步的答案是否定的，那么在发货之前把文件补好，要比货物过境之后向矿区检验员解释这个缺口便宜得多。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not claim",
+        "zh": "我们提供什么，不声称什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number that is also marked on the cartons. Where a coating is ordered, a coating report is supplied with the same lot reference. We keep one lot per carton and show the lot on the packing list. We do not claim third-party certification for our goods, we do not name any mine, company or project as a customer, and we do not promise delivery dates.</p><p>If your mine or contractor has a traceability or audit requirement, send it with the part description and we will tell you plainly which parts of it our records can meet and which would need a different arrangement, such as a third-party witness at the factory. That conversation is far easier before an order than after the goods are on the water.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有同样印在纸箱上的批号。订购镀层时，会提供带有相同批次参考的镀层报告。我们坚持一个纸箱一个批次，并在打包清单上显示批次。我们不对我们的产品声称任何第三方认证，不点名任何矿山、公司或项目为客户，也不承诺交货日期。</p><p>如果你的矿山或承包商有可追溯性或审核要求，请连同零件描述一起发给我们，我们会直截了当地告诉你，其中哪些部分我们的记录可以满足，哪些需要另外的安排，比如在工厂安排第三方见证。这样的沟通，在下单之前，要比货物已经在海上之后容易得多。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Traceability and MTC: frequently asked questions",
+        "zh": "可追溯性与MTC：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what buyers and mine inspectors most often ask about linking certificates, lots and cartons. They describe method only and state no prices, coating values or dates.</p>",
+        "zh": "<p>下面的回答涵盖了买家和矿区检验员在关联证书、批次和纸箱时最常问的问题。它们只描述方法，不涉及价格、镀层数值或日期。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What does a mill test certificate actually cover?",
+            "zh": "材质检验证书实际覆盖什么？"
+          },
+          "a": {
+            "en": "It states results for a stated lot, tied to a heat and a heat-treatment batch. It is not a guarantee about every individual part, which is why lot identification must reach the carton.",
+            "zh": "它说明某个声明批次的结果，与炉号和热处理批相关联。它不是对每个单独零件的保证，这就是批次标识必须一直延伸到纸箱的原因。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why is a mixed lot rejected without measuring it?",
+            "zh": "为什么混批不经测量就被拒收？"
+          },
+          "a": {
+            "en": "If more than one heat or batch is mixed, the certificate can describe at most one part of it, so there is no evidence for the rest. A good sample result says nothing about parts from elsewhere.",
+            "zh": "如果混入了不止一个炉号或批次，证书最多只能描述其中一部分，对其余部分没有证据。样品上的好结果，对来自别处的零件什么也说明不了。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do dimensions on the certificate relate to the parts?",
+            "zh": "证书上的尺寸与零件如何对应？"
+          },
+          "a": {
+            "en": "Properties come from the heat and heat treatment, while dimensions come from forming and threading. We supply a dimensional inspection report with the certificate, tied to the same lot, so that the two can be read together.",
+            "zh": "性能来自炉号和热处理，而尺寸来自成形和滚丝。我们随证书提供与同一批次相关联的尺寸检验报告，以便两者可以一起阅读。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you hold third-party certification?",
+            "zh": "你们持有第三方认证吗？"
+          },
+          "a": {
+            "en": "We make no claim of third-party certification. We produce to SABS 1195, DIN or ISO dimensions and supply a mill test certificate and dimensional report with each order.",
+            "zh": "我们不声称任何第三方认证。我们按SABS 1195、DIN或ISO尺寸生产，并随每笔订单提供材质检验证书和尺寸报告。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can a third-party witness be arranged?",
+            "zh": "可以安排第三方见证吗？"
+          },
+          "a": {
+            "en": "Yes, as a separate arrangement agreed before production. It is covered in our guide to third-party inspection for Zimbabwe-bound orders and applies equally to other destinations.",
+            "zh": "可以，作为在生产前约定的单独安排。我们关于发往津巴布韦订单的第三方验货指南对此有介绍，同样适用于其他目的地。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For logistics to the mines, read <a href=\"/en/industry/drc-mining-concession-fastener-logistics/\">the DRC mining concession logistics guide</a>. For standards, read <a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">the DIN, ISO and ASTM comparison</a>. For checks on a supplier, read <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a>.</p>",
+        "zh": "<p>关于运往矿区的物流，请阅读<a href=\"/en/industry/drc-mining-concession-fastener-logistics/\">刚果（金）矿区物流指南</a>。关于标准，请阅读<a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">DIN、ISO与ASTM对比</a>。关于供应商核查，请阅读<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "threaded-rods",
+    "washers"
+  ],
+  "relatedArticles": [
+    "drc-mining-concession-fastener-logistics",
+    "fastener-standards-din-iso-astm-comparison",
+    "fastener-supplier-verification-checklist"
+  ],
+  "cta": {
+    "text": {
+      "en": "Have a mine traceability requirement? Send it with the part description and we will say which parts our records meet.",
+      "zh": "矿山有可追溯性要求？连同零件描述发给我们，我们会说明哪些部分我们的记录可以满足。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
