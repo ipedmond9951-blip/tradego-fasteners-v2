@@ -1,0 +1,349 @@
+{
+  "slug": "zimbabwe-mine-winder-bolt-inspection-cycle-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/drc-mining-concession-fastener-logistics.jpg",
+  "imageAlt": {
+    "en": "A maintenance engineer reviewing an inspection register for bolted connections on a mine winder",
+    "zh": "维护工程师正在查阅矿井提升机螺栓连接的巡检登记表"
+  },
+  "title": {
+    "en": "Mine Winder Bolted Connections: Inspection and Replacement",
+    "zh": "矿井提升机螺栓连接：巡检与更换的判定逻辑",
+    "es": "Uniones Atornilladas de Malacates Mineros: Lógica de Inspección y Sustitución",
+    "fr": "Assemblages boulonnés des machines d'extraction : logique d'inspection et de remplacement",
+    "pt": "Ligações Aparafusadas de Guinchos de Mina: Lógica de Inspeção e Substituição",
+    "ar": "وصلات البراغي في رافعات المناجم: منطق الفحص والاستبدال",
+    "ru": "Болтовые соединения шахтных подъёмных машин: логика осмотра и замены",
+    "ja": "鉱山巻上機のボルト接合部:点検と交換の判定ロジック",
+    "de": "Schraubverbindungen an Schachtfördermaschinen: Prüf- und Austauschlogik",
+    "hi": "खदान विंडर के बोल्ट जोड़: निरीक्षण और बदलाव का निर्णय तर्क"
+  },
+  "description": {
+    "en": "Which winder connections are safety-critical, what an inspection looks for (witness marks, preload evidence, fatigue cracks) and how replacement criteria go into a maintenance procedure.",
+    "zh": "提升机上哪些连接属于安全关键、巡检看什么（标记线、预紧力迹象、疲劳裂纹），以及如何把更换判定依据写入维护规程。",
+    "es": "Qué uniones del malacate son críticas para la seguridad, qué busca una inspección (marcas de referencia, indicios de precarga, grietas por fatiga) y cómo escribir los criterios de sustitución en el procedimiento de mantenimiento.",
+    "fr": "Quels assemblages de la machine d'extraction sont critiques, ce que l'inspection recherche (repères, indices de précontrainte, fissures de fatigue) et comment inscrire les critères de remplacement dans la procédure de maintenance.",
+    "pt": "Que ligações do guincho são críticas para a segurança, o que a inspeção procura (marcas de referência, indícios de pré-carga, fissuras de fadiga) e como escrever os critérios de substituição no procedimento de manutenção.",
+    "ar": "أي وصلات في الرافعة حرجة للسلامة، وما الذي يبحث عنه الفحص (علامات مرجعية، دلائل الشد المسبق، شقوق الإجهاد)، وكيف تُكتب معايير الاستبدال في إجراء الصيانة.",
+    "ru": "Какие соединения подъёмной машины критичны для безопасности, что ищет осмотр (контрольные метки, признаки предварительной затяжки, усталостные трещины) и как вписать критерии замены в регламент обслуживания.",
+    "ja": "巻上機のどの接合部が安全上重要か、点検で何を見るか(合いマーク、予圧の兆候、疲労き裂)、交換基準を保全手順に書き込む方法。",
+    "de": "Welche Verbindungen der Fördermaschine sicherheitskritisch sind, worauf die Inspektion achtet (Markierungen, Vorspannungsanzeichen, Ermüdungsrisse) und wie Austauschkriterien in die Wartungsvorschrift gelangen.",
+    "hi": "विंडर के कौन से जोड़ सुरक्षा-महत्वपूर्ण हैं, निरीक्षण में क्या देखा जाता है (निशान, प्रीलोड संकेत, थकान दरारें), और प्रतिस्थापन मानदंड रखरखाव प्रक्रिया में कैसे लिखें।"
+  },
+  "metaDescription": {
+    "en": "Decision logic for inspecting and replacing mine winder bolted joints: critical locations, witness marks, preload evidence, cracks and replacement.",
+    "zh": "矿井提升机螺栓连接巡检与更换的判定逻辑：关键部位、标记线、预紧力迹象、疲劳裂纹与更换依据。",
+    "es": "Lógica de decisión para inspeccionar y sustituir uniones atornilladas de malacates mineros: puntos críticos, marcas, precarga, fatiga y criterios de sustitución.",
+    "fr": "Logique de décision pour inspecter et remplacer les assemblages boulonnés des machines d'extraction : points critiques, repères, précontrainte, fatigue, critères de remplacement.",
+    "pt": "Lógica de decisão para inspecionar e substituir ligações aparafusadas de guinchos de mina: pontos críticos, marcas, pré-carga, fadiga e critérios de substituição.",
+    "ar": "منطق قرار لفحص واستبدال الوصلات المثبتة بالبراغي في رافعات المناجم: المواضع الحرجة والعلامات والشد المسبق والإجهاد ومعايير الاستبدال.",
+    "ru": "Логика осмотра и замены болтовых соединений шахтных подъёмных машин: критичные узлы, метки, признаки затяжки, усталость и критерии замены.",
+    "ja": "鉱山巻上機のボルト接合部の点検・交換判断ロジック:重要箇所、合いマーク、予圧の兆候、疲労き裂、交換基準。",
+    "de": "Entscheidungslogik für Prüfung und Austausch von Schraubverbindungen an Schachtfördermaschinen: kritische Stellen, Markierungen, Vorspannung, Ermüdung, Austauschkriterien.",
+    "hi": "खदान विंडर बोल्ट जोड़ों के निरीक्षण और बदलाव का निर्णय तर्क: महत्वपूर्ण स्थान, निशान, प्रीलोड, थकान और प्रतिस्थापन मानदंड।"
+  },
+  "keywords": "mine winder bolted connections, critical bolt inspection logic, witness marks bolt inspection, fatigue crack bolt replacement criteria, maintenance procedure fasteners, Zimbabwe mining fasteners",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "COMESA",
+      "url": "https://www.comesa.int/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "What this guide covers, and what it deliberately leaves out",
+        "zh": "本指南涵盖什么，又刻意不涵盖什么"
+      },
+      "body": {
+        "en": "<p>A mine winder lifts people, rock or equipment through a shaft, and a failure of the machine or its connections can have consequences that few other pieces of mining equipment can match. The bolted connections on a winder, such as those on drum and brake assemblies, sheave and head-frame fixings, guide and conveyance attachments and drive couplings, are therefore treated in most mines as safety-critical, and they are looked after under a formal maintenance system written around the equipment maker's manual and the mine's own safety rules. This guide is written for the buyer, the planner or the maintenance engineer who has to decide what such a system should ask of the fasteners in it.</p><p>It is deliberately limited. It sets out what an inspection looks for and the logic for deciding when a bolt or a joint must be replaced. It does not give procedures for working on a winder, for loosening, tightening, removing or fitting any bolt, or for any task that has to be done under a permit and with the machine isolated and secured. Such work belongs to competent persons following the manufacturer's instructions and the mine's safety rules, and it is not something to learn from an article. It also gives no inspection intervals, no preload or torque values, no fatigue lives and no replacement years, because these are set by the equipment maker, the mine's engineer and the applicable rules for each machine. Where this guide says what to look for, it is describing the content of a checklist, not authorising anyone to carry out a task.</p><p>Nor does it say that any fastener we supply is safe for winder duty. We produce to SABS 1195, DIN or ISO dimensions and supply a mill test certificate and a dimensional inspection report with each order, and that is what we claim. Whether a given fastener is suitable for a given winder connection is a decision for the equipment maker and the mine's responsible engineer, and replacement parts for critical connections are normally specified by the maker. What this guide can usefully do is help the people who write the maintenance procedure to ask the right questions of the fasteners and the records. For wider context on mine fastener selection, see <a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">the Zimbabwe mining fastener grade selection guide</a>.</p>",
+        "zh": "<p>矿井提升机通过井筒提升人员、矿石或设备，机器或其连接的失效所带来的后果，很少有其他采矿设备可以相比。因此，提升机上的螺栓连接，例如滚筒和制动装置、天轮和井架固定件、导向和容器连接件以及传动联轴器上的连接，在大多数矿山被视为安全关键部位，并在围绕设备制造商手册和矿山自身安全规则编写的正式维护体系下得到照管。本指南写给需要决定这样一套体系应对其中的紧固件提出什么要求的采购人员、计划人员或维护工程师。</p><p>本指南刻意有所限制。它说明巡检要看什么，以及判断螺栓或连接何时必须更换的逻辑。它不提供在提升机上作业的程序，不涉及松开、拧紧、拆除或安装任何螺栓，也不涉及任何必须在许可证之下、机器已隔离并固定的情况下完成的任务。这类工作属于遵循制造商说明和矿山安全规则的胜任人员，不是从一篇文章中就能学会的东西。它也不给出巡检周期、预紧力或扭矩数值、疲劳寿命或更换年限，因为这些是由设备制造商、矿山工程师和适用于每台机器的规则来确定的。本指南在说明要看什么时，描述的是检查清单的内容，而不是授权任何人去执行某项任务。</p><p>本文也不说我们供应的任何紧固件对提升机工况是安全的。我们按SABS 1195、DIN或ISO尺寸生产，并随每笔订单提供材质检验证书和尺寸检验报告，我们声称的仅此而已。某个具体的紧固件是否适用于某个具体的提升机连接，是设备制造商和矿山负责工程师的决定，关键连接的更换件通常由制造商指定。本指南能够有益做到的，是帮助编写维护规程的人，向紧固件和记录提出正确的问题。关于矿山紧固件选择的更广泛背景，请参阅<a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">津巴布韦矿山紧固件牌号选择指南</a>。</p>"
+      }
+    },
+    {
+      "id": "inspection-table",
+      "heading": {
+        "en": "What an inspection looks for, by evidence type",
+        "zh": "巡检看什么：按证据类型划分"
+      },
+      "body": {
+        "en": "<p>The table lists the kinds of evidence that a competent inspector looks for on a critical bolted connection, what each one may indicate and the type of decision it leads to. It describes the content of a checklist. It does not describe how to carry out the inspection, which is governed by the maker's manual and the mine's procedures, and it does not set any threshold for what is acceptable.</p><p>The most useful rule for reading the table is that several weak signs together are stronger than a single one. A bolt with a faint rust-coloured stain, a worn witness mark and a joint with a slightly different feel deserves more attention than any of those three alone.</p>",
+        "zh": "<p>下表列出了胜任的检验员在关键螺栓连接上寻找的证据种类、每一种可能表明什么，以及它导向的决定类型。它描述的是检查清单的内容。它不描述如何进行检查，那由制造商手册和矿山规程规定，它也不设定可接受的任何门槛。</p><p>阅读该表最有用的规则是：几个微弱的迹象放在一起，比单个迹象更有分量。一颗带有淡淡锈色污渍、标记线已磨损、而连接手感略有不同的螺栓，值得比这三者中的任何一个更多的关注。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Evidence",
+            "What it may indicate",
+            "Type of decision it leads to"
+          ],
+          "rows": [
+            [
+              "Witness mark or marking line out of alignment",
+              "The nut or bolt head has moved relative to the joint",
+              "Refer to the maker's procedure; investigate the cause before any action"
+            ],
+            [
+              "Rust-coloured dust or staining at faces and washers (fretting)",
+              "Relative movement between surfaces, possibly loss of clamp",
+              "Treat as a warning sign and escalate to the responsible engineer"
+            ],
+            [
+              "Visible crack, at the thread root, under the head or on the shank",
+              "Fatigue or overload damage",
+              "Remove the part from service under the mine's procedure and replace"
+            ],
+            [
+              "Corrosion, pitting or loss of section",
+              "Loss of capacity, a source of crack initiation",
+              "Assess against the criteria in the procedure; replace if beyond them"
+            ],
+            [
+              "Damaged or deformed threads, nut or washer",
+              "Overload, mis-assembly or poor handling",
+              "Replace the affected parts as a set"
+            ],
+            [
+              "Elongation, bending or distortion of a bolt",
+              "Overload or loss of joint stiffness",
+              "Replace and investigate the joint"
+            ],
+            [
+              "Mismatch of marking, grade or part with the records",
+              "Wrong or unauthorised part fitted",
+              "Isolate the item and verify against the maker's parts list"
+            ],
+            [
+              "Gaps, loose gaskets or shims, or changes in joint appearance",
+              "Loss of preload or movement in the joint",
+              "Escalate for engineering assessment"
+            ],
+            [
+              "Missing, incomplete or inconsistent maintenance records",
+              "The history of the part is unknown",
+              "Treat as unverified until records are reconstructed"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "证据",
+            "可能表明什么",
+            "导向的决定类型"
+          ],
+          "rows": [
+            [
+              "标记线或合位标记错位",
+              "螺母或螺栓头相对于连接发生了移动",
+              "参照制造商规程；在采取任何行动之前调查原因"
+            ],
+            [
+              "表面和垫圈处的锈色粉末或污渍（微动磨损）",
+              "表面之间的相对运动，可能夹紧力丧失",
+              "视为警示信号，并上报给责任工程师"
+            ],
+            [
+              "可见裂纹，位于螺纹牙底、头下或杆部",
+              "疲劳或过载损伤",
+              "按矿山规程使该零件退出使用并更换"
+            ],
+            [
+              "腐蚀、点蚀或截面损失",
+              "承载能力下降，裂纹萌生的来源",
+              "对照规程中的判据评估；超出则更换"
+            ],
+            [
+              "螺纹、螺母或垫圈损坏或变形",
+              "过载、装配不当或操作不善",
+              "把受影响的零件成套更换"
+            ],
+            [
+              "螺栓伸长、弯曲或变形",
+              "过载或连接刚度丧失",
+              "更换并调查该连接"
+            ],
+            [
+              "标记、牌号或零件与记录不符",
+              "装上了错误的或未经授权的零件",
+              "隔离该物品，并对照制造商的零件清单核实"
+            ],
+            [
+              "间隙、松动的垫片或调整片，或连接外观变化",
+              "预紧力丧失或连接中有移动",
+              "上报进行工程评估"
+            ],
+            [
+              "维护记录缺失、不完整或不一致",
+              "该零件的历史未知",
+              "在记录被重建之前视为未经验证"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "critical-locations",
+      "heading": {
+        "en": "Deciding which connections are safety-critical",
+        "zh": "判定哪些连接属于安全关键"
+      },
+      "body": {
+        "en": "<p>Not every bolt on a winder is equally important, and a maintenance system that treats them all the same either overloads the inspectors or hides the ones that matter. The first step in writing a procedure is therefore to classify the connections, and to keep the classification visible. The mine's engineer, working from the equipment maker's documents, usually divides them by the consequence of failure, and the question asked is simple: if this connection failed, what could happen to people, to the conveyance, to the machine and to the shaft?</p><p>Connections whose failure could lead directly to a loss of control of the load, a loss of braking, the release of a rotating or suspended part, or a fall of the conveyance are in the highest class. In general terms these include fixings that hold the drum, the brake and its linkages, the drive and its couplings, the sheaves and their mountings, and the attachments that carry the conveyance or the rope. A second class covers connections whose failure would degrade performance or cause damage but would not by itself lead to loss of control: guards, covers, instrument mountings and non-structural brackets. A third class covers everything else. The class decides how often and how closely the connection is examined, what evidence must be recorded and how strictly replacement criteria are applied. We give no list of specific locations or intervals, because they belong to the maker's manual and the mine's own risk assessment.</p><p>The classification should be recorded in a register: the connection, its class, its fastener specification as given by the maker, the inspection method it is subject to and the records that must be kept for it. Where a connection is a bolted joint with several fasteners acting together, the register should say whether they are replaced individually or as a set. A good register also records, for each connection, the identity of the fasteners that are authorised, such as the part number, the grade marking and the source, so that an inspector can tell at once whether what is fitted is what should be fitted.</p><p>A particular risk is the substitution of a fastener that looks the same but is not. A bolt of the right size and the wrong grade will fit and may look correct, and an incorrect replacement of a critical bolt is a hazard that nothing in the joint announces. This is why record-keeping and marking matter so much, and why the traceability principles in <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the mining batch traceability guide</a> apply fully here. For markings and grades in general, <a href=\"/en/industry/bolt-grade-markings-guide/\">the bolt grade markings guide</a> shows how to read a head marking.</p>",
+        "zh": "<p>提升机上并非每一颗螺栓都同样重要，对它们一视同仁的维护体系，要么使检验员不堪重负，要么淹没了真正重要的那些。因此编写规程的第一步，是对连接进行分类，并使分类保持可见。矿山工程师根据设备制造商的文件，通常按失效的后果来划分，所问的问题很简单：如果这个连接失效，对人员、容器、机器和井筒会发生什么？</p><p>其失效可能直接导致失去对载荷的控制、失去制动、旋转或悬吊部件脱落，或者容器坠落的连接，属于最高类别。一般而言，这些包括固定滚筒、制动器及其连杆、传动及其联轴器、天轮及其安装件，以及承载容器或钢丝绳的连接件的紧固件。第二类涵盖失效会使性能下降或造成损坏、但本身不会导致失去控制的连接：防护罩、盖板、仪表安装件和非结构性支架。第三类涵盖其他一切。类别决定连接被检查的频率和细致程度、必须记录什么证据，以及更换判据执行得有多严格。我们不给出具体位置或周期的清单，因为它们属于制造商手册和矿山自己的风险评估。</p><p>分类应当记录在登记表中：连接、其类别、制造商给出的紧固件规格、它所适用的检查方法，以及必须为它保存的记录。当连接是由几个紧固件共同作用的螺栓连接时，登记表应当说明它们是单个更换还是成套更换。一份好的登记表还会为每个连接记录获授权紧固件的身份，例如零件编号、牌号标记和来源，使检验员能够立即判断所安装的是否就是应当安装的。</p><p>一个特殊的风险，是替换成看起来一样但并不一样的紧固件。尺寸正确而牌号错误的螺栓可以装得上，并且看起来正确，而对关键螺栓的错误更换，是连接本身不会提示的隐患。这就是为什么记录和标记如此重要，以及为什么<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">矿区批次追溯指南</a>中的追溯原则在这里完全适用。关于一般的标记和牌号，<a href=\"/en/industry/bolt-grade-markings-guide/\">螺栓牌号标记指南</a>说明了如何读取头部标记。</p>"
+      }
+    },
+    {
+      "id": "replacement-logic",
+      "heading": {
+        "en": "Writing replacement criteria into the maintenance procedure",
+        "zh": "把更换判定依据写进维护规程"
+      },
+      "body": {
+        "en": "<p>A replacement criterion is useful only if two different inspectors, reading the same bolt, would reach the same decision. The most common weakness in procedures is the phrase \"replace if damaged\", which leaves the word damaged to be defined by each person. A better procedure states the criteria as logic, with the decision tied to the evidence in the table above, and leaves the numerical limits to the maker's manual and the mine's engineer. The structure that follows can be adapted to any critical connection:</p><ol><li><strong>Replace on any crack.</strong> A crack found in a critical bolt, however small, means the part leaves service under the mine's procedure. There is no category of acceptable crack in a critical connection.</li><li><strong>Replace on defined loss of section or deformation.</strong> State the limits by reference to the maker's documents, and say who has the authority to accept or reject borderline cases.</li><li><strong>Replace parts of a set together.</strong> Where the maker requires that a bolt, nut and washers be replaced as a set, say so, and do not permit mixing of new and used components.</li><li><strong>Do not reuse where the maker prohibits it.</strong> Some critical fasteners are single-use. The register should say which, and a used part must not be returned to stock.</li><li><strong>Replace on doubt about identity or history.</strong> A fastener whose grade, source or history cannot be established is replaced or verified, not assumed to be correct.</li><li><strong>Escalate patterns.</strong> Recurring movement, recurring fretting or recurring cracking in the same location is a signal about the joint or the loading, not just about the bolt, and goes to the responsible engineer for investigation.</li><li><strong>Record every decision.</strong> The date, the connection, the evidence found, the decision, the person who made it and the identity of the replacement are written down, so that the history can be read later.</li></ol><p>The procedure should also say how the evidence is captured. Photographs with a reference to the connection, a note of the witness mark position and a short description of what was seen make it possible for the next inspector to compare, and for an engineer who was not present to review the decision. We state no inspection intervals because they belong to the maker and the mine. The principle in the procedure should be that the interval is justified in writing, reviewed after any finding and shortened where findings show a problem, never lengthened simply because nothing was found last time.</p><p>It is also worth deciding in advance how replacement parts are sourced. Critical fasteners should come from a source approved under the mine's system, with a mill test certificate and a dimensional inspection report for the lot, identified by the lot number, and checked against the register on receipt. For how to check an incoming lot, see <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>.</p>",
+        "zh": "<p>只有当两个不同的检验员阅读同一颗螺栓时会得出同样的决定，更换判据才有用。规程中最常见的弱点，是“损坏则更换”这样的措辞，它把“损坏”一词的定义留给每个人自己。更好的规程把判据陈述为逻辑，使决定与上表中的证据相联系，而把数值限值留给制造商手册和矿山工程师。下面的结构可以适用于任何关键连接：</p><ol><li><strong>出现任何裂纹即更换。</strong>在关键螺栓上发现的裂纹，无论多小，都意味着该零件按矿山规程退出使用。在关键连接中不存在可接受裂纹的类别。</li><li><strong>出现规定的截面损失或变形即更换。</strong>参照制造商的文件说明限值，并说明谁有权接受或拒绝临界情况。</li><li><strong>成套零件一起更换。</strong>当制造商要求螺栓、螺母和垫圈成套更换时，应当写明，并且不允许新旧部件混用。</li><li><strong>制造商禁止时不得重复使用。</strong>有些关键紧固件是一次性的。登记表应当说明是哪些，用过的零件不得退回库存。</li><li><strong>对身份或历史有疑问即更换。</strong>无法确定牌号、来源或历史的紧固件，应被更换或经过验证，而不是被假定为正确。</li><li><strong>上报规律性问题。</strong>同一位置反复出现移动、反复出现微动磨损或反复出现裂纹，是关于连接或载荷的信号，而不仅仅是关于螺栓的信号，应交给责任工程师调查。</li><li><strong>记录每一项决定。</strong>日期、连接、发现的证据、决定、作出决定的人以及更换件的身份都要写下来，使历史可以日后被阅读。</li></ol><p>规程还应当说明如何采集证据。带有连接参考的照片、标记线位置的记录和对所见情况的简短描述，使下一个检验员可以比较，也使不在场的工程师可以复核该决定。我们不陈述巡检周期，因为它们属于制造商和矿山。规程中的原则应当是：周期有书面论证，在任何发现之后复审，在发现表明有问题时缩短，而绝不仅仅因为上次什么也没发现就延长。</p><p>同样值得事先决定的是，更换件如何采购。关键紧固件应当来自在矿山体系下获得批准的来源，附有该批次的材质检验证书和尺寸检验报告，以批号标识，并在收货时对照登记表检查。关于如何检查进货批次，请参阅<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>。</p>"
+      }
+    },
+    {
+      "id": "records-and-supply",
+      "heading": {
+        "en": "Records, supply and what a supplier can responsibly provide",
+        "zh": "记录、供应，以及供应商可以负责任地提供什么"
+      },
+      "body": {
+        "en": "<p>Inspection and replacement are only as good as the records behind them. A critical connection should have a file that shows what was fitted, when, from which lot, who fitted it, what was found at each inspection and why parts were replaced. The records let the next engineer see the pattern. If a bolt cracks, the record answers a set of questions at once: was it the same lot as others, was it in a position that has had trouble before, and how long had it been in service under what conditions? Without that file, the answers are guesses.</p><p>For the supply side, the responsible role for a fastener supplier is modest and clear. It is to supply what the order specifies, to the stated dimensional standard, with a mill test certificate and a dimensional inspection report tied to a lot number that is marked on the packaging, and to keep one lot per carton so that the identity of the part can be traced. It is not to decide that a fastener is suitable for a winder, and a supplier who says that a part is suitable for lifting duty without knowing the machine, the loading and the maker's requirements is not being responsible. We supply to SABS 1195, DIN or ISO dimensions with those documents. We do not claim third-party certification for our goods and we do not offer assurances about the safety of any installation.</p><p>A buyer who needs fasteners for a critical connection should therefore tell the supplier exactly what is specified, ask for the documents in advance, check the lot on arrival against the register, and keep the documents with the connection file. Where the maker specifies a proprietary part, the replacement should come from the maker or from a source the maker approves in writing. Where the specification is a standard fastener, the buyer should record the standard, the grade and the finish, and verify that what arrives matches. The practical checklist in <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a> applies, and the method for reading the documents is in <a href=\"/en/industry/fastener-quality-inspection-guide/\">the fastener quality inspection guide</a>.</p><p>One final point concerns timing. A mine often needs critical fasteners in a planned shutdown window, and a late delivery can force a compromise. The published production period is 15 to 20 days for standard items and 20 to 30 days for customised ones, with 20 to 30 days at sea from China to Beira and the inland leg afterwards. These are planning ranges, not promises, and a mine that plans critical replacement parts well ahead of the shutdown avoids the pressure to accept a substitute.</p>",
+        "zh": "<p>巡检和更换的质量，只取决于其背后的记录。一个关键连接应当有一份档案，显示安装了什么、何时、来自哪个批次、由谁安装、每次检查发现了什么，以及为什么更换零件。记录让下一位工程师能够看出规律。如果一颗螺栓开裂，记录可以同时回答一组问题：它是否与其他螺栓来自同一批次、是否位于以前出过问题的位置，以及它在什么条件下服役了多长时间？没有这份档案，答案就是猜测。</p><p>在供应方面，紧固件供应商应当承担的角色是有限而清楚的。它是按订单规定供货，符合所述的尺寸标准，附带与包装上所标批号相关联的材质检验证书和尺寸检验报告，并保持一个纸箱一个批次，使零件的身份可以被追溯。它不是去断定某个紧固件适用于提升机，在不了解机器、载荷和制造商要求的情况下，就说某个零件对起重工况是安全的供应商，并不是负责任的。我们按SABS 1195、DIN或ISO尺寸并附这些文件供货。我们不对我们的产品声称第三方认证，也不对任何安装的安全性作出保证。</p><p>因此，需要为关键连接采购紧固件的买家，应当把规定的内容准确地告诉供应商，提前索取文件，在到货时对照登记表检查批次，并把文件与连接档案一起保存。当制造商规定了专有零件时，更换件应当来自制造商，或来自制造商书面批准的来源。当规格是标准紧固件时，买家应当记录标准、牌号和表面处理，并核实到货是否与之相符。<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>中的实用清单适用，阅读文件的方法见<a href=\"/en/industry/fastener-quality-inspection-guide/\">紧固件质量检验指南</a>。</p><p>最后一点涉及时间。矿山经常需要在计划停产窗口内获得关键紧固件，延迟交货可能迫使妥协。已公布的生产周期，标准品为15到20天，定制品为20到30天，从中国到贝拉海运20到30天，之后还有内陆段。这些是计划范围，而不是承诺，在停产之前很早就规划好关键更换件的矿山，可以避免被迫接受替代品的压力。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and what we do not say",
+        "zh": "我们提供什么，不说什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number that is marked on the cartons. We do not claim third-party certification for our goods, we do not state that any of our fasteners is suitable for winder or lifting duty, we do not give inspection intervals, torque or fatigue values, we do not name any mine or company as a customer, and we do not promise delivery dates.</p><p>If you are writing or reviewing a maintenance procedure and want to know what documents we can supply for a replacement lot, or how we mark and pack a lot so that it can be matched to your register, send us the specification and we will answer plainly. Decisions about whether a part is suitable for a critical connection stay with the equipment maker and your responsible engineer.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。我们不对我们的产品声称第三方认证，不声称我们的任何紧固件对提升机或起重工况是安全的，不给出巡检周期、扭矩或疲劳数值，不点名任何矿山或公司为客户，也不承诺交货日期。</p><p>如果你正在编写或审阅维护规程，想知道我们可以为更换批次提供哪些文件，或者我们如何标记和包装一个批次使之能与你的登记表对应，请把规格发给我们，我们会直截了当地回答。关于某个零件是否适合关键连接的决定，仍然属于设备制造商和你的责任工程师。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Winder bolted connections: frequently asked questions",
+        "zh": "提升机螺栓连接：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what maintenance planners and buyers most often ask about the inspection and replacement of critical bolts. They describe decision logic only and give no intervals, preload values or procedures for working on a machine.</p>",
+        "zh": "<p>下面的回答涵盖了维护计划人员和采购人员对关键螺栓巡检和更换最常提出的问题。它们只描述判定逻辑，不给出周期、预紧力数值或在机器上作业的程序。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How do I decide which connections are safety-critical?",
+            "zh": "如何判定哪些连接属于安全关键？"
+          },
+          "a": {
+            "en": "Classify by consequence of failure, working from the maker's documents and the mine's risk assessment, and record the classes in a register with the authorised fastener for each.",
+            "zh": "按失效后果分类，依据制造商的文件和矿山的风险评估，并把类别记录在登记表中，同时写明每个连接的获授权紧固件。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should an inspection look for?",
+            "zh": "巡检应当看什么？"
+          },
+          "a": {
+            "en": "Evidence such as witness marks out of alignment, fretting dust, cracks, corrosion, damaged threads, deformation, markings that do not match the records and missing history.",
+            "zh": "诸如标记线错位、微动磨损粉末、裂纹、腐蚀、螺纹损坏、变形、与记录不符的标记以及缺失的历史等证据。"
+          }
+        },
+        {
+          "q": {
+            "en": "When must a critical bolt be replaced?",
+            "zh": "关键螺栓何时必须更换？"
+          },
+          "a": {
+            "en": "Write the criteria as logic: any crack, defined loss of section or deformation, set replacement, no reuse where prohibited, and doubt about identity or history. Numerical limits come from the maker.",
+            "zh": "把判据写成逻辑：任何裂纹、规定的截面损失或变形、成套更换、禁止时不重复使用，以及对身份或历史有疑问。数值限值来自制造商。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give inspection intervals or preload values?",
+            "zh": "你们提供巡检周期或预紧力数值吗？"
+          },
+          "a": {
+            "en": "No. They are set by the equipment maker, the mine's engineer and the applicable rules for each machine.",
+            "zh": "不提供。它们由设备制造商、矿山工程师和适用于每台机器的规则确定。"
+          }
+        },
+        {
+          "q": {
+            "en": "Are your fasteners suitable for winder duty?",
+            "zh": "你们的紧固件对提升机工况是安全的吗？"
+          },
+          "a": {
+            "en": "We make no such claim. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report, and suitability for a critical connection is decided by the maker and the responsible engineer.",
+            "zh": "我们不作这样的声称。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告，关键连接的适用性由制造商和责任工程师决定。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For mining fastener selection, read <a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">the Zimbabwe mining fastener grade selection guide</a>. For traceability, read <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the mining batch traceability guide</a>. For grades, read <a href=\"/en/industry/bolt-grade-markings-guide/\">the bolt grade markings guide</a>.</p>",
+        "zh": "<p>关于矿山紧固件选择，请阅读<a href=\"/en/industry/zimbabwe-mining-fastener-grade-selection/\">津巴布韦矿山紧固件牌号选择指南</a>。关于追溯，请阅读<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">矿区批次追溯指南</a>。关于牌号，请阅读<a href=\"/en/industry/bolt-grade-markings-guide/\">螺栓牌号标记指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "threaded-rods",
+    "washers"
+  ],
+  "relatedArticles": [
+    "zimbabwe-mining-fastener-grade-selection",
+    "drc-mining-fastener-batch-traceability-mtc-consistency-2026",
+    "bolt-grade-markings-guide"
+  ],
+  "cta": {
+    "text": {
+      "en": "Writing a maintenance procedure? Send the specification and we will say which documents we can supply for a replacement lot.",
+      "zh": "正在编写维护规程？把规格发给我们，我们会说明可以为更换批次提供哪些文件。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

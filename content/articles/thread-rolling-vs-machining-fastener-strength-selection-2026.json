@@ -1,0 +1,339 @@
+{
+  "slug": "thread-rolling-vs-machining-fastener-strength-selection-2026",
+  "category": "Technical Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 9,
+  "image": "/images/articles/fastener-applications-construction-solar-telecom.jpg",
+  "imageAlt": {
+    "en": "Close view of a rolled bolt thread beside a cut thread showing the smooth root",
+    "zh": "滚压螺栓螺纹与车削螺纹并排的特写，显示光滑的牙底"
+  },
+  "title": {
+    "en": "Rolled vs Machined Threads: Strength Trade-offs for Buyers",
+    "zh": "搓丝与车削螺纹：采购方的强度取舍",
+    "es": "Roscas Laminadas frente a Mecanizadas: Compromisos de Resistencia para Compradores",
+    "fr": "Filets roulés ou usinés : arbitrages de résistance pour les acheteurs",
+    "pt": "Roscas Laminadas ou Usinadas: Compromissos de Resistência para Compradores",
+    "ar": "السنون المدرفلة مقابل المشغولة: مفاضلات المتانة للمشترين",
+    "ru": "Накатанная и нарезанная резьба: компромиссы прочности для покупателей",
+    "ja": "転造ねじと切削ねじ:購入者のための強度のトレードオフ",
+    "de": "Gerollte oder gedrehte Gewinde: Festigkeitsabwägungen für Einkäufer",
+    "hi": "रोल्ड बनाम मशीन्ड थ्रेड: खरीदारों के लिए मज़बूती के समझौते"
+  },
+  "description": {
+    "en": "How grain-flow continuity affects joint fatigue and shear strength, when thread rolling must be required, and how to word a drawing so the manufacturing process is actually constrained.",
+    "zh": "晶粒流线的连续性如何影响接头疲劳与剪切强度、哪些场景必须要求搓丝，以及图纸怎么写才能真正约束制造工艺。",
+    "es": "Cómo la continuidad del flujo de grano afecta la fatiga y el cizallamiento de la unión, cuándo exigir el laminado de rosca y cómo redactar un plano que limite realmente el proceso.",
+    "fr": "Comment la continuité du fibrage influe sur la fatigue et le cisaillement, quand exiger le roulage du filet et comment rédiger un plan qui contraigne réellement le procédé.",
+    "pt": "Como a continuidade do fluxo de grão afeta a fadiga e o cisalhamento da junta, quando exigir a laminação da rosca e como redigir um desenho que restrinja realmente o processo.",
+    "ar": "كيف يؤثر استمرار اتجاه الحبيبات في إجهاد الوصلة ومقاومة القص، ومتى يجب اشتراط درفلة السنون، وكيف يُكتب المخطط ليقيّد عملية التصنيع فعلاً.",
+    "ru": "Как непрерывность волокон влияет на усталость и срез соединения, когда требовать накатку резьбы и как оформить чертёж, чтобы он действительно ограничивал технологию.",
+    "ja": "結晶流線の連続性が継手の疲労とせん断にどう影響するか、転造を必須とすべき場面、製造工程を実際に拘束する図面の書き方。",
+    "de": "Wie die Faserverlaufskontinuität Ermüdung und Scherfestigkeit beeinflusst, wann Gewinderollen vorzuschreiben ist und wie eine Zeichnung den Fertigungsprozess tatsächlich bindet.",
+    "hi": "ग्रेन-फ्लो की निरंतरता जोड़ की थकान और कतरन मज़बूती को कैसे प्रभावित करती है, थ्रेड रोलिंग कब अनिवार्य करें, और ड्रॉइंग ऐसे कैसे लिखें कि प्रक्रिया वास्तव में बँधे।"
+  },
+  "metaDescription": {
+    "en": "Rolled or machined threads? How grain flow affects fatigue and shear, when rolling must be specified, and how to word a drawing that limits the process.",
+    "zh": "搓丝还是车削螺纹？了解晶粒流线如何影响疲劳与剪切、何时必须指定搓丝，以及怎样写图纸来约束工艺。",
+    "es": "¿Rosca laminada o mecanizada? Vea cómo el flujo de grano afecta fatiga y cizalla, cuándo exigir laminado y cómo redactar el plano para limitar el proceso.",
+    "fr": "Filet roulé ou usiné ? Voyez l'effet du fibrage sur fatigue et cisaillement, quand exiger le roulage et comment rédiger un plan qui contraint le procédé.",
+    "pt": "Rosca laminada ou usinada? Veja como o fluxo de grão afeta fadiga e cisalhamento, quando exigir laminação e como redigir um desenho que restrinja o processo.",
+    "ar": "سن مدرفل أم مشغول؟ تعرّف على أثر اتجاه الحبيبات في الإجهاد والقص ومتى تشترط الدرفلة وكيف تكتب المخطط ليقيّد العملية.",
+    "ru": "Накатка или нарезка? Как волокна влияют на усталость и срез, когда требовать накатку и как составить чертёж, ограничивающий технологию.",
+    "ja": "転造か切削か。結晶流線が疲労とせん断に与える影響、転造を指定すべき場面、工程を拘束する図面の書き方を解説。",
+    "de": "Gerollt oder gedreht? Wie der Faserverlauf Ermüdung und Scherung beeinflusst, wann Rollen vorzuschreiben ist und wie die Zeichnung den Prozess bindet.",
+    "hi": "रोल्ड या मशीन्ड थ्रेड? ग्रेन फ्लो का थकान और कतरन पर प्रभाव, रोलिंग कब निर्दिष्ट करें, और प्रक्रिया बाँधने वाली ड्रॉइंग कैसे लिखें।"
+  },
+  "keywords": "thread rolling vs machining, rolled threads fatigue, grain flow bolt thread, cut thread vs rolled thread, fastener drawing thread process, high strength bolt thread",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Two ways to make the same thread, with different consequences",
+        "zh": "同一个螺纹的两种制法，后果不同"
+      },
+      "body": {
+        "en": "<p>Two bolts can carry the same thread designation, pass the same go and no-go gauge and look almost identical on a shelf, and still have been made in completely different ways. In one, the thread was formed by pressing hardened dies against the bar so that the metal flowed into the thread profile. In the other, the thread was cut by removing metal with a tool, as on a lathe or a threading machine. The first is called a rolled thread, the second a machined, cut or turned thread. The difference does not show in a catalogue entry, and a buyer who writes only a size and a grade on an order leaves the manufacturing process to be chosen by the factory, usually on the basis of what is cheapest or most convenient for the batch in hand.</p><p>For many fasteners, this does not matter. A bolt in a lightly loaded, static, indoor joint will behave acceptably whichever way its thread was made. It matters where the joint sees repeated loading, where it is large or unusual, or where safety depends on it not failing at the thread. The thread root is where a bolt under tension is most likely to crack, and the way the thread was formed decides the shape of that root, the condition of its surface and the direction of the metal grain beneath it.</p><p>This guide explains the trade-offs between the two methods in plain terms: what grain flow is and why its continuity matters for fatigue and shear, which situations should require rolled threads, where machined threads are the right or the only choice, and how to write a drawing or purchase specification so that the process is actually constrained and not left to chance. It states no strength values, no fatigue lives and no prices, because they depend on the material, the heat treatment, the size and the loading, and come from the engineer's design and the product standard. For the broader matter of thread forms and systems, see <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>.</p>",
+        "zh": "<p>两颗螺栓可以带有相同的螺纹标识，通过同样的通止规，在货架上看起来几乎一模一样，却可能是用完全不同的方法制造的。一颗是用硬化的搓丝板压在棒料上，使金属流入螺纹牙型而形成螺纹。另一颗是用刀具去除金属切出螺纹，比如在车床或螺纹加工机上。前者叫搓丝（滚压）螺纹，后者叫车削、切削螺纹。这种差别不会出现在目录条目里，只在订单上写尺寸和牌号的采购方，等于把制造工艺交给工厂去选，而工厂通常根据手头这一批最便宜或最方便的做法来决定。</p><p>对许多紧固件来说，这并不重要。在受力较轻、静载、室内的连接中，螺栓无论用哪种方法制出螺纹，表现都可以接受。它重要在连接承受反复载荷的地方、尺寸大或特殊的地方，或者安全取决于螺栓不在螺纹处失效的地方。螺纹牙底是受拉螺栓最容易开裂的位置，而螺纹的成形方式，决定了牙底的形状、其表面状态，以及其下方金属晶粒的方向。</p><p>本指南用平实的语言讲解两种方法之间的取舍：什么是晶粒流线，以及为什么它的连续性对疲劳和剪切很重要；哪些场景应当要求搓丝螺纹；车削螺纹在哪里是正确或唯一的选择；以及如何写图纸或采购规格，使工艺真正受到约束，而不是听天由命。本文不给出强度数值、疲劳寿命或价格，因为它们取决于材料、热处理、尺寸和载荷，来自工程师的设计和产品标准。关于螺纹形式和体系的更广泛内容，请参阅<a href=\"/en/industry/thread-types-guide-metric-imperial/\">螺纹类型指南</a>。</p>"
+      }
+    },
+    {
+      "id": "comparison-table",
+      "heading": {
+        "en": "Rolled and machined threads side by side",
+        "zh": "搓丝螺纹与车削螺纹对比"
+      },
+      "body": {
+        "en": "<p>The table compares the two methods on the points that matter to a buyer. It is a general comparison; real parts vary with the material, the equipment and the operator, so treat it as a framework for asking the right questions and not as a statement about any particular product.</p><p>The key row is the one on grain flow, because most of the other differences follow from it. Where the row says \"interrupted\", the metal fibres have been cut across by the tool; where it says \"continuous\", they have been pushed into the shape of the thread.</p>",
+        "zh": "<p>下表就采购方关心的几点，对两种方法进行比较。这是一个一般性的比较；实际零件会随材料、设备和操作者而变化，所以请把它当作提出正确问题的框架，而不是对任何具体产品的陈述。</p><p>关键的一行是关于晶粒流线的那一行，因为大部分其他差异都由它而来。表中写“被切断”的地方，是金属纤维被刀具横向切断；写“连续”的地方，是纤维被压入螺纹的形状。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Point",
+            "Rolled (formed) thread",
+            "Machined (cut) thread"
+          ],
+          "rows": [
+            [
+              "How the thread is made",
+              "Metal is displaced by hardened dies, so no material is removed",
+              "Metal is removed by a cutting tool"
+            ],
+            [
+              "Grain flow at the thread",
+              "Follows the thread profile and stays continuous",
+              "Is cut across at the thread and interrupted"
+            ],
+            [
+              "Surface at the thread root",
+              "Smooth and cold-worked",
+              "Shows tool marks and can carry small notches"
+            ],
+            [
+              "Behaviour under repeated load",
+              "Generally better, because the root is smoother and tougher",
+              "Generally poorer, because notches and cut fibres help cracks start"
+            ],
+            [
+              "Blank diameter",
+              "Smaller than the major diameter, since the metal is displaced outward",
+              "Close to the major diameter, because material is removed"
+            ],
+            [
+              "Typical use",
+              "High volume standard fasteners and loaded joints",
+              "Large or unusual sizes, short runs, special profiles and parts too hard to roll"
+            ],
+            [
+              "Order of operations",
+              "May be rolled before heat treatment or after it, which changes the result",
+              "Cut in the soft state or after hardening, which changes tooling and risk"
+            ],
+            [
+              "What the buyer can check",
+              "Appearance of the root and the drawing and certificate statement",
+              "Same, with attention to tool marks and thread fit"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "要点",
+            "搓丝（成形）螺纹",
+            "车削（切削）螺纹"
+          ],
+          "rows": [
+            [
+              "螺纹如何制成",
+              "金属被硬化的搓丝板挤压位移，没有材料被去除",
+              "金属被刀具切除"
+            ],
+            [
+              "螺纹处的晶粒流线",
+              "沿螺纹牙型走向并保持连续",
+              "在螺纹处被切断而中断"
+            ],
+            [
+              "螺纹牙底的表面",
+              "光滑并经冷作硬化",
+              "有刀痕，并可能带有微小缺口"
+            ],
+            [
+              "反复载荷下的表现",
+              "通常更好，因为牙底更光滑、更坚韧",
+              "通常较差，因为缺口和被切断的纤维有助于裂纹萌生"
+            ],
+            [
+              "坯料直径",
+              "小于大径，因为金属向外位移",
+              "接近大径，因为材料被去除"
+            ],
+            [
+              "典型用途",
+              "大批量标准紧固件和受载连接",
+              "大尺寸或特殊尺寸、短批量、特殊牙型，以及太硬无法搓丝的零件"
+            ],
+            [
+              "工序顺序",
+              "可在热处理之前或之后搓丝，结果不同",
+              "可在软态或淬硬之后切削，刀具和风险不同"
+            ],
+            [
+              "采购方能检查什么",
+              "牙底的外观，以及图纸和证书上的陈述",
+              "相同，同时注意刀痕和螺纹配合"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "grain-flow",
+      "heading": {
+        "en": "Grain flow, fatigue and shear: the logic, without the numbers",
+        "zh": "晶粒流线、疲劳与剪切：判定逻辑，不涉数字"
+      },
+      "body": {
+        "en": "<p>Steel bar is not uniform in every direction. When it is rolled or drawn at the mill, its internal structure is stretched into fibres that run along the length of the bar, much like the grain in a piece of wood. Along the fibres the metal is tough, and across them it is weaker. A thread that is rolled pushes those fibres to follow the contour of the thread, so that at the root they curve around the profile instead of ending at it. A thread that is cut removes metal and leaves the fibres cut off at the surface of the thread, so that their ends lie exposed at the root. This is what is meant by saying that grain flow is continuous in the first case and interrupted in the second.</p><p>The consequences follow from the geometry. Fatigue is the failure of a part under repeated loads that are individually well below what it could carry once. A fatigue crack nearly always starts at a point of high local stress, usually a notch or a rough area on the surface, and then grows with every load cycle until the remaining section fails suddenly. The root of a bolt thread is a built-in notch, because the profile changes sharply there. A rolled root is smooth and has been cold worked, so it is more resistant to starting a crack. A cut root carries tool marks and exposed fibre ends, so cracks start more easily. For a bolt carrying a load that varies, such as a joint in a vibrating machine, a rotating shaft coupling or a structure under wind, this difference can decide how long the bolt lasts. We give no life figures, because the real life depends on the preload, the load variation, the material and the design of the joint.</p><p>The effect on shear is smaller and more situational. When a bolt carries shear load across the thread, the cut thread has a smaller effective section at the root than a rolled one of the same nominal size in some designs, and the continuity of fibres supports the thread teeth. In most structural uses, bolts are designed so that shear passes through the unthreaded shank, and the effect of thread method on shear is secondary. It becomes relevant where the thread itself is in the shear plane, where the thread teeth carry load, such as in a nut engagement under overload, or where the thread is short.</p><p>It is also important to know what rolling cannot fix. A rolled thread on poor steel, with a poor heat treatment or with a burr or lap in the root, can still fail. Rolling improves the starting condition of the thread; it does not replace correct material, correct heat treatment and correct assembly. For how preload and tightening affect fatigue, see <a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">the preload and torque calculation guide</a> and <a href=\"/en/industry/torque-tensioning-critical-fasteners/\">the critical fastener tensioning guide</a>.</p>",
+        "zh": "<p>钢棒并非在每个方向上都是均匀的。当它在钢厂被轧制或拉拔时，其内部组织被拉伸成沿棒材长度延伸的纤维，很像木头的纹理。沿纤维方向，金属较坚韧，横跨纤维方向则较弱。搓丝使这些纤维顺着螺纹的轮廓走向，所以在牙底，它们是绕着牙型弯曲，而不是在牙型处终止。车削螺纹则去除金属，把纤维在螺纹表面切断，使它们的端头暴露在牙底。这就是说前一种情形晶粒流线连续、后一种情形中断的含义。</p><p>后果由几何形状而来。疲劳是零件在反复载荷下的失效，这些载荷每一次都远低于它一次能够承受的程度。疲劳裂纹几乎总是起始于局部应力高的点，通常是表面上的缺口或粗糙区域，然后随着每个载荷循环而扩展，直到剩余截面突然失效。螺栓螺纹的牙底就是一个天然的缺口，因为牙型在那里急剧变化。搓丝的牙底光滑并经过冷作硬化，所以更能抵抗裂纹萌生。车削的牙底带有刀痕和暴露的纤维端头，所以裂纹更容易萌生。对于承受变化载荷的螺栓，例如振动机器中的连接、旋转轴联轴器或风载下的结构，这一差异可以决定螺栓能用多久。我们不给出寿命数字，因为实际寿命取决于预紧力、载荷变化、材料和连接的设计。</p><p>对剪切的影响较小，且视情况而定。当螺栓在螺纹处承受剪切载荷时，在某些设计中，同样公称尺寸的车削螺纹在牙底的有效截面比搓丝螺纹更小，而纤维的连续性支持螺纹牙齿。在大多数结构用途中，螺栓设计成让剪力通过无螺纹的杆部，螺纹方法对剪切的影响是次要的。它变得重要，是在螺纹本身位于剪切面内、螺纹牙齿承载的地方，例如过载时的螺母啮合，或螺纹较短时。</p><p>同样重要的是知道搓丝不能解决什么。在劣质钢材上搓丝、热处理不当，或牙底有毛刺或折叠的螺纹，仍然可能失效。搓丝改善的是螺纹的起始状态；它不能代替正确的材料、正确的热处理和正确的装配。关于预紧力和拧紧如何影响疲劳，请参阅<a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">预紧力与扭矩计算指南</a>和<a href=\"/en/industry/torque-tensioning-critical-fasteners/\">关键紧固件拉伸指南</a>。</p>"
+      }
+    },
+    {
+      "id": "when-rolling-required",
+      "heading": {
+        "en": "When thread rolling should be required, and when machining is right",
+        "zh": "何时应当要求搓丝，何时车削才是正确的"
+      },
+      "body": {
+        "en": "<p>A buyer does not need to require rolled threads on every order, and doing so can raise cost and narrow the choice of supplier without any benefit. A more useful approach is to decide by the demands on the joint. The following situations call for a rolled thread, or at the very least for a written statement from the engineer that a cut thread is acceptable:</p><ul><li><strong>Repeated or fluctuating loads.</strong> Joints on vibrating machinery, crushers, conveyors, rotating equipment, lifting gear and anything where the load goes up and down many times in service.</li><li><strong>Safety-critical joints.</strong> Connections where a failure could injure people or stop a critical process, including those on mining and lifting equipment, where a longer service life and a lower chance of crack initiation are valued.</li><li><strong>High-strength bolts.</strong> At higher property classes, notch sensitivity increases, so the quality of the thread root matters more. See <a href=\"/en/industry/high-tensile-bolts-grade-guide/\">the high tensile bolts guide</a> for the grades.</li><li><strong>Outdoor and exposed structures.</strong> Where wind, thermal movement and corrosion work together on the thread root, such as masts, solar structures and exposed steelwork.</li><li><strong>Parts that will be re-tightened or reused.</strong> A smoother thread tolerates repeated assembly better.</li></ul><p>Machined threads are the right choice in several other cases. Large diameters and long threads are often cut because rolling equipment has limits on size and length. Special profiles, left-hand threads in unusual forms and parts made in very small quantities are often cut because the cost of rolling dies is not justified. Parts that are already hardened, or made from material too hard to roll, may need a cut thread. A thread cut into a heavy forging or into a machined component, such as a threaded hole in a casting or a threaded end on a shaft, is machined by nature. In each of these cases, the designer's task is to compensate for the weaker root, by using a more generous root radius where the profile allows, by controlling surface finish, by adjusting the preload or by choosing a different joint design.</p><p>It is also worth understanding the sequence of operations. Rolling before heat treatment, which is common for standard bolts, forms the thread in a soft state and the heat treatment then hardens it, sometimes slightly distorting it. Rolling after heat treatment, which is used for some demanding applications, forms the thread in a hard state and leaves beneficial residual stresses at the root, which further helps fatigue, but it requires more robust tooling and tighter control. Which sequence applies is a decision for the engineer and the manufacturer, and a purchase specification should say so where it matters, not leave it to be discovered later.</p>",
+        "zh": "<p>采购方不需要在每个订单上都要求搓丝螺纹，这样做可能提高成本、缩小供应商的选择范围，却没有任何好处。更有用的做法是根据连接的受力需求来决定。下面这些情形需要搓丝螺纹，或者至少需要工程师出具书面声明，说明车削螺纹是可接受的：</p><ul><li><strong>反复或波动的载荷。</strong>振动机械、破碎机、输送机、旋转设备、起重装置上的连接，以及载荷在使用中多次起伏的任何地方。</li><li><strong>安全关键的连接。</strong>失效可能伤人或使关键流程停止的连接，包括矿山和起重设备上的连接，在这些地方更长的使用寿命和更低的裂纹萌生概率是受到重视的。</li><li><strong>高强度螺栓。</strong>在较高的性能等级下，缺口敏感性增加，所以螺纹牙底的质量更重要。关于牌号，请参阅<a href=\"/en/industry/high-tensile-bolts-grade-guide/\">高强度螺栓牌号指南</a>。</li><li><strong>户外和暴露的结构。</strong>风、热位移和腐蚀共同作用于螺纹牙底的地方，例如桅杆、光伏结构和外露钢结构。</li><li><strong>将被重新拧紧或重复使用的零件。</strong>更光滑的螺纹更能承受反复装配。</li></ul><p>车削螺纹在其他几种情形下是正确的选择。大直径和长螺纹常常是切削的，因为搓丝设备对尺寸和长度有限制。特殊牙型、特殊形式的左旋螺纹和极小批量生产的零件，常常是切削的，因为搓丝板的成本不合算。已经淬硬的零件，或材料太硬无法搓丝的零件，可能需要切削螺纹。在大型锻件或机加工部件上切出的螺纹，例如铸件上的螺纹孔或轴上的螺纹端，本质上就是机加工的。在这些情形中，设计人员的任务是弥补较弱的牙底：在牙型允许时采用更宽松的牙底圆角半径、控制表面粗糙度、调整预紧力，或者选择不同的连接设计。</p><p>同样值得了解工序顺序。在热处理之前搓丝，对标准螺栓很常见，螺纹在软态下成形，之后热处理使其硬化，有时会使其略微变形。在热处理之后搓丝，用于某些苛刻的应用，螺纹在硬态下成形，并在牙底留下有益的残余应力，进一步有助于疲劳，但它需要更坚固的工装和更严格的控制。适用哪种顺序，是工程师和制造商的决定，采购规格在重要之处应当说明，而不是留待日后发现。</p>"
+      }
+    },
+    {
+      "id": "drawing-wording",
+      "heading": {
+        "en": "Writing the drawing so the process is actually constrained",
+        "zh": "怎样写图纸才能真正约束工艺"
+      },
+      "body": {
+        "en": "<p>The most common mistake is to assume that a size, a thread designation and a grade are enough. They define the geometry and the strength class, but not the way the thread was made. If the process matters, it must be written down, and it must be written in a way that can be checked. A workable approach follows:</p><ol><li><strong>State the requirement on the drawing or in the specification.</strong> Say that the thread is to be formed by rolling, and say whether it is to be rolled before or after heat treatment where this matters to the design.</li><li><strong>Define the scope.</strong> Say which parts the requirement applies to, for example all bolts of a stated property class above a stated size in the safety-critical joints, so that it does not become an argument about the whole order.</li><li><strong>Name the standard and the tolerance class.</strong> Refer to the DIN or ISO dimensional standard that the thread follows, and state the tolerance class required, so that a rolled thread is also a conforming one.</li><li><strong>Ask for a statement in the documents.</strong> Require the supplier to confirm the thread process in writing, with the lot, so that it ties to the mill test certificate and the dimensional report.</li><li><strong>Define how it will be checked.</strong> Say that the buyer may inspect the thread root visually, may ask for a macro-section of a sample, and may witness production, so that the statement can be tested.</li><li><strong>State the consequence of non-compliance.</strong> Say that a lot found to have been made by another process will be rejected and replaced at the supplier's cost, subject to the contract.</li><li><strong>Do not over-specify.</strong> If the engineer is content with either process for a given item, say so, so that the supplier is not forced to a more costly route for no reason.</li></ol><p>Be careful with wording that sounds as if it controls the process but does not. A note that says \"high quality thread\" or \"thread to be free of defects\" is a hope and not a requirement. A note that says \"thread to be formed by cold rolling\" is a requirement, and an inspector can look for evidence of it. A buyer who is unsure how to express the requirement can ask the supplier how it describes the process in its own documents and then use the same language.</p><p>It is also worth being realistic about what can be verified. The surface of a thread root can be inspected by eye or with a magnifier, a sectioned sample can be etched to show grain flow, and the manufacturer's routing sheet can show the sequence. These checks are not on every shipment, but they give the buyer a way to confirm the statement at the first order and occasionally thereafter. The supplier qualification approach in <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a> shows how to build such checks into the relationship.</p>",
+        "zh": "<p>最常见的错误，是假设尺寸、螺纹标识和牌号就足够了。它们定义了几何形状和强度等级，但没有定义螺纹是如何制成的。如果工艺很重要，就必须写下来，并且必须以可以检查的方式来写。一种可行的做法如下：</p><ol><li><strong>在图纸或规格中陈述要求。</strong>写明螺纹要通过搓丝成形，并在对设计有影响时，写明是在热处理之前还是之后搓丝。</li><li><strong>界定范围。</strong>写明要求适用于哪些零件，例如安全关键连接中、高于规定尺寸的规定性能等级的所有螺栓，这样它就不会变成对整个订单的争论。</li><li><strong>写明标准和公差等级。</strong>引用螺纹所遵循的DIN或ISO尺寸标准，并说明所要求的公差等级，使搓丝螺纹同时也是合格的螺纹。</li><li><strong>要求在文件中作出声明。</strong>要求供应商书面确认螺纹工艺，并附上批次，使其与材质检验证书和尺寸报告相关联。</li><li><strong>定义如何检查。</strong>写明买家可以目视检查螺纹牙底，可以要求对样品做宏观剖面，并可以见证生产，使这份声明可以被检验。</li><li><strong>说明不符合的后果。</strong>写明被发现以另一种工艺制造的批次，将在遵守合同的前提下，由供应商承担费用予以拒收并更换。</li><li><strong>不要过度规定。</strong>如果工程师对某个项目的任一工艺都满意，就说明，这样供应商就不会无故被迫走更昂贵的路线。</li></ol><p>要当心那些听起来像是在控制工艺、实际上并没有的措辞。写着“高质量螺纹”或“螺纹应无缺陷”的备注，是一种希望，而不是要求。写着“螺纹应通过冷搓成形”的备注，则是一项要求，检验员可以寻找其证据。对如何表达该要求拿不准的采购方，可以问供应商它在自己的文件中如何描述该工艺，然后使用同样的语言。</p><p>对于什么是可以验证的，也值得保持现实。螺纹牙底的表面可以用眼睛或放大镜检查，剖开的样品可以腐蚀以显示晶粒流线，制造商的工艺路线卡可以显示工序顺序。这些检查不是对每一批发货都做，但它们为买家提供了一种在首次订单、以及之后偶尔确认该声明的方式。<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>中的供应商准入方法，说明了如何把这些检查纳入合作关系。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply, and how we describe the process",
+        "zh": "我们提供什么，以及如何说明工艺"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report. If an order requires rolled threads, state it in the enquiry and on the drawing, with the scope and whether rolling is to be before or after heat treatment, and we will confirm in writing what we can do for each item and where a cut thread would be unavoidable, such as large sizes or special profiles. We do not claim third-party certification for our goods, we do not state strength values or fatigue lives, we do not name any customer or project, and we do not promise delivery dates.</p><p>We also do not say that one process is better for every part. The right answer depends on the load, the material and the joint, and it belongs to the engineer. What we can do is make the process visible in the paperwork, so that the buyer knows what has been supplied and can compare it with what was required.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告。如果订单要求搓丝螺纹，请在询价和图纸中写明，包括范围，以及搓丝是在热处理之前还是之后，我们会书面确认每个项目我们能做什么，以及哪里切削螺纹是不可避免的，例如大尺寸或特殊牙型。我们不对我们的产品声称第三方认证，不给出强度数值或疲劳寿命，不点名任何客户或项目，也不承诺交货日期。</p><p>我们也不说某一种工艺对每个零件都更好。正确的答案取决于载荷、材料和连接，它属于工程师。我们能做的，是让工艺在文件中可见，使买家知道供应了什么，并能把它与所要求的相比较。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Rolled and machined threads: frequently asked questions",
+        "zh": "搓丝与车削螺纹：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what buyers and engineers most often ask about thread manufacturing methods. They describe logic only and state no strength values, fatigue lives or prices.</p>",
+        "zh": "<p>下面的回答涵盖了采购方和工程师对螺纹制造方法最常提出的问题。它们只描述逻辑，不涉及强度数值、疲劳寿命或价格。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What is the main difference between rolled and machined threads?",
+            "zh": "搓丝与车削螺纹的主要区别是什么？"
+          },
+          "a": {
+            "en": "A rolled thread is formed by displacing metal, so the grain follows the thread profile and the root is smooth. A machined thread is cut, so fibres are interrupted and tool marks remain.",
+            "zh": "搓丝螺纹通过挤压位移金属成形，所以晶粒顺着螺纹牙型，牙底光滑。车削螺纹是切出来的，所以纤维被中断，并留有刀痕。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why does it matter for fatigue?",
+            "zh": "为什么它对疲劳重要？"
+          },
+          "a": {
+            "en": "Fatigue cracks start at notches. The thread root is a built-in notch, and a smooth, cold-worked root resists starting a crack better than a cut one.",
+            "zh": "疲劳裂纹起始于缺口。螺纹牙底是天然的缺口，而光滑、经冷作硬化的牙底比切削的牙底更能抵抗裂纹萌生。"
+          }
+        },
+        {
+          "q": {
+            "en": "When should I require rolled threads?",
+            "zh": "什么时候应该要求搓丝螺纹？"
+          },
+          "a": {
+            "en": "For repeated loads, safety-critical joints, high-strength bolts, exposed structures and parts that will be reused. Decide by the demands on the joint, not for every order.",
+            "zh": "对于反复载荷、安全关键连接、高强度螺栓、外露结构和将被重复使用的零件。应根据连接的受力需求来决定，而不是对每个订单都要求。"
+          }
+        },
+        {
+          "q": {
+            "en": "When is a machined thread the right choice?",
+            "zh": "什么时候车削螺纹是正确的选择？"
+          },
+          "a": {
+            "en": "For large or long threads, special profiles, very small runs, hardened parts and threads cut into forgings or castings, where the designer compensates for the weaker root.",
+            "zh": "对于大尺寸或长螺纹、特殊牙型、极小批量、已淬硬的零件，以及切在锻件或铸件上的螺纹，此时设计人员需要弥补较弱的牙底。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I make a drawing constrain the process?",
+            "zh": "如何让图纸约束工艺？"
+          },
+          "a": {
+            "en": "State the process in plain words, define the scope, name the standard and tolerance class, ask for a written statement with the lot, and say how it will be checked.",
+            "zh": "用平实的语言写明工艺，界定范围，写明标准和公差等级，要求随批次提供书面声明，并说明如何检查。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For thread forms, read <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>. For preload, read <a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">the preload and torque calculation guide</a>. For grades, read <a href=\"/en/industry/high-tensile-bolts-grade-guide/\">the high tensile bolts guide</a>.</p>",
+        "zh": "<p>关于螺纹形式，请阅读<a href=\"/en/industry/thread-types-guide-metric-imperial/\">螺纹类型指南</a>。关于预紧力，请阅读<a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">预紧力与扭矩计算指南</a>。关于牌号，请阅读<a href=\"/en/industry/high-tensile-bolts-grade-guide/\">高强度螺栓牌号指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "threaded-rods",
+    "hex-bolts"
+  ],
+  "relatedArticles": [
+    "thread-types-guide-metric-imperial",
+    "fastener-preload-torque-calculation-methods",
+    "high-tensile-bolts-grade-guide"
+  ],
+  "cta": {
+    "text": {
+      "en": "Need rolled threads on an order? State the scope and sequence in the enquiry and we will confirm item by item.",
+      "zh": "订单需要搓丝螺纹？在询价中写明范围和工序顺序，我们会逐项确认。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
