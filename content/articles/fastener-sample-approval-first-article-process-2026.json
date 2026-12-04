@@ -1,0 +1,359 @@
+{
+  "slug": "fastener-sample-approval-first-article-process-2026",
+  "category": "Quality Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
+  "imageAlt": {
+    "en": "A quality engineer measuring a first article bolt against a drawing and an approved retained sample",
+    "zh": "质量工程师对照图纸和已承认的留样测量首件螺栓"
+  },
+  "title": {
+    "en": "Sample Approval and First Article Inspection for Fasteners",
+    "zh": "紧固件的样品承认与首件确认",
+    "es": "Aprobación de Muestras e Inspección del Primer Artículo en Fijaciones",
+    "fr": "Approbation d'échantillons et contrôle du premier article pour les fixations",
+    "pt": "Aprovação de Amostras e Inspeção do Primeiro Artigo em Fixadores",
+    "ar": "اعتماد العينات وفحص القطعة الأولى للمثبتات",
+    "ru": "Утверждение образцов и контроль первого изделия для крепежа",
+    "ja": "ファスナーのサンプル承認と初品確認",
+    "de": "Musterfreigabe und Erstmusterprüfung bei Befestigern",
+    "hi": "फास्टनर के लिए नमूना अनुमोदन और प्रथम आर्टिकल निरीक्षण"
+  },
+  "description": {
+    "en": "What to prepare before sending samples, what an approval note must state, how to keep evidence that first articles match mass production, and whether a drawing change means approving again.",
+    "zh": "送样前该准备什么、承认书要写哪几项、怎样留证据证明首件与量产一致，以及改图之后要不要重新承认。",
+    "es": "Qué preparar antes de enviar muestras, qué debe decir la nota de aprobación, cómo conservar pruebas de que el primer artículo coincide con la producción en serie y si un cambio de plano exige aprobar de nuevo.",
+    "fr": "Que préparer avant l'envoi des échantillons, ce que doit contenir la note d'approbation, comment conserver la preuve que le premier article correspond à la série et si un changement de plan impose une nouvelle approbation.",
+    "pt": "O que preparar antes de enviar amostras, o que a nota de aprovação deve conter, como guardar prova de que o primeiro artigo coincide com a produção em série e se uma alteração de desenho exige nova aprovação.",
+    "ar": "ما يجب تجهيزه قبل إرسال العينات، وما الذي يجب أن تنص عليه مذكرة الاعتماد، وكيف يُحفظ دليل تطابق القطعة الأولى مع الإنتاج الكمي، وهل يتطلب تغيير المخطط اعتماداً جديداً.",
+    "ru": "Что подготовить перед отправкой образцов, что должен указывать акт утверждения, как сохранить доказательства соответствия первого изделия серии и нужно ли утверждать повторно после изменения чертежа.",
+    "ja": "サンプル送付前の準備、承認書に書くべき項目、初品と量産が一致する証拠の残し方、図面変更後に再承認が必要かどうか。",
+    "de": "Was vor dem Mustersenden vorzubereiten ist, was die Freigabenotiz enthalten muss, wie der Nachweis erhalten bleibt, dass Erstmuster und Serie übereinstimmen, und ob eine Zeichnungsänderung neue Freigabe erfordert.",
+    "hi": "नमूने भेजने से पहले क्या तैयार करें, अनुमोदन पत्र में क्या लिखें, पहले आर्टिकल और बड़े उत्पादन की समानता का प्रमाण कैसे रखें, और ड्रॉइंग बदलने पर दोबारा अनुमोदन चाहिए या नहीं।"
+  },
+  "metaDescription": {
+    "en": "Sample approval and first article inspection for fasteners: preparation, approval note contents, evidence of consistency and when to re-approve.",
+    "zh": "紧固件样品承认与首件确认：送样前准备、承认书内容、留存一致性证据，以及何时需要重新承认。",
+    "es": "Aprobación de muestras e inspección del primer artículo de fijaciones: preparación, contenido de la nota, evidencia de consistencia y cuándo volver a aprobar.",
+    "fr": "Approbation d'échantillons et contrôle du premier article pour fixations : préparation, contenu de la note, preuves de constance et cas de nouvelle approbation.",
+    "pt": "Aprovação de amostras e inspeção do primeiro artigo de fixadores: preparação, conteúdo da nota, evidência de consistência e quando reaprovar.",
+    "ar": "اعتماد العينات وفحص القطعة الأولى للمثبتات: التجهيز ومحتوى المذكرة وحفظ أدلة الاتساق ومتى يُعاد الاعتماد.",
+    "ru": "Утверждение образцов и контроль первого изделия для крепежа: подготовка, содержание акта, подтверждение однородности и когда нужно утверждение заново.",
+    "ja": "ファスナーのサンプル承認と初品確認:事前準備、承認書の内容、一貫性の証拠の残し方、再承認が必要な場合。",
+    "de": "Musterfreigabe und Erstmusterprüfung bei Befestigern: Vorbereitung, Inhalt der Freigabenotiz, Konsistenznachweis und wann neu freigegeben wird.",
+    "hi": "फास्टनर के नमूना अनुमोदन और प्रथम आर्टिकल निरीक्षण: तैयारी, अनुमोदन पत्र की सामग्री, संगति का प्रमाण और पुनः अनुमोदन कब।"
+  },
+  "keywords": "fastener sample approval, first article inspection fasteners, FAI fastener order, approval note retained sample, drawing change re-approval, production consistency evidence",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "ISO",
+      "url": "https://www.iso.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why the first article decides the rest of the order",
+        "zh": "为什么首件决定整个订单的其余部分"
+      },
+      "body": {
+        "en": "<p>Most fastener problems that reach a site were never visible on a quotation. They were present, quietly, in the first parts the supplier made, and nobody checked them against the specification before the rest of the order followed. A wrong thread fit, a head height outside the drawing, a finish that differs from what was expected, a marking that is missing or in the wrong place: each of these is cheap to find on a sample and expensive to find on a pallet. Sample approval and first article inspection exist to move that discovery to the earliest and cheapest moment, before volume production starts and before any money is committed to a full shipment.</p><p>The two terms are related but not identical. A sample approval, as the term is usually used between a buyer and a supplier, is the buyer's formal acceptance of a sample as the reference for the order: this is what we agreed to buy. A first article inspection is the structured check of the first parts made by the production process against the drawing and the specification, with the results recorded. The approved sample sets the target. The first article inspection shows that the production process can hit it, and the later records show that it keeps hitting it. Together they turn \"I think this is what we agreed\" into a document.</p><p>This guide is written for the buyer, the engineer or the quality person who has to arrange this for a fastener order. It sets out what to prepare before samples are sent, what an approval note should contain, how to keep evidence that first articles and mass production agree, and whether a drawing change means approving again. It gives no sample quantities, tolerances, fees or timings beyond the published production ranges, because they depend on the product, the standard and the agreement between the parties. For the checks that follow once an order is running, see <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>.</p>",
+        "zh": "<p>到达现场的大多数紧固件问题，在报价单上从来都看不见。它们悄悄地存在于供应商制造的第一批零件中，而在订单的其余部分跟进之前，没有人对照规格检查它们。错误的螺纹配合、超出图纸的头部高度、与预期不同的表面处理、缺失或位置错误的标记：这些在样品上发现成本很低，在托盘上发现却很昂贵。样品承认和首件确认的存在，就是把这种发现挪到最早、最便宜的时刻，在批量生产开始之前，也在任何资金投入到整批发运之前。</p><p>这两个术语相关，但并不相同。样品承认，按采购方与供应商之间通常的用法，是采购方正式接受某个样品作为订单的参照：这就是我们约定要买的东西。首件确认，是对生产工艺制造的第一批零件，对照图纸和规格进行的结构化检查，并记录结果。获承认的样品设定了目标。首件确认表明生产工艺能达到这个目标，而之后的记录则表明它一直能达到。两者合在一起，把“我认为这就是我们约定的”变成了一份文件。</p><p>本指南写给需要为紧固件订单安排这件事的采购人员、工程师或质量人员。它说明送样之前要准备什么、承认书应当包含什么、如何保存首件与量产一致的证据，以及改图之后是否需要重新承认。除已公布的生产范围外，它不给出样品数量、公差、费用或时间，因为它们取决于产品、标准以及双方的协议。关于订单开始运行之后的检查，请参阅<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>。</p>"
+      }
+    },
+    {
+      "id": "approval-table",
+      "heading": {
+        "en": "What an approval note should state",
+        "zh": "承认书应当写明什么"
+      },
+      "body": {
+        "en": "<p>The table lists the items that a sample approval note should cover, why each one matters and what goes wrong when it is vague. Think of it as the one-page document that both sides sign. Its purpose is not formality but a shared reference, so that a question six months later can be answered by pointing to it.</p><p>Keep the note short and specific. A long note that restates the whole specification invites inconsistencies, while a short one that points to named, dated documents is easier to maintain.</p>",
+        "zh": "<p>下表列出了样品承认书应当涵盖的项目、每一项为什么重要，以及含糊不清时会出什么问题。把它想象成双方都签字的一页文件。它的目的不是形式，而是一个共同的参照，使六个月之后的疑问，可以通过指向它来回答。</p><p>请保持承认书简短而具体。重述整个规格的长文件会招致不一致，而指向有名称、有日期的文件的简短文件，则更容易维护。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Item",
+            "Why it matters",
+            "What goes wrong when it is vague"
+          ],
+          "rows": [
+            [
+              "Part identification and drawing or specification revision",
+              "Fixes exactly which part and which version was approved",
+              "Dispute over which drawing the sample was made to"
+            ],
+            [
+              "Standard, class and grade",
+              "Defines dimensions and strength to be met",
+              "Parts made to a different standard or class"
+            ],
+            [
+              "Material and its source",
+              "Ties the part to a steel and its certificate",
+              "Silent change of steel supplier"
+            ],
+            [
+              "Thread, head and key dimensions with the gauges used",
+              "Sets the dimensional target and how it is checked",
+              "Fit problems that pass one inspector and fail another"
+            ],
+            [
+              "Finish and marking",
+              "Defines coating, surface and head marks",
+              "Visible differences between sample and production"
+            ],
+            [
+              "Process route, including subcontracted steps",
+              "Records how the part is made and by whom",
+              "A different process used in mass production"
+            ],
+            [
+              "Sample identification and lot",
+              "Links the physical sample to a lot and its documents",
+              "A sample that cannot be traced to anything"
+            ],
+            [
+              "Documents supplied with the sample",
+              "Mill test certificate, dimensional report, coating report if ordered",
+              "No evidence behind the sample"
+            ],
+            [
+              "Approval status and conditions",
+              "Approved, approved with conditions, or rejected, with reasons",
+              "Ambiguous acceptance that is later read two ways"
+            ],
+            [
+              "Signatures, names and date",
+              "Shows who accepted what, and when",
+              "No record of the decision"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "项目",
+            "为什么重要",
+            "含糊时会出什么问题"
+          ],
+          "rows": [
+            [
+              "零件标识及图纸或规格版本",
+              "确定究竟是哪个零件、哪个版本获得了承认",
+              "对样品是按哪张图纸制造的产生争议"
+            ],
+            [
+              "标准、等级和牌号",
+              "定义要满足的尺寸和强度",
+              "零件按不同的标准或等级制造"
+            ],
+            [
+              "材料及其来源",
+              "把零件与钢材及其证书联系起来",
+              "钢材供应商被悄悄更换"
+            ],
+            [
+              "螺纹、头部和关键尺寸及所用量具",
+              "设定尺寸目标以及如何检查",
+              "在一个检验员处通过、在另一个检验员处不通过的配合问题"
+            ],
+            [
+              "表面处理和标记",
+              "定义镀层、表面和头部标记",
+              "样品与量产之间可见的差异"
+            ],
+            [
+              "工艺路线，包括分包工序",
+              "记录零件如何制造、由谁制造",
+              "量产中使用了不同的工艺"
+            ],
+            [
+              "样品标识与批次",
+              "把实物样品与批次及其文件联系起来",
+              "无法追溯到任何东西的样品"
+            ],
+            [
+              "随样品提供的文件",
+              "材质检验证书、尺寸报告，订购时还有镀层报告",
+              "样品背后没有证据"
+            ],
+            [
+              "承认状态与条件",
+              "承认、有条件承认或拒绝，并写明理由",
+              "后来被两种方式解读的含糊接受"
+            ],
+            [
+              "签字、姓名和日期",
+              "显示谁接受了什么、何时接受",
+              "决定没有记录"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "before-sending",
+      "heading": {
+        "en": "Before the samples are sent: what to prepare",
+        "zh": "送样之前：准备什么"
+      },
+      "body": {
+        "en": "<p>A sample is only as useful as the preparation behind it. The buyer's task is to say clearly what the sample is to be compared with, and the supplier's task is to make it by the real process and not by a special one-off route. The steps below make that possible on both sides.</p><ol><li><strong>Freeze the drawing and specification.</strong> Give the supplier a controlled version with a revision and a date, so that the sample and the approval refer to the same document.</li><li><strong>State the standard and class.</strong> Name the dimensional standard and the property class or grade, the finish and the marking, using the SABS 1195, DIN or ISO references that apply.</li><li><strong>Say what the sample is for.</strong> A fit and function check, a dimensional check, a visual reference or a laboratory test have different needs, and the quantity and form of the sample follow from the purpose.</li><li><strong>Insist on a production-route sample.</strong> Ask the supplier to confirm in writing that the sample was made on the same equipment and process that will be used for the order, including any coating line, and not hand-finished or specially selected.</li><li><strong>Ask for the documents with the sample.</strong> A mill test certificate, a dimensional inspection report and, where a coating is ordered, a coating report, all citing the sample's lot.</li><li><strong>Mark and label.</strong> Each sample is labelled with the part, the revision, the lot and the date, and kept in a sealed bag or box.</li><li><strong>Agree the retained sample.</strong> Decide who keeps a matching sample and how long, because the retained sample is the reference against which later lots are compared.</li><li><strong>Plan the time.</strong> The published production period is 15 to 20 days for standard items and 20 to 30 days for customised ones, and a sample that has to travel by sea adds the 20 to 30 days from China to Beira, with the inland leg to follow. Where time is short, a sample can be sent by air courier, but this is a separate cost and decision, and we state no charge here.</li></ol><p>It also helps to define in advance what a pass looks like. Say whether the buyer will measure the sample, have it tested, or have a third party inspect it, and which dimensions and features are critical. A buyer who plans to have a laboratory test a property, such as hardness or tensile strength, should say so when ordering, since this requires extra samples and time. If a third-party inspector will be involved, <a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">the third-party inspection guide</a> explains how to arrange it and how to name a sampling plan.</p>",
+        "zh": "<p>样品的作用，只取决于其背后的准备。采购方的任务，是清楚地说明样品要与什么相比较，而供应商的任务，是用真实的工艺制造它，而不是用特殊的一次性路线。下面的步骤使双方都能做到这一点。</p><ol><li><strong>冻结图纸和规格。</strong>给供应商一个带版本和日期的受控版本，使样品和承认指向同一份文件。</li><li><strong>写明标准和等级。</strong>写明尺寸标准、性能等级或牌号、表面处理和标记，使用适用的SABS 1195、DIN或ISO参照。</li><li><strong>说明样品的用途。</strong>配合与功能检查、尺寸检查、外观参照或实验室试验，有不同的需求，样品的数量和形式取决于目的。</li><li><strong>坚持用生产路线制作样品。</strong>要求供应商书面确认，样品是在将用于订单的同样设备和工艺上制造的，包括任何镀层线，而不是手工精整或特意挑选的。</li><li><strong>索取随样品的文件。</strong>材质检验证书、尺寸检验报告，以及订购镀层时的镀层报告，全部引用样品所属的批次。</li><li><strong>标记并贴标签。</strong>每个样品都贴上零件、版本、批次和日期的标签，并存放在密封袋或盒子里。</li><li><strong>约定留样。</strong>决定由谁保存一份相同的样品以及保存多久，因为留样是之后批次与之比较的参照。</li><li><strong>规划时间。</strong>已公布的生产周期，标准品为15到20天，定制品为20到30天，而必须走海运的样品，还要加上从中国到贝拉的20到30天，之后是内陆段。在时间紧迫时，样品可以用航空快递发送，但这是单独的成本和决定，我们在此不陈述费用。</li></ol><p>事先定义什么是合格，也有帮助。说明采购方是要测量样品、对它进行试验，还是请第三方检验，以及哪些尺寸和特征是关键的。计划让实验室测试某项性能（例如硬度或抗拉强度）的采购方，应当在订购时说明，因为这需要额外的样品和时间。如果将有第三方检验员参与，<a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">第三方验货指南</a>解释了如何安排以及如何指定抽样方案。</p>"
+      }
+    },
+    {
+      "id": "first-article",
+      "heading": {
+        "en": "First article inspection: checking that production can hit the target",
+        "zh": "首件确认：检查生产能否达到目标"
+      },
+      "body": {
+        "en": "<p>An approved sample proves that the supplier can make one good part, or a handful of them. The first article inspection asks the harder question: can the production process make the part again and again within the specification? It is carried out on the first parts that come off the production route for the order, and the results are recorded against each requirement of the drawing and the specification. A practical sequence follows.</p><ol><li><strong>Select the first parts.</strong> Take parts from the first production run, identified by lot, and keep a record of where and when they were taken.</li><li><strong>Check every requirement, not only the convenient ones.</strong> Measure each dimension on the drawing with the gauge named in the approval, check the thread fit, the head form, the finish and the marking, and record the actual readings, not only pass or fail.</li><li><strong>Compare with the approved sample.</strong> Place the first articles beside the retained sample and note any visible difference in appearance, finish or marking.</li><li><strong>Check the documents.</strong> Confirm that the mill test certificate, dimensional report and any coating report for the lot are consistent with the approval and with each other.</li><li><strong>Record the process.</strong> Note the machines, the tooling and the process route used for the first article, so that a change later can be seen.</li><li><strong>Decide and sign.</strong> State whether the first article is accepted, accepted with conditions or rejected, with the reasons, signed by the person who has the authority to do so.</li><li><strong>Release production only after acceptance.</strong> The order should say that mass production proceeds on the basis of an accepted first article, so that no volume is made before the check.</li></ol><p>The point of recording actual readings is practical. If a dimension sits close to the limit on the first article, the buyer knows that the process has little margin, and any drift will produce non-conforming parts. A reading in the middle of the range tells a different story. Readings also give the buyer a baseline for later lots. Without them, a later complaint can only be answered by opinion.</p><p>The buyer should be realistic about what a first article shows. It shows what was made on that day, from that steel, with that tooling. It does not show that the next lot will be the same, and that is the reason for the evidence described in the next section. The comparison of the routine checks that a good factory performs in production is in <a href=\"/en/industry/fastener-quality-inspection-guide/\">the fastener quality inspection guide</a>.</p>",
+        "zh": "<p>获承认的样品证明供应商能够制造一个、或少数几个好零件。首件确认提出的是更难的问题：生产工艺能否一次又一次地在规格范围内制造该零件？它是对为订单从生产路线上下来的第一批零件进行的，并且对照图纸和规格的每项要求记录结果。一个实用的顺序如下。</p><ol><li><strong>选取首批零件。</strong>从第一次生产中取零件，按批次标识，并记录在何处、何时取得。</li><li><strong>检查每一项要求，而不只是方便检查的那些。</strong>用承认书中指定的量具测量图纸上的每个尺寸，检查螺纹配合、头部形状、表面处理和标记，并记录实际读数，而不仅仅是合格或不合格。</li><li><strong>与获承认的样品比较。</strong>把首件放在留样旁边，记下外观、表面处理或标记上任何可见的差异。</li><li><strong>检查文件。</strong>确认该批次的材质检验证书、尺寸报告和任何镀层报告，与承认书一致，并且彼此一致。</li><li><strong>记录工艺。</strong>记下首件所用的机器、模具和工艺路线，使日后的变化可以被看出来。</li><li><strong>决定并签字。</strong>说明首件是被接受、有条件接受还是被拒绝，并写明理由，由有权作出该决定的人签字。</li><li><strong>仅在接受之后才放行生产。</strong>订单应当规定，批量生产以获接受的首件为基础进行，使在检查之前不会生产任何数量。</li></ol><p>记录实际读数的意义是实际的。如果首件上的某个尺寸靠近极限，采购方就知道工艺余量很小，任何漂移都会产生不合格零件。落在范围中间的读数，则讲述的是不同的故事。读数也为采购方提供了之后批次的基线。没有它们，之后的投诉只能靠意见来回答。</p><p>采购方应当对首件能显示什么保持现实。它显示的是在那一天、用那批钢材、用那套模具制造的东西。它不能说明下一个批次会一样，这就是下一节所述证据的原因。关于良好工厂在生产中进行的常规检查的比较，见<a href=\"/en/industry/fastener-quality-inspection-guide/\">紧固件质量检验指南</a>。</p>"
+      }
+    },
+    {
+      "id": "evidence-and-changes",
+      "heading": {
+        "en": "Keeping evidence that production matches the first article, and when to approve again",
+        "zh": "保存量产与首件一致的证据，以及何时重新承认"
+      },
+      "body": {
+        "en": "<p>The approval and the first article are a starting point. The question that matters over a year is whether the lots that follow stay within the same envelope. The buyer needs evidence for that, and it can be gathered at modest cost if the habit is built in from the start.</p><ul><li><strong>Keep the retained sample.</strong> A sealed sample of the approved part, labelled and dated, held by the buyer and, by agreement, by the supplier.</li><li><strong>Require a document set for every lot.</strong> A mill test certificate, dimensional inspection report and, if ordered, coating report, each carrying the lot number marked on the cartons, so that every lot is tied to documents that can be compared with the first.</li><li><strong>Compare readings across lots.</strong> Keep the dimensional readings from the first article and from each later lot in one table, and look for drift toward a limit.</li><li><strong>Spot check on receipt.</strong> A short, repeatable check on arrival, using the same gauges as the approval, with photographs of marking and finish.</li><li><strong>Define change control.</strong> Require written notice and approval before any change of steel source, process, tooling, finishing line or subcontractor, so that changes are visible instead of discovered.</li><li><strong>Record non-conformances.</strong> Keep a log of any lot that failed, what was found and what was done, so that patterns can be seen.</li></ul><p>The question of re-approval deserves a clear answer in the agreement. A practical approach is to define triggers: a drawing or specification change that affects fit, form, function or material; a change of steel source or of the process route; a change of tooling or machine that the supplier cannot show to be equivalent; a change in finish or coating; a change of subcontractor for a critical step; a long gap in production; and any failure that points to a process cause. Any of these should require the supplier to notify the buyer, and the buyer to decide whether a new sample or a new first article inspection is needed. Changes that do not affect the part, such as a change to packaging layout that leaves the lot structure unchanged, need only notice.</p><p>A drawing change deserves particular care, because it is the buyer's own act. A revision that is communicated by email with no new drawing number, or that applies to the next order but not to the one in progress, is a recipe for mixed lots. Change the revision, say from which lot it applies, and decide whether the retained sample is still valid. For the traceability that makes all this checkable, see <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the batch traceability guide</a>, and for a broader view of verifying a supplier, <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a>.</p>",
+        "zh": "<p>承认和首件只是一个起点。一年之中真正重要的问题，是之后的批次是否保持在同一个范围之内。采购方为此需要证据，只要从一开始就养成习惯，就可以以适度的成本收集到。</p><ul><li><strong>保留留样。</strong>一件获承认零件的密封样品，贴标签并注明日期，由采购方保存，并经约定由供应商也保存一份。</li><li><strong>要求每个批次的文件包。</strong>材质检验证书、尺寸检验报告，以及订购时的镀层报告，每份都带有印在纸箱上的批号，使每个批次都与可以和首批比较的文件相联系。</li><li><strong>跨批次比较读数。</strong>把首件和之后每个批次的尺寸读数保存在同一张表里，并查看是否有向某个极限的漂移。</li><li><strong>到货抽检。</strong>到货时进行简短、可重复的检查，使用与承认书相同的量具，并拍摄标记和表面处理的照片。</li><li><strong>定义变更控制。</strong>要求在钢材来源、工艺、模具、表面处理线或分包商发生任何变化之前，提供书面通知并获得批准，使变化是可见的，而不是被发现的。</li><li><strong>记录不合格情况。</strong>保存一份任何不合格批次的日志，记录发现了什么以及做了什么，使规律可以被看出来。</li></ul><p>重新承认的问题，值得在协议中有一个清楚的答案。一种实用的做法，是定义触发条件：影响配合、形状、功能或材料的图纸或规格变更；钢材来源或工艺路线的变化；供应商无法证明等效的模具或机器的变化；表面处理或镀层的变化；关键工序分包商的变更；生产中断很长时间；以及指向工艺原因的任何失效。其中任何一项，都应当要求供应商通知采购方，并由采购方决定是否需要新的样品或新的首件确认。不影响零件的变更，例如保持批次结构不变的包装布局变化，只需通知。</p><p>图纸变更值得特别小心，因为它是采购方自己的行为。通过电子邮件传达、没有新图号的版本变更，或者适用于下一个订单但不适用于正在进行的订单的版本变更，是产生混批的配方。请更改版本，说明从哪个批次开始适用，并决定留样是否仍然有效。关于使这一切可以核查的可追溯性，请参阅<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯指南</a>，关于核实供应商的更广泛视角，请参阅<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "How we handle samples and first articles",
+        "zh": "我们如何处理样品和首件"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. For a sample or first article, we make the part on the production route, supply the document set for its lot, label each sample with the part, revision and lot, and keep a matching retained sample by agreement. We welcome a buyer's inspector or witness at our factory. We do not claim third-party certification for our goods, we state no sample quantities, fees or tolerances here, we do not name any customer, and we do not promise delivery dates.</p><p>If you are preparing an approval, send us the controlled drawing or specification, the standard and class, the finish and marking, and what you will check. We will tell you plainly what we can make by the production route, where a requirement would need a different process, and what the approval note should say so that both sides read it the same way.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。对于样品或首件，我们按生产路线制造该零件，提供其批次的文件包，在每个样品上贴上零件、版本和批次的标签，并经约定保存一份相同的留样。我们欢迎买家的检验员或见证人到我们的工厂。我们不对我们的产品声称第三方认证，不在此陈述样品数量、费用或公差，不点名任何客户，也不承诺交货日期。</p><p>如果你正在准备承认，请把受控的图纸或规格、标准和等级、表面处理和标记，以及你将检查的内容发给我们。我们会直截了当地告诉你，我们能按生产路线制造什么，哪里的要求需要不同的工艺，以及承认书应当怎么写，使双方以同样的方式阅读它。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Sample approval and first articles: frequently asked questions",
+        "zh": "样品承认与首件：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what buyers most often ask about approving samples and first articles. They describe method only and give no quantities, fees or tolerances.</p>",
+        "zh": "<p>下面的回答涵盖了采购方对承认样品和首件最常提出的问题。它们只描述方法，不给出数量、费用或公差。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What is the difference between sample approval and first article inspection?",
+            "zh": "样品承认与首件确认有什么区别？"
+          },
+          "a": {
+            "en": "Sample approval is the buyer's formal acceptance of a sample as the reference. First article inspection is the recorded check that the first production parts meet the drawing and specification.",
+            "zh": "样品承认是采购方正式接受某个样品作为参照。首件确认是对首批生产零件符合图纸和规格所做的有记录的检查。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should the approval note state?",
+            "zh": "承认书应当写明什么？"
+          },
+          "a": {
+            "en": "The part and revision, standard, class and grade, material source, key dimensions and gauges, finish and marking, process route, sample lot, documents supplied, approval status and signatures.",
+            "zh": "零件和版本、标准、等级和牌号、材料来源、关键尺寸和量具、表面处理和标记、工艺路线、样品批次、所提供的文件、承认状态和签字。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I show production matches the first article?",
+            "zh": "如何证明量产与首件一致？"
+          },
+          "a": {
+            "en": "Keep a retained sample, require a document set for every lot, compare dimensional readings across lots, spot check on receipt and control changes in writing.",
+            "zh": "保留留样，要求每个批次的文件包，跨批次比较尺寸读数，到货抽检，并以书面方式控制变更。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do I need to approve again after a drawing change?",
+            "zh": "改图之后需要重新承认吗？"
+          },
+          "a": {
+            "en": "If the change affects fit, form, function, material or finish, yes, or at least a decision on whether a new sample or first article is needed. State the revision and the lot from which it applies.",
+            "zh": "如果变更影响配合、形状、功能、材料或表面处理，需要，至少需要决定是否要新样品或新首件。写明版本以及从哪个批次开始适用。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can I send a technician to your factory for the first article?",
+            "zh": "首件确认时可以派技术人员到你们的工厂吗？"
+          },
+          "a": {
+            "en": "Yes. We welcome a buyer's inspector or witness and provide the records, samples and documents for the lot.",
+            "zh": "可以。我们欢迎买家的检验员或见证人，并提供该批次的记录、样品和文件。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For routine checks, read <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>. For traceability, read <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the batch traceability guide</a>. For supplier checks, read <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a>.</p>",
+        "zh": "<p>关于常规检查，请阅读<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序指南</a>。关于追溯，请阅读<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯指南</a>。关于供应商核查，请阅读<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核查清单</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "bolts-nuts",
+    "anchor-bolts",
+    "threaded-rods",
+    "hex-bolts"
+  ],
+  "relatedArticles": [
+    "fastener-quality-control-inspection-procedures",
+    "fastener-quality-inspection-guide",
+    "fastener-supplier-verification-checklist"
+  ],
+  "cta": {
+    "text": {
+      "en": "Preparing a sample approval? Send the controlled drawing, standard and class and we will say what the approval note should state.",
+      "zh": "正在准备样品承认？把受控图纸、标准和等级发给我们，我们会说明承认书应当写什么。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}

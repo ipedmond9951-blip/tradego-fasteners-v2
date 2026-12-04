@@ -1,0 +1,380 @@
+{
+  "slug": "mozambique-roofing-project-fastener-estimating-takeoff-2026",
+  "category": "Procurement Guide",
+  "region": "africa",
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "readTime": 10,
+  "image": "/images/articles/african-ftz-fastener-import-procedures.jpg",
+  "imageAlt": {
+    "en": "A site estimator checking a roofing fastener schedule against a roof plan with purlin spacing marked",
+    "zh": "现场估算员对照标有檩条间距的屋面图核对屋面紧固件清单"
+  },
+  "title": {
+    "en": "Roofing Fastener Takeoff and Ordering for Mozambique",
+    "zh": "屋面紧固件算量与备料：莫桑比克项目的公式",
+    "es": "Cómputo y Pedido de Fijaciones para Cubiertas: Fórmulas para Proyectos en Mozambique",
+    "fr": "Métré et commande des fixations de toiture : formules pour les projets au Mozambique",
+    "pt": "Medição e Encomenda de Fixadores de Cobertura: Fórmulas para Projetos em Moçambique",
+    "ar": "حصر وطلب مثبتات الأسقف: معادلات لمشاريع موزمبيق",
+    "ru": "Расчёт и заказ кровельного крепежа: формулы для проектов в Мозамбике",
+    "ja": "屋根ファスナーの数量算出と発注:モザンビーク案件向けの計算式",
+    "de": "Dachbefestiger-Mengenermittlung und Bestellung: Formeln für Projekte in Mosambik",
+    "hi": "छत फास्टनर मात्रा गणना और ऑर्डर: मोज़ाम्बिक परियोजनाओं के सूत्र"
+  },
+  "description": {
+    "en": "How to work out roofing screw quantities from purlin spacing and sheet profile, set allowance and reorder margin from your own records, and adapt to roof type.",
+    "zh": "如何根据檩条间距和板型算出屋面螺钉用量，如何依据自己的记录确定损耗与补货余量，以及不同屋面对螺钉规格的要求差异。只给公式与变量。",
+    "es": "Cómo calcular cantidades de tornillos de cubierta a partir de la separación de correas y el perfil de chapa, cómo fijar tolerancia y margen de reposición con sus propios registros y cómo cambia la especificación según la cubierta. Solo fórmulas y variables.",
+    "fr": "Comment calculer les quantités de vis de toiture à partir de l'entraxe des pannes et du profil de tôle, fixer marge de perte et de réassort selon vos propres relevés et adapter la spécification au type de toit. Formules et variables seulement.",
+    "pt": "Como calcular quantidades de parafusos de cobertura a partir do espaçamento das madres e do perfil da chapa, definir margem de perda e reposição com os seus registos e como a cobertura altera a especificação. Apenas fórmulas e variáveis.",
+    "ar": "كيف تحسب كميات براغي الأسقف من تباعد المدادات وشكل اللوح، وكيف تحدد هامش الفاقد وإعادة الطلب من سجلاتك، وكيف تغيّر الأسقف المختلفة المواصفات. معادلات ومتغيرات فقط.",
+    "ru": "Как рассчитать количество кровельных саморезов по шагу прогонов и профилю листа, определить запас на потери и дозаказ по своим данным и как тип кровли меняет спецификацию. Только формулы и переменные.",
+    "ja": "母屋の間隔と板の形状から屋根ビスの数量を算出する方法、自社記録に基づくロスと追加発注の余裕の決め方、屋根の種類による仕様の違い。式と変数のみ。",
+    "de": "Wie man Dachschraubenmengen aus Pfettenabstand und Blechprofil ermittelt, Zuschlag und Nachbestellreserve aus eigenen Aufzeichnungen festlegt und wie Dachtypen die Spezifikation ändern. Nur Formeln und Variablen.",
+    "hi": "purlin की दूरी और शीट प्रोफ़ाइल से छत के स्क्रू की मात्रा कैसे निकालें, अपने रिकॉर्ड से नुकसान और पुनः-ऑर्डर मार्जिन कैसे तय करें, और अलग छतें विनिर्देश कैसे बदलती हैं। केवल सूत्र और चर।"
+  },
+  "metaDescription": {
+    "en": "Roofing fastener takeoff for Mozambique projects: formulas from purlin spacing and sheet profile, allowance and reorder margin from your own records.",
+    "zh": "莫桑比克屋面项目紧固件算量：依据檩条间距与板型的公式，以及依据自身记录确定损耗与补货余量。",
+    "es": "Cómputo de fijaciones de cubierta para Mozambique: fórmulas desde separación de correas y perfil, tolerancia y margen de reposición según sus registros.",
+    "fr": "Métré des fixations de toiture pour le Mozambique : formules selon entraxe des pannes et profil, marge de perte et de réassort selon vos relevés.",
+    "pt": "Medição de fixadores de cobertura para Moçambique: fórmulas a partir do espaçamento das madres e do perfil, margem de perda e reposição com os seus registos.",
+    "ar": "حصر مثبتات الأسقف لمشاريع موزمبيق: معادلات من تباعد المدادات وشكل اللوح وهامش الفاقد وإعادة الطلب من سجلاتك.",
+    "ru": "Расчёт кровельного крепежа для проектов в Мозамбике: формулы по шагу прогонов и профилю, запас на потери и дозаказ по вашим данным.",
+    "ja": "モザンビーク案件の屋根ファスナー数量算出:母屋間隔と板形状からの式、自社記録に基づくロスと追加発注の余裕。",
+    "de": "Dachbefestiger-Mengenermittlung für Mosambik: Formeln aus Pfettenabstand und Profil, Zuschlag und Nachbestellreserve aus eigenen Aufzeichnungen.",
+    "hi": "मोज़ाम्बिक परियोजनाओं के लिए छत फास्टनर मात्रा गणना: purlin दूरी और प्रोफ़ाइल से सूत्र, अपने रिकॉर्ड से नुकसान व पुनः-ऑर्डर मार्जिन।"
+  },
+  "keywords": "roofing fastener takeoff, roofing screw quantity estimating, purlin spacing screws per sheet, roofing screw allowance reorder, Mozambique roofing project fasteners, IBR sheet fixing quantity",
+  "author": {
+    "name": "TradeGo Sourcing Team",
+    "title": "Senior B2B Fastener Export Specialists",
+    "bio": "TradeGo has 20 years of production and has exported under our own name since 2022, supplying structural bolts, self-drilling screws, roofing fasteners and concrete anchoring systems to SADC construction and mining projects.",
+    "credentials": "Direct production and sourcing network serving SADC construction and mining projects",
+    "linkedin": "https://www.linkedin.com/company/tradego-fasteners",
+    "expertise": [
+      "SADC fastener logistics",
+      "Beira corridor shipping",
+      "AfCFTA duty optimization",
+      "Mining fastener sourcing"
+    ]
+  },
+  "dataSource": [
+    {
+      "name": "World Bank",
+      "url": "https://www.worldbank.org/",
+      "accessDate": "2026-12-04"
+    },
+    {
+      "name": "UNCTAD",
+      "url": "https://unctad.org/",
+      "accessDate": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "heading": {
+        "en": "Why takeoffs go wrong, and why this one has no fixed numbers",
+        "zh": "算量为什么会出错，以及为什么本文没有固定数字"
+      },
+      "body": {
+        "en": "<p>Roofing fasteners are one of the line items on a building project that is consistently mis-estimated. They are small, cheap and numerous, they are bought late, and the quantity depends on many things that change from one roof to the next: the spacing of the purlins, the profile and width of the sheet, the number of fixings the designer requires per sheet and per sidelap, the shape of the roof, the extra pieces at ridges, eaves and flashings, and the wind conditions on the site. A takeoff done by multiplying the roof area by a figure remembered from a previous job is quick, and is wrong in a way that only appears on site, when the crew runs out of screws or the store is left with pallets of the wrong length.</p><p>This guide is therefore a method rather than a table of numbers. It gives the structure of the calculation as formulas and named variables, shows which values come from the drawings, the manufacturer and the designer, and explains how to set an allowance and a reorder margin from the contractor's own records instead of a rule of thumb. It deliberately gives no screws-per-square-metre figure, no wastage percentage and no price, because any number we printed would be wrong for some roof, and a contractor who relied on it would be misled. The right figures belong to the roof designer, the sheet manufacturer and the contractor's own history.</p><p>The guide is written for the estimator, the site manager or the buyer of a roofing project in Mozambique or the neighbouring corridor countries, where roofing sheet is widely used for housing, commercial buildings, warehouses and agricultural structures. It deals with the fasteners only: the screws and washers that hold the sheets to the structure, the screws that join the sheets together, and the small parts at the ridge and the edges. For the choice of the screw itself, see <a href=\"/en/industry/roofing-screws-buying-guide/\">the roofing screws buying guide</a>, and for the market context, <a href=\"/en/industry/mozambique-fastener-import-market-guide/\">the Mozambique fastener import market guide</a>.</p>",
+        "zh": "<p>屋面紧固件是建筑项目中一直被错误估算的项目之一。它们小、便宜、数量多，购买得晚，而数量取决于许多从一个屋面到下一个屋面都会变化的因素：檩条的间距、板的型式和宽度、设计人员对每块板和每个搭接处所要求的固定点数量、屋面的形状、屋脊、檐口和泛水处的额外零件，以及现场的风况。用屋面面积乘以一个从上一个项目记忆来的数字做出的算量很快，但错得只会在现场才显现，那时班组用完了螺钉，或者仓库里剩下的是一托盘长度不对的螺钉。</p><p>因此，本指南是一种方法，而不是一张数字表。它以公式和命名变量的形式给出计算的结构，说明哪些值来自图纸、制造商和设计人员，并解释如何根据承包商自己的记录，而不是经验法则，来设定损耗和补货余量。它有意不给出每平方米螺钉数、损耗百分比或价格，因为我们印出的任何数字，对某些屋面都是错的，依赖它的承包商会被误导。正确的数字，属于屋面设计人员、板材制造商和承包商自己的历史记录。</p><p>本指南写给莫桑比克或邻近走廊国家的屋面项目的估算员、现场经理或采购人员，在这些地方，屋面板广泛用于住宅、商业建筑、仓库和农业结构。它只涉及紧固件：把板固定到结构上的螺钉和垫圈、把板相互连接起来的螺钉，以及屋脊和边缘处的小零件。关于螺钉本身的选择，请参阅<a href=\"/en/industry/roofing-screws-buying-guide/\">屋面螺钉采购指南</a>，关于市场背景，请参阅<a href=\"/en/industry/mozambique-fastener-import-market-guide/\">莫桑比克紧固件进口市场指南</a>。</p>"
+      }
+    },
+    {
+      "id": "variables-table",
+      "heading": {
+        "en": "The variables of a takeoff and where each one comes from",
+        "zh": "算量的变量及其来源"
+      },
+      "body": {
+        "en": "<p>The table lists the variables that go into a roofing fastener takeoff, what each one means and where to get it. Collect every variable from a named document before you calculate anything. A variable that is guessed is a hidden risk, and the table makes it visible. Later sections combine these into formulas.</p><p>Keep the table with the estimate. Years later, when someone asks why a roof was ordered the way it was, the variables and their sources are the explanation.</p>",
+        "zh": "<p>下表列出了屋面紧固件算量所用的变量、每个变量的含义以及从哪里获得。在计算任何东西之前，先从有名称的文件中收集每个变量。猜测的变量是隐藏的风险，而这张表使它可见。后面的各节把这些变量组合成公式。</p><p>请把这张表与估算放在一起。多年之后，当有人问某个屋面为什么这样订货时，变量及其来源就是解释。</p>"
+      },
+      "table": {
+        "en": {
+          "headers": [
+            "Variable",
+            "Meaning",
+            "Where it comes from"
+          ],
+          "rows": [
+            [
+              "A",
+              "Plan or sloped roof area to be covered, taking the true sloped area",
+              "Roof drawings, corrected for pitch"
+            ],
+            [
+              "W",
+              "Cover width of one sheet, the width it covers once laid and overlapped",
+              "Sheet manufacturer's data for the chosen profile"
+            ],
+            [
+              "L",
+              "Length of each sheet run from eave to ridge, or per sheet piece",
+              "Roof drawings and sheet schedule"
+            ],
+            [
+              "S",
+              "Purlin or support spacing along the sheet",
+              "Structural drawings"
+            ],
+            [
+              "Nr",
+              "Number of rows of supports the sheet crosses",
+              "Derived from L and S, plus end supports"
+            ],
+            [
+              "Fs",
+              "Fixings per sheet at each support, set by the designer for the zone",
+              "Roof designer or manufacturer's fixing pattern"
+            ],
+            [
+              "Fl",
+              "Sidelap fixings along the overlap between sheets",
+              "Manufacturer's data, designer's requirement"
+            ],
+            [
+              "Zr, Ze, Zo",
+              "Extra fixings in the ridge, edge and corner zones, usually higher",
+              "Designer's wind design for the site"
+            ],
+            [
+              "Q",
+              "Number of sheets in the roof",
+              "Derived from A, W and L, or from the schedule"
+            ],
+            [
+              "M",
+              "Allowance for loss, breakage and rework",
+              "Your own records and your own site conditions"
+            ],
+            [
+              "R",
+              "Reorder margin for resupply lead time",
+              "Published lead times and your usage rate"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "变量",
+            "含义",
+            "来源"
+          ],
+          "rows": [
+            [
+              "A",
+              "需要覆盖的屋面面积，按真实的斜面面积计",
+              "屋面图纸，按坡度修正"
+            ],
+            [
+              "W",
+              "单块板的有效宽度，即铺设并搭接之后所覆盖的宽度",
+              "板材制造商对所选型式的数据"
+            ],
+            [
+              "L",
+              "每条板从檐口到屋脊的长度，或每块板的长度",
+              "屋面图纸和板材清单"
+            ],
+            [
+              "S",
+              "沿板方向的檩条或支撑间距",
+              "结构图纸"
+            ],
+            [
+              "Nr",
+              "板所跨越的支撑排数",
+              "由L和S得出，再加上端部支撑"
+            ],
+            [
+              "Fs",
+              "每块板在每个支撑处的固定点数，由设计人员按区域设定",
+              "屋面设计人员或制造商的固定方案"
+            ],
+            [
+              "Fl",
+              "沿板间搭接处的搭接固定点",
+              "制造商的数据、设计人员的要求"
+            ],
+            [
+              "Zr、Ze、Zo",
+              "屋脊、边缘和角部区域的额外固定点，通常更多",
+              "设计人员为该场地所做的风荷载设计"
+            ],
+            [
+              "Q",
+              "屋面上的板数",
+              "由A、W和L得出，或来自清单"
+            ],
+            [
+              "M",
+              "损耗、破损和返工的余量",
+              "你自己的记录和你自己的现场条件"
+            ],
+            [
+              "R",
+              "为补货交期预留的补货余量",
+              "已公布的交期和你的使用速率"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "formulas",
+      "heading": {
+        "en": "The calculation as formulas, with no fixed numbers",
+        "zh": "以公式表达的计算，不含固定数字"
+      },
+      "body": {
+        "en": "<p>The structure of a roofing screw takeoff is simple once the variables are known. It has three parts: the fasteners that hold the sheets to the supports, the fasteners that join the sheets at their sidelaps, and the extra fasteners at the ridge, the edges and the corners. Written in the variables from the table, the calculation looks like this.</p><ol><li><strong>Number of sheets.</strong> Q is the roof area A divided by the area of one sheet, which is its cover width W times its length L, rounded up for each run. Where the roof has several different lengths, calculate each separately and add them.</li><li><strong>Fixings to the supports, field of roof.</strong> For each sheet, multiply the number of support rows it crosses, Nr, by the fixings per support, Fs, and by the number of sheets in the zone. Do this for the main field with the field value of Fs.</li><li><strong>Extra fixings in the edge and ridge zones.</strong> The designer sets a higher number of fixings, Zr, Ze or Zo, in the zones that see the highest wind loads. Calculate the length or area of each zone from the drawings, apply its own fixing pattern and add the result to the field total.</li><li><strong>Sidelap fixings.</strong> For each sheet joint, multiply the length of the overlap by the sidelap fixing frequency Fl. The frequency is stated by the manufacturer or the designer, often as a spacing along the lap, and so the count is the lap length divided by that spacing, rounded up, plus the end fixings.</li><li><strong>Ridge, hip, valley and flashing fixings.</strong> Count these separately, because they use different fasteners and different spacings. Measure the length of each from the drawings and divide by the specified spacing.</li><li><strong>Sum by type and length.</strong> Add the fixings to supports, the sidelap fixings and the extras, and group them by screw type, length and finish, because they may all differ.</li><li><strong>Apply the allowance.</strong> Multiply each group by one plus the allowance M for loss and rework, and round up to whole cartons or boxes.</li><li><strong>Add the reorder margin.</strong> Add stock for the supply lead time R, as described below.</li></ol><p>In symbols, the total for a group is the sum of the field fixings, the zone fixings, the sidelap fixings and the other fixings, multiplied by one plus M. Each term is a product of the variables above. Nothing in that expression needs a number from this guide, and every value is traceable to a document. An estimator who writes the formula in a spreadsheet, with the variables in labelled cells, has a takeoff that can be checked, changed for a different roof and audited by someone else.</p><p>Several practical checks catch most errors. Count the screws in a sample sheet on the drawing and compare with the calculation. Check that the number of rows of supports matches the structural drawing rather than an assumed spacing. Confirm that the sidelap spacing used is the manufacturer's for the profile chosen and not a general figure. Check that the zone areas add up to the roof area, so that nothing is counted twice or missed. And compare the total with a quick independent estimate: the result should be the same order of magnitude, and if it is not, one of the variables is wrong.</p>",
+        "zh": "<p>一旦变量已知，屋面螺钉算量的结构就很简单。它有三个部分：把板固定到支撑上的紧固件、在搭接处把板连接起来的紧固件，以及屋脊、边缘和角部的额外紧固件。用表中的变量来书写，计算如下。</p><ol><li><strong>板数。</strong>Q等于屋面面积A除以单块板的面积（即其有效宽度W乘以其长度L），每条板向上取整。当屋面有几种不同的长度时，分别计算并相加。</li><li><strong>固定到支撑上的紧固件，屋面主区。</strong>对每块板，把它所跨越的支撑排数Nr，乘以每个支撑处的固定点数Fs，再乘以该区域的板数。对主区使用主区的Fs值。</li><li><strong>边缘和屋脊区域的额外紧固件。</strong>设计人员在承受最高风荷载的区域设定更高的固定点数Zr、Ze或Zo。根据图纸计算每个区域的长度或面积，应用它自己的固定方案，并把结果加到主区总数上。</li><li><strong>搭接紧固件。</strong>对每个板缝，把搭接长度乘以搭接固定频率Fl。该频率由制造商或设计人员给出，通常表示为沿搭接处的间距，所以数量就是搭接长度除以该间距、向上取整，再加上端部的固定点。</li><li><strong>屋脊、斜脊、天沟和泛水的紧固件。</strong>分别计数，因为它们使用不同的紧固件和不同的间距。根据图纸测量每个的长度，并除以规定的间距。</li><li><strong>按类型和长度汇总。</strong>把固定到支撑上的、搭接的和额外的紧固件相加，并按螺钉类型、长度和表面处理分组，因为它们可能各不相同。</li><li><strong>应用损耗余量。</strong>把每一组乘以一加上损耗和返工余量M，并向上取整到整箱或整盒。</li><li><strong>增加补货余量。</strong>如下所述，为供货交期R增加库存。</li></ol><p>用符号表示，一组的总数，是主区紧固件、区域紧固件、搭接紧固件和其他紧固件之和，再乘以一加上M。每一项都是上面各变量的乘积。该表达式中没有任何东西需要本指南提供的数字，每个值都可追溯到某份文件。把公式写在电子表格里、变量放在带标签的单元格中的估算员，得到的是一份可以检查、可以针对不同屋面修改、并可以由别人审核的算量。</p><p>几项实用的检查可以发现大多数错误。数一数图纸上一块样板的螺钉数，并与计算结果比较。检查支撑排数是否与结构图纸一致，而不是假设的间距。确认所用的搭接间距，是制造商对所选型式给出的，而不是一个一般数字。检查各区域面积加起来是否等于屋面面积，使任何东西都不会被重复计算或遗漏。并把总数与一次快速的独立估算相比较：结果应当在同一数量级，如果不是，就有某个变量是错的。</p>"
+      }
+    },
+    {
+      "id": "allowance-and-reorder",
+      "heading": {
+        "en": "Setting the allowance and the reorder margin from your own records",
+        "zh": "根据自己的记录设定损耗与补货余量"
+      },
+      "body": {
+        "en": "<p>The allowance M and the reorder margin R are the two places where rules of thumb do the most damage, because they hide the contractor's own experience behind a single remembered figure. A better approach is to measure them. Both can be learned from the records of past roofs, and a few projects of data are usually enough to replace a guess with a number that is true for the contractor's own crews and sites.</p><p>For the allowance, the sources of loss are known. Screws are dropped from the roof, left in bags at the end of the job, lost in cutting and repairs, stripped or damaged by the driving tool, and used up in replacing wrongly fixed screws. Each of these depends on the crew, the tools, the height and the site. A contractor can measure it by recording, for each completed roof, the quantity ordered, the quantity left over and the quantity theoretically required by the formula. The difference, divided by the theoretical quantity, is the allowance actually experienced on that roof. After several roofs, the contractor has a range and can choose a value that suits the risk of running out against the cost of surplus. Different crews and different roof types may need different values, and records will show it. We state no figure because it would only be ours.</p><p>For the reorder margin, the logic is stock against lead time. The contractor needs enough screws on site to cover the time from placing a resupply order to receiving it, at the rate the crews use them. The rate is the quantity per day that the roofing programme implies, which can be read from the sheets laid per day and the screws per sheet. The lead time is the published chain: production of 15 to 20 days for standard items and 20 to 30 days for customised ones, 20 to 30 days at sea from China to Beira, then the inland leg, with Beira to Harare 1 to 3 days for the Zimbabwe route and a door-to-door total of 30 to 35 days. For most roofing projects, the right answer is not to resupply during the job at all, but to order the whole requirement at the start. The reasoning on the rainy season, from November to March, when delays are more likely, is in <a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">the rainy-season ordering calendar</a>.</p><p>Where a project cannot be ordered in one lot, plan phases. Order each phase to cover its programme plus its allowance, and hold a reserve for the following phase while the next order is in transit. Keep the lot and specification identical across phases, because a change of screw length, washer type or coating between phases leaves the roof with mixed fasteners that complicate later maintenance. The planning of container loads and mixed lines is covered in <a href=\"/en/industry/mozambique-hardware-retailer-restock-cycle-lcl-planning-2026/\">the Mozambique retailer restock guide</a>, and the same logic applies to a contractor ordering several screw types for one project.</p>",
+        "zh": "<p>损耗余量M和补货余量R，是经验法则造成损害最大的两个地方，因为它们把承包商自己的经验隐藏在一个记忆中的数字后面。更好的做法是去测量它们。两者都可以从过去屋面的记录中学到，几个项目的数据，通常就足以用一个对承包商自己的班组和现场而言真实的数字，取代猜测。</p><p>对于损耗余量，损失的来源是已知的。螺钉从屋面掉落、留在工作结束时的袋子里、在切割和修理中丢失、被驱动工具滑坏或损坏，以及用于替换固定错误的螺钉。每一项都取决于班组、工具、高度和现场。承包商可以通过为每个完工的屋面记录订购数量、剩余数量和公式理论上要求的数量来测量它。差额除以理论数量，就是该屋面实际经历的损耗余量。几个屋面之后，承包商就有了一个范围，可以选择一个在用完风险与剩余成本之间合适的值。不同的班组和不同的屋面类型，可能需要不同的值，记录会显示出来。我们不陈述数字，因为那只会是我们自己的。</p><p>对于补货余量，逻辑是库存对交期。承包商需要在现场备有足够的螺钉，覆盖从下补货订单到收到货的这段时间，按班组使用它们的速率计算。速率是屋面施工计划所隐含的每天数量，可以根据每天铺设的板数和每块板的螺钉数读出。交期是已公布的链条：标准品生产15到20天，定制品20到30天，从中国到贝拉海运20到30天，然后是内陆段，津巴布韦路线贝拉到哈拉雷1到3天，门到门共计30到35天。对大多数屋面项目，正确的答案不是在施工期间补货，而是在开始时就订购全部需求。关于11月至3月雨季、延误更有可能发生时的考虑，见<a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">雨季下单日历</a>。</p><p>如果项目无法一次订货，就规划分期。每一期的订货，覆盖其施工计划加上其损耗余量，并在下一个订单在途期间，为下一期保留储备。各期之间保持批次和规格一致，因为各期之间螺钉长度、垫圈类型或镀层的变化，会使屋面带有混杂的紧固件，使日后的维护复杂化。集装箱装载和混装品种的规划，见<a href=\"/en/industry/mozambique-hardware-retailer-restock-cycle-lcl-planning-2026/\">莫桑比克零售商补货指南</a>，同样的逻辑也适用于为一个项目订购几种螺钉类型的承包商。</p>"
+      }
+    },
+    {
+      "id": "roof-types",
+      "heading": {
+        "en": "How different roofs change the screw specification",
+        "zh": "不同屋面如何改变螺钉规格"
+      },
+      "body": {
+        "en": "<p>The formulas work for any roof, but the variables, and the screw itself, change with the roof type. Four patterns appear often on projects in the region, and each has its own considerations. The designer or the sheet manufacturer decides the details, and the contractor's task is to make sure the order matches them.</p><ul><li><strong>Corrugated and IBR-profile steel sheets on steel or timber purlins.</strong> The most common roof. The screw type depends on the purlin material: a self-drilling screw for steel purlins and a timber-thread screw for timber, each with a sealing washer. Profile decides whether fixings go in the crest or the trough, which changes the screw length. See <a href=\"/en/industry/self-drilling-screws-selection-guide/\">the self-drilling screws selection guide</a> and <a href=\"/en/industry/roofing-screws-vs-ibr-nails/\">the roofing screws versus IBR nails guide</a>.</li><li><strong>Insulated or sandwich panels.</strong> The fixing has to pass through a greater thickness, and the length, the drill point and the washer all change. Panel makers usually specify a fastener and a pattern, and substitutes should be agreed with them.</li><li><strong>Tiles and tile-profile steel sheets.</strong> Fixings may be into battens or supports, with special washers or caps, and counts follow tile or sheet layout more than sheet width.</li><li><strong>Roofs in high-wind or cyclone-prone areas.</strong> The designer will require more fixings, particularly in edge and corner zones, higher-capacity screws and washers, and sometimes a specific pull-out check. This changes Fs, Zr, Ze and Zo and the screw specification. The principles are set out in <a href=\"/en/industry/roofing-screws-cyclone-wind-uplift-specification-2026/\">the cyclone and wind uplift specification guide</a>, and we give no values.</li></ul><p>Across all roof types, three specification points repay attention. The first is length, which must pass through the sheet and into the support with enough engagement, and which depends on the sheet profile, any insulation or spacer and the purlin thickness. The second is the washer, which must seal and which must suit the sheet material and the sun, as explained in <a href=\"/en/industry/roofing-screws-epdm-washer-guide/\">the EPDM washer guide</a>. The third is corrosion protection, which depends on the environment, the sheet coating and the expected life of the roof, and which should be compatible with the sheet so that the screw does not corrode the sheet or vice versa. In coastal areas of Mozambique, in particular, the finish chosen matters, and the corrosion resistance and galvanic guides explain the choices.</p><p>Finally, remember accessories and spares that are easy to forget: sealing washers beyond one per screw, ridge cap screws, stitching screws at laps, flashing screws, and a small stock of replacements for the same type and length. They cost little and, when missing, stop a crew on the roof.</p>",
+        "zh": "<p>这些公式适用于任何屋面，但变量以及螺钉本身，会随屋面类型而变化。有四种模式在本地区的项目中经常出现，每种都有自己的考虑因素。细节由设计人员或板材制造商决定，承包商的任务，是确保订单与它们相符。</p><ul><li><strong>钢檩条或木檩条上的波纹和IBR型钢板。</strong>最常见的屋面。螺钉类型取决于檩条材料：钢檩条用自钻螺钉，木檩条用木螺纹螺钉，各配密封垫圈。型式决定固定点打在波峰还是波谷，这会改变螺钉长度。请参阅<a href=\"/en/industry/self-drilling-screws-selection-guide/\">自钻螺钉选型指南</a>和<a href=\"/en/industry/roofing-screws-vs-ibr-nails/\">屋面螺钉与IBR钉对比指南</a>。</li><li><strong>保温板或夹芯板。</strong>固定件必须穿过更大的厚度，长度、钻头和垫圈都会改变。板材制造商通常规定紧固件和固定方案，替代品应当与他们商定。</li><li><strong>瓦片和瓦型钢板。</strong>固定点可能在木条或支撑上，使用特殊垫圈或盖帽，数量更多地取决于瓦片或板的布局，而不是板宽。</li><li><strong>高风或易受气旋影响地区的屋面。</strong>设计人员会要求更多的固定点，特别是在边缘和角部区域，要求承载力更高的螺钉和垫圈，有时还要求专门的拔出检查。这会改变Fs、Zr、Ze和Zo以及螺钉规格。原则见<a href=\"/en/industry/roofing-screws-cyclone-wind-uplift-specification-2026/\">气旋与风揭规格指南</a>，我们不给出数值。</li></ul><p>在所有屋面类型中，有三个规格要点值得关注。第一是长度，它必须穿过板并以足够的啮合进入支撑，取决于板型、任何保温层或垫块以及檩条厚度。第二是垫圈，它必须密封，并且必须适合板材和日晒，如<a href=\"/en/industry/roofing-screws-epdm-washer-guide/\">EPDM垫圈指南</a>所解释的。第三是防腐保护，它取决于环境、板的镀层和屋面的预期寿命，并且应当与板相容，使螺钉不会腐蚀板，反之亦然。尤其是在莫桑比克沿海地区，所选的表面处理很重要，耐腐蚀指南和电偶腐蚀指南解释了选择。</p><p>最后，请记住那些容易被忘记的配件和备件：超过每颗螺钉一个的密封垫圈、屋脊盖板螺钉、搭接处的缝合螺钉、泛水螺钉，以及一小批同类型同长度的替换件。它们花费很少，缺少时却会让屋面上的班组停工。</p>"
+      }
+    },
+    {
+      "id": "ordering-and-documents",
+      "heading": {
+        "en": "Turning the takeoff into an order that arrives right",
+        "zh": "把算量变成一份到货正确的订单"
+      },
+      "body": {
+        "en": "<p>A good takeoff can still produce a bad delivery if the order is vague. The conversion from estimate to purchase is where specification errors get in, so it deserves its own short routine.</p><ol><li><strong>Write a fastener schedule.</strong> List each group from the takeoff by screw type, size, length, drive, point, washer and finish, with the quantity and the roof area or zone it serves.</li><li><strong>State the standard and dimensions.</strong> Name the dimensional standard, such as SABS 1195, DIN or ISO references where they apply, so that what is made can be checked.</li><li><strong>Round to packing units.</strong> Round each group up to whole cartons or boxes and say so in the order, so that nothing is short on a technicality.</li><li><strong>Ask for separate labelled cartons.</strong> One screw type and length per carton, labelled with the roof zone where possible, so that crews can find what they need and storage is orderly.</li><li><strong>Request the document set.</strong> A mill test certificate and a dimensional inspection report for each lot, and a coating report where a coating is ordered.</li><li><strong>Plan the timing.</strong> Work backwards from the date the roof crews start, using the upper end of the published ranges for the whole chain, with extra margin in the rainy season, and allow time to inspect and store on arrival. These are planning ranges and not promises of dates.</li><li><strong>Check on arrival.</strong> Count cartons against the packing list and the schedule, check a sample for dimensions and finish, and store dry and off the ground, as in <a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">the humidity control guide</a>. If anything is short or damaged, follow the evidence routine in <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">the shortage and damage claim guide</a>.</li><li><strong>Record and learn.</strong> At the end of the roof, record the quantity ordered, used and left over, so that the allowance for the next roof comes from evidence.</li></ol><p>A contractor that follows this routine converts a takeoff into a delivery that matches the roof. A contractor that skips it tends to rediscover the same problems on every project: the wrong length, the wrong washer, a shortfall at the ridge or a surplus of the wrong type. The cost is not in the screws but in the idle crew, the second order and the delay to a roof that was supposed to keep the rain out.</p>",
+        "zh": "<p>如果订单含糊不清，一个好的算量仍然可能产生一次糟糕的交货。从估算到采购的转换，是规格错误混入的地方，所以它值得一套自己的简短流程。</p><ol><li><strong>编写紧固件清单。</strong>把算量中的每一组，按螺钉类型、尺寸、长度、驱动、钻尖、垫圈和表面处理列出，并附上数量以及它所服务的屋面面积或区域。</li><li><strong>写明标准和尺寸。</strong>写明尺寸标准，例如在适用处引用SABS 1195、DIN或ISO，使所制造的东西可以被检查。</li><li><strong>取整到包装单位。</strong>把每一组向上取整到整箱或整盒，并在订单中说明，使任何东西都不会因技术细节而短缺。</li><li><strong>要求分开的带标签纸箱。</strong>每个纸箱一种螺钉类型和长度，在可能时标上屋面区域，使班组能找到需要的东西，仓储也井然有序。</li><li><strong>索取文件包。</strong>每个批次的材质检验证书和尺寸检验报告，订购镀层时还有镀层报告。</li><li><strong>规划时间。</strong>从屋面班组开工的日期往回推，整个链条使用已公布范围的上限，在雨季增加额外余量，并为到货时的检验和储存留出时间。这些是计划范围，不是日期的承诺。</li><li><strong>到货检查。</strong>对照打包清单和清单清点纸箱，抽检尺寸和表面处理，并如<a href=\"/en/industry/fastener-storage-humidity-control-africa-corridor-2026/\">防潮控制指南</a>所述，干燥并离地存放。如果有任何短缺或损坏，请遵循<a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">短装与破损索赔指南</a>中的取证流程。</li><li><strong>记录并学习。</strong>在屋面完工时，记录订购、使用和剩余的数量，使下一个屋面的损耗余量来自证据。</li></ol><p>遵循这套流程的承包商，把算量变成了与屋面相符的交货。跳过它的承包商，往往在每个项目上重新发现同样的问题：长度不对、垫圈不对、屋脊处短缺，或者不对类型的剩余。成本不在螺钉，而在于闲置的班组、第二次订货，以及原本应当挡住雨水的屋面的延误。</p>"
+      }
+    },
+    {
+      "id": "our-position",
+      "heading": {
+        "en": "What we supply for roofing projects",
+        "zh": "我们为屋面项目提供什么"
+      },
+      "body": {
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, each carrying the lot number marked on the cartons. We can pack each screw type and length in its own labelled carton, by roof zone if you give us the schedule, and keep one lot per carton. We do not claim third-party certification for our goods, we give no screws-per-square-metre figures, wastage percentages or prices, we do not name any contractor or project as a customer, and we do not promise delivery dates.</p><p>If you are working up a roofing takeoff, send us the fastener schedule with the screw type, length, washer and finish for each group, and we will check it against what we can make, point out where a length or washer looks inconsistent with the sheet or purlin, and say how we would pack it. The numbers in the schedule stay yours, because they come from your drawings, the sheet maker and your own records.</p>",
+        "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口。产品按各自规定的SABS 1195、DIN或ISO尺寸生产，每笔订单随货提供材质检验证书和尺寸检验报告，两者都带有印在纸箱上的批号。我们可以把每种螺钉类型和长度装在各自带标签的纸箱里，如果你给我们清单，还可以按屋面区域分装，并保持一个纸箱一个批次。我们不对我们的产品声称第三方认证，不给出每平方米螺钉数、损耗百分比或价格，不点名任何承包商或项目为客户，也不承诺交货日期。</p><p>如果你正在做屋面算量，请把带有每一组的螺钉类型、长度、垫圈和表面处理的紧固件清单发给我们，我们会对照我们能制造的东西检查它，指出哪里的长度或垫圈看起来与板或檩条不一致，并说明我们会如何包装。清单中的数字仍然属于你，因为它们来自你的图纸、板材制造商和你自己的记录。</p>"
+      }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Roofing fastener takeoff: frequently asked questions",
+        "zh": "屋面紧固件算量：常见问题"
+      },
+      "body": {
+        "en": "<p>These answers cover what estimators and buyers most often ask about roofing fastener quantities. They describe method only and give no screws-per-square-metre figures, wastage percentages or prices.</p>",
+        "zh": "<p>下面的回答涵盖了估算员和采购人员对屋面紧固件数量最常提出的问题。它们只描述方法，不给出每平方米螺钉数、损耗百分比或价格。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How many screws per square metre should I allow?",
+            "zh": "每平方米应该预留多少螺钉？"
+          },
+          "a": {
+            "en": "There is no honest single figure. Calculate from purlin spacing, sheet cover width, the designer's fixings per support, sidelap fixings and the extra fixings in edge, ridge and corner zones.",
+            "zh": "没有诚实的单一数字。应当根据檩条间距、板的有效宽度、设计人员规定的每个支撑处的固定点数、搭接固定点，以及边缘、屋脊和角部区域的额外固定点来计算。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I set the wastage allowance?",
+            "zh": "如何设定损耗余量？"
+          },
+          "a": {
+            "en": "Measure it. Record ordered, used and left-over quantities for each finished roof, compare with the formula, and choose a value from your own range of results.",
+            "zh": "去测量它。为每个完工的屋面记录订购、使用和剩余的数量，与公式相比较，并从你自己的结果范围中选择一个值。"
+          }
+        },
+        {
+          "q": {
+            "en": "Should I order everything at once or in phases?",
+            "zh": "应该一次订完还是分期订？"
+          },
+          "a": {
+            "en": "Where possible, order the whole requirement at the start, because resupply depends on a long chain. If phased, keep the specification and lot identical and hold a reserve for the next phase.",
+            "zh": "如果可能，开始时就订购全部需求，因为补货取决于一条很长的链条。如果分期，保持规格和批次一致，并为下一期保留储备。"
+          }
+        },
+        {
+          "q": {
+            "en": "How do wind conditions change the order?",
+            "zh": "风况如何改变订单？"
+          },
+          "a": {
+            "en": "The designer requires more fixings in edge and corner zones and may require higher-capacity screws and washers. This changes the fixing counts and the screw specification.",
+            "zh": "设计人员要求在边缘和角部区域有更多的固定点，并可能要求承载力更高的螺钉和垫圈。这会改变固定点数量和螺钉规格。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do you give wastage figures or prices?",
+            "zh": "你们提供损耗数字或价格吗？"
+          },
+          "a": {
+            "en": "No. The figures come from your drawings, the sheet maker and your own records. We supply to SABS 1195, DIN or ISO dimensions with a mill test certificate and dimensional report.",
+            "zh": "不提供。数字来自你的图纸、板材制造商和你自己的记录。我们按SABS 1195、DIN或ISO尺寸供货，并附材质检验证书和尺寸报告。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "related-reading",
+      "heading": {
+        "en": "Related reading",
+        "zh": "相关阅读"
+      },
+      "body": {
+        "en": "<p>For choosing the screw, read <a href=\"/en/industry/roofing-screws-buying-guide/\">the roofing screws buying guide</a>. For high-wind roofs, read <a href=\"/en/industry/roofing-screws-cyclone-wind-uplift-specification-2026/\">the cyclone and wind uplift specification guide</a>. For washers, read <a href=\"/en/industry/roofing-screws-epdm-washer-guide/\">the EPDM washer guide</a>.</p>",
+        "zh": "<p>关于螺钉的选择，请阅读<a href=\"/en/industry/roofing-screws-buying-guide/\">屋面螺钉采购指南</a>。关于高风屋面，请阅读<a href=\"/en/industry/roofing-screws-cyclone-wind-uplift-specification-2026/\">气旋与风揭规格指南</a>。关于垫圈，请阅读<a href=\"/en/industry/roofing-screws-epdm-washer-guide/\">EPDM垫圈指南</a>。</p>"
+      }
+    }
+  ],
+  "relatedProducts": [
+    "roofing-screws",
+    "self-drilling-screws",
+    "washers",
+    "hex-bolts"
+  ],
+  "relatedArticles": [
+    "roofing-screws-buying-guide",
+    "roofing-screws-cyclone-wind-uplift-specification-2026",
+    "roofing-screws-epdm-washer-guide"
+  ],
+  "cta": {
+    "text": {
+      "en": "Working up a roofing takeoff? Send the fastener schedule and we will check it against what we can make and how we would pack it.",
+      "zh": "正在做屋面算量？把紧固件清单发给我们，我们会核对我们能制造什么以及如何包装。"
+    },
+    "buttonText": {
+      "en": "Get a quote",
+      "zh": "获取报价"
+    },
+    "link": "/contact"
+  }
+}
