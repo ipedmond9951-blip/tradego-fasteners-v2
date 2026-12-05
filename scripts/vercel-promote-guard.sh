@@ -29,6 +29,14 @@ LOG="$ROOT/logs/promote-guard.log"
 mkdir -p "$ROOT/logs"
 say() { echo "[promote-guard $(date '+%F %T')] $*" | tee -a "$LOG"; }
 
+# 2026-12-05 加：保留数兜底。裸 push（不经 deploy-flush）不会跑尾部 prune，
+# 12-03→12-05 保留数就从 3 一路漂到 5。这里每 10 分钟顺手收一次，与 promote 同一处兜底。
+maybe_prune() {
+  [ "${SKIP_PRUNE:-0}" = "1" ] && return 0
+  [ -x scripts/vercel-prune.sh ] || return 0
+  bash scripts/vercel-prune.sh --apply 2>&1 | tail -3 | sed "s/^/[promote-guard prune] /" | tee -a "$LOG" >/dev/null
+}
+
 INFO=$(python3 - <<'PY'
 import json, os, sys, time
 sys.path.insert(0, os.path.abspath("scripts"))
@@ -71,6 +79,7 @@ fi
 
 say "最新 READY=$NEW_SHA 域名指向=${CUR_UID:-未知}（部署落地 ${AGE}s）"
 if [ -n "$CUR_UID" ] && [ "$NEW_UID" = "$CUR_UID" ]; then
+  maybe_prune
   exit 0
 fi
 
@@ -94,6 +103,7 @@ fi
 say "🔧 检测到 promote 缺口，切到 $NEW_SHA"
 if bash scripts/vercel-promote.sh --apply 2>&1 | tee -a "$LOG" | tail -6; then
   say "✅ 域名已指向 $NEW_SHA"
+  maybe_prune
   exit 0
 fi
 say "❌ promote 失败"
