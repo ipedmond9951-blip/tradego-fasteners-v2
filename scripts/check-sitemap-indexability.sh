@@ -70,8 +70,10 @@ def plain(s):
 
 thin = 0
 pairs = 0
+thin_pairs = []   # [(slug, loc)] 近空白组合，用于核对"sitemap 是否真的排除了它们"
 for f in glob.glob('content/articles/*.json'):
     a = json.load(open(f, encoding='utf-8'))
+    slug = a.get('slug') or os.path.basename(f)[:-5]
     for loc in ('ar', 'zh', 'ja', 'hi', 'es', 'fr', 'pt', 'ru', 'de'):
         factor = 2 if loc == 'zh' else 1.6 if loc == 'ja' else 1
         total = passed = chars = 0
@@ -91,11 +93,25 @@ for f in glob.glob('content/articles/*.json'):
             # 与 src/lib/articles.ts 的 isThinForLocale 同口径：占比 <20% 且正文 <800 字符才算近空白
             if share < 0.2 and chars < 800:
                 thin += 1
+                thin_pairs.append((str(slug), loc))
 
 print(f'[sitemap-guard] 本地语近空白页: {thin} / {pairs} 个组合')
-if thin > 60:
-    print('[sitemap-guard] ❌ 近空白判定过火（>60），会大面积摘索引并触发 GSC noindex 告警')
+# 2026-12-05 改判据：绝对数量不是违规，**sitemap 里混进近空白页**才是违规。
+# 12-04 起内容管线批量发了 149 篇"英+中，其余语种暂缺"的走廊稿（约 1195 个语种组合），
+# 页面已是 noindex,follow 且 sitemap 已按 isThinForLocale 过滤（线上实测 ar 页 noindex、
+# sitemap 无该 URL）。旧判据"thin>60 即失败"把这种正确的降级判成过火，反而卡住发布。
+# 新判据：逐个核对近空白组合不得出现在 sitemap；数量超阈值只告警。
+locset = set(locs)
+leak = []
+for slug, loc in thin_pairs:
+    needle = f'/{loc}/industry/{slug}/'
+    if any(needle in u for u in locset):
+        leak.append(needle)
+if leak:
+    print(f'[sitemap-guard] ❌ {len(leak)} 个近空白页仍在 sitemap 里（应 noindex 且不提交），例如：{leak[:5]}')
     fail = True
+elif thin > 60:
+    print(f'[sitemap-guard] ⚠️  近空白组合 {thin} 个（均为单语稿的降级语种），已全部排除在 sitemap 外 —— 只告警不阻断')
 sys.exit(1 if fail else 0)
 PY
 
