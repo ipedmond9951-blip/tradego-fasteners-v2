@@ -51,6 +51,19 @@ for k in KEY:
     if k not in cur: continue
     c=num(cur[k]); p=num(prev_metrics.get(k,0))
     lines.append("| %s | %s | %s |" % (k, cur[k], ("%+.0f" % (c-p)) if days>=2 else "-"))
-open(watch,"w").write("\n".join(lines)+"\n")
+# 2026-12-05: 整文件重写会冲掉审计留痕（12-04 就发生过）。保留 "## 审计留痕" 以下内容。
+tail=""
+try:
+    old=open(watch,encoding="utf-8").read()
+    MARK="## 审计留痕"
+    if MARK in old:
+        tail=old[old.index(MARK):]
+except Exception:
+    pass
+body="\n".join(lines)+"\n"
+if not tail:
+    tail="\n## 审计留痕（append-only，脚本勿覆盖）\n"
+body=body+"\n"+tail.rstrip("\n")+"\n"
+open(watch,"w",encoding="utf-8").write(body)
 print("\n".join(lines))
 PY
