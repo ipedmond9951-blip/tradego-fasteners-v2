@@ -2,6 +2,19 @@
   "_comment": "外链资产发现源。indexnow 段只出现在我们自己能放 key 文件的域名上；第三方平台一律不配置，脚本会标注 n/a。",
   "sources": [
     {
+      "id": "ghpages-notes",
+      "platform": "GitHub Pages",
+      "discover": "sitemap",
+      "url": "https://ipedmond9951-blip.github.io/fastener-standards-notes/sitemap.xml",
+      "expect": "link",
+      "note": "2026-12-07 新建的第二个 Pages 站（Fastener Standards Notes），四条标准笔记 + 首页",
+      "indexnow": {
+        "host": "ipedmond9951-blip.github.io",
+        "key": "284e7150cc184e80a57a7ccaab698dbe",
+        "keyLocation": "https://ipedmond9951-blip.github.io/fastener-standards-notes/284e7150cc184e80a57a7ccaab698dbe.txt"
+      }
+    },
+    {
       "id": "ghpages",
       "platform": "GitHub Pages",
       "discover": "sitemap",

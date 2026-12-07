@@ -329,3 +329,24 @@
 - WordPress.com：cookie + `X-WP-Nonce` 只能读（`/pages` GET 200），写全 401（`rest_cannot_edit` / `rest_cannot_create` / `/settings` 401）；`/templates`、`/menus` 同样 401。改内容只能走 wp-admin 界面，而区块钱包编辑器在自动化下 canvas 不可读（`document.body` 为空、快照只有 root）。
 - Made-in-China：登录页填值成功但点击零请求（React 静默拦截），且 Mac 出口固定洛杉矶，中国注册地平台用美国 IP 登录有 fraudwatch 停号风险 —— 不做。
 - Issuu：文档页加链属付费档能力；发布者主页已有链，无需再动。
+
+### 2026-12-07 夜 MIC 登录打通 + 新增第二个 GitHub Pages 站
+
+**MIC 之前判断错了**：不是「登录被拦」，是登录页被一层 `<div class="ft-modal-backdrop">`（z-index 3500、全屏、空内容）盖住，所有 pointer 点击都落在遮罩上，所以「填值成功但点不动」。真实链路是：
+
+1. 邮箱页点 Continue 时页面其实发了 `GET //login.made-in-china.com/api/buyer/auth/login/prepare?account=...`，返回 `code 13001005 — This email address is already associated with a supplier account`，本应弹「Sign in to your supplier account?」确认框；弹窗渲染在 body 末端的一个独立容器里，`.ft-modal-root` 是空的，所以之前查错地方。
+2. 走确认框里的 Sign in → 落到 `//login.made-in-china.com/sign-in/?switchLan=1&email=...` 的**中文「密码登录」老表单**（`logonInfo.logUserName` / `logonInfo.logPassword` / 按钮「登录」）。
+3. 用 `sales@mail.tradego-fasteners.com` + `TgFast2026MIc7q` 提交，直接进 `membercenter.made-in-china.com`，右上角 Zhang Ming。**登录可用，美国出口没触发风控。**
+
+**更正一条旧结论**：MIC 后台「企业官网」字段**是有的、而且早就填好了** —— `https://www.tradego-fasteners.com`。不是「免费档没有网站字段」。真实情况是免费档**公开展厅页不渲染这个字段**（展厅 HTML 里 `tradego-fasteners` 出现 0 次，也没有 Website 字样），所以外链巡检看到的「0 链」是平台展示策略，不是漏填。公司信息完善度 64%，缺的是合作工厂生产信息/贸易信息这类展示项，补了也不会让官网变成可点链接。
+
+**新增外链资产：`ipedmond9951-blip.github.io/fastener-standards-notes/`**
+
+- 独立仓库 `ipedmond9951-blip/fastener-standards-notes`（public，Pages 分支 main/根目录），5 个页面：首页 + 干壁钉尺寸（EN 14566 / DIN 18182-2）、自钻钉尖型（TEK No.1–5 钻穿能力）、IBR 伞头钉（SABS 1195 + 涂层）、锚栓埋深/边距/扭矩。
+- 每页 4–7 条 dofollow 指向官网品类页与 fastener-spec-sheets，**合计 23 条 dofollow**，全部 `<a>` 无 rel=nofollow。
+- 已提交 IndexNow（`api.indexnow.org` 202；key 文件放在新站根目录），sitemap/robots 齐备。
+- `scripts/offsite/sources.json` 新增源 `ghpages-notes`（sitemap 发现 + indexnow 配置），巡检已自动纳入。
+
+**巡检新基线（2026-12-07 22:08 CST，完整跑）**：31 页 = dofollow 21 页 / **89 条**（新站 5 页 23 条 + 原 Pages 12 页 53 条 + Google Sites 2 页 9 条 + WP 2 篇 4 条）+ nofollow 5 页 + 设计要求不放链 3 + 平台拦抓取 2；缺链/死链/占位/回归/告警全 0。
+
+**其他平台可行性实测（省得下次重跑）**：Google 登录在 ego 里卡在账号选择页「Loading」不动（Blogger、Scribd 这类 Google 系全部走不通，本机也没有 Google 密码存档）；GitHub 浏览器未登录（但 `gh` CLI 有 repo 权限，建站推送可用）；Cylex 直接 403；Hotfrog 的 add-your-business 已 404；Brownbook 可访问但需邮箱验证。
