@@ -303,3 +303,29 @@
 新鲜跑了一次 `pipeline.py --dry-run`：25 页，**dofollow 正常 16 页 / 66 条**（GH Pages 12 页 53 条，其中 threaded-rods、welding-electrodes、surface-finishes 为本周新增；Google Sites 2 页 9 条；WordPress.com 2 篇 4 条），Telegra.ph 4 页 19 条全 nofollow，缺链 3（Issuu 文档页 / Made-in-China 展厅 / WP 首页），被拦 2（Medium 403，WAF）。
 
 **运维坑**：`~/Library/LaunchAgents/com.tradego.offsite-guard.plist` 被改名成 `.disabled`，日巡检从 12-02 起停了 5 天，没有任何报错。已复制回正式名并 `launchctl load -w`，`launchctl list` 可见该任务在册。以后发现 state.json 的 last_seen 断档，先查 plist 是否被禁用。
+
+### 2026-12-07 夜 四个「缺链」问题结案：3 个是监测口径误判，1 个是平台免费档硬限制
+
+逐页取证后的结论（不是猜，是逐页实测）：
+
+| 页面 | 表面现象 | 实测真相 | 处理 |
+|---|---|---|---|
+| Issuu 文档页 | HTTP 200，正文 0 链 | 免费档出版物描述不能加超链接；**发布者主页 `issuu.com/tradegofasteners` 带链** | 主页纳入监测，文档页标 `expect=index` |
+| Made-in-China 展厅 | HTTP 200，0 链 | 免费档展厅没有 company website 字段，页面本身正常 | 标 `expect=index`，补链需付费档 |
+| WordPress.com 首页 | HTTP 200，0 链 | 首页是 Assembler 区块主题的文章索引，天然不放链；两篇文章各 2 条 dofollow | 首页标 `expect=index`，只监测文章页 |
+| Medium 两页 | curl 403 | 平台 WAF 拦无 cookie 抓取；**浏览器已登录实测正文有 3 条官网链**（`rel="ugc nofollow"`） | 标 `expect=blocked`，判 `ok-unverifiable`，不再算故障 |
+
+**改了什么（`scripts/offsite/pipeline.py` + `sources.json`）**
+
+- 源配置新增 `expect` / `expect_by_url`，取值 `link`（默认）/`index`（天然不放链）/`blocked`（平台拦抓取）。
+- 判定新增 `ok-nolink-by-design`、`ok-unverifiable`，并保留 `raw_verdict` 便于追溯；日报表格会显示 `ok-…（raw no-link）`。
+- 汇总行增加「设计要求不放链 / 平台拦抓取」两项；「需要人工处理的页面」只收真正该修的 `no-link / dead / unreachable / placeholder`。
+- 清掉空的 `telegra` 源（只剩 `telegra-ph` 四条页面），告警归零。
+
+**新基线（2026-12-07 21:40 CST，--dry-run）**：26 页 = dofollow 16 页/66 条（GH Pages 12 页 53 条、Google Sites 2 页 9 条、WP 2 篇 4 条）+ nofollow 5 页（Telegra.ph 4 页 19 条 + Issuu 主页 1 条）+ 设计要求不放链 3 + 平台拦抓取 2。**缺链 0、死链 0、占位 0、被拦告警 0、回归 0、告警 0。**
+
+**仍未打通的写入口（留给以后，不必再试同一路径）**
+
+- WordPress.com：cookie + `X-WP-Nonce` 只能读（`/pages` GET 200），写全 401（`rest_cannot_edit` / `rest_cannot_create` / `/settings` 401）；`/templates`、`/menus` 同样 401。改内容只能走 wp-admin 界面，而区块钱包编辑器在自动化下 canvas 不可读（`document.body` 为空、快照只有 root）。
+- Made-in-China：登录页填值成功但点击零请求（React 静默拦截），且 Mac 出口固定洛杉矶，中国注册地平台用美国 IP 登录有 fraudwatch 停号风险 —— 不做。
+- Issuu：文档页加链属付费档能力；发布者主页已有链，无需再动。

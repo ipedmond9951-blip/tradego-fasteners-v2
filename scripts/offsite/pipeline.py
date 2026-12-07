@@ -291,6 +291,19 @@ def run(dry_run=False):
             else:
                 verdict = "ok-nofollow"
 
+            raw_verdict = verdict
+            # 每条源可声明「这一页本来就不该带链」或「这一页平台侧拿不到」：
+            #   expect="link"    默认，页面必须带至少一条指向官网的链接
+            #   expect="index"   列表/首页/免费档展厅，天然不放链，缺链不算故障
+            #   expect="blocked" 平台 WAF 拦抓取，只能用 feed/人工取证，被拦不算故障
+            expect = src.get("expect_by_url", {}).get(url, src.get("expect", "link"))
+            if expect == "index" and verdict == "no-link":
+                verdict = "ok-nolink-by-design"
+            elif expect == "blocked" and (
+                verdict == "blocked" or verdict.startswith("http-4") or verdict == "unreachable"
+            ):
+                verdict = "ok-unverifiable"
+
             prev = state.get(url, {})
             is_new = "first_seen" not in prev
             first_seen = prev.get("first_seen", today)
@@ -299,8 +312,12 @@ def run(dry_run=False):
             prev_status = prev.get("status", "")
             regressed = bool(prev_status.startswith("ok") and not verdict.startswith("ok"))
             note = ""
-            if verdict == "blocked" and url in feed_counts:
+            if raw_verdict == "blocked" and url in feed_counts:
                 note = f"feed-refs={feed_counts[url]}"
+            if verdict == "ok-nolink-by-design":
+                note = "expect=index：该页天然不放链，缺链不计故障"
+            elif verdict == "ok-unverifiable":
+                note = f"expect=blocked：平台拦抓取（raw={raw_verdict}）"
 
             ping = "-"
             if not is_new:
@@ -322,6 +339,8 @@ def run(dry_run=False):
                 "last_seen": today,
                 "last_ok": today if verdict.startswith("ok") else prev.get("last_ok", ""),
                 "status": verdict,
+                "raw_status": raw_verdict,
+                "expect": expect,
                 "http": status,
                 "links": len(links),
                 "dofollow": len(dofollow),
@@ -332,7 +351,7 @@ def run(dry_run=False):
                 "platform": platform, "url": url, "http": status, "verdict": verdict,
                 "links": len(links), "dofollow": len(dofollow), "new": is_new,
                 "ping": ping, "ms": ms, "ua": ua_used,
-                "regressed": regressed, "note": note,
+                "regressed": regressed, "note": note, "raw_verdict": raw_verdict,
             })
 
     # ---- GSC：查这些落地页在 Google 那边到底收录没 ----
@@ -360,6 +379,8 @@ def run(dry_run=False):
         "ok_dofollow": sum(1 for r in rows if r["verdict"] == "ok-dofollow"),
         "ok_nofollow": sum(1 for r in rows if r["verdict"] == "ok-nofollow"),
         "no_link": sum(1 for r in rows if r["verdict"] == "no-link"),
+        "ok_nolink_by_design": sum(1 for r in rows if r["verdict"] == "ok-nolink-by-design"),
+        "ok_unverifiable": sum(1 for r in rows if r["verdict"] == "ok-unverifiable"),
         "dead": sum(1 for r in rows if r["verdict"] == "dead"),
         "blocked": sum(1 for r in rows if r["verdict"] == "blocked"),
         "placeholder": sum(1 for r in rows if r["verdict"] == "placeholder"),
@@ -396,13 +417,16 @@ def run(dry_run=False):
     md.append(f"共 {summary['pages']} 个页面：dofollow 正常 {summary['ok_dofollow']}，"
               f"nofollow {summary['ok_nofollow']}，缺链 {summary['no_link']}，"
               f"死链 {summary['dead']}，占位页 {summary['placeholder']}，被拦 {summary['blocked']}，"
+              f"设计要求不放链 {summary['ok_nolink_by_design']}，平台拦抓取 {summary['ok_unverifiable']}，"
               f"新增 {summary['new']}，回归 {summary['regressed']}。")
     md.append("")
     md.append("| 平台 | 页面 | HTTP | 判定 | 外链 | dofollow | 新 | 回归 | ping |")
     md.append("|---|---|---|---|---|---|---|---|---|")
     for r in sorted(rows, key=lambda x: (x["verdict"] != "ok-dofollow", x["platform"])):
         short = r["url"].replace("https://", "")[:64]
-        md.append(f"| {r['platform']} | {short} | {r['http']} | {r['verdict']} | "
+        vcell = r["verdict"] if r.get("raw_verdict", r["verdict"]) == r["verdict"] \
+            else f"{r['verdict']}（raw {r['raw_verdict']}）"
+        md.append(f"| {r['platform']} | {short} | {r['http']} | {vcell} | "
                   f"{r['links']} | {r['dofollow']} | {'NEW' if r['new'] else ''} | "
                   f"{'⚠' if r['regressed'] else ''} | {r['ping']} |")
     notes = [r for r in rows if r["note"]]

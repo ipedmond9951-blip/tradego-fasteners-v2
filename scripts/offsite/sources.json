@@ -16,13 +16,21 @@
       "id": "wordpress",
       "platform": "WordPress.com",
       "discover": "rss",
-      "url": "https://tradegofasteners.wordpress.com/feed/"
+      "url": "https://tradegofasteners.wordpress.com/feed/",
+      "expect": "link",
+      "note": "RSS 只发现文章页；博客首页是 Assembler 区块主题索引，天然不放链，不监测",
+      "expect_by_url": {
+        "https://tradegofasteners.wordpress.com": "index",
+        "https://tradegofasteners.wordpress.com/": "index"
+      }
     },
     {
       "id": "medium",
       "platform": "Medium",
       "discover": "rss",
-      "url": "https://medium.com/feed/@ipedmond9951"
+      "url": "https://medium.com/feed/@ipedmond9951",
+      "expect": "blocked",
+      "note": "Medium 对无 cookie 抓取返回 403，只能靠 feed/浏览器人工取证"
     },
     {
       "id": "googlesites",
@@ -35,8 +43,14 @@
       "platform": "Issuu",
       "discover": "static",
       "urls": [
-        "https://issuu.com/tradegofasteners/docs/tradego_fasteners_construction_fastener_catalogu"
-      ]
+        "https://issuu.com/tradegofasteners/docs/tradego_fasteners_construction_fastener_catalogu",
+        "https://issuu.com/tradegofasteners"
+      ],
+      "expect": "link",
+      "note": "文档页本体不带链（免费档描述不可加链接），发布者主页带 2 条；两页都监测",
+      "expect_by_url": {
+        "https://issuu.com/tradegofasteners/docs/tradego_fasteners_construction_fastener_catalogu": "index"
+      }
     },
     {
       "id": "mic",
@@ -44,13 +58,9 @@
       "discover": "static",
       "urls": [
         "https://www.made-in-china.com/showroom/565e1fe4e5ab4b5e"
-      ]
-    },
-    {
-      "id": "telegra",
-      "platform": "Telegra.ph",
-      "discover": "static",
-      "urls": []
+      ],
+      "expect": "index",
+      "note": "免费档展厅页无 company website 字段，页面在即达标；补链需付费档"
     },
     {
       "id": "telegra-ph",
