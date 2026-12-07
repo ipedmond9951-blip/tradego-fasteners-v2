@@ -379,3 +379,12 @@ GEO 和 SEO 的差别在于：SEO 求「被爬到、被排上」，GEO 求「被
 - 两轮下来孤儿 **30 → 20**（19 条入站链，只改 `relatedArticles`，正文与标题零改动，逐篇 diff 核过）。
 - **数据契约坑**：`keywords` 字段在不同篇里是**字符串**或**数组**两种形态（`agrifastener-water-infrastructure` 是字符串）。按 list 处理会静默丢词，匹配率虚低（第一轮只找到 9 条，修正后同条件找到 19 条）。
 - 剩下 20 篇不再自动挂：候选宿主的"共享词"多为模板样板词（control / inspection / third party / shipment / standards），自动挂会造出 `railway-track` 挂到 `rural-electrification` 这种明显错的链接。已出 `docs/orphan-backlog-2026-1125.csv`（17 篇给候选宿主待人工确认、3 篇无可信候选 → 重写或评估下线）。
+
+## 2026-12-07 新增欠账（博查周报三篇）
+
+- `china-fastener-exports-2026-q3-data-buyer-guide`
+- `south-africa-fastener-anti-dumping-2027-reroute`
+- `saudi-arabia-2027-budget-fastener-demand`
+
+三篇的 `faq` 小节只有 en/zh 原生问答（各 3 条），heading 也只有 en/zh；
+其余八语种（es/fr/pt/ar/ru/ja/de/hi）不渲染该节。补译时按 `sections[].faqItems[].q/a` 的语种字典写入，写完跑 `python3 scripts/content_gate.py --slug <slug>`。

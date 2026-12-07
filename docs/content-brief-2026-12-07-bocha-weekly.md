@@ -110,6 +110,7 @@
 
 ## 五、未做与风险
 
-- **未推送部署**：三篇只到本地 Git 提交，`git push` 会触发 Vercel 构建；Vercel 额度与旧部署清理仍是待办项，等确认后一起推。
-- 三篇的 `sections[].heading` 只做了 en/zh，其余八语种走 en 回退，闸门记为 WARN（与存量文章一致）。
+- **已上线（2026-12-07 20:2x）**：提交 `ab9096e0` 已 push，Vercel 生产部署 `dpl_9goY4mSZvzCHJnm1616pupGsRbab` READY，三个生产域名（`tradego-fasteners.com` / `www` / `.vercel.app`）已由 `scripts/vercel-promote.sh --apply` 校验指向该部署，三篇 `/en/industry/<slug>/` 线上 200。踩坑记录：push 后只拿到 `git-main` 别名，域名仍钉在旧部署（新 slug 404），必须跑 promote 才算上线；deployment URL 有 SSO 保护，只能打生产域名验收。
+- **FAQ 结构已修**：初版把问答写在顶层 `article.faq`，而渲染层只读 `sections[].faqItems`，导致线上 200 但 `FAQPage` schema 缺失、FAQ 区不显示；已用 `scripts/fix-faq-sections-20261207.py` 转成 `sections[].faqItems`（en/zh 双语），三篇重跑闸门 0 BLOCK。
+- 三篇的 `sections[].heading` 与 FAQ 问答只做了 en/zh，其余八语种按渲染层既有策略整节回退/隐藏，闸门记为 WARN（与存量文章一致），列入 `docs/FAQ-LOCALIZATION-BACKLOG.md` 欠账。
 - 社媒文案未做平台账号登录与发布，只出到可复制粘贴的程度。

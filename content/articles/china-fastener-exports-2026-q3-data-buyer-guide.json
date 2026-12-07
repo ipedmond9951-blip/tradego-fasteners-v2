@@ -181,6 +181,45 @@
       }
     },
     {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Is the 7.72% growth a price effect or a volume effect?",
+            "zh": "7.72% 的增长是价格因素还是数量因素？"
+          },
+          "a": {
+            "en": "Mostly price and mix. Volume grew 3.82% and the average unit price rose 3.76%, so roughly half of the value growth comes from shipping more tonnes and half from earning more per tonne.",
+            "zh": "主要是价格与结构。数量增长 3.82%，平均单价上涨 3.76%，所以金额增长大约一半来自多出货，一半来自每吨卖得更贵。"
+          }
+        },
+        {
+          "q": {
+            "en": "Which HS subheading should appear on the invoice?",
+            "zh": "发票上应该写哪个 HS 子目？"
+          },
+          "a": {
+            "en": "Name the subheading inside 7318 that matches the product: 7318.14 for self-tapping and self-drilling screws, 7318.15 for other screws and bolts, 7318.16 for nuts, 7318.22 for washers. Adding property class and coating removes most reclassification risk.",
+            "zh": "写 7318 下与实际产品一致的子目：自攻与自钻螺钉用 7318.14，其他螺钉与螺栓用 7318.15，螺母 7318.16，垫圈 7318.22。加上性能等级与表面处理，可以消掉大部分归类争议。"
+          }
+        },
+        {
+          "q": {
+            "en": "How long should a standard fastener order take in 2027?",
+            "zh": "2027 年一笔常规紧固件订单要多久？"
+          },
+          "a": {
+            "en": "Plan on 25–35 days production after drawing approval plus 20–35 days sea freight to most African and Middle Eastern ports. Anything quoted under three weeks is stock or an optimistic promise.",
+            "zh": "按图纸确认后 25–35 天生产，加上海运到非洲与中东主要港口 20–35 天来排。任何三周以内的交期，要么是现货，要么是过于乐观的承诺。"
+          }
+        }
+      ]
+    },
+    {
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
@@ -190,20 +229,6 @@
         "en": "<p>Continue with our guide to <a href=\"/en/industry/south-africa-fastener-anti-dumping-2027-reroute\">South Africa's 109.59% provisional anti-dumping duty</a>, the <a href=\"/en/industry/saudi-arabia-2027-budget-fastener-demand\">Saudi 2027 budget and where fastener demand lands</a>, and our reference on <a href=\"/en/industry/bolt-grade-markings-guide\">reading bolt grade markings</a>.</p>",
         "zh": "<p>延伸阅读：<a href=\"/zh/industry/south-africa-fastener-anti-dumping-2027-reroute\">南非109.59%临时反倾销税应对</a>、<a href=\"/zh/industry/saudi-arabia-2027-budget-fastener-demand\">沙特2027预算与紧固件需求落点</a>，以及<a href=\"/zh/industry/bolt-grade-markings-guide\">螺栓等级标记怎么看</a>。</p>"
       }
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is the 7.72% growth a price effect or a volume effect?",
-      "a": "Mostly price and mix. Volume grew 3.82% and the average unit price rose 3.76%, so roughly half of the value growth comes from shipping more tonnes and half from earning more per tonne."
-    },
-    {
-      "q": "Which HS subheading should appear on the invoice?",
-      "a": "Name the subheading inside 7318 that matches the product: 7318.14 for self-tapping and self-drilling screws, 7318.15 for other screws and bolts, 7318.16 for nuts, 7318.22 for washers. Adding property class and coating removes most reclassification risk."
-    },
-    {
-      "q": "How long should a standard fastener order take in 2027?",
-      "a": "Plan on 25–35 days production after drawing approval plus 20–35 days sea freight to most African and Middle Eastern ports. Anything quoted under three weeks is stock or an optimistic promise."
     }
   ],
   "relatedArticles": [

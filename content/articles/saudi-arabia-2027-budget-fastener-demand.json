@@ -192,6 +192,45 @@
       }
     },
     {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Does the 2027 budget mean more fastener demand in 2027 itself?",
+            "zh": "2027 年预算是否意味着 2027 年当年就有更多紧固件需求？"
+          },
+          "a": {
+            "en": "Partly. Budgeted expenditure is committed in 2027, but fastener orders follow fabrication and construction schedules, so the pull arrives 3–12 months after the spend is booked, with structural bolting earliest and fit-out screws latest.",
+            "zh": "只是一部分。预算支出在 2027 年列支，但紧固件订单跟随钢构与施工进度，通常滞后 3–12 个月，结构螺栓最早、装修螺钉最晚。"
+          }
+        },
+        {
+          "q": {
+            "en": "Do fasteners need SASO certification to enter Saudi Arabia?",
+            "zh": "紧固件进入沙特需要 SASO 认证吗？"
+          },
+          "a": {
+            "en": "Regulated fastener categories require SASO conformity declared through SABER, with a product certificate of conformity and a shipment certificate per consignment. The product certificate is issued against accredited laboratory reports and cannot be created after shipment.",
+            "zh": "受监管的紧固件类别需要通过 SABER 申报 SASO 符合性，需要产品符合性证书，以及每批货的装运证书。产品证书依据认可实验室报告签发，出货后补不出来。"
+          }
+        },
+        {
+          "q": {
+            "en": "What lead time should a Saudi project buyer plan for?",
+            "zh": "沙特项目采购方应该预留多长交期？"
+          },
+          "a": {
+            "en": "Allow 25–35 days production after drawing approval, 22–32 days sea transit, and 3–7 working days clearance with clean documents, plus a 10–14 day buffer before site need.",
+            "zh": "预留图纸确认后 25–35 天生产、22–32 天海运，加上单据齐全时 3–7 个工作日清关，再留 10–14 天缓冲到工地用料。"
+          }
+        }
+      ]
+    },
+    {
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
@@ -201,20 +240,6 @@
         "en": "<p>Read next: <a href=\"/en/industry/china-fastener-exports-2026-q3-data-buyer-guide\">China's 2026 Q1–Q3 fastener export data</a>, <a href=\"/en/industry/south-africa-fastener-anti-dumping-2027-reroute\">South Africa's provisional anti-dumping duty</a>, and <a href=\"/en/industry/bolt-grade-markings-guide\">how to read bolt grade markings</a>.</p>",
         "zh": "<p>延伸阅读：<a href=\"/zh/industry/china-fastener-exports-2026-q3-data-buyer-guide\">2026年前三季度中国紧固件出口数据</a>、<a href=\"/zh/industry/south-africa-fastener-anti-dumping-2027-reroute\">南非临时反倾销税</a>、<a href=\"/zh/industry/bolt-grade-markings-guide\">螺栓等级标记怎么看</a>。</p>"
       }
-    }
-  ],
-  "faq": [
-    {
-      "q": "Does the 2027 budget mean more fastener demand in 2027 itself?",
-      "a": "Partly. Budgeted expenditure is committed in 2027, but fastener orders follow fabrication and construction schedules, so the pull arrives 3–12 months after the spend is booked, with structural bolting earliest and fit-out screws latest."
-    },
-    {
-      "q": "Do fasteners need SASO certification to enter Saudi Arabia?",
-      "a": "Regulated fastener categories require SASO conformity declared through SABER, with a product certificate of conformity and a shipment certificate per consignment. The product certificate is issued against accredited laboratory reports and cannot be created after shipment."
-    },
-    {
-      "q": "What lead time should a Saudi project buyer plan for?",
-      "a": "Allow 25–35 days production after drawing approval, 22–32 days sea transit, and 3–7 working days clearance with clean documents, plus a 10–14 day buffer before site need."
     }
   ],
   "relatedArticles": [

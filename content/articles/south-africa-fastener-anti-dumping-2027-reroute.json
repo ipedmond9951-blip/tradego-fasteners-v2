@@ -187,6 +187,45 @@
       }
     },
     {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Is the 109.59% duty already in force or still proposed?",
+            "zh": "109.59% 的关税已经生效，还是仍处提案阶段？"
+          },
+          "a": {
+            "en": "It is in force as a provisional measure collected from 5 November 2026 and running to 29 April 2027. The final determination has not been published, so the rate can be confirmed, reduced or withdrawn.",
+            "zh": "已作为临时措施生效，自 2026 年 11 月 5 日起征收，执行到 2027 年 4 月 29 日。终裁尚未公布，税率可能被确认、下调或撤销。"
+          }
+        },
+        {
+          "q": {
+            "en": "Does the duty apply in Botswana, Namibia, Lesotho and Eswatini?",
+            "zh": "该关税在博茨瓦纳、纳米比亚、莱索托和斯威士兰也适用吗？"
+          },
+          "a": {
+            "en": "Yes. The measures apply across the SACU customs union, so clearing the same goods in another member state does not avoid the duty; only the freight and clearance route change.",
+            "zh": "适用。措施覆盖整个 SACU 关税同盟，在另一成员国清关并不能规避关税，只是改变了运输与清关路径。"
+          }
+        },
+        {
+          "q": {
+            "en": "Can a supplier simply re-route the container through a third country?",
+            "zh": "供应商能不能把集装箱改从第三国转运？"
+          },
+          "a": {
+            "en": "No. Transhipment does not change origin, and SACU customs tests substantial transformation. A false origin declaration exposes the importer of record to penalties and detention, not the exporter.",
+            "zh": "不能。转运不改变原产地，SACU 海关会测试实质性改变。虚假原产地申报的风险落在进口记录人身上，是罚款与扣货，不是出口商。"
+          }
+        }
+      ]
+    },
+    {
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
@@ -196,20 +235,6 @@
         "en": "<p>Read next: <a href=\"/en/industry/china-fastener-exports-2026-q3-data-buyer-guide\">China's 2026 Q1–Q3 fastener export data</a>, <a href=\"/en/industry/bolt-grade-markings-guide\">how to read bolt grade markings</a>, and <a href=\"/en/industry/bolt-tightening-torque-guide\">tightening torque for structural bolts</a>.</p>",
         "zh": "<p>延伸阅读：<a href=\"/zh/industry/china-fastener-exports-2026-q3-data-buyer-guide\">2026年前三季度中国紧固件出口数据</a>、<a href=\"/zh/industry/bolt-grade-markings-guide\">螺栓等级标记怎么看</a>、<a href=\"/zh/industry/bolt-tightening-torque-guide\">结构螺栓拧紧扭矩</a>。</p>"
       }
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is the 109.59% duty already in force or still proposed?",
-      "a": "It is in force as a provisional measure collected from 5 November 2026 and running to 29 April 2027. The final determination has not been published, so the rate can be confirmed, reduced or withdrawn."
-    },
-    {
-      "q": "Does the duty apply in Botswana, Namibia, Lesotho and Eswatini?",
-      "a": "Yes. The measures apply across the SACU customs union, so clearing the same goods in another member state does not avoid the duty; only the freight and clearance route change."
-    },
-    {
-      "q": "Can a supplier simply re-route the container through a third country?",
-      "a": "No. Transhipment does not change origin, and SACU customs tests substantial transformation. A false origin declaration exposes the importer of record to penalties and detention, not the exporter."
     }
   ],
   "relatedArticles": [
