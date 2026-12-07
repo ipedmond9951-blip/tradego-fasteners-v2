@@ -350,3 +350,13 @@
 **巡检新基线（2026-12-07 22:08 CST，完整跑）**：31 页 = dofollow 21 页 / **89 条**（新站 5 页 23 条 + 原 Pages 12 页 53 条 + Google Sites 2 页 9 条 + WP 2 篇 4 条）+ nofollow 5 页 + 设计要求不放链 3 + 平台拦抓取 2；缺链/死链/占位/回归/告警全 0。
 
 **其他平台可行性实测（省得下次重跑）**：Google 登录在 ego 里卡在账号选择页「Loading」不动（Blogger、Scribd 这类 Google 系全部走不通，本机也没有 Google 密码存档）；GitHub 浏览器未登录（但 `gh` CLI 有 repo 权限，建站推送可用）；Cylex 直接 403；Hotfrog 的 add-your-business 已 404；Brownbook 可访问但需邮箱验证。
+
+### 2026-12-07 深夜 新增 Substack 刊物（进行中，卡在发布）
+
+**已建**：Substack 刊物 `fastenerspecnotes.substack.com`，显示名 Fastener Spec Notes，作者 byline「Edmond Zhang · TradeGo」，简介「standards, coatings and export notes from a factory in Shandong」。注册走邮箱 `ipedmond9951@gmail.com`（Gmail CLI 已认证此号，可读验证码），注册过程中 reCAPTCHA 勾选一次通过。
+
+**已成稿**：约 800 词长文《Fastener spec notes: the numbers that decide whether a fixing holds》，四节（干壁钉尺寸/自钻钉尖型/IBR 伞头钉/锚栓埋深）+ 收尾公司段，正文含 **10 条外链**（官网首页、drywall-screws、self-drilling-screws、ibr-nails、anchor-bolts、bolts-nuts 各 1，配 fastener-standards-notes 四个笔记页）。草稿 id `228254757`，正文 8017 字符，编辑器内已核对渲染正常（标题/列表/链接都在）。
+
+**卡点**：点发布被平台拦 `{"type":"reauthentication_required","error":"For your security, please sign out and sign back in to do this."}`（API 与 UI 两条路同样拦）。按要求登出准备重登时，**Mac 出境链路整体中断**（路由侧代理掉了，github/google/substack 全部超时，仅国内站点通）。临时用 `~/AgentOps/proxy/share/la-mihomo.yaml` 起本地 mihomo（`127.0.0.1:7890`，出口仍是 67.216.193.185）恢复 curl 出境，但 **ego 浏览器不走这个本地代理**，所以浏览器侧重登做不了；系统代理需要管理员权限，本机无免密 sudo。
+
+**下次续做（网络恢复后 5 分钟）**：浏览器能出网时 → 打开 `substack.com/signin` 用邮箱验证码重登 → 进 `fastenerspecnotes.substack.com/publish/post/228254757` → Continue → Send to everyone now。发布后再验 `rel` 是否 dofollow，并加入 sources.json。**注意**：刊物在首篇发布前 `/sign-in` 是 404，属正常（未上线状态）。
