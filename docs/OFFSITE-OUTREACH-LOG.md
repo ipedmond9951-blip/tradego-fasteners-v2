@@ -297,3 +297,9 @@
 - 资料页的国家不是下拉框，是只读文本：`<div class="country-readonly-field">Hong Kong</div>`，旁边帮助文案原文 *"Country is based on your company profile and cannot be changed here."*
 - **电话前缀由国家强制派生**：把 `edit_member[phone]` 改成 `+86-15963409951` 并点 Save，回读仍是 `+852-15963409951`。此前记录的"电话已改 +86"实际会被系统按 HK 回写，口径以 `+852` 为准（真实号码仍是 159 6340 9951）。
 - 结论：免费档内无前端路径把 HK 改成 CN。要 CN 只有两条路——① 用 CN 重新注册一个公司号（需新邮箱、15 款产品重录、会被判重复账号）；② 找平台客服改档案国家（用户此前已决定不发这类信）。**建议维持现状**，HK 主体在 B2B 语境里通常被读作贸易窗口，配合资料页 Shandong/Shouguang 地址与"20 年生产"叙述，不构成硬伤。
+
+### 2026-12-07 外链复检 + 巡检任务恢复
+
+新鲜跑了一次 `pipeline.py --dry-run`：25 页，**dofollow 正常 16 页 / 66 条**（GH Pages 12 页 53 条，其中 threaded-rods、welding-electrodes、surface-finishes 为本周新增；Google Sites 2 页 9 条；WordPress.com 2 篇 4 条），Telegra.ph 4 页 19 条全 nofollow，缺链 3（Issuu 文档页 / Made-in-China 展厅 / WP 首页），被拦 2（Medium 403，WAF）。
+
+**运维坑**：`~/Library/LaunchAgents/com.tradego.offsite-guard.plist` 被改名成 `.disabled`，日巡检从 12-02 起停了 5 天，没有任何报错。已复制回正式名并 `launchctl load -w`，`launchctl list` 可见该任务在册。以后发现 state.json 的 last_seen 断档，先查 plist 是否被禁用。
