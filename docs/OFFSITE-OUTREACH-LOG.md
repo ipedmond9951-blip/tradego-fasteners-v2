@@ -360,3 +360,11 @@
 **卡点**：点发布被平台拦 `{"type":"reauthentication_required","error":"For your security, please sign out and sign back in to do this."}`（API 与 UI 两条路同样拦）。按要求登出准备重登时，**Mac 出境链路整体中断**（路由侧代理掉了，github/google/substack 全部超时，仅国内站点通）。临时用 `~/AgentOps/proxy/share/la-mihomo.yaml` 起本地 mihomo（`127.0.0.1:7890`，出口仍是 67.216.193.185）恢复 curl 出境，但 **ego 浏览器不走这个本地代理**，所以浏览器侧重登做不了；系统代理需要管理员权限，本机无免密 sudo。
 
 **下次续做（网络恢复后 5 分钟）**：浏览器能出网时 → 打开 `substack.com/signin` 用邮箱验证码重登 → 进 `fastenerspecnotes.substack.com/publish/post/228254757` → Continue → Send to everyone now。发布后再验 `rel` 是否 dofollow，并加入 sources.json。**注意**：刊物在首篇发布前 `/sign-in` 是 404，属正常（未上线状态）。
+
+**续做结果（2026-12-07 23:2x，网络恢复后）**：Substack 已登回（邮箱验证码 705540，10 分钟有效）→ 用 API `POST /api/v1/drafts/228254757/publish {"send_email":false}` 一次成功（200），再用 UI 兜底点了 Send to everyone now。
+
+- 线上页：`https://fastenerspecnotes.substack.com/p/fastener-spec-notes-the-numbers-that`（HTTP 200，111KB，canonical 正确）
+- 实测该页 **10 条目标链全部 dofollow**（6 条指官网首页与五个品类页，4 条指 notes 站）
+- **但页面带 `<meta name="robots" content="noindex">`，且刊物首页/archive API 还没列出这篇** → 新刊物大概率在 Substack 侧待审（`moderation_enabled: true`、`requires_confirmation` 已转 false）。SEO 价值要等它放行；作为「可点击的信誉页 + 给访客的落地页」现在就能用。
+- 推进做法（按性价比）：一是把 9 步 launch 向导走完（当前 3/9，布局/Social 那两步的 Next 会卡，需要逐卡点选而不是点文字）；二是再发 1–2 篇短帖；三是等 24–48h 复审。三者任一都可能解掉 noindex。
+- 巡检已收录：`sources.json` 新增 `substack` 源（static / urls 数组），最新一轮 **32 页 / dofollow 22 页 / 95 条**，缺链死链告警全 0；该页 ping 显示 `n/a: 第三方域无 key 文件`，属预期（IndexNow 只能提交自有域）。

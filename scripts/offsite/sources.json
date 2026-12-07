@@ -2,6 +2,16 @@
   "_comment": "外链资产发现源。indexnow 段只出现在我们自己能放 key 文件的域名上；第三方平台一律不配置，脚本会标注 n/a。",
   "sources": [
     {
+      "id": "substack",
+      "platform": "Substack",
+      "discover": "static",
+      "expect": "link",
+      "note": "2026-12-07 新建刊物 Fastener Spec Notes，首篇长文 10 条 dofollow 全指官网与 notes 站（已实测无 nofollow）",
+      "urls": [
+        "https://fastenerspecnotes.substack.com/p/fastener-spec-notes-the-numbers-that"
+      ]
+    },
+    {
       "id": "ghpages-notes",
       "platform": "GitHub Pages",
       "discover": "sitemap",
