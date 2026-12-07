@@ -368,3 +368,7 @@
 - **但页面带 `<meta name="robots" content="noindex">`，且刊物首页/archive API 还没列出这篇** → 新刊物大概率在 Substack 侧待审（`moderation_enabled: true`、`requires_confirmation` 已转 false）。SEO 价值要等它放行；作为「可点击的信誉页 + 给访客的落地页」现在就能用。
 - 推进做法（按性价比）：一是把 9 步 launch 向导走完（当前 3/9，布局/Social 那两步的 Next 会卡，需要逐卡点选而不是点文字）；二是再发 1–2 篇短帖；三是等 24–48h 复审。三者任一都可能解掉 noindex。
 - 巡检已收录：`sources.json` 新增 `substack` 源（static / urls 数组），最新一轮 **32 页 / dofollow 22 页 / 95 条**，缺链死链告警全 0；该页 ping 显示 `n/a: 第三方域无 key 文件`，属预期（IndexNow 只能提交自有域）。
+
+**补一篇（23:5x）**：第二篇《Why we quote in three freight brackets instead of one price》（运费三档口径，对应 MC 5924147177 的 120/600/2400 美元落地口径）已发布，slug `why-we-quote-in-three-freight-brackets`，2 条 dofollow（品类页 + notes 页）。同样 noindex、archive 仍未列出 → 确认是刊物级状态而非单篇问题。
+
+**巡检终版（2026-12-07 23:5x）**：**33 页 / dofollow 23 页 / 96 条**，缺链死链占位回归告警全 0；Substack 两页均 `ok-dofollow`。
