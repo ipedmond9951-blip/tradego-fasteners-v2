@@ -4,9 +4,9 @@
 
 | 日期 | 对象 | 收件地址 | 主题 | Resend ID | 状态 | 跟进日 |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | XTJ CNC（Top 8 Fastener Manufacturers in China 清单页） | sales@xtjcnc.com | A gap in your China fastener roundup: SABS 1195 and African import paperwork | 01a22edf-0613-71fe-9227-e32377a7b4a3 | 已送达（250 受理） | 2026-12-08 |
-| 2026-12-01 | HAIZOL（Top 11 Industrial Fasteners Manufacturers + 采购平台） | info@haizol.com | Supplier submission: SABS 1195 fasteners for African construction projects | 01a22ee8-620e-70f8-9724-d7960772ca7b | 已送达（250 受理） | 2026-12-08 |
-| 2026-12-01 | Yijin Hardware（Top Bolt, Nut & Screw Manufacturers in China 2026） | info@yijinsolution.com | Suggestion for your China bolts & nuts manufacturers list: the Africa compliance gap | 01a22f73-b6af-762b-a011-fbe600d20fb2 | 已送达（250 受理） | 2026-12-08 |
+| 2026-12-01 | XTJ CNC（Top 8 Fastener Manufacturers in China 清单页） | sales@xtjcnc.com | A gap in your China fastener roundup: SABS 1195 and African import paperwork | 01a22edf-0613-71fe-9227-e32377a7b4a3 | 已送达；2026-12-08 复查 0 回复 | 2026-12-15 |
+| 2026-12-01 | HAIZOL（Top 11 Industrial Fasteners Manufacturers + 采购平台） | info@haizol.com | Supplier submission: SABS 1195 fasteners for African construction projects | 01a22ee8-620e-70f8-9724-d7960772ca7b | 已送达；2026-12-08 复查 0 回复 | 2026-12-15 |
+| 2026-12-01 | Yijin Hardware（Top Bolt, Nut & Screw Manufacturers in China 2026） | info@yijinsolution.com | Suggestion for your China bolts & nuts manufacturers list: the Africa compliance gap | 01a22f73-b6af-762b-a011-fbe600d20fb2 | 已送达；2026-12-08 复查 0 回复 | 2026-12-15 |
 
 ## 发送技术备注
 
@@ -372,3 +372,25 @@
 **补一篇（23:5x）**：第二篇《Why we quote in three freight brackets instead of one price》（运费三档口径，对应 MC 5924147177 的 120/600/2400 美元落地口径）已发布，slug `why-we-quote-in-three-freight-brackets`，2 条 dofollow（品类页 + notes 页）。同样 noindex、archive 仍未列出 → 确认是刊物级状态而非单篇问题。
 
 **巡检终版（2026-12-07 23:5x）**：**33 页 / dofollow 23 页 / 96 条**，缺链死链占位回归告警全 0；Substack 两页均 `ok-dofollow`。
+
+## 2026-12-08 三封投放 7 天复查（0 回复）+ 首个真实询盘
+
+**复查口径**：两个信箱都比对了 —— `ipedmond9951@gmail.com`（ImprovMX 转发落点，2026-12-01～12-05 期间的回复会落这里）与 `edmond@tradego-fasteners.com`（Workspace 主账号，12-07 起 sales@ 别名直接投递到这里）。每个信箱的 INBOX / 垃圾邮件 / 全部邮件三个文件夹，按 `FROM xtjcnc|haizol|yijinsolution`、`SUBJECT "SABS"`、`TEXT` 全文命中四类条件各检索一遍，时间窗 `SINCE 01-Dec-2026`。
+
+**结果：三封均 0 回复。** 没有退信、没有进垃圾箱、也没有任何以 SABS 为题的来信。三个域名在自己信箱里从未出现过（TEXT 全文命中也是 0）。
+
+**一个口径要记住**：12-01 那批邮件 Reply-To 是 sales@，当时 sales@ 走 ImprovMX 转发到 Gmail；12-07 起 Google Workspace 上线，sales@ 变成别名直接投进 edmond@。所以**以后查回复只看 edmond@，Gmail 那条链路会越来越空**。
+
+**Resend 投递事件查不了**：`RESEND_API_KEY`（36 位）调 `GET /emails/{id}` 三个 ID 全 403，这把 key 是发送权限、没有 read 权限。所以投递状态只能沿用发送当时返回的 `250 受理`，无法确认是否被对方服务器静默丢弃。
+
+**顺手清掉的死地址（12-07 那批的退信，与本轮三封无关）**：`info@industrysearch.com.au`（2 封，NoSuchUser）、`info@alkunsteel.com`（2 封，NoSuchUser）、`info@etamu.edu`（2 封，554 too many hops）。这三个从目标池删掉，别再投。
+
+**战果：收到一封真实询盘，不是这三家，但比这三家值钱。**
+
+- 来信：`M and N Multibrands (Pty) Ltd`，`info@mnptyltd.co.za`，Procurement Department，2026-12-07 13:25 SAST
+- 主题：`Re: M10x40 8.8 & 3.5x25 drywall - CIF price for South Africa?`（回的是我们 12-02 那封开发信）
+- 明确要的东西：① M10×40 Gr 8.8 六角螺栓、3.5×25 干壁钉的 **CIF Durban 指示价**；② 标准与表面处理、单件/包装数量、MOQ、生产与船期、报价有效期；③ 工业紧固件目录；④ Gr 8.8 螺栓能给什么材质与力学性能证明
+- 性质判定：**要报价 + 要资料**，且自述"正在收集供应商信息与价格，供未来 RFQ 用" → 属于询价池准入阶段，不是现单
+- 下一步：先回一封（目录/规格书 + 数量档位 + 港口确认），CIF 三档价等拿到年用量再出；按既定口径不裸报单价
+
+**三封追问草稿见下（未发送，等确认）**。
