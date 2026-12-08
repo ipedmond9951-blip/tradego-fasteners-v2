@@ -394,3 +394,13 @@
 - 下一步：先回一封（目录/规格书 + 数量档位 + 港口确认），CIF 三档价等拿到年用量再出；按既定口径不裸报单价
 
 **三封追问草稿见下（未发送，等确认）**。
+
+**2026-12-08 已回信（Edmond 确认后发出）**
+
+- 发件身份：`Edmond | TradeGo Fasteners <sales@tradego-fasteners.com>`（Google Workspace send-as，SMTP 认证用 edmond@）
+- 收件人：`info@mnptyltd.co.za`｜主题：`Re: M10x40 8.8 & 3.5x25 drywall - CIF price for South Africa?`（沿用原线程，`In-Reply-To` 指向对方 12-07 那封 `<f6c6af7b95c861a8e6951667cb95cecb@mnptyltd.co.za>`）
+- Message-ID：`<179669970061.3049.15109070551604665519@tradego-fasteners.com>`｜发出时间 2026-12-07 19:15 PST = 12-08 11:15 CST｜已发送条目大小 4.4 MB
+- 附件：`TradeGo-Fasteners-Catalogue.pdf`（定版 8 页 Fastener Product Range，3,215,334 字节，MD5 `b0a11ab6f8999dcbcc4a8ad666e93535`）
+- 内容口径（Edmond 定）：**只提问、不定义产品、不报价**。问 M10×40 Gr 8.8 要哪种镀锌方式、螺栓包装、是否配螺母垫片、3.5×25 干壁钉包装、按哪个数量档报价；附画册；请求加 WhatsApp +86 159 6340 9951 并索取对方 WhatsApp 与采购对接人。
+- 回复落点：sales@ → edmond@ INBOX（不再走 Gmail），下次查回复看 `edmond@tradego-fasteners.com`。
+- 下一步：**2026-12-15 复查**；对方回了镀锌/包装/数量档后，按三档运费出 CIF Durban 指示价（仍不先裸报单价）。
