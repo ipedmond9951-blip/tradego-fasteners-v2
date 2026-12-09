@@ -412,3 +412,12 @@
 - 客户侧现状：`info@mnptyltd.co.za` 邮箱已满；对方官网只公布此一个邮箱，另有手机 `+27 72 420 5548`（南非手机，通常即 WhatsApp）。
 - 处置计划（未执行）：先 WhatsApp `+27 72 420 5548` 触达并发画册 → 48 小时后把 PDF 压到 1MB 内重发邮件 → 7 天复查节点以"真正送达"日重新起算，12-15 不再作为计时锚点。
 - 教训：以后发给海外小公司的带附件回复，必须查 `mailer-daemon` / `postmaster` / 550 型 DSN，Sent 里有记录不算送达。
+
+**2026-12-09 改由 ipedmond9951@gmail.com 重发（Edmond 指令）**
+
+- 退信原因定性：`550 Mailbox is full / Blocks limit exceeded / Inode limit exceeded` 来自对方 MX `mail.mnptyltd.co.za [169.239.217.63]`，是**收件方存储配额满**，与我方 SPF/DKIM、域名信誉、附件大小无关；换发件邮箱不改变对方 quota，但对方若已清空间即可进箱。
+- 重发：`Edmond | TradeGo Fasteners <ipedmond9951@gmail.com>` → `info@mnptyltd.co.za`，2026-12-09 11:57 CST（03:57 UTC），主题沿用 `Re: M10x40 8.8 & 3.5x25 drywall - CIF price for South Africa?`，`In-Reply-To` 仍指向对方 12-07 `<f6c6af7b95c861a8e6951667cb95cecb@mnptyltd.co.za>`，`Reply-To: sales@tradego-fasteners.com`，附件定版画册 3,215,334 字节，整封 4,345,473 字节。
+- Message-ID：`<179678864781.34354.5176347597964081001@gmail.com>`；已核验在 ipedmond9951 已发送（TO mnptyltd 唯一一条）。
+- 观察：至 2026-12-09 12:02 CST 未收到任何 DSN / mailer-daemon（上次是同分钟即退），判断对方 MX 已接收；**接收不等于进收件箱**，仍以客户回信为准。
+- 内容口径未变：只提问（M10×40 镀锌方式与包装、是否配螺母垫片、3.5×25 干壁钉包装、大致数量），附画册，要对方 WhatsApp，我方 WhatsApp +86 159 6340 9951，不含任何价格。
+- 后续：24–48 小时无回信则走 WhatsApp `+27 72 420 5548`；7 天计时以本次送达为准重算（12-16）。
