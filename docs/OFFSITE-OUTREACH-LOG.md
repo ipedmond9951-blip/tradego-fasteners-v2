@@ -404,3 +404,11 @@
 - 内容口径（Edmond 定）：**只提问、不定义产品、不报价**。问 M10×40 Gr 8.8 要哪种镀锌方式、螺栓包装、是否配螺母垫片、3.5×25 干壁钉包装、按哪个数量档报价；附画册；请求加 WhatsApp +86 159 6340 9951 并索取对方 WhatsApp 与采购对接人。
 - 回复落点：sales@ → edmond@ INBOX（不再走 Gmail），下次查回复看 `edmond@tradego-fasteners.com`。
 - 下一步：**2026-12-15 复查**；对方回了镀锌/包装/数量档后，按三档运费出 CIF Durban 指示价（仍不先裸报单价）。
+
+**2026-12-09 巡检更正：那封回信被退信，客户没收到**
+
+- 退信来源：`Mailer-Daemon@se-filter03.tld-mx.com`，2026-12-08 05:15:30 +0200（= 12-07 19:15 PST），主题 `Mail delivery failed: returning message to sender`，Gmail 侧 Message-ID 对应 `<179669970061.3049.15109070551604665519@tradego-fasteners.com>`。
+- 原始错误：`host mail.mnptyltd.co.za [169.239.217.63] ... RCPT TO:<info@mnptyltd.co.za>: 550 Mailbox is full / Blocks limit exceeded / Inode limit exceeded` → **永久失败，无重试**。前一节"已发出"仅指进了已发送箱，**不等于送达**，此口径作废。
+- 客户侧现状：`info@mnptyltd.co.za` 邮箱已满；对方官网只公布此一个邮箱，另有手机 `+27 72 420 5548`（南非手机，通常即 WhatsApp）。
+- 处置计划（未执行）：先 WhatsApp `+27 72 420 5548` 触达并发画册 → 48 小时后把 PDF 压到 1MB 内重发邮件 → 7 天复查节点以"真正送达"日重新起算，12-15 不再作为计时锚点。
+- 教训：以后发给海外小公司的带附件回复，必须查 `mailer-daemon` / `postmaster` / 550 型 DSN，Sent 里有记录不算送达。
