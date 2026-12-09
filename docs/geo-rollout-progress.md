@@ -40,4 +40,4 @@
 
 （每轮一行：日期 / 批次 / 结果 / commit / 线上抽检）
 
-- 2026-12-10 / 批 1（DIN933 8.8 HDG、DIN931 8.8 HDG、10.9 HDG、ISO 4014 8.8、ASTM A325 套装）/ 千问一次成稿 20.7k 字符，5 族全部落区间（summary 133–140 词、contrast 109–126、not suitable 66–78、FAQ 各 3 条、H1 44–50 字符、meta 141–151 字符），硬禁扫描 0 命中、事实卡数字全在、tsc 0 错、`q: ""` 为 0 / commit 65c35022 / 线上抽检见下一条
+- 2026-12-10 / 批 1（DIN933 8.8 HDG、DIN931 8.8 HDG、10.9 HDG、ISO 4014 8.8、ASTM A325 套装）/ 千问一次成稿 20.7k 字符，5 族全部落区间（summary 133–140 词、contrast 109–126、not suitable 66–78、FAQ 各 3 条、H1 44–50 字符、meta 141–151 字符），硬禁扫描 0 命中、事实卡数字全在、tsc 0 错、`q: ""` 为 0 / commit 65c35022 / 线上抽检：批 1 部署 c426347f READY 并已切三个生产域名，抽检 din933 与 astm-a325 两族 —— title、description、h1 均为新文案，Compare with / Not suitable for 均在页，FAQPage 各 8 条（原 5 + GEO 3），zh 页面零泄漏
