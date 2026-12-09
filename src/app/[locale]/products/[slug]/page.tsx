@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import { type Locale, locales } from '@/i18n'
 import { phrase } from '@/lib/productPhrases'
 import { allProducts } from '@/lib/products'
+import { productGeoCopy } from '@/lib/productGeoCopy'
 import { productNames, productDescriptions, uiLabels, specLabels, pick } from '@/lib/productI18n'
 import { clampDescription } from '@/lib/seo'
 import { getArticleBySlug, getArticleTitle } from '@/lib/articles'
@@ -31,7 +32,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
   const name = pick(productNames[slug], locale)
   const descSource = productDescriptions[slug]?.[locale] || productDescriptions[slug]?.en || ''
-  const description = clampDescription(descSource)
+  // 2026-12-09 GEO：en 用千问产出的 H1 与 meta（含规格区间/标准/表面处理/采购场景），其他语种沿用原描述
+  const geoSeo = locale === 'en' ? productGeoCopy[slug] : undefined
+  const description = clampDescription(geoSeo?.meta || descSource)
   const titleSuffix: Record<string, string> = {
     en: 'Wholesale Supplier', zh: '批发供应商', es: 'Proveedor mayorista', fr: 'Fournisseur grossiste',
     pt: 'Fornecedor atacadista', ar: 'مورّد بالجملة', ru: 'Оптовый поставщик', ja: '卸売サプライヤー',
@@ -39,7 +42,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   }
   const suffix = titleSuffix[locale] || titleSuffix.en
   // 2026-11-26 P2-6/P2-11: 去掉品牌尾缀以把标题压到 ≤60 字符；保留产品名（规格词）与语种限定词
-  const title = `${name} — ${suffix}`
+  // 2026-12-09 GEO: en 用 H1（含核心名词 + 标准）+ 短品牌尾缀
+  const title = geoSeo?.h1 ? `${geoSeo.h1} | TradeGo` : `${name} — ${suffix}`
   const canonical = `${SITE_URL}/${locale}/products/${slug}/`
 
   return {
@@ -73,6 +77,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
   const name = pick(productNames[slug], locale)
   const desc = productDescriptions[slug]?.[locale] || productDescriptions[slug]?.en || ''
+  // 2026-12-09 GEO 内容层：answer-first 摘要 + 选型对比 + 不适用工况（仅 en 有文案）
+  const geo = productGeoCopy[slug]
+  const geoFaq = locale === 'en' && geo ? geo.faqs : []
   const label = (key: string) => pick(uiLabels[key], locale)
   const sheet = specSheetFor(slug)
   const sheetCopy = specSheetCopy[locale] || specSheetCopy.en
@@ -187,7 +194,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     inLanguage,
-    mainEntity: product.faq.map(q => {
+    mainEntity: [...product.faq, ...geoFaq.map(f => `${f.q} ${f.a}`)].map(q => {
       const idx = q.indexOf('? ')
       const question = idx > 0 ? q.slice(0, idx + 1) : q
       const answer = idx > 0 ? q.slice(idx + 2) : ''
@@ -216,12 +223,18 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       <section className="bg-gradient-to-br from-primary-800 to-primary-900 text-white py-10 md:py-14">
         <div className="container mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-8 items-center">
           <div>
-            <h1 className="text-3xl md:text-4xl font-bold mb-4">{name}</h1>
+            <h1 className="text-3xl md:text-4xl font-bold mb-4">{locale === 'en' && geo?.h1 ? geo.h1 : name}</h1>
             <p className="text-primary-100 leading-relaxed mb-6">{desc}</p>
             {/* 2026-12-03 P1: 可摘取三件套摘要 —— 仅 en 渲染；数字只取 pricing.ts 与本页已有 moq/standard，不新造 */}
             {locale === 'en' && (
               <div className="bg-white/10 border border-white/20 rounded-lg p-4 mb-6 text-sm space-y-1.5">
-                <p><span className="font-semibold text-white">In one line:</span> <span className="text-primary-100">{name} is made to {product.specs.standard || 'the standard shown below'}.</span></p>
+                <p><span className="font-semibold text-white">In one line:</span> <span className="text-primary-100">{geo?.summary || `${name} is made to ${product.specs.standard || 'the standard shown below'}.`}</span></p>
+                {geo && (
+                  <p><span className="font-semibold text-white">Compare with:</span> <span className="text-primary-100">{geo.contrast}</span></p>
+                )}
+                {geo && (
+                  <p><span className="font-semibold text-white">Not suitable for:</span> <span className="text-primary-100">{geo.notSuitable}</span></p>
+                )}
                 <p><span className="font-semibold text-white">Key numbers:</span> <span className="text-primary-100">{priceLabel(locale).label} US${pricePerTonneText(slug)}{priceLabel(locale).unit.replace('/ ', '/')}; MOQ {moq}.</span></p>
                 <p><span className="font-semibold text-white">Bottom line:</span> <span className="text-primary-100">Send the destination port and tonnage and we confirm FOB price and freight in writing.</span></p>
               </div>
@@ -326,6 +339,14 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                   </details>
                 )
               })}
+              {geoFaq.map(f => (
+                <details key={`geo-${f.q}`} className="py-3 group">
+                  <summary className="cursor-pointer font-medium text-gray-900 marker:content-none">
+                    {f.q}
+                  </summary>
+                  <p className="mt-2 text-gray-600 leading-relaxed">{f.a}</p>
+                </details>
+              ))}
             </div>
           </section>}
 
