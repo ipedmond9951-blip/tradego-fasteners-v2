@@ -37,7 +37,7 @@ export default function WebSiteSchema({ locale }: WebSiteSchemaProps) {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: `${siteUrl}/${locale}/products?search={search_term_string}`,
+        urlTemplate: `${siteUrl}/${locale}/products/?search={search_term_string}`,
       },
       'query-input': 'required name=search_term_string',
       description: pick(siteSchemaCopy.searchDesc, locale),

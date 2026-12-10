@@ -87,7 +87,7 @@ export default function ImageObjectSchema({ locale }: ImageObjectSchemaProps) {
           '@id': `${siteUrl}/#organization`,
         },
         datePublished: currentDate,
-        license: `${siteUrl}/terms`,
+        license: `${siteUrl}/terms/`,
       })),
       // GEO article images
       ...articleImages.map((img) => ({

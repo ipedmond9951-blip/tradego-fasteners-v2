@@ -84,7 +84,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     openGraph: {
       type: 'website',
       locale: ({ en: 'en_US', zh: 'zh_CN', es: 'es_ES', fr: 'fr_FR', pt: 'pt_PT', ar: 'ar_AR', ru: 'ru_RU', ja: 'ja_JP', de: 'de_DE', hi: 'hi_IN' } as Record<string, string>)[loc] || 'en_US',
-      url: `${siteUrl}/${loc}`,
+      url: `${siteUrl}/${loc}/`,
       siteName: 'TradeGo Fasteners',
       title: titles[loc] || titles.en,
       description: clampDescription(descriptions[loc] || descriptions.en),

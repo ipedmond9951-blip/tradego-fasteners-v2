@@ -364,7 +364,7 @@ export default async function DocumentsPage({ params }: { params: Promise<{ loca
 
   return (
     <main className="bg-gray-50">
-      <BreadcrumbSchema locale={loc} pageName={c.h1} pageUrl={`/${loc}/documents`} />
+      <BreadcrumbSchema locale={loc} pageName={c.h1} pageUrl="/documents" />
       {loc === 'en' && (
         <script
           type="application/ld+json"
