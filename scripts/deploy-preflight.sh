@@ -7,6 +7,9 @@
 # 本地先跑一遍 `next build` 的代价远小于一次远端失败，所以把体检前置到 push 之前。
 #
 # 检查项：
+#   0. 产品 GEO 文案脏数据闸门（scripts/check-geo-copy.py）—— 永远跑
+#      2026-12-11 加：批 2 千问产出把「正在生成回答 已用 1 分 45 秒」粘进 Meta，
+#      人工截短兜底过一次；这类脏数据不该靠人眼，进 push 前一律拦住。
 #   1. 品牌资产二进制体检（scripts/check-build-assets.py）—— 永远跑
 #   2. 文章 schema 体检（scripts/check-article-schema.sh）—— 本批改了 content/articles 时跑
 #   3. 本地 next build —— 本批改了 src/ public/ next.config.ts package.json 时跑
@@ -39,6 +42,17 @@ say "本地构建体检开始（baseline=${BASELINE:0:8}${BASELINE:+...}）"
 DIRTY="$(git diff --name-only HEAD -- content src public next.config.ts package.json 2>/dev/null | head -3)"
 if [ -n "$DIRTY" ]; then
   say "⚠️  工作区有未提交改动（本地构建会包含它们，远端不会）：$(echo "$DIRTY" | tr '\n' ' ')"
+fi
+
+# 0) 产品 GEO 文案脏数据（中文残留、界面残句、结构缺失、硬禁词）
+# 注意：不能写成 `python3 ... | tail -3`——管道退出码是 tail 的，闸门会变成摆设。
+GEO_CHECK="$(python3 scripts/check-geo-copy.py 2>&1)"; GEO_RC=$?
+echo "$GEO_CHECK" | tail -3
+if [ "$GEO_RC" -eq 0 ]; then
+  say "GEO 文案脏数据闸门 OK"
+else
+  say "❌ GEO 文案脏数据闸门未通过（明细：python3 scripts/check-geo-copy.py）"
+  FAIL=1
 fi
 
 # 1) 品牌资产（本次事故根因）
