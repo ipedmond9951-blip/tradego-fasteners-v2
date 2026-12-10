@@ -87,7 +87,8 @@ export default function ImageObjectSchema({ locale }: ImageObjectSchemaProps) {
           '@id': `${siteUrl}/#organization`,
         },
         datePublished: currentDate,
-        license: `${siteUrl}/terms/`,
+        // 2026-12-10 修：/terms/ 在根上会 307 跳到 /{locale}/terms/，每个图片实体都多一跳。
+        license: `${siteUrl}/${locale}/terms/`,
       })),
       // GEO article images
       ...articleImages.map((img) => ({

@@ -302,7 +302,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
         "@type": "WholesaleStore",
         "name": "TradeGo Fasteners - Zimbabwe Wholesale",
         "description": "Professional fastener wholesale supplier for Zimbabwe market. Mill-direct prices for drywall screws, hex bolts, IBR nails, self-drilling screws. Shipping to Harare, Bulawayo, Mutare.",
-        "url": "https://www.tradego-fasteners.com/en/zimbabwe-fasteners-wholesale",
+        "url": "https://www.tradego-fasteners.com/en/zimbabwe-fasteners-wholesale/",
         "telephone": "+86-159-6340-9951",
         "image": "https://www.tradego-fasteners.com/images/zimbabwe-warehouse.jpg",
         "priceRange": "$$",

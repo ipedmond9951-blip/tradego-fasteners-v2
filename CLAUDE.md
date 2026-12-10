@@ -1,5 +1,6 @@
 > 通用规则与验证不属于本项目：见 `~/AgentOps/rules/` 与 `~/AgentOps/maps/tradego.md`。
 > 浏览器（看线上页面、验收部署、登录态操作）默认 ego lite，见 `~/AgentOps/rules/27-browser.md`。
+> 跨会话任务状态先查共享看板：`~/AgentOps/bin/board check <主题>` → FREE/BUSY；BUSY 先并入不重开，规则 `~/AgentOps/rules/01-session-board.md`。
 > 本文件只写 TradeGo 特有知识，不复制通用条款。
 
 # TradeGo外贸独立站 - 项目知识
@@ -61,6 +62,34 @@ export const metadata = {
 // ❌ 错误：next.config.js的trailingSlash配置
 // Vercel部署时不要加trailing slash，会导致重定向循环
 ```
+
+### 站内 URL 规范（2026-12-10 修订，硬规则）
+
+> 上面那条"不要加 trailing slash"是 2026 年初的旧结论，**已经作废**。
+> 现行事实：`next.config.ts` 里 `trailingSlash: true` 已长期生效，线上**规范形态就是带尾斜杠**，
+> `https://www.tradego-fasteners.com/xxx`（无斜杠）会 308 跳到 `.../xxx/`。
+> 语种形态：英语是 `/en/...`（不是根），十语种都是 `/{locale}/...`。
+
+拼站内绝对 URL（JSON-LD、canonical、hreflang、og:url、面包屑、SearchAction）时：
+
+```ts
+// ✅ 唯一正确写法：先定语种根，再逐段带尾斜杠
+const base = `${siteUrl}/${locale}/`
+url: `${base}products/`, `${base}industry/`, `${base}#about`
+
+// ❌ 错误 1：先给前缀加尾斜杠、再拼 /xxx  → 产出 /hi//products（双斜杠）
+const localePrefix = locale === 'en' ? '' : `/${locale}/`
+url: `${baseUrl}${localePrefix}/products`
+
+// ❌ 错误 2：英语语种当空前缀 → 产出 /products（缺 /en/、缺尾斜杠，落 307/308）
+// ❌ 错误 3：调用方已带 /{locale}/，组件又补一次 → 产出 /en//en/documents/
+// ❌ 错误 4：根级非语种路径（/terms/、/privacy/）→ 307 多一跳，应写 /{locale}/terms/
+```
+
+**闸门**：`scripts/check-site-urls.py` 已挂进 `scripts/deploy-preflight.sh`（第 5 项），
+直接扫 `.next/server/app/**/*.html` 的渲染结果，检查双斜杠 / 缺尾斜杠 / 裸域 / 重复语种前缀 /
+首段非法，任何一条命中就拦住 push。改完先本地 `npm run build`，再跑
+`python3 scripts/check-site-urls.py` 看一眼是零。
 
 ### 样式规范
 
@@ -144,6 +173,21 @@ npm run build
 ### 5. 多语言路由配置错误
 **位置**：`src/i18n/`目录
 **规则**：新增语言需要在`i18n.ts`和`dictionaries/`同时配置
+
+### 6. JSON-LD 里手拼站内 URL（2026-12-10，代价：1,938 条 GSC 重定向）
+**表现**：GSC「网页会自动重定向」桶长期清不掉，点了"验证修复"过几天又失败
+**根因**：组件里先算 `localePrefix` 再拼路径，前缀带尾斜杠就出 `//`，英语当空前缀就出 `/products`；
+包屑组件与调用方各补一次 locale 就出 `/en//en/`。**页面本身没问题，是结构化数据在自造 URL 变体。**
+**规则**：见上文「站内 URL 规范」，一律 `${siteUrl}/${locale}/` 打底 + 每段尾斜杠
+**闸门**：`scripts/check-site-urls.py`（已挂 preflight 第 5 项）。历史上没这道闸，靠人眼看 JSON-LD 抓不住。
+
+### 7. 把 GSC「已抓取-尚未编入索引」当 bug 修
+**表现**：想尽办法"修复"，几周后数字没动，误判成站点坏了
+**事实**：那是 Google 的索引取舍，不是可修的缺陷。判据看三条：①页面能内链到达（无孤儿）
+②正文是该语种真实译文（不是英文兜底）③canonical/hreflang 齐全。三条都满足就到此为止，
+能动的只有"补厚薄稿"和"收缩语种覆盖"，属于策略决策，不要当成技术 bug 反复折腾。
+**对照数据（2026-12-10）**：未编入索引 5,400 / 已编入 3,930；hi 语种 264 篇全部有内链、孤儿 0；
+fr/es/de/hi 样本 1,700–2,600 词完整译文；仅 ja 样本 244–305 词（约英文版 22%）是真薄稿。
 
 ---
 

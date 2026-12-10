@@ -135,6 +135,24 @@ else
   say "未跑构建，跳过 sitemap 产物核对"
 fi
 
+# 5) 站内 URL 形态（2026-12-10 新增）：GSC「网页会自动重定向」1,938 条的根因不是重定向配置，
+#    而是 JSON-LD 自己在拼 URL：`${baseUrl}${localePrefix}/products` 在 localePrefix 已带尾斜杠时
+#    产出 /hi//products；英语语种又产出 /products（缺 /en/ 缺尾斜杠）。documents 页的包屑还传了
+#    /{locale}/documents 让组件再补一次，产出 /en//en/documents/。每页几十个，Google 全记进
+#    重定向/404 桶，而且"验证修复"永远过不了，因为源头还在生产。这个检查直接读渲染产物，
+#    任何组件拼错都会在这里现形——不靠人肉 review。
+if [ -f .next/BUILD_ID ]; then
+  if python3 scripts/check-site-urls.py >/tmp/preflight-site-urls.log 2>&1; then
+    say "站内 URL 形态 OK"
+  else
+    say "❌ 站内 URL 形态不合规（见 /tmp/preflight-site-urls.log 末尾）"
+    tail -30 /tmp/preflight-site-urls.log
+    FAIL=1
+  fi
+else
+  say "未跑构建，跳过站内 URL 形态检查"
+fi
+
 if [ "$FAIL" -ne 0 ]; then
   say "❌ 体检未通过，push 中止（修好再跑，或明确 PREFLIGHT_SKIP=1 承担后果）"
   exit 1
