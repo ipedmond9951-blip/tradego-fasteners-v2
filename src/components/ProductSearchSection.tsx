@@ -38,6 +38,7 @@ const categories = [
   { key: 'rivets', label: 'Rivets' },
   { key: 'brackets', label: 'Brackets & Profiles' },
   { key: 'waterproofing', label: 'Waterproofing' },
+  { key: 'hardware', label: 'Hardware & Tools' },
 ]
 
 // Search score function - higher = more relevant
@@ -81,16 +82,17 @@ export default function ProductSearchSection({ products, locale, texts }: Produc
     // Category filter
     if (selectedCategory !== 'All') {
       const categoryMap: Record<string, string[]> = {
-        'screws': ['drywall', 'chipboard', 'concrete-screw', 'self-tapping', 'self-drilling', 'coach', 'machine-screw', 'wood-screw', 'set-screw', 'eye-screw', 'roofing'],
+        'screws': ['drywall', 'chipboard', 'concrete-screw', 'self-tapping', 'self-drilling', 'coach', 'machine-screw', 'wood-screw', 'set-screw', 'eye-screw', 'roofing', 'corner-screw'],
         'bolts': ['bolt', 'threaded', 'expansion', 'j-bolt'],
         'nuts': ['nut'],
-        'nails': ['nail', 'binding-wire'],
+        'nails': ['nails', 'binding-wire', 'staple'],
         'anchors': ['anchor'],
         'washers': ['washer'],
         'solar': ['solar', 'ground-screw', 'aluminum', 'profile', 'channel'],
         'rivets': ['rivet'],
         'brackets': ['bracket', 'channel', 'profile', 'steel'],
         'waterproofing': ['butyl', 'asphalt', 'non-woven', 'waterproof'],
+        'hardware': ['hinge', 'slide-rail', 'nail-gun', 'silicone'],
       }
       const keywords = categoryMap[selectedCategory] || []
       result = result.filter(p => 

@@ -170,6 +170,7 @@ export const searchCatLabels: Record<string, Record<string, string>> = {
   'Rivets': L10('Rivets', '铆钉', 'Remaches', 'Rivets', 'Rebites', 'برشام', 'Заклёпки', 'リベット', 'Nieten', 'रिवेट'),
   'Brackets & Profiles': L10('Brackets & Profiles', '支架与型材', 'Soportes y perfiles', 'Supports et profilés', 'Suportes e perfis', 'دعامات ومقاطع', 'Кронштейны и профили', 'ブラケット・形材', 'Halterungen und Profile', 'ब्रैकेट और प्रोफ़ाइल'),
   'Waterproofing': L10('Waterproofing', '防水材料', 'Impermeabilización', 'Étanchéité', 'Impermeabilização', 'العزل المائي', 'Гидроизоляция', '防水資材', 'Abdichtung', 'वॉटरप्रूफ़िंग'),
+  'Hardware & Tools': L10('Hardware & Tools', '五金与工具', 'Herrajes y herramientas', 'Quincaillerie et outils', 'Ferragens e ferramentas', 'معدات وأدوات', 'Фурнитура и инструмент', '金物・工具', 'Beschläge und Werkzeuge', 'हार्डवेयर और उपकरण'),
 }
 
 export const productSearchCopy = {
