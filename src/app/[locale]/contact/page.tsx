@@ -2,6 +2,7 @@ import { Metadata } from 'next'
 import { locales, type Locale } from '@/i18n'
 import { t } from '@/i18n'
 import LocalBusinessSchema from '@/components/LocalBusinessSchema'
+import WhatsAppOptIn from '@/components/WhatsAppOptIn'
 
 export async function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
@@ -94,6 +95,11 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
               <h3 className="font-bold text-lg mb-2">{t(loc, 'contact.response')}</h3>
               <p className="text-gray-600">{t(loc, 'contact.responseTime')}</p>
             </div>
+          </div>
+
+          {/* WhatsApp opt-in：#whatsapp-optin，客户自己留号并勾选同意，才允许后续 WhatsApp 主动触达 */}
+          <div className="mb-12">
+            <WhatsAppOptIn locale={loc} />
           </div>
 
           {/* Main Form Section - anchor to #inquiry */}

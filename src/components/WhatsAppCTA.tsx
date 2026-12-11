@@ -16,18 +16,21 @@ const translations: Record<string, {
   subtitle: string
   button: string
   tooltip: string
+  consent?: string
 }> = {
   en: {
     title: 'Chat with TradeGo',
     subtitle: 'Get instant quotes, product support, and personalized assistance on WhatsApp.',
     button: 'Message Us on WhatsApp',
-    tooltip: 'Chat with us directly!'
+    tooltip: 'Chat with us directly!',
+    consent: 'By starting the chat you agree to receive product and price updates from TradeGo Fasteners on WhatsApp. Reply STOP anytime to opt out.'
   },
   zh: {
     title: '与 TradeGo 在线沟通',
     subtitle: '通过 WhatsApp 获取即时报价、产品支持和个性化服务。',
     button: 'WhatsApp 在线咨询',
-    tooltip: '直接聊天咨询！'
+    tooltip: '直接聊天咨询！',
+    consent: '发起对话即表示同意通过 WhatsApp 接收 TradeGo Fasteners 的产品与价格更新，可随时回复 STOP 退出。'
   }
 }
 
@@ -38,18 +41,19 @@ export default function WhatsAppCTA({ locale }: WhatsAppCTAProps) {
   const content = translations[locale] || translations.en
 
   // Pre-filled message based on locale
+  // 合规：预填一句"我同意接收更新"，等于客户在聊天里留下了书面 opt-in 证据
   const getPreFilledMessage = () => {
     const messages: Record<string, string> = {
-      en: 'Hello TradeGo, I\'m interested in your fastener products. Can you provide a quote?',
-      zh: '你好 TradeGo，我想咨询紧固件产品，请问可以提供报价吗？',
-      es: 'Hola TradeGo, estoy interesado en sus productos de sujetadores. ¿Puede darme una cotización?',
-      fr: 'Bonjour TradeGo, je suis intéressé par vos produits de fixation. Pouvez-vous me faire un devis?',
-      ar: 'مرحبا TradeGo، أنا مهتم منتجات التثبيت الخاصة بك. هل يمكنك تقديم عرض أسعار؟',
-      pt: 'Olá TradeGo, estou interessado nos seus produtos de fixadores. Pode me dar um orçamento?',
-      ru: 'Привет TradeGo, меня интересуют ваши крепёжные изделия. Можете предоставить расценки?',
-      ja: 'こんにちはTradeGo、ファスナー製品に興味があります。見積もりいただけますか？',
-      de: 'Hallo TradeGo, ich interessiere mich für Ihre Befestigungsprodukte. Können Sie mir ein Angebot machen?',
-      hi: 'नमस्ते TradeGo, मैं आपके फास्टनर उत्पादों में रुचि रखता हूं। क्या आप कोटेशन दे सकते हैं?',
+      en: 'Hello TradeGo, I\'m interested in your fastener products. I agree to receive product and price updates here on WhatsApp (reply STOP to stop). Can you send me a quote?',
+      zh: '你好 TradeGo，我想咨询紧固件产品。我同意在这里通过 WhatsApp 接收产品与价格更新（回复 STOP 可停止）。可以提供报价吗？',
+      es: 'Hola TradeGo, me interesan sus productos de fijación. Acepto recibir información de productos y precios por WhatsApp (responder STOP para darme de baja). ¿Puede enviarme una cotización?',
+      fr: 'Bonjour TradeGo, je suis intéressé par vos produits de fixation. J\'accepte de recevoir les infos produits et prix sur WhatsApp (répondre STOP pour arrêter). Pouvez-vous m\'envoyer un devis ?',
+      ar: 'مرحبا TradeGo، أنا مهتم بمنتجات التثبيت. أوافق على تلقي معلومات المنتجات والأسعار عبر واتساب (أرسل STOP للإلغاء). هل يمكنكم إرسال عرض سعر؟',
+      pt: 'Olá TradeGo, tenho interesse nos seus fixadores. Aceito receber informações de produtos e preços pelo WhatsApp (responder STOP para sair). Pode me enviar uma cotação?',
+      ru: 'Здравствуйте, TradeGo. Меня интересует ваш крепёж. Согласен получать информацию о продукции и ценах в WhatsApp (ответ STOP — отписка). Пришлите, пожалуйста, расчёт.',
+      ja: 'こんにちはTradeGo。ファスナー製品に興味があります。WhatsAppで製品・価格情報の受信に同意します（STOPで配信停止）。見積もりをお願いできますか？',
+      de: 'Hallo TradeGo, ich interessiere mich für Ihre Befestigungsprodukte. Ich bin damit einverstanden, Produkt- und Preisinformationen über WhatsApp zu erhalten (STOP zum Abbestellen). Können Sie mir ein Angebot senden?',
+      hi: 'नमस्ते TradeGo, मुझे आपके फास्टनर उत्पादों में रुचि है। मैं WhatsApp पर उत्पाद व मूल्य अपडेट प्राप्त करने के लिए सहमत हूं (STOP भेजकर बंद करें)। कृपया कोटेशन भेजें।',
     }
     return encodeURIComponent(messages[locale] || messages.en)
   }
@@ -143,6 +147,9 @@ export default function WhatsAppCTA({ locale }: WhatsAppCTAProps) {
           </svg>
           {content.button}
         </a>
+        <p className="text-[11px] leading-snug text-gray-500 mt-3">
+          {content.consent || translations.en.consent}
+        </p>
       </div>
     </div>
   )
