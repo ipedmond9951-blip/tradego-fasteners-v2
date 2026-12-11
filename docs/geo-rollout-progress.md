@@ -49,3 +49,15 @@
 - 33 个外部供货目录系列（钉/螺丝/五金，af6ebda6 并入）整批下线：从 `products.ts`、`productI18n.ts`、`productCategories.ts`、`productGeoCopy.ts` 四份数据里删除，`public/images/products` 下 66 个 jpg/webp 一并删除；`nails` 分类回到 8 个自有族，`hardware` 分类整块移除。
 - 线上 URL 不直接 404：在 `next.config.ts` 里对 33 个 slug × 10 语种加 `308 → /{locale}/products/` 归并，避免掉索引。
 - 目录回到 **106 族**，GEO 覆盖 **50 族**，剩余 56 族。回滚点：tag `pre-remove-catalogue-20261211`。
+
+### 下线验收（2026-12-11，commit b752e728，部署 b752e728 READY）
+
+| 检查 | 结果 |
+|---|---|
+| 旧 URL 归并 | `/en/products/f-type-brad-nails/`、`/ja/products/nail-gun-series/`、`/zh/products/10j-series-staples/` 均 308 → 对应语种 `/products/` |
+| 目录页 | `/en/products/` 渲染 106 族（原 139） |
+| 首页分类 | `Cabinet & Site Hardware` 分类已消失，`Nails & Wire` 回到 8 个自有族 |
+| 图片 | 抽样 `nail-gun-series-1.jpg`、`10j-series-staples-1.webp` 均 404 |
+| sitemap | 5,640 → 5,260 条，33 族零命中 |
+| 回归 | `hex-flange-bolt-din6921-grade-8-8` 仍 200，title 正常 |
+
