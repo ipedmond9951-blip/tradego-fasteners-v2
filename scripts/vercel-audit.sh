@@ -188,7 +188,13 @@ fi
 CODE=$(curl -s -o /dev/null -w "%{http_code}" -L https://www.tradego-fasteners.com/en/)
 [ "$CODE" = "200" ] && pass "/en/ → 200" || issue "/en/ → $CODE（站点不可用）"
 CC=$(curl -sI -L https://www.tradego-fasteners.com/en/ | grep -i cache-control | head -1)
-case "$CC" in *s-maxage=86400*) pass "CDN 长缓存正常";; *) issue "缓存头异常: ${CC:-<空>}";; esac
+# 2026-12-11: 只要求 s-maxage ≥ 86400 且带 SWR（原判据写死 =86400，缓存策略上调到 7 天后误报）
+SM=$(printf '%s' "$CC" | grep -oE 's-maxage=[0-9]+' | grep -oE '[0-9]+' | head -1)
+if [ -n "$SM" ] && [ "$SM" -ge 86400 ] 2>/dev/null && printf '%s' "$CC" | grep -qi 'stale-while-revalidate'; then
+  pass "CDN 长缓存正常（s-maxage=${SM}s + SWR）"
+else
+  issue "缓存头异常: ${CC:-<空>}（要求 s-maxage≥86400 且带 stale-while-revalidate）"
+fi
 
 # --- 8. 用量快照（防 402 复发：Vercel 只在 75%/100% 发邮件，必须自己看） ---
 USAGE="$ROOT/logs/vercel-usage.json"
