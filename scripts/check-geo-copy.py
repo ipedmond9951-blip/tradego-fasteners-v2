@@ -96,7 +96,7 @@ def main():
                 b = pat.search(v)
                 if b:
                     errors.append(f"{slug}.{name}: 硬禁 {label} → {b.group(0)!r}")
-        # 3 条是本层规格，但 2026-12-11 天丰族自带 4 条且合理，所以只在 <3 时报错
+        # 3 条是本层规格；历史上曾有一族 4 条（2026-12-11 已随该批下线），故 <3 才报错、>3 只告警
         if len(e["faqs"]) < 3:
             errors.append(f"{slug}: FAQ 只有 {len(e['faqs'])} 条（至少 3）")
         elif len(e["faqs"]) > 3:
