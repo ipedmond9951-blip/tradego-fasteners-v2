@@ -12,6 +12,18 @@ export type ProductGeoCopy = {
 }
 
 export const productGeoCopy: Record<string, ProductGeoCopy> = {
+  "er70s-6-mig-wire": {
+    h1: "ER70S-6 MIG Welding Wire to AWS A5.18 / EN ISO 14341-A",
+    meta: "Copper-coated ER70S-6 solid MIG wire, 0.8–1.6mm, 15kg spools or 250kg drums, to AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 for mild steel.",
+    summary: "TradeGo ER70S-6 is a copper-coated solid wire for gas metal arc welding of mild and low-alloy steel, made to AWS A5.18 ER70S-6 and EN ISO 14341-A G 42 3 C1 3Si1, with GB/T 8110 ER50-6 as the Chinese reference. It is supplied in 0.8, 0.9, 1.0, 1.2 and 1.6 mm, on 15 kg D300 spools in plastic or steel, or in 250 kg drums. The wire is Mn-Si deoxidised, so it tolerates mill scale and light rust on the plate better than a low-silicon wire, and the copper coating keeps contact-tip wear and feed resistance down. The 42 class covers a minimum yield of 420 MPa and a tensile range of 500–640 MPa, with elongation of 22% and above. Selection boundary: this is the wire for welding carbon and low-alloy steel by GMAW; the diameter follows the plate thickness and the current range of the power source, not the other way round.",
+    contrast: "Against ER70S-3, the difference is in the deoxidation level: ER70S-6 carries more manganese and silicon, which suits scaled or lightly rusted plate and gives a wider operating window, while ER70S-3 is the cleaner choice on pickled or fresh steel. Against a flux-cored wire, the difference is the process: solid ER70S-6 needs a separate shielding gas and gives no slag to remove, whereas flux-cored wire carries its own flux and suits outdoor or windy sites. Against E6013 covered electrodes, the difference is deposition and duty: MIG wire is a continuous process with higher deposition efficiency, while stick electrodes suit site work where gas supply and wire feed are impractical.",
+    notSuitable: "Not for stainless steel, aluminium or cast iron, not for submerged arc or electroslag welding, and not a substitute for a low-hydrogen consumable where the procedure specifies one. The 0.8 mm size is not intended for heavy sections, and drums are not practical where the wire is changed several times a day.",
+    faqs: [
+      { q: "Which sizes and packings are listed?", a: "Diameters 0.8, 0.9, 1.0, 1.2 and 1.6 mm, on 15 kg D300 spools in plastic or steel, or in 250 kg drums, to AWS A5.18 ER70S-6 and EN ISO 14341-A G 42 3 C1 3Si1 with GB/T 8110 ER50-6 as the Chinese reference." },
+      { q: "Which shielding gas does the classification assume?", a: "The C1 symbol in G 42 3 C1 3Si1 is carbon dioxide, so the classification figures are stated for CO2. The same wire also runs on Ar/CO2 mixtures, which change the arc characteristic and spatter level rather than the wire itself; tell us the gas you use and we match the recommendation to it." },
+      { q: "Is mechanical test documentation available for a lot?", a: "This listing states the AWS and EN classifications only. Documentary requirements beyond that are confirmed against your order; send the clause your project specifies and we answer it in writing before the order is placed." },
+    ],
+  },
   "drywall-screws": {
     h1: "Bugle Head Drywall Screws to DIN 7505",
     meta: "Phosphated C1022 drywall screws with bugle head, 3.5–4.8mm × 25–100mm to DIN 7505, supplied for gypsum board fixing and hardware distribution.",

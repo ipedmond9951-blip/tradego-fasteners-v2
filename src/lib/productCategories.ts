@@ -196,6 +196,26 @@ export const productCategories: ProductCategory[] = [
     },
     slugs: ['butyl-tape', 'asphalt-flash-band', 'non-woven-fabric', 'waterproof-coating', 'waterproof-membrane'],
   },
+  {
+    key: 'welding',
+    label: {
+      en: 'Welding Wire & Consumables', zh: '焊丝与焊材', es: 'Alambre y consumibles de soldadura', fr: 'Fil et consommables de soudage', pt: 'Arame e consumíveis de solda',
+      ar: 'أسلاك ومستهلكات اللحام', ru: 'Сварочная проволока и расходники', ja: '溶接ワイヤ・消耗品', de: 'Schweißdraht und Verbrauchsmaterial', hi: 'वेल्डिंग वायर और उपभोग्य सामग्री',
+    },
+    blurb: {
+      en: 'Copper-coated ER70S-6 solid MIG wire in 0.8–1.6 mm, on 15 kg spools or 250 kg drums, for mild and low-alloy steel.',
+      zh: '铜镀 ER70S-6 实心气保焊丝，0.8–1.6mm，15kg 盘装或 250kg 桶装，用于碳钢与低合金钢。',
+      es: 'Alambre macizo MIG ER70S-6 cobreado de 0,8–1,6 mm, en bobinas de 15 kg o bidones de 250 kg, para acero al carbono y baja aleación.',
+      fr: 'Fil plein MIG ER70S-6 cuivré de 0,8–1,6 mm, en bobines de 15 kg ou fûts de 250 kg, pour aciers doux et faiblement alliés.',
+      pt: 'Arame maciço MIG ER70S-6 cobreado de 0,8–1,6 mm, em carretéis de 15 kg ou tambores de 250 kg, para aço carbono e baixa liga.',
+      ar: 'سلك MIG صلب ER70S-6 مطلي بالنحاس بمقاس 0.8–1.6 مم، على بكرات 15 كجم أو براميل 250 كجم، للفولاذ الكربوني والمنخفض السبائك.',
+      ru: 'Медная сплошная проволока ER70S-6 для MIG 0,8–1,6 мм, на катушках 15 кг или в барабанах 250 кг, для низкоуглеродистой и низколегированной стали.',
+      ja: '銅メッキソリッドMIGワイヤ ER70S-6、0.8–1.6mm、15kgスプール／250kgドラム、軟鋼・低合金鋼用。',
+      de: 'Verkupferter Massivdraht ER70S-6 für MIG, 0,8–1,6 mm, auf 15-kg-Spulen oder 250-kg-Trommeln, für Baustahl und niedriglegierten Stahl.',
+      hi: 'कॉपर-कोटेड ER70S-6 ठोस MIG वायर, 0.8–1.6 mm, 15 kg स्पूल या 250 kg ड्रम में, माइल्ड और लो-एलॉय स्टील के लिए।',
+    },
+    slugs: ['er70s-6-mig-wire'],
+  },
 ]
 
 // 首页"重点推荐"位：高询盘率主推品类，顺序即展示顺序

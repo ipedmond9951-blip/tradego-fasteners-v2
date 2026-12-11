@@ -5,6 +5,11 @@ import { type Locale } from '@/i18n'
 type Dict = Record<string, string>
 
 export const productNames: Record<string, Dict> = {
+  'er70s-6-mig-wire': {
+    en: 'ER70S-6 MIG Welding Wire (G3Si1)', zh: 'ER70S-6 气保焊丝（G3Si1）', es: 'Alambre MIG ER70S-6 (G3Si1)', fr: 'Fil MIG ER70S-6 (G3Si1)',
+    pt: 'Arame MIG ER70S-6 (G3Si1)', ar: 'سلك لحام MIG من نوع ER70S-6 (G3Si1)', ru: 'Сварочная проволока ER70S-6 MIG (G3Si1)',
+    ja: 'ER70S-6 MIG溶接ワイヤ（G3Si1）', de: 'ER70S-6 MIG-Schweißdraht (G3Si1)', hi: 'ER70S-6 MIG वेल्डिंग वायर (G3Si1)',
+  },
   'drywall-screws': {
     en: 'Drywall Screws', zh: '干墙钉', es: 'Tornillos para yeso', ar: 'مسامير الجبس',
     fr: 'Vis à cloison sèche', pt: 'Parafusos para drywall', ru: 'Саморезы для гипсокартона',
@@ -238,6 +243,18 @@ export const productNames: Record<string, Dict> = {
 
 // 详情页简述（en / zh 为主，其它语言回落到 en）
 export const productDescriptions: Record<string, Dict> = {
+  'er70s-6-mig-wire': {
+    en: 'Copper-coated ER70S-6 solid MIG wire, 0.8–1.6 mm, on 15 kg spools or 250 kg drums, made to AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 for mild and low-alloy steel.',
+    zh: '铜镀 ER70S-6 实心气保焊丝，0.8–1.6mm，15kg 盘装或 250kg 桶装，按 AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 生产，用于碳钢与低合金钢焊接。',
+    es: 'Alambre macizo MIG ER70S-6 cobreado, 0,8–1,6 mm, en bobinas de 15 kg o bidones de 250 kg, según AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 para acero al carbono y de baja aleación.',
+    fr: 'Fil plein MIG ER70S-6 cuivré, 0,8–1,6 mm, en bobines de 15 kg ou fûts de 250 kg, selon AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 pour aciers doux et faiblement alliés.',
+    pt: 'Arame maciço MIG ER70S-6 cobreado, 0,8–1,6 mm, em carretéis de 15 kg ou tambores de 250 kg, conforme AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 para aço carbono e baixa liga.',
+    ar: 'سلك لحام MIG صلب ER70S-6 مطلي بالنحاس، 0.8–1.6 مم، على بكرات 15 كجم أو براميل 250 كجم، وفق AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 للفولاذ الكربوني والمنخفض السبائك.',
+    ru: 'Медная сплошная проволока ER70S-6 для MIG, 0,8–1,6 мм, на катушках 15 кг или в барабанах 250 кг, по AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 для низкоуглеродистой и низколегированной стали.',
+    ja: '銅メッキソリッドMIGワイヤ ER70S-6、0.8–1.6mm、15kgスプールまたは250kgドラム、AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 準拠、軟鋼・低合金鋼用。',
+    de: 'Verkupferter Massivdraht ER70S-6 für MIG, 0,8–1,6 mm, auf 15-kg-Spulen oder 250-kg-Trommeln, nach AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 für Baustahl und niedriglegierten Stahl.',
+    hi: 'कॉपर-कोटेड ER70S-6 ठोस MIG वायर, 0.8–1.6 mm, 15 kg स्पूल या 250 kg ड्रम में, AWS A5.18 / EN ISO 14341-A G 42 3 C1 3Si1 के अनुसार माइल्ड और लो-एलॉय स्टील के लिए।',
+  },
   'drywall-screws': {
     en: 'Bugle-head drywall screws for gypsum board and wood or metal studs. Coarse thread grips timber, fine thread grips steel studs. Phosphate or zinc plated, 3.5–4.8 mm × 25–100 mm.',
     zh: '喇叭头干墙钉，适用于石膏板与木龙骨/轻钢龙骨。粗牙咬木、细牙咬钢，磷化或镀锌处理，规格 3.5–4.8mm × 25–100mm。',
@@ -805,6 +822,8 @@ export const specLabels: Record<string, Dict> = {
   material: { en: 'Material', zh: '材质', es: 'Material', ar: 'المادة', fr: 'Matériau', pt: 'Material', ru: 'Материал', ja: '材質', de: 'Werkstoff', hi: 'सामग्री' },
   finish: { en: 'Finish', zh: '表面处理', es: 'Acabado', ar: 'التشطيب', fr: 'Finition', pt: 'Acabamento', ru: 'Покрытие', ja: '表面処理', de: 'Oberfläche', hi: 'फिनिश' },
   grade: { en: 'Grade', zh: '强度等级', es: 'Grado', ar: 'الدرجة', fr: 'Grade', pt: 'Grau', ru: 'Класс прочности', ja: '強度等級', de: 'Festigkeitsklasse', hi: 'ग्रेड' },
+  packing: { en: 'Packing', zh: '包装', es: 'Embalaje', ar: 'التعبئة', fr: 'Conditionnement', pt: 'Embalagem', ru: 'Упаковка', ja: '梱包', de: 'Verpackung', hi: 'पैकिंग' },
+  shielding: { en: 'Shielding gas', zh: '保护气体', es: 'Gas de protección', ar: 'غاز الحماية', fr: 'Gaz de protection', pt: 'Gás de proteção', ru: 'Защитный газ', ja: 'シールドガス', de: 'Schutzgas', hi: 'शील्डिंग गैस' },
   minOrder: { en: 'MOQ', zh: '最小起订量', es: 'Pedido mínimo', ar: 'الحد الأدنى للطلب', fr: 'Quantité minimum', pt: 'Pedido mínimo', ru: 'Минимальный заказ', ja: '最小注文数', de: 'Mindestbestellmenge', hi: 'न्यूनतम ऑर्डर' },
 }
 

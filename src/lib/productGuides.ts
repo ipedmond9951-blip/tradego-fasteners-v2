@@ -1,5 +1,6 @@
 // 产品 → 深度文章映射（首页卡片与产品详情页共用一处维护）
 export const productGuides: Record<string, string> = {
+  'er70s-6-mig-wire': 'er70s-6-mig-wire-sourcing-guide',
   'anchor-bolts': 'anchor-bolts-selection-guide',
   'asphalt-flash-band': 'asphalt-flash-band-buying-guide',
   'bolt-anchors': 'bolt-anchors-buying-guide',
