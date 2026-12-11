@@ -1,7 +1,7 @@
 # GEO 内容流水线 · 进度台账
 
 > 定时任务「GEO 每日内容流水线」每轮先读本文件，取第一个 `state=待做` 的批次执行；完成后把该批 `state` 改为 `done` 并补上日期与 commit。
-> 覆盖口径（2026-12-11 实测）：`src/lib/products.ts` 全站 **139 族**（106 + 12-11 新增 33 个天丰系列，后者已随 af6ebda6 自带 GEO 文案），`src/lib/productGeoCopy.ts` 已覆盖 **85 族**，**剩余 54 族 = 批 3–14**。台账 14 批只覆盖最初的 66 族，新加的 33 族不走本台账。
+> 覆盖口径（2026-12-11 复核）：`src/lib/products.ts` 全站 **106 族**；12-11 曾并入 33 个外部供货目录系列（af6ebda6），同日晚间因来源问题 **整批下线**（见文末运行记录「33 族下线」），目录回到 106 族。`src/lib/productGeoCopy.ts` 已覆盖 **50 族**，**剩余 56 族 = 批 3–14 全部 56 个 slug**。
 
 ## 规则
 
@@ -43,3 +43,9 @@
 - 2026-12-10 / 批 1（DIN933 8.8 HDG、DIN931 8.8 HDG、10.9 HDG、ISO 4014 8.8、ASTM A325 套装）/ 千问一次成稿 20.7k 字符，5 族全部落区间（summary 133–140 词、contrast 109–126、not suitable 66–78、FAQ 各 3 条、H1 44–50 字符、meta 141–151 字符），硬禁扫描 0 命中、事实卡数字全在、tsc 0 错、`q: ""` 为 0 / commit 65c35022 / 线上抽检：批 1 部署 c426347f READY 并已切三个生产域名，抽检 din933 与 astm-a325 两族 —— title、description、h1 均为新文案，Compare with / Not suitable for 均在页，FAQPage 各 8 条（原 5 + GEO 3），zh 页面零泄漏
 
 - 2026-12-11 / 批 2（DIN 6921 8.8 法兰螺栓、DIN 934 class 8 HDG 螺母、DIN 934 class 10 螺母、A563 2H 重型螺母、DIN 6923 带齿法兰螺母）/ Gemini 一轮取回 2.5k 字符要点（会话 3ffbaede625588b3），千问首跑 6 分 35 秒「已完成但正文空白」，按预案同会话追问一句后 1 分 45 秒出 14.8k 字符；5 族落区间（summary 94–113、contrast 87–100、not suitable 54–64、FAQ 各 3 条、H1 36–49、meta 138–150），DIN 6923 的 meta 首版 161 字符含「正在生成回答」残句，本机截短到 141 字符；硬禁 0 命中（`site maintenance stock` 是事实卡场景词，非库存承诺）/ 入库 83 族、tsc 0 错、`q: ""` 为 0 / commit 7e0a7d83 / 线上抽检：部署 25b0aad1 READY 并切三个域名，抽检 hex-flange-bolt-din6921 与 heavy-hex-nut-astm-a563-2h —— title、description、h1 均为新文案，Compare with / Not suitable for 在页，FAQPage 各 8 条，zh 页面零泄漏
+
+## 运行记录 · 33 族下线（2026-12-11）
+
+- 33 个外部供货目录系列（钉/螺丝/五金，af6ebda6 并入）整批下线：从 `products.ts`、`productI18n.ts`、`productCategories.ts`、`productGeoCopy.ts` 四份数据里删除，`public/images/products` 下 66 个 jpg/webp 一并删除；`nails` 分类回到 8 个自有族，`hardware` 分类整块移除。
+- 线上 URL 不直接 404：在 `next.config.ts` 里对 33 个 slug × 10 语种加 `308 → /{locale}/products/` 归并，避免掉索引。
+- 目录回到 **106 族**，GEO 覆盖 **50 族**，剩余 56 族。回滚点：tag `pre-remove-catalogue-20261211`。

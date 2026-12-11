@@ -31,8 +31,7 @@ export const productCategories: ProductCategory[] = [
       'drywall-screws', 'self-drilling-screws', 'self-tapping-screws', 'chipboard-screws',
       'concrete-screws', 'machine-screws', 'coach-screws', 'wood-screws', 'set-screws', 'eye-screws',
       'roofing-screws',
-      'hex-flange-self-drilling-screw', 'truss-head-self-drilling-screw', 'countersunk-self-drilling-screw', 'hex-flange-self-tapping-screw', 'collated-drywall-screws', 'corner-screw-with-plug',
-    ],
+      ],
   },
   {
     key: 'bolts',
@@ -115,9 +114,7 @@ export const productCategories: ProductCategory[] = [
       de: 'IBR-Dach-, Rollen-, Draht-, Beton-, Dachpappen-, Doppelkopf- und Schussnägel.',
       hi: 'IBR रूफिंग, कॉइल, कॉमन, कंक्रीट, क्लाउट, ड्यूप्लेक्स और शूटिंग कील।',
     },
-    slugs: ['ibr-nails', 'coil-nails', 'common-nails', 'concrete-nails', 'clout-nails', 'duplex-nails', 'shooting-nails', 'binding-wire',
-      'f-type-brad-nails', 't-type-brad-nails', 'st-type-brad-nails', 'fst-st-nails', 'headless-pins-brad-nails', 'window-door-nails', '10j-series-staples', '10f-series-staples', '4j-series-staples', '92-series-staples', 'n-type-staples', 'k-type-staples',
-      '71-series-staples', '14-series-staples', '80-series-staples', '98-series-staples', 'p-series-staples', 'jumbo-coil-nails', 'collated-wood-nails', 'flooring-nails', 'pipe-clip-nails', 'integrated-shooting-nails', 'gas-shooting-nails'],
+    slugs: ['ibr-nails', 'coil-nails', 'common-nails', 'concrete-nails', 'clout-nails', 'duplex-nails', 'shooting-nails', 'binding-wire'],
   },
   {
     key: 'anchors',
@@ -198,26 +195,6 @@ export const productCategories: ProductCategory[] = [
       hi: 'ब्यूटिल टेप, फ्लैश बैंड, नॉन-वोवन, वॉटरप्रूफ कोटिंग और मेंब्रेन।',
     },
     slugs: ['butyl-tape', 'asphalt-flash-band', 'non-woven-fabric', 'waterproof-coating', 'waterproof-membrane'],
-  },
-  {
-    key: 'hardware',
-    label: {
-      en: 'Cabinet & Site Hardware', zh: '家具与现场五金', es: 'Herrajes de mueble y obra', fr: 'Quincaillerie meuble et chantier', pt: 'Ferragens de móvel e obra',
-      ar: 'معدات الأثاث والموقع', ru: 'Мебельная и строительная фурнитура', ja: '家具・現場金物', de: 'Möbel- und Baubeschläge', hi: 'कैबिनेट और साइट हार्डवेयर',
-    },
-    blurb: {
-      en: 'Hydraulic hinges, damping drawer runners, pneumatic nailers and structural silicone — the hardware that goes with the fasteners on the same site.',
-      zh: '液压铰链、阻尼滑轨、气动钉枪与结构胶——和紧固件同一个工地、同一张采购单上的配套五金。',
-      es: 'Bisagras hidráulicas, guías amortiguadas, clavadoras neumáticas y silicona estructural, los herrajes que acompañan a las fijaciones.',
-      fr: 'Charnières hydrauliques, coulisses amorties, cloueurs pneumatiques et silicone structurel, la quincaillerie qui accompagne les fixations.',
-      pt: 'Dobradiças hidráulicas, corrediças amortecidas, pregadores pneumáticos e silicone estrutural, as ferragens que acompanham os fixadores.',
-      ar: 'مفصلات هيدروليكية وسكك انزلاق مخمدة ومسدسات مسامير وسيليكون إنشائي.',
-      ru: 'Гидравлические петли, доводчики, пневматические нейлеры и структурный силикон.',
-      ja: '油圧ヒンジ、ダンパーレール、エアネイラー、構造用シリコーン。',
-      de: 'Topfscharniere, Dämpfungsschienen, Druckluftnagler und Struktursilikon.',
-      hi: 'हाइड्रॉलिक हिंज, डैम्पिंग रनर, न्यूमेटिक नेलर और स्ट्रक्चरल सिलिकॉन।',
-    },
-    slugs: ['stainless-hydraulic-hinge', 'damping-slide-rail', 'nail-gun-series', 'silicone-structural-adhesive'],
   },
 ]
 

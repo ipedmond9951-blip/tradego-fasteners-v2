@@ -28,6 +28,57 @@ const aliasRedirects = (() => {
   return out;
 })();
 
+// 2026-12-11: 33 个外部供货目录系列已整批下线（来源/版权原因，不得在站上出现）。
+// 这些 URL 曾被 sitemap 收录，直接 404 会掉索引，统一 308 到品类列表。
+const RETIRED_PRODUCT_SLUGS = [
+  'f-type-brad-nails',
+  't-type-brad-nails',
+  'st-type-brad-nails',
+  'fst-st-nails',
+  'headless-pins-brad-nails',
+  'window-door-nails',
+  '10j-series-staples',
+  '10f-series-staples',
+  '4j-series-staples',
+  '92-series-staples',
+  'n-type-staples',
+  'k-type-staples',
+  '71-series-staples',
+  '14-series-staples',
+  '80-series-staples',
+  '98-series-staples',
+  'p-series-staples',
+  'jumbo-coil-nails',
+  'collated-wood-nails',
+  'flooring-nails',
+  'pipe-clip-nails',
+  'hex-flange-self-drilling-screw',
+  'truss-head-self-drilling-screw',
+  'countersunk-self-drilling-screw',
+  'hex-flange-self-tapping-screw',
+  'collated-drywall-screws',
+  'corner-screw-with-plug',
+  'integrated-shooting-nails',
+  'gas-shooting-nails',
+  'stainless-hydraulic-hinge',
+  'damping-slide-rail',
+  'nail-gun-series',
+  'silicone-structural-adhesive',
+];
+
+const retiredProductRedirects = RETIRED_PRODUCT_SLUGS.flatMap((slug) => [
+  {
+    source: `/${LOCALE_PATTERN}/products/${slug}/`,
+    destination: `/${LOCALE_PATTERN}/products/`,
+    permanent: true,
+  },
+  {
+    source: `/${LOCALE_PATTERN}/products/${slug}`,
+    destination: `/${LOCALE_PATTERN}/products/`,
+    permanent: true,
+  },
+]);
+
 const nextConfig: NextConfig = {
   turbopack: {
     root: "..",
@@ -44,7 +95,9 @@ const nextConfig: NextConfig = {
   outputFileTracingExcludes: {
     // 2026-11-29: sitemap.xml 与 /search/*.json 都是纯静态分发文件，函数内没有 fs 读取，
     // 之前被 tracing 误装进首页函数包（sitemap.xml 单项 881KB），一并剔除，压回 5MB 以内。
-    '*': ['public/images/**', 'public/videos/**', 'content/**', 'public/sitemap.xml', 'public/sitemap-index.xml', 'public/search/**'],
+    // 2026-12-11: public/downloads(4MB PDF, 12-10 上线的官方目录) 同样只是 CDN 静态分发，
+    // 被 trace 后单函数从 2.45MB 涨到 6.29MB，越过 5MB 上限，一并剔除。
+    '*': ['public/images/**', 'public/videos/**', 'public/downloads/**', 'content/**', 'public/sitemap.xml', 'public/sitemap-index.xml', 'public/search/**'],
   },
   // Edge redirects — handled at Vercel edge (~50ms) instead of server-side (~200ms)
   // PageSpeed Insights flagged redirect chain (/) → (/en) costing ~200ms.
@@ -52,6 +105,7 @@ const nextConfig: NextConfig = {
     return [
       // 合并旧 slug 的永久跳转（从 content/articles/*.json 的 redirectTo 生成，见文件顶部）
       ...aliasRedirects,
+      ...retiredProductRedirects,
       {
         source: '/',
         destination: '/en',
