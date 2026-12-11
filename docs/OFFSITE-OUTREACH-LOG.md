@@ -421,3 +421,14 @@
 - 观察：至 2026-12-09 12:02 CST 未收到任何 DSN / mailer-daemon（上次是同分钟即退），判断对方 MX 已接收；**接收不等于进收件箱**，仍以客户回信为准。
 - 内容口径未变：只提问（M10×40 镀锌方式与包装、是否配螺母垫片、3.5×25 干壁钉包装、大致数量），附画册，要对方 WhatsApp，我方 WhatsApp +86 159 6340 9951，不含任何价格。
 - 后续：24–48 小时无回信则走 WhatsApp `+27 72 420 5548`；7 天计时以本次送达为准重算（12-16）。
+
+**2026-12-11 巡检：南非 Vorarc Welding 回信，直接报 24 MT 实量**
+
+- 来信：`sales@vorarc.co.za`，2026-12-10 13:26 +0200，主题 `RE: E6013 & ER70S-6 for South Africa`，回的是 edmond@ 2026-12-10 11:00 UTC 那封开发信（该封成功进箱，无退信）。
+- 公司：Vorarc Welding C.C.，5 Rover Road, Elandsfontein, Gauteng 1406, 南非；对接人 Consacre Kapongo（Internal Sales Administrator），+27 79 422 0373 / +27 11 828 0130；官网 vorarc.com。
+- 需求：ER70S-6 气保焊丝 best pricing，合计 24 MT —— 1.2mm/15kg 盘 14 MT、1.2mm/250kg 桶 6 MT（24 桶）、1.6mm/15kg 盘 3 MT、0.9-1.0mm 1 MT。
+- 关键情报：对方"每两个月自中国进一个整柜"，属稳定复购进口商，非询价池。
+- 缺口：执行标准（AWS A5.18 / EN ISO 14341-A）、盘具材质、桶型、交货条件与卸货港（Durban / Johannesburg）、付款方式、装运期、是否要 EN 10204 3.1。
+- 处置：停该客户冷邮后续跟进；回信草稿已出（`~/Doubao/tradego-social/inbox/2026-12-11-回信草稿-Vorarc.md`），**未发送**，报价与付款条件待 Edmond 拍板。
+- 另：同日冷邮 `info@pricelesssteel.co.zw` 550 NoSuchUser（死地址，从池中删除）；`Order 10.12.2026`（E & D KOKORIKO，Reply-To/Return-Path 与 From 不同域，undisclosed-recipients 盲投）判为诈骗，未回。
+- M and N Multibrands 线程仍无回复（第 4 天），改 WhatsApp +27 72 420 5548 的时点提前到 12-12。
