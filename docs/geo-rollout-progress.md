@@ -61,3 +61,4 @@
 | sitemap | 5,640 → 5,260 条，33 族零命中 |
 | 回归 | `hex-flange-bolt-din6921-grade-8-8` 仍 200，title 正常 |
 
+- 2026-12-12 / 批 3（DIN 975 4.8 牙条、8.8 HDG 牙条、ASTM A193 B7 + A194 2H 双头螺栓、DIN 125 HDG 平垫、DIN 127 弹垫）/ Gemini 一轮取回 5.8k 字符要点（会话 c79667df249140e0），千问一次成稿 21.6k 字符（会话 a20920be-b1e6-4c97-9eb2-fe32895cc8ec，约 3.5 分钟）；末族 meta 首版被千问结尾追问句污染（148 → 261 字符），解析器加「回到本条开头」整体截断 + 追问句正则后 5/5 达标（summary 115–134、contrast 97–110、not suitable 60–73、FAQ 各 3 条、H1 41–51、meta 140–148）；硬禁 8 条扫描 0 命中（含卡外标准号 ISO 1461/ISO 4032/NACE/B7M/B16/ASTM F3125 与外观描述）/ 入库 56 族、tsc 0 错、`q: ""` 为 0、脏数据闸门通过 / commit 01df2a30 / 线上抽检：部署 7c8bea16 READY 并切三个域名，抽检 threaded-rod-din975-grade-4-8 与 astm-a193-b7-stud-bolts —— title、description、h1 均为新文案，FAQPage 在，zh 页面零泄漏
