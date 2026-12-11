@@ -374,22 +374,25 @@ const nextConfig: NextConfig = {
       // 2026-11-24 额度治理: 语种页面全部预渲染, 且已去掉 middleware 的 Set-Cookie,
       // 这里让 CDN 缓存一天、过期后 7 天内先返回旧版本再后台刷新,
       // 把 Fast Origin Transfer 从"每次访问都回源"压成"每天最多回源一次".
+      // 2026-12-11 二次加码: 每次部署都是新 deployment、CDN 缓存从冷启动, 内容更新靠
+      // 部署生效而不是靠缓存过期, 所以 s-maxage 拉到 7 天、SWR 拉到 30 天不会拖慢发布,
+      // 只把回源频率从"每页每天一次"再压到"每页每 7 天一次"。
       {
         source: '/:locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)/:path*',
         headers: [
-          { key: 'Cache-Control', value: 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800' },
+          { key: 'Cache-Control', value: 'public, max-age=0, s-maxage=604800, stale-while-revalidate=2592000' },
         ],
       },
       {
         source: '/:locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)',
         headers: [
-          { key: 'Cache-Control', value: 'public, max-age=0, s-maxage=86400, stale-while-revalidate=604800' },
+          { key: 'Cache-Control', value: 'public, max-age=0, s-maxage=604800, stale-while-revalidate=2592000' },
         ],
       },
       // sitemap 已改由 next-sitemap 构建时生成静态文件, 给它一小时 CDN 缓存
       {
         source: '/sitemap.xml',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=600, s-maxage=3600' }],
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=600, s-maxage=86400' }],
       },
     ];
   },
