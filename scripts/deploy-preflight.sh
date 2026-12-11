@@ -167,6 +167,23 @@ else
   say "未跑构建，跳过站内 URL 形态检查"
 fi
 
+
+# 6) on-page 体检（2026-12-11 新增，只告警不阻断）
+#    来历：参考 aevans-eng/seo-skill 的"直接读 HTML 做基础体检"做法，补上我们缺的那一层——
+#    title/description 长度、H1 数量、canonical、OG、hreflang、JSON-LD 字段完整性。
+#    为什么不 fail-closed：6 千页里标题长度的历史欠账还不少，且营销页阈值本身可商量；
+#    致命项（缺 title/description/canonical、H1≠1、JSON-LD 解析失败）才值得拦，见脚本退出码。
+if [ -f .next/BUILD_ID ]; then
+  if python3 scripts/audit-onpage-seo.py --limit 3 >/tmp/preflight-onpage.log 2>&1; then
+    say "on-page 体检 OK（$(grep -c . /tmp/preflight-onpage.log) 行报告）"
+  else
+    say "⚠️  on-page 体检有致命项（不阻断，见 /tmp/preflight-onpage.log）"
+    grep -A3 "致命项" /tmp/preflight-onpage.log | head -20
+  fi
+else
+  say "未跑构建，跳过 on-page 体检"
+fi
+
 if [ "$FAIL" -ne 0 ]; then
   say "❌ 体检未通过，push 中止（修好再跑，或明确 PREFLIGHT_SKIP=1 承担后果）"
   exit 1
