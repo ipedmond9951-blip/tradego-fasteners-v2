@@ -1,15 +1,19 @@
 import { type Locale } from '@/i18n'
+import { orgCopy, pick } from '@/lib/uiCopy'
 
 interface LocalBusinessSchemaProps {
   locale?: Locale
 }
 
-export default function LocalBusinessSchema({}: LocalBusinessSchemaProps) {
+export default function LocalBusinessSchema({ locale = 'en' }: LocalBusinessSchemaProps) {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     '@id': 'https://www.tradego-fasteners.com/#localbusiness',
     name: 'TradeGo Fasteners',
+    // GSC「商家信息」富媒体结果把 description 列为必填建议项（2026-12-11 邮件：未填写字段 description）。
+    // 复用 Organization 的同一份本地化文案，避免两处口径漂移。
+    description: pick(orgCopy.description, locale),
     image: {
       '@type': 'ImageObject',
       url: 'https://www.tradego-fasteners.com/images/logo.png',
