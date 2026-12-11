@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { OG_IMAGE } from '@/lib/og'
+import { clampDescription, visWidth } from '@/lib/seo'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -22,6 +24,21 @@ const marketTitles: Record<string, string> = {
   ja: '{c}向けファスナー卸売 | ボルト・ビス・アンカー | TradeGo',
   de: 'Verbindungselemente Großhandel für {c} | Schrauben, Bolzen, Anker | TradeGo',
   hi: '{c} के लिए फ़ासनर थोक | बोल्ट, स्क्रू, एंकर | TradeGo',
+}
+
+// 2026-12-11：长模板在阿语/葡语会拼到 68–75 宽被 SERP 截断（体检 title-long 49 条），
+// 这里备一套"国名 + 品类 + 品牌"的短版，按显示宽度自动降级。
+const marketTitlesShort: Record<string, string> = {
+  en: 'Fastener Wholesale for {c} | TradeGo',
+  zh: '出口{c}紧固件批发 | TradeGo',
+  es: 'Fijaciones al por mayor para {c} | TradeGo',
+  fr: 'Visserie en gros pour {c} | TradeGo',
+  pt: 'Fixadores por atacado para {c} | TradeGo',
+  ar: 'مواد تثبيت بالجملة إلى {c} | TradeGo',
+  ru: 'Крепёж оптом — {c} | TradeGo',
+  ja: '{c}向けファスナー卸 | TradeGo',
+  de: 'Verbindungselemente Großhandel {c} | TradeGo',
+  hi: '{c} के लिए फ़ासनर थोक | TradeGo',
 }
 
 const marketDescriptions: Record<string, string> = {
@@ -52,8 +69,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   if (!m || EXCLUDED.includes(market)) return { title: 'Market Not Found | TradeGo Fasteners', robots: { index: false } }
 
   const country = m.name[locale] || m.name.en
-  const title = (marketTitles[locale] || marketTitles.en).replace('{c}', country)
-  const description = (marketDescriptions[locale] || marketDescriptions.en).replace('{c}', country)
+  // 按显示宽度选长版/短版：超 60 宽就降级，避免 SERP 截断掉品牌名
+  const rawTitle = (marketTitles[locale] || marketTitles.en).replace('{c}', country)
+  const title = visWidth(rawTitle) > 60
+    ? (marketTitlesShort[locale] || marketTitlesShort.en).replace('{c}', country)
+    : rawTitle
+  const description = clampDescription((marketDescriptions[locale] || marketDescriptions.en).replace('{c}', country))
   const canonical = `${SITE_URL}/${locale}/markets/${market}/`
 
   return {
@@ -66,7 +87,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         ...locales.map(l => [l, `${SITE_URL}/${l}/markets/${market}/`]),
       ]),
     },
-    openGraph: { title, description, url: canonical, type: 'website' },
+    openGraph: { title, description, url: canonical, type: 'website',
+      // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
+      images: [OG_IMAGE],
+    },
   }
 }
 

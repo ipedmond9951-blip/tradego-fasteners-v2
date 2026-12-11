@@ -1,4 +1,5 @@
 import { type Locale, t, locales } from '@/i18n'
+import { OG_IMAGE } from '@/lib/og'
 import type { Metadata } from 'next'
 import MaterialsSection from '@/components/MaterialsSection'
 import ProductSearchSection from '@/components/ProductSearchSection'
@@ -69,6 +70,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       description: descriptions[locale] || descriptions.en,
       url: `${siteUrl}/${locale}/products/`,
       type: 'website',
+      // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
+      images: [OG_IMAGE],
     },
     alternates: {
       canonical: `${siteUrl}/${locale}/products/`,

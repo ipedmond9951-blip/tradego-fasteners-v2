@@ -1,4 +1,6 @@
 import { type Locale, locales } from '@/i18n'
+import { OG_IMAGE } from '@/lib/og'
+import { clampDescription } from '@/lib/seo'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getAllArticles, isThinArticle } from '@/lib/articles'
@@ -197,10 +199,25 @@ export async function generateMetadata({
   const catLabel = CATEGORY_I18N[cat]?.[locale] || cat
   const count = getAllArticles().filter(a => a.category === cat && !a.redirectTo).length
   // 2026-11-23: 分类页标题从"分类名 | 品牌"改成带篇数的价值主张，提升 SERP 点击意愿
-  const title = locale === 'en'
-    ? `${catLabel}: ${count} Fastener Guides`
-    : `${catLabel} | TradeGo Fasteners`
-  const description = pick(categoryPageCopy.desc, locale)(count, catLabel)
+  // 2026-12-11：非英语语种原来是 `${catLabel} | TradeGo Fasteners`，只有 23–24 宽，
+  // SERP 一半展示位空着（体检 title-short 42 条里 41 条是这个）。统一成"分类 + 篇数 + 品类"。
+  const titlePattern: Record<string, string> = {
+    en: '{c}: {n} Fastener Guides | TradeGo',
+    zh: '{c}：{n} 篇紧固件采购选型指南',
+    es: '{c}: {n} guías | TradeGo',
+    fr: '{c} : {n} guides visserie | TradeGo',
+    pt: '{c}: {n} guias | TradeGo',
+    ar: '{c}: {n} دليل مثبتات | TradeGo',
+    ru: '{c}: {n} гайдов | TradeGo',
+    ja: '{c}：ファスナーガイド{n}本 | TradeGo',
+    de: '{c}: {n} Ratgeber | TradeGo',
+    hi: '{c}: {n} फ़ासनर गाइड | TradeGo',
+  }
+  const title = (titlePattern[locale] || titlePattern.en)
+    .replace('{c}', catLabel)
+    .replace('{n}', String(count))
+  // 2026-12-11：原来直接输出，阿语/葡语能到 163 宽被 SERP 截断（体检 description-long）
+  const description = clampDescription(pick(categoryPageCopy.desc, locale)(count, catLabel))
 
   return {
     title,
@@ -210,6 +227,8 @@ export async function generateMetadata({
       description: pick(categoryPageCopy.ogDesc, locale)(catLabel),
       url: `${siteUrl}/${locale}/industry/category/${catSlug}/`,
       type: 'website',
+      // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
+      images: [OG_IMAGE],
     },
     alternates: {
       canonical: `${siteUrl}/${locale}/industry/category/${catSlug}/`,

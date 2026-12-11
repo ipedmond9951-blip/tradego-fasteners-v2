@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { OG_IMAGE } from '@/lib/og'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -62,7 +63,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         ...locales.map(l => [l, `${SITE_URL}/${l}/standards/${std}/`]),
       ]),
     },
-    openGraph: { title, description, url: canonical, type: 'website' },
+    openGraph: { title, description, url: canonical, type: 'website',
+      // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
+      images: [OG_IMAGE],
+    },
   }
 }
 

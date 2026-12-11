@@ -6,7 +6,7 @@ import { getAllSlugs, getArticleBySlug, getRelatedByCategory, getArticleTitle, h
 import { type Locale, t, locales } from '@/i18n'
 import type { ArticleSection } from '@/lib/articles'
 import ShareButtons from '@/components/ShareButtons'
-import { clampDescription } from '@/lib/seo'
+import { clampDescription, clampTitle, visWidth } from '@/lib/seo'
 import { optImagePath } from '@/lib/optImages'
 import { backToArticles, pick, articleCta, navLabels, articleSources } from '@/lib/uiCopy'
 import { productNames } from '@/lib/productI18n'
@@ -86,8 +86,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const freshPublished = getFreshness(article.slug)?.published || article.date
 
   const rawTitle = (article.title as Record<string, string>)[locale] || (article.title as Record<string, string>).en
-  // Truncate title to 50-60 chars for SERP; add brand suffix only if room
-  const title = rawTitle.length > 55 ? rawTitle.slice(0, 55).replace(/\s+\S*$/, '') + '...' : rawTitle
+  // 2026-12-11：改成按显示宽度管标题。原来的 55 字符截断对中文是"截不到"（55 汉字 ≈ 110 宽），
+  // 又完全不处理过短——中文 11–13 字标题只有 22–26 宽，SERP 一半展示位空着（体检 title-short 34 条）。
+  // 现在：超 60 宽按词边界切；不足 25 宽补品牌尾缀。
+  const title = visWidth(rawTitle) > 60
+    ? clampTitle(rawTitle, 60)
+    : visWidth(rawTitle) < 25
+      ? `${rawTitle} | TradeGo Fasteners`
+      : rawTitle
   // 优先本语种原生文案：metaDescription[locale] → description[locale] → 英文兜底，
   // 避免非英语页拿到英文 meta（2026-11-23 修）
   const rawDesc = article.metaDescription?.[locale] || article.description?.[locale] || article.metaDescription?.en || article.description?.en

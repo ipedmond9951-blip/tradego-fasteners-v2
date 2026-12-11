@@ -1,4 +1,6 @@
 import { type Locale, t, locales } from '@/i18n'
+import { OG_IMAGE } from '@/lib/og'
+import { clampDescription } from '@/lib/seo'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getAllArticles, getArticleTitle } from '@/lib/articles'
@@ -18,7 +20,7 @@ const titles: Record<string, string> = {
   ar: 'أدلة المثبتات: الاستيراد والدرجات والتوريد',
   ru: 'Гид по крепежу: импорт, классы прочности и закупки',
   ja: '締結部品ガイド：輸入・強度区分・調達',
-  de: 'Verbindungselemente-Ratgeber: Import, Festigkeitsklassen, Beschaffung',
+  de: 'Verbindungselemente-Ratgeber: Import & Normen',
   hi: 'फास्टनर गाइड: आयात, ग्रेड और खरीद',
 }
 
@@ -43,12 +45,16 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   
   return {
     title: titles[locale] || titles.en,
-    description: descriptions[locale] || descriptions.en,
+    // 2026-12-11：德语/阿语原文能到 185 宽，按显示宽度截到 SERP 可显示范围
+    description: clampDescription(descriptions[locale] || descriptions.en),
     openGraph: {
       title: titles[locale] || titles.en,
-      description: descriptions[locale] || descriptions.en,
+      // 2026-12-11：德语/阿语原文能到 185 宽，按显示宽度截到 SERP 可显示范围
+    description: clampDescription(descriptions[locale] || descriptions.en),
       url: `${siteUrl}/${locale}/industry/`,
       type: 'website',
+      // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
+      images: [OG_IMAGE],
     },
     alternates: {
       canonical: `${siteUrl}/${locale}/industry/`,
@@ -186,7 +192,8 @@ export default async function IndustryPage({ params }: { params: Promise<{ local
             '@context': 'https://schema.org',
             '@type': 'CollectionPage',
             name: titles[locale] || titles.en,
-            description: descriptions[locale] || descriptions.en,
+            // 2026-12-11：德语/阿语原文能到 185 宽，按显示宽度截到 SERP 可显示范围
+    description: clampDescription(descriptions[locale] || descriptions.en),
             inLanguage: locale === 'zh' ? 'zh-CN' : locale,
             url: `https://www.tradego-fasteners.com/${locale}/industry/`,
             isPartOf: { '@type': 'WebSite', '@id': 'https://www.tradego-fasteners.com/#website' },

@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { OG_IMAGE } from '@/lib/og'
 import { locales, type Locale } from '@/i18n'
 import { legalNoteCopy, lastUpdatedCopy, pick } from '@/lib/uiCopy'
 import Footer from '@/components/Footer'
@@ -39,8 +40,17 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   }
 
   return {
-    title: titles[loc] || titles.en,
+    // 2026-12-11：原来只有 "Privacy Policy"（14 宽），SERP 大半展示位空着，
+    // 体检 title-short 里 8–9 条就是它；补品牌尾缀，H1 不动
+    title: `${titles[loc] || titles.en} | TradeGo Fasteners`,
     description: descriptions[loc] || descriptions.en,
+    openGraph: {
+      title: `${titles[loc] || titles.en} | TradeGo Fasteners`,
+      description: descriptions[loc] || descriptions.en,
+      url: `https://www.tradego-fasteners.com/${loc}/terms/`,
+      type: 'website',
+      images: [OG_IMAGE],
+    },
     alternates: {
       canonical: `https://www.tradego-fasteners.com/${loc}/terms/`,
       languages: Object.fromEntries([

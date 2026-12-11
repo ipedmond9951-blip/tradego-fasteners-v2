@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { OG_IMAGE } from '@/lib/og'
 import Link from 'next/link'
 import { locales, type Locale } from '@/i18n'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
@@ -353,6 +354,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       url: `${SITE}/${loc}/documents/`,
       siteName: 'TradeGo Fasteners',
       type: 'website',
+      // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
+      images: [OG_IMAGE],
     },
   }
 }

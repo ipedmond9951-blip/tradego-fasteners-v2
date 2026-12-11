@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { type Locale, getMessages } from '@/i18n'
 import SteelPricesChart from './SteelPricesChart'
+import { clampDescription } from '@/lib/seo'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
@@ -119,7 +120,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const loc = locale as Locale
   return {
     title: titles[loc] || titles.en,
-    description: descriptions[loc] || descriptions.en,
+    // 2026-12-11：原来没截断，189 宽直接被 SERP 切
+    description: clampDescription(descriptions[loc] || descriptions.en),
     alternates: {
       // Force /en/steel-prices/ as canonical for all 10 language variants
       // (price data is identical across locales — GSC sees them as duplicates otherwise)

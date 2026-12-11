@@ -4,20 +4,23 @@ import { type Locale, locales } from '@/i18n'
 import { markets } from '@/lib/markets'
 import { marketText } from '@/lib/marketText'
 import { zimbabweHero } from '@/lib/marketsI18n'
+import { clampDescription } from '@/lib/seo'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
+// 2026-12-11：原来标题里塞了三个国名，十语种普遍到 62–75 宽被 SERP 截断
+// （体检 title-long 里 /markets 占 8 条）。改成"品类 + 区域"，国名留给描述和正文。
 const mkTitles: Record<string, string> = {
-  en: 'Export Markets & Routes: Zimbabwe, South Africa, Zambia | TradeGo',
-  zh: '出口市场与物流：津巴布韦、南非、赞比亚、肯尼亚等 | TradeGo',
-  es: 'Mercados de exportación y rutas: Zimbabue, Sudáfrica, Zambia | TradeGo',
-  fr: "Marchés d'exportation et itinéraires : Zimbabwe, Afrique du Sud, Zambie | TradeGo",
-  pt: 'Mercados de exportação e rotas: Zimbábue, África do Sul, Zâmbia | TradeGo',
-  ar: 'أسواق التصدير والمسارات: زيمبابوي وجنوب أفريقيا وزامبيا | TradeGo',
-  ru: 'Экспортные рынки и маршруты: Зимбабве, ЮАР, Замбия | TradeGo',
-  ja: '輸出市場と輸送ルート：ジンバブエ・南アフリカ・ザンビア | TradeGo',
-  de: 'Exportmärkte und Routen: Simbabwe, Südafrika, Sambia | TradeGo',
-  hi: 'निर्यात बाज़ार और मार्ग: ज़िम्बाब्वे, दक्षिण अफ़्रीका, ज़ाम्बिया | TradeGo',
+  en: 'Export Markets & Routes to Southern Africa | TradeGo',
+  zh: '非洲南部出口市场与物流路线 | TradeGo',
+  es: 'Mercados de exportación al sur de África | TradeGo',
+  fr: "Marchés d'exportation en Afrique australe | TradeGo",
+  pt: 'Mercados de exportação na África Austral | TradeGo',
+  ar: 'أسواق التصدير والمسارات إلى الجنوب الأفريقي | TradeGo',
+  ru: 'Экспортные рынки Южной Африки — маршруты | TradeGo',
+  ja: '南部アフリカ輸出市場と輸送ルート | TradeGo',
+  de: 'Exportmärkte im südlichen Afrika | TradeGo',
+  hi: 'दक्षिणी अफ़्रीका निर्यात बाज़ार और मार्ग | TradeGo',
 }
 
 const mkDescs: Record<string, string> = {
@@ -37,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale: lp } = await params
   const locale = (lp as Locale) || 'en'
   const title = mkTitles[locale] || mkTitles.en
-  const description = mkDescs[locale] || mkDescs.en
+  const description = clampDescription(mkDescs[locale] || mkDescs.en)
   return {
     title,
     description,

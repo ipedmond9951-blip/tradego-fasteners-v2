@@ -7,7 +7,7 @@ import { phrase } from '@/lib/productPhrases'
 import { allProducts } from '@/lib/products'
 import { productGeoCopy } from '@/lib/productGeoCopy'
 import { productNames, productDescriptions, uiLabels, specLabels, pick } from '@/lib/productI18n'
-import { clampDescription } from '@/lib/seo'
+import { clampDescription, composeTitle } from '@/lib/seo'
 import { getArticleBySlug, getArticleTitle } from '@/lib/articles'
 import { productGuides } from '@/lib/productGuides'
 import { siblingsOf, categoryOf } from '@/lib/productCategories'
@@ -43,7 +43,17 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const suffix = titleSuffix[locale] || titleSuffix.en
   // 2026-11-26 P2-6/P2-11: 去掉品牌尾缀以把标题压到 ≤60 字符；保留产品名（规格词）与语种限定词
   // 2026-12-09 GEO: en 用 H1（含核心名词 + 标准）+ 短品牌尾缀
-  const title = geoSeo?.h1 ? `${geoSeo.h1} | TradeGo` : `${name} — ${suffix}`
+  // 2026-12-11：改成按显示宽度拼标题。中文产品名短（"六角螺栓 — 批发供应商" 只有 20 宽，
+  // 浪费一半 SERP 展示位，体检里 79 个中文产品页被判 title-short），阿语/葡语又常拼到 70+ 被截。
+  // composeTitle 会按宽度决定保留限定词还是放弃、太短时补一个本地化补位词。
+  const filler: Record<string, string> = {
+    en: 'Factory Direct', zh: '厂家直供', es: 'Fábrica directa', fr: 'Direct usine',
+    pt: 'Direto da fábrica', ar: 'من المصنع مباشرة', ru: 'От завода', ja: '工場直送',
+    de: 'Direkt ab Werk', hi: 'सीधे फ़ैक्टरी से',
+  }
+  const title = geoSeo?.h1
+    ? composeTitle({ core: geoSeo.h1, brand: 'TradeGo', filler: filler[locale] })
+    : composeTitle({ core: name, qualifier: suffix, brand: 'TradeGo', filler: filler[locale], maxW: 55 })
   const canonical = `${SITE_URL}/${locale}/products/${slug}/`
 
   return {

@@ -24,6 +24,7 @@ JSON-LD 解析失败）有任何一条命中即 1，其余只报告不阻断。
   - 不猜语种、不改文件，只出清单
 """
 import argparse
+import html as html_lib
 import json
 import os
 import re
@@ -34,9 +35,18 @@ SITE = "https://www.tradego-fasteners.com"
 ROOT = ".next/server/app"
 LOCALES = ["en", "zh", "es", "fr", "pt", "ar", "ru", "ja", "de", "hi"]
 
-# title / description 建议区间（字符数）
-TITLE_MIN, TITLE_MAX = 15, 65
-DESC_MIN, DESC_MAX = 50, 165
+# title / description 建议区间
+# 按"显示宽度"而不是字符数判：Google 是按像素截断的，一个汉字约占两个拉丁字母的宽度。
+# 2026-12-11 修：原来用字符数，导致 316/362 条 description-short、152/157 条 title-short
+# 全是中文和日文的假告警（中文 44 字 ≈ 88 宽，实际完全够用）。阈值换算：
+#   title  ~600px ≈ 60 拉丁字符宽 → 25–60
+#   desc  ~155 字符 ≈ 155 宽（略宽一点容忍）→ 70–160
+TITLE_MIN_W, TITLE_MAX_W = 25, 60
+DESC_MIN_W, DESC_MAX_W = 70, 160
+
+# 兼容旧名（selftest / 外部引用）
+TITLE_MIN, TITLE_MAX = TITLE_MIN_W, TITLE_MAX_W
+DESC_MIN, DESC_MAX = DESC_MIN_W, DESC_MAX_W
 
 RE_TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.S | re.I)
 RE_DESC = re.compile(r'<meta[^>]+name=["\']description["\'][^>]+content=["\'](.*?)["\']', re.S | re.I)
@@ -92,6 +102,17 @@ def iter_items(doc):
                 yield cur
 
 
+def vis_width(text):
+    """按显示宽度计数：全角/宽字符（中日韩、阿拉伯-呈现形）记 2，组合记 0，其余记 1。"""
+    import unicodedata
+    w = 0
+    for ch in text:
+        if unicodedata.combining(ch):
+            continue
+        w += 2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1
+    return w
+
+
 def audit_page(path):
     """返回 dict：致命问题 / 告警，均为字符串列表"""
     html = open(path, encoding="utf-8", errors="ignore").read()
@@ -101,27 +122,29 @@ def audit_page(path):
 
     # --- title
     m = RE_TITLE.search(html)
-    title = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
+    # Next 会把撇号等字符转成 &#x27; / &amp;，不去转义会把 "Durban's" 这种算成多 6 个字符，
+    # 直接造成 description-long 假告警（2026-12-11 实测 58 条里大半是这个原因）
+    title = re.sub(r"\s+", " ", html_lib.unescape(m.group(1))).strip() if m else ""
     if not title:
         fatal.append("title-missing")
     else:
-        n = len(title)
-        if n < TITLE_MIN:
-            warn.append(f"title-short({n})")
-        elif n > TITLE_MAX:
-            warn.append(f"title-long({n})")
+        n = vis_width(title)
+        if n < TITLE_MIN_W:
+            warn.append(f"title-short({n}w/{len(title)}c)")
+        elif n > TITLE_MAX_W:
+            warn.append(f"title-long({n}w/{len(title)}c)")
 
     # --- meta description
     md = RE_DESC.search(html) or RE_DESC_ALT.search(html)
-    desc = re.sub(r"\s+", " ", md.group(1)).strip() if md else ""
+    desc = re.sub(r"\s+", " ", html_lib.unescape(md.group(1))).strip() if md else ""
     if not desc:
         fatal.append("description-missing")
     else:
-        n = len(desc)
-        if n < DESC_MIN:
-            warn.append(f"description-short({n})")
-        elif n > DESC_MAX:
-            warn.append(f"description-long({n})")
+        n = vis_width(desc)
+        if n < DESC_MIN_W:
+            warn.append(f"description-short({n}w/{len(desc)}c)")
+        elif n > DESC_MAX_W:
+            warn.append(f"description-long({n}w/{len(desc)}c)")
 
     # --- H1
     h1 = len(RE_H1.findall(html))

@@ -8,13 +8,13 @@ const SITE_URL = 'https://www.tradego-fasteners.com'
 const stTitles: Record<string, string> = {
   en: 'Fastener Standard Index — DIN, ISO, ASTM, SABS | TradeGo',
   zh: '紧固件标准索引｜DIN / ISO / ASTM / SABS 全清单 | TradeGo',
-  es: 'Índice de normas de fijaciones — DIN, ISO, ASTM, SABS | TradeGo',
-  fr: 'Index des normes de visserie — DIN, ISO, ASTM, SABS | TradeGo',
-  pt: 'Índice de normas de fixadores — DIN, ISO, ASTM, SABS | TradeGo',
+  es: 'Índice de normas de fijaciones — DIN/ISO/SABS | TradeGo',
+  fr: 'Index des normes de visserie — DIN/ISO/SABS | TradeGo',
+  pt: 'Índice de normas de fixadores — DIN/ISO/SABS | TradeGo',
   ar: 'فهرس معايير مواد التثبيت — DIN وISO وASTM وSABS | TradeGo',
-  ru: 'Указатель стандартов крепежа — DIN, ISO, ASTM, SABS | TradeGo',
+  ru: 'Указатель стандартов крепежа — DIN/ISO/SABS | TradeGo',
   ja: 'ファスナー規格インデックス — DIN・ISO・ASTM・SABS | TradeGo',
-  de: 'Normenindex für Verbindungselemente — DIN, ISO, ASTM, SABS | TradeGo',
+  de: 'Normenindex Verbindungselemente — DIN/ISO/SABS | TradeGo',
   hi: 'फ़ासनर मानक सूचकांक — DIN, ISO, ASTM, SABS | TradeGo',
 }
 
