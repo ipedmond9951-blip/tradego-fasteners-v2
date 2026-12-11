@@ -432,3 +432,12 @@
 - 处置：停该客户冷邮后续跟进；回信草稿已出（`~/Doubao/tradego-social/inbox/2026-12-11-回信草稿-Vorarc.md`），**未发送**，报价与付款条件待 Edmond 拍板。
 - 另：同日冷邮 `info@pricelesssteel.co.zw` 550 NoSuchUser（死地址，从池中删除）；`Order 10.12.2026`（E & D KOKORIKO，Reply-To/Return-Path 与 From 不同域，undisclosed-recipients 盲投）判为诈骗，未回。
 - M and N Multibrands 线程仍无回复（第 4 天），改 WhatsApp +27 72 420 5548 的时点提前到 12-12。
+
+**2026-12-11 13:55 已发 Vorarc 24 MT 报价（Edmond 原文口径）**
+
+- 发件：`Edmond | TradeGo Fasteners <edmond@tradego-fasteners.com>` → `sales@vorarc.co.za`，Reply-To `sales@tradego-fasteners.com`，主题沿用 `RE: E6013 & ER70S-6 for South Africa`，`In-Reply-To` 指向对方 12-10 `<002d01dd8899$56134460$0239cd20$@vorarc.co.za>`。
+- Message-ID `<179696854880.11279.15924064866676450179@tradego-fasteners.com>`，Sent UID 29；发后查 `mailer-daemon` / `postmaster` / DSN 无本封退信。
+- 报价（Edmond 给定，正文逐字照抄，未加运费/有效期/付款/贸易术语任何说明）：ER70S-6 1.2mm 15kg 盘 14 MT @740 USD/t；1.2mm 250kg 桶 6 MT（24 桶）@724；1.6mm 15kg 盘 3 MT @724；0.9mm @820、1.0mm @772，末 1 MT 分配待客户明确。
+- 内部核算（不进邮件、对外不承诺）：前三档 16,876 USD；末 1 MT 全 0.9 则 17,696、全 1.0 则 17,648、五五分 17,672；运费另计。
+- 待客户回：1 MT 的 0.9/1.0 分配、卸货港、E6013/E7018 是否仍要；收到后按数量档 + 三档运费出 CIF 价。
+- 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-11-报价草稿-Vorarc.md`（v1 带说明段版本同日被 Edmond 否决，留 `-v1.md`）。
