@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useRef } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { trackGA4Event } from '@/components/Analytics'
 
 /**
@@ -162,7 +162,12 @@ export default function WhatsAppOptIn({ locale }: { locale: string }) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'done'>('idle')
   const [waLink, setWaLink] = useState('')
   const [error, setError] = useState('')
-  const startedAt = useRef(Date.now())
+  // react-hooks/purity：渲染期间不能调 Date.now()，挂载后在 effect 里取一次时间戳，
+  // 供 _elapsed 反机器人判据使用（首帧为 null，提交时兜底为 0）。
+  const startedAt = useRef<number | null>(null)
+  useEffect(() => {
+    startedAt.current = Date.now()
+  }, [])
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault()
@@ -191,7 +196,7 @@ export default function WhatsAppOptIn({ locale }: { locale: string }) {
           consent: true,
           source: 'contact-page',
           _honeypot: honeypot,
-          _elapsed: Date.now() - startedAt.current,
+          _elapsed: startedAt.current ? Date.now() - startedAt.current : 0,
         }),
       })
       const data = await res.json().catch(() => ({}))
