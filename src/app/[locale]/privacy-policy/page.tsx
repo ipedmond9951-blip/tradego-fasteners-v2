@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
   const descriptions: Record<string, string> = {
     en: 'TradeGo Fasteners Privacy Policy - Learn how we collect, use, and protect your personal information.',
-    zh: 'TradeGo 紧固件隐私政策——了解我们如何收集、使用与保护您的个人信息。',
+    zh: '隐私政策说明询盘与订单处理中收集哪些信息、用于回复询价和编制单证、保留多久，以及与物流和检测机构共享数据的范围，并列出行使权利的联系渠道。',
     es: 'Política de privacidad de TradeGo Fasteners: cómo recopilamos, usamos y protegemos sus datos personales.',
     fr: 'Politique de confidentialité de TradeGo Fasteners : comment nous collectons, utilisons et protégeons vos données personnelles.',
     pt: 'Política de Privacidade da TradeGo Fasteners: saiba como coletamos, usamos e protegemos seus dados pessoais.',

@@ -28,11 +28,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
   const descriptions: Record<string, string> = {
     en: 'TradeGo Fasteners Terms of Service - Read our terms and conditions for using our website and services.',
-    zh: 'TradeGo 紧固件服务条款——了解本站与服务的使用条件。',
+    zh: '服务条款界定网站内容与资料下载的授权边界、询价与订单的合同成立方式、责任范围和争议所适用的法律，供客户在采购前了解双方的权利与义务。',
     es: 'Condiciones de servicio de TradeGo Fasteners: consulte las condiciones de uso de nuestro sitio y servicios.',
     fr: 'Conditions d’utilisation de TradeGo Fasteners : consultez les conditions d’utilisation de notre site et de nos services.',
     pt: 'Termos de Serviço da TradeGo Fasteners: conheça as condições de uso do nosso site e dos nossos serviços.',
-    ar: 'شروط خدمة TradeGo Fasteners: اطّلع على شروط استخدام موقعنا وخدماتنا.',
+    ar: 'توضّح شروط خدمة TradeGo Fasteners قواعد استعمال tradego-fasteners.com: تأكيد طلبات المواصفات، وحقوق المحتوى، ومعالجة البيانات.',
     ru: 'Условия обслуживания TradeGo Fasteners: правила использования сайта и услуг.',
     ja: 'TradeGo Fasteners の利用規約：当サイトおよびサービスのご利用条件をご確認ください。',
     de: 'Nutzungsbedingungen von TradeGo Fasteners: Bedingungen für die Nutzung unserer Website und Services.',
