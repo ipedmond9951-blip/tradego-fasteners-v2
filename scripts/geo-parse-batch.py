@@ -27,7 +27,7 @@ import sys
 
 RESIDUE_LINE = re.compile(
     r"^\s*(?:正在生成(?:回答)?|已用\s*\d+\s*[分秒]|思考中|正在思考|回到本条开头"
-    r"|AI 可能产生不准确的信息|内容由 AI 生成.*)\s*$"
+    r"|AI 可能产生不准确的信息|内容由 AI 生成.*|把这.*个族.*|帮我.*|请把.*|按照.*|Tab)\s*$"
 )
 RESIDUE_INLINE = re.compile(
     r"(?:正在生成(?:回答)?|已用\s*\d+\s*[分秒]+|思考中|正在思考|回到本条开头|AI 可能产生不准确的信息)"
@@ -54,6 +54,13 @@ def clean_body(text):
     cut = body.find("AI 可能产生不准确的信息")
     if cut > 0:
         body = body[:cut]
+    # 「回到本条开头」是回答的真正结尾。它后面跟的是千问自己追加的下一步提示
+    # （如「把这 5 个族的六个字段整理成一份 CSV 草稿…」），2026-12-12 批 3 就是被这句
+    # 糊进了最后一个族的 Meta（148 → 261 字符）。在第一个标记处整体截断。
+    for endmark in ("回到本条开头",):
+        i = body.find(endmark)
+        if i >= 0:
+            body = body[:i]
     return body
 
 

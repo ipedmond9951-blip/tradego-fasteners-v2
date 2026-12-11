@@ -1,7 +1,7 @@
 # GEO 内容流水线 · 进度台账
 
 > 定时任务「GEO 每日内容流水线」每轮先读本文件，取第一个 `state=待做` 的批次执行；完成后把该批 `state` 改为 `done` 并补上日期与 commit。
-> 覆盖口径（2026-12-11 复核）：`src/lib/products.ts` 全站 **106 族**；12-11 曾并入 33 个外部供货目录系列（af6ebda6），同日晚间因来源问题 **整批下线**（见文末运行记录「33 族下线」），目录回到 106 族。`src/lib/productGeoCopy.ts` 已覆盖 **50 族**，**剩余 56 族 = 批 3–14 全部 56 个 slug**。
+> 覆盖口径（2026-12-11 复核）：`src/lib/products.ts` 全站 **106 族**；12-11 曾并入 33 个外部供货目录系列（af6ebda6），同日晚间因来源问题 **整批下线**（见文末运行记录「33 族下线」），目录回到 106 族。`src/lib/productGeoCopy.ts` 已覆盖 **56 族**，**剩余 51 族 = 批 4–14 全部 51 个 slug**（12-12 复核 products.ts 实为 107 族，比原口径多 1 族，缺口清单与批 4–14 完全一致）。
 
 ## 规则
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|
 | 1 | P1 | din933-hex-bolt-grade-8-8-hdg, din931-hex-bolt-grade-8-8-hdg, hex-bolt-grade-10-9-hdg, iso-4014-hex-bolt-class-8-8, astm-a325-structural-bolt-set | done | 2026-12-10 | 65c35022 |
 | 2 | P1 | hex-flange-bolt-din6921-grade-8-8, din934-hex-nut-class-8-hdg, din934-hex-nut-class-10, heavy-hex-nut-astm-a563-2h, flange-lock-nut-din6923-serrated | done | 2026-12-11 | 7e0a7d83 |
-| 3 | P1 | threaded-rod-din975-grade-4-8, threaded-rod-grade-8-8-hdg, astm-a193-b7-stud-bolts, flat-washer-din125-hdg, spring-washer-din127 | 待做 | | |
+| 3 | P1 | threaded-rod-din975-grade-4-8, threaded-rod-grade-8-8-hdg, astm-a193-b7-stud-bolts, flat-washer-din125-hdg, spring-washer-din127 | done | 2026-12-12 | b113c63a |
 | 4 | P1→P2 | structural-washer-din6916, anchor-bolts-sabs-153, duplex-nails, hanger-bolts, solar-brackets | 待做 | | |
 | 5 | P2 | rivet-nuts, flange-nuts, cap-nuts, wing-nuts, coupling-nuts | 待做 | | |
 | 6 | P2 | ground-screws, lock-washers, ptfe-nuts, eye-screws, semi-tubular-rivets | 待做 | | |
