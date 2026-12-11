@@ -97,7 +97,9 @@ const nextConfig: NextConfig = {
     // 之前被 tracing 误装进首页函数包（sitemap.xml 单项 881KB），一并剔除，压回 5MB 以内。
     // 2026-12-11: public/downloads(4MB PDF, 12-10 上线的官方目录) 同样只是 CDN 静态分发，
     // 被 trace 后单函数从 2.45MB 涨到 6.29MB，越过 5MB 上限，一并剔除。
-    '*': ['public/images/**', 'public/videos/**', 'public/downloads/**', 'content/**', 'public/sitemap.xml', 'public/sitemap-index.xml', 'public/search/**'],
+    // 2026-12-11: data/（tradewind 快照，gitignore，远端不存在）在本地被 trace 进 /api/quote，
+    // 本地 trace 假高到 8.5MB；剔除后本地口径与远端一致。
+    '*': ['public/images/**', 'public/videos/**', 'public/downloads/**', 'data/**', 'content/**', 'public/sitemap.xml', 'public/sitemap-index.xml', 'public/search/**'],
   },
   // Edge redirects — handled at Vercel edge (~50ms) instead of server-side (~200ms)
   // PageSpeed Insights flagged redirect chain (/) → (/en) costing ~200ms.
