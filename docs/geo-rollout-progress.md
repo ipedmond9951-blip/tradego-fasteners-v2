@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|
 | 1 | P1 | din933-hex-bolt-grade-8-8-hdg, din931-hex-bolt-grade-8-8-hdg, hex-bolt-grade-10-9-hdg, iso-4014-hex-bolt-class-8-8, astm-a325-structural-bolt-set | done | 2026-12-10 | 65c35022 |
 | 2 | P1 | hex-flange-bolt-din6921-grade-8-8, din934-hex-nut-class-8-hdg, din934-hex-nut-class-10, heavy-hex-nut-astm-a563-2h, flange-lock-nut-din6923-serrated | done | 2026-12-11 | 7e0a7d83 |
-| 3 | P1 | threaded-rod-din975-grade-4-8, threaded-rod-grade-8-8-hdg, astm-a193-b7-stud-bolts, flat-washer-din125-hdg, spring-washer-din127 | done | 2026-12-12 | b113c63a |
+| 3 | P1 | threaded-rod-din975-grade-4-8, threaded-rod-grade-8-8-hdg, astm-a193-b7-stud-bolts, flat-washer-din125-hdg, spring-washer-din127 | done | 2026-12-12 | 01df2a30 |
 | 4 | P1→P2 | structural-washer-din6916, anchor-bolts-sabs-153, duplex-nails, hanger-bolts, solar-brackets | 待做 | | |
 | 5 | P2 | rivet-nuts, flange-nuts, cap-nuts, wing-nuts, coupling-nuts | 待做 | | |
 | 6 | P2 | ground-screws, lock-washers, ptfe-nuts, eye-screws, semi-tubular-rivets | 待做 | | |
