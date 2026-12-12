@@ -219,7 +219,7 @@ PY
   USTATE=${URES%%|*}; REST=${URES#*|}; UAGE=${REST%%|*}; UPCT=${REST##*|}
   case "$USTATE" in
     OK) pass "用量快照 ${UAGE}h 前，信用额度已用 ${UPCT}%" ;;
-    HIGH) issue "信用额度已用 ${UPCT}%（$20 含额度快要吃满），查最近部署/Lambda/流量" ;;
+    HIGH) issue "信用额度已用 ${UPCT}%（含额度已吃到 95% 以上），查最近部署/Lambda/流量" ;;
     STALE) issue "用量快照已过期 ${UAGE}h（跑 scripts/vercel-usage-snapshot.sh）" ;;
   esac
 else
