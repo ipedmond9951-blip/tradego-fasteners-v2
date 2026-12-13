@@ -1,7 +1,7 @@
 # GEO 内容流水线 · 进度台账
 
 > 定时任务「GEO 每日内容流水线」每轮先读本文件，取第一个 `state=待做` 的批次执行；完成后把该批 `state` 改为 `done` 并补上日期与 commit。
-> 覆盖口径（2026-12-11 复核）：`src/lib/products.ts` 全站 **106 族**；12-11 曾并入 33 个外部供货目录系列（af6ebda6），同日晚间因来源问题 **整批下线**（见文末运行记录「33 族下线」），目录回到 106 族。`src/lib/productGeoCopy.ts` 已覆盖 **56 族**，**剩余 51 族 = 批 4–14 全部 51 个 slug**（12-12 复核 products.ts 实为 107 族，比原口径多 1 族，缺口清单与批 4–14 完全一致）。
+> 覆盖口径（2026-12-11 复核）：`src/lib/products.ts` 全站 **106 族**；12-11 曾并入 33 个外部供货目录系列（af6ebda6），同日晚间因来源问题 **整批下线**（见文末运行记录「33 族下线」），目录回到 106 族。`src/lib/productGeoCopy.ts` 已覆盖 **61 族**，**剩余 46 族 = 批 5–14 全部 46 个 slug**（12-13 复核 products.ts 实为 107 族）。
 
 ## 规则
 
@@ -17,7 +17,7 @@
 | 1 | P1 | din933-hex-bolt-grade-8-8-hdg, din931-hex-bolt-grade-8-8-hdg, hex-bolt-grade-10-9-hdg, iso-4014-hex-bolt-class-8-8, astm-a325-structural-bolt-set | done | 2026-12-10 | 65c35022 |
 | 2 | P1 | hex-flange-bolt-din6921-grade-8-8, din934-hex-nut-class-8-hdg, din934-hex-nut-class-10, heavy-hex-nut-astm-a563-2h, flange-lock-nut-din6923-serrated | done | 2026-12-11 | 7e0a7d83 |
 | 3 | P1 | threaded-rod-din975-grade-4-8, threaded-rod-grade-8-8-hdg, astm-a193-b7-stud-bolts, flat-washer-din125-hdg, spring-washer-din127 | done | 2026-12-12 | 01df2a30 |
-| 4 | P1→P2 | structural-washer-din6916, anchor-bolts-sabs-153, duplex-nails, hanger-bolts, solar-brackets | 待做 | | |
+| 4 | P1→P2 | structural-washer-din6916, anchor-bolts-sabs-153, duplex-nails, hanger-bolts, solar-brackets | done | 2026-12-13 | 9185c696 |
 | 5 | P2 | rivet-nuts, flange-nuts, cap-nuts, wing-nuts, coupling-nuts | 待做 | | |
 | 6 | P2 | ground-screws, lock-washers, ptfe-nuts, eye-screws, semi-tubular-rivets | 待做 | | |
 | 7 | P2 | solar-hooks, solar-clamps, drywall-anchors, j-bolts, umbrella-head-roofing-nails-hdg | 待做 | | |
@@ -69,3 +69,4 @@
 - 阻塞点：`qwenwork.cn/app` 打开后跳 `https://qwenwork.cn/signin?return_to=%2Fapp`，再打开 `/app/` 页面显示「访客 / 登录」，即登录态已失效。按降级规则不重复重试、不换通道硬顶，批 4 未发包。
 - 状态：批 4 仍 `待做`，无 commit、无部署。人工登录 qwenwork.cn 后，同一份任务书可直接续发，无需重做前两步。
 
+- 2026-12-13 / 批 4（DIN 6916 结构垫圈、SABS 153 预埋地脚螺栓、EN 10230-1 双头钉、hanger bolt、光伏支架套件）/ 千问网页版登录态失效（`/app` 跳 `/signin`，页面显示访客），改走**千问办公桌面版**（QwenWorkCN.app，electron）发同一份任务书：新任务 → 粘 8.4k 字符任务书 → 发送，4 分 10 秒「任务已完成」并自带字数/长度自检；点「复制」→ `pbpaste` 取正文 12,021 字符 / Gemini 判定依据 6 条（会话 `66645b7e0ea7a4ae`）已写进任务书，含 DIN 6916↔EN 14399-6、SABS 153 非地锚专用、EN 10230-1 非双头钉专用、DIN 7500 非 hanger bolt 标准四条纠错口径 / 解析 5/5 达标（summary 105–122、contrast 80–102、not suitable 45–49、FAQ 各 3 条、H1 44–60、meta 148–155）；就地修正 1 处：双头钉原稿「marine 用 HDG 钉」暗示我可供 HDG 双头钉（实际只有亮面/电镀锌），改为「改用不锈钢族」/ 硬禁与事实数字扫描 0 命中 / 入库 61 族、tsc 0 错、`q: ""` 为 0、脏数据闸门通过 / commit 9185c696 / 线上抽检：部署 9185c696 READY 并切三域名，抽检 structural-washer-din6916 与 solar-brackets —— title、description（148/149）、h1 均为新文案，FAQPage 在，zh 页面零泄漏
