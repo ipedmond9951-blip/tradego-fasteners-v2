@@ -441,3 +441,14 @@
 - 内部核算（不进邮件、对外不承诺）：前三档 16,876 USD；末 1 MT 全 0.9 则 17,696、全 1.0 则 17,648、五五分 17,672；运费另计。
 - 待客户回：1 MT 的 0.9/1.0 分配、卸货港、E6013/E7018 是否仍要；收到后按数量档 + 三档运费出 CIF 价。
 - 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-11-报价草稿-Vorarc.md`（v1 带说明段版本同日被 Edmond 否决，留 `-v1.md`）。
+
+**2026-12-13 10:26 已发 M and N Multibrands 首封邮件（邮箱配额恢复后）**
+
+- 触发：客户 2026-12-11 在 WhatsApp `+27 72 420 5548`（Business 名 "M and N Multibrands"）回「please send an email to info@mnptyltd.co.za for the team to respond」；但 12-11、12-12 两次 RCPT 均 `550 Mailbox is full / Blocks limit exceeded`，草稿压到 12-13。
+- 12-13 发前复测 `info@mnptyltd.co.za` → **250 Accepted**（对方清出空间），当即发送。
+- 发件：`Edmond | TradeGo Fasteners <edmond@tradego-fasteners.com>` → `info@mnptyltd.co.za`，Reply-To `sales@tradego-fasteners.com`，主题 `M10x40 8.8 & 3.5x25 drywall - catalogue and four questions`。
+- Message-ID `<6b1e023d.3c98296f.2d39ac.ad95@mx.google.com>`，Sent UID 65；按 UID 取回正文核对与批准稿逐字一致；无附件（3.2 MB 画册改给链接，避免再撑爆对方配额）；发后 INBOX 无本封 DSN。
+- 内容口径：只问四项 —— M10x40 8.8 热镀锌/电镀锌与包装、是否配螺母垫片（同表面处理）、3.5x25 排钉还是散装与每箱盒数、每票吨位与卸货港（Durban / Johannesburg）；明示尚未定价，拿到包装与数量后按真实规格报价、运费单列；给 WhatsApp +86 159 6340 9951。
+- 通道修正：`sales@` / `accounts@mnptyltd.co.za` 均 550 No Such User，`mnptyltd.co.zw` 已无 MX —— 对方真实域只有 `.co.za`，且只有 `info@` 收信。
+- 后续：48 小时（至 2026-12-15 10:26）无回则 WhatsApp 追一句；对方回任一项即按其包装 + 数量档出 CIF 价，三档运费另列。
+- 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-11-回信草稿-MandN.md`（头部已标已发送 + Message-ID + UID）。
