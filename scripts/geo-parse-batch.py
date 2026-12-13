@@ -75,6 +75,10 @@ def sanitize(value):
 
 def parse(path, batch):
     body = clean_body(open(path, encoding="utf-8").read())
+    # 桌面版「复制」出来的纯文本，第一个 slug 顶在文件第 1 行、前面没有换行，
+    # 而切块正则要求 `\n{slug}`。补一个前导换行，否则每批第一族必 MISSING
+    # （旧版靠操作者手动 `text = '\n' + text` 规避，见 geo-seo-orchestration 坑 2）。
+    body = "\n" + body
     out = {}
     for slug in batch:
         m = re.search(rf"\n{re.escape(slug)}\s*\n+\s*Summary:", body)
