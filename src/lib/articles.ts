@@ -144,24 +144,43 @@ export function isThinArticle(article: Article, minWords = 300): boolean {
 
 const articlesDir = path.join(process.cwd(), 'content', 'articles')
 
+/**
+ * 2026-12-14 构建性能：单次构建里内容是不变的，但 getAllArticles() 每次调用都要
+ * readdir + 解析全部 434 个 JSON；而 6,780 个预渲染页面几乎每页都会走一次
+ * （getRelatedByCategory / 分类计数 / 侧栏列表），等于每次构建解析约 290 万个 JSON ——
+ * 实测这就是「Generating static pages 12.9 分钟 / Vercel 3 CPU 小时」的真正大头，
+ * 不是渲染本身。生产构建进程内缓存一份即可；dev 不缓存，改 JSON 立刻生效。
+ */
+const IS_PROD = process.env.NODE_ENV === 'production'
+let allArticlesCache: Article[] | null = null
+const articleBySlugCache = new Map<string, Article | null>()
+
 export function getAllArticles(): Article[] {
+  if (IS_PROD && allArticlesCache) return allArticlesCache
   if (!fs.existsSync(articlesDir)) return []
-  return fs.readdirSync(articlesDir)
+  const out = fs.readdirSync(articlesDir)
     .filter(f => f.endsWith('.json'))
     .map(f => {
       const a = JSON.parse(fs.readFileSync(path.join(articlesDir, f), 'utf-8')) as Article
       return { ...a, image: resolveArticleImage(a) }
     })
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+  if (IS_PROD) allArticlesCache = out
+  return out
 }
 
 export function getArticleBySlug(slug: string): Article | null {
   // URL-encoded Chinese characters need to be decoded before file lookup
   const decodedSlug = decodeURIComponent(slug)
+  if (IS_PROD && articleBySlugCache.has(decodedSlug)) return articleBySlugCache.get(decodedSlug) ?? null
   const filePath = path.join(articlesDir, `${decodedSlug}.json`)
-  if (!fs.existsSync(filePath)) return null
-  const article = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Article
-  return { ...article, image: resolveArticleImage(article) }
+  let article: Article | null = null
+  if (fs.existsSync(filePath)) {
+    const raw = JSON.parse(fs.readFileSync(filePath, 'utf-8')) as Article
+    article = { ...raw, image: resolveArticleImage(raw) }
+  }
+  if (IS_PROD) articleBySlugCache.set(decodedSlug, article)
+  return article
 }
 
 export function getIndexableSlugs(): string[] {

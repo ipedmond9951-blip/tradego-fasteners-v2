@@ -536,3 +536,22 @@ python3 scripts/vercel-mail-watch.py --check --no-notify           # 只落日�
 `logs/vercel-usage-watch.md` 留痕）。解冻后第一件事是把 `active` 置 `false` 并 `vercel-prune.sh --apply` 收回到 3 条。
 
 **注意**：额度重置是**账单周期**（每月 24 日），不是自然月 1 日 —— 别按“月初刷新”排计划。
+
+## 2026-12-14 补丁：构建 CPU 从 3 小时降到分钟级（单点修复）
+
+**症状**：每次构建 3 CPU 小时 ≈ $0.63，占账单 82%。本地 `Generating static pages` 12.9 分钟。
+
+**根因（不是页面多，是重复解析）**：`src/lib/articles.ts` 的 `getAllArticles()` 每次调用都
+`readdir` + 解析全部 434 个 JSON，且没有缓存。6,780 个预渲染页面几乎每页都会经过它
+（`getRelatedByCategory`、分类计数、侧栏列表），一次构建等于解析约 **290 万个 JSON**。
+
+**修复**：生产构建进程内缓存 `getAllArticles()` 与 `getArticleBySlug()`（dev 不缓存，改 JSON 立刻生效）。
+
+**效果（本机实测，同机同内容）**：`Generating static pages` **12.9 分钟 → 22.7 秒**（6780/6780），
+编译 4.8s → 2.9s。按同比例折算 Vercel 构建从约 180 CPU 分钟降到约 5–6 分钟，单次构建
+$0.63 → 约 **$0.02**，一天 1 次全年约 $0.6/月。
+
+**行为核对**：`/en/...` 200 + index；`/ja/` 薄稿页仍 200 + `noindex, follow`；乱造 slug 404；
+未知语种 307；标题/h2 数/Article schema 与线上一致。**页面数与索引策略一个没动**，
+所以对 GEO/SEO 是零变更 —— 原计划的"少渲染 1,381 个 noindex 语种组合"因此不再必要
+（该维度由 `[locale]/layout.tsx` 的 generateStaticParams 决定，裁剪需重构路由树，风险不值得）。
