@@ -258,6 +258,15 @@ const nextConfig: NextConfig = {
           'isolation-washers': 'washers',
           'nuts-washers': 'washers',
           'Nuts-washers-assortment': 'washers',
+          // 2026-12-14 GSC 复看补：GSC 404 抽样里仍在裸 404 的 6 个历史 slug（旧站 sitemap 遗留，
+          // 文章里也有内链指向）。前三只有确定单品页，后三个是泛品类，落产品总览。
+          'pipe-flange-bolts': 'flange-bolts',
+          'hot-dip-galvanized-bolts': 'din931-hex-bolt-grade-8-8-hdg',
+          'structural-nuts': 'heavy-hex-nut-astm-a563-2h',
+          'concrete-anchors': 'drop-in-anchors',
+          'bulk-fasteners': null,
+          '316l-stainless-fasteners': null,
+          'stainless-steel-fasteners': null,
           // → 产品总览（暂无对应单品页的品类）
           'agricultural-fasteners': null,
           'belt-tools': null,
