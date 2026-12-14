@@ -86,7 +86,10 @@ import json, sys, datetime
 ds = json.load(sys.stdin)
 tz = datetime.timezone(datetime.timedelta(hours=8))
 today = datetime.datetime.now(tz).date()
-today_ds = [d for d in ds if datetime.datetime.fromtimestamp(d["createdAt"]/1000, tz).date() == today]
+# 2026-12-14: 当日部署数同样排除 CANCELED —— 纯 docs/scripts 推送被 ignoreCommand 跳过时
+# 会留一条 CANCELED 记录，它不是构建、不占额度，计进"当日部署"会让审计误报（12-14 就这样多报 1 次）。
+today_ds = [d for d in ds if datetime.datetime.fromtimestamp(d["createdAt"]/1000, tz).date() == today
+            and (d.get("state") or "") != "CANCELED"]
 cli = [d for d in ds if (d.get("source") or "") != "git" and d.get("target") == "production"]
 # 保留数只算占位部署：CANCELED（ignoreCommand 跳过构建的记录）没有产物，prune 会即时删除，
 # 不能算进"线上保留 3 条"，否则每次纯 docs 推送都会误报第 4 条。
