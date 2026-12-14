@@ -515,3 +515,24 @@ python3 scripts/vercel-mail-watch.py --check --no-notify           # 只落日�
 
 保留数超 3 仍是老问题：`deploy-flush` 的首次 prune 触发时新部署还没出现在 API，需第二次
 `vercel-prune.sh --apply`（CANCELED 记录同理，见记忆 p1_ARip7MWIXDc）。
+
+## 2026-12-14 补丁：部署冻结 + 每日 1 次构建
+
+**起因**：Pro 的 $20 信用额度 12-13 起 100% 饱和（账单周期 Nov 24 – Dec 24，构建占约 82%），
+进入按量计费。用户口径：本周期内**暂停部署**，等 12-24 周期刷新；此后**每天只发 1 次**；已保留的 4 条部署**不删**。
+
+**三条护栏（都在 `scripts/`，改前留 `logs/*.bak-20261213-165012`）**
+
+1. 开关 `scripts/deploy-freeze.json`：`active` / `until`（`2026-12-24T00:00:00+08:00`）/ `reason`。
+   到期自动失效（脚本按 `until` 判，不依赖人去关）。放在 `scripts/` 而不是 `logs/`，是为了让别的机器 clone 下来的钩子也读得到。
+2. `scripts/deploy-freeze.py`：退出码 0=冻结中、1=未冻结/已到期。两个调用方都只读它，不各写一套判定。
+3. 拦截点两处：`deploy-budget.sh`（pre-push 钩子路径，管所有裸 `git push`）、`deploy-flush.sh`（发版路径，`--force` 也拦）。
+   **不产生构建的 docs/scripts 推送照常放行**（`ignoreCommand` 会跳过，不占额度）。
+4. `DEPLOY_DAILY_LIMIT` / `AUDIT_DAILY_LIMIT` 默认 3 → **1**。
+5. 审计（`vercel-audit.sh`）冻结期内把「保留 >3」「额度 ≥95%」降级为说明项，日志结论记 `PASS(freeze)`——
+   这两条是已知状态，不是新违规；不降级会每天刷同一条 FAIL，把真问题淹掉。
+
+**解冻**：12-24 零点自动失效。要提前发版：`DEPLOY_FREEZE_BYPASS=1 bash scripts/deploy-flush.sh --force`（会烧超额额度，须先在
+`logs/vercel-usage-watch.md` 留痕）。解冻后第一件事是把 `active` 置 `false` 并 `vercel-prune.sh --apply` 收回到 3 条。
+
+**注意**：额度重置是**账单周期**（每月 24 日），不是自然月 1 日 —— 别按“月初刷新”排计划。

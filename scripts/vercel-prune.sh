@@ -16,6 +16,12 @@ KEEP="${KEEP:-3}"
 APPLY=0
 [ "${1:-}" = "--apply" ] && APPLY=1
 
+# 2026-12-14: 冻结期内不删部署（用户口径「不用删」），免得推送脚本时顺手把第 4 条清掉。
+if [ "${VERCEL_PRUNE_FORCE:-0}" != "1" ] && python3 "$(dirname "$0")/deploy-freeze.py" >/dev/null 2>&1; then
+  echo "❄️  冻结期，跳过部署清理（保留 ${KEEP} 条的口径暂停执行；确需清理: VERCEL_PRUNE_FORCE=1 bash scripts/vercel-prune.sh --apply）"
+  exit 0
+fi
+
 TOKEN="${VERCEL_TOKEN:-$(python3 "$(dirname "$0")/vercel-token.py")}"
 
 LIST=$(python3 scripts/vercel_deployments.py --limit 50)

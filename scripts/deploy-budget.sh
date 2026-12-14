@@ -14,8 +14,16 @@
 #   DEPLOY_FORCE=1 git push                       # 明确知道在做什么时强制推送
 
 set -u
-LIMIT="${DEPLOY_DAILY_LIMIT:-3}"
+# 2026-12-14: 用户定「以后每天只发 1 次部署」—— 默认预算 3 → 1
+LIMIT="${DEPLOY_DAILY_LIMIT:-1}"
 PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+
+# 2026-12-14: 部署冻结（额度 $20/$20 饱和，冻到 12-24 账单周期刷新）。开关见 scripts/deploy-freeze.json
+if [ "${DEPLOY_FREEZE_BYPASS:-0}" != "1" ] && python3 "$PROJECT_DIR/scripts/deploy-freeze.py"; then
+  echo "❌ 冻结期不发版，本次 push 被拦下（不会产生构建，额度不再增长）。"
+  echo "   到期自动失效；确需立刻发版（会烧超额额度）: DEPLOY_FREEZE_BYPASS=1 bash scripts/deploy-flush.sh --force"
+  exit 1
+fi
 LEDGER="$PROJECT_DIR/logs/deploy-budget.json"
 PROJECT_ID="${VERCEL_PROJECT_ID:-prj_3D7E2O74NPWtxH9vQM5zWkGy9lVZ}"
 HIST="${DEPLOY_HIST:-$PROJECT_DIR/logs/deploy-history.jsonl}"

@@ -6,7 +6,7 @@
 #
 # 检测项（对应 docs/VERCEL-OPS.md）：
 #   1. 部署来源: 生产部署的 source 必须是 git（CLI 直推会是 cli）
-#   2. 当日部署数（北京时间）≤ AUDIT_DAILY_LIMIT（默认 3）
+#   2. 当日部署数（北京时间）≤ AUDIT_DAILY_LIMIT（默认 1，2026-12-14 用户口径：每天只发 1 次）
 #   3. 线上保留部署数 ≤ AUDIT_KEEP（默认 3）
 #   4. 线上最新 commit sha == origin/main HEAD
 #   5. 最近部署的 commit 必须存在于本地 git 历史（未推送代码不得上线）
@@ -25,8 +25,12 @@ cd "$ROOT" || exit 1
 
 QUIET=0
 [ "${1:-}" = "--quiet" ] && QUIET=1
-DAILY_LIMIT="${AUDIT_DAILY_LIMIT:-3}"
+DAILY_LIMIT="${AUDIT_DAILY_LIMIT:-1}"
 KEEP="${AUDIT_KEEP:-3}"
+# 2026-12-14: 冻结期判定。冻结期内"保留超限""额度吃满"属已知状态（用户明示不删、停发到 12-24），
+# 降级为说明项，免得每天定时任务都报同一条 FAIL 把真问题淹掉。
+FREEZE_ACTIVE=0
+python3 "$(dirname "$0")/deploy-freeze.py" >/dev/null 2>&1 && FREEZE_ACTIVE=1
 # token 会过期（只在 CLI 联网时续期）：统一走 helper，取不到就留空，让调用方自然退化为"读不到"
 VERCEL_TOKEN="$(python3 "$(dirname "$0")/vercel-token.py" 2>/dev/null || true)"
 export VERCEL_TOKEN
@@ -132,7 +136,13 @@ case "$POLICY" in
 esac
 
 [ "$TODAYN" -le "$DAILY_LIMIT" ] && pass "当日部署 ${TODAYN} 次（≤${DAILY_LIMIT}）" || issue "当日部署 $TODAYN 次，超过 $DAILY_LIMIT 次上限"
-[ "$TOTAL" -le "$KEEP" ] && pass "线上保留 ${TOTAL} 条（≤${KEEP}）" || issue "线上保留 $TOTAL 条，超过 $KEEP 条（跑 vercel-prune.sh --apply）"
+if [ "$TOTAL" -le "$KEEP" ]; then
+  pass "线上保留 ${TOTAL} 条（≤${KEEP}）"
+elif [ "$FREEZE_ACTIVE" = "1" ]; then
+  pass "线上保留 ${TOTAL} 条（冻结期按用户 12-14 口径不删，解冻后 prune 回 ${KEEP}）"
+else
+  issue "线上保留 $TOTAL 条，超过 $KEEP 条（跑 vercel-prune.sh --apply）"
+fi
 
 # --- 4/5. sha 对齐与来源合法性 ---
 LIVE=$(printf '%s' "$DATA" | python3 -c 'import json,sys;ds=json.load(sys.stdin);x=next((d for d in ds if d.get("state")=="READY" and d.get("target")=="production"),{});print(json.dumps(x))')
@@ -219,7 +229,12 @@ PY
   USTATE=${URES%%|*}; REST=${URES#*|}; UAGE=${REST%%|*}; UPCT=${REST##*|}
   case "$USTATE" in
     OK) pass "用量快照 ${UAGE}h 前，信用额度已用 ${UPCT}%" ;;
-    HIGH) issue "信用额度已用 ${UPCT}%（含额度已吃到 95% 以上），查最近部署/Lambda/流量" ;;
+    HIGH)
+      if [ "$FREEZE_ACTIVE" = "1" ]; then
+        pass "信用额度已用 ${UPCT}%（冻结期无新构建，超量不再增长，等 12-24 周期刷新）"
+      else
+        issue "信用额度已用 ${UPCT}%（含额度已吃到 95% 以上），查最近部署/Lambda/流量"
+      fi ;;
     STALE) issue "用量快照已过期 ${UAGE}h（跑 scripts/vercel-usage-snapshot.sh）" ;;
   esac
 else
@@ -299,6 +314,7 @@ fi
 
 # --- 记录 ---
 RESULT="PASS"; [ "$FAIL" -gt 0 ] && RESULT="FAIL($FAIL)"
+[ "$FREEZE_ACTIVE" = "1" ] && RESULT="$RESULT(freeze)"
 printf '%s | %s | 当日部署=%s 保留=%s cli直推=%s 最新=%s\n' "$(date '+%F %T')" "$RESULT" "$TODAYN" "$TOTAL" "$CLIN" "${LATEST_SHA:0:8}" >> "$LOG"
 
 if [ "$FAIL" -gt 0 ]; then

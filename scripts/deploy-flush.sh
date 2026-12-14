@@ -73,6 +73,13 @@ if [ -n "$PREV_SHA" ] && git cat-file -e "$PREV_SHA" 2>/dev/null; then
   [ -z "$(git diff --name-only "$PREV_SHA"..HEAD -- content src public next.config.ts package.json 2>/dev/null)" ] && WILL_BUILD=0
 fi
 
+# 2026-12-14: 冻结期一律不发版（连 --force 也拦，避免顺手烧超额额度）。
+# 只放行不产生构建的 docs/scripts 推送 —— 这类由 ignoreCommand 跳过，不占额度。
+if [ "$WILL_BUILD" -eq 1 ] && [ "${DEPLOY_FREEZE_BYPASS:-0}" != "1" ] && python3 scripts/deploy-freeze.py; then
+  echo "$LOG_PREFIX ⏸ 冻结期，$UNPUSHED 个提交留在本地，等解冻后一次发版"
+  exit 0
+fi
+
 # 零点窗口让路 2026-12-02: 00:00-01:00(CST) 留给零点定时任务，守护进程本轮不抢当日第 1 次额度
 # 调用方是 launchd 守护进程时由 plist 传 DEPLOY_CALLER=daemon
 if [ "${DEPLOY_CALLER:-}" = "daemon" ] && [ "$(TZ=Asia/Shanghai date +%H%M)" -lt 0100 ]; then
