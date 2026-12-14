@@ -134,11 +134,20 @@ check_vercel() {
     warn "无法读取部署列表（检查 vercel CLI 登录），跳过"
     return
   fi
-  COUNT=$(echo "$J" | python3 -c "import json,sys;print(len(json.load(sys.stdin).get('deployments',[])))" 2>/dev/null || echo 0)
+  # 2026-12-14: 与 audit/prune 统一口径 —— CANCELED（ignoreCommand 跳过）不占保留位，
+  # 否则每次纯 docs/scripts 推送都会把这里的计数顶上去，冻结期又 prune 不掉，push 直接被自己的守卫卡死。
+  COUNT=$(echo "$J" | python3 -c "
+import json,sys
+ds=json.load(sys.stdin).get('deployments',[])
+print(len([d for d in ds if (d.get('state') or '') != 'CANCELED']))" 2>/dev/null || echo 0)
   if [ "$COUNT" -le 3 ]; then
     ok "线上部署 $COUNT 条（≤3）"
   elif [ "$COUNT" -eq 4 ]; then
-    warn "线上部署 4 条，本次 push 后自动 prune 到 3 条"
+    if python3 "$(dirname "$0")/deploy-freeze.py" >/dev/null 2>&1; then
+      ok "线上部署 4 条（部署冻结期不 prune，按用户 12-14 口径保留）"
+    else
+      warn "线上部署 4 条，本次 push 后自动 prune 到 3 条"
+    fi
   else
     bad "线上部署 $COUNT 条（>4），先执行 bash scripts/vercel-prune.sh --apply"
   fi
