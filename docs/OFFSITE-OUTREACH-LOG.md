@@ -452,3 +452,15 @@
 - 通道修正：`sales@` / `accounts@mnptyltd.co.za` 均 550 No Such User，`mnptyltd.co.zw` 已无 MX —— 对方真实域只有 `.co.za`，且只有 `info@` 收信。
 - 后续：48 小时（至 2026-12-15 10:26）无回则 WhatsApp 追一句；对方回任一项即按其包装 + 数量档出 CIF 价，三档运费另列。
 - 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-11-回信草稿-MandN.md`（头部已标已发送 + Message-ID + UID）。
+
+**2026-12-14 21:16 已发 M and N Multibrands 追问（第二封）**
+
+- 触发：Edmond 明确指令「再给他发邮件」（客户 12-11 WhatsApp 原话 "please send an email to info@mnptyltd.co.za for the team to respond"）。
+- 发前 RCPT 复测：`info@mnptyltd.co.za` → **250 OK**（配额仍有余量，未回到 550 满箱）。
+- 发件：`Edmond | TradeGo Fasteners <edmond@tradego-fasteners.com>` → `info@mnptyltd.co.za`，Reply-To `sales@tradego-fasteners.com`，主题 `Re: M10x40 8.8 & 3.5x25 drywall - catalogue and four questions`。
+- 线程：`In-Reply-To` 指向我方 12-13 那封 `<6b1e023d.3c98296f.2d39ac.ad95@mx.google.com>`，`References` 带上客户 12-07 原信 `<f6c6af7b95c861a8e6951667cb95cecb@mnptyltd.co.za>`，客户侧会看到完整一串。
+- Message-ID `<179725416895.64948.16926679522969770087@tradego-fasteners.com>`，Sent UID 78，按 UID 取回正文核对无误，无附件。
+- 内容：说明上一封 12-13 已被接收、重贴画册链接、四项规格问题不变，并给退路——「拍一张你现在用的包装照片 + 大概每次订多少」也够报价；WhatsApp +86 159 6340 9951。
+- 未加任何价格、贸易术语、付款条件或有效期，与 12-13 口径一致。
+- 发后核查：INBOX 无本封 DSN（现存 mailer-daemon 为 12-10 旧信、postmaster 为 12-13 DMARC 报告，均与本次无关）。
+- 后续：若至 2026-12-17 仍无回，转 WhatsApp `+27 72 420 5548` 人工追（机器不代发），并把四项压成一条消息。
