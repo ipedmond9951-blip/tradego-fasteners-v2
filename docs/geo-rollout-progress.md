@@ -70,3 +70,20 @@
 - 状态：批 4 仍 `待做`，无 commit、无部署。人工登录 qwenwork.cn 后，同一份任务书可直接续发，无需重做前两步。
 
 - 2026-12-13 / 批 4（DIN 6916 结构垫圈、SABS 153 预埋地脚螺栓、EN 10230-1 双头钉、hanger bolt、光伏支架套件）/ 千问网页版登录态失效（`/app` 跳 `/signin`，页面显示访客），改走**千问办公桌面版**（QwenWorkCN.app，electron）发同一份任务书：新任务 → 粘 8.4k 字符任务书 → 发送，4 分 10 秒「任务已完成」并自带字数/长度自检；点「复制」→ `pbpaste` 取正文 12,021 字符 / Gemini 判定依据 6 条（会话 `66645b7e0ea7a4ae`）已写进任务书，含 DIN 6916↔EN 14399-6、SABS 153 非地锚专用、EN 10230-1 非双头钉专用、DIN 7500 非 hanger bolt 标准四条纠错口径 / 解析 5/5 达标（summary 105–122、contrast 80–102、not suitable 45–49、FAQ 各 3 条、H1 44–60、meta 148–155）；就地修正 1 处：双头钉原稿「marine 用 HDG 钉」暗示我可供 HDG 双头钉（实际只有亮面/电镀锌），改为「改用不锈钢族」/ 硬禁与事实数字扫描 0 命中 / 入库 61 族、tsc 0 错、`q: ""` 为 0、脏数据闸门通过 / commit 9185c696 / 线上抽检：部署 9185c696 READY 并切三域名，抽检 structural-washer-din6916 与 solar-brackets —— title、description（148/149）、h1 均为新文案，FAQPage 在，zh 页面零泄漏
+
+## 2026-12-15｜目录扩容：第三方光伏配件宣传册去标识后 7 族入库（冻结期本地落库）
+
+- 来源：20 页扫描型宣传册（无文本层）。对方厂名/Logo/地址/斜向水印/证书页/产能口号/联系方式一律剔除，不入库、不写进文案；工程图纸、厂房与设备照、带中文引线标注的系统渲染图未采用。
+- 新增 7 族（products.ts + 10 语种 name/description + 英文 GEO 五字段 + 3 FAQ + solar 分类挂接）：
+  - `solar-m-water-gutter`（M 型光伏水槽）
+  - `solar-zam-rail`（ZAM 涂层成型钢导轨，0.55-0.6mm）
+  - `solar-maintenance-walkway`（花纹板检修踏板，300/400/500mm 宽，14/20mm 高）
+  - `bipv-waterproof-kit`（BIPV 防水成套件：W/U 主水槽、横梁、U 抱箍、边/中压块、角码）
+  - `solar-flat-roof-kit`（平屋顶倾角套件：檩条/斜撑/斜梁/三角件/侧压块）
+  - `solar-trapezoid-clamp`（梯形/立边夹具 + H 轨，SS304 固件）
+  - `solar-carport-structure`（光伏车棚立柱横梁结构，单排/双排）
+- 图片：7 张 900×900 JPEG，取自 PDF 内嵌干净整页（渲染 PNG 带叠加水印，弃用）；裁切时剔除蓝色标题条、中文标签条、虚线引线与页码，落 `public/images/products/<slug>.jpg`。
+- 闸门：`check-geo-copy` 通过（新族零告警；存量 33 处历史告警不阻断）；`tsc --noEmit` 0 错；eslint 干净；`check-build-assets` 通过；`content_gate` 无新增 BLOCK；GEO 层硬禁词/币种/MOQ/交期/产能/CJK 扫描 0 命中。
+- 入库：commit `f183faddb`，11 文件（4 个 lib + 7 图）；既有在途 docs/scripts 改动未并入本批。
+- 部署：账单周期冻结至 2026-12-24 00:00，本轮未发版。解冻后随每日 1 次构建上线；上线前抽检 7 族 title/description/h1/FAQPage 与图片 200。
+- 未做：未建独立 article JSON 与 productGuides 文章（对齐 solar-hooks、solar-clamps 既有口径，产品页 GEO 文案即 on-page SEO）；册内滑块/翼母/接地片/MC4/胶条等小件并入相关族，未单列。
