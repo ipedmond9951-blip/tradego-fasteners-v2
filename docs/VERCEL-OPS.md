@@ -555,3 +555,30 @@ $0.63 → 约 **$0.02**，一天 1 次全年约 $0.6/月。
 未知语种 307；标题/h2 数/Article schema 与线上一致。**页面数与索引策略一个没动**，
 所以对 GEO/SEO 是零变更 —— 原计划的"少渲染 1,381 个 noindex 语种组合"因此不再必要
 （该维度由 `[locale]/layout.tsx` 的 generateStaticParams 决定，裁剪需重构路由树，风险不值得）。
+
+## 2026-12-15 补丁：冻结搬到构建侧（管得住别的机器）
+
+**暴露的问题**：12-14 19:18 / 19:22 两次真实构建（`1075ea2d`、`afa28a0a`）在本机
+`logs/bare-push.log` 与 `logs/deploy-history.jsonl` 里**都没有记录** —— 推送来自另一台机器/克隆，
+那边没读 `scripts/deploy-freeze.json`，pre-push 冻结对它等于不存在。
+
+**修法（不是加日志，是把拦截点搬到必经之路）**：`vercel.json` 的 `ignoreCommand` 改为
+`bash scripts/vercel-ignore-build.sh`（退出 0 = 跳过构建、非 0 = 构建）。这个脚本由 Vercel 在
+构建容器里执行，所以不管代码从哪台机器推、哪个 agent 推、Dashboard 手动 Redeploy，都要先过它：
+
+1. `scripts/deploy-freeze.json` 的 `active=true` 且未到 `until` → 跳过构建（记一条 CANCELED，0 额度）。
+   **解冻不需要绕过任何闸**：把 `active` 改 `false` 一起提交，那个提交读到的就是 `false`，照常构建（不会自我锁死）。
+2. 冻结已过期（`now ≥ until`）→ 自动放行，防止忘记改开关把站点永久锁死。
+3. 其余照旧：只有 `content/ src/ public/ next.config.ts package.json` 变动才构建，纯 `docs/scripts` 跳过。
+
+日期解析同时兼容 GNU `date -d`（Vercel 镜像）与 BSD `date -j -f`（本机调试）；解析不出来按"仍冻结"处理。
+
+**审计同步加一项（第 3.5 项）**：冻结期内只要冒出 READY/ERROR 的生产构建、且不在
+`deploy-freeze.json` 的 `allow_builds` 白名单里，就判违规。已有的两次历史构建（`1075ea2d`、`afa28a0a`）
+已进白名单；`since` 字段是冻结起点，用来划时间线。
+
+**自检覆盖**：`vercel-gate-selftest.sh` 增 4 例（冻结必跳过 / 解冻+content 必构建 / 解冻+纯 docs 仍跳过 /
+冻结到期必须放行），现共 10 项。
+
+**注意**：这条闸只在"会有构建"时才有意义 —— 它是省钱闸，不是内容闸；GEO/SEO 的检查仍在
+`deploy-preflight.sh` 里，二者互不替代。

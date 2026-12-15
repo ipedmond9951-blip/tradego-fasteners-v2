@@ -147,6 +147,41 @@ else
   issue "线上保留 $TOTAL 条，超过 $KEEP 条（跑 vercel-prune.sh --apply）"
 fi
 
+# --- 3.5 冻结期是否仍冒出真实构建（2026-12-15 加）---
+# 背景：本机 pre-push 钩子管不了别的机器/克隆 —— 12-14 19:18 / 19:22 就漏了两次真实构建
+# （1075ea2d、afa28a0a，本机 bare-push.log 与 deploy-history.jsonl 都无记录）。
+# 现在构建侧由 vercel.json 的 ignoreCommand（scripts/vercel-ignore-build.sh）兜底，
+# 因此冻结期内每一条 READY/ERROR 的生产构建都必须是 allow_builds 里批准过的例外。
+# 注意：这里用 python3 -c + 管道读 DATA，不能用 heredoc（heredoc 会顶掉 stdin）。
+if [ "$FREEZE_ACTIVE" = "1" ]; then
+  FB=$(printf '%s' "$DATA" | python3 -c "
+import json, sys, datetime
+ds = json.load(sys.stdin)
+fz = json.load(open(sys.argv[1]))
+tz = datetime.timezone(datetime.timedelta(hours=8))
+try:
+    since = datetime.datetime.fromisoformat(fz.get('since') or '')
+    if since.tzinfo is None:
+        since = since.replace(tzinfo=tz)
+except Exception:
+    since = datetime.datetime(1970, 1, 1, tzinfo=tz)
+allow = {(a or '')[:8] for a in (fz.get('allow_builds') or [])}
+bad = [d for d in ds
+       if d.get('target') == 'production'
+       and (d.get('state') or '') in ('READY', 'ERROR', 'BUILDING', 'QUEUED', 'INITIALIZING')
+       and (d.get('createdAt') or 0) / 1000 >= since.timestamp()
+       and d.get('sha') not in allow]
+shas = sorted({d.get('sha') for d in bad if d.get('sha')})
+print('%d|%s' % (len(bad), ' '.join(shas)))
+" "$ROOT/scripts/deploy-freeze.json" 2>/dev/null || echo "")
+  FBN=${FB%%|*}; FBS=${FB#*|}
+  case "$FBN" in
+    ''|*[!0-9]*) say "  ℹ️  冻结期新构建检测跳过（读不到部署列表/开关字段）" ;;
+    0) pass "冻结期内无未经批准的生产构建（闸门在构建侧生效）" ;;
+    *) issue "冻结期内出现 ${FBN} 次未经批准的生产构建（${FBS}）—— 有机器绕过了 ignoreCommand：查是谁推的，先把构建费停住" ;;
+  esac
+fi
+
 # --- 4/5. sha 对齐与来源合法性 ---
 LIVE=$(printf '%s' "$DATA" | python3 -c 'import json,sys;ds=json.load(sys.stdin);x=next((d for d in ds if d.get("state")=="READY" and d.get("target")=="production"),{});print(json.dumps(x))')
 LATEST_SHA=$(printf '%s' "$LIVE" | python3 -c 'import json,sys;d=json.load(sys.stdin);print(d.get("sha_full",""))')
@@ -273,7 +308,7 @@ fi
 # --- 10. 护栏自检（闸门必须真的拦得住，而不是永远打印"放行"）---
 if [ "${AUDIT_SELFTEST:-1}" = "1" ] && [ -x scripts/vercel-gate-selftest.sh ]; then
   if OUT=$(bash scripts/vercel-gate-selftest.sh 2>&1); then
-    pass "护栏自检通过（预算拦截/放行/逃生口/取数/钩子 5 项）"
+    pass "护栏自检通过（预算拦截/放行/逃生口/取数/钩子/构建侧冻结闸 10 项）"
   else
     issue "护栏自检失败：
 $OUT"

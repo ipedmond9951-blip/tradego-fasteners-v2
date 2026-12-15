@@ -140,14 +140,17 @@ check_vercel() {
 import json,sys
 ds=json.load(sys.stdin).get('deployments',[])
 print(len([d for d in ds if (d.get('state') or '') != 'CANCELED']))" 2>/dev/null || echo 0)
+  # 2026-12-15: 冻结期一律不算违规。冻结期不 prune（用户 12-14：不用删），而别的机器/克隆
+  # 仍可能推真实构建把条数顶上去 —— 12-15 实测 5 条，守卫把自己人的 push 也拦了，与审计的
+  # PASS(freeze) 口径不一致。解冻后 prune 回 3 条即可。
+  FREEZING=0
+  python3 "$(dirname "$0")/deploy-freeze.py" >/dev/null 2>&1 && FREEZING=1
   if [ "$COUNT" -le 3 ]; then
     ok "线上部署 $COUNT 条（≤3）"
+  elif [ "$FREEZING" = "1" ]; then
+    ok "线上部署 $COUNT 条（部署冻结期不 prune，按用户 12-14 口径保留；解冻后 prune 回 3）"
   elif [ "$COUNT" -eq 4 ]; then
-    if python3 "$(dirname "$0")/deploy-freeze.py" >/dev/null 2>&1; then
-      ok "线上部署 4 条（部署冻结期不 prune，按用户 12-14 口径保留）"
-    else
-      warn "线上部署 4 条，本次 push 后自动 prune 到 3 条"
-    fi
+    warn "线上部署 4 条，本次 push 后自动 prune 到 3 条"
   else
     bad "线上部署 $COUNT 条（>4），先执行 bash scripts/vercel-prune.sh --apply"
   fi
