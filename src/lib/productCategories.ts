@@ -174,7 +174,7 @@ export const productCategories: ProductCategory[] = [
       de: 'Solarhaken, Klemmen, Halterungen, Aluminiumprofile, Stahlkanäle und Metallwinkel.',
       hi: 'सोलर हुक, क्लैंप, ब्रैकेट, एल्युमिनियम प्रोफाइल, स्टील चैनल और मेटल ब्रैकेट।',
     },
-    slugs: ['solar-brackets', 'solar-hooks', 'solar-clamps', 'aluminum-profiles', 'steel-channels', 'metal-brackets'],
+    slugs: ['solar-brackets', 'solar-hooks', 'solar-clamps', 'aluminum-profiles', 'steel-channels', 'metal-brackets', 'solar-m-water-gutter', 'solar-zam-rail', 'solar-maintenance-walkway', 'bipv-waterproof-kit', 'solar-flat-roof-kit', 'solar-trapezoid-clamp', 'solar-carport-structure'],
   },
   {
     key: 'waterproofing',
