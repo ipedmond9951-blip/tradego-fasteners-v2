@@ -475,3 +475,14 @@
 - 刻意未提 E6013/E7018，等这封回了再单独问，避免一次抛太多问题压回复率。
 - 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-16-回信草稿-Vorarc.md`。
 - 后续：若至 2026-12-19 仍无回，转 WhatsApp/电话 +27 79 422 0373（Consacre 手机）人工追。
+
+**2026-12-16 14:06 已回 Chris Commerce kft（匈牙利）· 站内表单线索 QT-202612062028-TCHJ**
+
+- 线索来源：官网询盘表单 en，2026-12-06 20:28 CST，此前**从未进入业务视野**。原因：Vercel 生产变量 `INQUIRY_EMAIL=zhangming@tradego-fasteners.com`（不在邮箱巡检的三个别名箱内）、`CRM_API_URL=https://large-carpets-kiss.loca.lt`（本地隧道已失效），故 `inquiries`/`customer_leads` 两表均无记录，唯一留痕是 Telegram 推送与 Resend 两条发信记录。
+- Resend 凭证：12-06 12:28:11 UTC 买家收到 `Your FOB quotation QT-202612062028-TCHJ — Anchor Bolts`（last_event `opened`），同秒我方通知发往 zhangming@（`opened`）。买家已看过 `US$993/t` 的网站占位价——该价由 `src/lib/pricing.ts` 按 slug 哈希生成（基准 1000/t ±5–40），代码注明"不代表真实成交价"。
+- 客户：Czumpf Chris `<chriscommerceltd@gmail.com>`，Chris Commerce kft，匈牙利；需求 M12×100 混凝土锚栓 10,000 支（≈1 t），另要 catalogue + price list。
+- 口径（Edmond 2026-12-16 定）：**不报价**；请对方加我方 WhatsApp、索要对方 WhatsApp；报价以 WhatsApp 回复为准；索要其现用产品照片。
+- 已发：`edmond@tradego-fasteners.com` → `chriscommerceltd@gmail.com`，Reply-To `sales@tradego-fasteners.com`，主题 `Re: Your FOB quotation QT-202612062028-TCHJ - Anchor Bolts`，Message-ID `<179740119418.25958.6754749857826670916@tradego-fasteners.com>`，Sent UID 112；发后查 `mailer-daemon`/`postmaster`（SINCE 16-Dec）均 0，无退信。
+- 正文要点：致谢并致歉延误（说明信件到了销售台但不在每日查看的箱）；声明官网自动价为按吨占位价、请忽略，锚栓按支计价；请对方加 +86 159 6340 9951 并回传其 WhatsApp 号；请传现用锚栓照片（头部/螺纹/固定基材）以确认 wedge/sleeve/drop-in 与表面处理；给画册链接（不含价格）；承诺规格与号码到手当天在 WhatsApp 给价。
+- 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-16-回信草稿-ChrisCommerce.md`（含未采用的有价版思路）。
+- 待修：`INQUIRY_EMAIL` 应改为 sales@、`CRM_API_URL` 应指向可用后端、zhangming@ 应纳入巡检，否则下一个表单线索仍会漏。
