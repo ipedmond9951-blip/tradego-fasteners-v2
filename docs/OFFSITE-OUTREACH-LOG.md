@@ -464,3 +464,14 @@
 - 未加任何价格、贸易术语、付款条件或有效期，与 12-13 口径一致。
 - 发后核查：INBOX 无本封 DSN（现存 mailer-daemon 为 12-10 旧信、postmaster 为 12-13 DMARC 报告，均与本次无关）。
 - 后续：若至 2026-12-17 仍无回，转 WhatsApp `+27 72 420 5548` 人工追（机器不代发），并把四项压成一条消息。
+
+**2026-12-16 11:54 已发 Vorarc 追问（第 3 封，报价后第 5 天静默）**
+
+- 触发：12-11 13:55 报价后 5 天无回信无退信；Edmond 回「Vorarc可以回」。
+- 发件：`Edmond | TradeGo Fasteners <edmond@tradego-fasteners.com>` → `sales@vorarc.co.za`，Reply-To `sales@tradego-fasteners.com`，主题沿用 `RE: E6013 & ER70S-6 for South Africa`。
+- 线程：`In-Reply-To` 指我方 12-11 报价 `<179696854880.11279.15924064866676450179@tradego-fasteners.com>`，`References` 带客户 12-10 原信 + 我方报价两封。
+- Message-ID `<179739326705.8570.21487409080002910@tradego-fasteners.com>`，Sent UID 111；取回正文核对无误；发后查 `mailer-daemon` / `postmaster`（SINCE 15-Dec）均 0，无本封退信。
+- 只问两件事：末 1 MT 在 0.9 mm 与 1.0 mm 之间怎么分（820 vs 772 USD/t 差 48）、卸哪个南非港（定运费）。未重报价格、未加贸易术语/有效期/付款条件。
+- 刻意未提 E6013/E7018，等这封回了再单独问，避免一次抛太多问题压回复率。
+- 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-16-回信草稿-Vorarc.md`。
+- 后续：若至 2026-12-19 仍无回，转 WhatsApp/电话 +27 79 422 0373（Consacre 手机）人工追。
