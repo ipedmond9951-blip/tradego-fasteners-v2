@@ -18,16 +18,20 @@ const BASE_URL = 'https://www.tradego-fasteners.com'
 
 interface Entry {
   url: string
-  lastModified: string
+  lastModified?: string
   changeFrequency: string
   priority: number
 }
 
 function buildEntries(): Entry[] {
-  // lastmod 用构建时刻固定下来, 不再每次请求变化(假 lastmod 反而削弱可信度)
-  const now = new Date().toISOString()
+  // 与两页正文公开的最后更新日一致。其他静态页没有维护更新日。
+  const staticDates: Record<string, string> = {
+    '/terms': '2026-01-15',
+    '/privacy-policy': '2026-01-15',
+  }
+  const now = new Date().toISOString() // 仅保留文章原有的末级回退
 
-  const staticPages = ['', '/products', '/industry', '/faq', '/steel-prices', '/zimbabwe-fasteners-wholesale', '/privacy-policy', '/terms']
+  const staticPages = ['', '/contact', '/about', '/products', '/industry', '/faq', '/steel-prices', '/zimbabwe-fasteners-wholesale', '/privacy-policy', '/terms']
   const enOnlyPages = new Set(['/steel-prices', '/zimbabwe-fasteners-wholesale'])
 
   const articleSlugs = getIndexableSlugs()
@@ -46,7 +50,7 @@ function buildEntries(): Entry[] {
       const url = page === '' ? `${BASE_URL}/${locale}/` : `${BASE_URL}/${locale}${page}/`
       entries.push({
         url,
-        lastModified: now,
+        lastModified: staticDates[page],
         changeFrequency: page === '' ? 'weekly' : 'monthly',
         priority: page === '' ? 1 : page === '/products' ? 1.0 : 0.7,
       })
@@ -55,7 +59,6 @@ function buildEntries(): Entry[] {
     for (const product of allProducts) {
       entries.push({
         url: `${BASE_URL}/${locale}/products/${product.slug}/`,
-        lastModified: now,
         changeFrequency: 'monthly',
         priority: 0.9,
       })
@@ -80,7 +83,6 @@ function buildEntries(): Entry[] {
 
     entries.push({
       url: `${BASE_URL}/${locale}/markets/`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.8,
     })
@@ -88,7 +90,6 @@ function buildEntries(): Entry[] {
       if (m.slug === 'zimbabwe') continue
       entries.push({
         url: `${BASE_URL}/${locale}/markets/${m.slug}/`,
-        lastModified: now,
         changeFrequency: 'monthly',
         priority: 0.8,
       })
@@ -96,7 +97,6 @@ function buildEntries(): Entry[] {
 
     entries.push({
       url: `${BASE_URL}/${locale}/standards/`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.8,
     })
@@ -104,7 +104,6 @@ function buildEntries(): Entry[] {
     if (locale === 'en') {
       entries.push({
         url: `${BASE_URL}/en/ports/beira/`,
-        lastModified: now,
         changeFrequency: 'monthly',
         priority: 0.8,
       })
@@ -112,7 +111,6 @@ function buildEntries(): Entry[] {
     for (const std of standardEntries) {
       entries.push({
         url: `${BASE_URL}/${locale}/standards/${std.slug}/`,
-        lastModified: now,
         changeFrequency: 'monthly',
         priority: 0.8,
       })
@@ -121,7 +119,6 @@ function buildEntries(): Entry[] {
     for (const cat of categorySlugs) {
       entries.push({
         url: `${BASE_URL}/${locale}/industry/category/${encodeURIComponent(cat)}/`,
-        lastModified: now,
         changeFrequency: 'weekly',
         priority: 0.7,
       })
@@ -139,7 +136,7 @@ export async function GET() {
   const body = entries
     .map(
       (e) =>
-        `  <url>\n    <loc>${xmlEscape(e.url)}</loc>\n    <lastmod>${e.lastModified}</lastmod>\n    <changefreq>${e.changeFrequency}</changefreq>\n    <priority>${e.priority.toFixed(1)}</priority>\n  </url>`
+        `  <url>\n    <loc>${xmlEscape(e.url)}</loc>${e.lastModified ? `\n    <lastmod>${xmlEscape(e.lastModified)}</lastmod>` : ''}\n    <changefreq>${e.changeFrequency}</changefreq>\n    <priority>${e.priority.toFixed(1)}</priority>\n  </url>`
     )
     .join('\n')
 

@@ -1,5 +1,6 @@
 import fs from 'fs'
 import path from 'path'
+import { locales } from '@/i18n'
 
 export interface TableBlock {
   headers: string[]
@@ -205,19 +206,41 @@ export function getAllSlugs(): string[] {
     .filter((s): s is string => s !== null)
 }
 
-/**
- * Get related articles by category (auto-recommendation).
- * Used as fallback when article.relatedArticles is empty.
- * Returns up to `limit` articles in the same category, excluding the current slug.
- */
+// 现有页面只传分类、slug 和数量，未传语种时只推荐所有站点语种都可索引的文章。
+// 按文章对象缓存，避免每次静态渲染都重复扫描十个语种的正文。
+const indexableEverywhere = new WeakMap<Article, boolean>()
+
+function canRecommend(article: Article, locale?: string): boolean {
+  if (locale) return isIndexableForLocale(article, locale)
+  const cached = indexableEverywhere.get(article)
+  if (cached !== undefined) return cached
+  const valid = locales.every(language => isIndexableForLocale(article, language))
+  indexableEverywhere.set(article, valid)
+  return valid
+}
+
 export function getRelatedByCategory(
   category: string,
   excludeSlug: string,
-  limit = 3
+  limit = 3,
+  locale?: string
 ): Article[] {
-  return getAllArticles()
-    .filter(a => a.category === category && a.slug !== excludeSlug)
-    .slice(0, limit)
+  const articles = getAllArticles()
+  const current = articles.find(a => a.slug === excludeSlug)
+  const excluded = new Set((current?.relatedArticles || []).map(a => typeof a === 'string' ? a : a.slug))
+  excluded.add(excludeSlug)
+  const result: Article[] = []
+  for (const sameCategory of [true, false]) {
+    const target = sameCategory ? limit : Math.min(3, limit)
+    for (const article of articles) {
+      if (result.length >= target) break
+      if ((article.category === category) !== sameCategory || excluded.has(article.slug)) continue
+      if (!canRecommend(article, locale)) continue
+      result.push(article)
+      excluded.add(article.slug)
+    }
+  }
+  return result
 }
 
 /**

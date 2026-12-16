@@ -49,6 +49,8 @@ const COPY: Record<string, Record<string, string>> = {
     valid: 'Valid until',
     lead: 'Lead time',
     again: 'Request another quote',
+    received: 'Request received',
+    queued: 'Queued. Awaiting confirmation.',
     sent: 'A copy has been emailed to you.',
     err: 'Could not send. Please email sales@tradego-fasteners.com or WhatsApp +86 159 6340 9951.',
   },
@@ -74,6 +76,8 @@ const COPY: Record<string, Record<string, string>> = {
     valid: '有效期至',
     lead: '交期',
     again: '再报一次',
+    received: '已收到',
+    queued: '已排队，稍后确认',
     sent: '报价单已同时发到您的邮箱。',
     err: '提交失败，请直接邮件 sales@tradego-fasteners.com 或 WhatsApp +86 159 6340 9951。',
   },
@@ -105,21 +109,26 @@ export default function QuoteForm({
   const t = copyOf(locale)
   const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(false)
-  const [err, setErr] = useState('')
+  const [receipt, setReceipt] = useState<{
+    state: 'received' | 'queued' | 'rejected'
+    inquiryId?: string
+    buyerSent?: boolean
+  } | null>(null)
+  const submission = useRef<{ fields: string; id: string } | null>(null)
   const [quote, setQuote] = useState<Quote | null>(null)
   const mountedAt = useRef<number>(0)
 
   function openForm() {
     mountedAt.current = Date.now()
     setOpen(true)
-    setErr('')
+    setReceipt(null)
   }
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     if (busy) return
     setBusy(true)
-    setErr('')
+    setReceipt(null)
     const form = e.currentTarget
     const fd = new FormData(form)
     const payload = {
@@ -133,24 +142,39 @@ export default function QuoteForm({
       message: String(fd.get('message') || ''),
       locale: String(locale),
       _honeypot: String(fd.get('website') || ''),
-      _elapsed: mountedAt.current ? Date.now() - mountedAt.current : 9999,
     }
     try {
+      const fields = JSON.stringify(payload)
+      if (submission.current?.fields !== fields) {
+        submission.current = { fields, id: crypto.randomUUID() }
+      }
       const res = await fetch('/api/quote/', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        body: JSON.stringify({
+          ...payload,
+          submissionId: submission.current.id,
+          _elapsed: mountedAt.current ? Date.now() - mountedAt.current : 9999,
+        }),
       })
       const json = await res.json()
-      if (!res.ok || !json?.quote) throw new Error(json?.error || 'failed')
+      if (json?.state === 'queued' && json.inquiryId) {
+        setReceipt({ state: 'queued', inquiryId: json.inquiryId })
+        return
+      }
+      if (!res.ok || json?.state !== 'received' || !json.ok || !json.inquiryId || !json.quote) {
+        setReceipt({ state: 'rejected' })
+        return
+      }
+      setReceipt({ state: 'received', inquiryId: json.inquiryId, buyerSent: json.buyerSent })
       setQuote(json.quote as Quote)
-      window.gtag?.('event', 'submit_quote', {
+      if (!json.deduped) window.gtag?.('event', 'submit_quote', {
         product: slug,
         value: json.quote.total_indicative_usd,
         currency: 'USD',
       })
     } catch {
-      setErr(t.err)
+      setReceipt({ state: 'rejected' })
     } finally {
       setBusy(false)
     }
@@ -194,10 +218,12 @@ export default function QuoteForm({
         </dl>
         <p className="text-xs text-gray-500 mt-3">{quote.incoterm}</p>
         <p className="text-xs text-gray-500 mt-1">{quote.freight_basis}</p>
-        <p className="text-xs text-green-700 mt-3">{t.sent}</p>
+        <p role="status" className="text-xs text-green-700 mt-3">
+          {t.received} · {receipt?.inquiryId} {receipt?.buyerSent && t.sent}
+        </p>
         <button
           type="button"
-          onClick={() => { setQuote(null); setOpen(true); mountedAt.current = Date.now() }}
+          onClick={() => { submission.current = null; setQuote(null); openForm() }}
           className="mt-4 text-sm font-medium text-primary-700 hover:underline"
         >
           {t.again}
@@ -224,7 +250,7 @@ export default function QuoteForm({
   }
 
   return (
-    <form onSubmit={onSubmit} className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
+    <form onSubmit={onSubmit} onChange={() => setReceipt(null)} className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
       <h2 className="text-lg font-bold text-gray-900 mb-4">{t.title}</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <label className="text-sm text-gray-700">
@@ -267,7 +293,10 @@ export default function QuoteForm({
       </label>
       {/* 蜜罐：真人看不见，脚本会填 */}
       <input name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-      {err && <p className="text-sm text-red-600 mt-3">{err}</p>}
+      {receipt?.state === 'queued' && (
+        <p role="status" className="text-sm text-amber-800 mt-3">{t.queued} · {receipt.inquiryId}</p>
+      )}
+      {receipt?.state === 'rejected' && <p role="alert" className="text-sm text-red-600 mt-3">{t.err}</p>}
       <button
         type="submit"
         disabled={busy}

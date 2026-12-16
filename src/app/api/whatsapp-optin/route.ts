@@ -8,7 +8,7 @@ const TELEGRAM_CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 const WHATSAPP_NUMBER = '8615963409951';
 
 // 同意文本必须与页面展示逐字一致，写进通知里就是证据
-export const CONSENT_TEXT =
+const CONSENT_TEXT =
   'I agree to receive product, price and order updates from TradeGo Fasteners on WhatsApp. I understand I can reply STOP at any time to opt out.';
 
 const PHONE_RE = /^\+?[1-9]\d{7,14}$/;
