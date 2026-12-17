@@ -486,3 +486,14 @@
 - 正文要点：致谢并致歉延误（说明信件到了销售台但不在每日查看的箱）；声明官网自动价为按吨占位价、请忽略，锚栓按支计价；请对方加 +86 159 6340 9951 并回传其 WhatsApp 号；请传现用锚栓照片（头部/螺纹/固定基材）以确认 wedge/sleeve/drop-in 与表面处理；给画册链接（不含价格）；承诺规格与号码到手当天在 WhatsApp 给价。
 - 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-16-回信草稿-ChrisCommerce.md`（含未采用的有价版思路）。
 - 待修：`INQUIRY_EMAIL` 应改为 sales@、`CRM_API_URL` 应指向可用后端、zhangming@ 应纳入巡检，否则下一个表单线索仍会漏。
+
+**2026-12-17 10:20 巡检：3 个冷邮地址退信 + 1 家客户放假 + 南非线程第 10 天**
+
+- 12-16 11:00 那批冷邮（17 封，经 relay.mailchannels.net）回 2 封 DSN、3 个失败地址：
+  - `mosalqas@gmail.com` 550 5.2.1 `[ERN] Recipient is receiving email too quickly`（限速，非废址，隔 24h 单发或转 WhatsApp）；
+  - `go.forwarder@yahoo.com` 552 `mailbox not found`（弃用）；
+  - `support@muthurwa.com` 550 5.1.1 `User unknown in virtual alias table`（换 info@/sales@ 或站内表单）。
+- `info@litcreations.com`（LIT Creations，ZA）自动回复：全员放假至 **2027-01-04**，1 月 5 日后再跟，之前不重复触达。
+- M and N Multibrands（ZA）仍无回复（第 10 天，自发信 2026-12-08 起算）：`FROM "mnptyltd"` 近 10 天仅 12-07 那封入站，`TO info@mnptyltd.co.za` 3 封均为我方外发，无退信。邮件线到此为止，转 WhatsApp `+27 72 420 5548` 人工追。
+- 站内表单：`web_leads.py` 窗口 2026-12-16 02:20 起扫 68 封，表单类 4 条全为自测（is_test 拦下），新线索 0。
+- 巡检简报：`~/Doubao/tradego-social/inbox/2026-12-17-邮箱巡检.md`。
