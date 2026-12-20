@@ -1,6 +1,6 @@
 {
   "campaign": "TradeGo 非核心 41 族 GEO 补全",
-  "standard": "每轮现问 Gemini；本批快照 docs/geo-standard-20261217.md（勿复用）",
+  "standard": "每轮现问 Gemini；本批快照 docs/geo-standard-20261219.md（勿复用）",
   "created": "2026-12-13",
   "done": [
     "aluminum-profiles",
@@ -37,15 +37,15 @@
     "steel-channels",
     "steel-strip-nails",
     "tek-roofing-screws-epdm",
-    "tek-screws-hex-washer-head-10"
-  ],
-  "pending": [
+    "tek-screws-hex-washer-head-10",
     "tek-screws-wafer-head-12",
     "threaded-rod-stainless-304",
     "umbrella-head-roofing-nails-hdg",
     "waterproof-coating",
-    "waterproof-membrane",
+    "waterproof-membrane"
+  ],
+  "pending": [
     "wedge-anchor-stainless-304"
   ],
-  "updated": "2026-12-17 batch committed 9d0a86e19 (5 族: stainless-tek-screws-410, steel-channels, steel-strip-nails, tek-roofing-screws-epdm, tek-screws-hex-washer-head-10)"
+  "updated": "2026-12-19 batch committed f4df1c3e3 (5 族: tek-screws-wafer-head-12, threaded-rod-stainless-304, umbrella-head-roofing-nails-hdg, waterproof-coating, waterproof-membrane)"
 }
