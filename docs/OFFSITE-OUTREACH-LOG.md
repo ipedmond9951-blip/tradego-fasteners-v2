@@ -510,3 +510,4 @@
 - M and N Multibrands（ZA）仍无回复（第 12 天）：`FROM "mnptyltd"` 全库仍只 1 条（12-07 入站），我方 3 封外发无退信；维持「转 WhatsApp +27 72 420 5548 人工追」。
 - 垃圾箱复核 8 条，无客户信误判。
 - 简报：`~/Doubao/tradego-social/inbox/2026-12-20-邮箱巡检.md`。
+- **已执行（11:36）**：UMEC 回信经 Edmond 批准后由 `edmond@tradego-fasteners.com` 发出（Message-ID `<179773765672.37438.8756952431675779683@tradego-fasteners.com>`，To thilina.rathnayake@umeclanka.co，Cc qs@umeclanka.co / info@umeclanka.com，SMTP 无拒收，无即时 DSN）。正文零报价零交期，引 WhatsApp +86 159 6340 9951，索要现用货照片、到货日、卸货港。发后核实：`umeclanka.com` 官网主体为 United Machinery Equipment & Consultancy Lanka Pvt Ltd（主业进口并架设通信塔，与 RFQ 吻合，官网电话 +94 77 453 1602），`umeclanka.co` 为 2021-04-28 Namecheap 注册、MX privateemail、原信 SPF pass / DKIM permerror，判定同一主体「大概率、未 100% 确认」。
