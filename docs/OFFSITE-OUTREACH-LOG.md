@@ -497,3 +497,16 @@
 - M and N Multibrands（ZA）仍无回复（第 10 天，自发信 2026-12-08 起算）：`FROM "mnptyltd"` 近 10 天仅 12-07 那封入站，`TO info@mnptyltd.co.za` 3 封均为我方外发，无退信。邮件线到此为止，转 WhatsApp `+27 72 420 5548` 人工追。
 - 站内表单：`web_leads.py` 窗口 2026-12-16 02:20 起扫 68 封，表单类 4 条全为自测（is_test 拦下），新线索 0。
 - 巡检简报：`~/Doubao/tradego-social/inbox/2026-12-17-邮箱巡检.md`。
+
+**2026-12-20 10:20 巡检：斯里兰卡 UMEC 11,150 套热镀锌螺栓螺母 RFQ + 肯尼亚客户满箱退信**
+
+- 入站 29 条（另 46 条为我方 12-17/12-18 冷邮外发副本）：A 2 / B 2 / C 2 / D 2 / E 21 / F 0。12-19 那轮因本机断网未取信，本轮把 12-18、12-19 一并补扫。
+- **A1 真询盘**：United Machinery Equipment and Consultancy Lanka (Pvt) Ltd（斯里兰卡），Thilina Rathnayake `thilina.rathnayake@umeclanka.co`，Cc `qs@umeclanka.co`、`info@umeclanka.com`。RFQ 11,150 套，附件表列 M10–M30 共 23 个规格，每套 1 支 8.8 级螺栓 + 1 只配套螺母，均热镀锌，用于通信塔；要 FOB 中国港或 CIF 科伦坡（分列运费与保险），另要交期/包装/付款/有效期/检测报告。**我方邮件不报价**，回信只做「收到 + 引到 WhatsApp + 索要现用货照片与要求到货日」。风险：发件域 `umeclanka.co` 与官网 `umeclanka.com` 不一致，发前需核人。草稿：`~/Doubao/tradego-social/inbox/2026-12-20-回信草稿-UMEC.md`。
+- **A2 站内表单**：`inq_20261219_7efe8ed2`，留资弹框，仅邮箱 `prmdsharma55@gmail.com`，公司/品类/数量/目的港全空，国家 Unknown；`web_leads.py` 显示 `new: 0`（launchd 每 30 分钟兜底已先写库）。草稿：`2026-12-20-回信草稿-官网留资.md`。
+- **B**：`info@iqsdirectory.com` 550 NoSuchUser（目录站推广地址作废，剔出名单）；`info@intermarksteelltd.co.ke`（肯尼亚 Intermark Steel，真客户）552 Quota exceeded，隔两天重发或转 WhatsApp。
+- **C**：`support@test.docere.co.uk` 两封 EuroMillions 假中奖（3,000,000€，索要身份证复印件，律师联系邮箱在 gmx.com）。不点不回。
+- **D**：明瑞货运（深圳→德班 DDP 货代自荐）、Aavad Instrument（印度仪表厂自荐）。
+- **E 21 封**：DMARC 聚合 15、其余 6（Google Workspace 试用到期提醒需处理、TradeKey RFQ 通知 2 封系平台模板价值低、APOC Wire 付费发稿 US$300、go4WorldBusiness、Pulsafeeder）。
+- M and N Multibrands（ZA）仍无回复（第 12 天）：`FROM "mnptyltd"` 全库仍只 1 条（12-07 入站），我方 3 封外发无退信；维持「转 WhatsApp +27 72 420 5548 人工追」。
+- 垃圾箱复核 8 条，无客户信误判。
+- 简报：`~/Doubao/tradego-social/inbox/2026-12-20-邮箱巡检.md`。
