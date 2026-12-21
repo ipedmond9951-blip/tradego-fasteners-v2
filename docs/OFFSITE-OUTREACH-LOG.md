@@ -528,3 +528,11 @@
 - 写法换向：客户 12-07 原信自述「gathering supplier information and pricing for future RFQs」，属软性暂缓，前三封都在追问四个规格问题，第四封不再重复追问，改为①承认节奏、把他放进供应商名单②要采购对接人姓名+WhatsApp 与一张现用包装实拍③给混装 20GP（30–50 SKU、装柜前算重量体积、避免德班超重罚款）的实用信息④留「not now」退出键。零价格、零交期、零 MOQ。
 - 后续：5 个工作日无回即停邮件线，转 WhatsApp `+27 72 420 5548` 人工一条。
 - 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-21-回信草稿-MandN.md`。
+
+**2026-12-21 补：两条积压站内线索已回（Chris Commerce / prmdsharma55）**
+
+- 起因：Edmond 问起这两条线索才发现，站内线索此前只按「窗口」报新，一旦滑出 last_check 窗口就再也不出现，两条都没人回。巡检 query 已补【第七步之二：积压站内线索复核】，每轮直接查 `customer_leads` 里 `source IN ('website_quote','website_inquiry')` 且 `last_contact_at IS NULL` 的记录，按卡住天数倒序列进简报，并在发信成功后回写 `last_contact_at` / `lead_status` / `engagement_count`。
+- **Chris Commerce kft（HU）**：`chriscommerceltd@gmail.com`，QT-202612062028-TCHJ，M12×100 混凝土锚栓 10,000 支≈1 t，目的港填 belgrad。12-16 已回过一封；本轮追第二封，Message-ID `<179783033180.90208.8282624601213045656@tradego-fasteners.com>`，只钉两点：①公司在匈牙利、货却去贝尔格莱德（非海港），卸货港与清关地必须问清，否则运费必错；②锚栓 wedge/sleeve/drop-in 型式未定，10,000 支单一型式与混型是两个价。给「项目推迟就说个时间」的台阶。CRM id 13715 已回写。
+- **prmdsharma55@gmail.com**：留资弹框 `inq_20261219_7efe8ed2`，公司/国家/品类/数量全空，弹框未展示价格。按三问短回发出，Message-ID `<179783032653.90190.14963910391334045327@tradego-fasteners.com>`。CRM id 13982 已回写。
+- 两封均零价格零交期零 MOQ，WhatsApp `+86 159 6340 9951` 两处；发后分钟级查 mailer-daemon / postmaster（SINCE 21-Dec）均 0，无退信。
+- 留档：`~/Doubao/tradego-social/inbox/2026-12-21-回信草稿-ChrisCommerce.md`、`2026-12-20-回信草稿-官网留资.md`（头已改「已发」）。
