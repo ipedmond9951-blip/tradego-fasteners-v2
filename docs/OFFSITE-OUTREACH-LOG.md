@@ -521,3 +521,10 @@
 - 名单质检：ENF Solar（`support@enfsolar.com`）回复我们 12-19 的冷邮，说明其只是太阳能企业数据库、不卖货 —— 目录站混进津巴布韦/南非买家名单，建议剔除。
 - 河北邯郸 Wangtu Metal Products（`nolen@wtbolts.com`）自荐干壁钉，落垃圾箱，不回复。
 - 简报：`~/Doubao/tradego-social/inbox/2026-12-21-邮箱巡检.md`；群内首条要点：`2026-12-21-UMEC-WhatsApp首条要点.md`。
+
+**2026-12-21 补：南非 M and N Multibrands 第四封（Edmond 指令「继续给南非发信」）**
+
+- 已发：`info@mnptyltd.co.za`，主题 `Re: M10x40 8.8 & 3.5x25 drywall - catalogue and four questions`，Message-ID `<179782303604.60214.13102911364842309958@tradego-fasteners.com>`，In-Reply-To 接我方 12-14 那封，线程不断；无附件（12-08 带 3.2MB 画册曾因对方邮箱满硬退，此后只给链接）。SMTP 无拒收，发后 90 秒查 mailer-daemon / postmaster / Undelivered，无新 DSN。
+- 写法换向：客户 12-07 原信自述「gathering supplier information and pricing for future RFQs」，属软性暂缓，前三封都在追问四个规格问题，第四封不再重复追问，改为①承认节奏、把他放进供应商名单②要采购对接人姓名+WhatsApp 与一张现用包装实拍③给混装 20GP（30–50 SKU、装柜前算重量体积、避免德班超重罚款）的实用信息④留「not now」退出键。零价格、零交期、零 MOQ。
+- 后续：5 个工作日无回即停邮件线，转 WhatsApp `+27 72 420 5548` 人工一条。
+- 草稿留档：`~/Doubao/tradego-social/inbox/2026-12-21-回信草稿-MandN.md`。
