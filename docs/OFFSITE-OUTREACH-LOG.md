@@ -511,3 +511,13 @@
 - 垃圾箱复核 8 条，无客户信误判。
 - 简报：`~/Doubao/tradego-social/inbox/2026-12-20-邮箱巡检.md`。
 - **已执行（11:36）**：UMEC 回信经 Edmond 批准后由 `edmond@tradego-fasteners.com` 发出（Message-ID `<179773765672.37438.8756952431675779683@tradego-fasteners.com>`，To thilina.rathnayake@umeclanka.co，Cc qs@umeclanka.co / info@umeclanka.com，SMTP 无拒收，无即时 DSN）。正文零报价零交期，引 WhatsApp +86 159 6340 9951，索要现用货照片、到货日、卸货港。发后核实：`umeclanka.com` 官网主体为 United Machinery Equipment & Consultancy Lanka Pvt Ltd（主业进口并架设通信塔，与 RFQ 吻合，官网电话 +94 77 453 1602），`umeclanka.co` 为 2021-04-28 Namecheap 注册、MX privateemail、原信 SPF pass / DKIM permerror，判定同一主体「大概率、未 100% 确认」。
+
+**2026-12-21 10:22 巡检：UMEC 回信并要求建 WhatsApp 群，其余无客户进展**
+
+- 唯一新信 4 封：A 1 / B 0 / C 0 / D 1 / E 2 / F 0；站内表单 0（Resend 扫 25 封，new 0）。
+- **A1 UMEC Lanka（斯里兰卡）已回信**（12-20 18:34 北京）：Thilina 把我方 12-20 的回信原样转给工程 Neranjan Bandara / Dasun Kumaradasa，并要求 qs@（Ishani Kaushalya）建 WhatsApp 群（成员＝Thilina＋工程＋我方），请工程回答我方技术问题。判定为推进意图，**下一步在 WhatsApp，不在邮件**；进群首条只问技术口径（现用货照片、镀锌标准 ISO 1461/ASTM A153、螺母标准等级、要求到货日与卸货港、23 规格哪些可并单），不报任何数字。
+- 12-20 发给 UMEC 的那封**无退信**（12-20 起 DSN 命中 0），`umeclanka.co` 可正常收信。
+- M and N Multibrands（ZA）第 13 天仍无回复：`FROM "mnptyltd"` 全库仍 1 条（12-07），3 封外发无退信。维持「转 WhatsApp +27 72 420 5548 人工追」。
+- 名单质检：ENF Solar（`support@enfsolar.com`）回复我们 12-19 的冷邮，说明其只是太阳能企业数据库、不卖货 —— 目录站混进津巴布韦/南非买家名单，建议剔除。
+- 河北邯郸 Wangtu Metal Products（`nolen@wtbolts.com`）自荐干壁钉，落垃圾箱，不回复。
+- 简报：`~/Doubao/tradego-social/inbox/2026-12-21-邮箱巡检.md`；群内首条要点：`2026-12-21-UMEC-WhatsApp首条要点.md`。
