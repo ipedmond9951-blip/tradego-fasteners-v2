@@ -536,3 +536,11 @@
 - **prmdsharma55@gmail.com**：留资弹框 `inq_20261219_7efe8ed2`，公司/国家/品类/数量全空，弹框未展示价格。按三问短回发出，Message-ID `<179783032653.90190.14963910391334045327@tradego-fasteners.com>`。CRM id 13982 已回写。
 - 两封均零价格零交期零 MOQ，WhatsApp `+86 159 6340 9951` 两处；发后分钟级查 mailer-daemon / postmaster（SINCE 21-Dec）均 0，无退信。
 - 留档：`~/Doubao/tradego-social/inbox/2026-12-21-回信草稿-ChrisCommerce.md`、`2026-12-20-回信草稿-官网留资.md`（头已改「已发」）。
+
+**2026-12-21 补：Condornexus 回信已发；巡检补两条盲区（inquiries 表 + 退信分级）**
+
+- **Condornexus（UAE 迪拜）**：12-14 `Vimal@condornexus.com` 回我们磨料冷邮，说「目前不从中国采购、仍有两年库存，但可以发目录参考」，我们 7 天没回。今日回信，Message-ID `<179783208419.97309.5038277453133260486@tradego-fasteners.com>`，接原线程，Cc `admin@condornexus.com`；只给目录链接不做价，并借「他现用货标签照 ↔ 我方同款实拍（标签/箱唛/批号）」的对照需求要 WhatsApp，附迪拜晚 4 小时的时差理由。零价格。`inquiries` id 20 改 contacted。
+- **巡检 query 再补三项**：①【第七步之三】每轮盘 `inquiries` 表里 `status IN ('new','contacted')` 的记录，真客户与平台/供应商噪声分开，入库超 3 天未动的列进「未回询盘」，只建议改状态不自行改；②B 类拆成 B1「我方回信被退」（客户没拿到答案，按 A 级紧急，给替代通道）与 B2「冷邮首触被退」（只记待重试，不占 A 类优先级、不连续两轮重发）；③Resend 网络层错误（curl 35 / HTTP 000）重试 3 次，仍失败改走 form-leads.jsonl + Postgres 交叉核对并在报告注明。
+- 测试线索过滤写进第七步第 0 条：`is_test=true`、公司名含 TradeGo QA / Test Buyer / Acme、正文含 checkpoint / do not reply 的，不计入 A 类也不进积压名单（Postgres 侧本来就只写真实线索，这层是防列表被污染）。
+- 另：肯尼亚 Intermark Steel（`info@intermarksteelltd.co.ke`）12-18 冷邮首触被退（552 Quota exceeded），属 B2，不是客户回信被退；信箱满期间不重发，等下周或改电话/其他具名地址。
+- 留档：`~/Doubao/tradego-social/inbox/2026-12-21-回信草稿-Condornexus.md`。
