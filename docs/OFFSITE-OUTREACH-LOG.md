@@ -544,3 +544,19 @@
 - 测试线索过滤写进第七步第 0 条：`is_test=true`、公司名含 TradeGo QA / Test Buyer / Acme、正文含 checkpoint / do not reply 的，不计入 A 类也不进积压名单（Postgres 侧本来就只写真实线索，这层是防列表被污染）。
 - 另：肯尼亚 Intermark Steel（`info@intermarksteelltd.co.ke`）12-18 冷邮首触被退（552 Quota exceeded），属 B2，不是客户回信被退；信箱满期间不重发，等下周或改电话/其他具名地址。
 - 留档：`~/Doubao/tradego-social/inbox/2026-12-21-回信草稿-Condornexus.md`。
+
+## 2026-12-22
+
+### M and N Multibrands（ZA）— 线程第 15 天首次回信，结论：进名单 / 软性暂缓
+
+- 对方回信：2026-12-21 22:31 +0200（北京 12-22 04:31），`<f93fda544672de25e2b4699b4df99907@mnptyltd.co.za>`，署名 Procurement Department。
+- 三点原话：①"We'll keep TradeGo on file for future fastener RFQs"；②"Please use this email address to reach our procurement team"（`info@mnptyltd.co.za` 即采购口）；③"confirmed specifications, packaging requirements and quantities when we have a live enquiry"。
+- 判定：暂无在手实单，已进备选供应商名单；四个规格问题（镀锌方式 / 螺栓包装 / 是否带螺母垫片 / 干壁钉包装）留到其实际询价时再给。
+- 动作：**停邮件线**，不再追问；转待触发客户，2027-01-20 前后若有新目录/新产能再做一次轻触。不硬索 WhatsApp（对方已明确会主动发 RFQ，与第四封给出的 not now 退出键保持一致）。
+- 我方本线程四封外发无 DSN。
+
+### 巡检其它
+
+- 垃圾箱 1 封钓鱼：假语音留言通知 `admin-noreply@geyer-electrronic.net`（electrronic 双 r typosquat），未点链接未回。
+- 站内表单新线索 0（Resend 扫 23 条，form_leads 0）；积压站内线索 0（Chris / sharma 已回写 contacted）。
+- inquiries 表 24 条 new/contacted 中 22 条噪声，真客户仅 Vorarc（id 19，仍挂 new，建议改 contacted）。
