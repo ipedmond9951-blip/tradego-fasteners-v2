@@ -560,3 +560,9 @@
 - 垃圾箱 1 封钓鱼：假语音留言通知 `admin-noreply@geyer-electrronic.net`（electrronic 双 r typosquat），未点链接未回。
 - 站内表单新线索 0（Resend 扫 23 条，form_leads 0）；积压站内线索 0（Chris / sharma 已回写 contacted）。
 - inquiries 表 24 条 new/contacted 中 22 条噪声，真客户仅 Vorarc（id 19，仍挂 new，建议改 contacted）。
+
+### 2026-12-22 补记：M&N 第五封（按 Edmond 指示）＋ 回信追踪名单
+
+- 12-21 22:31（+0200）对方 Procurement 回信后，12-22 上午发出第五封到 `info@mnptyltd.co.za`：感谢收到回复、说明「有实单即出完整技术报价（规格核对＋包装方案＋按数量与目的港报价）」、以约堡比北京晚 6 小时（对方下午来信＝北京深夜，邮件往返白丢一天）为正经理由，请时间敏感事项走 WhatsApp +86 159 6340 9951，并索要对方紧固件对接人的 WhatsApp 号。全文落盘 `tradego-social/inbox/2026-12-22-回信草稿-MandN.md`。零价格 / 零交期 / 零 MOQ；SMTP OK，无 DSN。
+- 新建 `tradego-social/inbox/回信追踪名单.md`：已回信待跟进的邮箱集中登记，南非 `info@mnptyltd.co.za` 为第 1 行，另含 Vorarc、Chris Commerce、prmdsharma55、Condornexus、UMEC 共 6 条，每条带状态、我方最后发信、下次动作日。
+- 巡检 query 升第五版：新增【第八步：回信追踪名单】——每轮按名单逐条反查线程、报「N 条已回待跟进 / 本轮 0 条新回信」、到期项单列「今日到期跟进」、新回过的客户当天入表。
