@@ -37,9 +37,15 @@ REMOTE="$1"; URL="$2"
 case "$REMOTE" in origin|upstream) ;; *) exit 0 ;; esac
 case "$URL" in *tradego-fasteners-v2*) ;; *) exit 0 ;; esac
 
+# 2026-12-23: 只有推 refs/heads/main 才算"发布"。功能分支（如 CF 迁移验证分支）不触发
+# Vercel 构建，不该被发布侧的规范自检/预算闸门拦下；品牌资产体检仍然照跑，不分分支。
+PUSH_REFS="$(cat)"
+HAS_MAIN=0
+printf '%s\n' "$PUSH_REFS" | grep -qE '[[:space:]]refs/heads/main$' && HAS_MAIN=1
+
 # 2026-11-25 规范合规(docs/VERCEL-OPS.md): 直推也要过一遍规范自检。
 # 返回 2 仅代表有警告（如工作区有未提交文件），允许继续；返回 1 为硬性违规，拦截。
-if [ -x "$ROOT/scripts/vercel-guard.sh" ]; then
+if [ "$HAS_MAIN" = "1" ] && [ -x "$ROOT/scripts/vercel-guard.sh" ]; then
     bash "$ROOT/scripts/vercel-guard.sh"
     GUARD_RC=$?
     if [ "$GUARD_RC" -eq 1 ]; then
@@ -51,7 +57,7 @@ fi
 # 2026-11-25: 直推也要过部署预算闸门（只读校验，不计数）。
 # 之前只有 deploy-flush 内部查预算，脚本里裸的 git push 可以随便多推 —— 当天因此跑了 7 次构建。
 # 想明确强行推送：DEPLOY_FORCE=1 git push / DEPLOY_SKIP_BUDGET=1 git push
-if [ "${DEPLOY_SKIP_BUDGET:-0}" != "1" ] && [ "${DEPLOY_PUSHLESS:-0}" != "1" ] && [ -f "$ROOT/scripts/deploy-budget.sh" ]; then
+if [ "$HAS_MAIN" = "1" ] && [ "${DEPLOY_SKIP_BUDGET:-0}" != "1" ] && [ "${DEPLOY_PUSHLESS:-0}" != "1" ] && [ -f "$ROOT/scripts/deploy-budget.sh" ]; then
     # 注意：必须剔除继承来的 DEPLOY_FORCE，否则 deploy-budget.sh 自己会跳过检查（这就是漏洞根源）
     if ! env -u DEPLOY_FORCE DEPLOY_BUDGET_READONLY=1 bash "$ROOT/scripts/deploy-budget.sh" >&2; then
         echo "⛔ 当日部署预算已用完，本次 push 被拦住。"
@@ -123,5 +129,5 @@ for x in busy[:3]:
         echo "──────────────────────────────────────────────"
         exit 1
     fi
-done
+done < <(printf '%s\n' "$PUSH_REFS")
 exit 0

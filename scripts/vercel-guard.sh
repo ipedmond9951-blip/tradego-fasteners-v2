@@ -102,7 +102,9 @@ check_git() {
   echo ""
   echo "③ 仓库状态（第 3 节 步骤 3-4）"
   BRANCH=$(git branch --show-current 2>/dev/null)
-  [ "$BRANCH" = "main" ] && ok "当前分支 main" || bad "当前分支 $BRANCH（发布只允许 main）"
+  # 2026-12-23 fix: $BRANCH 后面直接跟全角括号，在 C locale 下 bash 会把多字节字符
+  # 当成变量名的一部分（报 "BRANCH<乱码>: unbound variable"），pre-push 直接崩。改用 ${BRANCH}。
+  [ "$BRANCH" = "main" ] && ok "当前分支 main" || bad "当前分支 ${BRANCH}（发布只允许 main）"
   BEHIND=$(git rev-list --count HEAD..origin/main 2>/dev/null || echo 0)
   [ "$BEHIND" -eq 0 ] && ok "与 origin/main 同步（落后 0）" || bad "落后 origin $BEHIND 个提交，先 rebase，禁止硬推"
   UNPUSHED=$(git rev-list --count origin/main..HEAD 2>/dev/null || echo 0)
