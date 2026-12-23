@@ -34,3 +34,36 @@
 - 原因：`cf-worker/_worker.js` 里 geo 跳转排在 REDIRECTS 表之前，且目标未去重复斜杠。
 - 修复：REDIRECTS 表先匹配（顺序与 Vercel 一致），目标做 `//`→`/` 归一。commit `2a1e3f2d0`，CI run `51400068541` 已发生产。
 - 复验：6 条代表路径（/products/hex-nuts/、/articles/china-fastener-export-guide/、/es/en/contact/、/industry/china-fastener-export-guide/、/en/products/ibr-roofing-nails/、/fr/quote/）状态码与 Location 与 Vercel 完全一致；30 URL 再跑仍 30/30。
+
+## 2026-12-23 23:00Z / 12-24 07:00 CST /api 自托管（Vercel 团队被 Hobby 暂停后）
+
+### 触发
+切流后 `/api/*` 由 `out/_worker.js` 反代 `https://tradego-fasteners.vercel.app`。19:0xZ 起该上游整站 402，Vercel 面板原文给出根因：
+
+> Deployments Paused — Paused since **Dec 23, 2026** for **Fast Origin Transfer**. Your team exceeded the Hobby fair use limits. **This pause ends on Jan 22, 2027.**
+
+即：12-23 关 Pro 降 Hobby 时，当月已产生的 Fast Origin Transfer 立刻超 Hobby 公平使用线 → 团队级暂停全部部署 30 天（不是账单周期边界重置，等到 12-24 00:00Z 也不会恢复）。同团队 `yoke-voltage-regulator` / `chinatianmai` / `oulibang.com` 一并 402。
+
+### 做法：把 5 个接口搬进 Worker，不再回源
+改 `cf-worker/_worker.js`（+ `scripts/cf-gen-api-catalog.mjs` 生成 114 个 SKU 英文名表，由 `cf-prepare.sh` 注入）：
+
+| 接口 | 实现 | 凭据 |
+| --- | --- | --- |
+| `GET /api/steel-prices/` | frankfurter 汇率 + Yahoo HRC，Cache API 300s | 无 |
+| `POST /api/chat/` | 关键词库 + 10 语种兜底，文案与 `uiCopy.chatFallback` 逐字一致 | 无 |
+| `POST /api/inquiry/` | 校验/蜜罐/限频同源，投递 Telegram → 销售邮件 → 客户回执 | Telegram（已配）/ Resend（**未配**） |
+| `POST /api/quote/` | 定价 `slug 哈希 → 1000±(5..40)`、高档材质 1400–1800，与 `lib/pricing.ts` 逐行对齐（抽查 drywall-screws=972、allen-bolts=1690 一致） | 同上 |
+| `POST /api/whatsapp-optin/` | 同意文本逐字留证 + Telegram + 邮件 | 同上 |
+
+- 响应带 `x-cf-api-local: 1`；未迁移的四个接口（`email-webhook` / `unsubscribe` / `seo-stats` / `product-upload`）仍回源 Vercel 兜底，带 `x-cf-api-upstream: legacy-vercel`。
+- Pages 项目环境变量（production + preview 各一份）：`TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`、`INQUIRY_EMAIL=sales@tradego-fasteners.com`。这些值原先在 Vercel 是 `type=sensitive`，API 与面板都不再回显，所以 Telegram 用的是本机运维 bot 的同一 token（`~/bin/telegram-poller.sh`），Resend key 无法取回 → 邮件通路的缺口见下。
+
+### 验证
+- 预览（`preview.tradego-preview.pages.dev`）：`/en/` 200、`/api/steel-prices/` 200、`/api/chat/` 200、`/api/quote/` 200 且 `delivered:true`（Telegram 从 CF 边缘真实送达）。
+- 生产（commit `26724aa82` + `cba76a377`，CI run `51458932554` 预览、`51459769283` 生产）：四个页面 200 标题正确、`/products/hex-nuts/` 仍 308 → `/en/products/`、`/api/steel-prices/` 200、`/api/chat/` 200 带 `x-cf-api-local: 1`、`POST /api/inquiry/` 返回 `ok:true delivered:true`、两主机 TLS `ssl=0`。
+- 回滚：Pages 生产部署回退到 `d22270ac`（17:57Z 那一版，无自托管 API，但会重新 402）；代码回退 `git revert cba76a377 26724aa82`。
+
+### 仍缺（不影响主站与线索触达）
+1. **Resend 未配**：`RESEND_API_KEY` 在 Vercel 是 sensitive 变量，取不回。当前只发 Telegram，客户侧「已收到询盘」回执与销售邮件暂缺；代码已按 `env.RESEND_API_KEY` 门控，配一个 key 即恢复，无需再改代码。
+2. `email-webhook` / `unsubscribe` / `seo-stats` / `product-upload` 仍 402（站内页面只用到 `seo-stats` 的 /analytics，非关键）。
+3. 三个兄弟站（kk / chinatianmai / oulibang）冻结到 2027-01-22。
