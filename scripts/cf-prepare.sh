@@ -48,7 +48,15 @@ cp "$ROOT/cf-static/_redirects" "$OUT/_redirects"
 
 # 高级模式 worker：接手 Vercel middleware 的「国家→语言」跳转、/go 破例入口、
 # 220 条 next.config redirects、/api/* 过渡期回源，并补回长缓存头（高级模式不读 _headers）。
-node --experimental-strip-types --no-warnings "$ROOT/scripts/cf-gen-redirects.mjs"
+# redirects 表在仓库里固化（cf-worker/_redirects.generated.js），CI 里不再现场解析 next.config.ts：
+# strip-types 在 runner 上对 .ts 的 CJS/ESM 判定不稳定。next.config.ts 改了以后在本机跑
+#   node --experimental-strip-types scripts/cf-gen-redirects.mjs
+# 并提交生成结果；下面的哈希校验用来提醒表已过期。
+if [ -f "$ROOT/scripts/cf-gen-redirects.mjs" ]; then
+  want=$(shasum -a 256 "$ROOT/next.config.ts" 2>/dev/null | cut -c1-16 || sha256sum "$ROOT/next.config.ts" | cut -c1-16)
+  have=$(cat "$ROOT/cf-worker/.nextconfig.sha256" 2>/dev/null || echo none)
+  [ "$want" = "$have" ] || echo "⚠️  next.config.ts 已变（$want ≠ $have），redirects 表可能过期，建议重跑 cf-gen-redirects.mjs"
+fi
 python3 - "$ROOT" "$OUT" <<'PYGEN'
 import sys, pathlib
 root, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
