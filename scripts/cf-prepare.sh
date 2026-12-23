@@ -46,6 +46,10 @@ OUT="$ROOT/out"
 cp "$ROOT/cf-static/_headers" "$OUT/_headers"
 cp "$ROOT/cf-static/_redirects" "$OUT/_redirects"
 
+# 高级模式 worker：接手 Vercel middleware 的「国家→语言」跳转、/go 破例入口、
+# /api/* 过渡期回源，并补回长缓存头（高级模式不读 _headers）。
+cp "$ROOT/cf-worker/_worker.js" "$OUT/_worker.js"
+
 if [ "$TRIM_NAV" = "1" ]; then
   find "$OUT" -type f \( -name '__next.*.txt' -o -name 'index.txt' \) -delete
 fi
