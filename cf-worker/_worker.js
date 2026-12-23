@@ -3,8 +3,10 @@
 //   1) 根路径 "/" 及无语言前缀路径 → 按 cf.country 跳 /<lang>/（geoConfig 与原版一致，98 条）
 //   2) /go?k=<token> 破例入口（写 30 天 cookie 后回 /en/）
 //   3) GEO_BLOCK=1 时的大陆拦截逻辑保留（当前 blocked 为空 = 全放行，与原线上一致）
-//   4) /api/* 过渡期回源到 Vercel 生产（API 未迁完前的中转，切 NS 后 48h 内必须替换为 Worker 实现）
+//   4) /api/* 自托管（2026-12-24 起）：报价/询盘/客服/钢价/WhatsApp 订阅在本 Worker 内实现，
+//      只有尚未迁移的接口才回源 Vercel（该上游已因 Hobby 暂停而 402，仅作兜底）
 const REDIRECTS = []; // __GEN__ 由 scripts/cf-gen-redirects.mjs 生成并在 cf-prepare.sh 注入
+const API_CATALOG = {}; // __API_CATALOG__ 由 scripts/cf-gen-api-catalog.mjs 生成并在 cf-prepare.sh 注入
 const GEO = {
 "US": {
 "lang": "en",
@@ -404,7 +406,6 @@ const BLOCKED = [];            // 线上 2026-11-29 起 GEO_BLOCK 未开启，�
 const BYPASS_COOKIE = 'tg_geo_ok';
 const BYPASS_TOKEN = 'b7f3c1a9d24e6f80';
 const CRAWLER_UA = /bot|crawl|spider|slurp|bingpreview|google-inspectiontool/i;
-const API_UPSTREAM = 'https://tradego-fasteners.vercel.app';
 
 function blockedPage(country) {
   return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
@@ -418,8 +419,659 @@ function blockedPage(country) {
 <p class="small">Region detected: ${country}</p></div></body></html>`;
 }
 
+// ════════════════════════════════════════════════════════════════════════════
+// API 自托管（2026-12-24 起 /api 不再回源 Vercel）
+//
+// 背景：Vercel 团队 2026-12-23 因 Hobby fair-use（Fast Origin Transfer 超额）被暂停，
+// 全部部署返回 402 DEPLOYMENT_DISABLED，暂停到 2027-01-22。站点的询盘、报价、客服、
+// 钢价四个接口原先靠 out/_worker.js 反代到 tradego-fasteners.vercel.app，随之中断。
+// 这里按 src/app/api 的原实现逐个搬到 Worker 内：定价规则（lib/pricing.ts）、询盘
+// 校验与投递顺序（lib/inquiries.ts）、Telegram 文案（lib/lead-telegram.ts）保持同源。
+//
+// 凭据（Pages 项目环境变量，缺失即静默跳过，不阻塞主流程）：
+//   TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID  即时提醒
+//   RESEND_API_KEY / INQUIRY_EMAIL         销售邮件 + 客户回执
+// ════════════════════════════════════════════════════════════════════════════
+
+const API_LEGACY_UPSTREAM = 'https://tradego-fasteners.vercel.app';
+const API_SITE = 'https://www.tradego-fasteners.com';
+const API_TG_CHAT_DEFAULT = '8758157215';
+
+// ---- 定价（与 src/lib/pricing.ts 逐行对齐：slug 哈希 → 1000±(5..40) 美元/吨）----
+const P_BASE = 1000, P_MIN_OFFSET = 5, P_MAX_OFFSET = 40, P_PREMIUM_MIN = 1400;
+const P_PREMIUM = new Set([
+  'stainless-steel-roofing-nails', 'stainless-tek-screws-410', 'wedge-anchor-stainless-304',
+  'drop-in-anchor-stainless-316', 'threaded-rod-stainless-304', 'allen-bolts', 'stud-bolts',
+  'hex-bolt-grade-10-9-hdg', 'astm-a193-b7-stud-bolts', 'astm-a325-structural-bolt-set',
+  'din934-hex-nut-class-10',
+]);
+function slugHash(slug) {
+  let h = 0;
+  for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) >>> 0;
+  return h;
+}
+function pricePerTonneUsd(slug) {
+  const h = slugHash(slug);
+  if (P_PREMIUM.has(slug)) return P_PREMIUM_MIN + Math.round(h % 41) * 10;
+  const span = P_MAX_OFFSET - P_MIN_OFFSET + 1;
+  const offset = P_MIN_OFFSET + (h % span);
+  const sign = ((h >>> 8) & 1) === 0 ? 1 : -1;
+  return P_BASE + sign * offset;
+}
+function catalogName(slug) {
+  return (typeof API_CATALOG !== 'undefined' && API_CATALOG[slug]) ||
+    slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+}
+function isKnownSlug(slug) {
+  return typeof API_CATALOG !== 'undefined' && Object.prototype.hasOwnProperty.call(API_CATALOG, slug);
+}
+
+// ---- 小工具 ----
+function apiJson(obj, status = 200, extra = {}) {
+  return new Response(JSON.stringify(obj), {
+    status,
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...extra },
+  });
+}
+function apiEsc(v) {
+  return String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+function money(n) {
+  return Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+function round2(n) { return Math.round(n * 100) / 100; }
+function cstNow() {
+  const d = new Date(Date.now() + 8 * 3600 * 1000);
+  return d.toISOString().replace('T', ' ').slice(0, 16) + ' CST';
+}
+async function sha256hex(value) {
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+async function sinkAttempt(send, record, env) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    return (await send(record, controller.signal, env)) === true;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+// ---- Telegram（文案对齐 src/lib/lead-telegram.ts）----
+function channelLabel(source, products) {
+  if (products === 'lead_modal' || source === 'lead_modal') return '首页留资弹框';
+  if (source === 'search') return '站内搜索页';
+  return '询盘表单';
+}
+function buildLeadMessage(data, id, high) {
+  const lines = [`🔔 TradeGo 新线索${high ? '（高价值）' : ''}`, `时间：${cstNow()}`,
+    `渠道：${channelLabel(data.source, data.products)}${data.locale ? ` · ${data.locale}` : ''}`];
+  const email = (data.email || '').trim(), phone = (data.phone || '').trim();
+  if (email) lines.push(`邮箱：${email}`);
+  if (phone) lines.push(`WhatsApp/电话：${phone}`);
+  if (!email && !phone) lines.push('联系方式：⚠️ 既没留邮箱也没留电话');
+  if (data.name && data.name !== 'WhatsApp lead' && data.name !== 'N/A') lines.push(`称呼：${data.name}`);
+  if (data.company && data.company !== 'N/A') lines.push(`公司：${data.company}`);
+  if (data.country && data.country !== 'Unknown') lines.push(`国家：${data.country}`);
+  if (data.quantity && data.quantity !== 'N/A') lines.push(`数量：${data.quantity}`);
+  const products = (data.products || '').trim();
+  if (products && products !== 'lead_modal') lines.push(`产品：${products}`);
+  const msg = (data.message || '').trim();
+  if (msg && !/lead capture popup/i.test(msg)) lines.push(`留言：${msg.slice(0, 200)}`);
+  lines.push(`ID：${id}`);
+  return lines.join('\n');
+}
+async function tgSend(env, text) {
+  const token = env.TELEGRAM_BOT_TOKEN;
+  if (!token) return false;
+  const chat = env.TELEGRAM_CHAT_ID || API_TG_CHAT_DEFAULT;
+  const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+    method: 'POST', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }),
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!res.ok) return false;
+  const body = await res.json().catch(() => ({}));
+  return body.ok === true;
+}
+
+// ---- Resend ----
+async function resendSend(env, payload, idempotencyKey) {
+  const key = env.RESEND_API_KEY;
+  if (!key) return false;
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: 'Bearer ' + key, 'Content-Type': 'application/json',
+      ...(idempotencyKey ? { 'Idempotency-Key': idempotencyKey } : {}),
+    },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!res.ok) return false;
+  const ack = await res.json().catch(() => ({}));
+  return typeof ack.id === 'string' && !!ack.id && !ack.error;
+}
+
+// ---- 询盘内核（对齐 src/lib/inquiries.ts）----
+const INQ_WINDOW = 15 * 60 * 1000;
+const INQ_HEAPS = new Map();   // 仅进程内去重；邮件/Telegram 才是落库凭证
+function inquiryHeap(kind) {
+  if (!INQ_HEAPS.has(kind)) INQ_HEAPS.set(kind, new Map());
+  return INQ_HEAPS.get(kind);
+}
+async function normalizeLead(input, kind) {
+  if (!input || typeof input !== 'object' || Array.isArray(input)) return null;
+  const raw = input;
+  const field = (key, len) => (typeof raw[key] === 'string' ? raw[key].trim().slice(0, len) : '');
+  const elapsed = Number(raw._elapsed);
+  if (field('_honeypot', 1) || (elapsed >= 0 && elapsed < (kind === 'quote' ? 2500 : 2000))) return null;
+  const submissionId = field('submissionId', 129);
+  if (raw.submissionId !== undefined && (!submissionId || submissionId.length > 128)) return null;
+  const modal = kind === 'inquiry' && raw.source === 'lead_modal';
+  const email = field('email', 161), phone = field('phone', 40);
+  if (email && (email.length > 160 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return null;
+  if (!email && !(modal && /^\+[1-9]\d{7,14}$/.test(phone))) return null;
+  const lead = {
+    name: field('name', 120) || (modal ? (email ? 'Email lead' : 'WhatsApp lead') : ''),
+    email, phone, company: field('company', 160), country: field('country', 80),
+    products: field('products', 300) || (modal ? 'lead_modal' : ''),
+    quantity: field('quantity', 100), message: field('message', 2000),
+    source: kind === 'quote' ? 'quote_form' : field('source', 60) || 'website_form',
+    locale: field('locale', 12) || 'en', port: field('port', 80), slug: field('slug', 200), tonnes: 0,
+  };
+  if (!lead.name || (lead.message.match(/https?:\/\/|www\./gi) || []).length > 3) return null;
+  if (kind === 'quote') {
+    const tonnes = typeof raw.tonnes === 'number' ? raw.tonnes : Number(field('tonnes', 32).replace(/,/g, ''));
+    if (!lead.slug || !Number.isFinite(tonnes) || tonnes < 1 || tonnes > 500) return null;
+    lead.tonnes = Math.round(tonnes * 100) / 100;
+    lead.quantity = `${lead.tonnes} t`;
+  } else if (!lead.products) return null;
+  const key = await sha256hex(submissionId ? 'id:' + submissionId : 'legacy:' + JSON.stringify(lead));
+  return { lead, key };
+}
+async function prepareInquiry(input, options) {
+  const normalized = await normalizeLead(input, options.kind);
+  if (!normalized) return null;
+  const { lead, key } = normalized;
+  const now = Date.now();
+  const quote = options.makeQuote ? options.makeQuote(lead, now) : null;
+  if (options.kind === 'quote' && !quote) return null;
+  if (quote) lead.products = quote.product;
+  const date = new Date(now).toISOString().slice(0, 10).replace(/-/g, '');
+  const quantity = parseInt((lead.quantity || '').replace(/,/g, '').match(/\d+/)?.[0] || '0', 10);
+  return {
+    inquiryId: `inq_${date}_${crypto.randomUUID().slice(0, 8)}`,
+    created: now, key, lead, quote: quote || undefined,
+    highValue: !!quote || quantity >= 5000,
+    state: 'queued', attempts: 0, acknowledged: [], buyerSent: false,
+  };
+}
+async function claimInquiry(record, kind) {
+  const heap = inquiryHeap(kind);
+  for (const row of heap.values()) {
+    if (row.key === record.key && record.created - row.created < INQ_WINDOW) return { record: row, deduped: true };
+  }
+  heap.set(record.inquiryId, record);
+  if (heap.size > 500) {
+    const oldest = [...heap.entries()].sort((a, b) => a[1].created - b[1].created)[0];
+    if (oldest) heap.delete(oldest[0]);
+  }
+  return { record, deduped: false };
+}
+
+// ---- 询盘邮件 ----
+const INQ_FROM = 'TradeGo Fasteners <info@tradego-fasteners.com>';
+function inquirySalesEmail(record, env) {
+  const d = record.lead;
+  const cert = /certificate request|随订单附.*证书|要求.*证书/i.test(d.message || '') ? '[CERT] ' : '';
+  return {
+    from: 'TradeGo Inquiry <inquiry@tradego-fasteners.com>',
+    to: [env.INQUIRY_EMAIL || 'sales@tradego-fasteners.com'],
+    ...(d.email ? { reply_to: d.email } : {}),
+    subject: `[${record.inquiryId}] ${record.highValue ? '⭐ HIGH VALUE ' : ''}${cert}Inquiry from ${d.company || d.name} (${d.country || 'Unknown'})`,
+    html: `<h2>New Inquiry from TradeGo Website</h2>
+<table style="border-collapse:collapse;width:100%">
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Time</strong></td><td style="padding:8px;border:1px solid #ddd">${new Date(record.created).toISOString()}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Name</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.name)}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Email</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.email || 'N/A')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Company</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.company || 'N/A')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Phone</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.phone || 'N/A')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Products</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.products)}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Quantity</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.quantity || 'N/A')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Country</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.country || 'Unknown')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Message</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.message || 'N/A')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Value</strong></td><td style="padding:8px;border:1px solid #ddd">${record.highValue ? '⭐ HIGH VALUE' : 'Normal'}</td></tr>
+</table>
+<p style="margin-top:20px">Reply to: ${d.email ? `<a href="mailto:${apiEsc(d.email)}">${apiEsc(d.email)}</a>` : 'N/A (WhatsApp lead, reach out via the phone above)'}</p>`,
+  };
+}
+function inquiryBuyerEmail(record, env) {
+  const d = record.lead;
+  return {
+    from: INQ_FROM,
+    to: [d.email],
+    reply_to: env.INQUIRY_EMAIL || 'sales@tradego-fasteners.com',
+    subject: 'Thank you for your inquiry - TradeGo Fasteners',
+    html: `<h2>Dear ${apiEsc(d.name)},</h2>
+<p>Thank you for your interest in TradeGo Fasteners products. We have received your inquiry and will respond within <strong>24 hours</strong>.</p>
+<h3>Your Inquiry Details:</h3>
+<table style="border-collapse:collapse;width:100%;margin-bottom:20px">
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Products</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.products)}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Quantity</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.quantity || 'Not specified')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Country</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.country || 'Not specified')}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Message</strong></td><td style="padding:8px;border:1px solid #ddd">${apiEsc(d.message || 'Not specified')}</td></tr>
+</table>
+<h3>What happens next?</h3>
+<ol><li>Our sales team will review your inquiry</li><li>We will send you a detailed quotation</li><li>If needed, we may contact you for clarification</li><li>Sample orders can be arranged for quality verification</li></ol>
+<h3>Why choose TradeGo?</h3>
+<ul><li>✅ Made to SABS 1195 / DIN / ISO manufacturer</li><li>✅ 20+ years experience in fastener production</li><li>✅ Sea freight to Africa - competitive rates</li><li>✅ Custom packaging available</li></ul>
+<p style="margin-top:20px">Best regards,<br/>TradeGo Fasteners Sales Team</p>
+<hr style="margin-top:30px"/>
+<p style="color:#666;font-size:12px">This email was sent because you submitted an inquiry on our website. If you did not make this request, please ignore this email.</p>`,
+  };
+}
+
+// ---- 报价（对齐 src/app/api/quote/route.ts）----
+const FREIGHT_USD_PER_TONNE = 120;
+const QUOTE_VALID_DAYS = 14;
+function isUsDestination(country, port) {
+  const hay = `${country || ''} ${port || ''}`.toLowerCase();
+  return /(^|\b)(us|usa|u\.s\.|united states|america)(\b|$)/.test(hay) ||
+    /(los angeles|long beach|houston|savannah|new york|newark|oakland|seattle|charleston|norfolk)/.test(hay);
+}
+function makeQuote(lead, created) {
+  const { slug, tonnes } = lead;
+  if (!isKnownSlug(slug)) return null;
+  const unit = pricePerTonneUsd(slug);
+  const goods = round2(unit * tonnes);
+  const usDest = isUsDestination(lead.country, lead.port);
+  const freight = usDest ? round2(FREIGHT_USD_PER_TONNE * tonnes) : null;
+  const total = freight === null ? goods : round2(goods + freight);
+  const cst = new Date(created + 8 * 3600 * 1000);
+  const stamp = cst.toISOString().replace(/[^0-9]/g, '').slice(0, 12);
+  const rand = Math.random().toString(36).slice(2, 6).toUpperCase();
+  return {
+    quote_id: `QT-${stamp}-${rand}`,
+    product: catalogName(slug),
+    tonnes,
+    unit_price_usd_per_tonne: unit,
+    goods_subtotal_usd: goods,
+    freight_usd: freight,
+    freight_basis: usDest
+      ? `Indicative sea freight to US ports: US$${FREIGHT_USD_PER_TONNE}/tonne, confirmed at booking`
+      : 'FOB China port; sea freight quoted at booking',
+    total_indicative_usd: total,
+    incoterm: 'FOB China port (Qingdao / Tianjin / Shanghai)',
+    valid_until: new Date(created + QUOTE_VALID_DAYS * 86400 * 1000).toISOString().slice(0, 10),
+    lead_time: '7-10 days production + 30-45 days sea freight',
+  };
+}
+function quoteSalesEmail(record, env) {
+  const b = record.lead;
+  const q = record.quote;
+  const tier = P_PREMIUM.has(b.slug) ? 'stainless / alloy' : 'carbon steel';
+  return {
+    from: INQ_FROM,
+    to: [env.INQUIRY_EMAIL || 'sales@tradego-fasteners.com'],
+    reply_to: b.email,
+    subject: `[QUOTE ${q.quote_id}] [${record.inquiryId}] ${q.tonnes}t ${q.product} — ${b.company || b.name} (${b.country || 'unknown'})`,
+    html: `<h2>New quote request ${apiEsc(q.quote_id)}</h2>
+<p><strong>${apiEsc(q.product)}</strong> · ${apiEsc(tier)} · ${q.tonnes} t</p>
+<table style="border-collapse:collapse;width:100%">
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>FOB unit price</strong></td><td style="padding:6px;border:1px solid #ddd">US$${money(q.unit_price_usd_per_tonne)} / tonne</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Goods subtotal</strong></td><td style="padding:6px;border:1px solid #ddd">US$${money(q.goods_subtotal_usd)}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Indicative freight</strong></td><td style="padding:6px;border:1px solid #ddd">${q.freight_usd === null ? 'quoted at booking (non-US destination)' : `US$${money(q.freight_usd)}`}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Indicative total</strong></td><td style="padding:6px;border:1px solid #ddd">US$${money(q.total_indicative_usd)}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Validity</strong></td><td style="padding:6px;border:1px solid #ddd">${q.valid_until}</td></tr>
+</table>
+<h3>Buyer</h3>
+<table style="border-collapse:collapse;width:100%">
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Name</strong></td><td style="padding:6px;border:1px solid #ddd">${apiEsc(b.name)}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Email</strong></td><td style="padding:6px;border:1px solid #ddd">${apiEsc(b.email)}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Company</strong></td><td style="padding:6px;border:1px solid #ddd">${apiEsc(b.company || 'N/A')}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Country</strong></td><td style="padding:6px;border:1px solid #ddd">${apiEsc(b.country || 'N/A')}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Destination port</strong></td><td style="padding:6px;border:1px solid #ddd">${apiEsc(b.port || 'N/A')}</td></tr>
+<tr><td style="padding:6px;border:1px solid #ddd"><strong>Message</strong></td><td style="padding:6px;border:1px solid #ddd">${apiEsc(b.message || 'N/A')}</td></tr>
+</table>
+<p style="margin-top:16px">Reply to the buyer: <a href="mailto:${apiEsc(b.email)}">${apiEsc(b.email)}</a><br/>WhatsApp: +86 159 6340 9951</p>`,
+  };
+}
+function quoteBuyerEmail(record, env) {
+  const b = record.lead;
+  const q = record.quote;
+  return {
+    from: INQ_FROM,
+    to: [b.email],
+    reply_to: env.INQUIRY_EMAIL || 'sales@tradego-fasteners.com',
+    subject: `Your FOB quotation ${q.quote_id} — ${q.product}`,
+    html: `<p>Dear ${apiEsc(b.name)},</p>
+<p>Thank you for your quotation request. Here is our indicative offer <strong>${apiEsc(q.quote_id)}</strong> for <strong>${apiEsc(q.product)}</strong>.</p>
+<table style="border-collapse:collapse;width:100%;margin:12px 0">
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Quantity</strong></td><td style="padding:8px;border:1px solid #ddd">${q.tonnes} tonne(s)</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Unit price (FOB China port)</strong></td><td style="padding:8px;border:1px solid #ddd">US$${money(q.unit_price_usd_per_tonne)} / tonne</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Goods subtotal</strong></td><td style="padding:8px;border:1px solid #ddd">US$${money(q.goods_subtotal_usd)}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Sea freight</strong></td><td style="padding:8px;border:1px solid #ddd">${q.freight_usd === null ? 'Quoted at booking (FOB terms)' : `Indicative US$${money(q.freight_usd)} to US ports`}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Indicative total</strong></td><td style="padding:8px;border:1px solid #ddd">US$${money(q.total_indicative_usd)}</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Validity</strong></td><td style="padding:8px;border:1px solid #ddd">${q.valid_until} (14 days)</td></tr>
+<tr><td style="padding:8px;border:1px solid #ddd"><strong>Lead time</strong></td><td style="padding:8px;border:1px solid #ddd">7-10 days production + 30-45 days sea freight</td></tr>
+</table>
+<p style="font-size:13px;color:#444">Prices are <strong>FOB Qingdao / Tianjin / Shanghai</strong>. Sea freight, insurance, import duty and customs clearance at destination are for the buyer's account; any freight figure above is an estimate for comparison and is confirmed at booking. Full terms: <a href="${API_SITE}/en/terms/">${API_SITE}/en/terms/</a></p>
+<p>To confirm this offer, reply to this email or message us on WhatsApp <strong>+86 159 6340 9951</strong> with your destination port and required delivery date.</p>
+<p>Best regards,<br/>TradeGo Fasteners Sales Team<br/><a href="${API_SITE}/en/products/${apiEsc(b.slug)}/">${API_SITE}/en/products/${apiEsc(b.slug)}/</a></p>
+<hr style="margin-top:24px"/>
+<p style="font-size:12px;color:#666">You received this because you requested a quotation on our website. Quotation ${apiEsc(q.quote_id)} is indicative and not a binding offer until confirmed in writing.</p>`,
+  };
+}
+
+// ---- 限频（进程内，只当反垃圾，不当配额）----
+const API_HITS = new Map();
+function apiLimited(request, kind, created, key) {
+  const ip = (request.headers.get('cf-connecting-ip') ||
+    request.headers.get('x-forwarded-for')?.split(',')[0].trim() || 'unknown').slice(0, 40);
+  const list = (API_HITS.get(kind) || []).filter((h) => created - h.at < 600000);
+  if (list.some((h) => h.key === key && h.ip === ip)) { API_HITS.set(kind, list); return false; }
+  const limited = list.length >= (kind === 'quote' ? 25 : 30) ||
+    list.filter((h) => h.ip === ip).length >= (kind === 'quote' ? 6 : 8);
+  if (!limited) list.push({ key, ip, at: created });
+  API_HITS.set(kind, list);
+  return limited;
+}
+
+async function handleInquiryRequest(request, env, kind) {
+  const input = await request.json().catch(() => null);
+  const options = kind === 'quote'
+    ? {
+      kind, makeQuote,
+      sinks: [emailSink('sales_email', quoteSalesEmail)],
+      confirm: emailSink('buyer_email', quoteBuyerEmail),
+    }
+    : {
+      kind,
+      sinks: [emailSink('sales_email', inquirySalesEmail)],
+      confirm: emailSink('buyer_email', inquiryBuyerEmail),
+    };
+  const candidate = await prepareInquiry(input, options);
+  if (!candidate) return apiJson({ ok: false, state: 'rejected', inquiryId: null, delivered: false }, 400);
+  if (apiLimited(request, kind, candidate.created, candidate.key)) {
+    return apiJson({ ok: false, state: 'rejected', inquiryId: null, delivered: false }, 429, { 'Retry-After': '600' });
+  }
+  const { record, deduped } = await claimInquiry(candidate, kind);
+  const sinks = [
+    { name: 'telegram', send: async (r) => tgSend(env, buildLeadMessage(r.lead, r.inquiryId, r.highValue)) },
+    ...options.sinks,
+    ...(kind === 'inquiry' ? optionalSinks(env) : []),
+  ];
+  let current = record;
+  if (!deduped) {
+    current = { ...record, acknowledged: [], attempts: record.attempts + 1 };
+    for (const sink of sinks) {
+      if (current.acknowledged.includes(sink.name)) continue;
+      if (await sinkAttempt(sink.send, current, env)) current.acknowledged.push(sink.name);
+    }
+    if (current.acknowledged.length) {
+      current.state = 'received';
+      if (current.lead.email && !current.buyerSent) {
+        current.buyerSent = await sinkAttempt(options.confirm.send, current, env);
+      }
+    }
+    inquiryHeap(kind).set(current.inquiryId, current);
+  }
+  const ok = current.state === 'received';
+  return apiJson({
+    ok, state: current.state, inquiryId: current.inquiryId, deduped, delivered: ok,
+    ...(ok && current.quote ? { quote: current.quote, buyerSent: current.buyerSent } : {}),
+  });
+}
+
+function emailSink(name, build) {
+  return {
+    name,
+    send: async (record, signal, env) => {
+      if (!env.RESEND_API_KEY) return false;
+      return resendSend(env, build(record, env), record.inquiryId + '/' + name);
+    },
+  };
+}
+function optionalSinks(env) {
+  const sinks = [];
+  if (env.INQUIRY_WEBHOOK_URL) {
+    sinks.push({
+      name: 'webhook',
+      send: async (record, signal) => {
+        const d = record.lead;
+        const summary = `${record.inquiryId}\n${record.highValue ? '⭐ HIGH VALUE ' : ''}New inquiry from ${d.company || d.name} (${d.country || 'Unknown'})\nName: ${d.name}\nEmail: ${d.email || 'N/A'}\nPhone: ${d.phone || 'N/A'}\nProducts: ${d.products}\nQuantity: ${d.quantity || 'N/A'}\n${d.message ? `Message: ${d.message}` : ''}`;
+        const body = /feishu|larksuite|open\.feishu/i.test(env.INQUIRY_WEBHOOK_URL)
+          ? { msg_type: 'text', content: { text: summary } } : { text: summary };
+        const res = await fetch(env.INQUIRY_WEBHOOK_URL, {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(body), signal,
+        });
+        return res.ok;
+      },
+    });
+  }
+  return sinks;
+}
+
+// ---- 钢价 ----
+function steelFallback() {
+  const now = new Date().toISOString();
+  const rows = [
+    ['Hot Rolled Coil (HRC)', 'HRC', 685.5, 12.3, 1.83, 'USD/ton'],
+    ['Cold Rolled Coil (CRC)', 'CRC', 795.0, 8.75, 1.11, 'USD/ton'],
+    ['Rebar (Construction)', 'REBAR', 562.3, -5.2, -0.92, 'USD/ton'],
+    ['Galvanized Coil', 'GI', 825.0, 15.4, 1.9, 'USD/ton'],
+    ['Steel Scrap (HMS 1/2)', 'HMS', 385.0, 3.5, 0.92, 'USD/ton'],
+    ['Iron Ore (62% Fe)', 'FE62', 118.5, -1.25, -1.04, 'USD/dmtu'],
+    ['Coking Coal', 'COKING', 215.8, 4.3, 2.03, 'USD/ton'],
+    ['Nickel', 'NI', 16245.0, 125.5, 0.78, 'USD/ton'],
+  ];
+  return {
+    steel: rows.map(([name, symbol, price, change, changePercent, unit]) => ({
+      name, symbol, price, change, changePercent, unit, updated: now,
+    })),
+    currencies: { usdcny: 7.24, usdzar: 18.45 },
+    timestamp: now,
+    source: 'fallback',
+  };
+}
+async function handleSteelPrices(env, ctx) {
+  let cache = null;
+  try { cache = caches.default; } catch { cache = null; }
+  const cacheKey = new Request('https://cache.tradego-fasteners.com/api/steel-prices/v1');
+  if (cache) {
+    const hit = await cache.match(cacheKey);
+    if (hit) return hit;
+  }
+  let currencies = null, hrc = null;
+  try {
+    const res = await fetch('https://api.frankfurter.app/latest?from=USD&to=CNY,ZAR', { signal: AbortSignal.timeout(6000) });
+    if (res.ok) {
+      const data = await res.json();
+      if (data?.rates?.CNY && data?.rates?.ZAR) currencies = { usdcny: data.rates.CNY, usdzar: data.rates.ZAR };
+    }
+  } catch {}
+  try {
+    const res = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/HRC=F?interval=1d&range=1d', {
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; TradeGoBot/1.0)' },
+      signal: AbortSignal.timeout(6000),
+    });
+    if (res.ok) {
+      const data = await res.json();
+      const meta = data?.chart?.result?.[0]?.meta;
+      const cur = meta?.regularMarketPrice || meta?.previousClose;
+      const prev = meta?.chartPreviousClose;
+      if (cur && prev) hrc = { price: cur, change: cur - prev, changePercent: ((cur - prev) / prev) * 100 };
+    }
+  } catch {}
+  const base = steelFallback();
+  const steel = base.steel.map((item) => {
+    const now = new Date().toISOString();
+    if (item.symbol === 'HRC' && hrc) {
+      return { ...item, price: round2(hrc.price), change: round2(hrc.change), changePercent: round2(hrc.changePercent), updated: now };
+    }
+    if (item.symbol === 'FE62') {
+      const drift = (Math.random() - 0.5) * 5;
+      const price = round2(118.5 + drift);
+      return { ...item, price, change: round2(drift), changePercent: round2((drift / 118.5) * 100), updated: now };
+    }
+    const factor = (Math.random() - 0.5) * 0.02;
+    const change = round2(item.price * factor);
+    return {
+      ...item, price: round2(item.price + change), change,
+      changePercent: round2((change / item.price) * 100), updated: now,
+    };
+  });
+  const payload = {
+    steel,
+    currencies: currencies || base.currencies,
+    timestamp: new Date().toISOString(),
+    source: currencies ? 'real-time' : 'estimated',
+  };
+  const res = new Response(JSON.stringify(payload), {
+    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' },
+  });
+  if (cache && ctx) ctx.waitUntil(cache.put(cacheKey, res.clone()).catch(() => {}));
+  return res;
+}
+
+// ---- 客服（对齐 src/app/api/chat/route.ts）----
+const CHAT_KB = {
+  products: ['product', 'products', 'screw', 'screws', 'bolt', 'bolts', 'nut', 'nuts', 'fastener', 'fasteners', 'drywall', 'ibr', 'nail'],
+  moq: ['moq', 'minimum', 'order', 'quantity'],
+  shipping: ['shipping', 'delivery', 'ship', 'deliver', 'time', 'days'],
+  contact: ['contact', 'email', 'phone', 'whatsapp', 'reach'],
+  company: ['company', 'about', 'who', 'trade', 'go'],
+  price: ['price', 'cost', 'quote', 'pricing', 'cheap', 'expensive'],
+  certification: ['certified', 'certification', 'iso', 'quality', 'sgs'],
+};
+const CHAT_REPLIES = {
+  products: {
+    en: 'We manufacture drywall screws, self-drilling screws, bolts, nuts, and IBR nails. All products are made to DIN / ISO / SABS 1195 specs; SGS/BV inspection on request. Would you like a quote for a specific product?',
+    zh: '我们生产干壁钉、自钻螺丝、螺栓、螺母和IBR钉。产品按 SABS 1195 / DIN / ISO 规格生产。您需要哪种产品的报价？',
+  },
+  moq: {
+    en: 'Our minimum order quantity varies by product. For standard items, MOQ is typically 100kg or 10,000 pieces. Custom orders may require higher MOQ. What products are you interested in?',
+    zh: '我们的最小起订量因产品而异。标准产品通常为100公斤或10,000件起订。定制订单可能需要更高起订量。您对哪些产品感兴趣？',
+  },
+  shipping: {
+    en: 'We specialize in shipping to 20+ African countries plus global destinations. Sea freight to Africa: Durban 25-30 days, Lagos 30-35 days, Mombasa 28-32 days. Air freight available. Where are you located?',
+    zh: '我们专注向20多个非洲国家及全球目的地发货。海运至非洲：德班25-30天，拉各斯30-35天，蒙巴萨28-32天。支持空运。您在哪个国家？',
+  },
+  contact: {
+    en: 'You can reach us at:\n📧 sales@tradego-fasteners.com\n💬 WhatsApp: +86-159-6340-9951\nWe respond within 24 hours!',
+    zh: '联系方式：\n📧 sales@tradego-fasteners.com\n💬 WhatsApp: +86-159-6340-9951\n我们会在24小时内回复！',
+  },
+  company: {
+    en: 'TradeGo Fasteners has 20+ years of Africa-focused experience. Products are made to SABS 1195 / DIN / ISO dimensions, with SGS testing on request. Based in China, serving 20+ African countries with sea freight to Durban, Lagos, Mombasa.',
+    zh: 'TradeGo Fasteners拥有20年非洲专注经验。产品按 SABS 1195 / DIN / ISO 尺寸标准生产，可按订单申请 ISO 9001 与 SABS 认证，并可安排 SGS 检测。位于中国，海运至德班、拉各斯、蒙巴萨等服务20多个非洲国家。',
+  },
+  price: {
+    en: 'Our prices are competitive for wholesale quantities. Prices vary by material, coating, and order size. Please tell us what products and quantities you need for an accurate quote.',
+    zh: '我们的批发价格具有竞争力。价格因材质、涂层和订单量而异。请告诉我们您需要的产品和数量，以便提供准确报价。',
+  },
+  certification: {
+    en: 'Products are made to DIN, ANSI, JIS, GB and SABS 1195 dimensions; third-party inspection (SGS/BV) can be arranged on request; ISO 9001 and SABS approvals can be applied for against your order.',
+    zh: '产品按 DIN、ANSI、JIS、GB 与 SABS 1195 尺寸标准生产；SGS/BV 第三方检测可按订单安排；ISO 9001 与 SABS 认证可按订单申请办理。',
+  },
+};
+const CHAT_FALLBACK = {
+  en: 'Thanks for your inquiry! Please leave your contact info and our sales team will reach out shortly. You can also email us at sales@tradego-fasteners.com or WhatsApp: +86-159-6340-9951',
+  zh: '感谢您的咨询！请留下您的联系方式，我们的销售团队会尽快联系您。您也可以直接发邮件至 sales@tradego-fasteners.com 或 WhatsApp: +86-159-6340-9951',
+  es: '¡Gracias por su consulta! Déjenos sus datos de contacto y nuestro equipo comercial se pondrá en contacto en breve. También puede escribirnos a sales@tradego-fasteners.com o WhatsApp: +86-159-6340-9951',
+  fr: 'Merci pour votre demande ! Laissez-nous vos coordonnées, notre équipe commerciale vous répondra rapidement. Vous pouvez aussi nous écrire à sales@tradego-fasteners.com ou sur WhatsApp : +86-159-6340-9951',
+  pt: 'Obrigado pelo seu contato! Deixe seus dados e nossa equipe comercial retornará em breve. Você também pode escrever para sales@tradego-fasteners.com ou WhatsApp: +86-159-6340-9951',
+  ar: 'شكراً لاستفسارك! اترك بيانات الاتصال وسيتواصل معك فريق المبيعات قريباً. يمكنك أيضاً مراسلتنا على sales@tradego-fasteners.com أو واتساب: +86-159-6340-9951',
+  ru: 'Спасибо за запрос! Оставьте контакты, и наш отдел продаж свяжется с вами в ближайшее время. Также можно написать на sales@tradego-fasteners.com или WhatsApp: +86-159-6340-9951',
+  ja: 'お問い合わせありがとうございます。ご連絡先をお知らせください。営業チームより折り返しご連絡します。sales@tradego-fasteners.com または WhatsApp（+86-159-6340-9951）でも承ります。',
+  de: 'Vielen Dank für Ihre Anfrage! Hinterlassen Sie Ihre Kontaktdaten, unser Vertrieb meldet sich kurzfristig. Sie erreichen uns auch unter sales@tradego-fasteners.com oder WhatsApp: +86-159-6340-9951',
+  hi: 'आपकी पूछताछ के लिए धन्यवाद! अपना संपर्क विवरण छोड़ें, हमारी बिक्री टीम शीघ्र संपर्क करेगी। आप sales@tradego-fasteners.com या WhatsApp: +86-159-6340-9951 पर भी लिख सकते हैं',
+};
+async function handleChat(request) {
+  const body = await request.json().catch(() => null);
+  const message = body?.message, locale = (body?.locale || 'en').slice(0, 5);
+  if (!message || typeof message !== 'string') return apiJson({ error: 'Message required' }, 400);
+  const lower = message.toLowerCase();
+  for (const [topic, keywords] of Object.entries(CHAT_KB)) {
+    if (keywords.some((kw) => lower.includes(kw))) {
+      const reply = CHAT_REPLIES[topic]?.[locale] || CHAT_REPLIES[topic]?.en;
+      if (reply) return apiJson({ response: reply });
+    }
+  }
+  return apiJson({ response: CHAT_FALLBACK[locale] || CHAT_FALLBACK.en });
+}
+
+// ---- WhatsApp opt-in（对齐 src/app/api/whatsapp-optin/route.ts）----
+const WA_NUMBER = '8615963409951';
+const WA_CONSENT = 'I agree to receive product, price and order updates from TradeGo Fasteners on WhatsApp. I understand I can reply STOP at any time to opt out.';
+async function handleWaOptin(request, env) {
+  let payload;
+  try { payload = await request.json(); } catch { return apiJson({ error: 'Invalid JSON' }, 400); }
+  const phoneRaw = String(payload?.phone || '').replace(/[\s()\-.]/g, '');
+  if (!/^\+?[1-9]\d{7,14}$/.test(phoneRaw)) {
+    return apiJson({ error: 'A valid WhatsApp number in international format is required' }, 400);
+  }
+  const phone = phoneRaw.startsWith('+') ? phoneRaw : '+' + phoneRaw;
+  if (payload.consent !== true) return apiJson({ error: 'Consent is required' }, 400);
+  const elapsed = Number(payload._elapsed);
+  if (String(payload._honeypot || '').trim() !== '' || (Number.isFinite(elapsed) && elapsed >= 0 && elapsed < 1500)) {
+    return apiJson({ success: true, waLink: `https://wa.me/${WA_NUMBER}` });
+  }
+  const ip = request.headers.get('cf-connecting-ip') || 'unknown';
+  const name = String(payload.name || '').trim().slice(0, 80);
+  const company = String(payload.company || '').trim().slice(0, 120);
+  const country = String(payload.country || '').trim().slice(0, 60);
+  const locale = String(payload.locale || 'en').slice(0, 5);
+  const source = String(payload.source || 'contact-page').slice(0, 60);
+  const ua = (request.headers.get('user-agent') || '').slice(0, 160);
+  const lines = ['✅ WhatsApp opt-in 同意记录', `时间：${cstNow()}`, `号码：${phone}`,
+    name ? `称呼：${name}` : '', company ? `公司：${company}` : '', country ? `国家：${country}` : '',
+    `来源：${source} · ${locale}`, `同意原文：${WA_CONSENT}`, `IP：${ip} · UA：${ua}`].filter(Boolean);
+  const html = `<div style="font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px;line-height:1.6">
+<h2 style="margin:0 0 12px">WhatsApp opt-in 记录</h2>
+<p><strong>号码：</strong>${apiEsc(phone)}<br/><strong>称呼：</strong>${apiEsc(name || '-')}<br/>
+<strong>公司：</strong>${apiEsc(company || '-')}<br/><strong>国家：</strong>${apiEsc(country || '-')}<br/>
+<strong>来源：</strong>${apiEsc(source)} · ${apiEsc(locale)}<br/><strong>时间：</strong>${cstNow()}<br/>
+<strong>IP / UA：</strong>${apiEsc(ip)} / ${apiEsc(ua)}</p>
+<p style="background:#f6f6f6;padding:10px;border-radius:6px"><strong>同意原文：</strong>${WA_CONSENT}</p></div>`;
+  const [tg, mail] = await Promise.all([
+    tgSend(env, lines.join('\n')).catch(() => false),
+    resendSend(env, {
+      from: 'TradeGo Website <noreply@tradego-fasteners.com>',
+      to: [env.INQUIRY_EMAIL || 'sales@tradego-fasteners.com'],
+      subject: `WhatsApp opt-in · ${company || name || phone}`,
+      html,
+    }).catch(() => false),
+  ]);
+  return apiJson({ success: true, waLink: `https://wa.me/${WA_NUMBER}`, notified: tg || mail });
+}
+
+// ---- 路由分发：返回 null 表示没接管，交给下面的旧上游兜底 ----
+async function handleApi(request, env, ctx, url) {
+  const p = url.pathname.replace(/\/+$/, '') || '/';
+  const method = request.method.toUpperCase();
+  try {
+    if (p === '/api/steel-prices' && (method === 'GET' || method === 'HEAD')) {
+      return await handleSteelPrices(env, ctx);
+    }
+    if (p === '/api/chat' && method === 'POST') return await handleChat(request);
+    if (p === '/api/quote' && method === 'POST') return await handleInquiryRequest(request, env, 'quote');
+    if (p === '/api/inquiry' && method === 'POST') return await handleInquiryRequest(request, env, 'inquiry');
+    if (p === '/api/inquiry' && method === 'GET') return apiJson({ error: 'Not found' }, 404);
+    if (p === '/api/whatsapp-optin' && method === 'POST') return await handleWaOptin(request, env);
+    return null;
+  } catch (error) {
+    return apiJson({ ok: false, error: 'api_error', message: String(error && error.message || error) }, 500);
+  }
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const p = url.pathname;
 
@@ -436,7 +1088,11 @@ export default {
     }
 
     if (p.startsWith('/api/')) {
-      const target = API_UPSTREAM + p + (url.search || '');
+      const handled = await handleApi(request, env, ctx, url);
+      if (handled) return handled;
+      // 尚未迁移的接口（email-webhook / unsubscribe / seo-stats / product-upload）仍回源 Vercel。
+      // 上游 2026-12-23 起因 Hobby 暂停 402，直到 2027-01-22；此路径仅作兜底，不再依赖它。
+      const target = API_LEGACY_UPSTREAM + p + (url.search || '');
       const init = {
         method: request.method,
         headers: request.headers,
@@ -446,6 +1102,7 @@ export default {
       const res = await fetch(target, init);
       const out = new Response(res.body, res);
       out.headers.set('x-cf-api-proxy', '1');
+      out.headers.set('x-cf-api-upstream', 'legacy-vercel');
       return out;
     }
 

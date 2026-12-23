@@ -65,8 +65,22 @@ gen = (root / 'cf-worker/_redirects.generated.js').read_text()
 gen = gen.split('\n', 1)[1] if gen.startswith('//') else gen   # 去掉生成器的注释行
 if 'const REDIRECTS = []; // __GEN__' not in worker:
     raise SystemExit('worker 缺少 __GEN__ 占位，构建中止')
-(out / '_worker.js').write_text(worker.replace('const REDIRECTS = []; // __GEN__ 由 scripts/cf-gen-redirects.mjs 生成并在 cf-prepare.sh 注入', gen.strip()))
-print('worker: out/_worker.js 已拼装（含', gen.count('],[') + 1, '条 redirects）')
+worker = worker.replace('const REDIRECTS = []; // __GEN__ 由 scripts/cf-gen-redirects.mjs 生成并在 cf-prepare.sh 注入', gen.strip())
+
+# API 用 SKU 英文名表（scripts/cf-gen-api-catalog.mjs 生成）
+catalog_path = root / 'cf-worker/_api-catalog.generated.js'
+if not catalog_path.exists():
+    raise SystemExit('缺少 cf-worker/_api-catalog.generated.js，先跑 node scripts/cf-gen-api-catalog.mjs')
+catalog = catalog_path.read_text()
+catalog = '\n'.join(line for line in catalog.splitlines() if not line.startswith('//'))
+if 'const API_CATALOG = {}; // __API_CATALOG__' not in worker:
+    raise SystemExit('worker 缺少 __API_CATALOG__ 占位，构建中止')
+worker = worker.replace('const API_CATALOG = {}; // __API_CATALOG__ 由 scripts/cf-gen-api-catalog.mjs 生成并在 cf-prepare.sh 注入', catalog.strip())
+if 'const API_CATALOG = {' not in worker:
+    raise SystemExit('catalog 注入失败')
+
+(out / '_worker.js').write_text(worker)
+print('worker: out/_worker.js 已拼装（含', gen.count('],[') + 1, '条 redirects、', catalog.count('\":\"') + 1, '个 SKU 名）')
 PYGEN
 
 if [ "$TRIM_NAV" = "1" ]; then
