@@ -31,3 +31,19 @@ CF 侧：Workers Paid $5/月（用户已付）。Vercel 侧：只读，不动订
 ## 决策口径
 - 不通过「全部验证」就不关 Vercel 自动续费；宁可多付一周期，也不接受站点或邮箱中断。
 - 所有改动可回滚：worker 在 git，DNS 变更前先导出记录快照。
+
+### 2026-12-23 08:15 LA / 00:15 CST（+1）
+- worker 上线并验证：`/` 按国家 302（US→/en/、DE→/de/、CN→/zh/）、`/go?k=` 302 并种 cookie、
+  `/_next/static/*` 带 `cache-control: public, max-age=31536000, immutable`、`/api/*` 走 Vercel 回源（响应头 x-cf-api-proxy=1）。
+- **220 条 redirects 全部生效**（next.config 的旧 slug 别名、软 404 修复、%20 修复）：
+  实测 `/en/quote/`→308 `/en/contact/`、`/en/products/ibr-roofing-nails/`→308 `/en/products/ibr-nails/`、
+  `/en/industry/algeria-fastener-market-complete-guide/`→308 新 slug、`/fr/industry/nigeria-port-upgrades-raise-fastener-procurement-risks/`→308 合并页。
+- **CF zone 已建**：`tradego-fasteners.com`（Free，NS = nora/wells.ns.cloudflare.com），
+  自动导入的记录经 CF 权威 NS 核对齐全：MX `1 smtp.google.com`、SPF、`_dmarc`、
+  `google._domainkey`（DKIM）、两条 google-site-verification、CAA 4 条。
+- Pages 自定义域名 `tradego-fasteners.com` / `www.tradego-fasteners.com` 已挂上，状态 **pending**（等 NS 生效）。
+
+## 卡点（需要老板本人）
+**Name.com 登录态已失效**：只留用户名/密码表单，Google SSO 提示「该 Google 账号未绑定 name.com」。
+→ NS 从 `ns1/ns2.vercel-dns.com` 改到 `nora/wells.ns.cloudflare.com` 这一步做不了。
+在 NS 切换前不能关 Vercel：域名 DNS 还在 Vercel，关掉等于站点+邮箱一起断。
