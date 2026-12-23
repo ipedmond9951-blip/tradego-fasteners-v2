@@ -1,0 +1,241 @@
+;;
+;; Domain:     tradego-fasteners.com.
+;; Exported:   2026-12-23 16:39:36
+;;
+;; This file is intended for use for informational and archival
+;; purposes ONLY and MUST be edited before use on a production
+;; DNS server.  In particular, you must:
+;;   -- update the SOA record with the correct authoritative name server
+;;   -- update the SOA record with the contact e-mail address information
+;;   -- update the NS record(s) with the authoritative name servers for this domain.
+;;
+;; For further information, please consult the BIND documentation
+;; located on the following website:
+;;
+;; http://www.isc.org/
+;;
+;; And RFC 1035:
+;;
+;; http://www.ietf.org/rfc/rfc1035.txt
+;;
+;; Please note that we do NOT offer technical support for any use
+;; of this zone data, the BIND name server, or any other third-party
+;; DNS software.
+;;
+;; Use at your own risk.
+;; SOA Record
+tradego-fasteners.com	3600	IN	SOA	nora.ns.cloudflare.com. dns.cloudflare.com. 2054971057 10000 2400 604800 3600
+
+;; NS Records
+tradego-fasteners.com.	86400	IN	NS	nora.ns.cloudflare.com.
+tradego-fasteners.com.	86400	IN	NS	wells.ns.cloudflare.com.
+
+;; A Records
+admin.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+admin.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+api.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+api.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+app.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+app.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+a.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+a.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+auth.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+auth.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+autoconfig.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+autoconfig.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+autodiscover.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+autodiscover.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+backup.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+backup.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+beta.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+beta.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+blog.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+blog.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+cdn.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+cdn.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+chat.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+chat.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+cloud.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+cloud.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+cms.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+cms.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+cpanel.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+cpanel.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+cpcalendars.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+cpcalendars.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+cpcontacts.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+cpcontacts.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+cp.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+cp.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+crm.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+crm.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+dashboard.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+dashboard.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+data.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+data.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+db.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+db.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+demo.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+demo.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+dev.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+dev.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+docs.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+docs.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+email.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+email.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+files.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+files.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+forum.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+forum.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+ftp.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+ftp.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+gitlab.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+gitlab.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+git.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+git.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+go.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+go.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+grafana.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+grafana.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+home.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+home.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+host.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+host.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+imap.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+imap.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+img.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+img.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+ipv4.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+ipv4.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+live.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+live.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+localhost.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+localhost.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+mc.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+mc.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+media.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+media.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+monitor.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+monitor.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+m.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+m.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+mx.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+mx.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+mysql.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+mysql.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+my.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+my.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+news.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+news.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+new.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+new.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+ns1.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+ns1.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+ns2.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+ns2.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+ns3.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+ns3.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+ns.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+ns.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+office.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+office.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+old.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+old.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+panel.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+panel.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+pay.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+pay.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+play.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+play.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+plex.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+plex.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+pop3.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+pop3.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+pop.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+pop.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+portainer.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+portainer.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+portal.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+portal.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+proxy.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+proxy.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+remote.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+remote.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+secure.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+secure.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+server.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+server.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+shop.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+shop.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+smtp.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+smtp.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+ssh.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+ssh.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+stage.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+stage.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+staging.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+staging.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+static.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+static.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+status.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+status.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+store.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+store.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+s.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+s.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+support.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+support.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+test.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+test.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+*.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+*.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+us.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+us.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+v2.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+v2.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+vpn.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+vpn.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+vps.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+vps.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+webdisk.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+webdisk.tradego-fasteners.com.	1	IN	A	216.150.16.1 ; cf_tags=cf-proxied:true
+webmail.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+webmail.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+web.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+web.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+whm.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+whm.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+wiki.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+wiki.tradego-fasteners.com.	1	IN	A	216.150.1.129 ; cf_tags=cf-proxied:true
+wp.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+wp.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+ws.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+ws.tradego-fasteners.com.	1	IN	A	216.150.1.193 ; cf_tags=cf-proxied:true
+www2.tradego-fasteners.com.	1	IN	A	216.150.1.65 ; cf_tags=cf-proxied:true
+www2.tradego-fasteners.com.	1	IN	A	216.150.16.129 ; cf_tags=cf-proxied:true
+www.tradego-fasteners.com.	1	IN	A	216.150.1.1 ; cf_tags=cf-proxied:true
+www.tradego-fasteners.com.	1	IN	A	216.150.16.193 ; cf_tags=cf-proxied:true
+
+;; CAA Records
+tradego-fasteners.com.	1	IN	CAA	0 issue "sectigo.com"
+tradego-fasteners.com.	1	IN	CAA	0 issue "pki.goog"
+tradego-fasteners.com.	1	IN	CAA	0 issue "letsencrypt.org"
+tradego-fasteners.com.	1	IN	CAA	0 issue "amazon.com"
+
+;; CNAME Records
+_domainconnect.tradego-fasteners.com.	1	IN	CNAME	_domainconnect.vercel-dns.com. ; cf_tags=cf-proxied:true
+
+;; MX Records
+send.tradego-fasteners.com.	1	IN	MX	10 feedback-smtp.ap-northeast-1.amazonses.com.
+tradego-fasteners.com.	1	IN	MX	1 smtp.google.com.
+
+;; TXT Records
+_dmarc.tradego-fasteners.com.	1	IN	TXT	"v=DMARC1; p=none; rua=mailto:dmarc@tradego-fasteners.com,mailto:info@tradego-fasteners.com; adkim=r; aspf=r; pct=100"
+google._domainkey.tradego-fasteners.com.	1	IN	TXT	"v=DKIM1;k=rsa;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApc0rZDGFc3tUFhMJTgHRJ8TlN9UQ5MNMAGbRG+KpJewqKzOpy8cMdEPGMSjM1YcdKTeQLZ22wCAdqhDEVdi3MDm7NrRpEZ2hUez6OxQJ8RzXnvS5+6gV5NObSBrr4gH1CmjmtQOVhCB+AM0OzKKCANdm3dMCd4meO/j2NZqPsGUCyeNYU/B0Dyveywoo18UASC2" "Y9XKEcSZPSEqIbZ9brhJYomBTwUuZEHdy/M48882beHIe438hYeSosPJIaP+S8HASrr++aHyKrhD5ymIzBdvBfW9uN3KRxywz4PGx/nhTmVGjwAT1ek3o7iV3M66+ShI4tzAtiQkQmyA32E6suQIDAQAB"
+resend._domainkey.tradego-fasteners.com.	1	IN	TXT	"p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC4extyEWrzSIASHg7aCh3AbQgIm8RwVK5N/SPlWJ4N1bPTh3OuZpUPFNZPYa8FlEBYw7cvEsmxZt1T2t3IZdmF8Tbe6wL+xTtCsv3kNqxKVAfeNOgQgcPhrPmwHpYPChkzCN8Yj3lhfO3hQEaUFg630eEkW+9AsLFOHuc4VLpHTwIDAQAB"
+send.tradego-fasteners.com.	1	IN	TXT	"v=spf1 include:amazonses.com ~all"
+tradego-fasteners.com.	1	IN	TXT	"v=spf1 include:_spf.google.com include:amazonses.com ~all"
+tradego-fasteners.com.	1	IN	TXT	"google-site-verification=dO10zLggJJFfvQMpPU-OKPayg75IoOsHR4Y4OW3Y_Bg"
+tradego-fasteners.com.	1	IN	TXT	"google-site-verification=B8o4b_2zfT64y2bbOMBlBLBpyMsc01wKJKcB8HlUYTg"
