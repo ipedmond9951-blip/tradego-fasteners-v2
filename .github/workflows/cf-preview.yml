@@ -39,9 +39,9 @@ jobs:
         run: bash scripts/cf-prepare.sh
 
       - name: 发布到 Cloudflare Pages（预览分支）
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          # 故意不填 accountId：token 只授权了单一账号时 wrangler 会自己解析，少配一个 secret
-          wranglerVersion: '4.177.0'
-          command: pages deploy out --project-name tradego-preview --branch preview --commit-dirty=true
+        # 不用 wrangler-action：它内部用 npx --no-install 找 wrangler，仓库又没装，来回失败；
+        # 这里直接 npx --yes 装指定版本，行为可控、日志直观。
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: npx --yes wrangler@4.177.0 pages deploy out --project-name tradego-preview --branch preview --commit-dirty=true
