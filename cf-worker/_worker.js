@@ -614,10 +614,17 @@ async function prepareInquiry(input, options) {
     state: 'queued', attempts: 0, acknowledged: [], buyerSent: false,
   };
 }
-async function claimInquiry(record, kind) {
+async function claimInquiry(record, kind, env) {
   const heap = inquiryHeap(kind);
   for (const row of heap.values()) {
     if (row.key === record.key && record.created - row.created < INQ_WINDOW) return { record: row, deduped: true };
+  }
+  // 跨实例去重：绑定了 INQUIRY_KV 时以 KV 为准（最终一致，15 分钟窗口）
+  if (env && env.INQUIRY_KV) {
+    try {
+      const prev = await env.INQUIRY_KV.get('k:' + record.key, 'json');
+      if (prev && record.created - prev.created < INQ_WINDOW) return { record: prev, deduped: true };
+    } catch { /* KV 异常退回进程内去重 */ }
   }
   heap.set(record.inquiryId, record);
   if (heap.size > 500) {
@@ -803,7 +810,7 @@ async function handleInquiryRequest(request, env, kind) {
   if (apiLimited(request, kind, candidate.created, candidate.key)) {
     return apiJson({ ok: false, state: 'rejected', inquiryId: null, delivered: false }, 429, { 'Retry-After': '600' });
   }
-  const { record, deduped } = await claimInquiry(candidate, kind);
+  const { record, deduped } = await claimInquiry(candidate, kind, env);
   const sinks = [
     { name: 'telegram', send: async (r) => tgSend(env, buildLeadMessage(r.lead, r.inquiryId, r.highValue)) },
     ...options.sinks,
@@ -823,6 +830,11 @@ async function handleInquiryRequest(request, env, kind) {
       }
     }
     inquiryHeap(kind).set(current.inquiryId, current);
+    if (env.INQUIRY_KV) {
+      try {
+        await env.INQUIRY_KV.put('k:' + current.key, JSON.stringify(current), { expirationTtl: 900 });
+      } catch { /* 去重存储失败不影响投递 */ }
+    }
   }
   const ok = current.state === 'received';
   return apiJson({
@@ -1058,6 +1070,196 @@ async function handleWaOptin(request, env) {
 }
 
 // ---- 路由分发：返回 null 表示没接管，交给下面的旧上游兜底 ----
+// ════════════════════════════════════════════════════════════════════════════
+// 2026-12-24 追加：剩余 4 个接口自托管（seo-stats / email-webhook / product-upload /
+// unsubscribe），至此 /api 不再依赖 Vercel。UNSUB_SECRET 为本次新签发的密钥，
+// 与本机 TradeBrain 发信侧保持一致；旧邮件里用旧密钥签的链接失效（原本就已 402）。
+// ════════════════════════════════════════════════════════════════════════════
+
+// ---- /api/seo-stats：演示数据（与 src/app/api/seo-stats/route.ts 一致，非真实 GSC/GA4）----
+function handleSeoStats() {
+  return apiJson({
+    demoMode: true,
+    overview: { totalPageViews: 12847, totalVisitors: 8934, avgBounceRate: 42.3, avgSessionDuration: '3:24' },
+    trafficSources: [
+      { name: 'Organic Search', value: 45, color: '#22c55e' },
+      { name: 'Direct', value: 28, color: '#3b82f6' },
+      { name: 'Referral', value: 15, color: '#f59e0b' },
+      { name: 'Social', value: 8, color: '#8b5cf6' },
+      { name: 'Email', value: 4, color: '#ec4899' },
+    ],
+    pagesData: [
+      { page: '/', views: 4521, visitors: 3245, avgTime: '2:34', bounceRate: '38%' },
+      { page: '/products', views: 2134, visitors: 1876, avgTime: '4:12', bounceRate: '32%' },
+      { page: '/about', views: 1245, visitors: 1087, avgTime: '1:56', bounceRate: '45%' },
+      { page: '/contact', views: 876, visitors: 723, avgTime: '2:18', bounceRate: '41%' },
+      { page: '/products/roofing-nails', views: 654, visitors: 543, avgTime: '3:45', bounceRate: '35%' },
+    ],
+    geoDistribution: [
+      { country: 'South Africa', countryCode: 'ZA', visitors: 2845, flag: '🇿🇦' },
+      { country: 'Kenya', countryCode: 'KE', visitors: 1654, flag: '🇰🇪' },
+      { country: 'Nigeria', countryCode: 'NG', visitors: 1432, flag: '🇳🇬' },
+      { country: 'Zimbabwe', countryCode: 'ZW', visitors: 987, flag: '🇿🇼' },
+      { country: 'Ghana', countryCode: 'GH', visitors: 756, flag: '🇬🇭' },
+      { country: 'Tanzania', countryCode: 'TZ', visitors: 654, flag: '🇹🇿' },
+      { country: 'Uganda', countryCode: 'UG', visitors: 432, flag: '🇺🇬' },
+      { country: 'Zambia', countryCode: 'ZM', visitors: 321, flag: '🇿🇲' },
+    ],
+    searchPerformance: { impressions: 156234, clicks: 8934, ctr: 5.72, avgPosition: 18.4 },
+    indexingStatus: { indexed: 127, submitted: 142, errors: 3 },
+    topQueries: [
+      { query: 'roofing nails suppliers africa', clicks: 456, impressions: 2341, position: 3.2 },
+      { query: 'fasteners wholesale zimbabwe', clicks: 389, impressions: 1876, position: 4.1 },
+      { query: 'drywall screws bulk', clicks: 312, impressions: 1543, position: 5.8 },
+      { query: 'construction nails kenya', clicks: 287, impressions: 1234, position: 6.2 },
+      { query: 'self drilling screws manufacturer', clicks: 245, impressions: 987, position: 7.5 },
+    ],
+    technicalSeo: { score: 87, issues: { critical: 2, warnings: 8, passed: 45 } },
+    timestamp: new Date().toISOString(),
+  }, 200, { 'cache-control': 'private, no-cache, no-store, must-revalidate' });
+}
+
+// ---- /api/email-webhook：Resend 入站事件转发（原样转发给三个收件箱）----
+const EMAIL_WEBHOOK_FORWARD = ['ipedmond9951@gmail.com', 'aimingtrade@hotmail.com', '645096795@qq.com'];
+async function handleEmailWebhook(request, env) {
+  let event;
+  try { event = await request.json(); } catch { return apiJson({ error: 'Internal error' }, 500); }
+  if (!event || event.type !== 'email.received') return apiJson({ ok: true });
+  const d = event.data || {};
+  const from = String(d.from || ''), to = String(d.to || ''), subject = String(d.subject || '');
+  const html = typeof d.html === 'string' ? d.html : '';
+  const text = typeof d.text === 'string' ? d.text : '';
+  const bodyHtml = `<div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
+  <div style="background: #f5f5f5; padding: 12px; border-radius: 8px; margin-bottom: 16px;">
+  <p style="margin: 4px 0;"><strong>From:</strong> ${apiEsc(from)}</p>
+  <p style="margin: 4px 0;"><strong>To:</strong> ${apiEsc(to)}</p>
+  <p style="margin: 4px 0;"><strong>Subject:</strong> ${apiEsc(subject)}</p></div>
+  <hr style="border: none; border-top: 1px solid #ddd; margin: 16px 0;" />
+  <div>${html || `<pre style="white-space: pre-wrap;">${apiEsc(text)}</pre>`}</div></div>`;
+  const results = await Promise.allSettled(EMAIL_WEBHOOK_FORWARD.map((recipient) =>
+    resendSend(env, {
+      from: 'TradeGo <noreply@tradego-fasteners.com>',
+      to: recipient,
+      reply_to: d.reply_to || from,
+      subject: `[Fwd] ${subject}`,
+      html: bodyHtml,
+      text,
+    })));
+  const failed = results.filter((r) => r.status === 'rejected' || r.value === false).length;
+  return apiJson({ ok: true, forwarded: EMAIL_WEBHOOK_FORWARD.length - failed });
+}
+
+// ---- /api/product-upload：仅收集并回执（与原实现一致，不落库）----
+async function handleProductUpload(request) {
+  try {
+    const form = await request.formData();
+    const get = (k) => { const v = form.get(k); return typeof v === 'string' ? v : null; };
+    const data = {
+      nameEn: get('nameEn'), nameZh: get('nameZh'), category: get('category'),
+      descEn: get('descEn'), descZh: get('descZh'),
+      specs: {
+        size: get('spec_size'), material: get('spec_material'), standard: get('spec_standard'),
+        finish: get('spec_finish'), grade: get('spec_grade'), moq: get('spec_moq'),
+      },
+      priceUsd: get('priceUsd'), moq: get('moq'), leadTime: get('leadTime'),
+      image: (form.get('image') && form.get('image').name) || null,
+      images: form.getAll('images').map((f) => (f && f.name) || null).filter(Boolean),
+      submittedAt: new Date().toISOString(),
+    };
+    return apiJson({
+      success: true,
+      message: 'Product submitted successfully. Our team will review within 24 hours.',
+      data,
+    });
+  } catch {
+    return apiJson({ success: false, message: 'Failed to submit product' }, 500);
+  }
+}
+
+// ---- /api/unsubscribe：RFC 8058 一键退订（验签 + 转发 unsubscribe@，由本机 unsub-sync 落库）----
+const UNSUB_WINDOW = 10 * 60 * 1000;
+const UNSUB_HITS = new Map();
+function unsubAllowed(ip) {
+  const now = Date.now();
+  const list = (UNSUB_HITS.get(ip) || []).filter((t) => now - t < UNSUB_WINDOW);
+  if (list.length >= 20) { UNSUB_HITS.set(ip, list); return false; }
+  list.push(now); UNSUB_HITS.set(ip, list); return true;
+}
+async function hmacSha256Hex(secret, msg) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(msg));
+  return [...new Uint8Array(sig)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+async function unsubVerify(env, token) {
+  const secret = env.UNSUB_SECRET || '';
+  if (!secret || !token) return null;
+  const [b64, sig] = String(token).split('.');
+  if (!b64 || !sig) return null;
+  let addr = '';
+  try { addr = new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))).trim().toLowerCase(); }
+  catch { return null; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(addr)) return null;
+  const expect = (await hmacSha256Hex(secret, addr)).slice(0, 32);
+  if (sig.length !== expect.length) return null;
+  let diff = 0;
+  for (let i = 0; i < sig.length; i++) diff |= sig.charCodeAt(i) ^ expect.charCodeAt(i);
+  return diff === 0 ? addr : null;
+}
+function unsubPage(addr, done, error = '', token = '') {
+  const title = done ? 'Unsubscribed' : 'Unsubscribe';
+  let body;
+  if (error) {
+    body = `<p class="err">${error}</p><p>也可直接回信到 unsubscribe@tradego-fasteners.com。<br/>You can also reply to unsubscribe@tradego-fasteners.com.</p>`;
+  } else if (done) {
+    body = `<p class="ok">已退订，我们不会再向你发送邮件。<br/>You have been removed and will not receive further emails.</p>`;
+  } else {
+    body = `<p>确认将 <b>${apiEsc(addr)}</b> 从 TradeGo Fasteners 的外发名单中移除？</p>
+       <p>Confirm removal of <b>${apiEsc(addr)}</b> from TradeGo Fasteners mailings.</p>
+       <form method="post"><input type="hidden" name="t" value="${apiEsc(token)}"/><button type="submit">确认退订 / Unsubscribe</button></form>`;
+  }
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/><title>${title} · TradeGo Fasteners</title>
+<style>body{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:560px;margin:80px auto;padding:0 20px;color:#1a1a1a;line-height:1.6}
+h1{font-size:22px;margin-bottom:18px}.ok{color:#0a7d33;font-weight:600}
+button{margin-top:12px;padding:12px 22px;font-size:15px;border:0;border-radius:6px;background:#0f3d5c;color:#fff;cursor:pointer}
+small{color:#777}</style></head><body><h1>${title} · TradeGo Fasteners</h1>${body}
+<p><small>TradeGo Fasteners · sales@tradego-fasteners.com · WhatsApp +86 159 6340 9951</small></p></body></html>`;
+}
+function unsubHtml(s, status = 200) {
+  return new Response(s, { status, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-cf-api-local': '1' } });
+}
+async function unsubForward(env, addr, ip) {
+  const text = ['Unsubscribe request', '', `address: ${addr}`, `ip: ${ip}`, `at: ${new Date().toISOString()}`, '',
+    'Machine-readable line below, do not edit:', `UNSUB ${addr}`].join('\n');
+  return resendSend(env, {
+    from: 'TradeGo Fasteners <info@tradego-fasteners.com>',
+    to: env.UNSUB_FORWARD_TO || 'unsubscribe@tradego-fasteners.com',
+    subject: `unsub ${addr}`,
+    text,
+  });
+}
+async function handleUnsubscribe(request, env, url) {
+  const method = request.method.toUpperCase();
+  if (method === 'GET') {
+    const token = url.searchParams.get('t');
+    const addr = await unsubVerify(env, token);
+    if (!addr) return unsubHtml(unsubPage(null, false, '链接已失效或缺少参数。<br/>This link is invalid or expired.'), 400);
+    return unsubHtml(unsubPage(addr, false, '', token));
+  }
+  const ip = request.headers.get('cf-connecting-ip') || 'unknown';
+  if (!unsubAllowed(ip)) return new Response('Too many requests', { status: 429 });
+  let token = url.searchParams.get('t');
+  if (!token) {
+    try { const form = await request.formData(); token = form.get('t') || token; } catch { /* 空体 */ }
+  }
+  const addr = await unsubVerify(env, token);
+  if (!addr) return new Response('Invalid unsubscribe link', { status: 400 });
+  const ok = await unsubForward(env, addr, ip);
+  if (!ok) return new Response('Temporary failure, please use mailto:unsubscribe@tradego-fasteners.com', { status: 500 });
+  return unsubHtml(unsubPage(addr, true));
+}
+
 async function handleApi(request, env, ctx, url) {
   const p = url.pathname.replace(/\/+$/, '') || '/';
   const method = request.method.toUpperCase();
@@ -1070,6 +1272,10 @@ async function handleApi(request, env, ctx, url) {
     if (p === '/api/inquiry' && method === 'POST') return await handleInquiryRequest(request, env, 'inquiry');
     if (p === '/api/inquiry' && method === 'GET') return apiJson({ error: 'Not found' }, 404);
     if (p === '/api/whatsapp-optin' && method === 'POST') return await handleWaOptin(request, env);
+    if (p === '/api/seo-stats' && (method === 'GET' || method === 'HEAD')) return handleSeoStats();
+    if (p === '/api/email-webhook' && method === 'POST') return await handleEmailWebhook(request, env);
+    if (p === '/api/product-upload' && method === 'POST') return await handleProductUpload(request);
+    if (p === '/api/unsubscribe' && (method === 'GET' || method === 'POST')) return await handleUnsubscribe(request, env, url);
     return null;
   } catch (error) {
     return apiJson({ ok: false, error: 'api_error', message: String(error && error.message || error) }, 500);
@@ -1096,8 +1302,8 @@ export default {
     if (p.startsWith('/api/')) {
       const handled = await handleApi(request, env, ctx, url);
       if (handled) return handled;
-      // 尚未迁移的接口（email-webhook / unsubscribe / seo-stats / product-upload）仍回源 Vercel。
-      // 上游 2026-12-23 起因 Hobby 暂停 402，直到 2027-01-22；此路径仅作兜底，不再依赖它。
+      // 全部 9 个 /api 接口已自托管；此处仅兜底未来新增的未知 /api 路径。
+      // 上游 Vercel 自 2026-12-23 起被 Hobby 暂停（402，至 2027-01-22），不再依赖它。
       const target = API_LEGACY_UPSTREAM + p + (url.search || '');
       const init = {
         method: request.method,
