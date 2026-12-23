@@ -485,19 +485,23 @@ export default {
       }
     }
 
+    // next.config.ts 的 220 条 redirects 先跑：与 Vercel 语义一致（重定向优先级高于 geo 语言跳转，
+    // 首命中即停）。顺序放反会让 /products/hex-nuts/、/articles/xxx/ 这类无语言前缀的旧链
+    // 先被 geo 规则 302 成 /en/products/hex-nuts/，然后落到 404 —— 2026-12-23 切流实测到的回归。
+    for (const [src, dest, code] of REDIRECTS) {
+      const m = p.match(new RegExp(src));
+      if (m) {
+        let to = dest.replace(/\$(\d)/g, (_, i) => m[Number(i)] || '');
+        to = to.replace(/\/{2,}/g, '/');            // 兜住 /es/contact// 这类重复斜杠
+        if (!to.startsWith('/')) to = '/' + to;
+        return Response.redirect(url.origin + to + (url.search || ''), code);
+      }
+    }
+
     const hasLocale = LOCALES.some((l) => p === `/${l}` || p === `/${l}/` || p.startsWith(`/${l}/`));
     if (!hasLocale && !p.startsWith('/assets') && !p.startsWith('/images')) {
       const suffix = p === '/' ? '/' : p.endsWith('/') ? p : p + '/';
       return Response.redirect(url.origin + `/${cfg.lang}` + suffix + (url.search || ''), 302);
-    }
-
-    // next.config.ts 的 220 条 redirects（首命中即停，308/307 与原配置一致）
-    for (const [src, dest, code] of REDIRECTS) {
-      const m = p.match(new RegExp(src));
-      if (m) {
-        const to = dest.replace(/\$(\d)/g, (_, i) => m[Number(i)] || '');
-        return Response.redirect(url.origin + to + (url.search || ''), code);
-      }
     }
 
     const res = await env.ASSETS.fetch(request);
