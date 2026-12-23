@@ -470,7 +470,10 @@ function isKnownSlug(slug) {
 function apiJson(obj, status = 200, extra = {}) {
   return new Response(JSON.stringify(obj), {
     status,
-    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...extra },
+    headers: {
+      'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store',
+      'x-cf-api-local': '1', ...extra,
+    },
   });
 }
 function apiEsc(v) {
@@ -934,7 +937,10 @@ async function handleSteelPrices(env, ctx) {
     source: currencies ? 'real-time' : 'estimated',
   };
   const res = new Response(JSON.stringify(payload), {
-    headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' },
+    headers: {
+      'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300',
+      'x-cf-api-local': '1',
+    },
   });
   if (cache && ctx) ctx.waitUntil(cache.put(cacheKey, res.clone()).catch(() => {}));
   return res;
