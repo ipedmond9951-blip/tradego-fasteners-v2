@@ -47,8 +47,19 @@ cp "$ROOT/cf-static/_headers" "$OUT/_headers"
 cp "$ROOT/cf-static/_redirects" "$OUT/_redirects"
 
 # 高级模式 worker：接手 Vercel middleware 的「国家→语言」跳转、/go 破例入口、
-# /api/* 过渡期回源，并补回长缓存头（高级模式不读 _headers）。
-cp "$ROOT/cf-worker/_worker.js" "$OUT/_worker.js"
+# 220 条 next.config redirects、/api/* 过渡期回源，并补回长缓存头（高级模式不读 _headers）。
+node --experimental-strip-types --no-warnings "$ROOT/scripts/cf-gen-redirects.mjs"
+python3 - "$ROOT" "$OUT" <<'PYGEN'
+import sys, pathlib
+root, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
+worker = (root / 'cf-worker/_worker.js').read_text()
+gen = (root / 'cf-worker/_redirects.generated.js').read_text()
+gen = gen.split('\n', 1)[1] if gen.startswith('//') else gen   # 去掉生成器的注释行
+if 'const REDIRECTS = []; // __GEN__' not in worker:
+    raise SystemExit('worker 缺少 __GEN__ 占位，构建中止')
+(out / '_worker.js').write_text(worker.replace('const REDIRECTS = []; // __GEN__ 由 scripts/cf-gen-redirects.mjs 生成并在 cf-prepare.sh 注入', gen.strip()))
+print('worker: out/_worker.js 已拼装（含', gen.count('],[') + 1, '条 redirects）')
+PYGEN
 
 if [ "$TRIM_NAV" = "1" ]; then
   find "$OUT" -type f \( -name '__next.*.txt' -o -name 'index.txt' \) -delete

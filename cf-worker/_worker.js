@@ -4,6 +4,7 @@
 //   2) /go?k=<token> 破例入口（写 30 天 cookie 后回 /en/）
 //   3) GEO_BLOCK=1 时的大陆拦截逻辑保留（当前 blocked 为空 = 全放行，与原线上一致）
 //   4) /api/* 过渡期回源到 Vercel 生产（API 未迁完前的中转，切 NS 后 48h 内必须替换为 Worker 实现）
+const REDIRECTS = []; // __GEN__ 由 scripts/cf-gen-redirects.mjs 生成并在 cf-prepare.sh 注入
 const GEO = {
 "US": {
 "lang": "en",
@@ -488,6 +489,15 @@ export default {
     if (!hasLocale && !p.startsWith('/assets') && !p.startsWith('/images')) {
       const suffix = p === '/' ? '/' : p.endsWith('/') ? p : p + '/';
       return Response.redirect(url.origin + `/${cfg.lang}` + suffix + (url.search || ''), 302);
+    }
+
+    // next.config.ts 的 220 条 redirects（首命中即停，308/307 与原配置一致）
+    for (const [src, dest, code] of REDIRECTS) {
+      const m = p.match(new RegExp(src));
+      if (m) {
+        const to = dest.replace(/\$(\d)/g, (_, i) => m[Number(i)] || '');
+        return Response.redirect(url.origin + to + (url.search || ''), code);
+      }
     }
 
     const res = await env.ASSETS.fetch(request);
