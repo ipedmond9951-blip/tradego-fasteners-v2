@@ -1,0 +1,46 @@
+name: CF Preview (Pages)
+
+# 只为迁移验证：把整站静态导出后发到 Cloudflare Pages 的独立预览环境。
+# 不碰 Vercel 生产、不碰域名 DNS、不需要本机能连上 Cloudflare
+# （构建和上传都在 GitHub 的机器上完成，绕开本地网络对 api.cloudflare.com 的 TLS 重置）。
+
+on:
+  push:
+    branches: [cf-pages-preview]
+  workflow_dispatch:
+
+concurrency:
+  group: cf-preview-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci --no-audit --no-fund
+
+      - name: 静态导出（挪走 api/proxy + output:export）
+        env:
+          CF_EXPORT: '1'
+          CF_TRIM_NAV: '1'
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: bash scripts/cf-prepare.sh
+
+      - name: 发布到 Cloudflare Pages（预览分支）
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy out --project-name tradego-preview --branch preview --commit-dirty=true

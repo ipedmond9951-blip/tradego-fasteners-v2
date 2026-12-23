@@ -1,3 +1,4 @@
+export const dynamic = 'force-static';
 import { MetadataRoute } from 'next';
 
 // AI / LLM crawlers we explicitly welcome: being cited in ChatGPT, Claude,

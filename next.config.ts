@@ -421,4 +421,15 @@ const nextConfig: NextConfig = {
   },
 };
 
+
+// --- Cloudflare 静态导出开关（迁移验证用；Vercel 生产构建不受影响）---
+// CF_EXPORT=1 时切成 output:'export'，并去掉 export 不支持的三项配置。
+if (process.env.CF_EXPORT === '1') {
+  const cfg = nextConfig as unknown as Record<string, unknown>;
+  cfg.output = 'export';
+  delete cfg.headers;
+  delete cfg.redirects;
+  delete cfg.rewrites;
+}
+
 export default nextConfig;
