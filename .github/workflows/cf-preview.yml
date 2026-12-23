@@ -8,6 +8,11 @@ on:
   push:
     branches: [cf-pages-preview]
   workflow_dispatch:
+    inputs:
+      branch:
+        description: "Pages 分支名：preview=预览，main=生产"
+        required: false
+        default: "preview"
 
 concurrency:
   group: cf-preview-${{ github.ref }}
@@ -44,4 +49,4 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           NEXT_TELEMETRY_DISABLED: '1'
-        run: npx --yes wrangler@4.177.0 pages deploy out --project-name tradego-preview --branch preview --commit-dirty=true
+        run: npx --yes wrangler@4.177.0 pages deploy out --project-name tradego-preview --branch ${{ inputs.branch || 'preview' }} --commit-dirty=true
