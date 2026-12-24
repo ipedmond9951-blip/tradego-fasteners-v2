@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>For each item, we will state the forming route we propose, say which steps are in our own production and which are done by a partner, and name the heat treatment and coating route that follows. For a large or non-standard part, we will answer feasibility in writing before quoting, and propose a first sample. We tie the lot number on the carton to the mill test certificate and the dimensional inspection report.</p><p>We do not state temperatures, pressures, press capacities, hardness values or compositions in this article, and we do not claim a capability that we cannot show with a machine, a sample or a record. We do not give tooling costs in articles, and we do not promise shipping dates.</p><p>A short brief helps us answer:</p><ul><li>the drawing, standard, grade and finish;</li><li>the quantity you expect, and whether it will repeat;</li><li>what the part does, in general terms;</li><li>the documents you need, such as a flow check on a sectioned sample;</li><li>whether you want the forming route stated on the order.</li></ul><p>Send it with your enquiry and we will return the route we propose, with the questions still open.</p>",
+        "en": "<p>For each item, we will state the forming route we propose, say which steps are in our own production and which are done by a partner, and name the heat treatment and coating route that follows. For a large or non-standard part, we will answer feasibility in writing before quoting, and propose a first sample. We tie the lot number on the carton to the mill test certificate and the dimensional inspection report.</p><p>We do not state temperatures, pressures, press capacities, hardness values or compositions in this article, and we do not claim a capability that we cannot show with a machine, a sample or a record. We do not give tooling costs in articles, and we do not promise shipping dates.</p><p>A short brief helps us answer:</p><ul><li>the drawing, standard, grade and finish;</li><li>the quantity you expect, and whether it will repeat;</li><li>what the part does, in general terms;</li><li>the documents you need, such as a flow check on a sectioned sample;</li><li>whether you want the forming route stated on the order.</li></ul><p>Send it with your enquiry and we will return the route we propose, with the questions still open.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>对每个品项，我们会说明我们建议的成形路线，说明哪些工序在我们自己的生产中完成、哪些由合作方完成，并写明随后的热处理和涂层路线。对于大规格或非标零件，我们会在报价之前书面答复可行性，并建议先做首件样品。我们把纸箱上的批号与材质证明书和尺寸检验报告联系起来。</p><p>本文不给出温度、压力、压机能力、硬度值或成分，我们也不声称具备无法用设备、样品或记录来证明的能力。我们不在文章中给出模具费用，也不承诺出货日期。</p><p>一份简短的说明有助于我们答复：</p><ul><li>图纸、标准、等级和表面处理；</li><li>您预期的数量，以及是否会重复下单；</li><li>零件的作用（概括性说明）；</li><li>您需要的文件，例如对剖切样品的流线检查；</li><li>您是否希望在订单上写明成形路线。</li></ul><p>把它与您的询价一起发给我们，我们会返回我们建议的路线，以及仍待回答的问题。</p>"
       }
     },
@@ -157,9 +157,89 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">heat treatment capability audit guide</a>, the <a href=\"/en/industry/nonstandard-fastener-tooling-cost-ownership-2026/\">non-standard fastener tooling cost and ownership guide</a> and the <a href=\"/en/industry/thread-rolling-vs-machining-fastener-strength-selection-2026/\">thread rolling versus machining guide</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">heat treatment capability audit guide</a>, the <a href=\"/en/industry/nonstandard-fastener-tooling-cost-ownership-2026/\">non-standard fastener tooling cost and ownership guide</a> and the <a href=\"/en/industry/thread-rolling-vs-machining-fastener-strength-selection-2026/\">thread rolling versus machining guide</a>.</p><p><a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) are the specifications behind the sizes discussed here, and TradeGo supplies both from its own production with a mill test certificate and dimensional report for each lot.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">热处理能力审核指南</a>、<a href=\"/en/industry/nonstandard-fastener-tooling-cost-ownership-2026/\">非标紧固件模具费用与归属指南</a>以及<a href=\"/en/industry/thread-rolling-vs-machining-fastener-strength-selection-2026/\">搓丝与切削螺纹选择指南</a>。</p>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "When does cold heading suit a fastener order?",
+            "zh": "冷镦何时适合紧固件订单？",
+            "es": "¿Cuándo se adapta el cabezal en frío a un pedido de sujetadores?",
+            "fr": "Quand la frappe à froid convient-elle à une commande de fixations ?",
+            "pt": "Quando o cabeçote a frio é adequado para um pedido de fixador?",
+            "ar": "متى يتناسب النقل البارد مع أمر التثبيت؟",
+            "ru": "Когда холодная высадка соответствует заказу на крепеж?",
+            "ja": "冷間圧造がファスナーの注文に適しているのはいつですか?",
+            "de": "Wann eignet sich Kaltstauchen für eine Verbindungselementbestellung?",
+            "hi": "कोल्ड हेडिंग फास्टनर ऑर्डर के अनुरूप कब होती है?"
+          },
+          "a": {
+            "en": "Cold heading suits shapes that available multi-station machines can form from wire in a few stages with consistent dimensions.",
+            "zh": "冷镦适合可用的多工位机器可以通过线材分几个阶段形成尺寸一致的形状。",
+            "es": "El encabezado en frío se adapta a las formas que las máquinas de estaciones múltiples disponibles pueden formar a partir de alambre en unas pocas etapas con dimensiones consistentes.",
+            "fr": "La frappe à froid convient aux formes que les machines multipostes disponibles peuvent former à partir de fil en quelques étapes avec des dimensions constantes.",
+            "pt": "O cabeçote frio se adapta aos formatos que as máquinas multiestações disponíveis podem formar a partir de arame em poucos estágios com dimensões consistentes.",
+            "ar": "يناسب العنوان البارد الأشكال التي يمكن للآلات متعددة المحطات المتوفرة تشكيلها من الأسلاك في مراحل قليلة وبأبعاد متسقة.",
+            "ru": "Холодная высадка подходит для форм, которые доступные многостанционные машины могут формовать из проволоки в несколько этапов с одинаковыми размерами.",
+            "ja": "冷間圧造は、入手可能なマルチステーション機械がワイヤから一貫した寸法で数段階で成形できる形状に適しています。",
+            "de": "Kaltstauchen eignet sich für Formen, die auf verfügbaren Mehrstationenmaschinen in wenigen Schritten mit einheitlichen Abmessungen aus Draht geformt werden können.",
+            "hi": "कोल्ड हेडिंग उन आकृतियों के अनुरूप है जो उपलब्ध मल्टी-स्टेशन मशीनें कुछ चरणों में सुसंगत आयामों के साथ तार से बना सकती हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "When should I ask about hot forging?",
+            "zh": "我什么时候应该询问热锻？",
+            "es": "¿Cuándo debo preguntar sobre forjado en caliente?",
+            "fr": "Quand dois-je poser des questions sur le forgeage à chaud ?",
+            "pt": "Quando devo perguntar sobre forjamento a quente?",
+            "ar": "متى يجب أن أسأل عن الحدادة الساخنة؟",
+            "ru": "Когда следует спрашивать о горячей ковке?",
+            "ja": "熱間鍛造についていつ質問すればよいですか?",
+            "de": "Wann sollte ich nach Warmschmieden fragen?",
+            "hi": "मुझे हॉट फोर्जिंग के बारे में कब पूछना चाहिए?"
+          },
+          "a": {
+            "en": "Ask about hot forging for a large or non-standard part that cannot be formed reliably by the available cold-heading route.",
+            "zh": "询问无法通过可用的冷镦路线可靠地成型的大型或非标准零件的热锻造。",
+            "es": "Pregunte sobre el forjado en caliente para una pieza grande o no estándar que no se puede formar de manera confiable mediante la ruta de cabezal en frío disponible.",
+            "fr": "Renseignez-vous sur le forgeage à chaud pour une pièce de grande taille ou non standard qui ne peut pas être formée de manière fiable par la voie de frappe à froid disponible.",
+            "pt": "Pergunte sobre forjamento a quente para uma peça grande ou fora do padrão que não pode ser formada de forma confiável pela rota de cabeçote a frio disponível.",
+            "ar": "اسأل عن الحدادة الساخنة للجزء الكبير أو غير القياسي الذي لا يمكن تشكيله بشكل موثوق عن طريق المسار البارد المتوفر.",
+            "ru": "Спросите о горячей штамповке больших или нестандартных деталей, которые невозможно надежно формовать с помощью доступного метода холодной высадки.",
+            "ja": "利用可能な冷間圧造ルートでは確実に成形できない大型部品または非標準部品の熱間鍛造についてお問い合わせください。",
+            "de": "Fragen Sie nach Warmschmieden für ein großes oder nicht standardmäßiges Teil, das mit der verfügbaren Kaltstauchmethode nicht zuverlässig geformt werden kann.",
+            "hi": "किसी बड़े या गैर-मानक हिस्से के लिए हॉट फोर्जिंग के बारे में पूछें जिसे उपलब्ध कोल्ड-हेडिंग रूट द्वारा विश्वसनीय रूप से नहीं बनाया जा सकता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What production evidence should I request?",
+            "zh": "我应该索取什么生产证据？",
+            "es": "¿Qué evidencia de producción debo solicitar?",
+            "fr": "Quelles preuves de production dois-je demander ?",
+            "pt": "Que provas de produção devo solicitar?",
+            "ar": "ما هو دليل الإنتاج الذي يجب أن أطلبه؟",
+            "ru": "Какие доказательства производства мне следует запросить?",
+            "ja": "どのような制作証拠をリクエストすればよいですか?",
+            "de": "Welche Produktionsnachweise sollte ich anfordern?",
+            "hi": "मुझे किस उत्पादन साक्ष्य का अनुरोध करना चाहिए?"
+          },
+          "a": {
+            "en": "Ask the supplier to state the forming route, which steps are in-house or partner work, and the heat-treatment and coating route.",
+            "zh": "要求供应商说明成型路线，哪些步骤是内部或合作伙伴的工作，以及热处理和涂层路线。",
+            "es": "Solicite al proveedor que indique la ruta de formado, qué pasos son trabajos internos o de socios, y la ruta de tratamiento térmico y recubrimiento.",
+            "fr": "Demandez au fournisseur d'indiquer le parcours de formage, les étapes qui relèvent d'un travail en interne ou en partenariat, ainsi que le parcours de traitement thermique et de revêtement.",
+            "pt": "Peça ao fornecedor que indique a rota de conformação, quais etapas são de trabalho interno ou de parceiro e a rota de tratamento térmico e revestimento.",
+            "ar": "اطلب من المورد تحديد مسار التشكيل، وما هي الخطوات التي تتم داخل الشركة أو العمل الشريك، ومسار المعالجة الحرارية والطلاء.",
+            "ru": "Попросите поставщика указать маршрут формования, этапы которого выполняются собственными силами или партнером, а также маршрут термообработки и нанесения покрытия.",
+            "ja": "サプライヤーに成形ルート、どのステップが社内またはパートナー作業であるか、熱処理とコーティングのルートを述べるよう依頼します。",
+            "de": "Bitten Sie den Lieferanten um Angabe des Umformweges, welche Schritte Eigen- oder Partnerarbeit sind und den Wärmebehandlungs- und Beschichtungsweg.",
+            "hi": "आपूर्तिकर्ता से निर्माण मार्ग बताने के लिए कहें, कौन से चरण इन-हाउस या साझेदार कार्य हैं, और ताप-उपचार और कोटिंग मार्ग बताएं।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

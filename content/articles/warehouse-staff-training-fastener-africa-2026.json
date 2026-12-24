@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of warehouse and site control: issue control and mix-up prevention in a site store, count accuracy in a corridor warehouse, and a glossary of terms used in African fastener procurement.</p><ul><li><a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">Site store fastener issue and mix-up control</a></li><li><a href=\"/en/industry/inventory-count-accuracy-fastener-warehouse-corridor-2026/\">Inventory count accuracy in a corridor fastener warehouse</a></li><li><a href=\"/en/industry/fastener-glossary-africa-procurement/\">Fastener glossary for African procurement</a></li></ul>",
         "zh": "<p>以下文章涵盖仓库与现场管控的相关内容：现场库房的发放与防混料管控、走廊仓库的库存账实相符，以及非洲紧固件采购常用术语表。</p><ul><li><a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">现场库房紧固件发放与防混料管控</a></li><li><a href=\"/en/industry/inventory-count-accuracy-fastener-warehouse-corridor-2026/\">走廊紧固件仓库的库存账实相符</a></li><li><a href=\"/en/industry/fastener-glossary-africa-procurement/\">非洲紧固件采购术语表</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How can a buyer confirm which warehouse staff are authorised to perform receiving tasks?",
+            "zh": "买家如何确认哪些仓库员工有权执行收货任务？",
+            "es": "¿Cómo puede un comprador confirmar qué personal de almacén está autorizado para realizar tareas de recepción?",
+            "fr": "Comment un acheteur peut-il confirmer quel personnel d'entrepôt est autorisé à effectuer les tâches de réception ?",
+            "pt": "Como um comprador pode confirmar quais funcionários do armazém estão autorizados a realizar tarefas de recebimento?",
+            "ar": "كيف يمكن للمشتري التأكد من الموظفين المصرح لهم بأداء مهام الاستلام في المستودع؟",
+            "ru": "Как покупатель может подтвердить, какие сотрудники склада уполномочены выполнять задачи приемки?",
+            "ja": "バイヤーは、どの倉庫スタッフが入荷業務を担当する権限を持っているかをどのように確認できますか？",
+            "de": "Wie kann ein Käufer bestätigen, welche Lager-Mitarbeiter für Wareneingangsaufgaben autorisiert sind?",
+            "hi": "खरीदार कैसे पुष्टि कर सकता है कि कौन से वेयरहाउस स्टाफ को रिसीविंग टास्क करने की अनुमति है?"
+          },
+          "a": {
+            "en": "Request the skills matrix that lists tasks against authorised personnel for receiving.",
+            "zh": "索取技能矩阵，该矩阵列出了收货任务对应的授权人员。",
+            "es": "Solicite la matriz de habilidades que enumera las tareas frente al personal autorizado para la recepción.",
+            "fr": "Demandez la matrice de compétences qui liste les tâches face au personnel autorisé pour la réception.",
+            "pt": "Solicite a matriz de habilidades que lista as tarefas contra o pessoal autorizado para recebimento.",
+            "ar": "اطلب مصفوفة المهارات التي تسرد المهام مقابل الموظفين المصرح لهم بالاستلام.",
+            "ru": "Запросите матрицу навыков, которая сопоставляет задачи с уполномоченным персоналом для приемки.",
+            "ja": "入荷業務の権限を持つ担当者とタスクを一覧にしたスキルマトリックスを要求してください。",
+            "de": "Fordern Sie die Kompetenzmatrix an, die Aufgaben den autorisierten Mitarbeitern für den Wareneingang gegenüberstellt.",
+            "hi": "रिसीविंग के लिए अधिकृत कर्मियों के विरुद्ध कार्यों को सूचीबद्ध करने वाली कौशल मैट्रिक्स का अनुरोध करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What practical method helps warehouse staff correctly identify fastener specifications during handling?",
+            "zh": "什么实用方法有助于仓库员工在处理过程中正确识别紧固件规格？",
+            "es": "¿Qué método práctico ayuda al personal del almacén a identificar correctamente las especificaciones de los sujetadores durante la manipulación?",
+            "fr": "Quelle méthode pratique aide le personnel d'entrepôt à identifier correctement les spécifications des fixations pendant la manipulation ?",
+            "pt": "Qual método prático ajuda a equipe do armazém a identificar corretamente as especificações de fixadores durante o manuseio?",
+            "ar": "ما هي الطريقة العملية التي تساعد موظفي المستودع على تحديد مواصفات المثبتات بشكل صحيح أثناء المناولة؟",
+            "ru": "Какой практический метод помогает персоналу склада правильно идентифицировать спецификации крепежа при обработке?",
+            "ja": "倉庫スタッフが取り扱い中にファスナーの仕様を正しく識別するのに役立つ実践的な方法は何ですか？",
+            "de": "Welche praktische Methode hilft Lager-Mitarbeitern, Befestigungsspezifikationen bei der Handhabung korrekt zu identifizieren?",
+            "hi": "कौन सी व्यावहारिक विधि वेयरहाउस स्टाफ को हैंडलिंग के दौरान फास्टनर स्पेसिफिकेशन को सही ढंग से पहचानने में मदद करती है?"
+          },
+          "a": {
+            "en": "Provide a reference board or sample cabinet with genuine labelled examples of look-alike items placed side by side for comparison.",
+            "zh": "提供参考板或样品柜，其中放置并排放置的带标签的真品相似物品供比较。",
+            "es": "Proporcione un tablero de referencia o gabinete de muestras con ejemplos genuinos etiquetados de artículos similares colocados uno al lado del otro para comparación.",
+            "fr": "Fournissez un tableau de référence ou une armoire d'échantillons avec de vrais exemples étiquetés d'articles similaires placés côte à côte pour comparaison.",
+            "pt": "Forneça um quadro de referência ou armário de amostras com exemplos genuínos rotulados de itens semelhantes colocados lado a lado para comparação.",
+            "ar": "قدم لوحة مرجعية أو خزانة عينات تحتوي على أمثلة حقيقية موسومة للعناصر المتشابهة موضوعة جنبًا إلى جنب للمقارنة.",
+            "ru": "Предоставьте справочную доску или шкаф с образцами с подлинными маркированными примерами похожих изделий, размещенных рядом для сравнения.",
+            "ja": "本物のラベル付きサンプルを並べて配置した参照ボードまたはサンプルキャビネットを提供してください。",
+            "de": "Stellen Sie ein Referenzbrett oder einen Probenschrank mit echten beschrifteten Beispielen ähnlich aussehender Artikel bereit, die nebeneinander platziert sind.",
+            "hi": "तुलना के लिए साथ-साथ रखे गए लुक-अलाइक आइटम के असली लेबल वाले उदाहरणों के साथ एक रेफरेंस बोर्ड या सैंपल कैबिनेट प्रदान करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What documentation does the supplier provide to support incoming inspection and training in the warehouse?",
+            "zh": "供应商提供哪些文件来支持仓库的进货检验和培训？",
+            "es": "¿Qué documentación proporciona el proveedor para respaldar la inspección de entrada y la capacitación en el almacén?",
+            "fr": "Quelle documentation le fournisseur fournit-il pour soutenir l'inspection à l'arrivée et la formation dans l'entrepôt ?",
+            "pt": "Que documentação o fornecedor fornece para apoiar a inspeção de entrada e o treinamento no armazém?",
+            "ar": "ما هي الوثائق التي يقدمها المورد لدعم الفحص الوارد والتدريب في المستودع؟",
+            "ru": "Какую документацию поставщик предоставляет для поддержки входящей инспекции и обучения на складе?",
+            "ja": "サプライヤーは倉庫での入荷検査とトレーニングをサポートするためにどのような文書を提供しますか？",
+            "de": "Welche Unterlagen stellt der Lieferant zur Unterstützung der Wareneingangskontrolle und Schulung im Lager bereit?",
+            "hi": "आपूर्तिकर्ता गोदाम में आने वाली निरीक्षण और प्रशिक्षण का समर्थन करने के लिए कौन से दस्तावेज़ प्रदान करता है?"
+          },
+          "a": {
+            "en": "Every carton is marked by specification and batch, with a mill test certificate and dimensional inspection report supplied for every lot.",
+            "zh": "每个纸箱按规格和批次标记，并为每批提供工厂测试证书和尺寸检验报告。",
+            "es": "Cada cartón está marcado por especificación y lote, con un certificado de ensayo de molino y un informe de inspección dimensional suministrado para cada lote.",
+            "fr": "Chaque carton est marqué par spécification et lot, avec un certificat d'essai de laminage et un rapport d'inspection dimensionnelle fournis pour chaque lot.",
+            "pt": "Cada caixa é marcada por especificação e lote, com certificado de ensaio de laminador e relatório de inspeção dimensional fornecidos para cada lote.",
+            "ar": "يتم تمييز كل كرتون حسب المواصفات والدفعة، مع توفير شهادة اختبار المطحنة وتقرير فحص الأبعاد لكل دفعة.",
+            "ru": "Каждый картон маркируется по спецификации и партии, с предоставлением сертификата испытаний проката и отчета размерной инспекции для каждой партии.",
+            "ja": "すべてのカートンは仕様とバッチでマークされ、各ロットにミルテスト証明書と寸法検査レポートが提供されます。",
+            "de": "Jeder Karton ist nach Spezifikation und Charge gekennzeichnet, mit einem Werkszertifikat und einem dimensionalen Inspektionsbericht für jedes Los.",
+            "hi": "प्रत्येक कार्टन को स्पेसिफिकेशन और बैच द्वारा चिह्नित किया जाता है, प्रत्येक लॉट के लिए मिल टेस्ट सर्टिफिकेट और डायमेंशनल इंस्पेक्शन रिपोर्ट प्रदान की जाती है।"
+          }
+        }
+      ]
     }
   ]
 }

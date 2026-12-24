@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of stock management: first-in-first-out handling of slow-moving stock, min-max replenishment for mine stores, and warehouse management practices.</p><ul><li><a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">First-in-first-out and slow-moving fastener stock</a></li><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">Min-max replenishment for mine store fasteners</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">Fastener warehouse management best practices</a></li></ul>",
         "zh": "<p>以下文章涵盖库存管理的相关内容：呆滞库存的先进先出处理、矿山库房的最低最高补货，以及仓库管理实践。</p><ul><li><a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">先进先出与紧固件呆滞库存</a></li><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿山库房紧固件最低最高补货</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">紧固件仓库管理最佳实践</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should a buyer determine whether fastener stock counts as slow-moving?",
+            "zh": "买方应如何确定紧固件库存是否属于滞销库存？",
+            "es": "¿Cómo debe un comprador determinar si el stock de sujetadores se considera de movimiento lento?",
+            "fr": "Comment un acheteur doit-il déterminer si le stock de fixations est à rotation lente ?",
+            "pt": "Como um comprador deve determinar se o estoque de fixadores é de movimento lento?",
+            "ar": "كيف يجب على المشتري تحديد ما إذا كان مخزون المثبتات بطيء الحركة؟",
+            "ru": "Как покупателю определить, считается ли запас крепежа медленно оборачивающимся?",
+            "ja": "購入者はファスナー在庫が動きの遅い在庫に該当するかをどのように判断すべきか？",
+            "de": "Wie sollte ein Käufer feststellen, ob Befestigungsmaterial als langsam drehend gilt?",
+            "hi": "खरीदार को कैसे पता चले कि फास्टनर स्टॉक धीमी गति वाला है?"
+          },
+          "a": {
+            "en": "A buyer should examine movement over time compared with the item's normal pattern along with other factors rather than relying on one measure. The excerpt states that a sensible definition looks at several things together, including time since last issue and comparison with normal pattern.",
+            "zh": "买方应结合时间内的移动情况与其他因素进行考察，而非依赖单一指标。文章指出，明智的定义需综合多方面因素，包括上次发放以来的时间及其与正常模式的比较。",
+            "es": "Un comprador debe examinar el movimiento a lo largo del tiempo en comparación con el patrón normal del artículo junto con otros factores en lugar de depender de una sola medida. El extracto indica que una definición sensata analiza varias cosas juntas, incluido el tiempo desde la última emisión y la comparación con el patrón normal.",
+            "fr": "Un acheteur doit examiner le mouvement dans le temps par rapport au schéma normal de l'article ainsi que d'autres facteurs plutôt que de se fier à une seule mesure. L'extrait indique qu'une définition raisonnable examine plusieurs éléments ensemble, y compris le temps écoulé depuis la dernière émission et la comparaison avec le schéma normal.",
+            "pt": "Um comprador deve examinar o movimento ao longo do tempo em comparação com o padrão normal do item junto com outros fatores, em vez de depender de uma única medida. O trecho afirma que uma definição sensata analisa várias coisas juntas, incluindo o tempo desde a última emissão e a comparação com o padrão normal.",
+            "ar": "يجب على المشتري فحص الحركة بمرور الوقت مقارنة بالنمط الطبيعي للعنصر إلى جانب عوامل أخرى بدلاً من الاعتماد على مقياس واحد. يذكر المقتطف أن التعريف الحكيم ينظر إلى عدة أشياء معاً، بما في ذلك الوقت منذ آخر إصدار والمقارنة مع النمط الطبيعي.",
+            "ru": "Покупатель должен рассматривать движение во времени по сравнению с нормальным паттерном изделия вместе с другими факторами, а не полагаться на одну меру. В отрывке говорится, что разумное определение учитывает несколько вещей вместе, включая время с момента последней выдачи и сравнение с нормальным паттерном.",
+            "ja": "購入者は、1つの指標に頼るのではなく、アイテムの通常パターンとの時間経過による動きを他の要因と併せて検討すべきである。抜粋では、 sensible な定義は、最後の発行からの時間と通常パターンとの比較を含む複数の要素を一緒に検討すると述べている。",
+            "de": "Ein Käufer sollte die Bewegung über die Zeit im Vergleich zum normalen Muster des Artikels zusammen mit anderen Faktoren prüfen, anstatt sich auf ein einzelnes Maß zu verlassen. Der Auszug besagt, dass eine sinnvolle Definition mehrere Dinge gemeinsam betrachtet, einschließlich der Zeit seit der letzten Ausgabe und dem Vergleich mit dem normalen Muster.",
+            "hi": "खरीदार को एक ही माप पर निर्भर रहने के बजाय आइटम के सामान्य पैटर्न की तुलना में समय के साथ गति को अन्य कारकों के साथ जांचना चाहिए। अंश में कहा गया है कि एक समझदार परिभाषा कई चीजों को एक साथ देखती है, जिसमें अंतिम जारी होने के बाद का समय और सामान्य पैटर्न से तुलना शामिल है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What options can a buyer consider before writing off slow-moving fasteners?",
+            "zh": "在核销滞销紧固件之前，买方可以考虑哪些选项？",
+            "es": "¿Qué opciones puede considerar un comprador antes de dar de baja los sujetadores de movimiento lento?",
+            "fr": "Quelles options un acheteur peut-il envisager avant de radier des fixations à rotation lente ?",
+            "pt": "Quais opções um comprador pode considerar antes de baixar fixadores de movimento lento?",
+            "ar": "ما الخيارات التي يمكن للمشتري النظر فيها قبل شطب المثبتات بطيئة الحركة؟",
+            "ru": "Какие варианты может рассмотреть покупатель перед списанием медленно оборачивающегося крепежа?",
+            "ja": "動きの遅いファスナーを償却する前に、購入者はどのようなオプションを検討できるか？",
+            "de": "Welche Optionen kann ein Käufer vor der Abschreibung langsam drehender Befestigungsmittel in Betracht ziehen?",
+            "hi": "धीमी गति वाले फास्टनरों को राइट ऑफ करने से पहले खरीदार कौन से विकल्प विचार कर सकता है?"
+          },
+          "a": {
+            "en": "A buyer can examine downgraded use in a less demanding application if the design owner approves. The excerpt notes that an item bought for one purpose may serve another with lower requirements provided the engineer who owns the design approves.",
+            "zh": "如果设计负责人批准，买方可以考虑在要求较低的应用中降级使用。文章指出，如果设计工程师批准，为某一用途购买的物品可用于要求较低的其他用途。",
+            "es": "Un comprador puede examinar el uso degradado en una aplicación menos exigente si el propietario del diseño lo aprueba. El extracto señala que un artículo comprado para un propósito puede servir para otro con requisitos menores siempre que el ingeniero propietario del diseño lo apruebe.",
+            "fr": "Un acheteur peut examiner une utilisation dégradée dans une application moins exigeante si le propriétaire de la conception l'approuve. L'extrait note qu'un article acheté pour un usage peut servir à un autre avec des exigences inférieures, à condition que l'ingénieur propriétaire de la conception l'approuve.",
+            "pt": "Um comprador pode examinar o uso rebaixado em uma aplicação menos exigente se o proprietário do projeto aprovar. O trecho observa que um item comprado para um propósito pode servir a outro com requisitos menores, desde que o engenheiro proprietário do projeto aprove.",
+            "ar": "يمكن للمشتري النظر في الاستخدام المخفض في تطبيق أقل طلبًا إذا وافق مالك التصميم. يشير المقتطف إلى أن العنصر الذي تم شراؤه لغرض ما قد يخدم غرضًا آخر بمتطلبات أقل بشرط أن يوافق المهندس مالك التصميم.",
+            "ru": "Покупатель может рассмотреть пониженное использование в менее требовательном применении, если владелец конструкции одобрит. В отрывке отмечается, что изделие, купленное для одной цели, может служить другой с более низкими требованиями, при условии одобрения инженера-владельца конструкции.",
+            "ja": "設計所有者が承認すれば、購入者は要求の少ない用途でのダウングレード使用を検討できる。抜粋では、ある目的で購入したアイテムは、設計所有者のエンジニアが承認すれば、より低い要件の別の用途に使用できると述べている。",
+            "de": "Ein Käufer kann eine herabgestufte Verwendung in einer weniger anspruchsvollen Anwendung prüfen, wenn der Designverantwortliche zustimmt. Der Auszug weist darauf hin, dass ein für einen Zweck gekauftes Teil einem anderen mit geringeren Anforderungen dienen kann, sofern der für das Design verantwortliche Ingenieur zustimmt.",
+            "hi": "यदि डिज़ाइन स्वामी अनुमोदित करता है तो खरीदार कम मांग वाले अनुप्रयोग में डाउनग्रेडेड उपयोग की जांच कर सकता है। अंश नोट करता है कि एक उद्देश्य के लिए खरीदा गया आइटम कम आवश्यकताओं वाले दूसरे के लिए काम कर सकता है, बशर्ते डिज़ाइन के मालिक इंजीनियर अनुमोदित करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What internal requirements apply before scrapping slow-moving fastener stock?",
+            "zh": "报废滞销紧固件库存前需满足哪些内部要求？",
+            "es": "¿Qué requisitos internos se aplican antes de desechar el stock de sujetadores de movimiento lento?",
+            "fr": "Quelles exigences internes s'appliquent avant la mise au rebut du stock de fixations à rotation lente ?",
+            "pt": "Quais requisitos internos se aplicam antes de descartar o estoque de fixadores de movimento lento?",
+            "ar": "ما المتطلبات الداخلية التي تنطبق قبل إتلاف مخزون المثبتات بطيئة الحركة؟",
+            "ru": "Какие внутренние требования применяются перед списанием запасов медленно оборачивающегося крепежа?",
+            "ja": "動きの遅いファスナー在庫を廃棄する前に、どのような内部要件が適用されるか？",
+            "de": "Welche internen Anforderungen gelten vor der Verschrottung von langsam drehendem Befestigungsmaterialbestand?",
+            "hi": "धीमी गति वाले फास्टनर स्टॉक को स्क्रैप करने से पहले कौन सी आंतरिक आवश्यकताएं लागू होती हैं?"
+          },
+          "a": {
+            "en": "Writing off and scrapping requires documented approval by someone with proper authority separate from the person holding the stock. The excerpt states that internal authority for writing off and scrapping stock should require documented approval by someone with the proper authority, separate from the person who holds the stock.",
+            "zh": "核销和报废需由与库存持有人分离的、具有适当权限的人员提供书面批准。文章指出，核销和报废库存的内部权限应要求与库存持有人分离的、具有适当权限的人员提供书面批准。",
+            "es": "La baja y el desecho requieren aprobación documentada por parte de alguien con la autoridad adecuada, separado de la persona que tiene el stock. El extracto indica que la autoridad interna para dar de baja y desechar el stock debe requerir aprobación documentada por parte de alguien con la autoridad adecuada, separado de la persona que tiene el stock.",
+            "fr": "La radiation et la mise au rebut nécessitent une approbation documentée par une personne ayant l'autorité appropriée, distincte de celle qui détient le stock. L'extrait indique que l'autorité interne pour radier et mettre au rebut le stock doit exiger une approbation documentée par une personne ayant l'autorité appropriée, distincte de celle qui détient le stock.",
+            "pt": "A baixa e o descarte exigem aprovação documentada por alguém com a autoridade adequada, separado da pessoa que detém o estoque. O trecho afirma que a autoridade interna para baixar e descartar o estoque deve exigir aprovação documentada por alguém com a autoridade adequada, separado da pessoa que detém o estoque.",
+            "ar": "يتطلب الشطب والإتلاف موافقة موثقة من شخص لديه السلطة المناسبة منفصل عن الشخص الذي يحتفظ بالمخزون. يذكر المقتطف أن السلطة الداخلية لشطب وإتلاف المخزون يجب أن تتطلب موافقة موثقة من شخص لديه السلطة المناسبة، منفصل عن الشخص الذي يحتفظ بالمخزون.",
+            "ru": "Списание и утилизация требуют документально подтвержденного одобрения лицом с соответствующими полномочиями, отдельным от лица, хранящего запасы. В отрывке говорится, что внутренние полномочия на списание и утилизацию запасов должны требовать документально подтвержденного одобрения лицом с соответствующими полномочиями, отдельным от лица, хранящего запасы.",
+            "ja": "償却と廃棄には、在庫保有者とは別の適切な権限を持つ者による文書化された承認が必要である。抜粋では、在庫の償却と廃棄に関する内部権限は、在庫保有者とは別の適切な権限を持つ者による文書化された承認を必要とすると述べている。",
+            "de": "Abschreibungen und Verschrottung erfordern eine dokumentierte Genehmigung durch eine Person mit entsprechender Befugnis, die von der Person, die den Bestand hält, getrennt ist. Der Auszug besagt, dass die interne Befugnis für Abschreibungen und Verschrottung von Beständen eine dokumentierte Genehmigung durch eine Person mit entsprechender Befugnis erfordert, die von der Person, die den Bestand hält, getrennt ist.",
+            "hi": "राइट ऑफ और स्क्रैपिंग के लिए स्टॉक रखने वाले व्यक्ति से अलग उचित अधिकार वाले व्यक्ति द्वारा दस्तावेजी अनुमोदन आवश्यक है। अंश में कहा गया है कि स्टॉक को राइट ऑफ करने और स्क्रैप करने के लिए आंतरिक अधिकार के लिए स्टॉक रखने वाले व्यक्ति से अलग उचित अधिकार वाले व्यक्ति द्वारा दस्तावेजी अनुमोदन की आवश्यकता होनी चाहिए।"
+          }
+        }
+      ]
     }
   ]
 }

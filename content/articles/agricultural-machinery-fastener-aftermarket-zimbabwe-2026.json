@@ -163,9 +163,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>For the retail stocking logic behind these ranges, see <a href=\"/en/industry/mozambique-hardware-retailer-restock-cycle-lcl-planning-2026/\">hardware retail restocking</a>. For how a distributor decides what to carry beyond fasteners, <a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">the wholesaler SKU list</a> sets out the wider basket. And for the corrosion question that decides how long any of this sits on a shelf, <a href=\"/en/industry/corrosion-category-selection-fastener-environment-2026/\">coating selection by corrosion environment</a> covers the trade-offs.</p>",
+        "en": "<p>For the retail stocking logic behind these ranges, see <a href=\"/en/industry/mozambique-hardware-retailer-restock-cycle-lcl-planning-2026/\">hardware retail restocking</a>. For how a distributor decides what to carry beyond fasteners, <a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">the wholesaler SKU list</a> sets out the wider basket. And for the corrosion question that decides how long any of this sits on a shelf, <a href=\"/en/industry/corrosion-category-selection-fastener-environment-2026/\">coating selection by corrosion environment</a> covers the trade-offs.</p>\n<p>TradeGo Fasteners supports mixed-carton replenishment for agricultural dealers ordering through Beira and Durban.</p>",
         "zh": "<p>这些范围背后的零售补货逻辑见<a href=\"/en/industry/mozambique-hardware-retailer-restock-cycle-lcl-planning-2026/\">五金零售补货</a>；分销商在紧固件之外还该备什么，见<a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">批发商 SKU 清单</a>；决定这些东西能在货架上放多久的腐蚀问题，见<a href=\"/en/industry/corrosion-category-selection-fastener-environment-2026/\">按腐蚀环境选镀层</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What drives the timing of fastener demand for farm machinery in Zimbabwe?",
+            "zh": "津巴布韦农机紧固件需求的时间由什么驱动？",
+            "es": "¿Qué impulsa el momento de la demanda de sujetadores para maquinaria agrícola en Zimbabue?",
+            "fr": "Qu'est-ce qui détermine le calendrier de la demande de fixations pour machines agricoles au Zimbabwe ?",
+            "pt": "O que impulsiona o timing da demanda por fixadores para máquinas agrícolas no Zimbábue?",
+            "ar": "ما الذي يحرك توقيت الطلب على المثبتات للآلات الزراعية في زيمبابوي؟",
+            "ru": "Что определяет сроки спроса на крепеж для сельхозтехники в Зимбабве?",
+            "ja": "ジンバブエの農機具用ファスナーの需要タイミングを左右するのは何ですか？",
+            "de": "Was bestimmt den Zeitpunkt der Nachfrage nach Verbindungselementen für Landmaschinen in Simbabwe?",
+            "hi": "जिम्बाब्वे में कृषि मशीनरी के लिए फास्टनर की मांग का समय क्या निर्धारित करता है?"
+          },
+          "a": {
+            "en": "The agricultural calendar, especially the weeks before the November-to-March rainy season when implements are prepared and during the rains when breakdowns require urgent repairs.",
+            "zh": "农业日历，特别是11月至3月雨季前准备农具的几周，以及雨季期间故障需要紧急维修的时期。",
+            "es": "El calendario agrícola, especialmente las semanas previas a la temporada de lluvias de noviembre a marzo, cuando se preparan los implementos, y durante las lluvias cuando las averías requieren reparaciones urgentes.",
+            "fr": "Le calendrier agricole, en particulier les semaines précédant la saison des pluies de novembre à mars, lorsque les outils sont préparés, et pendant les pluies lorsque les pannes nécessitent des réparations urgentes.",
+            "pt": "O calendário agrícola, especialmente nas semanas antes da estação chuvosa de novembro a março, quando os implementos são preparados, e durante as chuvas quando as quebras exigem reparos urgentes.",
+            "ar": "التقويم الزراعي، خاصة الأسابيع السابقة لموسم الأمطار من نوفمبر إلى مارس عندما يتم إعداد الأدوات، وأثناء الأمطار عندما تتطلب الأعطال إصلاحات عاجلة.",
+            "ru": "Сельскохозяйственный календарь, особенно недели перед сезоном дождей с ноября по март, когда готовится техника, и во время дождей, когда поломки требуют срочного ремонта.",
+            "ja": "農業カレンダー、特に11月から3月の雨季前の農具準備週と、雨季中の故障による緊急修理の時期。",
+            "de": "Der landwirtschaftliche Kalender, insbesondere die Wochen vor der Regenzeit von November bis März, wenn Geräte vorbereitet werden, und während der Regenfälle, wenn Ausfälle dringende Reparaturen erfordern.",
+            "hi": "कृषि कैलेंडर, विशेष रूप से नवंबर से मार्च तक की बारिश के मौसम से पहले के हफ्ते जब उपकरण तैयार किए जाते हैं, और बारिश के दौरान जब ब्रेकडाउन के लिए तत्काल मरम्मत की आवश्यकता होती है।"
+          }
+        },
+        {
+          "q": {
+            "en": "Which machine parts create the highest fastener replacement demand on farms?",
+            "zh": "农场上哪些机器部件产生最高的紧固件更换需求？",
+            "es": "¿Qué piezas de máquina generan la mayor demanda de reemplazo de sujetadores en las granjas?",
+            "fr": "Quelles pièces de machine créent la plus forte demande de remplacement de fixations dans les fermes ?",
+            "pt": "Quais peças de máquina criam a maior demanda de substituição de fixadores nas fazendas?",
+            "ar": "أي أجزاء الآلة تخلق أعلى طلب على استبدال المثبتات في المزارع؟",
+            "ru": "Какие части машин создают наибольший спрос на замену крепежа на фермах?",
+            "ja": "農場でファスナー交換需要が最も高い機械部品はどれですか？",
+            "de": "Welche Maschinenteile verursachen auf Bauernhöfen den höchsten Bedarf an Verbindungselement-Ersatz?",
+            "hi": "खेतों पर कौन से मशीन पार्ट्स सबसे अधिक फास्टनर रिप्लेसमेंट की मांग पैदा करते हैं?"
+          },
+          "a": {
+            "en": "Ground-engaging implements such as plough shares, discs and tines, plus linkage and hitch points. These joints experience repeated removal, vibration and abrasion.",
+            "zh": "入土农具如犁铧、圆盘和齿，以及连杆和挂钩点。这些接头会经历反复拆装、振动和磨损。",
+            "es": "Implementos que entran en contacto con el suelo como rejas de arado, discos y púas, además de puntos de enlace y enganche. Estas juntas experimentan extracciones repetidas, vibración y abrasión.",
+            "fr": "Outils pénétrant le sol comme les socs de charrue, disques et dents, ainsi que les points de liaison et d'attelage. Ces joints subissent des démontages répétés, vibrations et abrasions.",
+            "pt": "Implementos que entram em contato com o solo, como lâminas de arado, discos e dentes, além de pontos de ligação e engate. Essas juntas sofrem remoções repetidas, vibração e abrasão.",
+            "ar": "الأدوات التي تلامس الأرض مثل أسهم المحراث والأقراص والأسنان، بالإضافة إلى نقاط الربط والسحب. تتعرض هذه المفاصل للإزالة المتكررة والاهتزاز والاحتكاك.",
+            "ru": "Почвообрабатывающие орудия, такие как лемехи, диски и зубья, а также точки сцепки и навески. Эти соединения подвергаются повторным снятиям, вибрации и истиранию.",
+            "ja": "プラウシェア、ディスク、タインノなどの土に接する農具、およびリンケージとヒッチポイント。これらのジョイントは繰り返しの取り外し、振動、摩耗にさらされます。",
+            "de": "Bodenbearbeitungsgeräte wie Pflugscharen, Scheiben und Zinken sowie Gelenk- und Anhängepunkte. Diese Verbindungen erfahren wiederholte Demontage, Vibration und Abrieb.",
+            "hi": "जमीन से जुड़े उपकरण जैसे हल के फाल, डिस्क और टाइन, साथ ही लिंकेज और हिच पॉइंट्स। इन जोड़ों में बार-बार हटाने, कंपन और घर्षण का अनुभव होता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should a supplier plan stock for independent repair workshops in this market?",
+            "zh": "供应商应如何为该市场的独立维修车间规划库存？",
+            "es": "¿Cómo debe planificar un proveedor el stock para talleres de reparación independientes en este mercado?",
+            "fr": "Comment un fournisseur doit-il planifier les stocks pour les ateliers de réparation indépendants sur ce marché ?",
+            "pt": "Como um fornecedor deve planejar o estoque para oficinas de reparo independentes neste mercado?",
+            "ar": "كيف يجب على المورد تخطيط المخزون لورش الإصلاح المستقلة في هذا السوق؟",
+            "ru": "Как поставщик должен планировать запасы для независимых ремонтных мастерских на этом рынке?",
+            "ja": "この市場の独立系修理ワークショップ向けにサプライヤーはどのように在庫を計画すべきですか？",
+            "de": "Wie sollte ein Lieferant den Bestand für unabhängige Reparaturwerkstätten in diesem Markt planen?",
+            "hi": "इस बाजार में स्वतंत्र मरम्मत कार्यशालाओं के लिए आपूर्तिकर्ता को स्टॉक की योजना कैसे बनानी चाहिए?"
+          },
+          "a": {
+            "en": "Plan for breadth over depth by stocking a wide but shallow range of small sizes in plain grades, while including the most common odd sizes and inch threads that workshops encounter.",
+            "zh": "通过储备广泛但浅层的普通等级小尺寸，同时包括车间遇到的最常见奇数尺寸和英寸螺纹，来实现广度优先于深度。",
+            "es": "Planifique amplitud sobre profundidad almacenando una gama amplia pero poco profunda de tamaños pequeños en grados simples, incluyendo los tamaños impares y roscas en pulgadas más comunes que encuentran los talleres.",
+            "fr": "Planifiez la largeur plutôt que la profondeur en stockant une large mais peu profonde gamme de petites tailles en grades simples, tout en incluant les tailles impaires et filets en pouces les plus courants rencontrés par les ateliers.",
+            "pt": "Planeje amplitude sobre profundidade estocando uma ampla mas rasa variedade de tamanhos pequenos em graus simples, incluindo os tamanhos ímpares e roscas em polegadas mais comuns encontrados pelas oficinas.",
+            "ar": "خطط للعرض على العمق من خلال تخزين مجموعة واسعة ولكن ضحلة من الأحجام الصغيرة في الدرجات العادية، مع تضمين الأحجام الفردية الأكثر شيوعًا والخيوط البوصية التي تواجهها الورش.",
+            "ru": "Планируйте ширину, а не глубину, храня широкий, но неглубокий ассортимент мелких размеров обычных классов, включая самые распространенные нестандартные размеры и дюймовые резьбы, с которыми сталкиваются мастерские.",
+            "ja": "平らなグレードの小さいサイズの広くて浅い在庫を計画し、ワークショップが遭遇する最も一般的な奇数サイズとインチねじを含めます。",
+            "de": "Planen Sie Breite vor Tiefe, indem Sie eine breite, aber flache Palette kleiner Größen in einfachen Güten lagern und die häufigsten ungewöhnlichen Größen und Zollgewinde einbeziehen, die Werkstätten begegnen.",
+            "hi": "सादे ग्रेड में छोटे आकार की व्यापक लेकिन उथली रेंज स्टॉक करके गहराई पर चौड़ाई की योजना बनाएं, जबकि सबसे आम विषम आकार और इंच थ्रेड शामिल करें जो वर्कशॉप को मिलते हैं।"
+          }
+        }
+      ]
     }
   ]
 }

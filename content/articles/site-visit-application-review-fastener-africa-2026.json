@@ -144,6 +144,101 @@
         "en": "<p>The articles below cover related aspects of fastener specification and selection: a general selection guide for African construction, choosing the right corrosion category for the environment, and case studies of fastener failure analysis.</p><ul><li><a href=\"/en/industry/fastener-selection-guide-african-construction/\">Fastener selection guide for African construction</a></li><li><a href=\"/en/industry/corrosion-category-selection-fastener-environment-2026/\">Corrosion category selection by environment</a></li><li><a href=\"/en/industry/fastener-failure-analysis-case-studies/\">Fastener failure analysis case studies</a></li></ul>",
         "zh": "<p>以下文章涵盖紧固件规格与选型的相关内容：非洲建筑用紧固件选型通用指南、按环境选择耐腐蚀类别，以及紧固件失效分析案例研究。</p><ul><li><a href=\"/en/industry/fastener-selection-guide-african-construction/\">非洲建筑用紧固件选型指南</a></li><li><a href=\"/en/industry/corrosion-category-selection-fastener-environment-2026/\">按环境选择耐腐蚀类别</a></li><li><a href=\"/en/industry/fastener-failure-analysis-case-studies/\">紧固件失效分析案例研究</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Why is a site visit more reliable than drawings for confirming fastener specifications?",
+            "zh": "为什么现场访问比图纸更可靠地确认紧固件规格？",
+            "es": "¿Por qué una visita al sitio es más confiable que los dibujos para confirmar las especificaciones de los sujetadores?",
+            "fr": "Pourquoi une visite sur site est-elle plus fiable que les dessins pour confirmer les spécifications des fixations ?",
+            "pt": "Por que uma visita ao local é mais confiável que desenhos para confirmar especificações de fixadores?",
+            "ar": "لماذا تكون زيارة الموقع أكثر موثوقية من الرسومات لتأكيد مواصفات المثبتات؟",
+            "ru": "Почему выезд на объект надежнее чертежей для подтверждения спецификаций крепежа?",
+            "ja": "ファスナー仕様を確認するのに、現場訪問が図面より信頼性が高い理由は？",
+            "de": "Warum ist ein Vor-Ort-Besuch zuverlässiger als Zeichnungen zur Bestätigung von Verbindungselement-Spezifikationen?",
+            "hi": "फास्टनर विनिर्देशों की पुष्टि के लिए साइट विजिट ड्रॉइंग से अधिक विश्वसनीय क्यों है?"
+          },
+          "a": {
+            "en": "A site visit shows the actual installation conditions and any changes made during construction that were never updated on the drawings.",
+            "zh": "现场访问显示实际安装条件以及施工期间所做的、图纸上从未更新的任何更改。",
+            "es": "Una visita al sitio muestra las condiciones reales de instalación y cualquier cambio realizado durante la construcción que nunca se actualizó en los dibujos.",
+            "fr": "Une visite sur site montre les conditions d'installation réelles et tout changement effectué pendant la construction qui n'a jamais été mis à jour sur les dessins.",
+            "pt": "Uma visita ao local mostra as condições reais de instalação e quaisquer alterações feitas durante a construção que nunca foram atualizadas nos desenhos.",
+            "ar": "تظهر زيارة الموقع ظروف التثبيت الفعلية وأي تغييرات تمت أثناء البناء والتي لم يتم تحديثها على الرسومات أبدًا.",
+            "ru": "Посещение объекта показывает реальные условия установки и любые изменения, внесенные во время строительства, которые никогда не обновлялись на чертежах.",
+            "ja": "現場訪問は実際の設置条件と、図面に更新されなかった施工中の変更を示します。",
+            "de": "Ein Vor-Ort-Besuch zeigt die tatsächlichen Installationsbedingungen und alle während der Bauarbeiten vorgenommenen Änderungen, die nie in den Zeichnungen aktualisiert wurden.",
+            "hi": "साइट विजिट वास्तविक इंस्टॉलेशन स्थितियों और निर्माण के दौरान किए गए किसी भी बदलाव को दिखाती है जो ड्रॉइंग पर कभी अपडेट नहीं किए गए।"
+          }
+        },
+        {
+          "q": {
+            "en": "What should be observed first when reviewing connections on site?",
+            "zh": "现场审查连接时应首先观察什么？",
+            "es": "¿Qué se debe observar primero al revisar las conexiones en el sitio?",
+            "fr": "Que faut-il observer en premier lors de l'examen des connexions sur site ?",
+            "pt": "O que deve ser observado primeiro ao revisar conexões no local?",
+            "ar": "ماذا يجب ملاحظته أولاً عند مراجعة التوصيلات في الموقع؟",
+            "ru": "Что следует наблюдать в первую очередь при проверке соединений на объекте?",
+            "ja": "現場で接続をレビューする際に最初に観察すべきことは何ですか？",
+            "de": "Was sollte bei der Überprüfung von Verbindungen vor Ort zuerst beobachtet werden?",
+            "hi": "साइट पर कनेक्शन की समीक्षा करते समय सबसे पहले क्या देखा जाना चाहिए?"
+          },
+          "a": {
+            "en": "Physically examine the joint itself to check whether the fastener type, orientation and surrounding detail match the drawing, including any added washers or spacers.",
+            "zh": "实际检查接头本身，以确认紧固件类型、方向和周围细节是否与图纸一致，包括任何添加的垫圈或垫片。",
+            "es": "Examine físicamente la junta misma para verificar si el tipo de sujetador, la orientación y el detalle circundante coinciden con el dibujo, incluidos los arandelas o separadores añadidos.",
+            "fr": "Examinez physiquement le joint lui-même pour vérifier si le type de fixation, l'orientation et le détail environnant correspondent au dessin, y compris les rondelles ou entretoises ajoutées.",
+            "pt": "Examine fisicamente a própria junta para verificar se o tipo de fixador, a orientação e o detalhe circundante correspondem ao desenho, incluindo quaisquer arruelas ou espaçadores adicionados.",
+            "ar": "افحص المفصل نفسه physically للتحقق مما إذا كان نوع المثبت والاتجاه والتفاصيل المحيطة تطابق الرسم، بما في ذلك أي غسالات أو فواصل مضافة.",
+            "ru": "Физически осмотрите само соединение, чтобы проверить, соответствуют ли тип крепежа, ориентация и окружающие детали чертежу, включая добавленные шайбы или проставки.",
+            "ja": "接合部自体を物理的に検査し、ファスナーのタイプ、向き、周囲の詳細が図面と一致するかを確認します。追加されたワッシャーやスペーサーも含みます。",
+            "de": "Untersuchen Sie die Verbindung physisch, um zu prüfen, ob der Verbindungselementtyp, die Ausrichtung und die umgebenden Details mit der Zeichnung übereinstimmen, einschließlich hinzugefügter Unterlegscheiben oder Abstandshalter.",
+            "hi": "जोड़ की physical जांच करें कि फास्टनर का प्रकार, ओरिएंटेशन और आसपास का विवरण ड्रॉइंग से मेल खाता है या नहीं, जिसमें जोड़े गए वॉशर या स्पेसर भी शामिल हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should findings from a site visit be turned into specification changes?",
+            "zh": "如何将现场访问的发现转化为规范变更？",
+            "es": "¿Cómo deben convertirse los hallazgos de una visita al sitio en cambios de especificación?",
+            "fr": "Comment transformer les constatations d'une visite sur site en modifications de spécification ?",
+            "pt": "Como transformar os achados de uma visita ao local em alterações de especificação?",
+            "ar": "كيف يجب تحويل نتائج زيارة الموقع إلى تغييرات في المواصفات؟",
+            "ru": "Как превратить результаты посещения объекта в изменения спецификации?",
+            "ja": "現場訪問の結果を仕様変更にどのように変換すべきですか？",
+            "de": "Wie sollten Erkenntnisse aus einem Vor-Ort-Besuch in Spezifikationsänderungen umgesetzt werden?",
+            "hi": "साइट विजिट के निष्कर्षों को विनिर्देशन परिवर्तनों में कैसे बदला जाना चाहिए?"
+          },
+          "a": {
+            "en": "Categorise each finding as confirming the existing specification, indicating a gap that requires change, or raising a question needing further engineering input before any change.",
+            "zh": "将每项发现分类为确认现有规范、表明需要变更的差距，或提出在任何变更前需要进一步工程输入的问题。",
+            "es": "Categorice cada hallazgo como que confirma la especificación existente, indica una brecha que requiere cambio o plantea una pregunta que necesita más aportes de ingeniería antes de cualquier cambio.",
+            "fr": "Catégorisez chaque constatation comme confirmant la spécification existante, indiquant un écart nécessitant un changement, ou soulevant une question nécessitant une contribution technique supplémentaire avant tout changement.",
+            "pt": "Categorize cada achado como confirmando a especificação existente, indicando uma lacuna que requer mudança ou levantando uma questão que precisa de mais input de engenharia antes de qualquer mudança.",
+            "ar": "صنف كل نتيجة على أنها تؤكد المواصفات الحالية، أو تشير إلى فجوة تتطلب تغييرًا، أو تطرح سؤالاً يحتاج إلى مدخلات هندسية إضافية قبل أي تغيير.",
+            "ru": "Классифицируйте каждую находку как подтверждающую существующую спецификацию, указывающую на пробел, требующий изменения, или поднимающую вопрос, нуждающийся в дополнительном инженерном вводе перед любым изменением.",
+            "ja": "各結果を、既存仕様を確認するもの、変更が必要なギャップを示すもの、または変更前にさらなるエンジニアリング入力が必要な質問を提起するものに分類します。",
+            "de": "Kategorisieren Sie jede Erkenntnis als Bestätigung der bestehenden Spezifikation, als Hinweis auf eine Lücke, die eine Änderung erfordert, oder als Frage, die vor einer Änderung weiteren technischen Input benötigt.",
+            "hi": "प्रत्येक निष्कर्ष को मौजूदा विनिर्देशन की पुष्टि करने वाला, बदलाव की आवश्यकता वाले अंतर को इंगित करने वाला, या किसी भी बदलाव से पहले आगे इंजीनियरिंग इनपुट की आवश्यकता वाले प्रश्न के रूप में वर्गीकृत करें।"
+          }
+        }
+      ]
     }
   ]
 }

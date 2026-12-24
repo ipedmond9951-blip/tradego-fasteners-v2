@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of coatings and damage: how to choose between coating systems, how to read salt spray reports as a buyer, and how to make claims for shortage and damage on the Beira corridor.</p><ul><li><a href=\"/en/industry/coating-system-selection-dacromet-zinc-flake-hot-dip-2026/\">Coating system selection: zinc flake versus hot-dip</a></li><li><a href=\"/en/industry/fastener-salt-spray-report-interpretation-buyer-2026/\">Fastener salt spray report interpretation for buyers</a></li><li><a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">Beira corridor shortage and damage claim procedure</a></li></ul>",
         "zh": "<p>以下文章涵盖镀层与损伤的相关内容：如何在各种镀层体系之间选择、买方如何解读盐雾试验报告，以及如何在贝拉走廊提出短装与损坏索赔。</p><ul><li><a href=\"/en/industry/coating-system-selection-dacromet-zinc-flake-hot-dip-2026/\">镀层体系选择：锌片涂层与热浸镀锌</a></li><li><a href=\"/en/industry/fastener-salt-spray-report-interpretation-buyer-2026/\">买方如何解读紧固件盐雾试验报告</a></li><li><a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">贝拉走廊短装与损坏索赔流程</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Who is responsible if coating damage is found on delivery?",
+            "zh": "如果交货时发现涂层损坏，谁负责？",
+            "es": "¿Quién es responsable si se encuentra daño en el recubrimiento al recibir la entrega?",
+            "fr": "Qui est responsable si des dommages au revêtement sont constatés à la livraison ?",
+            "pt": "Quem é responsável se forem encontrados danos no revestimento na entrega?",
+            "ar": "من المسؤول إذا تم اكتشاف تلف الطلاء عند التسليم؟",
+            "ru": "Кто несет ответственность, если при доставке обнаружено повреждение покрытия?",
+            "ja": "納品時にコーティングの損傷が見つかった場合、誰が責任を負いますか？",
+            "de": "Wer ist verantwortlich, wenn bei der Lieferung Beschädigungen der Beschichtung festgestellt werden?",
+            "hi": "डिलीवरी पर कोटिंग क्षति पाए जाने पर कौन जिम्मेदार है?"
+          },
+          "a": {
+            "en": "Damage present when the goods left the factory is the supplier's responsibility. The buyer's incoming inspection and the documents that accompany the lot determine this.",
+            "zh": "货物离开工厂时已存在的损坏由供应商负责。买方的进货检验和随批文件可确定这一点。",
+            "es": "El daño presente cuando las mercancías salieron de la fábrica es responsabilidad del proveedor. La inspección de entrada del comprador y los documentos que acompañan el lote determinan esto.",
+            "fr": "Les dommages présents lorsque les marchandises ont quitté l'usine relèvent de la responsabilité du fournisseur. L'inspection à l'arrivée de l'acheteur et les documents accompagnant le lot permettent de le déterminer.",
+            "pt": "O dano presente quando as mercadorias saíram da fábrica é de responsabilidade do fornecedor. A inspeção de entrada do comprador e os documentos que acompanham o lote determinam isso.",
+            "ar": "التلف الموجود عند خروج البضائع من المصنع يكون مسؤولية المورد. يحدد فحص الاستلام للمشتري والوثائق المرفقة بالشحنة ذلك.",
+            "ru": "Повреждение, имевшееся на момент отгрузки товара с завода, является ответственностью поставщика. Это определяется входящей проверкой покупателя и сопроводительными документами партии.",
+            "ja": "商品が工場を出た時点で存在していた損傷はサプライヤーの責任です。バイヤーの入荷検査とロットに付随する文書でこれを判断します。",
+            "de": "Beschädigungen, die beim Verlassen der Fabrik vorhanden waren, liegen in der Verantwortung des Lieferanten. Dies wird durch die Eingangskontrolle des Käufers und die Begleitdokumente der Charge bestimmt.",
+            "hi": "जब सामान फैक्ट्री से निकला था तब मौजूद क्षति सप्लायर की जिम्मेदारी है। खरीदार का इनकमिंग निरीक्षण और लॉट के साथ आने वाले दस्तावेज़ इसे निर्धारित करते हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "When can coating damage on fasteners be repaired on site instead of replaced?",
+            "zh": "紧固件上的涂层损坏何时可以在现场修复而非更换？",
+            "es": "¿Cuándo se puede reparar in situ el daño en el recubrimiento de los sujetadores en lugar de reemplazarlos?",
+            "fr": "Quand peut-on réparer sur site les dommages au revêtement des fixations au lieu de les remplacer ?",
+            "pt": "Quando o dano no revestimento dos fixadores pode ser reparado no local em vez de substituído?",
+            "ar": "متى يمكن إصلاح تلف طلاء المثبتات في الموقع بدلاً من استبدالها؟",
+            "ru": "В каких случаях повреждение покрытия крепежа можно отремонтировать на месте вместо замены?",
+            "ja": "ファスナーのコーティング損傷は、いつ交換ではなく現場でタッチアップできますか？",
+            "de": "Wann kann eine Beschichtungsschädigung an Befestigungselementen vor Ort repariert statt ersetzt werden?",
+            "hi": "फास्टनरों पर कोटिंग क्षति को कब बदलने के बजाय साइट पर मरम्मत किया जा सकता है?"
+          },
+          "a": {
+            "en": "Damage that is small in area, away from critical functional surfaces, limited to the coating without damage to the steel, and in an environment where the repair can perform adequately may be repaired. The decision follows from assessing extent, location and function.",
+            "zh": "面积小、远离关键功能表面、仅限于涂层且未损伤钢材、且修复可在适当环境中发挥作用的损坏可进行现场修复。该决定基于对范围、位置和功能的评估。",
+            "es": "Los daños de área pequeña, alejados de superficies funcionales críticas, limitados al recubrimiento sin dañar el acero y en un entorno donde la reparación pueda funcionar adecuadamente pueden repararse. La decisión se basa en evaluar la extensión, ubicación y función.",
+            "fr": "Les dommages de petite surface, éloignés des surfaces fonctionnelles critiques, limités au revêtement sans endommager l'acier et dans un environnement où la réparation peut fonctionner correctement peuvent être réparés. La décision découle de l'évaluation de l'étendue, de l'emplacement et de la fonction.",
+            "pt": "Danos de pequena área, longe de superfícies funcionais críticas, limitados ao revestimento sem dano ao aço e em ambiente onde o reparo possa funcionar adequadamente podem ser reparados. A decisão baseia-se na avaliação da extensão, localização e função.",
+            "ar": "يمكن إصلاح التلف ذي المساحة الصغيرة، البعيد عن الأسطح الوظيفية الحرجة، والمحدود بالطلاء دون تلف للصلب، وفي بيئة يمكن أن يؤدي فيها الإصلاح بشكل مناسب. يعتمد القرار على تقييم المدى والموقع والوظيفة.",
+            "ru": "Повреждения небольшой площади, вдали от критических функциональных поверхностей, ограниченные покрытием без повреждения стали и в среде, где ремонт может адекватно работать, могут быть отремонтированы. Решение принимается на основе оценки масштаба, местоположения и функции.",
+            "ja": "面積が小さく、重要な機能面から離れ、鋼材の損傷なくコーティングに限られ、修理が適切に機能する環境にある損傷は現場で修理可能です。決定は範囲、位置、機能の評価に基づきます。",
+            "de": "Beschädigungen mit kleiner Fläche, fern von kritischen Funktionsflächen, auf die Beschichtung beschränkt ohne Stahlschäden und in einer Umgebung, in der die Reparatur angemessen funktioniert, können repariert werden. Die Entscheidung ergibt sich aus der Bewertung von Ausmaß, Ort und Funktion.",
+            "hi": "छोटे क्षेत्र की क्षति, महत्वपूर्ण कार्यात्मक सतहों से दूर, स्टील को नुकसान पहुंचाए बिना कोटिंग तक सीमित, और ऐसे वातावरण में जहां मरम्मत पर्याप्त रूप से काम कर सके, की मरम्मत की जा सकती है। निर्णय सीमा, स्थान और कार्य के आकलन पर आधारित होता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "How can buyers prevent coating damage during shipping?",
+            "zh": "买方如何在运输过程中防止涂层损坏？",
+            "es": "¿Cómo pueden los compradores prevenir daños en el recubrimiento durante el envío?",
+            "fr": "Comment les acheteurs peuvent-ils prévenir les dommages au revêtement pendant le transport ?",
+            "pt": "Como os compradores podem evitar danos ao revestimento durante o transporte?",
+            "ar": "كيف يمكن للمشترين منع تلف الطلاء أثناء الشحن؟",
+            "ru": "Как покупатели могут предотвратить повреждение покрытия во время транспортировки?",
+            "ja": "バイヤーは輸送中のコーティング損傷をどのように防げますか？",
+            "de": "Wie können Käufer Beschichtungsschäden während des Transports verhindern?",
+            "hi": "खरीदार शिपिंग के दौरान कोटिंग क्षति को कैसे रोक सकते हैं?"
+          },
+          "a": {
+            "en": "Buyers can ask for packing controls such as inner packaging that holds pieces in place, dividers or trays for items with delicate finishes, and cartons or crates that protect against impact and moisture.",
+            "zh": "买方可要求包装控制措施，例如固定零件的内包装、为精致涂层物品准备的隔板或托盘，以及防冲击和防潮的纸箱或板条箱。",
+            "es": "Los compradores pueden solicitar controles de embalaje como embalaje interior que mantenga las piezas en su lugar, separadores o bandejas para artículos con acabados delicados, y cartones o cajas que protejan contra impactos y humedad.",
+            "fr": "Les acheteurs peuvent demander des contrôles d'emballage tels qu'un emballage intérieur maintenant les pièces en place, des séparateurs ou plateaux pour les articles aux finitions délicates, et des cartons ou caisses protégeant contre les chocs et l'humidité.",
+            "pt": "Os compradores podem solicitar controles de embalagem, como embalagem interna que mantenha as peças no lugar, divisórias ou bandejas para itens com acabamentos delicados, e caixas ou engradados que protejam contra impacto e umidade.",
+            "ar": "يمكن للمشترين طلب ضوابط التعبئة مثل التغليف الداخلي الذي يثبت القطع في مكانها، والفواصل أو الصواني للعناصر ذات التشطيبات الدقيقة، والكراتين أو الصناديق التي تحمي من الصدمات والرطوبة.",
+            "ru": "Покупатели могут запросить меры по упаковке, такие как внутренняя упаковка, фиксирующая детали на месте, разделители или лотки для изделий с деликатным покрытием, а также коробки или ящики, защищающие от ударов и влаги.",
+            "ja": "バイヤーは、部品を固定する内装、繊細な仕上げのアイテム用の仕切りやトレイ、衝撃や湿気から保護するカートンや木箱などの梱包管理を要求できます。",
+            "de": "Käufer können Verpackungskontrollen anfordern, wie Innenverpackungen, die Teile an Ort und Stelle halten, Trennwände oder Tabletts für empfindliche Oberflächen sowie Kartons oder Kisten zum Schutz vor Stößen und Feuchtigkeit.",
+            "hi": "खरीदार पैकिंग नियंत्रण मांग सकते हैं जैसे आंतरिक पैकेजिंग जो टुकड़ों को जगह पर रखे, नाजुक फिनिश वाले आइटम के लिए डिवाइडर या ट्रे, और प्रभाव तथा नमी से बचाने वाले कार्टन या क्रेट।"
+          }
+        }
+      ]
     }
   ]
 }

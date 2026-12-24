@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>We are willing to discuss splitting a requirement into batches that match a realistic payment rhythm, to talk through settlement routes with a buyer facing currency timing constraints, and to agree a delivery schedule tied to staged, confirmed payments where that suits both sides. We will say plainly what portion of a process we can reasonably begin before full settlement is resolved, where that is relevant, and we will communicate early if a delay on either side affects the schedule.</p><p>We do not state exchange rates, interest rates, tax figures or any amount in this article, because these change constantly and are properly a matter for the commercial terms of each order. We do not promise shipping dates, and we do not recommend an unverified alternative supplier simply because it offers easier settlement.</p><p>A short brief helps us plan with you:</p><ul><li>the full eventual requirement and how it might reasonably be batched;</li><li>which settlement route you expect to use, and any constraint on its timing;</li><li>how firm the project's delivery dates are, and which items are needed earliest;</li><li>whether a staged payment and delivery structure would suit your situation.</li></ul><p>Send it with your enquiry and we will set out a procurement rhythm that fits it.</p>",
+        "en": "<p>We are willing to discuss splitting a requirement into batches that match a realistic payment rhythm, to talk through settlement routes with a buyer facing currency timing constraints, and to agree a delivery schedule tied to staged, confirmed payments where that suits both sides. We will say plainly what portion of a process we can reasonably begin before full settlement is resolved, where that is relevant, and we will communicate early if a delay on either side affects the schedule.</p><p>We do not state exchange rates, interest rates, tax figures or any amount in this article, because these change constantly and are properly a matter for the commercial terms of each order. We do not promise shipping dates, and we do not recommend an unverified alternative supplier simply because it offers easier settlement.</p><p>A short brief helps us plan with you:</p><ul><li>the full eventual requirement and how it might reasonably be batched;</li><li>which settlement route you expect to use, and any constraint on its timing;</li><li>how firm the project's delivery dates are, and which items are needed earliest;</li><li>whether a staged payment and delivery structure would suit your situation.</li></ul><p>Send it with your enquiry and we will set out a procurement rhythm that fits it.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>我们愿意讨论把一项需求拆分成符合现实付款节奏的批次，与面临外汇到位约束的买方讨论结算路径，并在适合双方时，约定与分阶段、已确认付款挂钩的交付计划。在相关时，我们会明确说明在全额结算问题解决之前，哪一部分流程可以合理地先开始，并在任何一方的延误影响排期时及早沟通。</p><p>本文不给出汇率、利率、税率或任何金额，因为这些时时在变化，适当地属于每笔订单的商务条款事宜。我们不承诺出货日期，也不会仅仅因为结算更容易，就推荐一个未经核实的替代供应商。</p><p>一份简短的说明有助于我们与您一起规划：</p><ul><li>最终完整的需求，以及可以如何合理地分批；</li><li>您预期使用的结算路径，以及其时机上的任何约束；</li><li>项目交付日期的确定程度，以及最先需要哪些品项；</li><li>分阶段付款与交付结构是否适合您的情况。</li></ul><p>把它与您的询价一起发给我们，我们会为您设计一套与之相符的采购节奏。</p>"
       }
     },
@@ -157,9 +157,89 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-frame-agreement-vs-spot-order-total-cost-2026/\">frame agreement versus spot order guide</a>, the <a href=\"/en/industry/supplier-capacity-schedule-commitment-fastener-2026/\">supplier capacity and delivery commitment guide</a> and the <a href=\"/en/industry/zimbabwe-fastener-import-payment-documents-2026/\">Zimbabwe import payment documents guide</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-frame-agreement-vs-spot-order-total-cost-2026/\">frame agreement versus spot order guide</a>, the <a href=\"/en/industry/supplier-capacity-schedule-commitment-fastener-2026/\">supplier capacity and delivery commitment guide</a> and the <a href=\"/en/industry/zimbabwe-fastener-import-payment-documents-2026/\">Zimbabwe import payment documents guide</a>.</p><p>For ordering, This guide works with <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) and <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm), and TradeGo states the standard and finish on the quotation so each line can be checked before the deposit is paid.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-frame-agreement-vs-spot-order-total-cost-2026/\">框架协议与现货订单指南</a>、<a href=\"/en/industry/supplier-capacity-schedule-commitment-fastener-2026/\">供应商产能与交期承诺指南</a>以及<a href=\"/en/industry/zimbabwe-fastener-import-payment-documents-2026/\">津巴布韦进口付款与单证指南</a>。</p>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How can I plan an order when foreign currency arrives in stages?",
+            "zh": "外币分批到货时如何规划订单？",
+            "es": "¿Cómo puedo planificar un pedido cuando la moneda extranjera llega por etapas?",
+            "fr": "Comment planifier une commande lorsque les devises arrivent par étapes ?",
+            "pt": "Como posso planejar um pedido quando a moeda estrangeira chega em etapas?",
+            "ar": "كيف يمكنني التخطيط لطلب عند وصول العملة الأجنبية على مراحل؟",
+            "ru": "Как я могу спланировать заказ, если иностранная валюта поступает поэтапно?",
+            "ja": "外貨が段階的に到着する場合、どのように注文を計画すればよいですか?",
+            "de": "Wie kann ich eine Bestellung planen, wenn die Fremdwährung in Etappen eintrifft?",
+            "hi": "जब विदेशी मुद्रा चरणों में आती है तो मैं ऑर्डर की योजना कैसे बना सकता हूं?"
+          },
+          "a": {
+            "en": "Consider splitting the requirement into batches that fit realistic settlement steps rather than committing to one payment at once.",
+            "zh": "考虑将要求分成适合实际结算步骤的批次，而不是一次承诺一笔付款。",
+            "es": "Considere dividir el requisito en lotes que se ajusten a pasos de liquidación realistas en lugar de comprometerse a un pago a la vez.",
+            "fr": "Envisagez de diviser l'exigence en lots correspondant à des étapes de règlement réalistes plutôt que de vous engager sur un seul paiement à la fois.",
+            "pt": "Considere dividir a necessidade em lotes que se ajustem a etapas de liquidação realistas, em vez de comprometer-se com um pagamento de uma só vez.",
+            "ar": "خذ في الاعتبار تقسيم المتطلبات إلى دفعات تناسب خطوات التسوية الواقعية بدلاً من الالتزام بدفعة واحدة مرة واحدة.",
+            "ru": "Рассмотрите возможность разделения требования на пакеты, которые соответствуют реалистичным шагам расчета, вместо того, чтобы выполнять один платеж сразу.",
+            "ja": "一度に 1 つの支払いをコミットするのではなく、現実的な決済手順に合わせて要件を複数のバッチに分割することを検討してください。",
+            "de": "Erwägen Sie, die Anforderung in Stapel aufzuteilen, die zu realistischen Abrechnungsschritten passen, anstatt sich zu einer Zahlung auf einmal zu verpflichten.",
+            "hi": "एक बार में एक भुगतान करने के बजाय आवश्यकता को ऐसे बैचों में विभाजित करने पर विचार करें जो यथार्थवादी निपटान चरणों में फिट हों।"
+          }
+        },
+        {
+          "q": {
+            "en": "What should both parties agree before dispatch?",
+            "zh": "发货前双方应同意什么？",
+            "es": "¿Qué deben acordar ambas partes antes del envío?",
+            "fr": "Sur quoi les deux parties doivent-elles convenir avant l'expédition ?",
+            "pt": "O que ambas as partes devem concordar antes do envio?",
+            "ar": "ما الذي يجب أن يتفق عليه الطرفان قبل الإرسال؟",
+            "ru": "Что должны согласовать обе стороны перед отправкой?",
+            "ja": "発送前に双方が合意すべきことは何ですか?",
+            "de": "Was sollten beide Parteien vor dem Versand vereinbaren?",
+            "hi": "प्रेषण से पहले दोनों पक्षों को क्या सहमत होना चाहिए?"
+          },
+          "a": {
+            "en": "Agree the settlement route and tie the delivery schedule to confirmed staged payments where that arrangement suits both sides.",
+            "zh": "商定结算路线，并将交货时间表与已确认的分期付款联系起来，这种安排适合双方。",
+            "es": "Acuerde la ruta de liquidación y vincule el cronograma de entrega a los pagos por etapas confirmados cuando ese acuerdo convenga a ambas partes.",
+            "fr": "Convenez de l'itinéraire de règlement et liez le calendrier de livraison aux paiements échelonnés confirmés lorsque cet arrangement convient aux deux parties.",
+            "pt": "Acorde a rota de liquidação e vincule o cronograma de entrega aos pagamentos parcelados confirmados, quando esse acordo for adequado para ambos os lados.",
+            "ar": "وافق على مسار التسوية واربط جدول التسليم بالدفعات المرحلية المؤكدة حيث يناسب هذا الترتيب كلا الجانبين.",
+            "ru": "Согласуйте маршрут расчетов и привяжите график поставок к подтвержденным поэтапным платежам, если такой порядок устраивает обе стороны.",
+            "ja": "決済ルートに合意し、その取り決めが双方に適している場合には、配送スケジュールを確認済みの段階的支払いに結び付けます。",
+            "de": "Vereinbaren Sie den Abwicklungsweg und verknüpfen Sie den Lieferplan mit bestätigten gestaffelten Zahlungen, wenn diese Vereinbarung für beide Seiten passt.",
+            "hi": "निपटान मार्ग पर सहमति व्यक्त करें और डिलीवरी शेड्यूल को निश्चित चरणबद्ध भुगतानों से जोड़ें जहां वह व्यवस्था दोनों पक्षों के लिए उपयुक्त हो।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should a contract handle currency timing uncertainty?",
+            "zh": "合约应如何处理货币时间的不确定性？",
+            "es": "¿Cómo debe manejar un contrato la incertidumbre en el momento de la moneda?",
+            "fr": "Comment un contrat doit-il gérer l'incertitude temporelle des devises ?",
+            "pt": "Como um contrato deve lidar com a incerteza do timing da moeda?",
+            "ar": "كيف يجب أن يتعامل العقد مع عدم اليقين في توقيت العملة؟",
+            "ru": "Как в контракте следует учитывать неопределенность выбора валюты?",
+            "ja": "契約では通貨タイミングの不確実性にどのように対処すべきですか?",
+            "de": "Wie sollte ein Vertrag mit der Unsicherheit des Währungszeitpunkts umgehen?",
+            "hi": "एक अनुबंध को मुद्रा समय की अनिश्चितता को कैसे संभालना चाहिए?"
+          },
+          "a": {
+            "en": "Describe how the parties will handle timing constraints in the contract instead of leaving the issue to become a later dispute.",
+            "zh": "描述双方如何处理合同中的时间限制，而不是让问题成为以后的争议。",
+            "es": "Describa cómo las partes manejarán las limitaciones de tiempo en el contrato en lugar de dejar que el tema se convierta en una disputa posterior.",
+            "fr": "Décrivez comment les parties géreront les contraintes de temps dans le contrat au lieu de laisser le problème devenir un différend ultérieur.",
+            "pt": "Descreva como as partes irão lidar com as restrições de tempo no contrato em vez de deixar a questão para se tornar uma disputa posterior.",
+            "ar": "صف كيف سيتعامل الطرفان مع قيود التوقيت في العقد بدلاً من ترك المشكلة لتصبح نزاعاً لاحقاً.",
+            "ru": "Опишите, как стороны будут решать временные ограничения в контракте вместо того, чтобы оставлять проблему на более поздний срок.",
+            "ja": "問題を後の紛争として放置するのではなく、当事者が契約内のタイミング制約をどのように処理するかを説明します。",
+            "de": "Beschreiben Sie, wie die Parteien mit zeitlichen Einschränkungen im Vertrag umgehen, anstatt die Angelegenheit einem späteren Streitfall zu überlassen.",
+            "hi": "वर्णन करें कि मुद्दे को बाद में विवाद बनने के लिए छोड़ने के बजाय पक्ष अनुबंध में समय की कमी को कैसे संभालेंगे।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

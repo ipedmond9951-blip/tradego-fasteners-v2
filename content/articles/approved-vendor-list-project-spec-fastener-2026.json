@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>When a project specification names a source, we can help a contractor prepare an equivalence request. We will supply the standard and grade we propose, a mill test certificate and a dimensional inspection report for a representative lot, a description of the production route and the inspection plan, and a sample on request. We will state which tests have been run and which have not.</p><p>We do not describe a product as approved, equal or accepted until the reviewer has said so in writing, and we do not present an offer as an approval. We do not publish a list of projects or customers, and we do not claim any approval or membership we have not been asked to supply. We do not give prices or test numbers in articles, and we do not promise delivery dates for a replacement item.</p><p>A short brief helps us prepare:</p><ul><li>the specification clause and the named product;</li><li>the standard, grade, size range and coating required;</li><li>the tests and samples the reviewer has asked for;</li><li>the date by which a decision is needed.</li></ul><p>Send it with your enquiry and we will return a documented proposal for you to submit.</p>",
+        "en": "<p>When a project specification names a source, we can help a contractor prepare an equivalence request. We will supply the standard and grade we propose, a mill test certificate and a dimensional inspection report for a representative lot, a description of the production route and the inspection plan, and a sample on request. We will state which tests have been run and which have not.</p><p>We do not describe a product as approved, equal or accepted until the reviewer has said so in writing, and we do not present an offer as an approval. We do not publish a list of projects or customers, and we do not claim any approval or membership we have not been asked to supply. We do not give prices or test numbers in articles, and we do not promise delivery dates for a replacement item.</p><p>A short brief helps us prepare:</p><ul><li>the specification clause and the named product;</li><li>the standard, grade, size range and coating required;</li><li>the tests and samples the reviewer has asked for;</li><li>the date by which a decision is needed.</li></ul><p>Send it with your enquiry and we will return a documented proposal for you to submit.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>当项目规格书指定了某个来源时，我们可以帮助承包商准备等效申请。我们会提供我们所建议的标准和等级、一个有代表性批次的材质证明书和尺寸检验报告、对生产路线和检验计划的说明，并应要求提供样品。我们会说明哪些试验已经做过、哪些没有做。</p><p>在审核人书面表示之前，我们不把产品描述为已批准、等同或已接受，也不把一份报价呈现为批准。我们不公布项目或客户清单，也不声称我们并未被要求提供的任何批准或会员资格。我们不在文章中给出价格或试验数字，也不承诺替代品的交货日期。</p><p>一份简短的说明有助于我们做好准备：</p><ul><li>规格书条款和被指定的产品；</li><li>所要求的标准、等级、规格范围和涂层；</li><li>审核人已经要求的试验和样品；</li><li>需要作出决定的日期。</li></ul><p>把它与您的询价一起发给我们，我们会返回一份有文件支持的方案，供您报批。</p>"
       }
     },
@@ -157,9 +157,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/africa-tender-fastener-clause-review-red-flags-2026/\">tender clause review and red flags guide</a>, the <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">sample approval and first-article process</a> and the <a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">DIN, ISO and ASTM standards comparison</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/africa-tender-fastener-clause-review-red-flags-2026/\">tender clause review and red flags guide</a>, the <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">sample approval and first-article process</a> and the <a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">DIN, ISO and ASTM standards comparison</a>.</p><p>Where the buyer specifies, for supply of <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>against these specifications, TradeGo quotes per size with the standard named on each line.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/africa-tender-fastener-clause-review-red-flags-2026/\">招标条款审查与风险点指南</a>、<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品认可与首件流程</a>以及<a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">DIN、ISO 与 ASTM 标准对照</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should I structure an equivalence request when a project specification names a fastener brand?",
+            "zh": "当项目规范指定紧固件品牌时，我应如何构建等效性请求？",
+            "es": "¿Cómo debo estructurar una solicitud de equivalencia cuando la especificación del proyecto nombra una marca de sujetadores?",
+            "fr": "Comment dois-je structurer une demande d'équivalence lorsqu'un cahier des charges de projet nomme une marque de fixation ?",
+            "pt": "Como devo estruturar um pedido de equivalência quando a especificação do projeto nomeia uma marca de fixadores?",
+            "ar": "كيف يجب أن أهيكل طلب التكافؤ عندما تحدد مواصفات المشروع علامة تجارية للمثبتات؟",
+            "ru": "Как мне структурировать запрос на эквивалентность, если спецификация проекта называет бренд крепежа?",
+            "ja": "プロジェクト仕様書でファスナーのブランドが指定されている場合、同等性リクエストをどのように構成すればよいですか？",
+            "de": "Wie sollte ich eine Gleichwertigkeitsanfrage strukturieren, wenn eine Projektspezifikation eine Befestigungsmarke nennt?",
+            "hi": "जब प्रोजेक्ट स्पेसिफिकेशन में फास्टनर ब्रांड का नाम दिया गया हो तो मैं समकक्ष अनुरोध कैसे संरचित करूं?"
+          },
+          "a": {
+            "en": "Structure the request with project identification, specification clause and item reference, the named product being replaced, and the proposed product, using the specification's own wording and numbering. This ordered format lets the reviewer approve without extra work, while vague requests are typically rejected.",
+            "zh": "请求应包含项目识别、规范条款和项目参考、被替换的指定产品以及拟议产品，使用规范本身的措辞和编号。这种有序格式让审核者无需额外工作即可批准，而模糊请求通常会被拒绝。",
+            "es": "Estructure la solicitud con la identificación del proyecto, la cláusula de la especificación y la referencia del artículo, el producto nombrado que se reemplaza y el producto propuesto, utilizando la redacción y numeración propias de la especificación. Este formato ordenado permite al revisor aprobar sin trabajo adicional, mientras que las solicitudes vagas suelen ser rechazadas.",
+            "fr": "Structurez la demande avec l'identification du projet, la clause du cahier des charges et la référence de l'article, le produit nommé à remplacer et le produit proposé, en utilisant la formulation et la numérotation du cahier des charges. Ce format ordonné permet au réviseur d'approuver sans travail supplémentaire, tandis que les demandes vagues sont généralement rejetées.",
+            "pt": "Estruture o pedido com a identificação do projeto, a cláusula da especificação e a referência do item, o produto nomeado a ser substituído e o produto proposto, usando a redação e numeração próprias da especificação. Este formato ordenado permite que o revisor aprove sem trabalho adicional, enquanto pedidos vagos são normalmente rejeitados.",
+            "ar": "هيكل الطلب مع تحديد المشروع، وبند المواصفات ومرجع العنصر، والمنتج المسمى الذي سيتم استبداله، والمنتج المقترح، باستخدام صياغة وترقيم المواصفات نفسها. يتيح هذا التنسيق المنظم للمراجع الموافقة دون عمل إضافي، بينما يتم رفض الطلبات الغامضة عادةً.",
+            "ru": "Структурируйте запрос с идентификацией проекта, пунктом спецификации и ссылкой на позицию, названным заменяемым продуктом и предлагаемым продуктом, используя собственную формулировку и нумерацию спецификации. Этот упорядоченный формат позволяет рецензенту одобрить без дополнительной работы, тогда как расплывчатые запросы обычно отклоняются.",
+            "ja": "プロジェクトの識別、仕様条項とアイテム参照、置き換えられる指定製品、提案製品を含め、仕様書自体の文言と番号を使用してリクエストを構成します。この順序立てられた形式により、レビュアーは追加作業なしで承認でき、曖昧なリクエストは通常却下されます。",
+            "de": "Strukturieren Sie die Anfrage mit Projektidentifikation, Spezifikationsklausel und Artikelreferenz, dem zu ersetzenden benannten Produkt und dem vorgeschlagenen Produkt unter Verwendung der eigenen Formulierung und Nummerierung der Spezifikation. Dieses geordnete Format ermöglicht es dem Prüfer, ohne zusätzliche Arbeit zu genehmigen, während vage Anfragen typischerweise abgelehnt werden.",
+            "hi": "अनुरोध को प्रोजेक्ट पहचान, स्पेसिफिकेशन क्लॉज और आइटम रेफरेंस, बदले जाने वाले नामित उत्पाद और प्रस्तावित उत्पाद के साथ संरचित करें, स्पेसिफिकेशन की अपनी शब्दावली और नंबरिंग का उपयोग करते हुए। यह व्यवस्थित प्रारूप समीक्षक को अतिरिक्त काम किए बिना अनुमोदन करने देता है, जबकि अस्पष्ट अनुरोध आमतौर पर अस्वीकार कर दिए जाते हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "What documents should I provide to prove a supplier's capability for a project fastener without listing past projects?",
+            "zh": "我应提供哪些文件来证明供应商在项目紧固件方面的能力，而无需列出过去项目？",
+            "es": "¿Qué documentos debo proporcionar para demostrar la capacidad de un proveedor para un sujetador de proyecto sin enumerar proyectos anteriores?",
+            "fr": "Quels documents dois-je fournir pour prouver la capacité d'un fournisseur pour une fixation de projet sans lister les projets passés ?",
+            "pt": "Que documentos devo fornecer para provar a capacidade de um fornecedor para um fixador de projeto sem listar projetos anteriores?",
+            "ar": "ما هي الوثائق التي يجب أن أقدمها لإثبات قدرة المورد على مثبت مشروع دون سرد المشاريع السابقة؟",
+            "ru": "Какие документы следует предоставить, чтобы доказать возможности поставщика для крепежа проекта без перечисления прошлых проектов?",
+            "ja": "過去のプロジェクトをリストせずに、プロジェクト用ファスナーに対するサプライヤーの能力を証明するために、どのような文書を提供すればよいですか？",
+            "de": "Welche Dokumente sollte ich bereitstellen, um die Fähigkeit eines Lieferanten für einen Projektbefestiger ohne Auflistung früherer Projekte nachzuweisen?",
+            "hi": "पिछली परियोजनाओं को सूचीबद्ध किए बिना प्रोजेक्ट फास्टनर के लिए आपूर्तिकर्ता की क्षमता साबित करने के लिए मुझे कौन से दस्तावेज प्रदान करने चाहिए?"
+          },
+          "a": {
+            "en": "Provide the standards the product is produced to, the dimensional inspection report, a mill test certificate, a description of the production route and the inspection plan. These product-specific documents directly address capability questions without relying on unverifiable project lists.",
+            "zh": "提供产品生产所依据的标准、尺寸检验报告、工厂测试证书、生产路线描述和检验计划。这些产品特定文件直接回答能力问题，而不依赖不可验证的项目列表。",
+            "es": "Proporcione los estándares a los que se fabrica el producto, el informe de inspección dimensional, un certificado de ensayo de molino, una descripción de la ruta de producción y el plan de inspección. Estos documentos específicos del producto abordan directamente las preguntas de capacidad sin depender de listas de proyectos no verificables.",
+            "fr": "Fournissez les normes auxquelles le produit est fabriqué, le rapport d'inspection dimensionnelle, un certificat d'essai de laminage, une description du circuit de production et le plan d'inspection. Ces documents spécifiques au produit répondent directement aux questions de capacité sans s'appuyer sur des listes de projets non vérifiables.",
+            "pt": "Forneça os padrões aos quais o produto é fabricado, o relatório de inspeção dimensional, um certificado de ensaio de laminação, uma descrição da rota de produção e o plano de inspeção. Estes documentos específicos do produto abordam diretamente as questões de capacidade sem depender de listas de projetos não verificáveis.",
+            "ar": "قدم المعايير التي يُنتج وفقها المنتج، وتقرير الفحص البعدي، وشهادة اختبار الطاحونة، ووصف مسار الإنتاج وخطة الفحص. تتناول هذه الوثائق الخاصة بالمنتج أسئلة القدرة مباشرة دون الاعتماد على قوائم مشاريع غير قابلة للتحقق.",
+            "ru": "Предоставьте стандарты, по которым производится продукт, отчет о размерной инспекции, сертификат испытаний завода, описание производственного маршрута и план инспекции. Эти специфичные для продукта документы напрямую отвечают на вопросы о возможностях без опоры на непроверяемые списки проектов.",
+            "ja": "製品が製造される規格、寸法検査報告書、ミルテスト証明書、生産ルートの説明、検査計画を提供します。これらの製品固有の文書は、検証不可能なプロジェクトリストに頼ることなく、能力に関する質問に直接対応します。",
+            "de": "Stellen Sie die Standards bereit, nach denen das Produkt hergestellt wird, den dimensionalen Inspektionsbericht, ein Werksprüfzeugnis, eine Beschreibung des Produktionswegs und den Inspektionsplan. Diese produktspezifischen Dokumente beantworten Fähigkeitsfragen direkt, ohne auf nicht überprüfbare Projektlisten angewiesen zu sein.",
+            "hi": "उत्पाद जिस मानक के अनुसार बनाया जाता है, आयामी निरीक्षण रिपोर्ट, मिल टेस्ट सर्टिफिकेट, उत्पादन मार्ग का विवरण और निरीक्षण योजना प्रदान करें। ये उत्पाद-विशिष्ट दस्तावेज अप्राप्य परियोजना सूचियों पर निर्भर किए बिना क्षमता प्रश्नों का सीधा उत्तर देते हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "What does the supplier provide when helping prepare an equivalence request for a named source fastener?",
+            "zh": "供应商在帮助准备指定来源紧固件的等效性请求时提供什么？",
+            "es": "¿Qué proporciona el proveedor cuando ayuda a preparar una solicitud de equivalencia para un sujetador de fuente nombrada?",
+            "fr": "Que fournit le fournisseur lorsqu'il aide à préparer une demande d'équivalence pour une fixation de source nommée ?",
+            "pt": "O que o fornecedor fornece ao ajudar a preparar um pedido de equivalência para um fixador de fonte nomeada?",
+            "ar": "ماذا يقدم المورد عند المساعدة في إعداد طلب التكافؤ لمثبت مصدر مسمى؟",
+            "ru": "Что предоставляет поставщик при помощи в подготовке запроса на эквивалентность для крепежа из названного источника?",
+            "ja": "指定されたソースのファスナーの同等性リクエストの準備を支援する際に、サプライヤーは何を提供しますか？",
+            "de": "Was stellt der Lieferant bei der Unterstützung bei der Vorbereitung einer Gleichwertigkeitsanfrage für einen Befestiger aus einer benannten Quelle bereit?",
+            "hi": "नामित स्रोत फास्टनर के लिए समकक्ष अनुरोध तैयार करने में मदद करते समय आपूर्तिकर्ता क्या प्रदान करता है?"
+          },
+          "a": {
+            "en": "The supplier supplies the standard and grade proposed, a mill test certificate, a dimensional inspection report for a representative lot, a description of the production route and inspection plan, and a sample on request. These items support the request while stating which tests have been run.",
+            "zh": "供应商提供拟议的标准和等级、工厂测试证书、代表批次的尺寸检验报告、生产路线和检验计划描述，以及根据请求提供的样品。这些项目支持请求，同时说明已进行的测试。",
+            "es": "El proveedor suministra el estándar y grado propuestos, un certificado de ensayo de molino, un informe de inspección dimensional para un lote representativo, una descripción de la ruta de producción y el plan de inspección, y una muestra a solicitud. Estos elementos respaldan la solicitud mientras indican qué pruebas se han realizado.",
+            "fr": "Le fournisseur fournit la norme et la nuance proposées, un certificat d'essai de laminage, un rapport d'inspection dimensionnelle pour un lot représentatif, une description du circuit de production et du plan d'inspection, et un échantillon sur demande. Ces éléments soutiennent la demande tout en indiquant quels tests ont été effectués.",
+            "pt": "O fornecedor fornece o padrão e o grau propostos, um certificado de ensaio de laminação, um relatório de inspeção dimensional para um lote representativo, uma descrição da rota de produção e do plano de inspeção, e uma amostra mediante solicitação. Esses itens apoiam o pedido enquanto indicam quais testes foram realizados.",
+            "ar": "يوفر المورد المعيار والدرجة المقترحة، وشهادة اختبار الطاحونة، وتقرير الفحص البعدي لدفعة تمثيلية، ووصف مسار الإنتاج وخطة الفحص، وعينة عند الطلب. تدعم هذه العناصر الطلب مع ذكر الاختبارات التي أجريت.",
+            "ru": "Поставщик предоставляет предлагаемый стандарт и класс, сертификат испытаний завода, отчет о размерной инспекции для представительной партии, описание производственного маршрута и план инспекции, а также образец по запросу. Эти элементы поддерживают запрос, указывая, какие тесты были проведены.",
+            "ja": "サプライヤーは、提案する規格とグレード、ミルテスト証明書、代表ロットの寸法検査報告書、生産ルートと検査計画の説明、要請に応じたサンプルを提供します。これらの項目は、実施されたテストを明記しながらリクエストをサポートします。",
+            "de": "Der Lieferant stellt den vorgeschlagenen Standard und die Güteklasse, ein Werksprüfzeugnis, einen dimensionalen Inspektionsbericht für eine repräsentative Charge, eine Beschreibung des Produktionswegs und des Inspektionsplans sowie auf Anfrage eine Probe bereit. Diese Elemente unterstützen die Anfrage und geben an, welche Tests durchgeführt wurden.",
+            "hi": "आपूर्तिकर्ता प्रस्तावित मानक और ग्रेड, मिल टेस्ट सर्टिफिकेट, प्रतिनिधि लॉट के लिए आयामी निरीक्षण रिपोर्ट, उत्पादन मार्ग और निरीक्षण योजना का विवरण, और अनुरोध पर नमूना प्रदान करता है। ये आइटम अनुरोध का समर्थन करते हैं जबकि बताते हैं कि कौन से परीक्षण किए गए हैं।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of receiving and inspection: incoming sampling plans, weight tolerance and shortage claims, and packing list and invoice discrepancies.</p><ul><li><a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">Sampling plans for fastener incoming inspection</a></li><li><a href=\"/en/industry/weight-tolerance-fastener-shipment-shortage-2026/\">Weight tolerance and shortage claims for fastener shipments</a></li><li><a href=\"/en/industry/packing-list-invoice-discrepancy-fastener-import-2026/\">Handling packing list vs invoice discrepancies in imports</a></li></ul>",
         "zh": "<p>以下文章涵盖收货与检验的相关内容：来料抽样方案、重量容差与短装索赔，以及装箱单与发票不符的处理。</p><ul><li><a href=\"/en/industry/aql-sampling-plan-fastener-incoming-inspection-2026/\">紧固件来料检验抽样方案</a></li><li><a href=\"/en/industry/weight-tolerance-fastener-shipment-shortage-2026/\">紧固件发货重量容差与短装索赔</a></li><li><a href=\"/en/industry/packing-list-invoice-discrepancy-fastener-import-2026/\">紧固件进口装箱单与发票不符的处理</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How do I verify a delivery before any cartons are unloaded?",
+            "zh": "如何在卸下任何纸箱前验证交货？",
+            "es": "¿Cómo verifico una entrega antes de descargar ningún cartón?",
+            "fr": "Comment vérifier une livraison avant de décharger un seul carton ?",
+            "pt": "Como verifico uma entrega antes de descarregar qualquer caixa?",
+            "ar": "كيف أتحقق من التسليم قبل تفريغ أي كرتون؟",
+            "ru": "Как проверить поставку до разгрузки каких-либо коробок?",
+            "ja": "カートンを降ろす前に納品をどのように確認しますか？",
+            "de": "Wie überprüfe ich eine Lieferung, bevor Kartons entladen werden?",
+            "hi": "किसी भी कार्टन को उतारने से पहले डिलीवरी को कैसे सत्यापित करें?"
+          },
+          "a": {
+            "en": "Check that the seal number matches the shipping documents and the seal is intact. The original condition of the load can only be recorded before unloading starts.",
+            "zh": "检查封条编号是否与运输文件一致且封条完好。只有在开始卸货前才能记录货物的原始状况。",
+            "es": "Verifique que el número del precinto coincida con los documentos de envío y que el precinto esté intacto. La condición original de la carga solo se puede registrar antes de que comience la descarga.",
+            "fr": "Vérifiez que le numéro du scellé correspond aux documents de transport et que le scellé est intact. L'état original de la charge ne peut être enregistré qu'avant le déchargement.",
+            "pt": "Verifique se o número do lacre corresponde aos documentos de transporte e se o lacre está intacto. A condição original da carga só pode ser registrada antes do início da descarga.",
+            "ar": "تحقق من تطابق رقم الختم مع مستندات الشحن وأن الختم سليم. لا يمكن تسجيل الحالة الأصلية للحمولة إلا قبل بدء التفريغ.",
+            "ru": "Проверьте, что номер пломбы соответствует транспортным документам и пломба цела. Исходное состояние груза можно зафиксировать только до начала разгрузки.",
+            "ja": "シール番号が輸送書類と一致し、シールが intact であることを確認します。荷物の元の状態は、荷降ろし開始前にのみ記録できます。",
+            "de": "Prüfen Sie, dass die Siegelnummer mit den Versanddokumenten übereinstimmt und das Siegel unversehrt ist. Der Originalzustand der Ladung kann nur vor Beginn der Entladung erfasst werden.",
+            "hi": "जांचें कि सील नंबर शिपिंग दस्तावेजों से मेल खाता है और सील बरकरार है। लोड की मूल स्थिति केवल उतराई शुरू होने से पहले दर्ज की जा सकती है।"
+          }
+        },
+        {
+          "q": {
+            "en": "Which documents should be compared with the physical goods during receiving?",
+            "zh": "收货时应将哪些文件与实物进行比对？",
+            "es": "¿Qué documentos se deben comparar con los bienes físicos durante la recepción?",
+            "fr": "Quels documents faut-il comparer avec les marchandises physiques lors de la réception ?",
+            "pt": "Quais documentos devem ser comparados com os bens físicos durante o recebimento?",
+            "ar": "ما هي المستندات التي يجب مقارنتها بالبضائع المادية أثناء الاستلام؟",
+            "ru": "Какие документы следует сравнивать с физическими товарами при приемке?",
+            "ja": "入荷時に物理的な商品と比較すべき書類はどれですか？",
+            "de": "Welche Dokumente sollten bei der Warenannahme mit den physischen Waren verglichen werden?",
+            "hi": "प्राप्ति के दौरान भौतिक वस्तुओं के साथ कौन से दस्तावेजों की तुलना की जानी चाहिए?"
+          },
+          "a": {
+            "en": "Compare the purchase order, packing list, commercial invoice, transport document, mill test certificate and dimensional inspection report against the goods. Use the same set of documents for every delivery.",
+            "zh": "将采购订单、装箱单、商业发票、运输单据、工厂检验证书和尺寸检验报告与货物进行比对。每次交货都使用同一套文件。",
+            "es": "Compare la orden de compra, la lista de embalaje, la factura comercial, el documento de transporte, el certificado de ensayo del molino y el informe de inspección dimensional con las mercancías. Utilice el mismo conjunto de documentos en cada entrega.",
+            "fr": "Comparez le bon de commande, la liste de colisage, la facture commerciale, le document de transport, le certificat d'essai du laminoir et le rapport d'inspection dimensionnelle avec les marchandises. Utilisez le même ensemble de documents pour chaque livraison.",
+            "pt": "Compare a ordem de compra, a lista de embalagem, a fatura comercial, o documento de transporte, o certificado de ensaio do laminador e o relatório de inspeção dimensional com as mercadorias. Use o mesmo conjunto de documentos em cada entrega.",
+            "ar": "قارن أمر الشراء وقائمة التعبئة والفاتورة التجارية ووثيقة النقل وشهادة اختبار المطحنة وتقرير فحص الأبعاد مع البضائع. استخدم نفس مجموعة المستندات لكل تسليم.",
+            "ru": "Сравните заказ на покупку, упаковочный лист, коммерческий счет, транспортный документ, сертификат испытаний завода и отчет о размерной инспекции с товарами. Используйте один и тот же набор документов для каждой поставки.",
+            "ja": "発注書、梱包明細書、商業送り状、輸送書類、工場試験証明書、寸法検査報告書を商品と比較します。毎回の納品で同じ書類セットを使用します。",
+            "de": "Vergleichen Sie die Bestellung, die Packliste, die Handelsrechnung, das Transportdokument, das Werksprüfzeugnis und den Maßprüfbericht mit den Waren. Verwenden Sie bei jeder Lieferung denselben Dokumentensatz.",
+            "hi": "खरीद आदेश, पैकिंग सूची, वाणिज्यिक चालान, परिवहन दस्तावेज, मिल परीक्षण प्रमाण पत्र और आयामी निरीक्षण रिपोर्ट की वस्तुओं से तुलना करें। प्रत्येक डिलीवरी के लिए एक ही दस्तावेज सेट का उपयोग करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "Where should nonconforming fasteners be placed after inspection?",
+            "zh": "检验后不合格的紧固件应放置在哪里？",
+            "es": "¿Dónde deben colocarse los sujetadores no conformes después de la inspección?",
+            "fr": "Où placer les fixations non conformes après l'inspection ?",
+            "pt": "Onde devem ser colocados os fixadores não conformes após a inspeção?",
+            "ar": "أين يجب وضع المثبتات غير المطابقة بعد الفحص؟",
+            "ru": "Где следует размещать несоответствующие крепежные изделия после проверки?",
+            "ja": "検査後に不適合なファスナーはどこに置くべきですか？",
+            "de": "Wo sollten nicht konforme Verbindungselemente nach der Prüfung platziert werden?",
+            "hi": "निरीक्षण के बाद गैर-अनुरूप फास्टनरों को कहाँ रखा जाना चाहिए?"
+          },
+          "a": {
+            "en": "Place them in a clearly marked and physically separate quarantine area. This prevents accidental issuance of items that have not yet been accepted.",
+            "zh": "将其放置在有明显标记且物理分隔的隔离区。这可防止尚未验收的物品被意外发出。",
+            "es": "Colóquelos en un área de cuarentena claramente marcada y físicamente separada. Esto evita la emisión accidental de artículos que aún no han sido aceptados.",
+            "fr": "Placez-les dans une zone de quarantaine clairement marquée et physiquement séparée. Cela empêche la délivrance accidentelle d'articles qui n'ont pas encore été acceptés.",
+            "pt": "Coloque-os em uma área de quarentena claramente marcada e fisicamente separada. Isso evita a emissão acidental de itens que ainda não foram aceitos.",
+            "ar": "ضعها في منطقة الحجر الصحي المحددة بوضوح والمنفصلة physically. هذا يمنع الإصدار العرضي للعناصر التي لم يتم قبولها بعد.",
+            "ru": "Поместите их в четко обозначенную и физически отдельную зону карантина. Это предотвращает случайную выдачу предметов, которые еще не приняты.",
+            "ja": "明確にマークされ、物理的に分離された隔離エリアに置きます。これにより、まだ受け入れられていないアイテムの誤発行を防ぎます。",
+            "de": "Platzieren Sie sie in einem deutlich gekennzeichneten und physisch getrennten Quarantänebereich. Dies verhindert die versehentliche Ausgabe von Artikeln, die noch nicht angenommen wurden.",
+            "hi": "उन्हें स्पष्ट रूप से चिह्नित और शारीरिक रूप से अलग संगरोध क्षेत्र में रखें। इससे उन वस्तुओं के आकस्मिक जारी होने से बचाव होता है जिन्हें अभी तक स्वीकार नहीं किया गया है।"
+          }
+        }
+      ]
     }
   ]
 }

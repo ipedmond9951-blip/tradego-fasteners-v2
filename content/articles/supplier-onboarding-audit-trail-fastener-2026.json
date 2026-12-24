@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of supplier qualification and audit: heat treatment capability audits, closed-loop CAPA and 8D processes for supplier issues, and the first-article sample approval process.</p><ul><li><a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">Heat treatment capability audit for a fastener supplier</a></li><li><a href=\"/en/industry/capa-8d-closed-loop-supplier-audit-2026/\">CAPA and 8D closed-loop supplier audit process</a></li><li><a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">Fastener sample approval and first-article process</a></li></ul>",
         "zh": "<p>以下文章涵盖供应商资质与审核的相关内容：热处理能力审核、针对供应商问题的CAPA与8D闭环流程，以及首件样品批准流程。</p><ul><li><a href=\"/en/industry/heat-treatment-capability-audit-fastener-supplier-2026/\">紧固件供应商热处理能力审核</a></li><li><a href=\"/en/industry/capa-8d-closed-loop-supplier-audit-2026/\">CAPA与8D供应商闭环审核流程</a></li><li><a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">紧固件样品批准与首件流程</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Why does the structure of the onboarding audit trail matter for future questions?",
+            "zh": "入职审核轨迹的结构为何对未来问题重要？",
+            "es": "¿Por qué importa la estructura del rastro de auditoría de incorporación para preguntas futuras?",
+            "fr": "Pourquoi la structure du fil d'audit d'intégration compte-t-elle pour les questions futures ?",
+            "pt": "Por que a estrutura do rastro de auditoria de integração importa para perguntas futuras?",
+            "ar": "لماذا يهم هيكل مسار تدقيق الإعداد للأسئلة المستقبلية؟",
+            "ru": "Почему структура аудиторского следа onboarding важна для будущих вопросов?",
+            "ja": "オンボーディング監査トレイルの構造が将来の質問に重要な理由は？",
+            "de": "Warum ist die Struktur des Onboarding-Audit-Trails für zukünftige Fragen wichtig?",
+            "hi": "भविष्य के सवालों के लिए ऑनबोर्डिंग ऑडिट ट्रेल की संरचना क्यों मायने रखती है?"
+          },
+          "a": {
+            "en": "A structured trail allows later answers to why this supplier was approved and on what evidence. The excerpt states that how the trail is structured determines whether the business can later answer a simple question about approval reasons and evidence.",
+            "zh": "结构化的轨迹允许日后回答为什么批准该供应商以及基于什么证据。摘录指出，轨迹的结构方式决定了企业日后能否回答关于批准原因和证据的简单问题。",
+            "es": "Un rastro estructurado permite responder más tarde por qué se aprobó a este proveedor y con qué evidencia. El extracto indica que cómo se estructura el rastro determina si el negocio puede responder más tarde una pregunta simple sobre los motivos de aprobación y la evidencia.",
+            "fr": "Un fil structuré permet de répondre plus tard pourquoi ce fournisseur a été approuvé et sur quelles preuves. L'extrait indique que la façon dont le fil est structuré détermine si l'entreprise peut répondre plus tard à une question simple sur les raisons d'approbation et les preuves.",
+            "pt": "Um rastro estruturado permite responder posteriormente por que este fornecedor foi aprovado e com que evidência. O trecho afirma que como o rastro é estruturado determina se o negócio pode responder posteriormente a uma pergunta simples sobre razões de aprovação e evidência.",
+            "ar": "يسمح المسار المنظم بالإجابة لاحقًا عن سبب الموافقة على هذا المورد وعلى أي دليل. يذكر المقتطف أن كيفية هيكلة المسار يحدد ما إذا كان العمل يمكنه الإجابة لاحقًا على سؤال بسيط حول أسباب الموافقة والأدلة.",
+            "ru": "Структурированный след позволяет позже ответить, почему этот поставщик был одобрен и на каких доказательствах. В выдержке указано, что то, как структурирован след, определяет, сможет ли бизнес позже ответить на простой вопрос о причинах одобрения и доказательствах.",
+            "ja": "構造化されたトレイルにより、後でこのサプライヤーが承認された理由と根拠を回答できる。抜粋では、トレイルの構造方法が、ビジネスが後で承認理由と証拠に関する簡単な質問に答えられるかどうかを決定すると述べている。",
+            "de": "Ein strukturierter Trail ermöglicht später Antworten darauf, warum dieser Lieferant genehmigt wurde und auf welcher Grundlage. Der Auszug besagt, dass die Struktur des Trails bestimmt, ob das Unternehmen später eine einfache Frage zu Genehmigungsgründen und Nachweisen beantworten kann.",
+            "hi": "संरचित ट्रेल बाद में यह जवाब देने की अनुमति देता है कि इस सप्लायर को क्यों मंजूर किया गया और किस सबूत पर। अंश में कहा गया है कि ट्रेल की संरचना यह निर्धारित करती है कि व्यवसाय बाद में मंजूरी के कारणों और सबूतों के बारे में सरल सवाल का जवाब दे सके।"
+          }
+        },
+        {
+          "q": {
+            "en": "What should be verified during cross-checking of supplier capacity claims?",
+            "zh": "在交叉检查供应商产能声明时应验证什么？",
+            "es": "¿Qué se debe verificar durante la verificación cruzada de las afirmaciones de capacidad del proveedor?",
+            "fr": "Que doit-on vérifier lors de la vérification croisée des déclarations de capacité du fournisseur ?",
+            "pt": "O que deve ser verificado durante a verificação cruzada das reivindicações de capacidade do fornecedor?",
+            "ar": "ماذا يجب التحقق منه أثناء التحقق المتبادل من مطالبات قدرة المورد؟",
+            "ru": "Что следует проверять при перекрестной проверке заявлений поставщика о мощностях?",
+            "ja": "サプライヤーの能力主張のクロスチェックで検証すべきことは？",
+            "de": "Was sollte bei der Kreuzprüfung von Lieferantenkapazitätsangaben überprüft werden?",
+            "hi": "सप्लायर क्षमता दावों की क्रॉस-चेकिंग के दौरान क्या सत्यापित किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "Confirm that listed equipment is physically present, of the claimed type and scale, and actually used for the product categories. The excerpt notes that cross-checking capacity and equipment claims against physical reality is where many audits are weakest.",
+            "zh": "确认列出的设备实际存在、符合声称的类型和规模，并且实际用于产品类别。摘录指出，将产能和设备声明与实际情况交叉检查是许多审核最薄弱的地方。",
+            "es": "Confirme que el equipo listado está físicamente presente, es del tipo y escala reclamados y se utiliza realmente para las categorías de productos. El extracto señala que la verificación cruzada de las afirmaciones de capacidad y equipo contra la realidad física es donde muchas auditorías son más débiles.",
+            "fr": "Confirmez que l'équipement listé est physiquement présent, du type et de l'échelle revendiqués et réellement utilisé pour les catégories de produits. L'extrait note que la vérification croisée des déclarations de capacité et d'équipement par rapport à la réalité physique est là où de nombreux audits sont les plus faibles.",
+            "pt": "Confirme que o equipamento listado está fisicamente presente, é do tipo e escala reivindicados e é realmente usado para as categorias de produtos. O trecho observa que a verificação cruzada das reivindicações de capacidade e equipamento contra a realidade física é onde muitas auditorias são mais fracas.",
+            "ar": "أكد أن المعدات المدرجة موجودة فعليًا، من النوع والحجم المطالب بهما وتُستخدم فعليًا لفئات المنتجات. يشير المقتطف إلى أن التحقق المتبادل من مطالبات القدرة والمعدات مقابل الواقع المادي هو حيث تكون العديد من عمليات التدقيق أضعف.",
+            "ru": "Подтвердите, что перечисленное оборудование физически присутствует, соответствует заявленному типу и масштабу и фактически используется для категорий продукции. В выдержке отмечается, что перекрестная проверка заявлений о мощностях и оборудовании с физической реальностью — самое слабое место многих аудитов.",
+            "ja": "リストされた設備が実際に存在し、主張されたタイプと規模であり、製品カテゴリに実際に使用されていることを確認する。抜粋では、能力と設備主張を物理的現実と照合するクロスチェックが、多くの監査で最も弱い点であると指摘している。",
+            "de": "Bestätigen Sie, dass die aufgelistete Ausrüstung physisch vorhanden ist, vom behaupteten Typ und Maßstab und tatsächlich für die Produktkategorien verwendet wird. Der Auszug merkt an, dass die Kreuzprüfung von Kapazitäts- und Ausrüstungsangaben gegen die physische Realität dort am schwächsten ist, wo viele Audits scheitern.",
+            "hi": "पुष्टि करें कि सूचीबद्ध उपकरण भौतिक रूप से मौजूद है, दावा किए गए प्रकार और पैमाने का है, और उत्पाद श्रेणियों के लिए वास्तव में उपयोग किया जाता है। अंश नोट करता है कि क्षमता और उपकरण दावों को भौतिक वास्तविकता से क्रॉस-चेक करना कई ऑडिट का सबसे कमजोर बिंदु है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What conditions should trigger a supplier re-audit?",
+            "zh": "哪些条件应触发供应商重新审核？",
+            "es": "¿Qué condiciones deben activar una nueva auditoría del proveedor?",
+            "fr": "Quelles conditions doivent déclencher un ré-audit du fournisseur ?",
+            "pt": "Quais condições devem acionar uma nova auditoria do fornecedor?",
+            "ar": "ما الظروف التي يجب أن تؤدي إلى إعادة تدقيق المورد؟",
+            "ru": "Какие условия должны запускать повторный аудит поставщика?",
+            "ja": "サプライヤーの再監査をトリガーする条件は？",
+            "de": "Welche Bedingungen sollten einen Re-Audit des Lieferanten auslösen?",
+            "hi": "सप्लायर री-ऑडिट को ट्रिगर करने वाली शर्तें क्या हैं?"
+          },
+          "a": {
+            "en": "Significant change in production process or equipment, change in ownership or management, or a pattern of recurring issues identified through the archive. The excerpt states the audit trail should define conditions that trigger a re-audit rather than leaving timing to informal judgment.",
+            "zh": "生产工艺或设备发生重大变化、所有权或管理层变更，或通过档案发现的 recurring issues 模式。摘录指出，审核轨迹应定义触发重新审核的条件，而不是将时机留给非正式判断。",
+            "es": "Cambio significativo en el proceso de producción o equipo, cambio en la propiedad o gestión, o un patrón de problemas recurrentes identificados a través del archivo. El extracto indica que el rastro de auditoría debe definir las condiciones que activan una nueva auditoría en lugar de dejar el momento al juicio informal.",
+            "fr": "Changement significatif dans le processus de production ou l'équipement, changement de propriété ou de direction, ou un schéma de problèmes récurrents identifiés via l'archive. L'extrait indique que le fil d'audit doit définir les conditions qui déclenchent un ré-audit plutôt que de laisser le calendrier au jugement informel.",
+            "pt": "Mudança significativa no processo de produção ou equipamento, mudança de propriedade ou gestão, ou um padrão de problemas recorrentes identificados através do arquivo. O trecho afirma que o rastro de auditoria deve definir as condições que acionam uma nova auditoria em vez de deixar o timing ao julgamento informal.",
+            "ar": "تغيير كبير في عملية الإنتاج أو المعدات، تغيير في الملكية أو الإدارة، أو نمط من المشكلات المتكررة المحددة من خلال الأرشيف. يذكر المقتطف أن مسار التدقيق يجب أن يحدد الظروف التي تؤدي إلى إعادة التدقيق بدلاً من ترك التوقيت للحكم غير الرسمي.",
+            "ru": "Значительное изменение производственного процесса или оборудования, смена собственника или руководства, или повторяющиеся проблемы, выявленные через архив. В выдержке указано, что аудиторский след должен определять условия, запускающие повторный аудит, а не оставлять сроки на неформальное суждение.",
+            "ja": "生産プロセスまたは設備の大幅な変更、所有権または経営陣の変更、またはアーカイブを通じて特定された recurring issues のパターン。抜粋では、監査トレイルが非公式判断に任せず再監査をトリガーする条件を定義すべきと述べている。",
+            "de": "Signifikante Änderung im Produktionsprozess oder der Ausrüstung, Wechsel des Eigentümers oder Managements oder ein Muster wiederkehrender Probleme aus dem Archiv. Der Auszug besagt, dass der Audit-Trail Bedingungen definieren sollte, die einen Re-Audit auslösen, anstatt das Timing informellem Urteil zu überlassen.",
+            "hi": "उत्पादन प्रक्रिया या उपकरण में महत्वपूर्ण बदलाव, स्वामित्व या प्रबंधन में बदलाव, या आर्काइव के माध्यम से पहचाने गए recurring issues का पैटर्न। अंश में कहा गया है कि ऑडिट ट्रेल को अनौपचारिक निर्णय पर छोड़ने के बजाय री-ऑडिट ट्रिगर करने वाली शर्तों को परिभाषित करना चाहिए।"
+          }
+        }
+      ]
     }
   ]
 }

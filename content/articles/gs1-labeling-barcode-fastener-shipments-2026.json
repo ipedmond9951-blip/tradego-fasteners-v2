@@ -3,7 +3,7 @@
   "category": "Logistics Guide",
   "region": "africa",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "readTime": 10,
   "image": "/images/articles/africa-logistics-1.jpg",
   "imageAlt": {
@@ -80,7 +80,7 @@
         "zh": "标签是货物接受的第一次检验"
       },
       "body": {
-        "en": "<p>When a container is opened at a warehouse in Harare, Lusaka or Lubumbashi, the first thing anyone checks is not a dimension. It is the carton label. Does it say what the packing list says? Does the lot number match the paper that came with the goods? Can the store clerk find the pallet that belongs to this order among many others? If the answers are yes, receiving takes an afternoon. If not, it takes days, and the doubt it creates tends to follow the goods into the store and onto the site.</p><p>Labels are therefore not decoration. They are the link between a physical carton and the records that describe it: the order line, the lot, the mill test certificate, the dimensional report and the invoice. A fastener is nearly impossible to identify by eye once it is out of its carton, because a bolt of one grade looks like a bolt of another and a coating can hide a marking. The label carries the identity.</p><p>This guide covers what an export carton label should show, the logic of the GS1-128 barcode and the serial shipping container code, how carton, pallet and container records are tied together, why print quality matters more than it seems, and how a receiving team in a weak-network warehouse can check goods against records without a live connection.</p><p>The guide does not quote prices, sampling numbers or container weights. It is about order and consistency. The principle that runs through it is simple: the label, the packing list and the invoice must tell the same story, in the same words, for the same goods. Three documents that disagree on one number are worse than a missing label, because they invite a dispute.</p>",
+        "en": "<p>Export labels and GS1-128 barcodes are the first thing checked when a container is opened at a warehouse in Harare, Lusaka or Lubumbashi, before any dimension is measured. It is the carton label. Does it say what the packing list says? Does the lot number match the paper that came with the goods? Can the store clerk find the pallet that belongs to this order among many others? If the answers are yes, receiving takes an afternoon. If not, it takes days, and the doubt it creates tends to follow the goods into the store and onto the site. Cartons of hex bolts, drywall screws, and flat washers scan accurately only when grade, size, and batch match the outer GS1 label.</p><p>Labels are therefore not decoration. They are the link between a physical carton and the records that describe it: the order line, the lot, the mill test certificate, the dimensional report and the invoice. A fastener is nearly impossible to identify by eye once it is out of its carton, because a bolt of one grade looks like a bolt of another and a coating can hide a marking. The label carries the identity.</p><p>This guide covers what an export carton label should show, the logic of the GS1-128 barcode and the serial shipping container code, how carton, pallet and container records are tied together, why print quality matters more than it seems, and how a receiving team in a weak-network warehouse can check goods against records without a live connection.</p><p>The guide does not quote prices, sampling numbers or container weights. It is about order and consistency. The principle that runs through it is simple: the label, the packing list and the invoice must tell the same story, in the same words, for the same goods. Three documents that disagree on one number are worse than a missing label, because they invite a dispute.</p>",
         "zh": "<p>当一个集装箱在哈拉雷、卢萨卡或卢本巴希的仓库开箱时，人们最先检查的并不是尺寸，而是纸箱标签。它写的与装箱单一致吗？批号与随货文件吻合吗？库管员能否在众多托盘中找到属于这笔订单的那一个？如果答案都是肯定的，收货只需一个下午；如果不是，就要花上好几天，而由此产生的疑虑，往往会跟着货物进入仓库，再到达工地。</p><p>因此标签不是装饰。它是实物纸箱与描述它的记录之间的纽带：订单行、批号、材质证明书、尺寸检验报告和发票。紧固件一旦离开纸箱，几乎无法凭肉眼识别，因为一种等级的螺栓看上去与另一种等级的一样，涂层还可能遮住标记。身份信息由标签来承载。</p><p>本文涵盖出口纸箱标签应显示什么、GS1-128 条码与系列货运包装箱代码的逻辑、箱、托盘和集装箱的记录如何关联、为什么打印质量比看上去更重要，以及网络较弱的仓库中的收货团队如何在没有实时连接的情况下，对照记录核对货物。</p><p>本文不引用价格、抽样数字或集装箱重量。它讲的是秩序与一致性。贯穿全文的原则很简单：对于同一批货物，标签、装箱单和发票必须以同样的措辞讲述同一个故事。三份文件在一个数字上不一致，比缺少一张标签更糟，因为这会招致争议。</p>"
       }
     },
@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On labelling, we print the lot number on every carton and keep it the same on the packing list, the invoice, the mill test certificate and the dimensional inspection report. We name the product in trade language, state the grade, size, quantity, weights and country of origin, and we compare the label against the packing list before the container is closed. Where a consignee asks for a barcode scheme, we will agree the fields with them in advance and print the human-readable text under the bars.</p><p>We do not claim that a scheme will be readable at a warehouse we have not been told about. We do not promise shipping dates, and we do not alter the country of origin on any label or document. We do not quote prices, weights or sampling numbers in articles, and we do not describe our labels as meeting any programme or membership we have not been asked to supply.</p><p>A short brief helps us prepare:</p><ul><li>the consignee's receiving method, scanner or manual;</li><li>any part number or barcode content they need;</li><li>whether pallets will be wooden and cross a border;</li><li>how many containers, and whether each needs its own set of documents.</li></ul><p>Send it with the order and we will confirm the label layout before packing.</p>",
+        "en": "<p>On labelling, we print the lot number on every carton and keep it the same on the packing list, the invoice, the mill test certificate and the dimensional inspection report. We name the product in trade language, state the grade, size, quantity, weights and country of origin, and we compare the label against the packing list before the container is closed. Where a consignee asks for a barcode scheme, we will agree the fields with them in advance and print the human-readable text under the bars.</p><p>We do not claim that a scheme will be readable at a warehouse we have not been told about. We do not promise shipping dates, and we do not alter the country of origin on any label or document. We do not quote prices, weights or sampling numbers in articles, and we do not describe our labels as meeting any programme or membership we have not been asked to supply.</p><p>A short brief helps us prepare:</p><ul><li>the consignee's receiving method, scanner or manual;</li><li>any part number or barcode content they need;</li><li>whether pallets will be wooden and cross a border;</li><li>how many containers, and whether each needs its own set of documents.</li></ul><p>Send it with the order and we will confirm the label layout before packing.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在标签方面，我们在每个纸箱上印制批号，并使其在装箱单、发票、材质证明书和尺寸检验报告上保持一致。我们用贸易语言写出品名，标明等级、规格、数量、重量和原产国，并在集装箱封闭之前，把标签与装箱单进行核对。如果收货人要求条码方案，我们会事先与其商定字段，并在条码下方印出人工可读文字。</p><p>我们不声称某种方案在我们并未被告知的仓库里一定可读。我们不承诺出货日期，也不在任何标签或文件上更改原产国。我们不在文章中给出价格、重量或抽样数字，也不把我们的标签描述为符合我们并未被要求提供的任何计划或会员资格。</p><p>一份简短的说明有助于我们做好准备：</p><ul><li>收货人的收货方式，是扫描还是人工；</li><li>他们需要的任何料号或条码内容；</li><li>托盘是否为木质并且需要跨越边境；</li><li>有几个集装箱，每个是否需要自己的一套文件。</li></ul><p>把它与订单一起发给我们，我们会在包装之前确认标签版式。</p>"
       }
     },
@@ -157,9 +157,89 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-export-packing-marking-africa-shipment-2026/\">export packing and marking guide</a>, the <a href=\"/en/industry/ispm15-pallet-fastener-export-packing-compliance-2026/\">wood packaging compliance guide</a> and the <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">shortage and damage claim procedure</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-export-packing-marking-africa-shipment-2026/\">export packing and marking guide</a>, the <a href=\"/en/industry/ispm15-pallet-fastener-export-packing-compliance-2026/\">wood packaging compliance guide</a> and the <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">shortage and damage claim procedure</a>.</p><p>Before production, dIN 931 hex bolt with an unthreaded shank to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) and <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-export-packing-marking-africa-shipment-2026/\">出口包装与唛头指南</a>、<a href=\"/en/industry/ispm15-pallet-fastener-export-packing-compliance-2026/\">木质包装合规指南</a>以及<a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">短少与破损索赔程序</a>。</p>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Which details should appear on a fastener carton label?",
+            "zh": "紧固件纸箱标签上应显示哪些详细信息？",
+            "es": "¿Qué detalles deben aparecer en la etiqueta de la caja de un sujetador?",
+            "fr": "Quels détails doivent apparaître sur une étiquette de carton de fixation ?",
+            "pt": "Quais detalhes devem aparecer em uma etiqueta de caixa de fecho?",
+            "ar": "ما هي التفاصيل التي يجب أن تظهر على ملصق الكرتون المثبت؟",
+            "ru": "Какие сведения должны быть указаны на этикетке картонной коробки с крепежными деталями?",
+            "ja": "ファスナー カートンのラベルにはどの詳細を記載する必要がありますか?",
+            "de": "Welche Details sollten auf dem Etikett eines Verschlusskartons erscheinen?",
+            "hi": "फास्टनर कार्टन लेबल पर कौन सा विवरण दिखना चाहिए?"
+          },
+          "a": {
+            "en": "Use consistent trade names and the order, lot and product details that let the receiver match the carton to the packing list.",
+            "zh": "使用一致的商品名称以及订单、批次和产品详细信息，使接收方能够将纸箱与装箱单相匹配。",
+            "es": "Utilice nombres comerciales consistentes y los detalles del pedido, lote y producto que permitan al receptor hacer coincidir la caja con la lista de empaque.",
+            "fr": "Utilisez des noms commerciaux cohérents et les détails de la commande, du lot et du produit qui permettent au destinataire de faire correspondre le carton à la liste de colisage.",
+            "pt": "Use nomes comerciais consistentes e detalhes do pedido, lote e produto que permitam ao destinatário combinar a caixa com a lista de embalagem.",
+            "ar": "استخدم أسماء تجارية متسقة وتفاصيل الطلب والدفعة والمنتج التي تسمح للمستلم بمطابقة الكرتون بقائمة التعبئة.",
+            "ru": "Используйте единообразные торговые наименования и сведения о заказе, партии и продукте, которые позволят получателю сопоставить коробку с упаковочным листом.",
+            "ja": "受取人がカートンを梱包リストと照合できるように、一貫した商品名と注文、ロット、製品の詳細を使用します。",
+            "de": "Verwenden Sie konsistente Handelsnamen sowie Bestell-, Chargen- und Produktdetails, die es dem Empfänger ermöglichen, den Karton der Packliste zuzuordnen.",
+            "hi": "सुसंगत व्यापार नाम और ऑर्डर, लॉट और उत्पाद विवरण का उपयोग करें जो रिसीवर को कार्टन को पैकिंग सूची से मिलान करने देता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What does a GS1-128 barcode add to the carton label?",
+            "zh": "GS1-128 条形码在纸箱标签上添加什么？",
+            "es": "¿Qué agrega un código de barras GS1-128 a la etiqueta de la caja?",
+            "fr": "Qu'est-ce qu'un code-barres GS1-128 ajoute à l'étiquette du carton ?",
+            "pt": "O que um código de barras GS1-128 adiciona à etiqueta da caixa?",
+            "ar": "ما الذي يضيفه الرمز الشريطي GS1-128 إلى ملصق الكرتون؟",
+            "ru": "Что добавляет штрих-код GS1-128 к этикетке картонной коробки?",
+            "ja": "GS1-128 バーコードはカートンのラベルに何を追加しますか?",
+            "de": "Was fügt ein GS1-128-Barcode dem Kartonetikett hinzu?",
+            "hi": "GS1-128 बारकोड कार्टन लेबल में क्या जोड़ता है?"
+          },
+          "a": {
+            "en": "It encodes shipment information in a structured form so a scanner can read fields without manual re-entry.",
+            "zh": "它以结构化形式对装运信息进行编码，以便扫描仪可以读取字段而无需手动重新输入。",
+            "es": "Codifica la información del envío en un formulario estructurado para que un escáner pueda leer los campos sin tener que volver a ingresarlos manualmente.",
+            "fr": "Il encode les informations d'expédition sous une forme structurée afin qu'un scanner puisse lire les champs sans nouvelle saisie manuelle.",
+            "pt": "Codifica as informações da remessa em um formato estruturado para que um scanner possa ler os campos sem reentrada manual.",
+            "ar": "يقوم بتشفير معلومات الشحنة في نموذج منظم بحيث يتمكن الماسح الضوئي من قراءة الحقول دون إعادة الإدخال اليدوي.",
+            "ru": "Он кодирует информацию об отправке в структурированной форме, чтобы сканер мог считывать поля без повторного ввода вручную.",
+            "ja": "出荷情報を構造化された形式でエンコードするため、スキャナは手動で再入力しなくてもフィールドを読み取ることができます。",
+            "de": "Es kodiert Sendungsinformationen in strukturierter Form, sodass ein Scanner Felder ohne manuelle Neueingabe lesen kann.",
+            "hi": "यह शिपमेंट जानकारी को एक संरचित रूप में एन्कोड करता है ताकि स्कैनर मैन्युअल री-एंट्री के बिना फ़ील्ड पढ़ सके।"
+          }
+        },
+        {
+          "q": {
+            "en": "How can I catch barcode problems before receiving?",
+            "zh": "如何在收货前发现条码问题？",
+            "es": "¿Cómo puedo detectar problemas con los códigos de barras antes de recibirlos?",
+            "fr": "Comment puis-je détecter les problèmes de codes-barres avant de recevoir ?",
+            "pt": "Como posso detectar problemas de código de barras antes de receber?",
+            "ar": "كيف يمكنني اكتشاف مشاكل الباركود قبل الاستلام؟",
+            "ru": "Как выявить проблемы со штрих-кодом перед получением?",
+            "ja": "受け取る前にバーコードの問題を発見するにはどうすればよいですか?",
+            "de": "Wie kann ich Barcodeprobleme vor dem Empfang erkennen?",
+            "hi": "मैं प्राप्त करने से पहले बारकोड संबंधी समस्याओं को कैसे पकड़ सकता हूं?"
+          },
+          "a": {
+            "en": "Check print contrast, bar spacing and the quiet zone, then test scanning and keep the receiving documents available.",
+            "zh": "检查打印对比度、条间距和静区，然后测试扫描并保持接收文档可用。",
+            "es": "Verifique el contraste de impresión, el espacio entre barras y la zona silenciosa, luego pruebe el escaneo y mantenga disponibles los documentos recibidos.",
+            "fr": "Vérifiez le contraste d'impression, l'espacement des barres et la zone silencieuse, puis testez la numérisation et gardez les documents de réception disponibles.",
+            "pt": "Verifique o contraste da impressão, o espaçamento das barras e a zona silenciosa, depois teste a digitalização e mantenha os documentos recebidos disponíveis.",
+            "ar": "تحقق من تباين الطباعة وتباعد الأشرطة والمنطقة الهادئة، ثم اختبر المسح الضوئي واحتفظ بالمستندات المستلمة متاحة.",
+            "ru": "Проверьте контрастность печати, расстояние между полосами и тихую зону, затем проверьте сканирование и убедитесь, что полученные документы доступны.",
+            "ja": "印刷のコントラスト、バーの間隔、クワイエット ゾーンを確認し、スキャンをテストして受信ドキュメントを利用可能な状態に保ちます。",
+            "de": "Überprüfen Sie den Druckkontrast, den Balkenabstand und die Ruhezone, testen Sie dann den Scanvorgang und halten Sie die Empfangsdokumente bereit.",
+            "hi": "प्रिंट कंट्रास्ट, बार स्पेसिंग और शांत क्षेत्र की जांच करें, फिर स्कैनिंग का परीक्षण करें और प्राप्त दस्तावेजों को उपलब्ध रखें।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

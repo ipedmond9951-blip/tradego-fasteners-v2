@@ -3,7 +3,7 @@
   "category": "Quality Guide",
   "region": "africa",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "readTime": 10,
   "image": "/images/articles/africa-industrial-1.jpg",
   "imageAlt": {
@@ -80,7 +80,7 @@
         "zh": "松动是症状，不是病因"
       },
       "body": {
-        "en": "<p>When a bolt works loose, the common reaction is to add something: a spring washer, a second nut, a drop of thread locking fluid, a tack weld. Sometimes that works and often it does not, because the thing being treated is the symptom. A bolt loosens because the clamp force that held the joint together has been lost, and clamp force is lost for only a few reasons. Understanding which one applies to your joint is the first step in choosing a remedy, and it is a step that most specifications skip.</p><p>A bolted joint stays tight as long as the bolt stays stretched. The stretch acts like a spring pressing the parts together. Loosening is the loss of that stretch. It can happen in two ways. In self-loosening, the nut or bolt rotates backwards under vibration or load, and the joint opens. In non-rotational loosening, the clamp force falls without any turning, because surfaces settle, a gasket creeps, a coating flattens or a thread embeds. Many joints that are described as vibrating loose have simply lost preload to settlement, and a locking device that only stops rotation will not help them.</p><p>This guide sets out a way of choosing an anti-loosening method. It starts with preload control, which is the foundation of everything else, and then moves through mechanical, chemical and structural methods. It gives a judgement logic built on four dimensions: whether the joint must be dismantled, what temperature it works at, whether it will be reassembled many times, and how often it is inspected and maintained. It also deals directly with the most common mistake: believing that anti-loosening means adding a washer.</p><p>The guide gives no torque figures and no preload figures. Those belong to the joint designer and the product standard, and a number taken from an article can mislead.</p>",
+        "en": "<p>An anti-loosening method has to treat the cause of bolt loosening rather than the symptom, which is why spring washers, second nuts, thread locking fluid and tack welds so often fail. Sometimes that works and often it does not, because the thing being treated is the symptom. A bolt loosens because the clamp force that held the joint together has been lost, and clamp force is lost for only a few reasons. Understanding which one applies to your joint is the first step in choosing a remedy, and it is a step that most specifications skip.</p><p>A bolted joint stays tight as long as the bolt stays stretched. The stretch acts like a spring pressing the parts together. Loosening is the loss of that stretch. It can happen in two ways. In self-loosening, the nut or bolt rotates backwards under vibration or load, and the joint opens. In non-rotational loosening, the clamp force falls without any turning, because surfaces settle, a gasket creeps, a coating flattens or a thread embeds. Many joints that are described as vibrating loose have simply lost preload to settlement, and a locking device that only stops rotation will not help them.</p><p>This guide sets out a way of choosing an anti-loosening method. It starts with preload control, which is the foundation of everything else, and then moves through mechanical, chemical and structural methods. It gives a judgement logic built on four dimensions: whether the joint must be dismantled, what temperature it works at, whether it will be reassembled many times, and how often it is inspected and maintained. It also deals directly with the most common mistake: believing that anti-loosening means adding a washer.</p><p>The guide gives no torque figures and no preload figures. Those belong to the joint designer and the product standard, and a number taken from an article can mislead.</p>",
         "zh": "<p>当一颗螺栓松动时，常见的反应是增加点什么：弹簧垫圈、第二个螺母、一滴螺纹锁固胶、一点点焊接。有时有用，往往没有用，因为被处理的只是症状。螺栓松动，是因为把连接夹在一起的夹紧力丢失了，而夹紧力丢失只有为数不多的几种原因。弄清楚哪一种适用于您的连接，是选择补救措施的第一步，而大多数规格书跳过了这一步。</p><p>只要螺栓保持被拉伸，螺栓连接就保持紧固。这种拉伸像弹簧一样把零件压在一起。松动就是这种拉伸的丧失，它有两种发生方式。一种是自松动，螺母或螺栓在振动或载荷下反向转动，连接张开。另一种是非转动性松动，夹紧力在没有任何转动的情况下下降，原因是表面沉降、垫片蠕变、涂层压平或螺纹嵌入。许多被说成是振动松脱的连接，其实只是由于沉降而丢失了预紧力，而仅仅阻止转动的防松装置对它们毫无帮助。</p><p>本文给出选择防松方案的思路。它从预紧控制开始，这是其他一切的基础，然后依次讨论机械、化学和结构方法。它给出了一套基于四个维度的判断逻辑：连接是否必须拆卸、工作温度如何、是否会被多次重复装配，以及检修的频繁程度。本文还直接讨论最常见的误区：认为防松就是加一个垫圈。</p><p>本文不给出扭矩数据，也不给出预紧力数据。这些属于连接的设计者和产品标准，从文章里取来的数字可能会误导人。</p>"
       }
     },
@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On anti-loosening, our role is to supply the components you specify and to describe them accurately: the type of lock nut or washer, its material and coating, and whether it is intended for single or repeated use. We can tell you which coating the product carries and how that may affect friction and curing of a thread compound, so that the designer can take it into account. We keep lot numbers on the cartons so that a joint can be traced to its parts.</p><p>We do not give torque or preload values, and we do not give installation parameters for pressure-retaining or lifting joints. The designer of the joint owns those. We do not choose the method for you, and we do not claim that a given device will prevent loosening in a joint we have not seen. We do not promise shipping dates and we do not give prices in articles.</p><p>A short brief helps us supply the right parts:</p><ul><li>the joint's purpose, in general terms, and whether it sees vibration;</li><li>whether it must be dismantled, and how often;</li><li>the temperature range it works in, which you give us in your own units;</li><li>the bolt and nut standard, class and finish;</li><li>the method the designer has chosen, so we quote the right part.</li></ul><p>Send it with your enquiry and we will confirm what we can supply.</p>",
+        "en": "<p>On anti-loosening, our role is to supply the components you specify and to describe them accurately: the type of lock nut or washer, its material and coating, and whether it is intended for single or repeated use. We can tell you which coating the product carries and how that may affect friction and curing of a thread compound, so that the designer can take it into account. We keep lot numbers on the cartons so that a joint can be traced to its parts.</p><p>We do not give torque or preload values, and we do not give installation parameters for pressure-retaining or lifting joints. The designer of the joint owns those. We do not choose the method for you, and we do not claim that a given device will prevent loosening in a joint we have not seen. We do not promise shipping dates and we do not give prices in articles.</p><p>A short brief helps us supply the right parts:</p><ul><li>the joint's purpose, in general terms, and whether it sees vibration;</li><li>whether it must be dismantled, and how often;</li><li>the temperature range it works in, which you give us in your own units;</li><li>the bolt and nut standard, class and finish;</li><li>the method the designer has chosen, so we quote the right part.</li></ul><p>Send it with your enquiry and we will confirm what we can supply.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在防松方面，我们的作用是供应您指定的零件并准确描述它们：锁紧螺母或垫圈的类型、材质和涂层，以及它是为单次使用还是重复使用而设计的。我们可以告诉您产品带有哪种涂层，以及它可能如何影响摩擦和螺纹锁固胶的固化，使设计者能够把它考虑进去。我们在纸箱上保留批号，使连接可以追溯到它的零件。</p><p>我们不提供扭矩或预紧力数值，也不提供承压或起重连接的安装参数。这些由连接的设计者负责。我们不替您选择方法，也不声称某种装置会在我们没有见过的连接中防止松动。我们不承诺出货日期，也不在文章中给出价格。</p><p>一份简短的说明有助于我们供应正确的零件：</p><ul><li>连接的用途（概括性说明），以及它是否受振动；</li><li>它是否必须拆卸，以及多久拆一次；</li><li>它工作的温度范围，由您用自己的单位提供给我们；</li><li>螺栓和螺母的标准、等级和表面处理；</li><li>设计者选择的方法，使我们报出正确的零件。</li></ul><p>把它与您的询价一起发给我们，我们会确认可以供应什么。</p>"
       }
     },
@@ -157,9 +157,53 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">lock nuts and flange nuts guide</a>, the <a href=\"/en/industry/flat-washers-vs-spring-washers/\">flat washers versus spring washers</a> and the <a href=\"/en/industry/bolt-grip-length-thread-engagement-selection-2026/\">grip length and thread engagement guide</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">lock nuts and flange nuts guide</a>, the <a href=\"/en/industry/flat-washers-vs-spring-washers/\">flat washers versus spring washers</a> and the <a href=\"/en/industry/bolt-grip-length-thread-engagement-selection-2026/\">grip length and thread engagement guide</a>.</p><p><a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">锁紧螺母与法兰螺母指南</a>、<a href=\"/en/industry/flat-washers-vs-spring-washers/\">平垫圈与弹簧垫圈对比</a>以及<a href=\"/en/industry/bolt-grip-length-thread-engagement-selection-2026/\">夹持长度与螺纹啮合指南</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufige Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "body": {
+        "en": ""
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Does a standard split spring washer stop bolt loosening under vibration?"
+          },
+          "a": {
+            "en": "No in most transverse-vibration joints; high-preload fasteners paired with prevailing-torque lock nuts, serrated flange nuts, or chemical threadlockers hold clamp load more reliably."
+          }
+        },
+        {
+          "q": {
+            "en": "When should I choose a nylon-insert lock nut instead of an all-metal lock nut?"
+          },
+          "a": {
+            "en": "Use nylon-insert lock nuts for moderate-temperature vibration joints; select all-metal prevailing-torque nuts where heat exceeds nylon service limits."
+          }
+        },
+        {
+          "q": {
+            "en": "What should be checked before reusing a lock nut after disassembly?"
+          },
+          "a": {
+            "en": "Replace prevailing-torque nuts once installation torque drops noticeably, because worn locking elements no longer resist back-off."
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

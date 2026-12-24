@@ -75,7 +75,7 @@
         "zh": "为什么偏差表是诚实的标志，而不是弱点"
       },
       "body": {
-        "en": "<p>A technical deviation schedule is the document that lets a bidder tell a tender evaluator exactly where its offer departs from the specification, rather than leaving the evaluator to discover the gap during technical review or, worse, after award. A well-prepared schedule is a sign of a bidder that has actually read the specification carefully enough to know where it cannot or would rather not comply exactly, and that is being honest about it upfront. A poorly prepared one, whether because it lists everything as a deviation out of excessive caution or lists nothing because the bidder has not actually checked, undermines the evaluator's confidence in the rest of the submission regardless of how strong the underlying offer actually is.</p><p>This guide sets out how to prepare a technical deviation schedule properly: what genuinely counts as a deviation versus what is an equivalent alternative that does not need to be listed as one, how to word a deviation so the evaluator understands exactly what is being proposed instead of the specified requirement, how a listed deviation affects the evaluation of the bid as a whole, the risk of leaving a real deviation off the schedule, and how the deviation schedule needs to stay consistent with the technical annexes of the contract that follows if the bid is awarded. It gives no pricing figures and no scoring rule numbers, because how a specific tender weighs a deviation in its evaluation is a matter for that tender's own rules, and a number stated generically in a guide like this one would not apply to any specific tender's actual scoring methodology.</p>",
+        "en": "<p>A technical deviation schedule is the document that lets a bidder tell a tender evaluator exactly where its offer departs from the specification, rather than leaving the evaluator to discover the gap during technical review or, worse, after award. Tender deviations on hex bolts, nuts, washers, or studding must state the proposed DIN, ISO, or ASTM equivalent line by line. A well-prepared schedule is a sign of a bidder that has actually read the specification carefully enough to know where it cannot or would rather not comply exactly, and that is being honest about it upfront. A poorly prepared one, whether because it lists everything as a deviation out of excessive caution or lists nothing because the bidder has not actually checked, undermines the evaluator's confidence in the rest of the submission regardless of how strong the underlying offer actually is.</p><p>This guide sets out how to prepare a technical deviation schedule properly: what genuinely counts as a deviation versus what is an equivalent alternative that does not need to be listed as one, how to word a deviation so the evaluator understands exactly what is being proposed instead of the specified requirement, how a listed deviation affects the evaluation of the bid as a whole, the risk of leaving a real deviation off the schedule, and how the deviation schedule needs to stay consistent with the technical annexes of the contract that follows if the bid is awarded. It gives no pricing figures and no scoring rule numbers, because how a specific tender weighs a deviation in its evaluation is a matter for that tender's own rules, and a number stated generically in a guide like this one would not apply to any specific tender's actual scoring methodology.</p>\n<p>Common tender substitutions compare DIN 933 against ISO 4017 for bolts, DIN 934 against ISO 4032 for nuts, and ISO 1461 coating classes where project drawings cite older editions.</p>",
         "zh": "<p>技术偏差表，是让投标人能向招标评审人准确说明其报价在哪些地方偏离规格的文件，而不是让评审人在技术评审时才发现这个缺口，更糟的是在中标后才发现。一份准备得好的偏差表，说明这家投标人确实认真读过规格，清楚知道自己在哪里无法或不愿完全符合，并且提前坦诚地说明了这一点。一份准备得差的偏差表，无论是因为过度谨慎把所有事情都列为偏差，还是因为投标人其实根本没有核查，就什么都不列，都会削弱评审人对投标文件其余部分的信心，无论实际报价本身有多扎实。</p><p>本指南给出如何正确准备一份技术偏差表：什么才真正算作偏差，而什么是不需要列为偏差的等效替代方案、如何措辞一项偏差，使评审人准确理解正在被提议的是什么，来替代规定的要求、一项列明的偏差如何影响对整个标书的评审、把一项真实偏差漏列在表外的风险，以及偏差表应如何与中标后合同的技术附件保持一致。本指南不给出价格数字，也不给出评分规则的数值，因为某次具体招标在评审中如何权衡一项偏差，属于那次招标自身的规则，在这类通用指南中给出的通用数字，不会适用于任何具体招标实际采用的评分方法。</p>"
       }
     },
@@ -155,6 +155,50 @@
         "en": "<p>The articles below cover related aspects of tender preparation and technical compliance: a review of common red-flag clauses in tender documents, a tender clause compliance matrix, and an approved vendor list built against project specifications.</p><ul><li><a href=\"/en/industry/africa-tender-fastener-clause-review-red-flags-2026/\">Fastener tender clause review and red flags</a></li><li><a href=\"/en/industry/tender-compliance-matrix-fastener-quotation-2026/\">Tender compliance matrix for a fastener quotation</a></li><li><a href=\"/en/industry/approved-vendor-list-project-spec-fastener-2026/\">Approved vendor list against project specifications</a></li></ul>",
         "zh": "<p>以下文章涵盖招标准备与技术符合性的相关内容：招标文件常见风险条款审查、紧固件报价的招标符合性矩阵，以及依据项目规格构建的合格供应商名单。</p><ul><li><a href=\"/en/industry/africa-tender-fastener-clause-review-red-flags-2026/\">紧固件招标条款审查与风险警示</a></li><li><a href=\"/en/industry/tender-compliance-matrix-fastener-quotation-2026/\">紧固件报价招标符合性矩阵</a></li><li><a href=\"/en/industry/approved-vendor-list-project-spec-fastener-2026/\">依据项目规格构建合格供应商名单</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufige Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "body": {
+        "en": ""
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What must appear on every row of a fastener deviation schedule?"
+          },
+          "a": {
+            "en": "List the tender clause, required spec, offered spec (such as DIN 933 vs ISO 4017), functional impact, and supporting test report reference."
+          }
+        },
+        {
+          "q": {
+            "en": "Should minor coating or packing differences still be declared?"
+          },
+          "a": {
+            "en": "Yes. Undeclared deviations risk rejection at incoming inspection even when mechanical strength meets the tender requirement."
+          }
+        },
+        {
+          "q": {
+            "en": "When is a dimensional substitution acceptable without redesign?"
+          },
+          "a": {
+            "en": "Only after the project engineer approves the equivalent standard in writing and confirms wrench clearance, thread pitch, and coating compatibility."
+          }
+        }
+      ]
     }
   ]
 }

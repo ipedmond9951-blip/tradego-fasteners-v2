@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>For hardened products, we will tell you on request which steps of the route are carried out in our own production and which by a partner, and we will name the heat treatment route that applies to your order. We keep the batch record behind each lot and tie the lot number to the carton label, the mill test certificate and the dimensional inspection report. If a lot is re-treated, we say so.</p><p>We do not state hardness values, temperatures or holding times in this article, and we do not claim a process capability we cannot show in records. We also do not say that an audit visit can replace an incoming check. The two are complementary. We welcome questions of the kind this guide lists, and we would prefer to be asked them before an order than after a failure.</p><p>A short brief helps us prepare for your audit:</p><ul><li>the product, standard and property class;</li><li>whether the order involves a coating step after heat treatment;</li><li>which records you wish to see: batch records, surface section records, test machine calibration;</li><li>whether an outside laboratory will be used for any check.</li></ul><p>Send it with your enquiry and we will confirm what can be shown and when.</p>",
+        "en": "<p>For hardened products, we will tell you on request which steps of the route are carried out in our own production and which by a partner, and we will name the heat treatment route that applies to your order. We keep the batch record behind each lot and tie the lot number to the carton label, the mill test certificate and the dimensional inspection report. If a lot is re-treated, we say so.</p><p>We do not state hardness values, temperatures or holding times in this article, and we do not claim a process capability we cannot show in records. We also do not say that an audit visit can replace an incoming check. The two are complementary. We welcome questions of the kind this guide lists, and we would prefer to be asked them before an order than after a failure.</p><p>A short brief helps us prepare for your audit:</p><ul><li>the product, standard and property class;</li><li>whether the order involves a coating step after heat treatment;</li><li>which records you wish to see: batch records, surface section records, test machine calibration;</li><li>whether an outside laboratory will be used for any check.</li></ul><p>Send it with your enquiry and we will confirm what can be shown and when.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>对于淬硬产品，我们会应要求说明路线中哪些工序在我们自己的生产中完成、哪些由合作方完成，并说明适用于您订单的热处理路线。我们保留每个批次背后的炉批记录，并把批号与纸箱标签、材质证明书和尺寸检验报告联系起来。如果某批次被重新处理，我们会说明。</p><p>本文不给出硬度数值、温度或保温时间，我们也不声称具备无法用记录来证明的工艺能力。我们同样不认为一次审核访问可以代替到货检验，两者是互补的。我们欢迎本文所列这类问题，宁愿在下单之前被问到，也不愿在失效之后。</p><p>一份简短的说明有助于我们为您的审核做准备：</p><ul><li>产品、标准和性能等级；</li><li>订单在热处理之后是否还有涂层工序；</li><li>您希望查看哪些记录：炉批记录、表面剖面记录、硬度计校准；</li><li>是否会使用外部实验室做任何检查。</li></ul><p>把它与您的询价一起发给我们，我们会确认可以展示什么以及何时展示。</p>"
       }
     },
@@ -157,9 +157,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/high-strength-bolts-8-8-10-9-12-9-grade-guide/\">high-strength bolt grade guide</a>, the <a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">line change and subcontracting detection guide</a> and the <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">quality control inspection procedures</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/high-strength-bolts-8-8-10-9-12-9-grade-guide/\">high-strength bolt grade guide</a>, the <a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">line change and subcontracting detection guide</a> and the <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">quality control inspection procedures</a>.</p><p>On the RFQ, hold <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) when the order is raised, and TradeGo quotes against those references rather than against a trade name.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/high-strength-bolts-8-8-10-9-12-9-grade-guide/\">高强度螺栓牌号指南</a>、<a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">换线与外协识别指南</a>以及<a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">质量控制检验程序</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What should I examine first when auditing a fastener supplier’s heat treatment process?",
+            "zh": "在审核紧固件供应商的热处理工艺时，我应该首先检查什么？",
+            "es": "¿Qué debo examinar primero al auditar el proceso de tratamiento térmico de un proveedor de sujetadores?",
+            "fr": "Que dois-je examiner en premier lors de l'audit du processus de traitement thermique d'un fournisseur de fixations ?",
+            "pt": "O que devo examinar primeiro ao auditar o processo de tratamento térmico de um fornecedor de fixadores?",
+            "ar": "ما الذي يجب أن أفحصه أولاً عند تدقيق عملية المعالجة الحرارية لمورد المثبتات؟",
+            "ru": "Что следует проверить в первую очередь при аудите процесса термообработки поставщика крепежей?",
+            "ja": "ファスナーサプライヤーの熱処理工程を監査する際、最初に何を調べるべきですか？",
+            "de": "Was sollte ich zuerst prüfen, wenn ich den Wärmebehandlungsprozess eines Befestigungsmittel-Lieferanten auditiere?",
+            "hi": "फास्टनर सप्लायर की हीट ट्रीटमेंट प्रक्रिया का ऑडिट करते समय मुझे सबसे पहले क्या जांचना चाहिए?"
+          },
+          "a": {
+            "en": "Start with the furnace type and how parts are loaded, as these determine treatment uniformity.",
+            "zh": "从炉型和零件装载方式开始，因为这些决定了处理的均匀性。",
+            "es": "Comience con el tipo de horno y cómo se cargan las piezas, ya que determinan la uniformidad del tratamiento.",
+            "fr": "Commencez par le type de four et la façon dont les pièces sont chargées, car cela détermine l'uniformité du traitement.",
+            "pt": "Comece pelo tipo de forno e como as peças são carregadas, pois isso determina a uniformidade do tratamento.",
+            "ar": "ابدأ بنوع الفرن وكيفية تحميل الأجزاء، حيث يحددان توحيد المعالجة.",
+            "ru": "Начните с типа печи и способа загрузки деталей, так как это определяет равномерность обработки.",
+            "ja": "炉の種類と部品の装荷方法から始めます。これらが処理の均一性を決定します。",
+            "de": "Beginnen Sie mit dem Ofentyp und der Beladung der Teile, da diese die Gleichmäßigkeit der Behandlung bestimmen.",
+            "hi": "फर्नेस के प्रकार और पार्ट्स को कैसे लोड किया जाता है, से शुरू करें, क्योंकि ये ट्रीटमेंट की एकरूपता तय करते हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "Why are batch records essential when verifying heat treatment of fasteners?",
+            "zh": "为什么在验证紧固件热处理时，批次记录是必不可少的？",
+            "es": "¿Por qué son esenciales los registros de lotes al verificar el tratamiento térmico de los sujetadores?",
+            "fr": "Pourquoi les enregistrements de lots sont-ils essentiels lors de la vérification du traitement thermique des fixations ?",
+            "pt": "Por que os registros de lote são essenciais ao verificar o tratamento térmico dos fixadores?",
+            "ar": "لماذا تعتبر سجلات الدفعات ضرورية عند التحقق من المعالجة الحرارية للمثبتات؟",
+            "ru": "Почему записи партий необходимы при проверке термообработки крепежей?",
+            "ja": "ファスナーの熱処理を検証する際にバッチ記録が不可欠なのはなぜですか？",
+            "de": "Warum sind Chargenaufzeichnungen bei der Überprüfung der Wärmebehandlung von Befestigungsmitteln unerlässlich?",
+            "hi": "फास्टनरों की हीट ट्रीटमेंट सत्यापित करते समय बैच रिकॉर्ड क्यों आवश्यक हैं?"
+          },
+          "a": {
+            "en": "A batch record proves a specific load received the documented treatment; without it the claim remains only an assertion.",
+            "zh": "批次记录证明特定批次接受了记录的处理；没有它，声明仅为断言。",
+            "es": "Un registro de lote prueba que una carga específica recibió el tratamiento documentado; sin él, la afirmación sigue siendo solo una aserción.",
+            "fr": "Un enregistrement de lot prouve qu'une charge spécifique a reçu le traitement documenté ; sans cela, l'affirmation reste une simple assertion.",
+            "pt": "Um registro de lote prova que uma carga específica recebeu o tratamento documentado; sem ele, a afirmação permanece apenas uma asserção.",
+            "ar": "يثبت سجل الدفعة أن حمولة معينة تلقت المعالجة الموثقة؛ بدونه يبقى الادعاء مجرد تأكيد.",
+            "ru": "Запись партии доказывает, что конкретная загрузка прошла задокументированную обработку; без нее утверждение остается только заявлением.",
+            "ja": "バッチ記録は特定の荷が文書化された処理を受けたことを証明します。なければ主張は単なる主張のままです。",
+            "de": "Eine Chargenaufzeichnung beweist, dass eine bestimmte Ladung die dokumentierte Behandlung erhalten hat; ohne sie bleibt die Behauptung nur eine Behauptung.",
+            "hi": "बैच रिकॉर्ड साबित करता है कि एक विशिष्ट लोड को दस्तावेजित ट्रीटमेंट मिला; इसके बिना दावा केवल एक दावा रह जाता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What surface risk arises if heat treatment atmosphere is not controlled?",
+            "zh": "如果热处理气氛不受控，会产生什么表面风险？",
+            "es": "¿Qué riesgo superficial surge si la atmósfera del tratamiento térmico no está controlada?",
+            "fr": "Quel risque de surface survient si l'atmosphère du traitement thermique n'est pas contrôlée ?",
+            "pt": "Qual risco superficial pode surgir quando a atmosfera do tratamento térmico fica sem controle?",
+            "ar": "ما المخاطر السطحية التي تنشأ إذا لم يتم التحكم في جو المعالجة الحرارية؟",
+            "ru": "Какой поверхностный риск возникает, если атмосфера термообработки не контролируется?",
+            "ja": "熱処理雰囲気が制御されていない場合、どのような表面リスクが生じますか？",
+            "de": "Welches Oberflächenrisiko entsteht, wenn die Wärmebehandlungsatmosphäre nicht kontrolliert wird?",
+            "hi": "यदि हीट ट्रीटमेंट एटमॉस्फियर नियंत्रित नहीं है तो कौन सा सरफेस रिस्क पैदा होता है?"
+          },
+          "a": {
+            "en": "Decarburisation can occur, leaving the surface softer than the core and creating a starting point for fatigue cracks.",
+            "zh": "可能发生脱碳，使表面比芯部更软，并成为疲劳裂纹的起点。",
+            "es": "Puede ocurrir descarburización, dejando la superficie más blanda que el núcleo y creando un punto de inicio para grietas por fatiga.",
+            "fr": "Une décarburation peut se produire, rendant la surface plus molle que le cœur et créant un point de départ pour les fissures de fatigue.",
+            "pt": "Pode ocorrer descarbonetação, deixando a superfície mais macia que o núcleo e criando um ponto de partida para trincas por fadiga.",
+            "ar": "يمكن أن يحدث إزالة الكربون، مما يجعل السطح أكثر ليونة من القلب ويخلق نقطة بداية لشقوق الإجهاد.",
+            "ru": "Может произойти обезуглероживание, из-за чего поверхность становится мягче сердцевины и создает точку начала усталостных трещин.",
+            "ja": "脱炭が発生し、表面が芯部より柔らかくなり、疲労亀裂の起点となることがあります。",
+            "de": "Entkohlung kann auftreten, wodurch die Oberfläche weicher als der Kern wird und einen Ausgangspunkt für Ermüdungsrisse schafft.",
+            "hi": "डीकार्बराइजेशन हो सकता है, जिससे सतह कोर से नरम हो जाती है और थकान दरारों का शुरुआती बिंदु बन जाता है।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

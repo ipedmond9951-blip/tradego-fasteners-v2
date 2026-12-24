@@ -3,7 +3,7 @@
   "category": "Quality Guide",
   "region": "africa",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "readTime": 9,
   "image": "/images/articles/africa-mining-1.jpg",
   "imageAlt": {
@@ -75,7 +75,7 @@
         "zh": "为什么质保索赔的成败取决于证据"
       },
       "body": {
-        "en": "<p>When a fastener fails in service, the first reaction is usually to look for someone to hold responsible. The buyer says the product was defective. The supplier says it was installed wrongly or overloaded. The installer says the specification was wrong. Each party may be partly right, and none of them can settle the matter by assertion. What settles it is evidence, and in most warranty disputes the quality of the evidence is far more decisive than the strength of the arguments built on it.</p><p>This guide sets out how a warranty claim for fasteners should be supported by an evidence chain. It covers how to preserve and sample the failed item, how to link the batch to its certificate, how to record the conditions of installation and use, what a third-party opinion can and cannot contribute, and how a dispute is brought to a close when the evidence is incomplete. It is written for buyers who may need to make a claim, for suppliers who may receive one and for engineers who are asked to give an opinion.</p><p>It gives no warranty periods and no compensation amounts or liability proportions, because these are matters of the contract and the law that applies, and a figure stated generically in a guide like this one would mislead. The purpose is to help the parties organise what they have, so that whatever the contract provides can be applied to facts rather than assumptions.</p><p>The main idea is that the evidence chain should be started the moment a failure is noticed, not assembled afterwards. Evidence that is not preserved cannot be recovered, and a failed fastener that has been thrown away, cleaned or repaired may take with it the only chance of finding out what happened. A party that understands this acts differently at the scene of a failure than one that does not.</p>",
+        "en": "<p>A fastener warranty claim is decided by an evidence chain rather than by the first reaction of finding someone to hold responsible. The buyer says the product was defective. The supplier says it was installed wrongly or overloaded. The installer says the specification was wrong. Each party may be partly right, and none of them can settle the matter by assertion. What settles it is evidence, and in most warranty disputes the quality of the evidence is far more decisive than the strength of the arguments built on it.</p><p>This guide sets out how a warranty claim for fasteners should be supported by an evidence chain. It covers how to preserve and sample the failed item, how to link the batch to its certificate, how to record the conditions of installation and use, what a third-party opinion can and cannot contribute, and how a dispute is brought to a close when the evidence is incomplete. It is written for buyers who may need to make a claim, for suppliers who may receive one and for engineers who are asked to give an opinion.</p><p>It gives no warranty periods and no compensation amounts or liability proportions, because these are matters of the contract and the law that applies, and a figure stated generically in a guide like this one would mislead. The purpose is to help the parties organise what they have, so that whatever the contract provides can be applied to facts rather than assumptions.</p><p>The main idea is that the evidence chain should be started the moment a failure is noticed, not assembled afterwards. Evidence that is not preserved cannot be recovered, and a failed fastener that has been thrown away, cleaned or repaired may take with it the only chance of finding out what happened. A party that understands this acts differently at the scene of a failure than one that does not.</p>",
         "zh": "<p>当一颗紧固件在使用中失效时，第一反应通常是去找一个要追责的人。买方说产品有缺陷。供应商说它是被错误安装或被过载的。安装方说规格书是错的。每一方可能都对了一部分，而没有一方能靠断言来解决这件事。解决它的是证据，而且在大多数质保争议中，证据的质量，远比建立在它之上的论点的力度更具决定性。</p><p>本指南给出紧固件质保索赔应如何由证据链来支撑。它涵盖如何保全并取样失效件、如何把批次与其证书关联起来、如何记录安装与使用条件、第三方意见能够贡献什么与不能贡献什么，以及当证据不完整时如何使争议得以收场。本文面向可能需要提出索赔的买方、可能收到索赔的供应商，以及被要求给出意见的工程师。</p><p>本文不给出质保期限，也不给出赔偿金额或责任比例，因为这些属于合同与适用法律的事项，在这类通用指南中给出的数字会产生误导。其目的是帮助各方整理他们手中所有的东西，使合同所规定的任何内容，能够被应用于事实，而不是假设。</p><p>主要思路是：证据链应当在失效被注意到的那一刻就开始，而不是事后拼凑。没有被保全的证据，无法被恢复，而一颗被扔掉、被清洗或被修理过的失效紧固件，可能带走了弄清发生了什么的唯一机会。理解这一点的一方，在失效现场的行动，与不理解的一方截然不同。</p>"
       }
     },
@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of claims and failure investigation: warranty and claim terms in purchase contracts, fracture surface analysis and liability, and batch traceability against mill test certificates.</p><ul><li><a href=\"/en/industry/purchase-contract-warranty-claim-terms-fastener-2026/\">Warranty and claim terms in fastener purchase contracts</a></li><li><a href=\"/en/industry/fastener-failure-analysis-fracture-surface-liability-2026/\">Fastener failure analysis, fracture surfaces and liability</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">Batch traceability and mill test certificate consistency</a></li></ul>",
         "zh": "<p>以下文章涵盖索赔与失效调查的相关内容：采购合同中的质保与索赔条款、断口分析与责任，以及批次追溯与材质检验证书的一致性。</p><ul><li><a href=\"/en/industry/purchase-contract-warranty-claim-terms-fastener-2026/\">紧固件采购合同中的质保与索赔条款</a></li><li><a href=\"/en/industry/fastener-failure-analysis-fracture-surface-liability-2026/\">紧固件失效分析、断口与责任</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯与材质检验证书一致性</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What should a buyer do immediately after discovering a failed fastener to preserve evidence for a claim?",
+            "zh": "发现紧固件失效后，买方应立即采取什么措施来保存索赔证据？",
+            "es": "¿Qué debe hacer un comprador inmediatamente después de descubrir un sujetador fallido para preservar la evidencia de una reclamación?",
+            "fr": "Que doit faire un acheteur immédiatement après la découverte d'un élément de fixation défaillant pour préserver les preuves d'une réclamation ?",
+            "pt": "O que um comprador deve fazer imediatamente após descobrir um fixador com falha para preservar evidências de uma reclamação?",
+            "ar": "ماذا يجب أن يفعل المشتري فور اكتشاف مثبت فاشل للحفاظ على الأدلة للمطالبة؟",
+            "ru": "Что должен сделать покупатель сразу после обнаружения неисправного крепежа для сохранения доказательств по претензии?",
+            "ja": "故障したファスナーを発見した直後に、請求の証拠を保存するためにバイヤーは何をすべきですか？",
+            "de": "Was sollte ein Käufer unmittelbar nach der Entdeckung eines defekten Verbindungselements tun, um Beweise für eine Garantieanspruch zu sichern?",
+            "hi": "दावा के लिए सबूत सुरक्षित रखने के लिए खरीदार को दोषपूर्ण फास्टनर की खोज के तुरंत बाद क्या करना चाहिए?"
+          },
+          "a": {
+            "en": "Photograph the failure in place from several angles with a reference scale before moving anything and record the location and connection details. The failed fastener itself is the most important piece of evidence and actions in the first hours often decide what can be learned.",
+            "zh": "在移动任何东西之前，从多个角度用参考比例尺拍摄现场失效照片，并记录位置和连接细节。失效的紧固件本身是最重要的证据，第一小时内的行动往往决定能获得什么信息。",
+            "es": "Fotografíe la falla en su lugar desde varios ángulos con una escala de referencia antes de mover nada y registre la ubicación y los detalles de la conexión. El sujetador fallido en sí es la pieza de evidencia más importante y las acciones en las primeras horas a menudo deciden lo que se puede aprender.",
+            "fr": "Photographiez la défaillance sur place sous plusieurs angles avec une échelle de référence avant de déplacer quoi que ce soit et notez l'emplacement et les détails de la connexion. L'élément de fixation défaillant lui-même est la pièce de preuve la plus importante et les actions dans les premières heures décident souvent de ce qui peut être appris.",
+            "pt": "Fotografe a falha no local em vários ângulos com uma escala de referência antes de mover qualquer coisa e registre a localização e os detalhes da conexão. O próprio fixador com falha é a peça de evidência mais importante e as ações nas primeiras horas frequentemente decidem o que pode ser aprendido.",
+            "ar": "التقط صورًا للفشل في مكانه من عدة زوايا مع مقياس مرجعي قبل تحريك أي شيء وسجل الموقع وتفاصيل الاتصال. المثبت الفاشل نفسه هو أهم قطعة دليل وغالبًا ما تحدد الإجراءات في الساعات الأولى ما يمكن تعلمه.",
+            "ru": "Сфотографируйте отказ на месте с нескольких ракурсов с эталонной шкалой, прежде чем что-либо перемещать, и запишите местоположение и детали соединения. Сам неисправный крепеж — самая важная улика, и действия в первые часы часто определяют, что можно узнать.",
+            "ja": "何かを動かす前に、参照スケールを使って複数の角度からその場で故障を撮影し、場所と接続の詳細を記録します。故障したファスナー自体が最も重要な証拠であり、最初の数時間の行動が何を学べるかを決めることが多いです。",
+            "de": "Fotografieren Sie den Ausfall an Ort und Stelle aus mehreren Winkeln mit einer Referenzskala, bevor Sie etwas bewegen, und dokumentieren Sie den Standort und die Verbindungsdetails. Das defekte Verbindungselement selbst ist das wichtigste Beweisstück und die Maßnahmen in den ersten Stunden entscheiden oft darüber, was gelernt werden kann.",
+            "hi": "कुछ भी हिलाने से पहले कई कोणों से संदर्भ पैमाने के साथ विफलता की तस्वीरें लें और स्थान तथा कनेक्शन विवरण रिकॉर्ड करें। विफल फास्टनर स्वयं सबसे महत्वपूर्ण साक्ष्य है और पहले घंटों की कार्रवाई अक्सर यह तय करती है कि क्या सीखा जा सकता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "How can a buyer link a failed fastener to its specific batch and certificate?",
+            "zh": "买方如何将失效紧固件与其特定批次和证书关联起来？",
+            "es": "¿Cómo puede un comprador vincular un sujetador fallido con su lote y certificado específicos?",
+            "fr": "Comment un acheteur peut-il relier un élément de fixation défaillant à son lot et certificat spécifiques ?",
+            "pt": "Como um comprador pode vincular um fixador com falha ao seu lote e certificado específicos?",
+            "ar": "كيف يمكن للمشتري ربط مثبت فاشل بدفعته وشهادته المحددة؟",
+            "ru": "Как покупатель может связать неисправный крепеж с конкретной партией и сертификатом?",
+            "ja": "バイヤーは故障したファスナーを特定のバッチと証明書にどのようにリンクできますか？",
+            "de": "Wie kann ein Käufer ein defektes Verbindungselement mit seinem spezifischen Los und Zertifikat verknüpfen?",
+            "hi": "खरीदार दोषपूर्ण फास्टनर को उसके विशिष्ट बैच और प्रमाणपत्र से कैसे जोड़ सकता है?"
+          },
+          "a": {
+            "en": "Identify the batch using head markings that show manufacturer and grade, then match it to the mill test certificate supplied with the order. The link between the failed item, its batch and the certificate makes the claim specific.",
+            "zh": "使用显示制造商和等级的头部标记识别批次，然后将其与订单附带的工厂测试证书匹配。失效项目、其批次和证书之间的联系使索赔具体化。",
+            "es": "Identifique el lote mediante marcas en la cabeza que muestran el fabricante y el grado, luego emparejelo con el certificado de prueba del molino suministrado con el pedido. El vínculo entre el artículo fallido, su lote y el certificado hace que la reclamación sea específica.",
+            "fr": "Identifiez le lot à l'aide des marquages sur la tête indiquant le fabricant et la nuance, puis associez-le au certificat d'essai du laminoir fourni avec la commande. Le lien entre l'élément défaillant, son lot et le certificat rend la réclamation spécifique.",
+            "pt": "Identifique o lote usando marcas na cabeça que mostram o fabricante e o grau, depois combine com o certificado de teste do laminador fornecido com o pedido. A ligação entre o item com falha, seu lote e o certificado torna a reclamação específica.",
+            "ar": "حدد الدفعة باستخدام العلامات على الرأس التي تظهر الشركة المصنعة والدرجة، ثم طابقها مع شهادة اختبار المطحنة المقدمة مع الطلب. الرابط بين العنصر الفاشل ودفعته والشهادة يجعل المطالبة محددة.",
+            "ru": "Определите партию по маркировке на головке, указывающей производителя и класс, затем сопоставьте с сертификатом испытаний завода, поставленным с заказом. Связь между отказавшим изделием, его партией и сертификатом делает претензию конкретной.",
+            "ja": "メーカーとグレードを示すヘッドマークを使用してバッチを特定し、注文に付属のミルテスト証明書と一致させます。故障したアイテム、そのバッチと証明書の間のリンクが請求を具体的にします。",
+            "de": "Identifizieren Sie das Los anhand von Kopfmarkierungen, die Hersteller und Güteklasse angeben, und gleichen Sie es dann mit dem Werksprüfzeugnis ab, das mit der Bestellung geliefert wurde. Die Verbindung zwischen dem defekten Teil, seinem Los und dem Zertifikat macht den Anspruch spezifisch.",
+            "hi": "निर्माता और ग्रेड दिखाने वाले हेड मार्किंग का उपयोग करके बैच की पहचान करें, फिर इसे ऑर्डर के साथ आपूर्ति किए गए मिल टेस्ट सर्टिफिकेट से मिलाएं। विफल आइटम, इसके बैच और प्रमाणपत्र के बीच की कड़ी दावे को विशिष्ट बनाती है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What records should a buyer maintain regarding installation to support warranty claims?",
+            "zh": "买方应保留哪些有关安装的记录以支持保修索赔？",
+            "es": "¿Qué registros debe mantener un comprador sobre la instalación para respaldar las reclamaciones de garantía?",
+            "fr": "Quels registres un acheteur doit-il conserver concernant l'installation pour étayer les réclamations de garantie ?",
+            "pt": "Quais registros um comprador deve manter sobre a instalação para apoiar reclamações de garantia?",
+            "ar": "ما السجلات التي يجب على المشتري الاحتفاظ بها بشأن التركيب لدعم مطالبات الضمان؟",
+            "ru": "Какие записи должен вести покупатель об установке для поддержки гарантийных претензий?",
+            "ja": "保証請求をサポートするために、バイヤーは設置に関するどのような記録を保持する必要がありますか？",
+            "de": "Welche Aufzeichnungen sollte ein Käufer über die Installation führen, um Garantieansprüche zu unterstützen?",
+            "hi": "वारंटी दावों का समर्थन करने के लिए खरीदार को इंस्टॉलेशन के संबंध में कौन से रिकॉर्ड रखने चाहिए?"
+          },
+          "a": {
+            "en": "Record who installed the fastener, when, with what tools and by what procedure, plus the loads and conditions it experienced in use. Most fastener failures involve installation and use conditions at least as much as manufacturing.",
+            "zh": "记录谁安装了紧固件、何时安装、使用什么工具和什么程序，以及它在使用中经历的载荷和条件。大多数紧固件失效涉及安装和使用条件，至少与制造一样多。",
+            "es": "Registre quién instaló el sujetador, cuándo, con qué herramientas y mediante qué procedimiento, además de las cargas y condiciones que experimentó en uso. La mayoría de las fallas de sujetadores involucran condiciones de instalación y uso al menos tanto como la fabricación.",
+            "fr": "Enregistrez qui a installé l'élément de fixation, quand, avec quels outils et selon quelle procédure, ainsi que les charges et conditions qu'il a subies en utilisation. La plupart des défaillances d'éléments de fixation impliquent les conditions d'installation et d'utilisation au moins autant que la fabrication.",
+            "pt": "Registre quem instalou o fixador, quando, com quais ferramentas e por qual procedimento, além das cargas e condições que ele experimentou em uso. A maioria das falhas de fixadores envolve condições de instalação e uso pelo menos tanto quanto a fabricação.",
+            "ar": "سجل من قام بتركيب المثبت، ومتى، وبأي أدوات وبأي إجراء، بالإضافة إلى الأحمال والظروف التي تعرض لها أثناء الاستخدام. تشمل معظم حالات فشل المثبتات ظروف التركيب والاستخدام على الأقل بقدر التصنيع.",
+            "ru": "Записывайте, кто установил крепеж, когда, какими инструментами и по какой процедуре, а также нагрузки и условия эксплуатации. Большинство отказов крепежа связаны с условиями установки и эксплуатации не меньше, чем с изготовлением.",
+            "ja": "誰がファスナーを取り付けたか、いつ、どのような工具と手順で取り付けたか、使用中に経験した荷重と条件を記録します。ほとんどのファスナー故障は、製造と同じくらい設置と使用条件に関係しています。",
+            "de": "Dokumentieren Sie, wer das Verbindungselement installiert hat, wann, mit welchen Werkzeugen und nach welchem Verfahren sowie die Lasten und Bedingungen, denen es im Einsatz ausgesetzt war. Die meisten Ausfälle von Verbindungselementen betreffen Installations- und Nutzungsbedingungen mindestens so sehr wie die Herstellung.",
+            "hi": "रिकॉर्ड करें कि किसने फास्टनर लगाया, कब, किस उपकरण और किस प्रक्रिया से, साथ ही उपयोग में अनुभव किए गए लोड और स्थितियां। अधिकांश फास्टनर विफलताओं में स्थापना और उपयोग की स्थितियां विनिर्माण जितनी ही शामिल होती हैं।"
+          }
+        }
+      ]
     }
   ]
 }

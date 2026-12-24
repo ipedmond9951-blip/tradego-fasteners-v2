@@ -154,7 +154,87 @@
       "body": {
         "en": "<p>The articles below cover related aspects of marking and identification: the bolt grade markings guide, how to identify and verify counterfeit fasteners on import, and batch traceability against mill test certificates.</p><ul><li><a href=\"/en/industry/bolt-grade-markings-guide/\">Bolt grade markings guide</a></li><li><a href=\"/en/industry/anti-counterfeit-fastener-import-verification-africa-2026/\">Anti-counterfeit fastener verification for Africa imports</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">Batch traceability and mill test certificate consistency</a></li></ul>",
         "zh": "<p>以下文章涵盖标记与识别的相关内容：螺栓等级标记指南、如何在进口时识别并核实伪造紧固件，以及批次追溯与材质检验证书的一致性。</p><ul><li><a href=\"/en/industry/bolt-grade-markings-guide/\">螺栓等级标记指南</a></li><li><a href=\"/en/industry/anti-counterfeit-fastener-import-verification-africa-2026/\">非洲进口紧固件防假冒识别与验证</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯与材质检验证书一致性</a></li></ul>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Can a bolt head mark confirm the grade by itself?",
+            "zh": "螺栓头标记能否自行确定等级？",
+            "es": "¿Puede una marca en la cabeza de un perno confirmar la calidad por sí sola?",
+            "fr": "Une marque de tête de boulon peut-elle confirmer à elle seule la qualité ?",
+            "pt": "Uma marca na cabeça do parafuso pode confirmar a classificação por si só?",
+            "ar": "هل يمكن لعلامة رأس المزلاج تأكيد الدرجة بنفسها؟",
+            "ru": "Может ли отметка на головке болта сама по себе подтвердить класс?",
+            "ja": "ボルトのヘッドマークだけでグレードが確認できますか？",
+            "de": "Kann eine Schraubenkopfmarkierung allein die Güte bestätigen?",
+            "hi": "क्या बोल्ट हेड मार्क स्वयं ग्रेड की पुष्टि कर सकता है?"
+          },
+          "a": {
+            "en": "Use the head mark as an identification clue, then check it against the purchase specification and supporting records.",
+            "zh": "以头部标记作为识别线索，然后对照采购说明书和支持记录进行核对。",
+            "es": "Utilice la marca de la cabeza como pista de identificación, luego verifíquela con las especificaciones de compra y los registros de respaldo.",
+            "fr": "Utilisez la marque de tête comme indice d'identification, puis comparez-la aux spécifications d'achat et aux documents justificatifs.",
+            "pt": "Use a marca na cabeça como uma pista de identificação e, em seguida, compare-a com a especificação de compra e os registros de apoio.",
+            "ar": "استخدم علامة الرأس كدليل تعريف، ثم قم بمقارنتها بمواصفات الشراء والسجلات الداعمة.",
+            "ru": "Используйте маркировку на головке как идентификационный ключ, затем сверьте ее со спецификацией покупки и подтверждающими записями.",
+            "ja": "ヘッドマークを識別の手がかりとして、購入仕様書や裏付け記録と照合してください。",
+            "de": "Verwenden Sie die Kopfmarkierung als Anhaltspunkt zur Identifizierung und vergleichen Sie sie dann mit der Kaufspezifikation und den Begleitunterlagen.",
+            "hi": "पहचान सुराग के रूप में हेड मार्क का उपयोग करें, फिर इसे खरीद विनिर्देश और सहायक रिकॉर्ड के विरुद्ध जांचें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What should I compare when receiving marked bolts?",
+            "zh": "收到标记螺栓时应该比较什么？",
+            "es": "¿Qué debo comparar al recibir pernos marcados?",
+            "fr": "Que dois-je comparer lorsque je reçois des boulons marqués ?",
+            "pt": "O que devo comparar ao receber parafusos marcados?",
+            "ar": "ما الذي يجب علي مقارنته عند استلام البراغي المميزة؟",
+            "ru": "Что следует сравнить при получении маркированных болтов?",
+            "ja": "マーク付きボルトを受け取った場合、何を比較すればよいですか?",
+            "de": "Was muss ich vergleichen, wenn ich gekennzeichnete Schrauben erhalte?",
+            "hi": "चिह्नित बोल्ट प्राप्त करते समय मुझे क्या तुलना करनी चाहिए?"
+          },
+          "a": {
+            "en": "Compare the markings and product identity with the order, lot information and mill test certificate.",
+            "zh": "将标记和产品标识与订单、批次信息和工厂测试证书进行比较。",
+            "es": "Compare las marcas y la identidad del producto con el pedido, la información del lote y el certificado de prueba de fábrica.",
+            "fr": "Comparez les marquages ​​et l'identité du produit avec la commande, les informations sur le lot et le certificat de test en usine.",
+            "pt": "Compare as marcações e a identidade do produto com o pedido, informações do lote e certificado de teste do moinho.",
+            "ar": "قارن العلامات وهوية المنتج مع الطلب ومعلومات الدفعة وشهادة اختبار المطحنة.",
+            "ru": "Сравните маркировку и идентичность изделия с заказом, информацией о партии и сертификатом заводских испытаний.",
+            "ja": "マーキングおよび製品の同一性を注文、ロット情報および工場試験証明書と比較します。",
+            "de": "Vergleichen Sie die Markierungen und die Produktidentität mit der Bestellung, den Chargeninformationen und dem Werkstestzertifikat.",
+            "hi": "ऑर्डर, लॉट जानकारी और मिल परीक्षण प्रमाणपत्र के साथ चिह्नों और उत्पाद पहचान की तुलना करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What should I do when a mark and certificate disagree?",
+            "zh": "标志与证书不一致时怎么办？",
+            "es": "¿Qué debo hacer cuando una marca y un certificado no coinciden?",
+            "fr": "Que dois-je faire en cas de désaccord entre une marque et un certificat ?",
+            "pt": "O que devo fazer quando uma marca e um certificado discordam?",
+            "ar": "ماذا يجب أن أفعل عندما تختلف العلامة والشهادة؟",
+            "ru": "Что делать, если знак и сертификат не совпадают?",
+            "ja": "マークと証明書が一致しない場合はどうすればよいですか?",
+            "de": "Was soll ich tun, wenn Note und Zertifikat nicht übereinstimmen?",
+            "hi": "जब कोई चिह्न और प्रमाणपत्र असहमत हो तो मुझे क्या करना चाहिए?"
+          },
+          "a": {
+            "en": "Quarantine the mismatch for review and resolve the identity against the order and traceability records before use.",
+            "zh": "在使用前隔离不匹配项以供审查并根据订单和可追溯性记录解决身份问题。",
+            "es": "Poner en cuarentena la discrepancia para su revisión y resolver la identidad con los registros de pedido y trazabilidad antes de su uso.",
+            "fr": "Mettre en quarantaine l'inadéquation pour examen et résoudre l'identité par rapport aux enregistrements de commande et de traçabilité avant utilisation.",
+            "pt": "Coloque em quarentena a incompatibilidade para revisar e resolver a identidade em relação aos registros de pedido e rastreabilidade antes do uso.",
+            "ar": "قم بعزل عدم التطابق للمراجعة وحل الهوية مقابل سجلات الطلب وإمكانية التتبع قبل الاستخدام.",
+            "ru": "Поместить несоответствие в карантин для проверки и устранить идентичность по записям заказа и отслеживания перед использованием.",
+            "ja": "レビューのために不一致を隔離し、使用前に注文およびトレーサビリティ記録と照合して ID を解決します。",
+            "de": "Isolieren Sie die Nichtübereinstimmung zur Überprüfung und klären Sie die Identität anhand der Bestell- und Rückverfolgbarkeitsdatensätze vor der Verwendung.",
+            "hi": "बेमेल को समीक्षा के लिए अलग रखें और उपयोग से पहले ऑर्डर और ट्रैसेबिलिटी रिकॉर्ड के विरुद्ध पहचान का समाधान करें।"
+          }
+        }
+      ]
     }
   ]
 }

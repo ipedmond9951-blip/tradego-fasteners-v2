@@ -3,7 +3,7 @@
   "category": "Quality Guide",
   "region": "africa",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "readTime": 10,
   "image": "/images/articles/africa-industrial-1.jpg",
   "imageAlt": {
@@ -80,7 +80,7 @@
         "zh": "闭环是一个可以被核查的说法"
       },
       "body": {
-        "en": "<p>Every supplier says it handles problems. Few can show it. When a delivery goes wrong, the supplier replies with a report, usually called an 8D or a corrective and preventive action report, and abbreviated CAPA. The report arrives, the buyer reads it, and the matter is declared closed. Months later the same defect turns up again, in another lot, with a new report that reads almost the same as the last.</p><p>The report is not the problem. A report is only a document, and documents can be written to satisfy a reader rather than to fix a cause. What matters is whether the loop actually closed: whether the problem was described precisely, contained, traced to a cause that the evidence supports, corrected in a way that removes that cause, shown to work, and prevented from recurring elsewhere. Each of those steps leaves evidence, and an audit is the occasion to look for it.</p><p>This guide is for a buyer or auditor who receives these reports and must decide whether to believe them. It covers how a problem should be described, the difference between temporary and permanent measures, how root cause is judged using the five factors of people, machine, material, method and environment together with measurement, what evidence shows that a fix worked, how recurrence and wider spread are handled, and how to recognise a template report that has been filled in to close a case.</p><p>It gives no statistical values and no day counts for response times. Those belong in the agreement between you and your supplier, and a number copied from an article suits nobody. What it offers is a way of reading a report and of asking for the evidence behind it. Our failure analysis guide explains how to protect samples when a failure occurs, and this guide picks up when the supplier answers.</p>",
+        "en": "<p>CAPA and 8D closed-loop audit is the test of whether a supplier problem-handling process is real, because every supplier says it handles problems and few can show it. Few can show it. When a delivery goes wrong, the supplier replies with a report, usually called an 8D or a corrective and preventive action report, and abbreviated CAPA. The report arrives, the buyer reads it, and the matter is declared closed. Months later the same defect turns up again, in another lot, with a new report that reads almost the same as the last. Effective corrective reports trace thread, coating, or hardness defects on bolts, screws, and nuts back to the exact furnace or die batch.</p><p>The report is not the problem. A report is only a document, and documents can be written to satisfy a reader rather than to fix a cause. What matters is whether the loop actually closed: whether the problem was described precisely, contained, traced to a cause that the evidence supports, corrected in a way that removes that cause, shown to work, and prevented from recurring elsewhere. Each of those steps leaves evidence, and an audit is the occasion to look for it.</p><p>This guide is for a buyer or auditor who receives these reports and must decide whether to believe them. It covers how a problem should be described, the difference between temporary and permanent measures, how root cause is judged using the five factors of people, machine, material, method and environment together with measurement, what evidence shows that a fix worked, how recurrence and wider spread are handled, and how to recognise a template report that has been filled in to close a case.</p><p>It gives no statistical values and no day counts for response times. Those belong in the agreement between you and your supplier, and a number copied from an article suits nobody. What it offers is a way of reading a report and of asking for the evidence behind it. Our failure analysis guide explains how to protect samples when a failure occurs, and this guide picks up when the supplier answers.</p>",
         "zh": "<p>每一家供应商都说自己会处理问题，很少有人能证明。当一次交货出了问题，供应商用一份报告回复，通常称为 8D 或纠正与预防措施报告，缩写为 CAPA。报告到了，采购方读完，事情被宣布结案。几个月后，同样的缺陷又出现在另一个批次中，附带一份读起来与上一份几乎一样的新报告。</p><p>问题不在报告本身。报告只是一份文件，而文件可以是为了让读者满意而写，而不是为了解决原因。重要的是，闭环是否真的闭合了：问题是否被精确描述、被围堵、被追溯到证据所支持的原因、以一种消除该原因的方式被纠正、被证明有效，并被阻止在其他地方重现。每一步都会留下证据，而审核就是去寻找它的机会。</p><p>本文写给收到这类报告、必须决定是否相信它们的采购方或审核员。内容涵盖如何描述问题、临时措施与永久措施的区别、如何用人、机、料、法、环五个因素再加测量来判断根本原因、什么证据表明纠正措施有效、复发与横向展开如何处理，以及如何识别为了结案而填写的模板式报告。</p><p>本文不给出统计数值，也不给出响应时间的天数。这些属于您与供应商之间的约定，从文章里抄来的数字对谁都不合适。本文提供的是阅读报告以及索要其背后证据的方法。我们的失效分析指南说明了失效发生时如何保护样品，而本文从供应商作出答复时开始。</p>"
       }
     },
@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>When a buyer reports a problem, we start from the records: the lot number on the carton, the mill test certificate, the dimensional inspection report and the production record we hold. We describe what we found as observations first and conclusions second, say which steps were in our own production and which were done by a partner, and tell you what we do not yet know. We support independent laboratory examination and a sample protocol agreed by both sides.</p><p>We do not give statistical values or time limits in this article, because those belong in the agreement between the parties. We do not treat a report as a replacement for evidence, and we do not close a case until the later lots have been looked at. We do not promise shipping dates, and we do not give prices in articles.</p><p>If you are setting up a supplier audit, a short brief helps us prepare:</p><ul><li>the product and lots concerned;</li><li>the form of report you expect;</li><li>the evidence you wish to see: records, later lot data, floor documents;</li><li>whether a visit or a joint review is wanted.</li></ul><p>Send it with your enquiry and we will confirm what we can show.</p>",
+        "en": "<p>When a buyer reports a problem, we start from the records: the lot number on the carton, the mill test certificate, the dimensional inspection report and the production record we hold. We describe what we found as observations first and conclusions second, say which steps were in our own production and which were done by a partner, and tell you what we do not yet know. We support independent laboratory examination and a sample protocol agreed by both sides.</p><p>We do not give statistical values or time limits in this article, because those belong in the agreement between the parties. We do not treat a report as a replacement for evidence, and we do not close a case until the later lots have been looked at. We do not promise shipping dates, and we do not give prices in articles.</p><p>If you are setting up a supplier audit, a short brief helps us prepare:</p><ul><li>the product and lots concerned;</li><li>the form of report you expect;</li><li>the evidence you wish to see: records, later lot data, floor documents;</li><li>whether a visit or a joint review is wanted.</li></ul><p>Send it with your enquiry and we will confirm what we can show.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>当买方反映问题时，我们从记录入手：纸箱上的批号、材质证明书、尺寸检验报告以及我们持有的生产记录。我们先把所发现的内容作为观察结果来描述，其次才是结论，说明哪些工序在我们自己的生产中完成、哪些由合作方完成，并告诉您我们尚不知道什么。我们支持独立实验室检验，以及双方商定的样品规程。</p><p>本文不给出统计数值或时限，因为这些属于双方之间的约定。我们不把报告当作证据的替代品，在查看过后续批次之前，我们不结案。我们不承诺出货日期，也不在文章中给出价格。</p><p>如果您正在筹划供应商审核，一份简短的说明有助于我们做好准备：</p><ul><li>涉及的产品和批次；</li><li>您期望的报告形式；</li><li>您希望看到的证据：记录、后续批次数据、车间文件；</li><li>是否需要访问或联合评审。</li></ul><p>把它与您的询价一起发给我们，我们会确认可以展示什么。</p>"
       }
     },
@@ -157,9 +157,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-failure-analysis-fracture-surface-liability-2026/\">failure analysis and liability guide</a>, the <a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">line change and subcontracting detection guide</a> and the <a href=\"/en/industry/fastener-supplier-verification-checklist/\">supplier verification checklist</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-failure-analysis-fracture-surface-liability-2026/\">failure analysis and liability guide</a>, the <a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">line change and subcontracting detection guide</a> and the <a href=\"/en/industry/fastener-supplier-verification-checklist/\">supplier verification checklist</a>.</p><p>On the RFQ, <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) are the specifications behind the sizes discussed here, and TradeGo supplies both from its own production with a mill test certificate and dimensional report for each lot.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-failure-analysis-fracture-surface-liability-2026/\">失效分析与责任界定指南</a>、<a href=\"/en/industry/supplier-line-change-subcontracting-detection-2026/\">换线与外协识别指南</a>以及<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核实清单</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What method ensures the problem description in an 8D report is precise enough for effective corrective action?",
+            "zh": "什么方法确保8D报告中的问题描述足够精确以采取有效的纠正措施？",
+            "es": "¿Qué método asegura que la descripción del problema en un informe 8D sea lo suficientemente precisa para una acción correctiva efectiva?",
+            "fr": "Quelle méthode garantit que la description du problème dans un rapport 8D soit suffisamment précise pour une action corrective efficace ?",
+            "pt": "Que método garante que a descrição do problema em um relatório 8D seja precisa o suficiente para uma ação corretiva eficaz?",
+            "ar": "ما هي الطريقة التي تضمن أن وصف المشكلة في تقرير 8D دقيق بما يكفي لاتخاذ إجراء تصحيحي فعال؟",
+            "ru": "Какой метод гарантирует, что описание проблемы в отчете 8D достаточно точное для эффективных корректирующих действий?",
+            "ja": "8Dレポートの問題記述が効果的な是正措置に十分正確であることを保証する方法は何ですか？",
+            "de": "Welche Methode stellt sicher, dass die Problembeschreibung in einem 8D-Bericht präzise genug für wirksame Korrekturmaßnahmen ist?",
+            "hi": "कौन सी विधि सुनिश्चित करती है कि 8D रिपोर्ट में समस्या का विवरण प्रभावी सुधारात्मक कार्रवाई के लिए पर्याप्त सटीक है?"
+          },
+          "a": {
+            "en": "Use the 5W2H method to answer the seven questions covering what is wrong, where it was found, and the standard or drawing departed from.",
+            "zh": "使用5W2H方法回答七个问题，包括出了什么问题、在哪里发现的以及偏离的标准或图纸。",
+            "es": "Utilice el método 5W2H para responder las siete preguntas que cubren qué está mal, dónde se encontró y el estándar o dibujo del que se apartó.",
+            "fr": "Utilisez la méthode 5W2H pour répondre aux sept questions couvrant ce qui ne va pas, où cela a été trouvé et la norme ou le dessin dont il s'écarte.",
+            "pt": "Use o método 5W2H para responder às sete perguntas que cobrem o que está errado, onde foi encontrado e o padrão ou desenho do qual se afastou.",
+            "ar": "استخدم طريقة 5W2H للإجابة على الأسئلة السبعة التي تغطي ما هو الخطأ وأين تم العثور عليه والمعيار أو الرسم الذي انحرف عنه.",
+            "ru": "Используйте метод 5W2H, чтобы ответить на семь вопросов, охватывающих, что не так, где это было обнаружено и от какого стандарта или чертежа отклонились.",
+            "ja": "5W2H法を使用して、何が間違っているか、どこで見つかったか、どの基準や図面から逸脱したかをカバーする7つの質問に答えてください。",
+            "de": "Verwenden Sie die 5W2H-Methode, um die sieben Fragen zu beantworten, die abdecken, was falsch ist, wo es gefunden wurde und von welcher Norm oder Zeichnung abgewichen wurde.",
+            "hi": "5W2H विधि का उपयोग करके सात प्रश्नों के उत्तर दें जो यह कवर करते हैं कि क्या गलत है, यह कहां पाया गया और किस मानक या ड्राइंग से विचलित हुआ।"
+          }
+        },
+        {
+          "q": {
+            "en": "How does a buyer distinguish temporary containment from permanent corrective actions in a supplier's 8D report?",
+            "zh": "买家如何在供应商的8D报告中区分临时遏制措施和永久纠正措施？",
+            "es": "¿Cómo distingue un comprador entre la contención temporal y las acciones correctivas permanentes en el informe 8D de un proveedor?",
+            "fr": "Comment un acheteur distingue-t-il la contention temporaire des actions correctives permanentes dans le rapport 8D d'un fournisseur ?",
+            "pt": "Como um comprador distingue entre contenção temporária e ações corretivas permanentes no relatório 8D de um fornecedor?",
+            "ar": "كيف يميز المشتري بين الاحتواء المؤقت والإجراءات التصحيحية الدائمة في تقرير 8D للمورد؟",
+            "ru": "Как покупатель различает временное сдерживание и постоянные корректирующие действия в отчете 8D поставщика?",
+            "ja": "バイヤーはサプライヤーの8Dレポートで一時的な封じ込めと永続的な是正措置をどのように区別しますか？",
+            "de": "Wie unterscheidet ein Käufer zwischen vorübergehender Eindämmung und dauerhaften Korrekturmaßnahmen in einem 8D-Bericht eines Lieferanten?",
+            "hi": "खरीदार आपूर्तिकर्ता की 8D रिपोर्ट में अस्थायी रोकथाम को स्थायी सुधारात्मक कार्रवाई से कैसे अलग करता है?"
+          },
+          "a": {
+            "en": "Containment protects the customer while the cause is sought; permanent actions remove the root cause so the defect does not recur.",
+            "zh": "遏制措施在寻找原因期间保护客户；永久措施消除根本原因，使缺陷不再复发。",
+            "es": "La contención protege al cliente mientras se busca la causa; las acciones permanentes eliminan la causa raíz para que el defecto no recurra.",
+            "fr": "La contention protège le client pendant que la cause est recherchée ; les actions permanentes éliminent la cause racine pour que le défaut ne réapparaisse pas.",
+            "pt": "A contenção protege o cliente enquanto a causa é buscada; as ações permanentes removem a causa raiz para que o defeito não recorra.",
+            "ar": "يحمي الاحتواء العميل أثناء البحث عن السبب؛ الإجراءات الدائمة تزيل السبب الجذري حتى لا يتكرر العيب.",
+            "ru": "Сдерживание защищает клиента, пока ищется причина; постоянные действия устраняют коренную причину, чтобы дефект не повторялся.",
+            "ja": "封じ込めは原因が特定される間顧客を保護します。永続的な措置は根本原因を除去して欠陥が再発しないようにします。",
+            "de": "Eindämmung schützt den Kunden, während die Ursache gesucht wird; permanente Maßnahmen beseitigen die Grundursache, damit der Fehler nicht wieder auftritt.",
+            "hi": "रोकथाम ग्राहक की सुरक्षा करती है जबकि कारण की तलाश की जाती है; स्थायी कार्रवाई मूल कारण को हटाती है ताकि दोष दोबारा न हो।"
+          }
+        },
+        {
+          "q": {
+            "en": "What evidence verifies that corrective actions in an 8D report are effective?",
+            "zh": "什么证据可以验证8D报告中的纠正措施是有效的？",
+            "es": "¿Qué evidencia verifica que las acciones correctivas en un informe 8D son efectivas?",
+            "fr": "Quelle preuve vérifie que les actions correctives dans un rapport 8D sont efficaces ?",
+            "pt": "Que evidência verifica que as ações corretivas em um relatório 8D são eficazes?",
+            "ar": "ما هي الأدلة التي تثبت أن الإجراءات التصحيحية في تقرير 8D فعالة؟",
+            "ru": "Какие доказательства подтверждают, что корректирующие действия в отчете 8D эффективны?",
+            "ja": "8Dレポートの是正措置が効果的であることを検証する証拠は何ですか？",
+            "de": "Welche Belege verifizieren, dass Korrekturmaßnahmen in einem 8D-Bericht wirksam sind?",
+            "hi": "कौन से सबूत 8D रिपोर्ट में सुधारात्मक कार्रवाई प्रभावी होने की पुष्टि करते हैं?"
+          },
+          "a": {
+            "en": "Production records after the change showing the defect did not recur, covering enough output and time to be meaningful.",
+            "zh": "变更后的生产记录显示缺陷未再发生，涵盖足够产量和时间以具有意义。",
+            "es": "Registros de producción después del cambio que muestran que el defecto no recurrió, cubriendo suficiente producción y tiempo para ser significativos.",
+            "fr": "Registres de production après le changement montrant que le défaut n'a pas réapparu, couvrant une production et un temps suffisants pour être significatifs.",
+            "pt": "Registros de produção após a mudança mostrando que o defeito não recorreu, cobrindo produção e tempo suficientes para serem significativos.",
+            "ar": "سجلات الإنتاج بعد التغيير تظهر أن العيب لم يتكرر، وتغطي إنتاجًا ووقتًا كافيين لتكون ذات معنى.",
+            "ru": "Производственные записи после изменения, показывающие, что дефект не повторился, охватывающие достаточный объем выпуска и время.",
+            "ja": "変更後の生産記録で欠陥が再発しなかったことを示し、十分な生産量と時間をカバーするもの。",
+            "de": "Produktionsaufzeichnungen nach der Änderung, die zeigen, dass der Fehler nicht wieder auftrat und ausreichend Ausstoß und Zeit abdecken.",
+            "hi": "परिवर्तन के बाद के उत्पादन रिकॉर्ड दिखाते हैं कि दोष दोबारा नहीं हुआ, पर्याप्त उत्पादन और समय को कवर करते हुए।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

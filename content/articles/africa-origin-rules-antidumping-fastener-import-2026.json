@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On origin, our position is plain. We describe the goods as they are, we name the country of origin once and consistently across the invoice, the packing list and the other documents, and we can describe the production route when a buyer or an authority asks for it. We do not teach under-declaration. We do not change origin. We do not issue documents that say something other than the facts, and we do not advise buyers to move goods between routes in order to avoid a measure.</p><p>We do not give legal advice, we do not quote duty rates, and we do not predict how an investigation will end. Your customs broker and the importing authority are the sources for those.</p><p>What we can do is help you prepare. Before an order, tell us the product, standard, material and the destination, and we will set out the description we would use on each document and the records we can provide. If an investigation is under way, tell us what you have been asked, and we will supply the production information that is ours to supply.</p><p>A clear, accurate document chain protects both of us. It is simple to keep from the start and expensive to repair later.</p>",
+        "en": "<p>On origin, our position is plain. We describe the goods as they are, we name the country of origin once and consistently across the invoice, the packing list and the other documents, and we can describe the production route when a buyer or an authority asks for it. We do not teach under-declaration. We do not change origin. We do not issue documents that say something other than the facts, and we do not advise buyers to move goods between routes in order to avoid a measure.</p><p>We do not give legal advice, we do not quote duty rates, and we do not predict how an investigation will end. Your customs broker and the importing authority are the sources for those.</p><p>What we can do is help you prepare. Before an order, tell us the product, standard, material and the destination, and we will set out the description we would use on each document and the records we can provide. If an investigation is under way, tell us what you have been asked, and we will supply the production information that is ours to supply.</p><p>A clear, accurate document chain protects both of us. It is simple to keep from the start and expensive to repair later.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在原产地问题上，我们的立场很明确。我们如实描述货物，在发票、装箱单和其他单证上只写一次原产国并保持一致，在买方或主管机关要求时，我们可以说明生产工艺路线。我们不教低报，不改产地。我们不出具与事实不符的单证，也不建议买方为了规避某项措施而在不同路线之间转运货物。</p><p>我们不提供法律意见，不引用税率，也不预测调查将如何收场。这些应向您的报关代理和进口国主管机关了解。</p><p>我们能做的是帮助您做好准备。下单之前，请告诉我们产品、标准、材质和目的地，我们会列出在每份单证上将使用的描述以及我们能提供的记录。如果调查正在进行，请告诉我们您被问到了什么，我们会提供属于我们自己职责范围内的生产信息。</p><p>清晰、准确的单证链对双方都是保护。从一开始保持它很简单，事后修补则代价高昂。</p>"
       }
     },
@@ -157,9 +157,89 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/africa-customs-valuation-dispute-fastener-import-2026/\">customs valuation dispute guide</a>, the <a href=\"/en/industry/africa-corridor-customs-document-set-three-country-comparison-2026/\">three-country customs document set comparison</a> and the <a href=\"/en/industry/south-africa-sabs-fastener-import-requirements/\">South Africa SABS import requirements</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/africa-customs-valuation-dispute-fastener-import-2026/\">customs valuation dispute guide</a>, the <a href=\"/en/industry/africa-corridor-customs-document-set-three-country-comparison-2026/\">three-country customs document set comparison</a> and the <a href=\"/en/industry/south-africa-sabs-fastener-import-requirements/\">South Africa SABS import requirements</a>.</p><p>For ordering, dIN 931 hex bolt with an unthreaded shank to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) and <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/africa-customs-valuation-dispute-fastener-import-2026/\">海关估价争议指南</a>、<a href=\"/en/industry/africa-corridor-customs-document-set-three-country-comparison-2026/\">三国海关单证对照</a>以及<a href=\"/en/industry/south-africa-sabs-fastener-import-requirements/\">南非 SABS 进口要求</a>。</p>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How do I establish the country of origin for imported fasteners?",
+            "zh": "进口紧固件如何确定原产地？",
+            "es": "¿Cómo puedo establecer el país de origen de los sujetadores importados?",
+            "fr": "Comment puis-je établir le pays d'origine des fixations importées ?",
+            "pt": "Como estabeleço o país de origem dos fixadores importados?",
+            "ar": "كيف يمكنني تحديد بلد المنشأ للمثبتات المستوردة؟",
+            "ru": "Как определить страну происхождения импортного крепежа?",
+            "ja": "輸入ファスナーの原産国を確認するにはどうすればよいですか?",
+            "de": "Wie ermittle ich das Herkunftsland für importierte Verbindungselemente?",
+            "hi": "मैं आयातित फास्टनरों के मूल देश का पता कैसे लगाऊं?"
+          },
+          "a": {
+            "en": "Use the actual production route and the origin test required by the destination market; relabelling or repacking alone does not establish origin.",
+            "zh": "采用实际生产路线和目的地市场要求的原产地测试；单独重新贴标签或重新包装并不能确定原产地。",
+            "es": "Utilizar la ruta de producción real y la prueba de origen requerida por el mercado de destino; el reetiquetado o el reenvasado por sí solos no establecen el origen.",
+            "fr": "Utiliser l'itinéraire de production réel et le test d'origine requis par le marché de destination ; le réétiquetage ou le reconditionnement à lui seul ne permet pas d'établir l'origine.",
+            "pt": "Utilizar a rota de produção real e o teste de origem exigido pelo mercado de destino; a reetiquetagem ou reembalagem por si só não estabelece a origem.",
+            "ar": "استخدم مسار الإنتاج الفعلي واختبار الأصل الذي يتطلبه السوق الوجهة؛ إعادة التسمية أو إعادة التعبئة وحدها لا تحدد الأصل.",
+            "ru": "Используйте фактический маршрут производства и проверку происхождения, требуемую рынком назначения; смена маркировки или переупаковки сама по себе не устанавливает происхождение.",
+            "ja": "実際の生産ルートと目的地市場で要求される原産地テストを使用します。ラベルを付け直したり、再梱包したりするだけでは、原産地は確立されません。",
+            "de": "Verwenden Sie die tatsächliche Produktionsroute und den vom Zielmarkt geforderten Ursprungstest. Eine Umetikettierung oder Umverpackung allein stellt keinen Ursprungsnachweis dar.",
+            "hi": "गंतव्य बाजार के लिए आवश्यक वास्तविक उत्पादन मार्ग और मूल परीक्षण का उपयोग करें; केवल पुन: लेबलिंग या पुन: पैकिंग से उत्पत्ति स्थापित नहीं होती है।"
+          }
+        },
+        {
+          "q": {
+            "en": "Which records should agree during an origin review?",
+            "zh": "在来源审查期间哪些记录应一致？",
+            "es": "¿Qué registros deben coincidir durante una revisión de origen?",
+            "fr": "Quels enregistrements doivent correspondre lors d'une révision d'origine ?",
+            "pt": "Quais registros devem estar de acordo durante uma revisão de origem?",
+            "ar": "ما هي السجلات التي يجب الموافقة عليها أثناء مراجعة الأصل؟",
+            "ru": "Какие записи должны согласовываться во время проверки происхождения?",
+            "ja": "オリジンレビュー中にどのレコードに同意する必要がありますか?",
+            "de": "Welche Datensätze sollten bei einer Herkunftsprüfung übereinstimmen?",
+            "hi": "मूल समीक्षा के दौरान कौन से रिकॉर्ड पर सहमति होनी चाहिए?"
+          },
+          "a": {
+            "en": "Keep the invoice, packing list, bill of lading and mill test certificate consistent about the goods and their origin.",
+            "zh": "保持发票、装箱单、提单和工厂测试证书关于货物及其来源的一致。",
+            "es": "Mantenga la factura, la lista de empaque, el conocimiento de embarque y el certificado de prueba de fábrica consistentes sobre las mercancías y su origen.",
+            "fr": "Gardez la facture, la liste de colisage, le connaissement et le certificat d'essai en usine cohérents concernant les marchandises et leur origine.",
+            "pt": "Mantenha a fatura, a lista de embalagem, o conhecimento de embarque e o certificado de teste da fábrica consistentes sobre as mercadorias e sua origem.",
+            "ar": "احتفظ بالفاتورة وقائمة التعبئة وبوليصة الشحن وشهادة اختبار المصنع متسقة بشأن البضائع وأصلها.",
+            "ru": "Следите за тем, чтобы счет-фактура, упаковочный лист, коносамент и сертификат заводских испытаний соответствовали товарам и их происхождению.",
+            "ja": "商品とその原産地に関して、請求書、梱包リスト、船荷証券、および工場試験証明書を一貫して保管してください。",
+            "de": "Sorgen Sie dafür, dass Rechnung, Packliste, Frachtbrief und Werksprüfbescheinigung konsistent über die Waren und deren Herkunft sind.",
+            "hi": "माल और उनकी उत्पत्ति के बारे में चालान, पैकिंग सूची, लदान बिल और मिल परीक्षण प्रमाणपत्र को सुसंगत रखें।"
+          }
+        },
+        {
+          "q": {
+            "en": "Can a trade-remedy inquiry be answered with a label change?",
+            "zh": "可以通过更改标签来回答贸易救济询问吗？",
+            "es": "¿Se puede responder a una consulta sobre remedio comercial con un cambio de etiqueta?",
+            "fr": "Une demande de recours commercial peut-elle être répondue par un changement d'étiquette ?",
+            "pt": "Uma consulta sobre soluções comerciais pode ser respondida com uma mudança de rótulo?",
+            "ar": "هل يمكن الرد على استفسار العلاج التجاري من خلال تغيير التسمية؟",
+            "ru": "Можно ли ответить на запрос о торговых средствах изменением этикетки?",
+            "ja": "貿易救済に関する問い合わせにラベル変更で回答できますか?",
+            "de": "Kann eine Trade-Remedy-Anfrage mit einer Etikettenänderung beantwortet werden?",
+            "hi": "क्या व्यापार-उपचार पूछताछ का उत्तर लेबल परिवर्तन के साथ दिया जा सकता है?"
+          },
+          "a": {
+            "en": "No. The article distinguishes substantial manufacturing transformation from relabelling or repacking finished bolts.",
+            "zh": "否。本文将实质性制造改造与重新贴标签或重新包装成品螺栓区分开来。",
+            "es": "No. El artículo distingue la transformación sustancial de la fabricación del reetiquetado o reembalaje de pernos terminados.",
+            "fr": "Non. L'article fait la distinction entre la transformation substantielle de la fabrication et le réétiquetage ou le reconditionnement des boulons finis.",
+            "pt": "Não. O artigo distingue a transformação substancial da fabricação da reetiquetagem ou reembalagem de parafusos acabados.",
+            "ar": "لا. تميز هذه المقالة بين التحول الكبير في التصنيع وبين إعادة تسمية البراغي الجاهزة أو إعادة تعبئتها.",
+            "ru": "Нет. В статье проводится различие между существенной трансформацией производства и перемаркировкой или переупаковкой готовых болтов.",
+            "ja": "いいえ。この記事では、製造上の大幅な変革と、完成したボルトのラベルの貼り直しや再梱包を区別しています。",
+            "de": "Nein. Der Artikel unterscheidet wesentliche Fertigungsumwandlungen von der Umetikettierung oder Neuverpackung fertiger Schrauben.",
+            "hi": "नहीं। लेख तैयार बोल्टों को दोबारा लेबल करने या दोबारा पैक करने से महत्वपूर्ण विनिर्माण परिवर्तन को अलग करता है।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

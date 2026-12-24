@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of fastener warehouse operation: general warehouse management practice, keeping book and physical stock aligned, and managing first-in first-out and slow-moving stock.</p><ul><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">Fastener warehouse management best practices</a></li><li><a href=\"/en/industry/inventory-count-accuracy-fastener-warehouse-corridor-2026/\">Inventory count accuracy in a corridor fastener warehouse</a></li><li><a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">FIFO and slow-moving fastener stock management</a></li></ul>",
         "zh": "<p>以下文章涵盖紧固件仓库运营的相关内容：仓库管理的一般实践、保持账实相符，以及先进先出与滞销库存的管理。</p><ul><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">紧固件仓库管理最佳实践</a></li><li><a href=\"/en/industry/inventory-count-accuracy-fastener-warehouse-corridor-2026/\">走廊紧固件仓库的库存账实相符</a></li><li><a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">先进先出与滞销紧固件库存管理</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Where should fast-moving fastener items be placed in a corridor warehouse layout?",
+            "zh": "在走廊式仓库布局中，快速移动的紧固件应放置在哪里？",
+            "es": "¿Dónde deben colocarse los artículos de fijación de movimiento rápido en un diseño de almacén de pasillo?",
+            "fr": "Où placer les articles de fixation à rotation rapide dans une disposition d'entrepôt en couloir ?",
+            "pt": "Onde colocar itens de fixadores de alta rotatividade em um layout de armazém em corredor?",
+            "ar": "أين يجب وضع عناصر المثبتات سريعة الحركة في تخطيط مستودع ممر؟",
+            "ru": "Где следует размещать быстрооборачиваемые крепежные изделия в планировке складского коридора?",
+            "ja": "廊下型倉庫レイアウトで、動きの速いファスナー品目はどこに置くべきですか？",
+            "de": "Wo sollten schnell bewegte Befestigungselemente in einem Korridor-Lagerlayout platziert werden?",
+            "hi": "कॉरिडोर वेयरहाउस लेआउट में तेजी से चलने वाले फास्टनर आइटम्स कहां रखे जाएं?"
+          },
+          "a": {
+            "en": "Fast-moving items belong closest to the dispatch area and at a height a picker can reach without a ladder or lift.",
+            "zh": "快速移动的物品应放在最靠近发货区且拣货员无需梯子或升降机即可取到的高度。",
+            "es": "Los artículos de movimiento rápido deben estar más cerca del área de despacho y a una altura que el recogedor pueda alcanzar sin escalera ni elevador.",
+            "fr": "Les articles à rotation rapide doivent être placés le plus près possible de la zone d'expédition et à une hauteur accessible sans échelle ni chariot élévateur.",
+            "pt": "Itens de alta rotatividade devem ficar mais próximos da área de expedição e em altura que o picker consiga alcançar sem escada ou elevador.",
+            "ar": "يجب وضع العناصر سريعة الحركة الأقرب إلى منطقة الشحن وعلى ارتفاع يمكن للملتقط الوصول إليه دون سلم أو رافعة.",
+            "ru": "Быстрооборачиваемые изделия следует размещать ближе всего к зоне отгрузки и на высоте, доступной сборщику без лестницы или подъемника.",
+            "ja": "動きの速い品目は出荷エリアに最も近く、ピッカーがはしごやリフトなしで手が届く高さに置くべきです。",
+            "de": "Schnell bewegte Artikel gehören am nächsten zur Versandzone und auf eine Höhe, die ein Picker ohne Leiter oder Hubwagen erreichen kann.",
+            "hi": "तेजी से चलने वाले आइटम्स डिस्पैच एरिया के सबसे करीब और उस ऊंचाई पर रखे जाएं जहां पिकर बिना सीढ़ी या लिफ्ट के पहुंच सके।"
+          }
+        },
+        {
+          "q": {
+            "en": "Why should heavy cartons be stored low and light cartons higher in a fastener warehouse?",
+            "zh": "为什么紧固件仓库中重纸箱应存放在低处而轻纸箱放在高处？",
+            "es": "¿Por qué deben almacenarse los cartones pesados en la parte baja y los ligeros más arriba en un almacén de fijadores?",
+            "fr": "Pourquoi stocker les cartons lourds en bas et les cartons légers plus haut dans un entrepôt de fixations ?",
+            "pt": "Por que os caixotes pesados devem ser armazenados em baixo e os leves mais alto em um armazém de fixadores?",
+            "ar": "لماذا يجب تخزين الكراتين الثقيلة في الأسفل والخفيفة في الأعلى في مستودع المثبتات؟",
+            "ru": "Почему тяжелые коробки следует хранить внизу, а легкие — выше на складе крепежа?",
+            "ja": "ファスナー倉庫で重いカートンは低く、軽いカートンは高く保管すべき理由は？",
+            "de": "Warum gehören schwere Kartons nach unten und leichte Kartons weiter nach oben?",
+            "hi": "फास्टनर वेयरहाउस में भारी कार्टन नीचे और हल्के कार्टन ऊपर क्यों रखे जाएं?"
+          },
+          "a": {
+            "en": "Heavy cartons stored high are a hazard; light cartons higher reduce lifting effort and the consequence of a picking mistake is smaller.",
+            "zh": "重纸箱存放在高处存在安全隐患；轻纸箱放在高处可减少搬运强度，且拣选错误造成的后果较小。",
+            "es": "Los cartones pesados almacenados en alto son un peligro; los cartones ligeros más arriba reducen el esfuerzo de elevación y la consecuencia de un error de picking es menor.",
+            "fr": "Les cartons lourds stockés en hauteur constituent un risque ; les cartons légers plus haut réduisent l'effort de levage et la conséquence d'une erreur de picking est moindre.",
+            "pt": "Caixotes pesados armazenados em altura são um risco; caixotes leves mais alto reduzem o esforço de levantamento e a consequência de um erro de picking é menor.",
+            "ar": "الكراتين الثقيلة المخزنة في الأعلى تشكل خطراً؛ الكراتين الخفيفة في الأعلى تقلل جهد الرفع وعواقب خطأ الالتقاط أقل.",
+            "ru": "Тяжелые коробки на высоте опасны; легкие коробки выше уменьшают усилия при подъеме, а последствия ошибки сборки меньше.",
+            "ja": "重いカートンを高く置くと危険です。軽いカートンを高く置くと持ち上げの労力が減り、ピッキングミスの影響も小さくなります。",
+            "de": "Schwere Kartons gehören auf niedrige Regalebenen, damit sie nicht über Kopfhöhe gehoben werden müssen. Leichte Kartons lassen sich weiter oben lagern; so sinkt der Hebeaufwand und Kommissionierfehler haben weniger schwere Folgen.",
+            "hi": "ऊंचाई पर भारी कार्टन रखना खतरनाक है; हल्के कार्टन ऊपर रखने से उठाने का प्रयास कम होता है और पिकिंग गलती का परिणाम छोटा होता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What is the first defence against picking errors between look-alike fastener items?",
+            "zh": "防止外观相似的紧固件拣选错误的第一道防线是什么？",
+            "es": "¿Cuál es la primera defensa contra errores de picking entre artículos de fijación similares?",
+            "fr": "Quelle est la première défense contre les erreurs de picking entre articles de fixation qui se ressemblent ?",
+            "pt": "Qual é a primeira defesa contra erros de picking entre itens de fixadores parecidos?",
+            "ar": "ما هي الدفاع الأول ضد أخطاء الالتقاط بين عناصر المثبتات المتشابهة؟",
+            "ru": "Что является первой защитой от ошибок сборки между похожими крепежными изделиями?",
+            "ja": "外見の似たファスナー品目のピッキングエラーに対する最初の防御策は？",
+            "de": "Was ist die erste Verteidigung gegen Pickfehler bei ähnlich aussehenden Befestigungselementen?",
+            "hi": "दिखने में एक जैसे फास्टनर आइटम्स के बीच पिकिंग एरर के खिलाफ पहली सुरक्षा क्या है?"
+          },
+          "a": {
+            "en": "Physical separation of look-alike items so they are not placed next to each other in similar cartons with labels that differ only in small details.",
+            "zh": "将外观相似的物品物理分开，避免放在相邻位置、使用相似纸箱且标签仅在细微处有差异。",
+            "es": "Separación física de artículos similares para que no se coloquen uno al lado del otro en cartones similares con etiquetas que solo difieren en detalles pequeños.",
+            "fr": "Séparation physique des articles qui se ressemblent afin qu'ils ne soient pas placés côte à côte dans des cartons similaires dont les étiquettes ne diffèrent que par de petits détails.",
+            "pt": "Separação física de itens parecidos para que não fiquem lado a lado em caixotes similares com etiquetas que diferem apenas em pequenos detalhes.",
+            "ar": "الفصل المادي بين العناصر المتشابهة حتى لا توضع بجانب بعضها في كراتين متشابهة وملصقات تختلف فقط في تفاصيل صغيرة.",
+            "ru": "Физическое разделение похожих изделий, чтобы они не находились рядом в одинаковых коробках с этикетками, различающимися лишь мелкими деталями.",
+            "ja": "外見の似た品目を物理的に分離し、似たカートンに隣り合って置かれ、ラベルがわずかな違いしかない状態を避ける。",
+            "de": "Physische Trennung ähnlich aussehender Artikel, damit sie nicht nebeneinander in ähnlichen Kartons mit nur in kleinen Details unterschiedlichen Etiketten stehen.",
+            "hi": "दिखने में एक जैसे आइटम्स का भौतिक अलगाव ताकि वे समान कार्टन में एक-दूसरे के बगल में न रखे जाएं जिनके लेबल केवल छोटे विवरण में भिन्न हों।"
+          }
+        }
+      ]
     }
   ]
 }

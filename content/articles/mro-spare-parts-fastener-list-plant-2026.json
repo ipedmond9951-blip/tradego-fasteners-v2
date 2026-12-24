@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>Where a plant is building or revising an MRO list, we are glad to help confirm the exact standard, grade and finish for a given position against a drawing or a sample, and to describe which steps of production are in our own plant and which are done by a named partner, so that a list entry describes a real, sourceable item rather than a generic description. We keep the lot number on each delivery tied to its mill test certificate and dimensional inspection report, which supports the kind of cross-checking this guide describes.</p><p>We do not state specific quantities, cost figures or turnover-day numbers in this article, because those depend entirely on your equipment, your failure history and your own risk tolerance. We do not promise shipping dates, and we do not give prices in articles.</p><p>A short brief helps us support your list:</p><ul><li>the drawing or sample for the position in question;</li><li>whether the position is one your plant has classified as critical;</li><li>any substitute currently in use that you want confirmed or reviewed;</li><li>the documents you need attached to each line of the list.</li></ul><p>Send it with your enquiry and we will confirm the item and the documents that support it.</p>",
+        "en": "<p>Where a plant is building or revising an MRO list, we are glad to help confirm the exact standard, grade and finish for a given position against a drawing or a sample, and to describe which steps of production are in our own plant and which are done by a named partner, so that a list entry describes a real, sourceable item rather than a generic description. We keep the lot number on each delivery tied to its mill test certificate and dimensional inspection report, which supports the kind of cross-checking this guide describes.</p><p>We do not state specific quantities, cost figures or turnover-day numbers in this article, because those depend entirely on your equipment, your failure history and your own risk tolerance. We do not promise shipping dates, and we do not give prices in articles.</p><p>A short brief helps us support your list:</p><ul><li>the drawing or sample for the position in question;</li><li>whether the position is one your plant has classified as critical;</li><li>any substitute currently in use that you want confirmed or reviewed;</li><li>the documents you need attached to each line of the list.</li></ul><p>Send it with your enquiry and we will confirm the item and the documents that support it.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>当工厂正在建立或修订 MRO 清单时，我们乐意帮助对照图纸或样品，确认某个工位准确的标准、等级和表面处理，并说明哪些生产工序在我们自己的工厂完成、哪些由具名的合作方完成，使清单条目描述的是一个真实、可寻源的品项，而不是一个笼统的描述。我们把每次交货的批号与其材质证明书和尺寸检验报告联系起来，这能支持本文所述的那种交叉核对。</p><p>本文不给出具体数量、成本数字或周转天数，因为这些完全取决于您的设备、您的故障历史和您自己的风险承受能力。我们不承诺出货日期，也不在文章中给出价格。</p><p>一份简短的说明有助于我们支持您的清单：</p><ul><li>相关工位的图纸或样品；</li><li>该工位是否被您工厂列为关键；</li><li>目前在用、您想确认或复查的任何替代件；</li><li>您需要随清单每一行附带的文件。</li></ul><p>把它与您的询价一起发给我们，我们会确认该品项以及支持它的文件。</p>"
       }
     },
@@ -157,9 +157,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">mine store min-max replenishment guide</a>, the <a href=\"/en/industry/fastener-part-number-sku-coding-system-2026/\">part-number and SKU coding system guide</a> and the <a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">drawing tolerance review checklist</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">mine store min-max replenishment guide</a>, the <a href=\"/en/industry/fastener-part-number-sku-coding-system-2026/\">part-number and SKU coding system guide</a> and the <a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">drawing tolerance review checklist</a>.</p><p><a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿山库房最小最大补货指南</a>、<a href=\"/en/industry/fastener-part-number-sku-coding-system-2026/\">物料编码体系指南</a>以及<a href=\"/en/industry/fastener-drawing-tolerance-review-checklist-2026/\">图纸公差审查清单</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should an MRO fastener list be built to reflect actual plant equipment?",
+            "zh": "MRO紧固件清单应如何构建以反映实际工厂设备？",
+            "es": "¿Cómo debe construirse una lista de sujetadores MRO para reflejar el equipo real de la planta?",
+            "fr": "Comment construire une liste de fixations MRO pour refléter l'équipement réel de l'usine ?",
+            "pt": "Como deve ser construída uma lista de fixadores MRO para refletir o equipamento real da planta?",
+            "ar": "كيف يجب بناء قائمة مثبتات MRO لتعكس معدات المصنع الفعلية؟",
+            "ru": "Как следует составлять список крепежа MRO, чтобы он отражал фактическое оборудование завода?",
+            "ja": "MROファスナーリストは実際のプラント機器を反映するようどのように構築すべきか？",
+            "de": "Wie sollte eine MRO-Befestigungsmittelliste erstellt werden, um die tatsächliche Anlagen-Ausrüstung widerzuspiegeln?",
+            "hi": "MRO फास्टनर लिस्ट को प्लांट के वास्तविक उपकरणों को प्रतिबिंबित करने के लिए कैसे बनाया जाना चाहिए?"
+          },
+          "a": {
+            "en": "Start from the equipment register and comb through each item position by position to note the actual fastener installed rather than assuming from design intent.",
+            "zh": "从设备登记册开始，逐个位置梳理每个项目，记录实际安装的紧固件，而不是根据设计意图进行假设。",
+            "es": "Comience con el registro de equipos y revise cada elemento posición por posición para anotar el sujetador realmente instalado en lugar de asumir a partir de la intención de diseño.",
+            "fr": "Commencez par le registre des équipements et passez en revue chaque élément position par position pour noter la fixation réellement installée plutôt que de supposer à partir de l'intention de conception.",
+            "pt": "Comece pelo registro de equipamentos e examine cada item posição por posição para anotar o fixador realmente instalado em vez de assumir a partir da intenção de projeto.",
+            "ar": "ابدأ من سجل المعدات وافحص كل عنصر موضعًا بموضع لتسجيل المثبت المثبت فعليًا بدلاً من الافتراض من نية التصميم.",
+            "ru": "Начните с реестра оборудования и пройдитесь по каждой позиции, чтобы отметить фактически установленный крепеж, а не предполагать по проектному замыслу.",
+            "ja": "機器レジスタから始め、各アイテムを位置ごとに調査して設計意図から仮定するのではなく、実際に設置されているファスナーを記録する。",
+            "de": "Beginnen Sie mit dem Anlagenregister und durchkämmen Sie jedes Element position für position, um den tatsächlich installierten Befestiger zu notieren, anstatt von der Designabsicht auszugehen.",
+            "hi": "उपकरण रजिस्टर से शुरू करें और डिजाइन इरादे से मानने के बजाय वास्तव में स्थापित फास्टनर को नोट करने के लिए प्रत्येक आइटम को स्थिति दर स्थिति जांचें।"
+          }
+        },
+        {
+          "q": {
+            "en": "When is a substitute fastener size or grade considered genuinely workable in an MRO list?",
+            "zh": "MRO清单中何时认为替代紧固件尺寸或等级真正可行？",
+            "es": "¿Cuándo se considera que un tamaño o grado de sujetador sustituto es realmente viable en una lista MRO?",
+            "fr": "Quand un substitut de taille ou de nuance de fixation est-il considéré comme réellement utilisable dans une liste MRO ?",
+            "pt": "Quando um tamanho ou grau substituto de fixador é considerado genuinamente viável em uma lista MRO?",
+            "ar": "متى يُعتبر حجم أو درجة المثبت البديل قابلة للاستخدام حقًا في قائمة MRO؟",
+            "ru": "Когда замена размера или класса крепежа в списке MRO считается действительно работоспособной?",
+            "ja": "MROリストで代替ファスナーのサイズやグレードが本当に workable とみなされるのはいつか？",
+            "de": "Wann gilt ein Ersatzmaß oder eine Ersatzfestigkeitsklasse als wirklich verwendbar in einer MRO-Liste?",
+            "hi": "MRO लिस्ट में सब्स्टिट्यूट फास्टनर साइज या ग्रेड को कब वास्तव में workable माना जाता है?"
+          },
+          "a": {
+            "en": "Only if it serves the same function in the same position, not merely if it fits the same hole.",
+            "zh": "仅当它在同一位置发挥相同功能时，而不仅仅是能装入同一孔。",
+            "es": "Solo si cumple la misma función en la misma posición, no simplemente si encaja en el mismo agujero.",
+            "fr": "Seulement s'il remplit la même fonction dans la même position, pas seulement s'il rentre dans le même trou.",
+            "pt": "Apenas se servir à mesma função na mesma posição, não apenas se encaixar no mesmo furo.",
+            "ar": "فقط إذا كان يؤدي نفس الوظيفة في نفس الموضع، وليس فقط إذا كان يناسب نفس الثقب.",
+            "ru": "Только если он выполняет ту же функцию в той же позиции, а не просто подходит к тому же отверстию.",
+            "ja": "同じ位置で同じ機能を果たす場合のみで、同じ穴に合うだけでは不十分。",
+            "de": "Nur wenn es dieselbe Funktion an derselben Position erfüllt, nicht nur, wenn es in dasselbe Loch passt.",
+            "hi": "केवल तभी जब यह उसी स्थिति में वही फंक्शन पूरा करे, न कि सिर्फ उसी छेद में फिट हो।"
+          }
+        },
+        {
+          "q": {
+            "en": "What three elements must agree for an MRO fastener list entry to remain accurate?",
+            "zh": "MRO紧固件清单条目保持准确时，哪三个要素必须一致？",
+            "es": "¿Qué tres elementos deben coincidir para que una entrada de la lista de sujetadores MRO siga siendo precisa?",
+            "fr": "Quels trois éléments doivent concorder pour qu'une entrée de liste de fixations MRO reste précise ?",
+            "pt": "Quais três elementos devem concordar para que uma entrada da lista de fixadores MRO permaneça precisa?",
+            "ar": "ما العناصر الثلاثة التي يجب أن تتطابق لتبقى إدخال قائمة مثبتات MRO دقيقة؟",
+            "ru": "Какие три элемента должны совпадать, чтобы запись в списке крепежа MRO оставалась точной?",
+            "ja": "MROファスナーリストのエントリが正確であり続けるために一致しなければならない3つの要素は？",
+            "de": "Welche drei Elemente müssen übereinstimmen, damit ein Eintrag in der MRO-Befestigungsmittelliste korrekt bleibt?",
+            "hi": "MRO फास्टनर लिस्ट एंट्री सटीक बनी रहे इसके लिए कौन से तीन तत्व मेल खाने चाहिए?"
+          },
+          "a": {
+            "en": "The drawing specification for the position, what is physically installed at that position, and what the MRO list states is held for that position.",
+            "zh": "该位置的图纸规格、该位置实际安装的内容，以及MRO清单中记录的该位置持有的内容。",
+            "es": "La especificación del dibujo para la posición, lo que está instalado físicamente en esa posición y lo que la lista MRO indica que se tiene para esa posición.",
+            "fr": "La spécification du dessin pour la position, ce qui est physiquement installé à cette position et ce que la liste MRO indique comme étant détenu pour cette position.",
+            "pt": "A especificação do desenho para a posição, o que está fisicamente instalado nessa posição e o que a lista MRO indica que é mantido para essa posição.",
+            "ar": "مواصفات الرسم للموضع، ما هو مثبت فعليًا في ذلك الموضع، وما تشير إليه قائمة MRO بأنه محتفظ به لذلك الموضع.",
+            "ru": "Спецификация чертежа для позиции, то, что физически установлено в этой позиции, и то, что указано в списке MRO для этой позиции.",
+            "ja": "位置の図面仕様、その位置に実際に設置されているもの、MROリストにその位置用として記載されているもの。",
+            "de": "Die Zeichnungsspezifikation für die Position, was physisch an dieser Position installiert ist, und was die MRO-Liste für diese Position als vorrätig angibt.",
+            "hi": "पोजीशन के लिए ड्रॉइंग स्पेसिफिकेशन, उस पोजीशन पर वास्तव में क्या इंस्टॉल है, और MRO लिस्ट में उस पोजीशन के लिए क्या रखा गया है।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

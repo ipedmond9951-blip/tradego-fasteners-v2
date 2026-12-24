@@ -160,6 +160,101 @@
         "en": "<p>Related reading from this site: the <a href=\"/en/industry/supplier-capacity-schedule-commitment-fastener-2026/\">supplier capacity and schedule commitment guide</a>, the <a href=\"/en/industry/purchase-contract-warranty-claim-terms-fastener-2026/\">purchase contract and warranty claim terms guide</a>, and the <a href=\"/en/industry/project-quality-dossier-handover-fastener-2026/\">project quality dossier handover guide</a>.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/supplier-capacity-schedule-commitment-fastener-2026/\">供应商产能与排产承诺指南</a>、<a href=\"/en/industry/purchase-contract-warranty-claim-terms-fastener-2026/\">采购合同与质保索赔条款指南</a>，以及<a href=\"/en/industry/project-quality-dossier-handover-fastener-2026/\">项目质量档案交接指南</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Why are different change types on fastener orders handled differently?",
+            "zh": "为什么紧固件订单的不同变更类型处理方式不同？",
+            "es": "¿Por qué se gestionan de forma diferente los distintos tipos de cambios en los pedidos de sujetadores?",
+            "fr": "Pourquoi les différents types de changements sur les commandes de fixations sont-ils traités différemment ?",
+            "pt": "Por que os diferentes tipos de alterações em pedidos de fixadores são tratados de forma diferente?",
+            "ar": "لماذا يتم التعامل مع أنواع التغييرات المختلفة في طلبات المثبتات بشكل مختلف؟",
+            "ru": "Почему разные типы изменений в заказах на крепеж обрабатываются по-разному?",
+            "ja": "ファスナー注文の変更タイプが異なる扱いになるのはなぜですか？",
+            "de": "Warum werden verschiedene Änderungstypen bei Befestigungsaufträgen unterschiedlich behandelt?",
+            "hi": "फास्टनर ऑर्डर पर अलग-अलग बदलाव प्रकारों को अलग-अलग क्यों हैंडल किया जाता है?"
+          },
+          "a": {
+            "en": "Quantity, specification, packaging, timing and drawing changes vary in impact on production, with some easier to absorb early and others requiring tooling changes or affecting work in progress.",
+            "zh": "数量、规格、包装、时间和图纸变更对生产的影响各不相同，有些早期易吸收，有些需变更工装或影响在制品。",
+            "es": "Los cambios de cantidad, especificación, embalaje, plazos y planos varían en su impacto en la producción; algunos son más fáciles de absorber temprano y otros requieren cambios de herramientas o afectan el trabajo en curso.",
+            "fr": "Les changements de quantité, spécification, emballage, délais et dessins varient en impact sur la production ; certains sont plus faciles à absorber tôt, d'autres nécessitent des changements d'outillage ou affectent le travail en cours.",
+            "pt": "Alterações de quantidade, especificação, embalagem, prazo e desenho variam no impacto na produção; algumas são mais fáceis de absorver cedo e outras exigem mudanças de ferramental ou afetam o trabalho em andamento.",
+            "ar": "تختلف تغييرات الكمية والمواصفات والتعبئة والتوقيت والرسومات في تأثيرها على الإنتاج، حيث يسهل استيعاب بعضها مبكرًا ويتطلب البعض الآخر تغييرات في الأدوات أو يؤثر على العمل الجاري.",
+            "ru": "Изменения количества, спецификации, упаковки, сроков и чертежей по-разному влияют на производство: некоторые проще учесть на раннем этапе, другие требуют изменения оснастки или влияют на незавершенное производство.",
+            "ja": "数量、仕様、包装、納期、図面の変更は生産への影響が異なり、一部は早期に吸収しやすく、他は工具変更や仕掛品に影響します。",
+            "de": "Änderungen von Menge, Spezifikation, Verpackung, Termin und Zeichnung wirken sich unterschiedlich auf die Produktion aus; einige lassen sich früh leichter aufnehmen, andere erfordern Werkzeugänderungen oder betreffen laufende Arbeiten.",
+            "hi": "मात्रा, विनिर्देशन, पैकेजिंग, समय और ड्रॉइंग बदलाव उत्पादन पर अलग-अलग प्रभाव डालते हैं, कुछ को जल्दी अवशोषित करना आसान होता है और अन्य को टूलिंग बदलाव या प्रगति कार्य प्रभावित करने की आवश्यकता होती है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What elements should an engineering change notice include?",
+            "zh": "工程变更通知应包含哪些要素？",
+            "es": "¿Qué elementos debe incluir un aviso de cambio de ingeniería?",
+            "fr": "Quels éléments doit inclure un avis de modification technique ?",
+            "pt": "Quais elementos um aviso de alteração de engenharia deve incluir?",
+            "ar": "ما هي العناصر التي يجب أن يتضمنها إشعار التغيير الهندسي؟",
+            "ru": "Какие элементы должен включать извещение об инженерном изменении?",
+            "ja": "エンジニアリング変更通知にはどのような要素を含めるべきですか？",
+            "de": "Welche Elemente sollte eine Engineering Change Notice enthalten?",
+            "hi": "इंजीनियरिंग चेंज नोटिस में कौन से तत्व शामिल होने चाहिए?"
+          },
+          "a": {
+            "en": "A usable ECN includes change number linked to order, origin of request and reason, description of change, effective point, and confirmation record with signatories.",
+            "zh": "可用的ECN包括与订单关联的变更编号、请求来源及原因、变更描述、生效点以及带签署人的确认记录。",
+            "es": "Un ECN utilizable incluye número de cambio vinculado al pedido, origen de la solicitud y motivo, descripción del cambio, punto efectivo y registro de confirmación con firmantes.",
+            "fr": "Un ECN utilisable inclut un numéro de changement lié à la commande, l'origine de la demande et la raison, la description du changement, le point d'application et un enregistrement de confirmation avec signataires.",
+            "pt": "Um ECN utilizável inclui número de alteração vinculado ao pedido, origem da solicitação e motivo, descrição da alteração, ponto efetivo e registro de confirmação com signatários.",
+            "ar": "يتضمن ECN القابل للاستخدام رقم التغيير المرتبط بالطلب، ومصدر الطلب والسبب، ووصف التغيير، ونقطة السريان، وسجل التأكيد مع الموقعين.",
+            "ru": "Используемое ECN включает номер изменения, связанный с заказом, источник запроса и причину, описание изменения, точку применения и запись подтверждения с подписями.",
+            "ja": "使用可能なECNには、注文にリンクされた変更番号、要求の出所と理由、変更の説明、適用時点、署名者による確認記録が含まれます。",
+            "de": "Eine nutzbare ECN umfasst eine mit der Bestellung verknüpfte Änderungsnummer, Ursprung und Grund der Anfrage, Beschreibung der Änderung, Wirksamkeitszeitpunkt und Bestätigungsprotokoll mit Unterzeichnern.",
+            "hi": "एक उपयोगी ECN में ऑर्डर से जुड़ा चेंज नंबर, अनुरोध का मूल और कारण, बदलाव का विवरण, प्रभावी बिंदु, और हस्ताक्षरकर्ताओं के साथ पुष्टि रिकॉर्ड शामिल होता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "How do order changes affect traceability and certificates?",
+            "zh": "订单变更如何影响可追溯性和证书？",
+            "es": "¿Cómo afectan los cambios de pedido a la trazabilidad y los certificados?",
+            "fr": "Comment les modifications de commande affectent-elles la traçabilité et les certificats ?",
+            "pt": "Como as alterações de pedido afetam a rastreabilidade e os certificados?",
+            "ar": "كيف تؤثر تغييرات الطلب على التتبع والشهادات؟",
+            "ru": "Как изменения заказа влияют на прослеживаемость и сертификаты?",
+            "ja": "注文変更はトレーサビリティと証明書にどのように影響しますか？",
+            "de": "Wie wirken sich Auftragsänderungen auf Rückverfolgbarkeit und Zertifikate aus?",
+            "hi": "ऑर्डर बदलाव ट्रेसेबिलिटी और प्रमाणपत्रों को कैसे प्रभावित करते हैं?"
+          },
+          "a": {
+            "en": "Two-sided confirmation of the ECN is required so that either side can refer to the agreed version later if a batch arrives against an unremembered specification.",
+            "zh": "需要双方确认ECN，以便若批次按未记得的规格到达时，任何一方均可参考约定的版本。",
+            "es": "Se requiere confirmación bilateral del ECN para que cualquiera de las partes pueda referirse más tarde a la versión acordada si un lote llega según una especificación no recordada.",
+            "fr": "Une confirmation bilatérale de l'ECN est requise afin que chaque partie puisse se référer ultérieurement à la version convenue si un lot arrive contre une spécification non mémorisée.",
+            "pt": "É necessária confirmação bilateral do ECN para que qualquer parte possa consultar posteriormente a versão acordada se um lote chegar contra uma especificação não lembrada.",
+            "ar": "مطلوب تأكيد ثنائي الجانب لـ ECN حتى يتمكن أي طرف من الرجوع لاحقًا إلى النسخة المتفق عليها إذا وصلت دفعة وفق مواصفات غير متذكرة.",
+            "ru": "Требуется двустороннее подтверждение ECN, чтобы любая сторона могла позже ссылаться на согласованную версию, если партия прибудет по незапомненной спецификации.",
+            "ja": "ECNの両者確認が必要であり、バッチが記憶にない仕様で到着した場合、どちらの側も合意したバージョンを参照できます。",
+            "de": "Eine beidseitige Bestätigung der ECN ist erforderlich, damit jede Seite später auf die vereinbarte Version verweisen kann, wenn eine Charge gegen eine nicht erinnerte Spezifikation eintrifft.",
+            "hi": "ECN की दोतरफा पुष्टि आवश्यक है ताकि यदि कोई बैच याद न रहने वाली विशिष्टता के विरुद्ध आता है तो कोई भी पक्ष बाद में सहमत संस्करण का संदर्भ ले सके।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

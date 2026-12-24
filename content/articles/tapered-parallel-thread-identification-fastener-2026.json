@@ -155,6 +155,50 @@
         "en": "<p>The articles below cover related aspects of thread identification: types of metric and imperial threads, matching legacy threads on older equipment, and go and no-go gauge inspection systems.</p><ul><li><a href=\"/en/industry/thread-types-guide-metric-imperial/\">Thread types guide for metric and imperial fasteners</a></li><li><a href=\"/en/industry/zimbabwe-zambia-legacy-bsw-unc-thread-matching-2026/\">Legacy thread matching for Zimbabwe and Zambia</a></li><li><a href=\"/en/industry/thread-gauge-go-nogo-inspection-system-2026/\">Thread gauge go and no-go inspection system</a></li></ul>",
         "zh": "<p>以下文章涵盖螺纹识别的相关内容：公制与英制螺纹的类型、老旧设备上旧制螺纹的匹配，以及螺纹量规的通止检验系统。</p><ul><li><a href=\"/en/industry/thread-types-guide-metric-imperial/\">公制与英制紧固件螺纹类型指南</a></li><li><a href=\"/en/industry/zimbabwe-zambia-legacy-bsw-unc-thread-matching-2026/\">津巴布韦与赞比亚旧制螺纹匹配</a></li><li><a href=\"/en/industry/thread-gauge-go-nogo-inspection-system-2026/\">螺纹量规通止检验系统</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufige Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "body": {
+        "en": ""
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How can I tell a tapered thread from a parallel thread on site?"
+          },
+          "a": {
+            "en": "Measure outer diameter at the tip and three threads back with calipers: a tapered thread grows wider toward the shank, while a parallel thread stays constant."
+          }
+        },
+        {
+          "q": {
+            "en": "Can I assemble a tapered male fitting into a parallel female port?"
+          },
+          "a": {
+            "en": "Only when the joint standard explicitly permits that mating pair; forcing mismatched threads strips flanks and creates leak paths under pressure."
+          }
+        },
+        {
+          "q": {
+            "en": "What should be written on a purchase order to prevent thread mix-ups?"
+          },
+          "a": {
+            "en": "Specify the exact thread designation (for example NPT, BSPT, BSPP, or metric ISO 68-1) plus pitch and coating so receiving inspection can verify with gauges."
+          }
+        }
+      ]
     }
   ]
 }
