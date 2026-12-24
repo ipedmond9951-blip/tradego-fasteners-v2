@@ -1122,7 +1122,7 @@ function handleSeoStats() {
 const EMAIL_WEBHOOK_FORWARD = ['ipedmond9951@gmail.com', 'aimingtrade@hotmail.com', '645096795@qq.com'];
 async function handleEmailWebhook(request, env) {
   let event;
-  try { event = await request.json(); } catch { return apiJson({ error: 'Internal error' }, 500); }
+  try { event = await request.json(); } catch { return apiJson({ error: 'Invalid JSON body' }, 400); }
   if (!event || event.type !== 'email.received') return apiJson({ ok: true });
   const d = event.data || {};
   const from = String(d.from || ''), to = String(d.to || ''), subject = String(d.subject || '');
