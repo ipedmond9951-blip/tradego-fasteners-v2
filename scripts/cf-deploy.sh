@@ -65,6 +65,29 @@ fi
 command -v gh >/dev/null || die "gh 不可用"
 cd "$REPO" || die "cd 失败"
 
+# 0) 单实例锁（2026-12-24 补）：两次发布并跑会抢同一个 worktree 并互相踢掉 push
+#    （实测报 "cannot lock ref 'refs/heads/cf-pages-preview'"），也会重复 dispatch。
+#    macOS 没有 flock，用 mkdir 原子锁 + pid 存活判断；进程死了视为陈旧锁自动接管。
+LOCK_DIR="$REPO/logs/.cf-deploy.lock"
+acquire_lock() {
+  if mkdir "$LOCK_DIR" 2>/dev/null; then
+    echo $$ >"$LOCK_DIR/pid"
+    trap 'rm -rf "$LOCK_DIR"' EXIT INT TERM
+    return 0
+  fi
+  local pid=""
+  pid=$(cat "$LOCK_DIR/pid" 2>/dev/null || echo "")
+  if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then
+    log "已有发布进程在跑（pid $pid），本实例直接退出，避免并发推送冲突"
+    exit 0
+  fi
+  log "发现陈旧发布锁（pid ${pid:-未知} 已不存在），接管"
+  rm -rf "$LOCK_DIR"
+  mkdir "$LOCK_DIR" 2>/dev/null && echo $$ >"$LOCK_DIR/pid" || die "无法获取发布锁 $LOCK_DIR"
+  trap 'rm -rf "$LOCK_DIR"' EXIT INT TERM
+}
+acquire_lock
+
 # 1) 先确保 main 已推到远端（内容源）
 if [ "$(git branch --show-current)" = "$BRANCH_SRC" ]; then
   if [ -n "$(git status --porcelain --untracked-files=no | head -1)" ]; then
@@ -113,7 +136,18 @@ fi
 BEFORE=$(git -C "$WT" rev-parse "origin/$BRANCH_WORKER")
 AFTER=$(git -C "$WT" rev-parse HEAD)
 if [ "$BEFORE" != "$AFTER" ]; then
-  git -C "$WT" push origin "$BRANCH_WORKER" >>"$LOG" 2>&1 || die "push $BRANCH_WORKER 失败"
+  if ! git -C "$WT" push origin "$BRANCH_WORKER" >>"$LOG" 2>&1; then
+    # 远端被推进（并发/别的机器）时 push 会被拒，按最新远端重算一次再推，仍失败才 fail-closed
+    log "push 被拒，按最新 origin/$BRANCH_WORKER 重算后重试一次"
+    git -C "$WT" fetch origin >>"$LOG" 2>&1 || die "重试前 fetch 失败"
+    git -C "$WT" reset --hard "origin/$BRANCH_WORKER" >>"$LOG" 2>&1 || die "重试前 reset 失败"
+    if ! git -C "$WT" merge --no-edit "origin/$BRANCH_SRC" >>"$LOG" 2>&1; then
+      git -C "$WT" merge --abort >>"$LOG" 2>&1 || true
+      die "重试合并 origin/$BRANCH_SRC 冲突，已 abort，需人工处理"
+    fi
+    AFTER=$(git -C "$WT" rev-parse HEAD)
+    git -C "$WT" push origin "$BRANCH_WORKER" >>"$LOG" 2>&1 || die "push $BRANCH_WORKER 失败（重试后仍失败）"
+  fi
   log "worker 分支已更新 ${BEFORE:0:8} → ${AFTER:0:8}"
 else
   log "worker 分支无新提交"
