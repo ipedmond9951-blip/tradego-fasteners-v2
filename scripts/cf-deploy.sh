@@ -139,9 +139,25 @@ if ! git -C "$WT" merge --no-edit "origin/$BRANCH_SRC" >>"$LOG" 2>&1; then
   # （docs 迁移记录以 main 为准；.githooks 只影响本地推送闸，不影响构建产物）。
   # 任何代码/内容冲突一律 abort 并 fail-closed，交人工处理。
   CONFLICTS=$(git -C "$WT" diff --name-only --diff-filter=U)
-  if [ -n "$CONFLICTS" ] && ! printf '%s\n' "$CONFLICTS" | grep -qvE '^(docs/|\.githooks/)'; then
-    log "仅文档冲突，按 main 版本收敛: $(printf '%s ' $CONFLICTS)"
-    for f in $CONFLICTS; do git -C "$WT" checkout --theirs -- "$f" && git -C "$WT" add -- "$f"; done
+  if [ -n "$CONFLICTS" ] && ! printf '%s\n' "$CONFLICTS" | grep -qvE '^(docs/|\.githooks/|\.gitignore$)'; then
+    log "仅文档/钩子/gitignore 冲突，自动收敛: $(printf '%s ' $CONFLICTS)"
+    for f in $CONFLICTS; do
+      if [ "$f" = ".gitignore" ]; then
+        # .gitignore 是追加型文件，两边各自加的规则都要留：take theirs 后补回 ours 独有的行
+        git -C "$WT" show ":2:$f" > "$WT/.gitignore.ours" 2>/dev/null || true
+        git -C "$WT" checkout --theirs -- "$f"
+        if [ -s "$WT/.gitignore.ours" ]; then
+          while IFS= read -r line; do
+            [ -z "$line" ] && continue
+            grep -qxF -- "$line" "$WT/$f" 2>/dev/null || printf '%s\n' "$line" >> "$WT/$f"
+          done < "$WT/.gitignore.ours"
+          rm -f "$WT/.gitignore.ours"
+        fi
+        git -C "$WT" add -- "$f"
+      else
+        git -C "$WT" checkout --theirs -- "$f" && git -C "$WT" add -- "$f"
+      fi
+    done
     git -C "$WT" commit --no-edit >>"$LOG" 2>&1 || true
   else
     git -C "$WT" merge --abort >>"$LOG" 2>&1 || true
