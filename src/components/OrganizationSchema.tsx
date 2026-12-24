@@ -21,6 +21,7 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
     image: 'https://www.tradego-fasteners.com/images/factory.jpg',
     description: pick(orgCopy.description, locale),
     slogan: pick(orgCopy.slogan, locale),
+    // 出口法律主体（Weifang Aiming Import & Export Co., Ltd.）注册于 2022；工厂自 2004 起生产（见 description）。
     foundingDate: '2022',
     foundingLocation: {
       '@type': 'Place',
@@ -45,6 +46,19 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
       postalCode: '262735',
       addressCountry: 'CN',
     },
+    // P2-2: 明确标示工厂物理地点，与 LocalBusiness 避免无差别重复描述
+    location: {
+      '@type': 'Place',
+      name: 'TradeGo Fasteners Production Facility',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'West side of Beiyangtou Village, Taitou Town, Shouguang',
+        addressLocality: 'Weifang',
+        addressRegion: 'Shandong',
+        postalCode: '262735',
+        addressCountry: 'CN',
+      },
+    },
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: '+86-159-6340-9951',
@@ -63,7 +77,8 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
     // sameAs 只放实测可访问的官方账号（2026-11-25 用已登录真浏览器逐个打开核对，FB/IG/Quora/Reddit 对 curl 有反爬，不能只信状态码）
     sameAs: [
       // 2026-12-04 换新号：老号 @tradegofasteners 已被 Meta 永久停用
-      'https://www.instagram.com/tradego.fasteners/',
+      // 2026-12-24 新号 @tradego.fasteners 亦被停权（身份不实），已从 sameAs 摘除，
+      // 申诉恢复后再加回，避免结构化数据指向死链。
       'https://www.facebook.com/profile.php?id=61596617862433',
       'https://x.com/tradego_fast',
       'https://www.youtube.com/@TradeGoFasteners',

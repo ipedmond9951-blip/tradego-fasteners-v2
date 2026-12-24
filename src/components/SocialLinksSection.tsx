@@ -21,21 +21,9 @@ type Channel = {
 }
 
 const channels: Channel[] = [
-  {
-    key: 'instagram',
-    brand: 'Instagram',
-    handle: '@tradego.fasteners',
-    href: 'https://www.instagram.com/tradego.fasteners/',
-    bg: 'hover:bg-fuchsia-600',
-    ring: 'border-fuchsia-200',
-    icon: (
-      <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8}>
-        <rect x="3" y="3" width="18" height="18" rx="5" />
-        <circle cx="12" cy="12" r="4" />
-        <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
-      </svg>
-    ),
-  },
+  // 2026-12-24 Instagram 已摘除：@tradego.fasteners 自 2026-12-10 被 Meta 停权（身份不实），
+  // 全站 footer 挂一个「Sorry, this page isn't available」的死链伤害转化与 E-E-A-T。
+  // 等申诉恢复（2027-01-07 前可 Request review）再把频道加回这里。
   {
     key: 'facebook',
     brand: 'Facebook',
