@@ -566,3 +566,12 @@
 - 12-21 22:31（+0200）对方 Procurement 回信后，12-22 上午发出第五封到 `info@mnptyltd.co.za`：感谢收到回复、说明「有实单即出完整技术报价（规格核对＋包装方案＋按数量与目的港报价）」、以约堡比北京晚 6 小时（对方下午来信＝北京深夜，邮件往返白丢一天）为正经理由，请时间敏感事项走 WhatsApp +86 159 6340 9951，并索要对方紧固件对接人的 WhatsApp 号。全文落盘 `tradego-social/inbox/2026-12-22-回信草稿-MandN.md`。零价格 / 零交期 / 零 MOQ；SMTP OK，无 DSN。
 - 新建 `tradego-social/inbox/回信追踪名单.md`：已回信待跟进的邮箱集中登记，南非 `info@mnptyltd.co.za` 为第 1 行，另含 Vorarc、Chris Commerce、prmdsharma55、Condornexus、UMEC 共 6 条，每条带状态、我方最后发信、下次动作日。
 - 巡检 query 升第五版：新增【第八步：回信追踪名单】——每轮按名单逐条反查线程、报「N 条已回待跟进 / 本轮 0 条新回信」、到期项单列「今日到期跟进」、新回过的客户当天入表。
+
+### 2026-12-24 巡检：坦桑 Geita Safety Supplies 回冷邮（A 类 1 封）
+
+- 2026-12-23 20:06 +0300（北京 12-24 01:06），`info@geitasafetysupplies.com`（Philip Tindika，坦桑尼亚 Geita）回我方同日 20:04 发出的 S3 安全靴冷邮首触，正文一句：`I buy both direct from china some from local market`——直采中国与本地市场并行，属渠道确认而非婉拒，可往下谈尺码与用量。
+- Lead `customer_leads` id 14151（Tanzania，grade B，2026-12-20 google-maps 补量），备注误写「无邮箱仅 WhatsApp」，实际邮箱可用，已记入简报待更正。
+- **风险点**：`seq_prospect_outreach` 该线索 current_step=2、next_send_at 2026-12-27 01:04（北京）将自动发第 2 封，与正在进行的对话重叠，回信前须先停 `enr_0787cde49c2fe57e6f`。
+- 回信口径（待 Edmond 批准后发）：认下「直采＋本地」两条线，只问最跑量尺码段与用量；不报价、不写交期，统一引 WhatsApp +86 159 6340 9951。
+- 追踪名单新增第 7 行（状态「待我们回」，下次动作日 2026-12-25）。
+- 其余：B 0 / C 0 / D 1（广州软件推销，入垃圾）/ E 1（Google DMARC）/ F 3（`[CF] mail path self-test`、`[inq_20261224_2ea87299] TradeGo Internal (US)` 测试单＋自动回执）。南非 M&N 线程窗口内 0 命中、无 DSN。站内真实积压 0；`inquiries` 24 条不变，Vorarc（id 19）第 14 天仍挂 new。
