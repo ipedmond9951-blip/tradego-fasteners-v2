@@ -128,12 +128,13 @@ run_checks() {
     if [ "$r" = "OK" ]; then HEALTHY_AIS+=("codex"); echo "  ✅ Codex CLI (ChatGPT 订阅): OK"
     else UNHEALTHY_AIS+=("codex"); echo "  ❌ Codex CLI: FAIL (${r#FAIL:})"; fi
 
-    local vercel_count
-    vercel_count=$( (cd "$PROJECT_DIR" && timeout 45 npx vercel ls --prod 2>&1) | grep -c "Ready" || true )
-    if [ "${vercel_count:-0}" -gt 0 ]; then
-        HEALTHY_AIS+=("vercel"); echo "  ✅ Vercel: OK ($vercel_count deployments)"
+    # 2026-12-24：Vercel 已退役，发布侧健康检查改看 Cloudflare Pages（只读，不阻断）
+    local cf_code
+    cf_code=$(curl -sL --max-time 20 -o /dev/null -w "%{http_code}" "https://www.tradego-fasteners.com/en/" || echo 000)
+    if [ "$cf_code" = "200" ]; then
+        HEALTHY_AIS+=("cloudflare-pages"); echo "  ✅ Cloudflare Pages: OK (站点 200)"
     else
-        UNHEALTHY_AIS+=("vercel"); echo "  ⚠️ Vercel: 未取到部署列表 (不阻断)"
+        UNHEALTHY_AIS+=("cloudflare-pages"); echo "  ⚠️ Cloudflare Pages: 站点 HTTP $cf_code (不阻断)"
     fi
 
     ensure_router_chrome
@@ -151,7 +152,7 @@ run_checks() {
     WRITING_CHANNELS=()
     local a
     for a in "${HEALTHY_AIS[@]}"; do
-        [ "$a" != "vercel" ] && WRITING_CHANNELS+=("$a")
+        [ "$a" != "cloudflare-pages" ] && WRITING_CHANNELS+=("$a")
     done
 }
 

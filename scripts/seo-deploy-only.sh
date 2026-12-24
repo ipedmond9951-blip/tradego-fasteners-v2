@@ -166,32 +166,23 @@ cd "$PROJECT_DIR"
 git add "content/articles/${SLUG}.json" "public/images/articles/${SLUG}.jpg" 2>/dev/null || git add -A
 git commit -m "feat(seo): [manual-deploy $TODAY] $SLUG (2589 words, 6 sections, 5 FAQs, 8 sources)" 2>&1 | tee -a "$LOG_FILE" | tail -3
 
-bash "$PROJECT_DIR/scripts/deploy-flush.sh" 2>&1 | tail -3 | tee -a "$LOG_FILE"
-
-# ============================================
-# Vercel deploy with --force
-# ============================================
-echo "[$(date '+%Y-%m-%d %H:%M:%S')] 🚀 Vercel deploy..." | tee -a "$LOG_FILE"
-DEPLOY_OUT=$(timeout 240 bash "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/_deny-direct-deploy.sh" --yes --force 2>&1)
-echo "$DEPLOY_OUT" | tee -a "$LOG_FILE" | tail -5
-
-DEPLOY_URL=$(echo "$DEPLOY_OUT" | grep -oE 'https://tradego-fasteners-[a-z0-9]+-ipedmond9951-8331s-projects\.vercel\.app' | head -1)
-echo "DEPLOY_URL: $DEPLOY_URL" | tee -a "$LOG_FILE"
-
-if [ -n "$DEPLOY_URL" ]; then
-    echo "[$(date '+%Y-%m-%d %H:%M:%S')] 🔗 Aliasing to www..." | tee -a "$LOG_FILE"
-    npx vercel alias set "$DEPLOY_URL" www.tradego-fasteners.com 2>&1 | tail -2 | tee -a "$LOG_FILE"
-
-    # 验证
-    sleep 45
-    HTTP_CODE=$(curl -sL --max-time 15 -o /dev/null -w "%{http_code}" "https://www.tradego-fasteners.com/en/industry/${SLUG}")
-    echo "[$(date '+%Y-%m-%d %H:%M:%S')] ✅ HTTP $HTTP_CODE for /en/industry/${SLUG}" | tee -a "$LOG_FILE"
-
-    if [ "$HTTP_CODE" != "200" ]; then
-        sleep 60
-        HTTP_CODE=$(curl -sL --max-time 15 -o /dev/null -w "%{http_code}" "https://www.tradego-fasteners.com/en/industry/${SLUG}")
-        echo "[$(date '+%Y-%m-%d %H:%M:%S')] ✅ Retry HTTP $HTTP_CODE" | tee -a "$LOG_FILE"
-    fi
+# 2026-12-23：Vercel 已退役（只留域名注册商），发布只走 Cloudflare Pages 唯一入口。
+# deploy-flush.sh 现在是 cf-deploy.sh 的兼容壳：合并 main→cf-pages-preview → dispatch
+# CF Preview(branch=main) → 等 run success → 回读线上。CF Pages 无每日部署次数上限。
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] 🚀 CF Pages deploy..." | tee -a "$LOG_FILE"
+if ! bash "$PROJECT_DIR/scripts/cf-deploy.sh" 2>&1 | tail -6 | tee -a "$LOG_FILE"; then
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] ❌ CF 发布失败，见 logs/cf-deploy.log" | tee -a "$LOG_FILE"
+    exit 1
 fi
+
+# 验收：文章页必须 200
+for attempt in 1 2; do
+    HTTP_CODE=$(curl -sL --max-time 20 -o /dev/null -w "%{http_code}" "https://www.tradego-fasteners.com/en/industry/${SLUG}")
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] 验收 HTTP $HTTP_CODE for /en/industry/${SLUG}（第 ${attempt} 次）" | tee -a "$LOG_FILE"
+    [ "$HTTP_CODE" = "200" ] && break
+    sleep 60
+done
+
+echo "[$(date '+%Y-%m-%d %H:%M:%S')] 🎉 DEPLOY COMPLETE: $SLUG (HTTP $HTTP_CODE)" | tee -a "$LOG_FILE"
 
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] 🎉 DEPLOY COMPLETE: $SLUG" | tee -a "$LOG_FILE"
