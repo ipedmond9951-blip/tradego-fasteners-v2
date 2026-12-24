@@ -152,9 +152,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>For the wider maintenance spares context, see <a href=\"/en/industry/mro-spare-parts-fastener-list-plant-2026/\">building an MRO fastener list</a>. For what happens when a failed fastener becomes a warranty question, <a href=\"/en/industry/warranty-claim-evidence-chain-fastener-2026/\">the warranty claim evidence chain</a> covers the records that matter. And for the site store side, <a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">mine site warehouse issue control</a> describes how consumables are released and tracked.</p>",
+        "en": "<p>For the wider maintenance spares context, see <a href=\"/en/industry/mro-spare-parts-fastener-list-plant-2026/\">building an MRO fastener list</a>. For what happens when a failed fastener becomes a warranty question, <a href=\"/en/industry/warranty-claim-evidence-chain-fastener-2026/\">the warranty claim evidence chain</a> covers the records that matter. And for the site store side, <a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">mine site warehouse issue control</a> describes how consumables are released and tracked.</p>\n<p>Maintenance stores sourcing threaded stock and mating inserts can request spec sheets from TradeGo Fasteners via WhatsApp.</p>",
         "zh": "<p>更完整的维修备件语境见<a href=\"/en/industry/mro-spare-parts-fastener-list-plant-2026/\">MRO 紧固件清单</a>；失效紧固件变成质保问题时该怎么举证，见<a href=\"/en/industry/warranty-claim-evidence-chain-fastener-2026/\">质保索赔证据链</a>；库房发放一侧见<a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">矿区库房发放管控</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What is the first decision criterion when a threaded hole strips on mining equipment?",
+            "zh": "采矿设备上螺纹孔剥落时，第一个决策标准是什么？",
+            "es": "¿Cuál es el primer criterio de decisión cuando se pela un orificio roscado en equipos de minería?",
+            "fr": "Quel est le premier critère de décision lorsqu'un trou fileté se dénude sur un équipement minier ?",
+            "pt": "Qual é o primeiro critério de decisão quando um furo roscado se danifica em equipamentos de mineração?",
+            "ar": "ما هو معيار القرار الأول عندما يتلف ثقب ملولب في معدات التعدين؟",
+            "ru": "Какой первый критерий принятия решения, когда резьбовое отверстие повреждается на горнодобывающем оборудовании?",
+            "ja": "鉱山設備でねじ穴が剥がれた場合の最初の決定基準は何ですか？",
+            "de": "Was ist das erste Entscheidungskriterium, wenn ein Gewindeloch auf Bergbaugeräten beschädigt wird?",
+            "hi": "खनन उपकरण पर थ्रेडेड होल स्ट्रिप होने पर पहला निर्णय मानदंड क्या है?"
+          },
+          "a": {
+            "en": "Whether the parent material can carry the repair; where the wall is thin, corroded or cracked, replacement is the honest answer rather than installing an insert that becomes a future failure.",
+            "zh": "母材是否能承受修复；如果壁薄、腐蚀或开裂，诚实的答案是更换，而不是安装可能成为未来故障的嵌件。",
+            "es": "Si el material base puede soportar la reparación; donde la pared es delgada, corroída o agrietada, la respuesta honesta es el reemplazo en lugar de instalar un inserto que se convierta en una falla futura.",
+            "fr": "Si le matériau parent peut supporter la réparation ; là où la paroi est mince, corrodée ou fissurée, le remplacement est la réponse honnête plutôt que d'installer un insert qui deviendra une défaillance future.",
+            "pt": "Se o material original pode suportar o reparo; onde a parede é fina, corroída ou rachada, a substituição é a resposta honesta em vez de instalar um inserto que se tornará uma falha futura.",
+            "ar": "ما إذا كانت المادة الأم يمكنها تحمل الإصلاح؛ حيث يكون الجدار رقيقًا أو متآكلًا أو متشققًا، فإن الاستبدال هو الإجابة الصادقة بدلاً من تركيب إدراج سيصبح فشلاً مستقبليًا.",
+            "ru": "Может ли основной материал выдержать ремонт; там, где стенка тонкая, корродированная или треснувшая, честным ответом будет замена, а не установка вставки, которая станет будущей поломкой.",
+            "ja": "母材が修理を支えられるかどうか；壁が薄い、腐食している、またはひび割れている場合、将来の故障になるインサートをインストールするのではなく、交換が正直な答えです。",
+            "de": "Ob das Grundmaterial die Reparatur tragen kann; wo die Wand dünn, korrodiert oder gerissen ist, ist der ehrliche Antwort der Austausch statt eines Inserts, das zu einem zukünftigen Ausfall wird.",
+            "hi": "क्या मूल सामग्री मरम्मत को सहन कर सकती है; जहां दीवार पतली, जंग लगी या फटी हुई है, भविष्य की विफलता बनने वाले इंसर्ट को स्थापित करने के बजाय प्रतिस्थापन ईमानदार जवाब है।"
+          }
+        },
+        {
+          "q": {
+            "en": "Why is stocking thread repair inserts different from stocking bolts on a remote mining site?",
+            "zh": "为什么在偏远矿场储备螺纹修复嵌件与储备螺栓不同？",
+            "es": "¿Por qué el almacenamiento de insertos de reparación de roscas es diferente del almacenamiento de pernos en un sitio minero remoto?",
+            "fr": "Pourquoi le stockage des inserts de réparation de filetage diffère-t-il du stockage des boulons sur un site minier éloigné ?",
+            "pt": "Por que estocar insertos de reparo de rosca é diferente de estocar parafusos em um local de mineração remoto?",
+            "ar": "لماذا يختلف تخزين إدراجات إصلاح الخيوط عن تخزين البراغي في موقع تعدين نائي؟",
+            "ru": "Почему запас резьбовых вставок для ремонта отличается от запаса болтов на удаленной горнодобывающей площадке?",
+            "ja": "遠隔地の鉱山現場でねじ修理インサートを在庫することはボルトの在庫とどう違うのですか？",
+            "de": "Warum unterscheidet sich die Lagerung von Gewindereparaturinsätzen von der Lagerung von Schrauben auf einer abgelegenen Bergbaustelle?",
+            "hi": "दूरस्थ खनन स्थल पर थ्रेड रिपेयर इंसर्ट स्टॉक करना बोल्ट स्टॉक करने से अलग क्यों है?"
+          },
+          "a": {
+            "en": "Inserts are consumed in ones and twos at unpredictable moments and always at the worst time, so a small deliberately chosen range prevents converting a small purchase into an emergency freight movement.",
+            "zh": "嵌件以一对一或两两的形式在不可预测的时刻消耗，而且总是在最糟糕的时候，因此精心选择的小范围可以避免将小额采购变成紧急货运。",
+            "es": "Los insertos se consumen de uno en uno o de dos en dos en momentos impredecibles y siempre en el peor momento, por lo que un rango pequeño y deliberadamente elegido evita convertir una compra pequeña en un movimiento de carga de emergencia.",
+            "fr": "Les inserts sont consommés par un ou deux à des moments imprévisibles et toujours au pire moment, donc une petite gamme choisie délibérément évite de transformer un petit achat en un mouvement de fret d'urgence.",
+            "pt": "Os insertos são consumidos de um em um ou de dois em dois em momentos imprevisíveis e sempre no pior momento, então uma pequena faixa deliberadamente escolhida evita converter uma compra pequena em um movimento de carga de emergência.",
+            "ar": "يتم استهلاك الإدراجات واحدًا أو اثنين في أوقات غير متوقعة ودائمًا في أسوأ الأوقات، لذا فإن نطاقًا صغيرًا مختارًا عن عمد يمنع تحويل شراء صغير إلى حركة شحن طارئة.",
+            "ru": "Вставки расходуются по одной или две в непредсказуемые моменты и всегда в самое неподходящее время, поэтому небольшой преднамеренно выбранный ассортимент предотвращает превращение небольшой покупки в экстренную перевозку.",
+            "ja": "インサートは予測不能な瞬間に1つまたは2つ消費され、常に最悪のタイミングで消費されるため、意図的に選ばれた小さな範囲により、小さな購入が緊急貨物輸送に変わるのを防ぎます。",
+            "de": "Inserts werden einzeln oder paarweise zu unvorhersehbaren Zeiten verbraucht und immer zur schlimmsten Zeit, daher verhindert eine kleine, bewusst gewählte Auswahl, dass ein kleiner Kauf zu einem Notfrachttransport wird.",
+            "hi": "इंसर्ट अप्रत्याशित क्षणों में एक या दो में खपत होते हैं और हमेशा सबसे बुरे समय पर, इसलिए एक छोटी जानबूझकर चुनी गई रेंज छोटी खरीद को आपातकालीन फ्रेट मूवमेंट में बदलने से रोकती है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What should be recorded after completing a thread repair on mining equipment?",
+            "zh": "采矿设备完成螺纹修复后应该记录什么？",
+            "es": "¿Qué se debe registrar después de completar una reparación de rosca en equipos de minería?",
+            "fr": "Que faut-il enregistrer après avoir terminé une réparation de filetage sur un équipement minier ?",
+            "pt": "O que deve ser registrado após concluir um reparo de rosca em equipamentos de mineração?",
+            "ar": "ماذا يجب تسجيله بعد إكمال إصلاح الخيط على معدات التعدين؟",
+            "ru": "Что следует записать после завершения ремонта резьбы на горнодобывающем оборудовании?",
+            "ja": "鉱山設備のねじ修理完了後に記録すべきことは何ですか？",
+            "de": "Was sollte nach Abschluss einer Gewindereparatur an Bergbaugeräten aufgezeichnet werden?",
+            "hi": "खनन उपकरण पर थ्रेड मरम्मत पूरी करने के बाद क्या रिकॉर्ड किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "Four items belong in the record: that the hole is a modification, the repair method used, the specification of the insert and the date performed, so the next maintenance planner and auditor know the hole is not original.",
+            "zh": "记录中应包含四项内容：孔是改装件、使用的修复方法、嵌件规格和执行日期，以便下一位维护计划员和审计员知道该孔不是原装的。",
+            "es": "Cuatro elementos pertenecen al registro: que el orificio es una modificación, el método de reparación utilizado, la especificación del inserto y la fecha de realización, para que el próximo planificador de mantenimiento y el auditor sepan que el orificio no es original.",
+            "fr": "Quatre éléments appartiennent au dossier : que le trou est une modification, la méthode de réparation utilisée, la spécification de l'insert et la date d'exécution, afin que le prochain planificateur de maintenance et l'auditeur sachent que le trou n'est pas d'origine.",
+            "pt": "Quatro itens pertencem ao registro: que o furo é uma modificação, o método de reparo usado, a especificação do inserto e a data realizada, para que o próximo planejador de manutenção e o auditor saibam que o furo não é original.",
+            "ar": "تنتمي أربعة عناصر إلى السجل: أن الثقب تعديل، وطريقة الإصلاح المستخدمة، ومواصفات الإدراج، وتاريخ التنفيذ، حتى يعرف مخطط الصيانة التالي والمدقق أن الثقب ليس أصليًا.",
+            "ru": "Четыре позиции должны быть в записи: что отверстие является модификацией, использованный метод ремонта, спецификация вставки и дата выполнения, чтобы следующий планировщик обслуживания и аудитор знали, что отверстие не оригинальное.",
+            "ja": "記録に含めるべき4つの項目：穴が改造であること、使用した修理方法、インサートの仕様、実施日。これにより、次のメンテナンスプランナーと監査人が穴がオリジナルではないことを知ることができます。",
+            "de": "Vier Punkte gehören in den Bericht: dass das Loch eine Modifikation ist, die verwendete Reparaturmethode, die Spezifikation des Inserts und das Ausführungsdatum, damit der nächste Wartungsplaner und der Prüfer wissen, dass das Loch nicht original ist.",
+            "hi": "रिकॉर्ड में चार आइटम शामिल होने चाहिए: कि होल एक संशोधन है, इस्तेमाल की गई मरम्मत विधि, इंसर्ट का विनिर्देशन और निष्पादन की तारीख, ताकि अगला रखरखाव योजनाकार और ऑडिटर जानें कि होल मूल नहीं है।"
+          }
+        }
+      ]
     }
   ]
 }

@@ -143,7 +143,87 @@
       "body": {
         "en": "<p>The articles below cover related aspects of corridor records and documents: handover dossiers for fastener projects, customs document sets across three countries, and batch traceability against mill test certificates.</p><ul><li><a href=\"/en/industry/project-quality-dossier-handover-fastener-2026/\">Project quality dossier handover for fastener supply</a></li><li><a href=\"/en/industry/africa-corridor-customs-document-set-three-country-comparison-2026/\">Customs document sets across three corridor countries</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">Batch traceability and mill test certificate consistency</a></li></ul>",
         "zh": "<p>以下文章涵盖走廊记录与单证的相关内容：紧固件项目的质量文件包移交、三个走廊国家的清关单证组合，以及批次追溯与材质检验证书的一致性。</p><ul><li><a href=\"/en/industry/project-quality-dossier-handover-fastener-2026/\">紧固件供应的项目质量文件包移交</a></li><li><a href=\"/en/industry/africa-corridor-customs-document-set-three-country-comparison-2026/\">三个走廊国家的清关单证组合</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯与材质检验证书一致性</a></li></ul>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should I organise shipment records for an audit?",
+            "zh": "我应该如何组织发货记录以供审核？",
+            "es": "¿Cómo debo organizar los registros de envío para una auditoría?",
+            "fr": "Comment dois-je organiser les enregistrements d'expédition pour un audit ?",
+            "pt": "Como devo organizar os registros de remessa para uma auditoria?",
+            "ar": "كيف يمكنني تنظيم سجلات الشحنة لإجراء التدقيق؟",
+            "ru": "Как мне организовать записи об отправке для проверки?",
+            "ja": "監査のために出荷記録をどのように整理すればよいですか?",
+            "de": "Wie sollte ich Sendungsaufzeichnungen für ein Audit organisieren?",
+            "hi": "मुझे ऑडिट के लिए शिपमेंट रिकॉर्ड कैसे व्यवस्थित करना चाहिए?"
+          },
+          "a": {
+            "en": "Use one unique order or shipment reference so commercial, technical, transport and customs records can be retrieved together.",
+            "zh": "使用唯一的订单或装运参考号，以便可以同时检索商业、技术、运输和海关记录。",
+            "es": "Utilice una referencia única de pedido o envío para poder recuperar juntos los registros comerciales, técnicos, de transporte y de aduanas.",
+            "fr": "Utilisez une référence unique de commande ou d'expédition afin que les enregistrements commerciaux, techniques, de transport et douaniers puissent être récupérés ensemble.",
+            "pt": "Use uma referência única de pedido ou remessa para que os registros comerciais, técnicos, de transporte e alfandegários possam ser recuperados juntos.",
+            "ar": "استخدم مرجعًا واحدًا فريدًا للطلب أو الشحنة حتى يمكن استرجاع السجلات التجارية والفنية وسجلات النقل والجمارك معًا.",
+            "ru": "Используйте один уникальный номер заказа или отгрузки, чтобы можно было получить вместе коммерческие, технические, транспортные и таможенные данные.",
+            "ja": "1 つの固有の注文または出荷参照を使用して、商業、技術、輸送および税関の記録をまとめて取得できるようにします。",
+            "de": "Verwenden Sie eine eindeutige Bestell- oder Sendungsreferenz, damit kommerzielle, technische, Transport- und Zolldaten gemeinsam abgerufen werden können.",
+            "hi": "एक अद्वितीय ऑर्डर या शिपमेंट संदर्भ का उपयोग करें ताकि वाणिज्यिक, तकनीकी, परिवहन और सीमा शुल्क रिकॉर्ड एक साथ प्राप्त किए जा सकें।"
+          }
+        },
+        {
+          "q": {
+            "en": "Which records should stay with a fastener shipment file?",
+            "zh": "哪些记录应保留在紧固件装运文件中？",
+            "es": "¿Qué registros deben permanecer con un archivo de envío de sujetadores?",
+            "fr": "Quels enregistrements doivent rester avec un fichier d'expédition de fixations ?",
+            "pt": "Quais registros devem ficar com um arquivo de remessa de fixadores?",
+            "ar": "ما هي السجلات التي يجب الاحتفاظ بها مع ملف الشحن المثبت؟",
+            "ru": "Какие записи должны храниться в досье на отгрузку крепежных изделий?",
+            "ja": "ファスナー出荷ファイルにどのレコードを含める必要がありますか?",
+            "de": "Welche Aufzeichnungen sollten in einer Datei zur Lieferung von Verbindungselementen verbleiben?",
+            "hi": "फास्टनर शिपमेंट फ़ाइल के साथ कौन से रिकॉर्ड रहने चाहिए?"
+          },
+          "a": {
+            "en": "Keep the contract and amendments, drawings, production and inspection records, certificates, packing list, invoice and transport documents.",
+            "zh": "保存合同及其修改、图纸、生产和检验记录、证书、装箱单、发票和运输单据。",
+            "es": "Conservar el contrato y sus modificaciones, planos, registros de producción e inspección, certificados, lista de embalaje, factura y documentos de transporte.",
+            "fr": "Conserver le contrat et les avenants, les dessins, les dossiers de production et d'inspection, les certificats, la liste de colisage, la facture et les documents de transport.",
+            "pt": "Conservar o contrato e aditivos, desenhos, registros de produção e inspeção, certificados, lista de embalagem, fatura e documentos de transporte.",
+            "ar": "الاحتفاظ بالعقد وتعديلاته والرسومات وسجلات الإنتاج والفحص والشهادات وقائمة التعبئة والفواتير ومستندات النقل.",
+            "ru": "Сохраняйте договор и поправки, чертежи, записи о производстве и проверках, сертификаты, упаковочный лист, счета-фактуры и транспортные документы.",
+            "ja": "契約書と修正書、図面、製造と検査の記録、証明書、梱包リスト、請求書、輸送書類を保管してください。",
+            "de": "Bewahren Sie den Vertrag und seine Änderungen, Zeichnungen, Produktions- und Prüfprotokolle, Zertifikate, Packlisten, Rechnungen und Transportdokumente auf.",
+            "hi": "अनुबंध और संशोधन, चित्र, उत्पादन और निरीक्षण रिकॉर्ड, प्रमाण पत्र, पैकिंग सूची, चालान और परिवहन दस्तावेज़ रखें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What makes an audit response easier to retrieve?",
+            "zh": "是什么让审计响应更容易检索？",
+            "es": "¿Qué hace que una respuesta de auditoría sea más fácil de recuperar?",
+            "fr": "Qu'est-ce qui rend une réponse d'audit plus facile à récupérer ?",
+            "pt": "O que facilita a recuperação de uma resposta de auditoria?",
+            "ar": "ما الذي يجعل استرجاع استجابة التدقيق أسهل؟",
+            "ru": "Что облегчает получение ответа по результатам аудита?",
+            "ja": "監査応答を取得しやすくするものは何ですか?",
+            "de": "Was erleichtert das Abrufen einer Audit-Antwort?",
+            "hi": "ऑडिट प्रतिक्रिया को पुनः प्राप्त करना क्या आसान बनाता है?"
+          },
+          "a": {
+            "en": "Create a retrieval path from the shipment question to its order reference and linked production, inspection and delivery records.",
+            "zh": "创建从装运问题到其订单参考以及链接的生产、检验和交货记录的检索路径。",
+            "es": "Cree una ruta de recuperación desde la pregunta de envío hasta su referencia de pedido y los registros vinculados de producción, inspección y entrega.",
+            "fr": "Créez un chemin de récupération depuis la question d'expédition jusqu'à sa référence de commande et les enregistrements de production, d'inspection et de livraison liés.",
+            "pt": "Crie um caminho de recuperação desde a questão do envio até sua referência de pedido e vincule registros de produção, inspeção e entrega.",
+            "ar": "قم بإنشاء مسار استرداد من سؤال الشحنة إلى مرجع الأمر الخاص بها وسجلات الإنتاج والفحص والتسليم المرتبطة.",
+            "ru": "Создайте путь поиска от вопроса об отправке до ссылки на заказ и связанных записей о производстве, проверке и доставке.",
+            "ja": "出荷質問からその注文参照、およびリンクされた製造、検査、配送記録までの検索パスを作成します。",
+            "de": "Erstellen Sie einen Abrufpfad von der Sendungsfrage zu ihrer Bestellreferenz und den verknüpften Produktions-, Inspektions- und Lieferdatensätzen.",
+            "hi": "शिपमेंट प्रश्न से उसके ऑर्डर संदर्भ और लिंक किए गए उत्पादन, निरीक्षण और वितरण रिकॉर्ड तक एक पुनर्प्राप्ति पथ बनाएं।"
+          }
+        }
+      ]
     }
   ]
 }

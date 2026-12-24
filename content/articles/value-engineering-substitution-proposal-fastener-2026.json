@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of proposing and approving changes: preparing a technical deviation schedule, first-article sample approval, and building an approved vendor list against project specifications.</p><ul><li><a href=\"/en/industry/technical-deviation-schedule-tender-fastener-2026/\">Preparing a technical deviation schedule for a tender</a></li><li><a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">Fastener sample approval and first-article process</a></li><li><a href=\"/en/industry/approved-vendor-list-project-spec-fastener-2026/\">Approved vendor list against project specifications</a></li></ul>",
         "zh": "<p>以下文章涵盖提出与批准变更的相关内容：编制技术偏差表、首件样品批准，以及依据项目规格构建合格供应商名单。</p><ul><li><a href=\"/en/industry/technical-deviation-schedule-tender-fastener-2026/\">投标技术偏差表的编制</a></li><li><a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">紧固件样品批准与首件流程</a></li><li><a href=\"/en/industry/approved-vendor-list-project-spec-fastener-2026/\">依据项目规格构建合格供应商名单</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "When should I propose a fastener substitution on an African project?",
+            "zh": "在非洲项目上，我应该何时提出紧固件替代方案？",
+            "es": "¿Cuándo debo proponer una sustitución de sujetadores en un proyecto africano?",
+            "fr": "Quand dois-je proposer une substitution de fixation sur un projet africain ?",
+            "pt": "Quando devo propor uma substituição de fixadores em um projeto africano?",
+            "ar": "متى يجب أن أقترح استبدال مثبت في مشروع أفريقي؟",
+            "ru": "Когда следует предлагать замену крепежа на африканском проекте?",
+            "ja": "アフリカのプロジェクトでファスナーの代替を提案すべきタイミングは？",
+            "de": "Wann sollte ich einen Austausch von Befestigungselementen bei einem afrikanischen Projekt vorschlagen?",
+            "hi": "अफ्रीकी प्रोजेक्ट पर फास्टनर प्रतिस्थापन कब प्रस्तावित करना चाहिए?"
+          },
+          "a": {
+            "en": "Propose a substitution when the specified item cannot be supplied within project needs due to lead time, supply interruption or discontinuation and an alternative can meet the function. The excerpt states a substitution is worth proposing only when it solves a real problem the owner can see is beneficial, such as availability issues.",
+            "zh": "当指定物品因交货期、供应中断或停产而无法在项目需求内供应，且有替代品可满足功能时，提出替代方案。摘录指出，只有当替代方案能解决业主可见的实际问题（如可用性问题）时，才值得提出。",
+            "es": "Proponga una sustitución cuando el artículo especificado no pueda suministrarse dentro de las necesidades del proyecto debido a plazos de entrega, interrupción del suministro o discontinuación y exista una alternativa que cumpla la función. El extracto indica que una sustitución vale la pena solo cuando resuelve un problema real que el propietario puede ver como beneficioso, como problemas de disponibilidad.",
+            "fr": "Proposez une substitution lorsque l'article spécifié ne peut être fourni dans les délais du projet en raison des délais, d'une interruption d'approvisionnement ou d'une discontinuation et qu'une alternative peut remplir la fonction. L'extrait indique qu'une substitution ne vaut la peine d'être proposée que si elle résout un problème réel que le propriétaire peut voir comme bénéfique, comme les problèmes de disponibilité.",
+            "pt": "Proponha uma substituição quando o item especificado não puder ser fornecido dentro das necessidades do projeto devido a prazo de entrega, interrupção do fornecimento ou descontinuação e houver uma alternativa que atenda à função. O trecho afirma que uma substituição vale a pena apenas quando resolve um problema real que o proprietário pode ver como benéfico, como problemas de disponibilidade.",
+            "ar": "اقترح استبدالًا عندما لا يمكن توفير العنصر المحدد ضمن احتياجات المشروع بسبب المهلة الزمنية أو انقطاع التوريد أو التوقف، ويمكن للبديل تلبية الوظيفة. يذكر المقتطف أن الاستبدال يستحق الاقتراح فقط عندما يحل مشكلة حقيقية يمكن للمالك رؤيتها كمفيدة، مثل مشكلات التوافر.",
+            "ru": "Предлагайте замену, когда указанный элемент не может быть поставлен в сроки проекта из-за времени выполнения, перебоев в поставках или прекращения производства, а альтернатива может выполнить функцию. В выдержке указано, что замену стоит предлагать только тогда, когда она решает реальную проблему, которую владелец может увидеть как полезную, например проблемы с доступностью.",
+            "ja": "指定品がリードタイム、供給中断または廃止によりプロジェクトのニーズ内に供給できず、代替品が機能に対応できる場合に代替を提案する。抜粋では、代替案が所有者にとって有益と見なせる実際の問題（可用性問題など）を解決する場合にのみ、代替を提案する価値があると述べている。",
+            "de": "Schlagen Sie einen Austausch vor, wenn der angegebene Artikel aufgrund von Lieferzeiten, Lieferunterbrechungen oder Einstellung nicht innerhalb der Projektanforderungen geliefert werden kann und eine Alternative die Funktion erfüllen kann. Der Auszug besagt, dass ein Austausch nur dann vorgeschlagen werden sollte, wenn er ein reales Problem löst, das der Eigentümer als vorteilhaft ansieht, wie Verfügbarkeitsprobleme.",
+            "hi": "जब निर्दिष्ट आइटम लीड टाइम, सप्लाई में रुकावट या बंद होने के कारण प्रोजेक्ट की जरूरतों के भीतर सप्लाई नहीं किया जा सकता और कोई विकल्प कार्य पूरा कर सकता है, तो प्रतिस्थापन प्रस्तावित करें। अंश में कहा गया है कि प्रतिस्थापन केवल तब प्रस्तावित करना चाहिए जब वह मालिक को लाभकारी दिखने वाली वास्तविक समस्या (जैसे उपलब्धता) को हल करे।"
+          }
+        },
+        {
+          "q": {
+            "en": "What must a substitution proposal include to be reviewed quickly?",
+            "zh": "替代提案必须包含哪些内容才能快速审核？",
+            "es": "¿Qué debe incluir una propuesta de sustitución para que se revise rápidamente?",
+            "fr": "Que doit contenir une proposition de substitution pour être examinée rapidement ?",
+            "pt": "O que uma proposta de substituição deve incluir para ser revisada rapidamente?",
+            "ar": "ماذا يجب أن تتضمن مقترح الاستبدال ليتم مراجعته بسرعة؟",
+            "ru": "Что должно включать предложение о замене для быстрого рассмотрения?",
+            "ja": "代替提案を迅速に審査してもらうには何を含めるべきか？",
+            "de": "Was muss ein Austauschvorschlag enthalten, um schnell geprüft zu werden?",
+            "hi": "प्रतिस्थापन प्रस्ताव में क्या शामिल होना चाहिए ताकि जल्दी समीक्षा हो?"
+          },
+          "a": {
+            "en": "Include identification of the specified item with clause reference and the proposed alternative described precisely, plus the reason and a clause-by-clause mapping of how the alternative meets the specification. The excerpt requires that a proposal give the reviewer everything needed to decide with no further questions, organised for a busy engineer.",
+            "zh": "包括指定物品的识别（带条款参考）和精确描述的拟议替代品，以及理由和替代品如何符合规范的逐条款映射。摘录要求提案为审核者提供做出决定所需的一切，无需进一步问题，并针对忙碌的工程师组织内容。",
+            "es": "Incluya la identificación del artículo especificado con referencia a la cláusula y la alternativa propuesta descrita con precisión, más el motivo y un mapeo cláusula por cláusula de cómo la alternativa cumple con la especificación. El extracto requiere que una propuesta proporcione al revisor todo lo necesario para decidir sin más preguntas, organizado para un ingeniero ocupado.",
+            "fr": "Incluez l'identification de l'article spécifié avec référence à la clause et l'alternative proposée décrite précisément, plus la raison et un mappage clause par clause de la façon dont l'alternative répond à la spécification. L'extrait exige qu'une proposition donne au réviseur tout ce qui est nécessaire pour décider sans questions supplémentaires, organisée pour un ingénieur occupé.",
+            "pt": "Inclua a identificação do item especificado com referência à cláusula e a alternativa proposta descrita precisamente, além do motivo e um mapeamento cláusula por cláusula de como a alternativa atende à especificação. O trecho exige que uma proposta forneça ao revisor tudo o que é necessário para decidir sem mais perguntas, organizado para um engenheiro ocupado.",
+            "ar": "قم بتضمين تحديد العنصر المحدد مع مرجع البند وال بديل المقترح الموصوف بدقة، بالإضافة إلى السبب ورسم خريطة بندًا بندًا لكيفية تلبية البديل للمواصفات. يتطلب المقتطف أن يقدم المقترح للمراجع كل ما يحتاجه لاتخاذ القرار دون أسئلة إضافية، منظمًا لمهندس مشغول.",
+            "ru": "Включите идентификацию указанного элемента со ссылкой на пункт и точно описанную предлагаемую альтернативу, а также причину и построчное сопоставление того, как альтернатива соответствует спецификации. В выдержке требуется, чтобы предложение давало рецензенту все необходимое для принятия решения без дополнительных вопросов, организованное для занятого инженера.",
+            "ja": "指定品の識別（条項参照付き）と代替品の正確な説明、理由、および代替品が仕様にどのように適合するかの条項ごとのマッピングを含める。抜粋では、提案が多忙なエンジニア向けに整理され、レビュアーが追加質問なしで決定できるすべてを提供する必要があると述べている。",
+            "de": "Fügen Sie die Identifikation des angegebenen Artikels mit Klauselreferenz und die präzise beschriebene vorgeschlagene Alternative hinzu, sowie den Grund und eine klauselweise Zuordnung, wie die Alternative der Spezifikation entspricht. Der Auszug verlangt, dass ein Vorschlag dem Prüfer alles Nötige zur Entscheidung ohne weitere Fragen liefert, organisiert für einen beschäftigten Ingenieur.",
+            "hi": "निर्दिष्ट आइटम की पहचान (क्लॉज संदर्भ सहित) और प्रस्तावित विकल्प का सटीक विवरण, कारण तथा विकल्प स्पेसिफिकेशन को कैसे पूरा करता है इसका क्लॉज-बाय-क्लॉज मैपिंग शामिल करें। अंश में कहा गया है कि प्रस्ताव समीक्षक को बिना आगे सवालों के निर्णय लेने के लिए सब कुछ दे, व्यस्त इंजीनियर के लिए व्यवस्थित।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should the equivalence of a proposed fastener alternative be argued?",
+            "zh": "应如何论证拟议紧固件替代品的等效性？",
+            "es": "¿Cómo se debe argumentar la equivalencia de una alternativa de sujetador propuesta?",
+            "fr": "Comment argumenter l'équivalence d'une alternative de fixation proposée ?",
+            "pt": "Como deve ser argumentada a equivalência de uma alternativa de fixador proposta?",
+            "ar": "كيف يجب مناقشة تكافؤ البديل المقترح للمثبت؟",
+            "ru": "Как следует аргументировать эквивалентность предлагаемой альтернативы крепежа?",
+            "ja": "提案されたファスナー代替品の同等性をどのように主張すべきか？",
+            "de": "Wie sollte die Gleichwertigkeit einer vorgeschlagenen Befestigungsalternative argumentiert werden?",
+            "hi": "प्रस्तावित फास्टनर विकल्प की समानता को कैसे तर्क दिया जाए?"
+          },
+          "a": {
+            "en": "Build the argument from the function of the connection first, then map the alternative to specification clauses in a table showing requirement and alternative position for each. The excerpt states the core is arguing equivalence for the purpose based on function, not item similarity, using a clear order and clause mapping.",
+            "zh": "首先从连接的功能构建论证，然后在表格中将替代品映射到规范条款，显示每项的要求和替代品立场。摘录指出核心是基于功能而非物品相似性论证目的等效性，使用清晰顺序和条款映射。",
+            "es": "Construya el argumento a partir de la función de la conexión primero, luego mapee la alternativa a las cláusulas de la especificación en una tabla que muestre el requisito y la posición de la alternativa para cada una. El extracto indica que el núcleo es argumentar la equivalencia para el propósito basado en la función, no en la similitud del artículo, usando un orden claro y mapeo de cláusulas.",
+            "fr": "Construisez l'argument à partir de la fonction de la connexion en premier, puis mappez l'alternative aux clauses de la spécification dans un tableau montrant l'exigence et la position de l'alternative pour chacune. L'extrait indique que le cœur est d'argumenter l'équivalence pour l'usage basé sur la fonction, pas sur la similarité des articles, en utilisant un ordre clair et un mappage de clauses.",
+            "pt": "Construa o argumento a partir da função da conexão primeiro, depois mapeie a alternativa às cláusulas da especificação em uma tabela mostrando o requisito e a posição da alternativa para cada uma. O trecho afirma que o núcleo é argumentar a equivalência para o propósito com base na função, não na similaridade do item, usando uma ordem clara e mapeamento de cláusulas.",
+            "ar": "ابنِ الحجة من وظيفة الاتصال أولاً، ثم ارسم خريطة البديل إلى بنود المواصفات في جدول يوضح المتطلب وموقف البديل لكل منها. يذكر المقتطف أن الجوهر هو مناقشة التكافؤ للغرض بناءً على الوظيفة، وليس تشابه العنصر، باستخدام ترتيب واضح ورسم خرائط البنود.",
+            "ru": "Стройте аргумент сначала от функции соединения, затем сопоставьте альтернативу с пунктами спецификации в таблице, показывающей требование и позицию альтернативы для каждого. В выдержке указано, что ядро — это аргументация эквивалентности для цели на основе функции, а не сходства элементов, с использованием четкого порядка и сопоставления пунктов.",
+            "ja": "まず接続の機能から議論を構築し、次に代替品を仕様の条項にマッピングしたテーブルで、各条項の要件と代替品の立場を示す。抜粋では、核心は機能に基づく目的の等価性を主張することで、物品の類似性ではなく、明確な順序と条項マッピングを使用すると述べている。",
+            "de": "Bauen Sie das Argument zuerst aus der Funktion der Verbindung auf, dann ordnen Sie die Alternative den Spezifikationsklauseln in einer Tabelle zu, die Anforderung und Position der Alternative für jede zeigt. Der Auszug besagt, dass der Kern die Argumentation der Gleichwertigkeit für den Zweck auf Basis der Funktion ist, nicht der Ähnlichkeit der Artikel, unter Verwendung einer klaren Reihenfolge und Klauselzuordnung.",
+            "hi": "सबसे पहले कनेक्शन के फंक्शन से तर्क बनाएं, फिर स्पेसिफिकेशन क्लॉज को एक टेबल में मैप करें जिसमें प्रत्येक के लिए आवश्यकता और विकल्प की स्थिति दिखाई जाए। अंश में कहा गया है कि मूल बात फंक्शन के आधार पर उद्देश्य की समानता का तर्क देना है, न कि आइटम की समानता, स्पष्ट क्रम और क्लॉज मैपिंग का उपयोग करके।"
+          }
+        }
+      ]
     }
   ]
 }

@@ -3,7 +3,7 @@
   "category": "Quality Guide",
   "region": "africa",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "readTime": 10,
   "image": "/images/articles/africa-industrial-1.jpg",
   "imageAlt": {
@@ -80,7 +80,7 @@
         "zh": "断裂的螺栓是证据，而证据会被破坏"
       },
       "body": {
-        "en": "<p>When a bolt breaks on site, the first reaction is practical: replace it, restart the machine, get the structure back in service. That reaction is right, but it often destroys the one thing that could answer the question everyone will ask next: why did it break, and whose problem is it?</p><p>A fastener failure is a puzzle with four sets of clues. The first is the fracture surface itself, which records how the metal parted. The second is the surrounding joint: the washers, the mating thread, the condition of the surfaces and the signs of loosening or overload. The third is the history of the part: its lot, its mill documents, its coating route, its storage and its installation. The fourth is the loading and environment the joint actually saw. Any one of them is incomplete without the others.</p><p>This guide sets out a practical evidence chain for a buyer or site engineer who is not a metallurgist. It explains how to read the broad type of a fracture, how to keep samples intact, how traceability connects a broken bolt back to a batch, how responsibility is usually divided between three parties, and what an 8D report should contain.</p><p>It gives no fatigue cycle counts, tightening values or preload figures. Failure analysis depends on the facts of each joint, and the right place for numbers is the laboratory report.</p><p>A word of caution on interpretation. What a person can see with the naked eye on site is a clue, not a conclusion. A trained laboratory examination, with magnification, sectioning and material tests, is what turns a clue into a finding. Nothing in this guide replaces that, and it is written so that your site work does not stand in its way.</p>",
+        "en": "<p>Fracture surface evidence is what turns a broken bolt into an answerable question about cause and liability, and on site it is usually destroyed by the first practical reaction. That reaction is right, but it often destroys the one thing that could answer the question everyone will ask next: why did it break, and whose problem is it?</p><p>A fastener failure is a puzzle with four sets of clues. The first is the fracture surface itself, which records how the metal parted. The second is the surrounding joint: the washers, the mating thread, the condition of the surfaces and the signs of loosening or overload. The third is the history of the part: its lot, its mill documents, its coating route, its storage and its installation. The fourth is the loading and environment the joint actually saw. Any one of them is incomplete without the others.</p><p>This guide sets out a practical evidence chain for a buyer or site engineer who is not a metallurgist. It explains how to read the broad type of a fracture, how to keep samples intact, how traceability connects a broken bolt back to a batch, how responsibility is usually divided between three parties, and what an 8D report should contain.</p><p>It gives no fatigue cycle counts, tightening values or preload figures. Failure analysis depends on the facts of each joint, and the right place for numbers is the laboratory report.</p><p>A word of caution on interpretation. What a person can see with the naked eye on site is a clue, not a conclusion. A trained laboratory examination, with magnification, sectioning and material tests, is what turns a clue into a finding. Nothing in this guide replaces that, and it is written so that your site work does not stand in its way.</p>",
         "zh": "<p>现场的螺栓一旦断裂，人们的第一反应往往是务实的：换掉它，重启设备，让结构尽快恢复使用。这种反应没有错，但它常常毁掉了能够回答下一个人人都会问的问题的唯一东西：它为什么会断，这是谁的问题？</p><p>紧固件失效是一道有四组线索的谜题。第一组是断口表面本身，它记录了金属是怎样分离的。第二组是周边的连接：垫圈、配合螺纹、表面状态，以及松动或过载的迹象。第三组是零件的履历：批次、钢厂文件、涂层路线、存放和安装情况。第四组是这个连接实际承受过的载荷和环境。其中任何一组离开其他几组都是不完整的。</p><p>本文为不是金相专家的采购方或现场工程师，提供一条实用的证据链。它说明如何判读断口的大致类型、如何保持样品完整、可追溯性如何把断裂的螺栓与批次联系起来、三方责任通常如何划分，以及 8D 报告应当包含什么。</p><p>文中不给出疲劳循环次数、拧紧数值或预紧力数据。失效分析取决于每个连接的具体事实，数字的正确位置是实验室报告。</p><p>关于判读有一句提醒：人在现场用肉眼能看到的是线索，而不是结论。只有经过放大观察、取样切割和材料试验的专业实验室检验，才能把线索变成结论。本文的任何内容都不能取代这一步，并且写作时就考虑了不让现场的工作妨碍它。</p>"
       }
     },
@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>When a failure is reported, we start from the records. We will look at the lot number on the label, the mill test certificate and the dimensional inspection report for that shipment, the production record we hold and any retained sample. We will tell you what the records show and what they do not show.</p><p>We support independent laboratory examination and will cooperate with a sample protocol agreed by both sides. We do not ask a buyer to send us a cleaned or reassembled sample, and we do not offer a conclusion before the evidence is in.</p><p>We do not give installation parameters, tightening values or preload figures for pressure-retaining or lifting joints, and we do not state a fatigue life. Those belong to the designer of the joint.</p><p>If you are about to order for a critical joint, a short brief helps us prepare the records you may later want:</p><ul><li>grade, size and standard;</li><li>coating requirement;</li><li>the loading and environment, in general terms;</li><li>how lot numbers should appear on the carton label and the documents.</li></ul><p>Good traceability is cheap to build at the start of an order and impossible to build after a failure.</p>",
+        "en": "<p>When a failure is reported, we start from the records. We will look at the lot number on the label, the mill test certificate and the dimensional inspection report for that shipment, the production record we hold and any retained sample. We will tell you what the records show and what they do not show.</p><p>We support independent laboratory examination and will cooperate with a sample protocol agreed by both sides. We do not ask a buyer to send us a cleaned or reassembled sample, and we do not offer a conclusion before the evidence is in.</p><p>We do not give installation parameters, tightening values or preload figures for pressure-retaining or lifting joints, and we do not state a fatigue life. Those belong to the designer of the joint.</p><p>If you are about to order for a critical joint, a short brief helps us prepare the records you may later want:</p><ul><li>grade, size and standard;</li><li>coating requirement;</li><li>the loading and environment, in general terms;</li><li>how lot numbers should appear on the carton label and the documents.</li></ul><p>Good traceability is cheap to build at the start of an order and impossible to build after a failure.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>收到失效报告时，我们从记录入手。我们会查看标签上的批号、该票货的材质证明书和尺寸检验报告、我们持有的生产记录以及任何留样。我们会告诉您记录显示了什么，以及没有显示什么。</p><p>我们支持独立实验室检验，并会配合双方商定的样品处理规程。我们不会要求买方把清洗过或重新装配过的样品寄给我们，也不会在证据到齐之前提供结论。</p><p>我们不提供承压或起重连接的安装参数、拧紧数值或预紧力数据，也不给出疲劳寿命。这些属于连接的设计者。</p><p>如果您即将为关键连接下单，一份简短的说明有助于我们准备您日后可能需要的记录：</p><ul><li>强度等级、规格和标准；</li><li>涂层要求；</li><li>概括性的载荷和环境说明；</li><li>批号应如何出现在纸箱标签和文件上。</li></ul><p>良好的可追溯性在订单开始时建立成本很低，而在失效之后则无法补建。</p>"
       }
     },
@@ -157,9 +157,89 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-failure-analysis-case-studies/\">fastener failure analysis case studies</a>, the <a href=\"/en/industry/hydrogen-embrittlement-risk-plated-high-strength-bolts-2026/\">hydrogen embrittlement guide for plated bolts</a> and the <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">batch traceability and MTC consistency guide</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-failure-analysis-case-studies/\">fastener failure analysis case studies</a>, the <a href=\"/en/industry/hydrogen-embrittlement-risk-plated-high-strength-bolts-2026/\">hydrogen embrittlement guide for plated bolts</a> and the <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">batch traceability and MTC consistency guide</a>.</p><p><a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) and <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-failure-analysis-case-studies/\">紧固件失效分析案例</a>、<a href=\"/en/industry/hydrogen-embrittlement-risk-plated-high-strength-bolts-2026/\">电镀螺栓氢脆指南</a>以及<a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯与材质证明书一致性指南</a>。</p>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What should I do first after a bolt fracture?",
+            "zh": "螺栓断裂后首先应该做什么？",
+            "es": "¿Qué debo hacer primero después de una fractura de perno?",
+            "fr": "Que dois-je faire en premier après une rupture de boulon ?",
+            "pt": "O que devo fazer primeiro após uma fratura do parafuso?",
+            "ar": "ما الذي يجب علي فعله أولاً بعد كسر الترباس؟",
+            "ru": "Что делать в первую очередь после перелома болта?",
+            "ja": "ボルトが破損した後、最初に何をすべきですか?",
+            "de": "Was sollte ich nach einem Schraubenbruch zuerst tun?",
+            "hi": "बोल्ट फ्रैक्चर के बाद मुझे सबसे पहले क्या करना चाहिए?"
+          },
+          "a": {
+            "en": "Photograph the joint in place and preserve the fracture surface before moving or cleaning the failed parts.",
+            "zh": "在移动或清洁故障部件之前，对接头进行适当拍摄并保留断裂表面。",
+            "es": "Fotografíe la junta en su lugar y conserve la superficie de la fractura antes de mover o limpiar las piezas defectuosas.",
+            "fr": "Photographiez le joint en place et préservez la surface de fracture avant de déplacer ou de nettoyer les pièces défaillantes.",
+            "pt": "Fotografe a junta no lugar e preserve a superfície da fratura antes de mover ou limpar as peças com defeito.",
+            "ar": "تصوير المفصل في مكانه والحفاظ على سطح الكسر قبل تحريك الأجزاء الفاشلة أو تنظيفها.",
+            "ru": "Сфотографируйте соединение на месте и сохраните поверхность излома перед перемещением или очисткой вышедших из строя частей.",
+            "ja": "破損した部品を移動または洗浄する前に、所定の位置にある接合部を写真に撮り、破断面を保存します。",
+            "de": "Fotografieren Sie die Verbindung an Ort und Stelle und konservieren Sie die Bruchfläche, bevor Sie die defekten Teile bewegen oder reinigen.",
+            "hi": "टूटे हुए हिस्सों को हिलाने या साफ करने से पहले जोड़ की तस्वीर लें और फ्रैक्चर सतह को सुरक्षित रखें।"
+          }
+        },
+        {
+          "q": {
+            "en": "Can a fracture surface alone assign liability?",
+            "zh": "可以仅凭断裂面来分配责任吗？",
+            "es": "¿Puede la superficie de la fractura por sí sola asignar responsabilidad?",
+            "fr": "Une surface de fracture peut-elle à elle seule engager une responsabilité ?",
+            "pt": "Uma superfície de fratura por si só pode atribuir responsabilidade?",
+            "ar": "هل يمكن لسطح الكسر وحده أن يحدد المسؤولية؟",
+            "ru": "Может ли только поверхность излома налагать ответственность?",
+            "ja": "破面だけで責任を特定できますか?",
+            "de": "Kann eine Bruchfläche allein eine Haftung begründen?",
+            "hi": "क्या केवल फ्रैक्चर सतह ही दायित्व निर्धारित कर सकती है?"
+          },
+          "a": {
+            "en": "No. The article says fracture evidence helps guide the investigation, while installation, production and service records also matter.",
+            "zh": "否。文章称断裂证据有助于指导调查，而安装、生产和服务记录也很重要。",
+            "es": "No. El artículo dice que la evidencia de fracturas ayuda a guiar la investigación, mientras que los registros de instalación, producción y servicio también son importantes.",
+            "fr": "Non. L'article indique que les preuves de fracture aident à guider l'enquête, tandis que les dossiers d'installation, de production et d'entretien sont également importants.",
+            "pt": "Não. O artigo diz que evidências de fratura ajudam a orientar a investigação, embora os registros de instalação, produção e serviço também sejam importantes.",
+            "ar": "لا. تشير المقالة إلى أن أدلة الكسر تساعد في توجيه التحقيق، كما أن سجلات التثبيت والإنتاج والخدمة مهمة أيضًا.",
+            "ru": "Нет. В статье говорится, что доказательства разрушения помогают в расследовании, а записи об установке, производстве и обслуживании также имеют значение.",
+            "ja": "いいえ。記事では、破損の証拠が調査の指針となる一方、設置、製造、サービスの記録も重要であると述べています。",
+            "de": "Nein. In dem Artikel heißt es, dass Bruchnachweise als Leitfaden für die Untersuchung dienen, während Installations-, Produktions- und Serviceaufzeichnungen ebenfalls von Bedeutung sind.",
+            "hi": "नहीं। लेख में कहा गया है कि फ्रैक्चर साक्ष्य जांच को निर्देशित करने में मदद करते हैं, जबकि स्थापना, उत्पादन और सेवा रिकॉर्ड भी मायने रखते हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "What records help trace a failed fastener?",
+            "zh": "哪些记录有助于追踪失效的紧固件？",
+            "es": "¿Qué registros ayudan a rastrear un sujetador fallido?",
+            "fr": "Quels enregistrements permettent de retracer une fixation défaillante ?",
+            "pt": "Quais registros ajudam a rastrear um fixador com falha?",
+            "ar": "ما هي السجلات التي تساعد في تتبع أداة التثبيت الفاشلة؟",
+            "ru": "Какие записи помогают отследить неисправный крепеж?",
+            "ja": "故障したファスナーを追跡するのに役立つ記録は何ですか?",
+            "de": "Welche Datensätze helfen bei der Rückverfolgung eines fehlerhaften Verbindungselements?",
+            "hi": "कौन से रिकॉर्ड विफल फास्टनर का पता लगाने में मदद करते हैं?"
+          },
+          "a": {
+            "en": "Link the part to its package lot, mill test certificate, dimensional inspection report and production record.",
+            "zh": "将零件链接到其包装批次、工厂测试证书、尺寸检验报告和生产记录。",
+            "es": "Vincule la pieza a su lote de paquete, certificado de prueba de fábrica, informe de inspección dimensional y registro de producción.",
+            "fr": "Liez la pièce à son lot de colis, à son certificat d'essai en usine, à son rapport d'inspection dimensionnelle et à son dossier de production.",
+            "pt": "Vincule a peça ao seu lote de embalagem, certificado de teste de usinagem, relatório de inspeção dimensional e registro de produção.",
+            "ar": "قم بربط الجزء بمجموعة العبوات الخاصة به وشهادة اختبار المطحنة وتقرير فحص الأبعاد وسجل الإنتاج.",
+            "ru": "Свяжите деталь с ее партией, сертификатом заводских испытаний, отчетом о проверке размеров и производственным протоколом.",
+            "ja": "部品をそのパッケージ ロット、工場試験証明書、寸法検査報告書、および製造記録にリンクします。",
+            "de": "Verknüpfen Sie das Teil mit seinem Paketlos, dem Werkstestzertifikat, dem Maßkontrollbericht und dem Produktionsprotokoll.",
+            "hi": "भाग को उसके पैकेज लॉट, मिल परीक्षण प्रमाणपत्र, आयामी निरीक्षण रिपोर्ट और उत्पादन रिकॉर्ड से लिंक करें।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

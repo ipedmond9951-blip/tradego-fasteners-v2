@@ -152,9 +152,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>For the connection-level detail behind these packages, see <a href=\"/en/industry/high-strength-bolt-connection-set-incoming-verification-2026/\">steel structure bolt connection inspection</a>. For how the same package behaves when it has to move by road and rail, <a href=\"/en/industry/rail-vs-road-freight-fastener-corridor-2026/\">rail versus road freight</a> sets out the trade-offs. And for the receiving end, <a href=\"/en/industry/warehouse-receiving-inspection-workflow-africa-2026/\">the receiving inspection workflow</a> describes what should happen when the crates arrive.</p>",
+        "en": "<p>For the connection-level detail behind these packages, see <a href=\"/en/industry/high-strength-bolt-connection-set-incoming-verification-2026/\">steel structure bolt connection inspection</a>. For how the same package behaves when it has to move by road and rail, <a href=\"/en/industry/rail-vs-road-freight-fastener-corridor-2026/\">rail versus road freight</a> sets out the trade-offs. And for the receiving end, <a href=\"/en/industry/warehouse-receiving-inspection-workflow-africa-2026/\">the receiving inspection workflow</a> describes what should happen when the crates arrive.</p><p>Where the buyer specifies, hold <a href=\"/en/products/self-drilling-screws/\">self-drilling screws</a> to DIN 7504 / ANSI (4.2-6.3mm × 19-150mm) and <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) when the order is raised, and TradeGo quotes against those references rather than against a trade name.</p>",
         "zh": "<p>这些配套包背后的节点细节，见<a href=\"/en/industry/high-strength-bolt-connection-set-incoming-verification-2026/\">钢结构螺栓连接检验</a>；同一批货改走铁路或公路时的取舍，见<a href=\"/en/industry/rail-vs-road-freight-fastener-corridor-2026/\">铁路与公路运输对比</a>；到货端该怎么接，见<a href=\"/en/industry/warehouse-receiving-inspection-workflow-africa-2026/\">收货检验流程</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should a pre-engineered building fastener package be kitted for site use?",
+            "zh": "预制建筑紧固件套件应如何按现场使用方式进行包装？",
+            "es": "¿Cómo se debe kitizar un paquete de sujetadores para edificios preingenierizados para su uso en obra?",
+            "fr": "Comment doit-on conditionner un kit de fixations pour bâtiments préfabriqués pour une utilisation sur site ?",
+            "pt": "Como deve ser kitado um pacote de fixadores para edifícios pré-projetados para uso no local?",
+            "ar": "كيف يجب تعبئة حزمة مثبتات المباني الجاهزة الهندسية للاستخدام في الموقع؟",
+            "ru": "Как следует комплектовать набор крепежа для быстровозводимых зданий для использования на объекте?",
+            "ja": "プレエンジニアードビル用ファスナーパッケージは現場使用に合わせてどのようにキット化すべきですか？",
+            "de": "Wie sollte ein Befestigungspaket für vorgefertigte Stahlbauten für die Baustellennutzung zusammengestellt werden?",
+            "hi": "प्री-इंजीनियर्ड बिल्डिंग फास्टनर पैकेज को साइट उपयोग के लिए कैसे किट किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "Kit by erection zone so each crate holds everything needed for a specific bay, frame line or elevation. This matches how erectors actually work rather than packing by product type.",
+            "zh": "按安装区域进行套件包装，使每个板条箱包含完成特定跨度、框架线或立面所需的所有部件。这符合安装人员的实际工作方式，而非按产品类型包装。",
+            "es": "Kit por zona de montaje para que cada caja contenga todo lo necesario para un vano, línea de marco o elevación específicos. Esto coincide con cómo trabajan realmente los montadores en lugar de empaquetar por tipo de producto.",
+            "fr": "Conditionner par zone de montage afin que chaque caisse contienne tout ce qui est nécessaire pour une travée, une ligne de cadre ou une élévation spécifique. Cela correspond à la façon dont les monteurs travaillent réellement plutôt qu'en emballant par type de produit.",
+            "pt": "Kit por zona de montagem para que cada caixa contenha tudo o necessário para um vão, linha de estrutura ou elevação específicos. Isso corresponde à forma como os montadores realmente trabalham, em vez de embalar por tipo de produto.",
+            "ar": "التعبئة حسب منطقة التركيب بحيث تحتوي كل صندوق على كل ما يلزم لخليج أو خط إطار أو ارتفاع محدد. يتوافق هذا مع كيفية عمل فرق التركيب فعليًا بدلاً من التعبئة حسب نوع المنتج.",
+            "ru": "Комплектовать по зонам монтажа, чтобы каждая ящик содержал всё необходимое для конкретного пролёта, линии каркаса или уровня. Это соответствует реальному порядку работы монтажников, а не упаковке по типу изделия.",
+            "ja": "架設ゾーンごとにキット化し、各木箱に特定のベイ、フレームラインまたはエレベーションに必要なすべてを入れる。これにより、製品タイプ別ではなく、実際に作業する順序に合わせられる。",
+            "de": "Nach Montagezonen zusammenstellen, sodass jede Kiste alles enthält, was für eine bestimmte Bucht, Rahmenlinie oder Höhe benötigt wird. Dies entspricht der tatsächlichen Arbeitsweise der Monteure statt einer Verpackung nach Produkttyp.",
+            "hi": "इरेक्शन ज़ोन के अनुसार किट करें ताकि हर क्रेट में किसी खास बे, फ्रेम लाइन या एलिवेशन के लिए जरूरी सब कुछ हो। यह उत्पाद प्रकार के अनुसार पैक करने के बजाय इरेक्टरों के वास्तविक काम के तरीके से मेल खाता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What details should an order for a building fastener package include to limit substitutions?",
+            "zh": "建筑紧固件套件订单应包含哪些细节以限制替代品？",
+            "es": "¿Qué detalles debe incluir un pedido de paquete de sujetadores para edificios para limitar las sustituciones?",
+            "fr": "Quels détails un bon de commande de kit de fixations pour bâtiment doit-il inclure pour limiter les substitutions ?",
+            "pt": "Quais detalhes um pedido de pacote de fixadores para edifícios deve incluir para limitar substituições?",
+            "ar": "ما التفاصيل التي يجب أن يتضمنها طلب حزمة مثبتات المبنى للحد من البدائل؟",
+            "ru": "Какие детали должен содержать заказ на комплект крепежа для здания, чтобы ограничить замены?",
+            "ja": "建物のファスナーパッケージの注文に、代替を制限するためにどのような詳細を含めるべきですか？",
+            "de": "Welche Details sollte eine Bestellung eines Befestigungspakets für Stahlbauten enthalten, um Substitutionen einzuschränken?",
+            "hi": "बिल्डिंग फास्टनर पैकेज के ऑर्डर में सब्स्टिट्यूशन सीमित करने के लिए कौन से विवरण शामिल होने चाहिए?"
+          },
+          "a": {
+            "en": "Include the exact standard and grade reference for each connection family as called out on the drawing, plus the coating system described by designation and matched between bolt, nut and washer. This makes substitutes noticeable.",
+            "zh": "包含图纸上每个连接系列的确切标准和等级参考，以及按指定描述的涂层系统，并在螺栓、螺母和垫圈之间匹配。这使得替代品显而易见。",
+            "es": "Incluir la referencia exacta de norma y grado para cada familia de conexiones según lo indicado en el plano, más el sistema de recubrimiento descrito por designación y coincidente entre perno, tuerca y arandela. Esto hace que las sustituciones sean notorias.",
+            "fr": "Inclure la référence exacte de la norme et de la classe pour chaque famille de connexion telle qu'indiquée sur le dessin, ainsi que le système de revêtement décrit par désignation et assorti entre boulon, écrou et rondelle. Cela rend les substitutions visibles.",
+            "pt": "Incluir a referência exata da norma e do grau para cada família de conexão conforme indicado no desenho, além do sistema de revestimento descrito por designação e correspondente entre parafuso, porca e arruela. Isso torna as substituições perceptíveis.",
+            "ar": "تضمين المرجع الدقيق للمعيار والدرجة لكل عائلة توصيل كما هو محدد في الرسم، بالإضافة إلى نظام الطلاء الموصوف بالتعيين والمتطابق بين البرغي والصامولة والغسالة. هذا يجعل البدائل ملحوظة.",
+            "ru": "Указать точную ссылку на стандарт и класс для каждого семейства соединений в соответствии с чертежом, а также систему покрытия, описанную по обозначению и согласованную между болтом, гайкой и шайбой. Это делает замены заметными.",
+            "ja": "図面で指定された各接続ファミリーの正確な規格と等級の参照を含め、指定によるコーティングシステムをボルト、ナット、ワッシャー間で一致させる。これにより代替が気づかれやすくなる。",
+            "de": "Die genaue Norm- und Güteklassenreferenz für jede Verbindungsfamilie wie in der Zeichnung angegeben sowie das durch Bezeichnung beschriebene Beschichtungssystem, das zwischen Schraube, Mutter und Scheibe abgestimmt ist, angeben. Dadurch werden Substitutionen erkennbar.",
+            "hi": "ड्रॉइंग में बताए अनुसार प्रत्येक कनेक्शन फैमिली के लिए सटीक स्टैंडर्ड और ग्रेड रेफरेंस शामिल करें, साथ ही डिज़ाइनेशन द्वारा वर्णित कोटिंग सिस्टम जो बोल्ट, नट और वॉशर के बीच मेल खाता हो। इससे सब्स्टिट्यूट्स नोटिस हो जाते हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "When should the fastener package be scheduled to arrive for a pre-engineered building project?",
+            "zh": "预制建筑项目的紧固件套件应安排在何时到达？",
+            "es": "¿Cuándo debe programarse la llegada del paquete de sujetadores para un proyecto de edificio preingenierizado?",
+            "fr": "Quand le kit de fixations doit-il être programmé pour arriver sur un projet de bâtiment préfabriqué ?",
+            "pt": "Quando o pacote de fixadores deve ser programado para chegar em um projeto de edifício pré-projetado?",
+            "ar": "متى يجب جدولة وصول حزمة المثبتات لمشروع مبنى جاهز هندسي؟",
+            "ru": "Когда следует запланировать прибытие комплекта крепежа для проекта быстровозводимого здания?",
+            "ja": "プレエンジニアードビルプロジェクトでファスナーパッケージの到着をいつスケジュールすべきですか？",
+            "de": "Wann sollte das Befestigungspaket für ein Projekt mit vorgefertigten Stahlbauten eintreffen?",
+            "hi": "प्री-इंजीनियर्ड बिल्डिंग प्रोजेक्ट के लिए फास्टनर पैकेज कब पहुंचने के लिए शेड्यूल किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "The fastener package should arrive before the steel. Steel is stored on site while fasteners are issued for erection; reversing the order risks crates being opened and raided.",
+            "zh": "紧固件套件应在钢材之前到达。钢材在现场存放，而紧固件则发放用于安装；颠倒顺序会导致板条箱被打开和抢夺。",
+            "es": "El paquete de sujetadores debe llegar antes que el acero. El acero se almacena en obra mientras que los sujetadores se entregan para el montaje; invertir el orden arriesga que las cajas se abran y se saqueen.",
+            "fr": "Le kit de fixations doit arriver avant l'acier. L'acier est stocké sur site tandis que les fixations sont délivrées pour le montage ; inverser l'ordre risque que les caisses soient ouvertes et pillées.",
+            "pt": "O pacote de fixadores deve chegar antes do aço. O aço é armazenado no local enquanto os fixadores são emitidos para montagem; inverter a ordem arrisca que as caixas sejam abertas e saqueadas.",
+            "ar": "يجب أن تصل حزمة المثبتات قبل الفولاذ. يُخزن الفولاذ في الموقع بينما تُصدر المثبتات للتركيب؛ عكس الترتيب يعرض الصناديق للفتح والنهب.",
+            "ru": "Комплект крепежа должен прибыть раньше стали. Сталь хранится на объекте, а крепёж выдаётся для монтажа; изменение порядка приводит к риску вскрытия и расхищения ящиков.",
+            "ja": "ファスナーパッケージは鋼材より前に到着すべき。鋼材は現場で保管され、ファスナーは架設用に発行される。順序を逆にする と木箱が開けられ、奪われるリスクがある。",
+            "de": "Das Befestigungspaket sollte vor dem Stahl eintreffen. Stahl wird auf der Baustelle gelagert, während Befestigungsmittel für die Montage ausgegeben werden; eine Umkehrung der Reihenfolge birgt das Risiko, dass Kisten geöffnet und geplündert werden.",
+            "hi": "फास्टनर पैकेज स्टील से पहले पहुंचना चाहिए। स्टील साइट पर स्टोर किया जाता है जबकि फास्टनर इरेक्शन के लिए जारी किए जाते हैं; क्रम उलटने से क्रेट खुलने और लूटने का खतरा होता है।"
+          }
+        }
+      ]
     }
   ]
 }

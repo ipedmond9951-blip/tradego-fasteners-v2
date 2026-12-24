@@ -575,3 +575,10 @@
 - 回信口径（待 Edmond 批准后发）：认下「直采＋本地」两条线，只问最跑量尺码段与用量；不报价、不写交期，统一引 WhatsApp +86 159 6340 9951。
 - 追踪名单新增第 7 行（状态「待我们回」，下次动作日 2026-12-25）。
 - 其余：B 0 / C 0 / D 1（广州软件推销，入垃圾）/ E 1（Google DMARC）/ F 3（`[CF] mail path self-test`、`[inq_20261224_2ea87299] TradeGo Internal (US)` 测试单＋自动回执）。南非 M&N 线程窗口内 0 命中、无 DSN。站内真实积压 0；`inquiries` 24 条不变，Vorarc（id 19）第 14 天仍挂 new。
+
+### 2026-12-24 10:39 CST ｜ Geita Safety Supplies 回信已发
+
+- 收件人 `info@geitasafetysupplies.com`（Philip Tindika，坦桑尼亚），主题 `Re: S3 boots for Tanzania`，In-Reply-To 客户原信 `<1a2a3de4a94...@geitasafetysupplies.com>`，发件 `Edmond | TradeGo Fasteners <edmond@tradego-fasteners.com>`。
+- 内容：认下「直采＋本地」双渠道；要对方 WhatsApp；给我方 +86 159 6340 9951；问①常规采购品（靴/手套/头盔/高可视）②下阶段采购与时间③是否已有在手订单；告知报价在 WhatsApp 给，并提供拼箱（LCL consolidation）到 Dar es Salaam；**全程零价格、零 MOQ、零交期**。
+- 序列：`enr_0787cde49c2fe57e6f` 已置 completed（原定 12-27 01:04 自动发第 2 封），线索 id 14151 `last_contact_at` 已回写；追踪名单第 7 行改「待对方回（等 WhatsApp 号）/ 2026-12-26」。
+- 全文留档：`~/Doubao/tradego-social/inbox/2026-12-24-回信-GeitaSafety-已发送.md`（Gmail 不保存 SMTP 外发副本，本地 md 即凭证）。

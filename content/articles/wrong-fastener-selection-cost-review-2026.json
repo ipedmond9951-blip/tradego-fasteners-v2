@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of selection and its consequences: the selection guide for African construction, field response to installation mismatches, and failure analysis case studies.</p><ul><li><a href=\"/en/industry/fastener-selection-guide-african-construction/\">Fastener selection guide for African construction</a></li><li><a href=\"/en/industry/installation-mismatch-field-response-fastener-2026/\">Field response to fastener installation mismatches</a></li><li><a href=\"/en/industry/fastener-failure-analysis-case-studies/\">Fastener failure analysis case studies</a></li></ul>",
         "zh": "<p>以下文章涵盖选型及其后果的相关内容：非洲建筑紧固件选型指南、对安装不匹配的现场响应，以及紧固件失效分析案例。</p><ul><li><a href=\"/en/industry/fastener-selection-guide-african-construction/\">非洲建筑紧固件选型指南</a></li><li><a href=\"/en/industry/installation-mismatch-field-response-fastener-2026/\">紧固件安装不匹配的现场响应</a></li><li><a href=\"/en/industry/fastener-failure-analysis-case-studies/\">紧固件失效分析案例</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "At which stage can a fastener selection error be caught most cheaply?",
+            "zh": "在哪个阶段可以以最低成本发现紧固件选择错误？",
+            "es": "¿En qué etapa se puede detectar un error de selección de sujetadores de forma más económica?",
+            "fr": "À quelle étape une erreur de sélection de fixation peut-elle être détectée au moindre coût ?",
+            "pt": "Em qual estágio um erro de seleção de fixador pode ser detectado de forma mais econômica?",
+            "ar": "في أي مرحلة يمكن اكتشاف خطأ اختيار المثبت بأقل تكلفة؟",
+            "ru": "На каком этапе ошибка выбора крепежа может быть обнаружена с наименьшими затратами?",
+            "ja": "ファスナー選択エラーを最も安価に検出できる段階はどれですか？",
+            "de": "In welcher Phase kann ein Auswahlfehler bei Verbindungselementen am günstigsten erkannt werden?",
+            "hi": "फास्टनर चयन त्रुटि को सबसे सस्ते में किस चरण में पकड़ा जा सकता है?"
+          },
+          "a": {
+            "en": "At the specification and order stage by having a second person compare the order with the drawing and bill of materials. Earlier discovery keeps correction costs low.",
+            "zh": "在规范和订购阶段，让第二人将订单与图纸和物料清单进行比对。及早发现可降低更正成本。",
+            "es": "En la etapa de especificación y pedido, haciendo que una segunda persona compare el pedido con el dibujo y la lista de materiales. El descubrimiento temprano mantiene bajos los costos de corrección.",
+            "fr": "Au stade de la spécification et de la commande, en faisant vérifier la commande par une seconde personne avec le dessin et la nomenclature. Une détection précoce maintient les coûts de correction bas.",
+            "pt": "Na etapa de especificação e pedido, fazendo com que uma segunda pessoa compare o pedido com o desenho e a lista de materiais. A descoberta precoce mantém os custos de correção baixos.",
+            "ar": "في مرحلة المواصفات والطلب من خلال جعل شخص ثانٍ يقارن الطلب بالرسم وقائمة المواد. الاكتشاف المبكر يبقي تكاليف التصحيح منخفضة.",
+            "ru": "На этапе спецификации и заказа, когда второй человек сравнивает заказ с чертежом и спецификацией материалов. Раннее обнаружение снижает затраты на исправление.",
+            "ja": "仕様および注文段階で、2人目の人が注文を図面および部品表と比較することで。早期発見により修正コストを低く抑えられます。",
+            "de": "In der Spezifikations- und Bestellphase, indem eine zweite Person die Bestellung mit der Zeichnung und der Stückliste vergleicht. Frühere Erkennung hält die Korrekturkosten niedrig.",
+            "hi": "विनिर्देशन और ऑर्डर चरण में, दूसरा व्यक्ति ऑर्डर की तुलना ड्राइंग और बिल ऑफ मटेरियल से करके। जल्दी खोजने से सुधार लागत कम रहती है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What are the most common types of fastener selection errors?",
+            "zh": "最常见的紧固件选择错误类型有哪些？",
+            "es": "¿Cuáles son los tipos más comunes de errores de selección de sujetadores?",
+            "fr": "Quels sont les types d'erreurs de sélection de fixations les plus courants ?",
+            "pt": "Quais são os tipos mais comuns de erros de seleção de fixadores?",
+            "ar": "ما هي أكثر أنواع أخطاء اختيار المثبتات شيوعًا؟",
+            "ru": "Каковы наиболее распространенные типы ошибок выбора крепежа?",
+            "ja": "ファスナー選択エラーの最も一般的なタイプは何ですか？",
+            "de": "Was sind die häufigsten Arten von Auswahlfehlern bei Verbindungselementen?",
+            "hi": "फास्टनर चयन त्रुटियों के सबसे सामान्य प्रकार क्या हैं?"
+          },
+          "a": {
+            "en": "Grade or strength designation errors, wrong material family, incorrect coating for the environment, and length or thread mismatches. These occur when designations are omitted or substitutes are accepted without verification.",
+            "zh": "等级或强度指定错误、错误的材料系列、与环境不符的涂层，以及长度或螺纹不匹配。这些错误发生在省略指定或未经核实就接受替代品时。",
+            "es": "Errores de designación de grado o resistencia, familia de material incorrecta, recubrimiento incorrecto para el entorno e incompatibilidades de longitud o rosca. Ocurren cuando se omiten las designaciones o se aceptan sustitutos sin verificación.",
+            "fr": "Erreurs de désignation de grade ou de résistance, mauvaise famille de matériau, revêtement inadapté à l'environnement et incompatibilités de longueur ou de filetage. Elles surviennent lorsque les désignations sont omises ou que des substituts sont acceptés sans vérification.",
+            "pt": "Erros de designação de grau ou resistência, família de material incorreta, revestimento incorreto para o ambiente e incompatibilidades de comprimento ou rosca. Ocorrem quando as designações são omitidas ou substitutos são aceitos sem verificação.",
+            "ar": "أخطاء تعيين الدرجة أو القوة، عائلة المواد الخاطئة، الطلاء غير الصحيح للبيئة، وعدم تطابق الطول أو الخيط. تحدث هذه عند حذف التعيينات أو قبول البدائل دون التحقق.",
+            "ru": "Ошибки в обозначении класса или прочности, неправильное семейство материала, неподходящее покрытие для окружающей среды и несоответствия длины или резьбы. Возникают, когда обозначения опущены или замены приняты без проверки.",
+            "ja": "グレードまたは強度指定のエラー、誤った材料ファミリー、環境に適さないコーティング、長さまたはねじの不一致。指定が省略されたり、代替品が検証なしで受け入れられたりした場合に発生します。",
+            "de": "Fehler bei der Festigkeitsbezeichnung, falsche Materialfamilie, ungeeignete Beschichtung für die Umgebung sowie Längen- oder Gewindeabweichungen. Diese treten auf, wenn Bezeichnungen weggelassen oder Ersatzteile ohne Prüfung akzeptiert werden.",
+            "hi": "ग्रेड या शक्ति पदनाम त्रुटियां, गलत सामग्री परिवार, पर्यावरण के लिए गलत कोटिंग, और लंबाई या थ्रेड मेल न खाना। ये तब होते हैं जब पदनाम छोड़े जाते हैं या विकल्प बिना सत्यापन के स्वीकार किए जाते हैं।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should a review of a selection error be structured?",
+            "zh": "选择错误审查应如何组织？",
+            "es": "¿Cómo se debe estructurar una revisión de un error de selección?",
+            "fr": "Comment structurer un examen d'une erreur de sélection ?",
+            "pt": "Como deve ser estruturada uma revisão de um erro de seleção?",
+            "ar": "كيف يجب هيكلة مراجعة خطأ الاختيار؟",
+            "ru": "Как следует структурировать анализ ошибки выбора?",
+            "ja": "選択エラーのレビューはどのように構成すべきですか？",
+            "de": "Wie sollte eine Überprüfung eines Auswahlfehlers strukturiert werden?",
+            "hi": "चयन त्रुटि की समीक्षा को कैसे संरचित किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "Ask what exactly happened, which type of error occurred, where it was discovered and what the consequences were. Record the answers factually to build a repeatable checklist.",
+            "zh": "询问究竟发生了什么、发生了哪种类型的错误、在何处发现以及后果是什么。实事求是地记录答案，以建立可重复的检查清单。",
+            "es": "Pregunte qué pasó exactamente, qué tipo de error ocurrió, dónde se descubrió y cuáles fueron las consecuencias. Registre las respuestas de forma objetiva para crear una lista de verificación repetible.",
+            "fr": "Demandez ce qui s'est exactement passé, quel type d'erreur s'est produit, où elle a été découverte et quelles en ont été les conséquences. Enregistrez les réponses de manière factuelle pour construire une liste de contrôle reproductible.",
+            "pt": "Pergunte o que exatamente aconteceu, qual tipo de erro ocorreu, onde foi descoberto e quais foram as consequências. Registre as respostas de forma objetiva para criar uma lista de verificação repetível.",
+            "ar": "اسأل عما حدث بالضبط، ونوع الخطأ الذي حدث، وأين تم اكتشافه وما هي العواقب. سجل الإجابات بشكل موضوعي لبناء قائمة تحقق قابلة للتكرار.",
+            "ru": "Спросите, что именно произошло, какой тип ошибки произошел, где она была обнаружена и каковы были последствия. Записывайте ответы фактологически, чтобы создать повторяемый чек-лист.",
+            "ja": "何が起こったか、エラーの種類、発見場所、結果を尋ねます。答えを事実に基づいて記録し、再現可能なチェックリストを作成します。",
+            "de": "Fragen Sie, was genau passiert ist, welche Art von Fehler aufgetreten ist, wo er entdeckt wurde und welche Folgen er hatte. Erfassen Sie die Antworten sachlich, um eine wiederholbare Checkliste zu erstellen.",
+            "hi": "पूछें कि वास्तव में क्या हुआ, किस प्रकार की त्रुटि हुई, यह कहाँ खोजी गई और परिणाम क्या थे। दोहराए जाने योग्य चेकलिस्ट बनाने के लिए उत्तरों को तथ्यात्मक रूप से दर्ज करें।"
+          }
+        }
+      ]
     }
   ]
 }

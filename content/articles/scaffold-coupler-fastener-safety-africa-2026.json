@@ -141,7 +141,7 @@
         "zh": "我们如何支持脚手架紧固件供应"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022, and we supply the bolts, nuts and washers used with scaffold couplers and related connections, packed and marked by specification and batch. We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report.</p><p>We are glad to discuss the finish that suits a site, particularly for the rainy season and coastal conditions, and to agree packing that keeps small parts identified. We do not state capacities, tightening values or code clause numbers in this guide, because they belong to the scaffold designer, the system supplier and the local regulations, we do not name any customer or project, and we do not promise delivery dates.</p><p>If a buyer finds fasteners that do not match the coupler or system they are meant for, we ask for photographs and the batch marking and respond in writing. We would rather resolve a mismatch at the gate than have a doubtful component go up on a scaffold, because on a scaffold a question that is left unanswered can have serious consequences.</p>",
+        "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022, and we supply the bolts, nuts and washers used with scaffold couplers and related connections, packed and marked by specification and batch. </p><p>We are glad to discuss the finish that suits a site, particularly for the rainy season and coastal conditions, and to agree packing that keeps small parts identified. We do not state capacities, tightening values or code clause numbers in this guide, because they belong to the scaffold designer, the system supplier and the local regulations, we do not name any customer or project, and we do not promise delivery dates.</p><p>If a buyer finds fasteners that do not match the coupler or system they are meant for, we ask for photographs and the batch marking and respond in writing. We would rather resolve a mismatch at the gate than have a doubtful component go up on a scaffold, because on a scaffold a question that is left unanswered can have serious consequences.</p>",
         "zh": "<p>TradeGo有20年生产经验，2022年起以自己的名义出口，我们供应与脚手架扣件及相关连接配套的螺栓、螺母与垫圈，按规格与批次包装和标识。我们按各产品规定的SABS 1195、DIN或ISO尺寸生产，每笔订单都随货提供材质检验证书与尺寸检验报告。</p><p>我们乐意讨论适合工地的表面处理，特别是针对雨季与沿海条件，并约定能使小零件保持可识别的包装。本文不给出承载能力、紧固数值或规范条款编号，因为它们属于脚手架设计者、体系供应商与当地法规，我们也不点名任何客户或项目，并且不承诺交付日期。</p><p>如果买方发现紧固件与其所对应的扣件或体系不匹配，我们会请对方提供照片与批次标记，并以书面方式回应。我们宁愿在大门口解决一个不匹配，也不愿让一个有疑问的构件被搭上脚手架，因为在脚手架上，一个悬而未决的问题，可能带来严重的后果。</p>"
       }
     },
@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of site practice: receiving inspection, site store issue control and coating damage on site.</p><ul><li><a href=\"/en/industry/warehouse-receiving-inspection-workflow-africa-2026/\">Receiving and inspection workflow for a corridor warehouse</a></li><li><a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">Site store fastener issue control</a></li><li><a href=\"/en/industry/coating-damage-touch-up-boundary-fastener-2026/\">Coating damage and the field touch-up boundary</a></li></ul>",
         "zh": "<p>以下文章涵盖工地做法的相关内容：收货检验、工地库房发料控制，以及现场镀层损伤。</p><ul><li><a href=\"/en/industry/warehouse-receiving-inspection-workflow-africa-2026/\">走廊仓库的到货收货与检验作业流程</a></li><li><a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">工地库房紧固件发料控制</a></li><li><a href=\"/en/industry/coating-damage-touch-up-boundary-fastener-2026/\">镀层损伤与现场补涂的边界</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What checks should be performed on scaffold components upon arrival at site?",
+            "zh": "脚手架部件到达现场后应进行哪些检查？",
+            "es": "¿Qué verificaciones deben realizarse en los componentes de andamio al llegar al sitio?",
+            "fr": "Quels contrôles doivent être effectués sur les composants d'échafaudage à leur arrivée sur site ?",
+            "pt": "Que verificações devem ser realizadas nos componentes de andaime ao chegar ao local?",
+            "ar": "ما الفحوصات التي يجب إجراؤها على مكونات السقالة عند وصولها إلى الموقع؟",
+            "ru": "Какие проверки следует проводить на компонентах лесов при поступлении на объект?",
+            "ja": "足場部品が現場に到着した際にどのようなチェックを行うべきですか？",
+            "de": "Welche Prüfungen sollten an Gerüstkomponenten bei Ankunft auf der Baustelle durchgeführt werden?",
+            "hi": "साइट पर पहुंचने पर मचान घटकों पर कौन सी जांच की जानी चाहिए?"
+          },
+          "a": {
+            "en": "Verify identity and quantity against the delivery note, confirm they match the system or family assumed in the design, and inspect markings and condition for damage. This is the first place to check before components reach height.",
+            "zh": "根据交货单核对身份和数量，确认其与设计中假设的系统或系列匹配，并检查标记和状况是否有损坏。这是部件到达高度之前首先要检查的地方。",
+            "es": "Verifique la identidad y la cantidad contra la nota de entrega, confirme que coincidan con el sistema o familia asumido en el diseño e inspeccione las marcas y el estado en busca de daños. Este es el primer lugar para verificar antes de que los componentes alcancen altura.",
+            "fr": "Vérifiez l'identité et la quantité par rapport au bon de livraison, confirmez qu'ils correspondent au système ou à la famille supposés dans la conception et inspectez les marquages et l'état pour détecter les dommages. C'est le premier endroit à vérifier avant que les composants n'atteignent la hauteur.",
+            "pt": "Verifique a identidade e a quantidade contra a nota de entrega, confirme que correspondem ao sistema ou família assumido no projeto e inspecione as marcações e o estado quanto a danos. Este é o primeiro lugar para verificar antes que os componentes alcancem altura.",
+            "ar": "تحقق من الهوية والكمية مقابل مذكرة التسليم، وتأكد من تطابقها مع النظام أو العائلة المفترضة في التصميم، وافحص العلامات والحالة بحثًا عن التلف. هذا هو المكان الأول للفحص قبل وصول المكونات إلى الارتفاع.",
+            "ru": "Проверьте соответствие идентификации и количества товарной накладной, подтвердите соответствие системе или семейству, указанным в проекте, и осмотрите маркировку и состояние на предмет повреждений. Это первое место для проверки до того, как компоненты поднимутся на высоту.",
+            "ja": "納品書に対して識別と数量を確認し、設計で想定されたシステムまたはファミリーと一致することを確認し、損傷がないかマーキングと状態を検査します。これはコンポーネントが高所に到達する前にチェックする最初の場所です。",
+            "de": "Überprüfen Sie Identität und Menge anhand des Lieferscheins, bestätigen Sie die Übereinstimmung mit dem im Design angenommenen System oder Familie und prüfen Sie Markierungen und Zustand auf Schäden. Dies ist der erste Ort, an dem vor Erreichen der Höhe geprüft werden sollte.",
+            "hi": "डिलीवरी नोट के विरुद्ध पहचान और मात्रा सत्यापित करें, पुष्टि करें कि वे डिजाइन में माने गए सिस्टम या फैमिली से मेल खाते हैं, और क्षति के लिए मार्किंग और स्थिति का निरीक्षण करें। घटकों के ऊंचाई तक पहुंचने से पहले यह जांचने का पहला स्थान है।"
+          }
+        },
+        {
+          "q": {
+            "en": "Under what condition must a reused scaffold component be scrapped?",
+            "zh": "在什么条件下必须报废重复使用的脚手架部件？",
+            "es": "¿Bajo qué condición debe desecharse un componente de andamio reutilizado?",
+            "fr": "Dans quelle condition un composant d'échafaudage réutilisé doit-il être mis au rebut ?",
+            "pt": "Sob que condição um componente de andaime reutilizado deve ser descartado?",
+            "ar": "تحت أي شرط يجب إتلاف مكون سقالة معاد استخدامه؟",
+            "ru": "При каком условии повторно используемый компонент лесов должен быть списан?",
+            "ja": "再利用された足場部品はどのような条件で廃棄する必要がありますか？",
+            "de": "Unter welcher Bedingung muss eine wiederverwendete Gerüstkomponente verschrottet werden?",
+            "hi": "किस स्थिति में पुन: उपयोग किए गए मचान घटक को स्क्रैप किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "Any component showing damage that affects its ability to grip, locate or lock should be scrapped. The general principle protects users when condition changes after repeated use.",
+            "zh": "任何显示损坏影响其抓握、定位或锁定能力的部件都应报废。一般原则在重复使用后状况变化时保护用户。",
+            "es": "Cualquier componente que muestre daños que afecten su capacidad de agarre, ubicación o bloqueo debe desecharse. El principio general protege a los usuarios cuando la condición cambia después del uso repetido.",
+            "fr": "Tout composant présentant des dommages affectant sa capacité à saisir, localiser ou verrouiller doit être mis au rebut. Le principe général protège les utilisateurs lorsque l'état change après une utilisation répétée.",
+            "pt": "Qualquer componente que apresente danos que afetem sua capacidade de agarrar, localizar ou travar deve ser descartado. O princípio geral protege os usuários quando a condição muda após uso repetido.",
+            "ar": "يجب إتلاف أي مكون يظهر تلفًا يؤثر على قدرته على الإمساك أو التحديد أو القفل. يحمي المبدأ العام المستخدمين عندما تتغير الحالة بعد الاستخدام المتكرر.",
+            "ru": "Любой компонент, имеющий повреждения, влияющие на способность захватывать, позиционировать или фиксировать, должен быть списан. Общий принцип защищает пользователей при изменении состояния после многократного использования.",
+            "ja": "グリップ、位置決め、またはロックする能力に影響を与える損傷を示すコンポーネントは廃棄する必要があります。一般原則は、繰り返しの使用後に状態が変化した場合にユーザーを保護します。",
+            "de": "Jede Komponente, die Schäden aufweist, die ihre Fähigkeit zum Greifen, Positionieren oder Verriegeln beeinträchtigen, sollte verschrottet werden. Das allgemeine Prinzip schützt die Benutzer, wenn sich der Zustand nach wiederholter Nutzung ändert.",
+            "hi": "किसी भी घटक को स्क्रैप किया जाना चाहिए जो क्षति दिखाता है जो उसकी पकड़ने, स्थान देने या लॉक करने की क्षमता को प्रभावित करती है। सामान्य सिद्धांत बार-बार उपयोग के बाद स्थिति बदलने पर उपयोगकर्ताओं की रक्षा करता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should connections be verified during scaffold erection?",
+            "zh": "在脚手架搭建过程中应如何验证连接？",
+            "es": "¿Cómo deben verificarse las conexiones durante el montaje del andamio?",
+            "fr": "Comment les connexions doivent-elles être vérifiées pendant le montage de l'échafaudage ?",
+            "pt": "Como as conexões devem ser verificadas durante a montagem do andaime?",
+            "ar": "كيف يجب التحقق من الوصلات أثناء تركيب السقالة؟",
+            "ru": "Как следует проверять соединения во время монтажа лесов?",
+            "ja": "足場の組み立て中に接続はどのように検証されるべきですか？",
+            "de": "Wie sollten Verbindungen während des Gerüstaufbaus überprüft werden?",
+            "hi": "मचान निर्माण के दौरान कनेक्शनों को कैसे सत्यापित किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "Perform a visual check of every connection for the right type, correct placement and proper tightening, carried out by someone other than the installer. This determines whether the structure behaves as one assembly.",
+            "zh": "由安装人员以外的人对每个连接进行目视检查，检查类型是否正确、位置是否正确、紧固是否到位。这决定结构是否作为一个整体运行。",
+            "es": "Realice una verificación visual de cada conexión para el tipo correcto, la colocación correcta y el ajuste adecuado, realizada por alguien que no sea el instalador. Esto determina si la estructura se comporta como un solo ensamblaje.",
+            "fr": "Effectuez une vérification visuelle de chaque connexion pour le bon type, le placement correct et le serrage approprié, réalisée par une personne autre que l'installateur. Cela détermine si la structure se comporte comme un seul assemblage.",
+            "pt": "Realize uma verificação visual de cada conexão quanto ao tipo correto, colocação correta e aperto adequado, realizada por alguém que não seja o instalador. Isso determina se a estrutura se comporta como um único conjunto.",
+            "ar": "قم بإجراء فحص بصري لكل وصلة للتأكد من النوع الصحيح والوضع الصحيح والشد المناسب، يقوم به شخص آخر غير المركب. هذا يحدد ما إذا كان الهيكل يتصرف كتجميع واحد.",
+            "ru": "Проводите визуальную проверку каждого соединения на правильный тип, правильное размещение и надлежащую затяжку лицом, отличным от монтажника. Это определяет, ведет ли себя конструкция как единое целое.",
+            "ja": "設置者以外の人が各接続の正しいタイプ、正しい配置、適切な締め付けについて目視チェックを行います。これにより、構造が1つのアセンブリとして機能するかどうかが決まります。",
+            "de": "Führen Sie eine Sichtprüfung jeder Verbindung auf den richtigen Typ, die korrekte Platzierung und die ordnungsgemäße Anziehung durch eine andere Person als den Monteur durch. Dies bestimmt, ob sich die Struktur wie eine Einheit verhält.",
+            "hi": "इंस्टॉलर के अलावा किसी अन्य व्यक्ति द्वारा प्रत्येक कनेक्शन का सही प्रकार, सही प्लेसमेंट और उचित कसाव के लिए दृश्य जांच करें। यह निर्धारित करता है कि संरचना एक असेंबली के रूप में व्यवहार करती है या नहीं।"
+          }
+        }
+      ]
     }
   ]
 }

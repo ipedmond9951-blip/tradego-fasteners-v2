@@ -44,6 +44,22 @@ for a in "$@"; do
   esac
 done
 MARK_FILE="$REPO/logs/.cf-deploy-last"
+LOCK_DIR="$REPO/logs/.cf-deploy.lock"
+
+# 互斥锁：CF workflow 带 concurrency cancel-in-progress，两个发布进程同时跑会互相取消对方的 run。
+# 只读验收（--check）不加锁；陈旧锁超过 40 分钟自动清理。
+if [ "$CHECK_ONLY" != "1" ]; then
+  if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+    if find "$LOCK_DIR" -maxdepth 0 -mmin +40 >/dev/null 2>&1 && [ -z "$(find "$LOCK_DIR" -maxdepth 0 -mmin -40 2>/dev/null)" ]; then
+      rmdir "$LOCK_DIR" 2>/dev/null || true
+    fi
+    if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+      log "已有发布进程在跑 ${LOCK_DIR}，本次跳过（避免两次 dispatch 互相取消）"
+      exit 0
+    fi
+  fi
+  trap 'rmdir "$LOCK_DIR" 2>/dev/null || true' EXIT
+fi
 
 verify_live() {
   local title code hdr

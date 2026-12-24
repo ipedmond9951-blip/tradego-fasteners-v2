@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of project-stage fastener planning: commissioning spares packages, managing order changes driven by engineering change notices, and comparing prepositioned stock against order-on-demand along the corridor.</p><ul><li><a href=\"/en/industry/commissioning-spares-package-fastener-project-2026/\">Commissioning spares package for a fastener project</a></li><li><a href=\"/en/industry/order-change-management-ecn-fastener-2026/\">Order change management for engineering change notices</a></li><li><a href=\"/en/industry/beira-corridor-prepositioned-stock-vs-order-on-demand-2026/\">Prepositioned stock vs order on demand on the Beira corridor</a></li></ul>",
         "zh": "<p>以下文章涵盖项目阶段紧固件规划的相关内容：调试备件包、由工程变更通知驱动的订单变更管理，以及走廊沿线预置库存与按需下单的比较。</p><ul><li><a href=\"/en/industry/commissioning-spares-package-fastener-project-2026/\">紧固件项目调试备件包</a></li><li><a href=\"/en/industry/order-change-management-ecn-fastener-2026/\">工程变更通知驱动的订单变更管理</a></li><li><a href=\"/en/industry/beira-corridor-prepositioned-stock-vs-order-on-demand-2026/\">贝拉走廊预置库存与按需下单比较</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should the site laydown area be prepared before the first fastener delivery?",
+            "zh": "在第一批紧固件交付前，现场堆放区应如何准备？",
+            "es": "¿Cómo debe prepararse el área de acopio del sitio antes de la primera entrega de sujetadores?",
+            "fr": "Comment préparer la zone de stockage sur site avant la première livraison de fixations ?",
+            "pt": "Como deve ser preparada a área de estocagem no local antes da primeira entrega de fixadores?",
+            "ar": "كيف يجب إعداد منطقة التحميل في الموقع قبل التسليم الأول للمثبتات؟",
+            "ru": "Как следует подготовить зону складирования на площадке перед первой поставкой крепежа?",
+            "ja": "最初のファスナー納品前に現場の荷降ろしエリアをどのように準備すべきか？",
+            "de": "Wie sollte der Lagerbereich auf der Baustelle vor der ersten Lieferung von Befestigungselementen vorbereitet werden?",
+            "hi": "पहली फास्टनर डिलीवरी से पहले साइट के लेआउट एरिया को कैसे तैयार किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "The laydown area must be identified, cleared and made accessible to delivery vehicles before the first batch arrives. Preparation is frequently left too late because mobilization focuses on construction work rather than incoming material storage.",
+            "zh": "堆放区必须在第一批货物到达前确定、清理并确保送货车辆可进入。准备工作常常因动员阶段更关注施工而被推迟。",
+            "es": "El área de acopio debe identificarse, despejarse y hacerse accesible a los vehículos de entrega antes de que llegue el primer lote. La preparación suele retrasarse porque la movilización se centra en la obra.",
+            "fr": "La zone de stockage doit être identifiée, dégagée et rendue accessible aux véhicules de livraison avant l'arrivée du premier lot. La préparation est souvent retardée car la mobilisation se concentre sur les travaux de construction.",
+            "pt": "A área de estocagem deve ser identificada, limpa e tornada acessível aos veículos de entrega antes da chegada do primeiro lote. A preparação costuma ser deixada para depois porque a mobilização foca na construção.",
+            "ar": "يجب تحديد منطقة التحميل وتنظيفها وجعلها متاحة لمركبات التسليم قبل وصول الدفعة الأولى. غالبًا ما يتأخر الإعداد لأن التعبئة تركز على أعمال البناء.",
+            "ru": "Зону складирования необходимо определить, очистить и обеспечить доступ для транспортных средств доставки до прибытия первой партии. Подготовка часто откладывается, поскольку мобилизация фокусируется на строительных работах.",
+            "ja": "最初のバッチ到着前に、荷降ろしエリアを特定・整地し、配送車両がアクセスできるようにする必要があります。準備が遅れがちなのは、動員が建設作業に集中するためです。",
+            "de": "Der Lagerbereich muss vor Eintreffen der ersten Charge identifiziert, geräumt und für Lieferfahrzeuge zugänglich gemacht werden. Die Vorbereitung wird häufig zu spät begonnen, da die Mobilisierung auf die Bauarbeiten fokussiert.",
+            "hi": "पहली खेप आने से पहले लेआउट एरिया को चिन्हित, साफ और डिलीवरी वाहनों के लिए सुलभ बनाया जाना चाहिए। तैयारी अक्सर देर से होती है क्योंकि मोबिलाइजेशन निर्माण कार्य पर केंद्रित होता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "Why does the first fastener batch require extra margin compared with later batches?",
+            "zh": "为什么第一批紧固件需要比后续批次更多的余量？",
+            "es": "¿Por qué el primer lote de sujetadores requiere un margen adicional en comparación con los lotes posteriores?",
+            "fr": "Pourquoi le premier lot de fixations nécessite-t-il une marge supplémentaire par rapport aux lots suivants ?",
+            "pt": "Por que o primeiro lote de fixadores requer margem extra em comparação com lotes posteriores?",
+            "ar": "لماذا تتطلب الدفعة الأولى من المثبتات هامشًا إضافيًا مقارنة بالدفعات اللاحقة؟",
+            "ru": "Почему первая партия крепежа требует дополнительного запаса по сравнению с последующими партиями?",
+            "ja": "最初のファスナーバッチが後続バッチより余分なマージンを必要とする理由は？",
+            "de": "Warum benötigt die erste Charge Befestigungselemente mehr Spielraum als spätere Chargen?",
+            "hi": "पहली फास्टनर खेप को बाद की खेपों की तुलना में अतिरिक्त मार्जिन की आवश्यकता क्यों होती है?"
+          },
+          "a": {
+            "en": "The first batch must cover the earliest construction activities with enough margin that a minor on-site schedule slip does not immediately create a shortage. The supply chain behind follow-up batches cannot react as quickly as the site pace can shift.",
+            "zh": "第一批必须覆盖最早的施工活动，并留有足够余量，以免现场轻微进度延误立即造成短缺。后续批次的供应链反应速度无法跟上现场进度的变化。",
+            "es": "El primer lote debe cubrir las primeras actividades de construcción con suficiente margen para que un pequeño retraso en el programa no cause escasez inmediata. La cadena de suministro de lotes posteriores no puede reaccionar tan rápido como el ritmo del sitio.",
+            "fr": "Le premier lot doit couvrir les premières activités de construction avec une marge suffisante pour qu'un léger glissement de planning sur site ne crée pas immédiatement une pénurie. La chaîne d'approvisionnement des lots suivants ne peut pas réagir aussi vite que le rythme du site.",
+            "pt": "O primeiro lote deve cobrir as primeiras atividades de construção com margem suficiente para que um pequeno atraso no cronograma no local não cause escassez imediata. A cadeia de suprimentos dos lotes seguintes não reage tão rápido quanto o ritmo do local.",
+            "ar": "يجب أن تغطي الدفعة الأولى أنشطة البناء المبكرة بهامش كافٍ حتى لا يؤدي تأخير بسيط في الجدول الزمني للموقع إلى نقص فوري. لا تستطيع سلسلة التوريد للدفعات اللاحقة الاستجابة بسرعة مثل وتيرة الموقع.",
+            "ru": "Первая партия должна покрывать самые ранние строительные работы с достаточным запасом, чтобы незначительное отставание графика на площадке не вызвало немедленного дефицита. Цепочка поставок последующих партий не может реагировать так быстро, как темп площадки.",
+            "ja": "最初のバッチは、現場の軽微なスケジュールずれが即座に不足を招かないよう、十分なマージンを持って初期建設活動をカバーする必要があります。後続バッチのサプライチェーンは現場のペース変化に追いつけません。",
+            "de": "Die erste Charge muss die frühesten Bauaktivitäten mit ausreichend Spielraum abdecken, damit eine geringfügige Terminverschiebung vor Ort nicht sofort zu einem Engpass führt. Die Lieferkette hinter Folgechargen kann nicht so schnell reagieren wie das Baustellentempo.",
+            "hi": "पहली खेप को पर्याप्त मार्जिन के साथ शुरुआती निर्माण गतिविधियों को कवर करना चाहिए ताकि साइट पर छोटा शेड्यूल स्लिप तुरंत कमी पैदा न करे। फॉलो-अप बैचों की सप्लाई चेन साइट की गति जितनी तेजी से प्रतिक्रिया नहीं कर सकती।"
+          }
+        },
+        {
+          "q": {
+            "en": "When should a prefetch plan be updated after a drawing revision changes fastener specifications?",
+            "zh": "图纸修订改变紧固件规格后，应何时更新预取计划？",
+            "es": "¿Cuándo debe actualizarse el plan de prefetch después de que una revisión de planos cambie las especificaciones de sujetadores?",
+            "fr": "Quand le plan de prefetch doit-il être mis à jour après qu'une révision de plans modifie les spécifications de fixations ?",
+            "pt": "Quando o plano de prefetch deve ser atualizado após uma revisão de desenhos alterar as especificações de fixadores?",
+            "ar": "متى يجب تحديث خطة الجلب المسبق بعد أن يغير تعديل الرسومات مواصفات المثبتات؟",
+            "ru": "Когда следует обновлять план предварительной выборки после изменения спецификаций крепежа в результате пересмотра чертежей?",
+            "ja": "図面改訂でファスナー仕様が変わった場合、プリフェッチ計画はいつ更新すべきか？",
+            "de": "Wann sollte ein Prefetch-Plan nach einer Zeichnungsänderung aktualisiert werden, die die Befestigungsspezifikationen ändert?",
+            "hi": "ड्रॉइंग रिवीजन से फास्टनर स्पेसिफिकेशन बदलने के बाद प्रीफेच प्लान कब अपडेट किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "The plan should be updated to reflect the change before the affected batch is released. Correcting after the wrong material has been ordered creates greater disruption than catching the gap during mobilization.",
+            "zh": "计划应在受影响批次放行前更新以反映变更。在错误材料已订购后纠正，比在动员阶段发现差距更具破坏性。",
+            "es": "El plan debe actualizarse para reflejar el cambio antes de que se libere el lote afectado. Corregir después de que se haya pedido el material equivocado causa más disrupción que detectarlo durante la movilización.",
+            "fr": "Le plan doit être mis à jour pour refléter le changement avant que le lot concerné ne soit libéré. Corriger après que le mauvais matériau a été commandé crée plus de perturbations que de le détecter pendant la mobilisation.",
+            "pt": "O plano deve ser atualizado para refletir a mudança antes que o lote afetado seja liberado. Corrigir após o material errado ter sido pedido causa mais disrupção do que detectar durante a mobilização.",
+            "ar": "يجب تحديث الخطة لتعكس التغيير قبل إصدار الدفعة المتأثرة. التصحيح بعد طلب المواد الخاطئة يسبب اضطرابًا أكبر من اكتشافه أثناء التعبئة.",
+            "ru": "План следует обновить до выпуска затронутой партии. Исправление после заказа неправильного материала вызывает больше сбоев, чем обнаружение пробела во время мобилизации.",
+            "ja": "影響を受けるバッチがリリースされる前に、変更を反映するよう計画を更新する必要があります。間違った資材が発注された後に修正すると、動員中にギャップを発見する場合より混乱が大きくなります。",
+            "de": "Der Plan sollte aktualisiert werden, bevor die betroffene Charge freigegeben wird. Eine Korrektur nach Bestellung des falschen Materials verursacht mehr Störungen als die Entdeckung während der Mobilisierung.",
+            "hi": "प्रभावित बैच रिलीज होने से पहले प्लान को अपडेट किया जाना चाहिए। गलत सामग्री ऑर्डर होने के बाद सुधार करना मोबिलाइजेशन के दौरान गैप पकड़ने से ज्यादा बाधा पैदा करता है।"
+          }
+        }
+      ]
     }
   ]
 }

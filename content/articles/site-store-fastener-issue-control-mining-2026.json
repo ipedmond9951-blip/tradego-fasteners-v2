@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of site-level fastener stock management: replenishment planning for a mine store, general warehouse best practice, and site fastener control during the rainy season.</p><ul><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">Mine store fastener min-max replenishment</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">Fastener warehouse management best practices</a></li><li><a href=\"/en/industry/zimbabwe-site-fastener-control-rainy-season-2026/\">Zimbabwe site fastener control in the rainy season</a></li></ul>",
         "zh": "<p>以下文章涵盖现场紧固件库存管理的相关内容：矿区库房的补货规划、紧固件仓库管理的一般最佳实践，以及雨季的现场紧固件管控。</p><ul><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿区库房紧固件最小最大补货法</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">紧固件仓库管理最佳实践</a></li><li><a href=\"/en/industry/zimbabwe-site-fastener-control-rainy-season-2026/\">津巴布韦雨季现场紧固件管控</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should bins in a mine site fastener store be organised to reduce wrong-issue risk?",
+            "zh": "矿山现场紧固件库房的货位应如何组织以降低发错货风险？",
+            "es": "¿Cómo deben organizarse los estantes en el almacén de fijadores de un sitio minero para reducir el riesgo de emisión incorrecta?",
+            "fr": "Comment organiser les bacs dans un magasin de fixation sur site minier pour réduire le risque de délivrance erronée ?",
+            "pt": "Como organizar os bins em um armazém de fixadores de mina para reduzir o risco de emissão errada?",
+            "ar": "كيف يجب تنظيم الصناديق في مخزن مثبتات موقع المنجم لتقليل خطر الإصدار الخاطئ؟",
+            "ru": "Как организовать ячейки на складе крепежа на горнодобывающем объекте, чтобы снизить риск неправильной выдачи?",
+            "ja": "鉱山現場のファスナー倉庫で、誤発行リスクを減らすためにビンをどのように整理すべきですか？",
+            "de": "Wie sollten Behälter in einem Bergwerks-Fastener-Lager organisiert werden, um das Risiko falscher Ausgabe zu verringern?",
+            "hi": "माइन साइट फास्टनर स्टोर में गलत जारी करने का जोखिम कम करने के लिए बिन्स को कैसे व्यवस्थित किया जाए?"
+          },
+          "a": {
+            "en": "Organise bins by specification so every bolt of a given diameter, length, grade and finish has one location and nowhere else.",
+            "zh": "按规格组织货位，使特定直径、长度、等级和表面处理的每种螺栓只有一个位置。",
+            "es": "Organizar los estantes por especificación para que cada perno de un diámetro, longitud, grado y acabado dados tenga una sola ubicación.",
+            "fr": "Organiser les bacs par spécification afin que chaque boulon d'un diamètre, longueur, nuance et finition donnés n'ait qu'un seul emplacement.",
+            "pt": "Organizar os bins por especificação para que cada parafuso de um diâmetro, comprimento, grau e acabamento dados tenha apenas um local.",
+            "ar": "تنظيم الصناديق حسب المواصفات بحيث يكون لكل مسمار بقطر وطول ودرجة وتشطيب معين موقع واحد فقط.",
+            "ru": "Организовать ячейки по спецификации, чтобы каждый болт заданного диаметра, длины, класса и покрытия имел только одно место.",
+            "ja": "仕様ごとにビンを整理し、所定の直径・長さ・グレード・仕上げのボルトが1か所にのみ置かれるようにする。",
+            "de": "Behälter nach Spezifikation organisieren, damit jeder Schraube eines bestimmten Durchmessers, Länge, Güte und Oberfläche nur ein Platz zugewiesen ist.",
+            "hi": "स्पेसिफिकेशन के अनुसार बिन्स व्यवस्थित करें ताकि दिए गए व्यास, लंबाई, ग्रेड और फिनिश का हर बोल्ट केवल एक जगह पर हो।"
+          }
+        },
+        {
+          "q": {
+            "en": "What must remain linked to every batch of fasteners kept in a mine site store?",
+            "zh": "矿山现场库房中保存的每批紧固件必须与什么保持关联？",
+            "es": "¿Qué debe permanecer vinculado a cada lote de fijadores almacenados en un almacén de sitio minero?",
+            "fr": "Qu'est-ce qui doit rester lié à chaque lot de fixations conservé dans un magasin de site minier ?",
+            "pt": "O que deve permanecer vinculado a cada lote de fixadores mantido em um armazém de mina?",
+            "ar": "ما الذي يجب أن يظل مرتبطاً بكل دفعة من المثبتات المحفوظة في مخزن موقع المنجم؟",
+            "ru": "Что должно оставаться связанным с каждой партией крепежа на складе горного предприятия?",
+            "ja": "鉱山現場倉庫に保管されるファスナーの各バッチに何を紐づけておく必要がありますか？",
+            "de": "Was muss mit jeder Charge von Befestigungselementen in einem Bergwerkslager verknüpft bleiben?",
+            "hi": "माइन साइट स्टोर में रखी फास्टनर की हर बैच के साथ क्या जुड़ा रहना चाहिए?"
+          },
+          "a": {
+            "en": "The mill test certificate must stay tied to the physical stock for as long as any part of the batch remains on the shelf.",
+            "zh": "只要批次中任何部分仍在货架上，工厂试验证书就必须与实物库存保持关联。",
+            "es": "El certificado de ensayo de molino debe permanecer vinculado al stock físico mientras cualquier parte del lote permanezca en el estante.",
+            "fr": "Le certificat d'essai de laminage doit rester lié au stock physique tant qu'une partie du lot reste sur l'étagère.",
+            "pt": "O certificado de ensaio de laminagem deve permanecer vinculado ao estoque físico enquanto qualquer parte do lote permanecer na prateleira.",
+            "ar": "يجب أن يظل شهادة اختبار المطحنة مرتبطة بالمخزون الفعلي طالما بقي أي جزء من الدفعة على الرف.",
+            "ru": "Сертификат испытаний завода должен оставаться привязанным к физическому запасу, пока любая часть партии находится на полке.",
+            "ja": "バッチのいずれかの部分が棚にある限り、ミル試験証明書は実物在庫に紐づけられた状態を保つ必要があります。",
+            "de": "Das Werksprüfzeugnis muss mit dem physischen Bestand verknüpft bleiben, solange sich noch Teile der Charge im Regal befinden.",
+            "hi": "जब तक बैच का कोई भी हिस्सा शेल्फ पर है, मिल टेस्ट सर्टिफिकेट स्टॉक के साथ जुड़ा रहना चाहिए।"
+          }
+        },
+        {
+          "q": {
+            "en": "Why should an issue slip specify the full item description rather than a generic term?",
+            "zh": "为什么领料单应填写完整的物料描述而非通用术语？",
+            "es": "¿Por qué una hoja de emisión debe especificar la descripción completa del artículo en lugar de un término genérico?",
+            "fr": "Pourquoi un bon de délivrance doit-il indiquer la description complète de l'article plutôt qu'un terme générique ?",
+            "pt": "Por que uma guia de emissão deve especificar a descrição completa do item em vez de um termo genérico?",
+            "ar": "لماذا يجب أن تحدد قسيمة الإصدار الوصف الكامل للصنف بدلاً من مصطلح عام؟",
+            "ru": "Почему в требовании-накладной следует указывать полное описание изделия, а не общий термин?",
+            "ja": "発行伝票に一般的な用語ではなく完全な品目記述を記載すべき理由は？",
+            "de": "Warum sollte ein Ausgabeschein die vollständige Artikelbeschreibung statt eines allgemeinen Begriffs angeben?",
+            "hi": "इश्यू स्लिप में सामान्य शब्द के बजाय पूर्ण आइटम विवरण क्यों बताना चाहिए?"
+          },
+          "a": {
+            "en": "A generic description such as \"bolts\" increases the chance that the wrong item is issued under time pressure; the full description allows the issuer to read the bin label back against the slip.",
+            "zh": "如“螺栓”等通用描述会增加在时间压力下发错货的几率；完整描述可让发料人对照领料单核对货位标签。",
+            "es": "Una descripción genérica como \"pernos\" aumenta la probabilidad de emitir el artículo equivocado bajo presión de tiempo; la descripción completa permite al emisor leer la etiqueta del estante contra la hoja.",
+            "fr": "Une description générique comme « boulons » augmente le risque de délivrance erronée sous pression temporelle ; la description complète permet au préposé de relire l'étiquette du bac sur le bon.",
+            "pt": "Uma descrição genérica como \"parafusos\" aumenta a chance de emitir o item errado sob pressão de tempo; a descrição completa permite que o emissor leia o rótulo do bin contra a guia.",
+            "ar": "الوصف العام مثل \"مسامير\" يزيد من فرصة إصدار الصنف الخطأ تحت ضغط الوقت؛ يسمح الوصف الكامل للمصدر بمقارنة ملصق الصندوق مع القسيمة.",
+            "ru": "Общее описание вроде «болты» повышает вероятность выдачи неправильного изделия под давлением времени; полное описание позволяет кладовщику сверить этикетку ячейки с требованием.",
+            "ja": "「ボルト」などの一般的な記述は時間的プレッシャー下で誤発行の可能性を高めます。完全な記述により発行者がビンラベルと伝票を照合できます。",
+            "de": "Eine allgemeine Bezeichnung wie „Schrauben“ erhöht die Wahrscheinlichkeit einer falschen Ausgabe unter Zeitdruck; die vollständige Beschreibung ermöglicht dem Ausgeber, das Behälteretikett mit dem Schein abzugleichen.",
+            "hi": "\"बोल्ट्स\" जैसा सामान्य विवरण समय के दबाव में गलत आइटम जारी होने की संभावना बढ़ाता है; पूर्ण विवरण जारी करने वाले को बिन लेबल को स्लिप से मिलान करने देता है।"
+          }
+        }
+      ]
     }
   ]
 }

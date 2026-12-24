@@ -155,6 +155,101 @@
         "en": "<p>The articles below cover related aspects of supplier and site control: building an approved vendor list against project specifications, controlling fastener issue in a site store, and keeping batch traceability consistent with mill test certificates.</p><ul><li><a href=\"/en/industry/approved-vendor-list-project-spec-fastener-2026/\">Approved vendor list against project specifications</a></li><li><a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">Site store fastener issue and mix-up control</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">Batch traceability and mill test certificate consistency</a></li></ul>",
         "zh": "<p>以下文章涵盖供应商与现场管控的相关内容：依据项目规格构建合格供应商名单、现场库房的紧固件发放与防混料管控，以及批次追溯与材质检验证书的一致性。</p><ul><li><a href=\"/en/industry/approved-vendor-list-project-spec-fastener-2026/\">依据项目规格构建合格供应商名单</a></li><li><a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">现场库房紧固件发放与防混料管控</a></li><li><a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">批次追溯与材质检验证书一致性</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What risk arises when subcontractors purchase fasteners themselves without a control point?",
+            "zh": "当分包商自行采购紧固件而没有控制点时，会产生什么风险？",
+            "es": "¿Qué riesgo surge cuando los subcontratistas compran sujetadores ellos mismos sin un punto de control?",
+            "fr": "Quel risque survient lorsque les sous-traitants achètent eux-mêmes des fixations sans point de contrôle ?",
+            "pt": "Qual risco surge quando os subcontratados compram fixadores eles mesmos sem um ponto de controle?",
+            "ar": "ما المخاطر التي تنشأ عندما يشتري المقاولون من الباطن المثبتات بأنفسهم بدون نقطة تحكم؟",
+            "ru": "Какой риск возникает, когда субподрядчики самостоятельно закупают крепежи без контрольной точки?",
+            "ja": "下請け業者が管理ポイントなしでファスナーを自分で購入する場合、どのようなリスクが生じますか？",
+            "de": "Welches Risiko entsteht, wenn Subunternehmer Befestigungsmittel selbst ohne Kontrollpunkt kaufen?",
+            "hi": "जब सबकॉन्ट्रैक्टर बिना कंट्रोल पॉइंट के खुद फास्टनर खरीदते हैं तो कौन सा जोखिम पैदा होता है?"
+          },
+          "a": {
+            "en": "Fasteners may arrive without mill test certificates or batch references, leaving no traceable link to specifications.",
+            "zh": "紧固件可能在没有工厂测试证书或批次参考的情况下到达，无法与规格建立可追溯的联系。",
+            "es": "Los sujetadores pueden llegar sin certificados de ensayo de molino ni referencias de lote, sin un vínculo rastreable con las especificaciones.",
+            "fr": "Les fixations peuvent arriver sans certificats d'essai de laminage ni références de lot, sans lien traçable avec les spécifications.",
+            "pt": "Os fixadores podem chegar sem certificados de ensaio de laminação ou referências de lote, sem vínculo rastreável com as especificações.",
+            "ar": "قد تصل المثبتات بدون شهادات اختبار المطحنة أو مراجع الدفعات، مما يترك بدون رابط يمكن تتبعه إلى المواصفات.",
+            "ru": "Крепежи могут прибыть без сертификатов испытаний завода или ссылок на партию, без прослеживаемой связи со спецификациями.",
+            "ja": "ファスナーが工場試験証明書やバッチ参照なしで到着し、仕様への追跡可能なリンクがなくなる可能性があります。",
+            "de": "Befestigungsmittel können ohne Werksprüfzeugnisse oder Chargenreferenzen ankommen und ohne nachvollziehbaren Bezug zu Spezifikationen.",
+            "hi": "फास्टनर बिना मिल टेस्ट सर्टिफिकेट या बैच रेफरेंस के आ सकते हैं, जिससे स्पेसिफिकेशंस से कोई ट्रेसेबल लिंक नहीं रहता।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should responsibility for receiving inspection of subcontractor-supplied fasteners be divided?",
+            "zh": "分包商提供的紧固件收货检验的责任应如何划分？",
+            "es": "¿Cómo debe dividirse la responsabilidad de la inspección de recepción de los sujetadores suministrados por el subcontratista?",
+            "fr": "Comment partager la responsabilité de l'inspection à la réception des fixations fournies par le sous-traitant ?",
+            "pt": "Como deve ser dividida a responsabilidade pela inspeção de recebimento dos fixadores fornecidos pelo subcontratado?",
+            "ar": "كيف يجب تقسيم مسؤولية فحص الاستلام للمثبتات الموردة من قبل المقاول من الباطن؟",
+            "ru": "Как следует разделять ответственность за входной контроль крепежей, поставляемых субподрядчиком?",
+            "ja": "下請け業者が供給するファスナーの受け入れ検査の責任はどのように分けるべきですか？",
+            "de": "Wie sollte die Verantwortung für die Wareneingangsprüfung von vom Subunternehmer gelieferten Befestigungsmitteln aufgeteilt werden?",
+            "hi": "सबकॉन्ट्रैक्टर द्वारा सप्लाई किए गए फास्टनरों की रिसीविंग इंस्पेक्शन की जिम्मेदारी कैसे बांटी जाए?"
+          },
+          "a": {
+            "en": "The subcontractor performs the first-line check; the main contractor is responsible for witnessing and independent sampling.",
+            "zh": "分包商进行一线检查；总承包商负责见证和独立抽样。",
+            "es": "El subcontratista realiza la verificación de primera línea; el contratista principal es responsable de presenciar y el muestreo independiente.",
+            "fr": "Le sous-traitant effectue le contrôle de première ligne ; le entrepreneur principal est responsable de la surveillance et de l'échantillonnage indépendant.",
+            "pt": "O subcontratado realiza a verificação de primeira linha; o contratante principal é responsável por testemunhar e amostragem independente.",
+            "ar": "يقوم المقاول من الباطن بالفحص الأولي؛ والمقاول الرئيسي مسؤول عن الشهادة وال sampling المستقل.",
+            "ru": "Субподрядчик проводит проверку первой линии; генеральный подрядчик отвечает за наблюдение и независимый отбор проб.",
+            "ja": "下請け業者が一次チェックを行い、元請け業者が立会いと独立したサンプリングを担当します。",
+            "de": "Der Subunternehmer führt die Erstprüfung durch; der Hauptauftragnehmer ist für die Überwachung und unabhängige Probenahme verantwortlich.",
+            "hi": "सबकॉन्ट्रैक्टर पहली लाइन चेक करता है; मुख्य ठेकेदार गवाही और स्वतंत्र सैंपलिंग के लिए जिम्मेदार है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What does a usage ledger help the main contractor verify about subcontractor fastener use?",
+            "zh": "使用台账帮助总承包商验证分包商紧固件使用的哪些内容？",
+            "es": "¿Qué ayuda a verificar el contratista principal con un libro de uso sobre el uso de sujetadores por parte del subcontratista?",
+            "fr": "Qu'est-ce qu'un registre d'utilisation aide le entrepreneur principal à vérifier concernant l'utilisation des fixations par le sous-traitant ?",
+            "pt": "O que um livro de uso ajuda o contratante principal a verificar sobre o uso de fixadores pelo subcontratado?",
+            "ar": "ما الذي يساعد سجل الاستخدام المقاول الرئيسي على التحقق منه بشأن استخدام المثبتات من قبل المقاول من الباطن؟",
+            "ru": "Что помогает главному подрядчику проверить журнал использования крепежей субподрядчиком?",
+            "ja": "使用台帳は元請け業者に下請け業者のファスナー使用について何を検証するのに役立ちますか？",
+            "de": "Was hilft ein Nutzungsjournal dem Hauptauftragnehmer bei der Überprüfung der Verwendung von Befestigungsmitteln durch den Subunternehmer?",
+            "hi": "यूजेज लेजर मुख्य ठेकेदार को सबकॉन्ट्रैक्टर के फास्टनर उपयोग के बारे में क्या सत्यापित करने में मदद करता है?"
+          },
+          "a": {
+            "en": "It connects quantities received, issued to work areas and actually installed, revealing whether fasteners were used as intended or diverted.",
+            "zh": "它将收到的数量、发放到工作区域的数量和实际安装的数量联系起来，揭示紧固件是否按预期使用或被转移。",
+            "es": "Conecta las cantidades recibidas, emitidas a las áreas de trabajo e instaladas realmente, revelando si los sujetadores se usaron como se pretendía o se desviaron.",
+            "fr": "Il relie les quantités reçues, émises vers les zones de travail et réellement installées, révélant si les fixations ont été utilisées comme prévu ou détournées.",
+            "pt": "Ele conecta as quantidades recebidas, emitidas para áreas de trabalho e realmente instaladas, revelando se os fixadores foram usados conforme pretendido ou desviados.",
+            "ar": "يربط الكميات المستلمة والمصدرة إلى مناطق العمل والمثبتة فعليًا، ويكشف ما إذا تم استخدام المثبتات كما هو مقصود أو تم تحويلها.",
+            "ru": "Он связывает полученные количества, выданные на рабочие участки и фактически установленные, показывая, использовались ли крепежи по назначению или были перенаправлены.",
+            "ja": "受け取った数量、作業エリアに発行された数量、実際に設置された数量を結びつけ、ファスナーが意図したとおりに使用されたか転用されたかを明らかにします。",
+            "de": "Es verknüpft erhaltene Mengen, an Arbeitsbereiche ausgegebene Mengen und tatsächlich installierte Mengen und zeigt, ob Befestigungsmittel wie vorgesehen verwendet oder umgeleitet wurden.",
+            "hi": "यह प्राप्त मात्रा, कार्य क्षेत्रों को जारी की गई मात्रा और वास्तव में इंस्टॉल की गई मात्रा को जोड़ता है, यह बताता है कि फास्टनर इरादे के अनुसार इस्तेमाल हुए या डायवर्ट किए गए।"
+          }
+        }
+      ]
     }
   ]
 }

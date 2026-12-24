@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>When asked to support a prequalification submission, we will describe our production capability honestly, by product category and process, state plainly which steps are in our own production and which are done by a named type of partner, and provide an example of our mill test certificate and dimensional inspection report format. We will say clearly which standards we work to and we will not describe ourselves as holding an approval, registration or mark that has not actually been issued to us in a document we can show.</p><p>We do not state pass rates, approval figures or any statistic about prequalification outcomes in this article, because those belong entirely to each owner's own evaluation method. We do not name past projects or customers in our materials, and where a reference is genuinely needed we will discuss how to provide one through an appropriate private channel. We do not promise shipping dates, and we do not give prices in articles.</p><p>A short brief helps us prepare a useful submission:</p><ul><li>the format and sections the owner's prequalification process requires;</li><li>the product categories and sizes relevant to the project;</li><li>whether a sample or trial order is expected as part of the process;</li><li>any reference format the owner finds acceptable without naming confidential projects.</li></ul><p>Send it with your enquiry and we will return a draft submission for your review.</p>",
+        "en": "<p>When asked to support a prequalification submission, we will describe our production capability honestly, by product category and process, state plainly which steps are in our own production and which are done by a named type of partner, and provide an example of our mill test certificate and dimensional inspection report format. We will say clearly which standards we work to and we will not describe ourselves as holding an approval, registration or mark that has not actually been issued to us in a document we can show.</p><p>We do not state pass rates, approval figures or any statistic about prequalification outcomes in this article, because those belong entirely to each owner's own evaluation method. We do not name past projects or customers in our materials, and where a reference is genuinely needed we will discuss how to provide one through an appropriate private channel. We do not promise shipping dates, and we do not give prices in articles.</p><p>A short brief helps us prepare a useful submission:</p><ul><li>the format and sections the owner's prequalification process requires;</li><li>the product categories and sizes relevant to the project;</li><li>whether a sample or trial order is expected as part of the process;</li><li>any reference format the owner finds acceptable without naming confidential projects.</li></ul><p>Send it with your enquiry and we will return a draft submission for your review.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>当被要求支持一份预审提交时，我们会如实按产品类别和工艺描述我们的生产能力，明确说明哪些工序在我们自己的生产中完成、哪些由某种具名类型的合作方完成，并提供我们材质证明书和尺寸检验报告格式的示例。我们会清楚说明我们遵循的标准，不会把自己描述为持有并未以我们可出示的文件实际向我们颁发的批准、资质或注册标志。</p><p>本文不给出通过率、批准比例或任何关于预审结果的统计数字，因为这些完全属于每位业主自己的评审方法。我们在资料中不点名过往项目或客户，当确实需要一份推荐证明时，我们会讨论如何通过适当的私密渠道提供。我们不承诺出货日期，也不在文章中给出价格。</p><p>一份简短的说明有助于我们准备一份有用的提交：</p><ul><li>业主预审流程要求的格式和章节；</li><li>与项目相关的产品类别和规格；</li><li>流程中是否预期有样品或试订单环节；</li><li>业主能接受的、不点名保密项目的推荐证明形式。</li></ul><p>把它与您的询价一起发给我们，我们会返回一份草案供您审阅。</p>"
       }
     },
@@ -157,9 +157,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-supplier-verification-checklist/\">supplier verification checklist</a>, the <a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">buyer factory audit agenda guide</a> and the <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">sample approval and first-article process</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/fastener-supplier-verification-checklist/\">supplier verification checklist</a>, the <a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">buyer factory audit agenda guide</a> and the <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">sample approval and first-article process</a>.</p><p>For this line, for supply of <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>against these specifications, TradeGo quotes per size with the standard named on each line.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/fastener-supplier-verification-checklist/\">供应商核实清单</a>、<a href=\"/en/industry/beira-corridor-buyer-factory-audit-agenda-china-2026/\">买方工厂审核议程指南</a>以及<a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">样品认可与首件流程</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What company details belong in the opening section of a prequalification dossier?",
+            "zh": "资格预审档案的开头部分应包含哪些公司详情？",
+            "es": "¿Qué detalles de la empresa se incluyen en la sección inicial de un expediente de precalificación?",
+            "fr": "Quels détails sur l'entreprise figurent dans la section d'ouverture d'un dossier de préqualification ?",
+            "pt": "Quais detalhes da empresa pertencem à seção inicial de um dossiê de pré-qualificação?",
+            "ar": "ما تفاصيل الشركة التي تنتمي إلى القسم الافتتاحي في ملف التأهيل المسبق؟",
+            "ru": "Какие сведения о компании указываются в начальном разделе досье для предварительной квалификации?",
+            "ja": "事前資格審査書類の冒頭セクションにはどのような会社情報が含まれますか？",
+            "de": "Welche Unternehmensdetails gehören in den Eröffnungsteil eines Präqualifikationsdossiers?",
+            "hi": "प्रीक्वालिफिकेशन डॉसियर के शुरुआती भाग में कौन सी कंपनी विवरण शामिल होते हैं?"
+          },
+          "a": {
+            "en": "Legal name, registration details, ownership structure, length of operation, and the products and standards worked to. These sections establish what kind of company is responding and its actual production capability.",
+            "zh": "法定名称、注册详情、所有权结构、运营时长以及所遵循的产品和标准。这些部分明确说明回应的公司类型及其实际生产能力。",
+            "es": "Nombre legal, detalles de registro, estructura de propiedad, tiempo de operación y los productos y normas con los que se trabaja. Estas secciones establecen qué tipo de empresa responde y su capacidad real de producción.",
+            "fr": "Nom légal, détails d'enregistrement, structure de propriété, durée d'activité et produits et normes suivis. Ces sections établissent le type d'entreprise qui répond et sa capacité de production réelle.",
+            "pt": "Nome legal, detalhes de registro, estrutura de propriedade, tempo de operação e os produtos e normas seguidos. Essas seções estabelecem o tipo de empresa que responde e sua capacidade real de produção.",
+            "ar": "الاسم القانوني وتفاصيل التسجيل وهيكل الملكية ومدة التشغيل والمنتجات والمعايير المتبعة. تحدد هذه الأقسام نوع الشركة المستجيبة وقدرتها الإنتاجية الفعلية.",
+            "ru": "Юридическое название, регистрационные данные, структура собственности, срок работы и производимые изделия со стандартами. Эти разделы определяют тип компании и её реальные производственные возможности.",
+            "ja": "法人名、登録詳細、所有権構造、事業年数、取り扱う製品と規格。これらのセクションで回答する会社の種類と実際の生産能力を明確にします。",
+            "de": "Rechtlicher Name, Registrierungsdaten, Eigentümerstruktur, Betriebsdauer sowie die Produkte und Normen, nach denen gearbeitet wird. Diese Abschnitte legen fest, um welche Art von Unternehmen es sich handelt und welche Produktionskapazität tatsächlich besteht.",
+            "hi": "कानूनी नाम, पंजीकरण विवरण, स्वामित्व संरचना, संचालन की अवधि और जिन उत्पादों और मानकों पर काम किया जाता है। ये खंड स्पष्ट करते हैं कि किस प्रकार की कंपनी जवाब दे रही है और उसकी वास्तविक उत्पादन क्षमता क्या है।"
+          }
+        },
+        {
+          "q": {
+            "en": "Which documents normally accompany a fastener delivery when described in a prequalification dossier?",
+            "zh": "在资格预审档案中描述时，紧固件交付通常附带哪些文件？",
+            "es": "¿Qué documentos suelen acompañar un envío de sujetadores cuando se describe en un expediente de precalificación?",
+            "fr": "Quels documents accompagnent normalement une livraison de fixations lorsqu'ils sont décrits dans un dossier de préqualification ?",
+            "pt": "Quais documentos normalmente acompanham uma entrega de fixadores quando descritos em um dossiê de pré-qualificação?",
+            "ar": "ما المستندات التي ترافق عادة تسليم المثبتات عند وصفها في ملف التأهيل المسبق؟",
+            "ru": "Какие документы обычно сопровождают поставку крепежа, когда это описано в досье предварительной квалификации?",
+            "ja": "事前資格審査書類で説明される場合、ファスナーの納品に通常添付される書類はどれですか？",
+            "de": "Welche Dokumente begleiten normalerweise eine Lieferung von Verbindungselementen, wenn sie in einem Präqualifikationsdossier beschrieben werden?",
+            "hi": "प्रीक्वालिफिकेशन डॉसियर में वर्णित होने पर फास्टनर डिलीवरी के साथ आमतौर पर कौन से दस्तावेज़ आते हैं?"
+          },
+          "a": {
+            "en": "A mill test certificate and a dimensional inspection report. The quality system section states what each document actually records for a normal delivery.",
+            "zh": "工厂检验证书和尺寸检验报告。质量体系部分说明了正常交付时每份文件实际记录的内容。",
+            "es": "Un certificado de ensayo de molino y un informe de inspección dimensional. La sección del sistema de calidad indica qué registra realmente cada documento en una entrega normal.",
+            "fr": "Un certificat d'essai de laminage et un rapport d'inspection dimensionnelle. La section sur le système qualité indique ce que chaque document enregistre réellement pour une livraison normale.",
+            "pt": "Um certificado de ensaio de laminagem e um relatório de inspeção dimensional. A seção do sistema de qualidade indica o que cada documento realmente registra para uma entrega normal.",
+            "ar": "شهادة اختبار المطحنة وتقرير فحص الأبعاد. يوضح قسم نظام الجودة ما يسجله كل مستند فعليًا للتسليم العادي.",
+            "ru": "Сертификат испытаний материала и отчёт о размерной инспекции. Раздел о системе качества указывает, что именно фиксирует каждый документ при обычной поставке.",
+            "ja": "ミルテスト証明書と寸法検査報告書。品質システムのセクションでは、通常の納品で各書類が実際に記録する内容を述べています。",
+            "de": "Ein Werksprüfzeugnis und ein Maßprüfbericht. Der Abschnitt zum Qualitätssystem gibt an, was jedes Dokument bei einer normalen Lieferung tatsächlich erfasst.",
+            "hi": "मिल टेस्ट सर्टिफिकेट और डायमेंशनल इंस्पेक्शन रिपोर्ट। क्वालिटी सिस्टम सेक्शन बताता है कि सामान्य डिलीवरी के लिए प्रत्येक दस्तावेज़ वास्तव में क्या रिकॉर्ड करता है।"
+          }
+        },
+        {
+          "q": {
+            "en": "When should a prequalification dossier be updated after submission?",
+            "zh": "提交后何时应更新资格预审档案？",
+            "es": "¿Cuándo debe actualizarse un expediente de precalificación después de su presentación?",
+            "fr": "Quand faut-il mettre à jour un dossier de préqualification après sa soumission ?",
+            "pt": "Quando um dossiê de pré-qualificação deve ser atualizado após a submissão?",
+            "ar": "متى يجب تحديث ملف التأهيل المسبق بعد تقديمه؟",
+            "ru": "Когда следует обновлять досье предварительной квалификации после подачи?",
+            "ja": "提出後に事前資格審査書類はいつ更新すべきですか？",
+            "de": "Wann sollte ein Präqualifikationsdossier nach der Einreichung aktualisiert werden?",
+            "hi": "प्रस्तुत करने के बाद प्रीक्वालिफिकेशन डॉसियर को कब अपडेट किया जाना चाहिए?"
+          },
+          "a": {
+            "en": "After any change in production capability, company structure, ownership, key contacts, or to correct a prior statement. The dossier loses value if it no longer describes the company as it currently is.",
+            "zh": "在生产能力、公司结构、所有权、关键联系人发生任何变化后，或更正先前陈述后。如果档案不再描述公司当前状况，其价值就会丧失。",
+            "es": "Tras cualquier cambio en la capacidad de producción, estructura de la empresa, propiedad, contactos clave o para corregir una declaración anterior. El expediente pierde valor si ya no describe a la empresa tal como es actualmente.",
+            "fr": "Après tout changement de capacité de production, de structure de l'entreprise, de propriété, de contacts clés ou pour corriger une déclaration antérieure. Le dossier perd de sa valeur s'il ne décrit plus l'entreprise telle qu'elle est actuellement.",
+            "pt": "Após qualquer mudança na capacidade de produção, estrutura da empresa, propriedade, contatos-chave ou para corrigir uma declaração anterior. O dossiê perde valor se não descrever mais a empresa como ela é atualmente.",
+            "ar": "بعد أي تغيير في القدرة الإنتاجية أو هيكل الشركة أو الملكية أو جهات الاتصال الرئيسية أو لتصحيح بيان سابق. يفقد الملف قيمته إذا لم يعد يصف الشركة كما هي حاليًا.",
+            "ru": "После любого изменения производственных возможностей, структуры компании, собственности, ключевых контактов или для исправления предыдущего заявления. Досье теряет ценность, если больше не описывает компанию в её текущем состоянии.",
+            "ja": "生産能力、会社構造、所有権、主要連絡先の変更後、または以前の記述の修正後。書類が現在の会社を記述しなくなると価値が失われます。",
+            "de": "Nach jeder Änderung der Produktionskapazität, Unternehmensstruktur, des Eigentums, der Schlüsselkontakte oder zur Korrektur einer früheren Aussage. Das Dossier verliert an Wert, wenn es das Unternehmen nicht mehr so beschreibt, wie es aktuell ist.",
+            "hi": "उत्पादन क्षमता, कंपनी संरचना, स्वामित्व, मुख्य संपर्कों में किसी भी बदलाव के बाद या पिछले बयान को सुधारने के लिए। यदि डॉसियर कंपनी को उसके वर्तमान स्वरूप में वर्णित नहीं करता तो इसका मूल्य समाप्त हो जाता है।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

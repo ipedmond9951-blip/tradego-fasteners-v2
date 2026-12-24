@@ -98,3 +98,79 @@
 ### 兄弟站现状
 - kk-electric.com 主站正常，不动。
 - chinatianmai.com 为 503 upstream connect error（非 Vercel 402），未定位。
+
+### oulibang.com 裸域 TLS 修复（NS 切到 Cloudflare，已完成）
+- 根因：Pages 对 apex 自定义域要求该域本身是 Cloudflare zone（apex 无 CNAME 可加、CF 无法为未接管域签证书）；此前 oulibang.com 在 Pages 里长期 `Inactive (Requires DNS setup)`，直连 CF 边缘在 TLS 握手阶段失败（www 正常）。
+- 处置：阿里云（万网）域名控制台 → oulibang.com → DNS修改 → 自定义 DNS 填 `nora.ns.cloudflare.com` / `wells.ns.cloudflare.com`，短信验证后提交成功；CF zone `a7d6978a64b164e8c3247dbf2c7254c5` 由 pending 转 **active**。
+- zone 内记录（4 条）：apex CNAME → oulibang.pages.dev（Proxied）、www CNAME → 同名（Proxied）、CAA `0 issue "pki.goog"`、CAA `0 issue "letsencrypt.org"`。
+- 验收（绕本机 fake-ip 直连 CF 边缘，`curl --resolve` 两个 anycast IP）：`oulibang.com` 与 `www.oulibang.com` 均 200；apex 证书 SAN=`oulibang.com`（泛用证书已签发），响应头 `server: cloudflare` / `cf-ray ... -LAX`；标题「山东欧利邦新材料有限公司 - 环氧树脂 E-12/604 E-20/601 E-03/609」。
+- 行为变化：Vercel DNS 原有的 `ALIAS * → oulibang.pages.dev` 通配未在 CF zone 复刻，未存在的子域将从「解析到 Pages」变为 NXDOMAIN。如业务需要，可补一条 `*` CNAME → oulibang.pages.dev（Proxied），属可逆小改动，待确认。
+- 回滚：阿里云 DNS修改 改回 `ns1.vercel-dns.com` / `ns2.vercel-dns.com` 即可恢复原状（Vercel DNS 记录未删，备份见 dns-backup-oulibang/records-before.json）。
+- 未处理项：CAA 少一条 `sectigo.com`（Vercel 原有），当前不影响 CF 签发。
+
+### 移除 /api 回源 Vercel 的 legacy 兜底（已完成，2026-12-24）
+- 改动：`cf-worker/_worker.js` 中 `handleApi` 未命中时不再 `fetch(https://tradego-fasteners.vercel.app + path)`，改为直接 `apiJson({ok:false,error:'not_found'}, 404)`；常量 `API_LEGACY_UPSTREAM` 一并删除。worker 内已无任何 vercel 域引用（仅剩注释里的一句历史说明）。
+- 部署链路：commit `9f778520d` → push `cf-pages-preview` → `gh workflow run cf-preview.yml -f branch=main`（Actions run `51483173678`，成功）。
+- 验收：`/api/does-not-exist` → 404 + `{"ok":false,"error":"not_found"}` 且带 `x-cf-api-local: 1`，不再出现 `x-cf-api-upstream: legacy-vercel`；9 个自托管接口回归正常（steel-prices/seo-stats 200、chat 200 带 response、unsubscribe 坏 token 400）；`/en /zh /en/products /en/steel-prices` 200、`/products/hex-nuts/` 308 → `/en/products/`。
+- 回滚：Pages 生产回退到上一部署，或把 commit 反转后重新 dispatch（build 约 5–8 分钟）。
+
+### SEO 抽检路径修正
+- 文章真实路由是 `/<lang>/industry/<slug>/`，此前审计文案写的 `/en/<slug>/` 与实际不符。已用 `/en/industry/africa-fastener-channel-tiers-sourcing-2026/` 实测：200，JSON-LD 含 Article 与 BreadcrumbList；该篇正文没有 FAQ 区块，因此不要求 FAQPage。定时任务口径已同步改正。
+
+### 明确不改的两项（决策记录）
+- `*` 通配 CNAME：不复刻。业务只用 apex 与 www；未定义子域返回 NXDOMAIN 更干净，避免任意子域被当成重复内容打开主站。若日后要发 promo.xxx 这类临时入口，再加 `*` → oulibang.pages.dev（Proxied）即可，可逆。
+- CAA 少 `sectigo.com`：不补。当前签发走 Google Trust 与 Let's Encrypt，CAA 越短越收紧签发面；补回去只是恢复 Vercel 旧配置的形，不是需求。
+
+### chinatianmai.com 403 定位（非我方账号，未处置）
+- 2026-12-24 实测：apex A = 123.59.154.172（openresty，301 → http://www），源站正常；`www` 走第三方 CDN（thefastcdns CNAME 链，节点 `server: SLT` / `X-NWS-LOG-UUID`）返回 **403 空响应** `X-Cache-Lookup: Return Directly`，且对该 CDN 边缘 IP 直接做 HTTPS 握手失败（000）。
+- 判断：拦截发生在 CDN/接入层（域名未接入、套餐到期或源站回源被拒），不是 Vercel 402，也不是源站宕机。ICP 备案仍为 鲁ICP备11031014号-1。
+- 处置：需要该 CDN 控制台（百度云加速/网宿）或原建站服务商权限；本机无凭据，未动。tradego-fasteners-v2 仓库内没有该站源码。
+
+## 全站迁移复查（2026-12-24 02:4xZ，只读）
+判定：**迁完**。逐层核对结果——
+- DNS：tradego apex/www、oulibang apex/www 四条 A 记录 Status=0，均由 CF 边缘应答；NS = nora/wells.ns.cloudflare.com（tradego）。新区邮箱记录齐全：MX smtp.google.com、SPF（google+amazonses）、DMARC p=none、resend._domainkey、send 子域 SES MX/TXT。
+- 页面：/en/ /zh/ /en/products/ /en/steel-prices/ /en/about/ /en/contact/ /en/faq/ /en/industry/ /en/documents/ /zh/about/ 全 200 且 title 正确；sitemap 5,374 条随机抽 20 条全 200；/sitemap.xml /sitemap-index.xml /robots.txt /llms.txt 均 200。
+- redirects：/products/ /about/ /contact/ /faq/ /documents/ /industry/ → 302 /en/*；/products/hex-nuts/ → 308 /en/products/（哨兵正常）；apex http → https；未知路径 302 → /en/<path>/ 后 404。
+- 接口：steel-prices、seo-stats 200 带 x-cf-api-local: 1；chat POST 200 有 response；whatsapp-optin 空号 400、unsubscribe 坏 token 400、inquiry 空体 400（校验生效）；quote POST 半体 400、product-upload 非 form 500（均为入参不符的预期分支）；未知 /api 404 带 x-cf-api-local: 1，无 x-cf-api-upstream。
+- 证书：tradego(-www)、oulibang(-www) 四主机握手成功，CN 与主机名一致；oulibang 首页 200。
+- 代码/CI：origin/cf-pages-preview = 9f778520d；生产 run 51483173678 success（branch=main）；origin/main = aade87804（content 与本分支零差异）。
+- Vercel：billing.plan=hobby、status=active（无意外恢复 pro）。
+
+遗留（不影响可用，均已知）：
+1. /blog/* 为历史幽灵路径：302 → /en/blog/* → 404；sitemap 与内链均无引用，未补 redirect。
+2. /api/product-upload 收到非 multipart 体返回 500（应为 400），仅影响错误码语义。
+3. 旧站历史博客 URL 若仍被 GSC 收录，可在确认后用 _redirects 统一 301 到 /en/industry/（需一次生产发布）。
+
+## 2026-12-24 10:20–10:40 CST ｜ 迁移后「运营任务影响面」体检 + 两处发布链修复
+
+问题来自 Edmond：「网站已迁入 CF，测试各项任务是否影响运营，有问题修复」。按「站点 → 接口 → 邮件 → 发布链 → 定时任务」五层只读过一遍，结论：**业务面零回归，发布脚本有两处真 bug，已修**。
+
+一、站点层（全绿）
+- DoH 查 apex/www A：Status=0，104.21.96.42 / 172.67.172.253。
+- `/en/ /zh/ /en/products/ /en/steel-prices/ /en/contact/` 全 200；`/en/` title=`Wholesale Fastener Manufacturer | Zimbabwe & Worldwide`（设计值，非回归），`/zh/` title 正常。
+- `/` 308 → `https://www.tradego-fasteners.com/en`；http → https 301；`/products/hex-nuts/` 308 → `/en/products/` ✓。
+- 证书：apex、www 均 CN 正确（2026-12-23 签发，2027-02-21 到期）；oulibang.com / www.oulibang.com 亦 200 且证书正确。
+- sitemap 5,374 条不变，两轮抽样 23 条全 200；robots.txt 含 `Sitemap:`；抽查 6 个 `/_next/static` chunk 全 200（构建产物与 HTML 一致，无 hash 错配）。
+- 页内 `vercel` 字样 0；`/blog/` 仍是 302→`/en/blog/`→404 的老幽灵路径（未引用，未处置）。
+
+二、接口层（9 个全自托管，归属标记全对）
+- GET 探测：`steel-prices` 200、`seo-stats` 200、`unsubscribe?t=deadbeef` 400、未知 `/api/does-not-exist` 404，响应头全部 `x-cf-api-local: 1`，未出现 `x-cf-api-upstream`。
+- POST 探测（只发不会落库的非法体）：`chat {"message":"what is your moq"}` 200 有 response；`quote {}` 400 rejected；`inquiry {}` 400 rejected（未产生线索）；`whatsapp-optin {}` 400；`product-upload` 非 multipart 400（交接文档 §5 第 2 条确实已修，别再看老描述）。
+- 修掉一处：`/api/email-webhook` 非法 JSON 原本 500，改为 **400 `Invalid JSON body`**（commit `2b9aa49ca`）。Resend 正常事件路径不受影响。
+
+三、邮件层（迁移后链路实证）
+- DNS 复刻完整：MX `smtp.google.com`、SPF `include:_spf.google.com include:amazonses.com`、`resend._domainkey` 在位、DMARC `p=none` 带 rua、`send.` 子域 MX=`feedback-smtp.ap-northeast-1.amazonses.com` + SPF。
+- 站内询盘→Resend→三别名链路当天已被实证：12-24 00:12Z 的 `[inq_20261224_2ea87299]` 落到 sales@（CF worker 发出），IMAP 巡检同轮读到。邮箱巡检、web_leads 台账均正常。
+- 冷邮追踪像素/点击：`PUBLIC_URL=http://localhost:3000` → `getPublicBaseUrl()` 返回 null，邮件里从未注入追踪像素，故 `/api/marketing/track/*` 404 **不影响任何在发邮件**（这是迁移前就有的状态，不是迁移造成的）。
+
+四、发布链（两处真 bug，均已修）
+1. **并发互踢**：10:22 有两个 cf-deploy 并跑，后一个 push 被拒 `cannot lock ref 'refs/heads/cf-pages-preview'`，日志 `FATAL: push cf-pages-preview 失败`。修复：脚本开头加 mkdir 原子锁（macOS 没有 flock）+ pid 存活判断，陈旧锁自动接管；push 被拒时按最新 `origin/cf-pages-preview` 重算再重试一次。commit `12f3dd874`。
+2. **等 run 空转 30 分钟误报失败**：同一 sha 会被 push 触发与 dispatch 触发各跑一次（concurrency cancel-in-progress 会取消前者），`gh run list --commit` 有时先返回那条 cancelled 的，旧逻辑就一直刷「被新 run 取代」，即使 `51491922425` 已 success 也不收工。修复：在「该 sha 的全部 run」里挑第一条非 cancelled 的。commit `5378fc11c`。
+- 修完实测一次完整发布：merge → push → dispatch → run `51491922425` success → 线上 title/接口标记复验通过 → 写 `logs/.cf-deploy-last`=244d801d → 后台触发 IndexNow（5374 条全 200）。
+
+五、定时任务面（都已切到 CF 口径，无跑空）
+- 「Cloudflare 合规审计」每日 08:30：query 已是 CF 口径（不再跑 `scripts/vercel-audit.sh`），今天 08:35 执行成功。
+- 「TradeGo 周内容运营（本地）」D.4 已是 CF 发布路径。
+- 「每小时健康巡检」5 项只读、口径正确。
+- launchd：`vercel-alert / vercel-audit / vercel-mail-watch / vercel-promote-guard` 已于 12-23 全部 `.disabled`，`deploy-flush` 已归档；现存 tradego 任务（web-leads / ctr-health / offsite-guard / backlink-send）代码里无 vercel 依赖。
+- 仍待 Edmond 拍板：① `/blog/*` 是否加 301；② `content/articles/*.json` 约 437 个未提交改动怎么合；③ 是否顺手摘掉 pre-push 里残留的 Vercel 规范自检（只产生警告，不拦提交）。

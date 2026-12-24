@@ -3,7 +3,7 @@
   "category": "Quality Management",
   "region": "africa",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "readTime": 9,
   "image": "/images/articles/africa-industrial-1.jpg",
   "imageAlt": {
@@ -75,7 +75,7 @@
         "zh": "报告是一场论证，不是一份判决"
       },
       "body": {
-        "en": "<p>When a fastener fails in service, somebody eventually commissions a failure analysis. The document that comes back is treated by most buyers as an answer: a cause, a conclusion, and a reason to send it to the supplier with a claim attached. In practice it is usually an argument, built from a limited set of observations, and the quality of that argument varies enormously between laboratories.</p><p>Reading one well is a skill worth having, because the report usually determines who pays. A report that says the fastener was defective in a single sentence, with no observation behind it, is not stronger evidence than a report that says the evidence was insufficient to assign cause — it is weaker, and it will not survive the first technical question from the other side.</p><p>The useful posture is neither trust nor suspicion but sequence: read what was observed, then read what was inferred, then check whether the inference follows. Most disputes are resolved in that third step, long before anyone argues about whose fault it was.</p><p>This article describes how to do that for a fastener of ordinary complexity: a bolt, a screw, a nut, a washer, a stud. It does not attempt to teach fractography, and it deliberately avoids restating acceptance values, because the values are always specific to the standard, the grade and the application.</p><p>It is also worth knowing who commissioned it. A report paid for by one side of a dispute is not disqualified by that fact, but it does tell the reader which questions were asked and, more tellingly, which were not.</p>",
+        "en": "<p>A fastener failure analysis report is not the same thing as an answer, and buyers who read it as one raise claims the document does not support. The document that comes back is treated by most buyers as an answer: a cause, a conclusion, and a reason to send it to the supplier with a claim attached. In practice it is usually an argument, built from a limited set of observations, and the quality of that argument varies enormously between laboratories.</p><p>Reading one well is a skill worth having, because the report usually determines who pays. A report that says the fastener was defective in a single sentence, with no observation behind it, is not stronger evidence than a report that says the evidence was insufficient to assign cause — it is weaker, and it will not survive the first technical question from the other side.</p><p>The useful posture is neither trust nor suspicion but sequence: read what was observed, then read what was inferred, then check whether the inference follows. Most disputes are resolved in that third step, long before anyone argues about whose fault it was.</p><p>This article describes how to do that for a fastener of ordinary complexity: a bolt, a screw, a nut, a washer, a stud. It does not attempt to teach fractography, and it deliberately avoids restating acceptance values, because the values are always specific to the standard, the grade and the application.</p><p>It is also worth knowing who commissioned it. A report paid for by one side of a dispute is not disqualified by that fact, but it does tell the reader which questions were asked and, more tellingly, which were not.</p>",
         "zh": "<p>紧固件在使用中失效之后，总会有人委托做一次失效分析。拿回来的那份文件，多数买方会当成答案：一个原因、一个结论，加上把索赔一起寄给供应商的理由。实务上它通常是一场论证，建立在有限的观察之上，而这场论证的质量在不同实验室之间差别极大。</p><p>会读它是值得拥有的技能，因为这份报告通常决定了谁付钱。用一句话说“该紧固件存在缺陷”、背后没有任何观察的报告，并不比一份说“现有证据不足以判定原因”的报告更有力——它更弱，而且经不起对方第一个技术追问。</p><p>有用的姿态既不是信任也不是怀疑，而是次序：先读观察到了什么，再读推断了什么，然后检查这个推断是否成立。多数争议在第三步就解决了，远早于有人开始争论是谁的责任。</p><p>本文讲的是如何对一颗普通复杂度的紧固件做这件事：螺栓、螺钉、螺母、垫圈、螺柱。它不试图教断口学，也刻意不复述任何验收数值，因为那些数值永远取决于具体的标准、等级与应用。</p><p>还值得知道这份报告是谁委托的。由争议一方付费的报告并不因此失去资格，但它确实告诉读者：问了哪些问题，以及更能说明问题的——哪些没有问。</p>"
       }
     },
@@ -152,9 +152,104 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>For how the same evidence is assembled on the supplier's side, see <a href=\"/en/industry/warranty-claim-evidence-chain-fastener-2026/\">the warranty claim evidence chain</a>. For the inspection regime that prevents some of these failures, <a href=\"/en/industry/surface-defect-visual-inspection-acceptance-fastener-2026/\">visual defect acceptance for fastener batches</a> sets out what is checked before shipment. And for the joint-level decisions that reports so often point back to, <a href=\"/en/industry/wrong-fastener-selection-cost-review-2026/\">reviewing the cost of a wrong fastener selection</a> covers the recurring selection errors.</p>",
+        "en": "<p>For how the same evidence is assembled on the supplier's side, see <a href=\"/en/industry/warranty-claim-evidence-chain-fastener-2026/\">the warranty claim evidence chain</a>. For the inspection regime that prevents some of these failures, <a href=\"/en/industry/surface-defect-visual-inspection-acceptance-fastener-2026/\">visual defect acceptance for fastener batches</a> sets out what is checked before shipment. And for the joint-level decisions that reports so often point back to, <a href=\"/en/industry/wrong-fastener-selection-cost-review-2026/\">reviewing the cost of a wrong fastener selection</a> covers the recurring selection errors.</p>\n<p>Lot records and inspection documents supplied with TradeGo Fasteners shipments help trace root causes back to heat number.</p>",
         "zh": "<p>同样的证据在供应商一侧如何组织，见<a href=\"/en/industry/warranty-claim-evidence-chain-fastener-2026/\">质保索赔证据链</a>；能防住其中一部分失效的检验制度，见<a href=\"/en/industry/surface-defect-visual-inspection-acceptance-fastener-2026/\">紧固件批次外观缺陷验收</a>；而报告常常回头指向的节点级决策，见<a href=\"/en/industry/wrong-fastener-selection-cost-review-2026/\">选型失误的代价复盘</a>。</p>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题解答",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufig gestellte Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What basic sections must a competent fastener failure report contain?",
+            "zh": "一份合格的紧固件失效报告必须包含哪些基本部分？",
+            "es": "¿Qué secciones básicas debe contener un informe competente de fallo de sujetadores?",
+            "fr": "Quelles sections de base un rapport compétent sur la défaillance de fixations doit-il contenir ?",
+            "pt": "Quais seções básicas um relatório competente de falha de fixadores deve conter?",
+            "ar": "ما الأقسام الأساسية التي يجب أن يحتوي عليها تقرير فشل أدوات التثبيت المختص؟",
+            "ru": "Какие базовые разделы должен содержать компетентный отчет о разрушении крепежа?",
+            "ja": "有能なファスナー故障分析レポートにはどのような基本セクションが含まれている必要がありますか？",
+            "de": "Welche grundlegenden Abschnitte muss ein kompetenter Bericht über das Versagen von Befestigungselementen enthalten?",
+            "hi": "एक सक्षम फास्टनर विफलता रिपोर्ट में कौन से बुनियादी खंड होने चाहिए?"
+          },
+          "a": {
+            "en": "Identification of the failed part with markings and location, service history of the joint, and how the sample was selected. When a section is missing its absence itself is information about the report's weight, as the excerpt states.",
+            "zh": "失效零件的标识（包括标记和位置）、接头的服役历史以及样品的选择方式。当某个部分缺失时，其缺失本身就是报告权重的信息，如摘录所述。",
+            "es": "Identificación de la pieza fallida con marcas y ubicación, historial de servicio de la junta y cómo se seleccionó la muestra. Cuando falta una sección, su ausencia es en sí misma información sobre el peso del informe, como indica el extracto.",
+            "fr": "Identification de la pièce défaillante avec marquages et emplacement, historique de service du joint et mode de sélection de l'échantillon. Lorsqu'une section est absente, son absence constitue en elle-même une information sur la valeur du rapport, comme l'indique l'extrait.",
+            "pt": "Identificação da peça com falha com marcações e localização, histórico de serviço da junta e como a amostra foi selecionada. Quando uma seção está ausente, sua ausência é em si informação sobre o peso do relatório, conforme o trecho afirma.",
+            "ar": "تحديد الجزء الفاشل مع العلامات والموقع، وتاريخ خدمة الوصلة، وكيفية اختيار العينة. عندما يكون قسم مفقودًا، فإن غيابه بحد ذاته معلومات عن وزن التقرير، كما ينص المقتطف.",
+            "ru": "Идентификация вышедшей из строя детали с маркировкой и местом, история эксплуатации соединения и способ отбора образца. Отсутствие раздела само по себе является информацией о весе отчета, как указано в отрывке.",
+            "ja": "故障部品の識別（マーキングと場所を含む）、接合部の使用履歴、サンプルの選定方法。セクションが欠けている場合、その欠如自体がレポートの重みの情報となります。抜粋で述べられています。",
+            "de": "Identifikation des versagten Teils mit Kennzeichnungen und Standort, Betriebsgeschichte der Verbindung und wie die Probe ausgewählt wurde. Fehlt ein Abschnitt, ist sein Fehlen selbst eine Information über die Aussagekraft des Berichts, wie der Auszug besagt.",
+            "hi": "मार्किंग और स्थान सहित विफल भाग की पहचान, जोड़ का सेवा इतिहास, और नमूना कैसे चुना गया। जब कोई खंड गायब होता है तो उसकी अनुपस्थिति ही रिपोर्ट के वजन की जानकारी होती है, जैसा कि अंश में कहा गया है।"
+          }
+        },
+        {
+          "q": {
+            "en": "What common leaps in reasoning should buyers watch for in failure reports?",
+            "zh": "买家在失效报告中应警惕哪些常见的推理跳跃？",
+            "es": "¿Qué saltos comunes de razonamiento deben vigilar los compradores en los informes de fallos?",
+            "fr": "Quels sauts de raisonnement courants les acheteurs doivent-ils surveiller dans les rapports de défaillance ?",
+            "pt": "Quais saltos comuns de raciocínio os compradores devem observar nos relatórios de falha?",
+            "ar": "ما القفزات الشائعة في التفكير التي يجب على المشترين الحذر منها في تقارير الفشل؟",
+            "ru": "Каких распространенных логических скачков покупателям следует остерегаться в отчетах о разрушениях?",
+            "ja": "故障レポートでバイヤーが注意すべき一般的な推論の飛躍は何ですか？",
+            "de": "Welche häufigen Schlussfolgerungssprünge sollten Käufer in Versagensberichten beachten?",
+            "hi": "विफलता रिपोर्टों में खरीदारों को किन सामान्य तर्क छलांगों से सावधान रहना चाहिए?"
+          },
+          "a": {
+            "en": "Single-sample causation that assigns a cause to the whole batch from one part, and conformance as cause that claims the part met the standard so it was not at fault. The excerpt lists these as recurring shortcuts that cannot establish a rate or rule out other factors.",
+            "zh": "单一样本因果关系，即从一个零件推断整个批次的原因；以及符合性作为原因，即声称零件符合标准因此没有过错。摘录将这些列为无法确定发生率或排除其他因素的 recurring 捷径。",
+            "es": "Causación de muestra única que asigna una causa a todo el lote a partir de una pieza, y conformidad como causa que afirma que la pieza cumplió la norma por lo que no tuvo culpa. El extracto enumera estos como atajos recurrentes que no pueden establecer una tasa ni descartar otros factores.",
+            "fr": "Causalité d'échantillon unique qui attribue une cause à tout le lot à partir d'une seule pièce, et conformité comme cause qui prétend que la pièce respectait la norme donc n'était pas en faute. L'extrait les présente comme des raccourcis récurrents qui ne peuvent établir un taux ni écarter d'autres facteurs.",
+            "pt": "Causalidade de amostra única que atribui uma causa a todo o lote a partir de uma peça, e conformidade como causa que afirma que a peça atendeu à norma, portanto não foi culpada. O trecho lista esses como atalhos recorrentes que não podem estabelecer uma taxa nem descartar outros fatores.",
+            "ar": "السببية من عينة واحدة التي تعزو سببًا للدفعة بأكملها من جزء واحد، والامتثال كسبب يدعي أن الجزء استوفى المعيار لذا لم يكن مخطئًا. يسرد المقتطف هذه كاختصارات متكررة لا يمكنها تحديد معدل أو استبعاد عوامل أخرى.",
+            "ru": "Причинно-следственная связь по одной выборке, приписывающая причину всей партии по одной детали, и соответствие как причина, утверждающее, что деталь соответствовала стандарту, поэтому не виновата. Отрывок перечисляет их как recurring shortcuts, которые не могут установить частоту или исключить другие факторы.",
+            "ja": "1つの部品からバッチ全体に原因を割り当てる単一サンプル因果関係、および部品が規格に適合したため過失がないとする適合性原因。抜粋では、これらを発生率を確立できず他の要因を排除できない recurring ショートカットとして挙げています。",
+            "de": "Einzelproben-Kausalität, die eine Ursache für die gesamte Charge aus einem Teil ableitet, und Konformität als Ursache, die behauptet, das Teil habe der Norm entsprochen und sei daher nicht schuld. Der Auszug nennt diese als wiederkehrende Abkürzungen, die weder eine Rate feststellen noch andere Faktoren ausschließen können.",
+            "hi": "एकल नमूना कारण जो एक भाग से पूरे बैच को कारण बताता है, और अनुपालन कारण जो दावा करता है कि भाग मानक के अनुरूप था इसलिए दोषी नहीं। अंश इनको recurring shortcuts के रूप में सूचीबद्ध करता है जो दर स्थापित नहीं कर सकते या अन्य कारकों को खारिज नहीं कर सकते।"
+          }
+        },
+        {
+          "q": {
+            "en": "What decisions can buyers make from a failure report even if it is incomplete?",
+            "zh": "即使报告不完整，买家可以从失效报告中做出哪些决定？",
+            "es": "¿Qué decisiones pueden tomar los compradores a partir de un informe de fallo aunque esté incompleto?",
+            "fr": "Quelles décisions les acheteurs peuvent-ils prendre à partir d'un rapport de défaillance même s'il est incomplet ?",
+            "pt": "Que decisões os compradores podem tomar com base em um relatório de falha mesmo que incompleto?",
+            "ar": "ما القرارات التي يمكن للمشترين اتخاذها من تقرير فشل حتى لو كان غير مكتمل؟",
+            "ru": "Какие решения покупатели могут принять на основе отчета о разрушении, даже если он неполный?",
+            "ja": "レポートが不完全でも、バイヤーは故障レポートからどのような決定を下せますか？",
+            "de": "Welche Entscheidungen können Käufer aus einem Versagensbericht treffen, auch wenn er unvollständig ist?",
+            "hi": "रिपोर्ट अधूरी होने पर भी खरीदार विफलता रिपोर्ट से कौन से निर्णय ले सकते हैं?"
+          },
+          "a": {
+            "en": "The containment decision on whether to hold, inspect or leave stock from the same batch can be taken on identification and conformance statement alone. The excerpt states this decision does not wait for the report to be perfect.",
+            "zh": "关于是否保留、检查或留下同一批次库存的遏制决定，仅凭标识和符合性声明即可做出。摘录指出，此决定无需等待报告完善。",
+            "es": "La decisión de contención sobre si retener, inspeccionar o dejar el stock del mismo lote se puede tomar solo con la identificación y la declaración de conformidad. El extracto indica que esta decisión no espera a que el informe esté perfecto.",
+            "fr": "La décision de confinement sur le fait de retenir, d'inspecter ou de laisser le stock du même lot peut être prise sur la base de l'identification et de la déclaration de conformité uniquement. L'extrait indique que cette décision n'attend pas que le rapport soit parfait.",
+            "pt": "A decisão de contenção sobre reter, inspecionar ou deixar o estoque do mesmo lote pode ser tomada apenas com a identificação e a declaração de conformidade. O trecho afirma que essa decisão não espera que o relatório esteja perfeito.",
+            "ar": "يمكن اتخاذ قرار الاحتواء بشأن ما إذا كان سيتم الاحتفاظ أو الفحص أو ترك المخزون من نفس الدفعة بناءً على التحديد وبيان الامتثال فقط. ينص المقتطف على أن هذا القرار لا ينتظر حتى يكتمل التقرير.",
+            "ru": "Решение о локализации — удерживать, инспектировать или оставить запас из той же партии — можно принять только на основании идентификации и заявления о соответствии. Отрывок указывает, что это решение не ждет, пока отчет станет идеальным.",
+            "ja": "同一バッチの在庫を保持するか検査するか放置するかの封じ込め決定は、識別と適合性声明のみで下せます。抜粋では、この決定はレポートが完璧になるのを待たないと述べています。",
+            "de": "Die Containment-Entscheidung, ob der Bestand derselben Charge gehalten, geprüft oder belassen werden soll, kann allein auf Basis der Identifikation und Konformitätserklärung getroffen werden. Der Auszug besagt, dass diese Entscheidung nicht auf einen perfekten Bericht wartet.",
+            "hi": "एक ही बैच के स्टॉक को होल्ड करने, निरीक्षण करने या छोड़ने का containment निर्णय केवल पहचान और अनुपालन विवरण पर लिया जा सकता है। अंश में कहा गया है कि यह निर्णय रिपोर्ट के परफेक्ट होने का इंतजार नहीं करता।"
+          }
+        }
+      ]
     }
   ]
 }

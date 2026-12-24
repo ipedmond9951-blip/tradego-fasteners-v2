@@ -75,7 +75,7 @@
         "zh": "为什么失准的工具是一种看不见的问题"
       },
       "body": {
-        "en": "<p>A torque tool that has drifted out of calibration looks, feels and sounds exactly like one that has not. This is what makes torque tool management different from almost every other category of plant equipment control: the failure mode is invisible at the point of use, the operator cannot detect it by handling the tool, and the connection it was used on gives no immediate sign that something was wrong until the connection itself fails, sometimes much later and sometimes under load conditions that make the failure far more consequential than a simple rework would have been. This guide sets out how a plant should manage torque tools so that this invisible failure mode is caught by the management system rather than by an actual connection failure: how to set up a tool register and numbering system, how to mark calibration status so it is visible at the point of use, how to confirm a tool is functioning correctly before each use, how transport and storage affect accuracy, how to isolate and trace a tool once it is found to be out of calibration, and how calibration records should connect to engineering sign-off on the work that tool performed.</p><p>This guide gives no torque values, no precision class figures and no calibration interval numbers, because every one of those figures is specific to the tool type, the application and the standard the plant has adopted, and a number stated generically here would be wrong for at least some of the tools and applications a reader actually manages. What this guide covers instead is the structure around those numbers: how a plant organises, tracks and controls its torque tools so that whatever specific values its own engineering team sets are actually followed in practice.</p>",
+        "en": "<p>A torque tool that has drifted out of calibration looks, feels and sounds exactly like one that has not. Calibrated wrenches protect high-strength hex bolts, studs, and structural nuts from under-tightening or thread yield on plant equipment. This is what makes torque tool management different from almost every other category of plant equipment control: the failure mode is invisible at the point of use, the operator cannot detect it by handling the tool, and the connection it was used on gives no immediate sign that something was wrong until the connection itself fails, sometimes much later and sometimes under load conditions that make the failure far more consequential than a simple rework would have been. This guide sets out how a plant should manage torque tools so that this invisible failure mode is caught by the management system rather than by an actual connection failure: how to set up a tool register and numbering system, how to mark calibration status so it is visible at the point of use, how to confirm a tool is functioning correctly before each use, how transport and storage affect accuracy, how to isolate and trace a tool once it is found to be out of calibration, and how calibration records should connect to engineering sign-off on the work that tool performed.</p><p>This guide gives no torque values, no precision class figures and no calibration interval numbers, because every one of those figures is specific to the tool type, the application and the standard the plant has adopted, and a number stated generically here would be wrong for at least some of the tools and applications a reader actually manages. What this guide covers instead is the structure around those numbers: how a plant organises, tracks and controls its torque tools so that whatever specific values its own engineering team sets are actually followed in practice.</p>\n<p>Calibration intervals reference ISO 6789 for hand torque tools while verifying target preload against bolt property class under ISO 898-1 and mating nut dimensions under DIN 934.</p>",
         "zh": "<p>一把已经失准的扭矩工具，和一把没有失准的工具，看起来、摸起来、听起来完全一样。这正是扭矩工具管理与几乎所有其他类别的工厂设备管控都不同的地方：这种失效模式在使用点是不可见的，操作者无法通过手感发现它，而被它作用过的连接本身，在失效之前也不会给出任何即时信号，有时要等到很久以后，而且往往是在让失效后果远比一次简单返工严重得多的受力条件下才暴露出来。本指南给出工厂应如何管理扭矩工具，使这种不可见的失效模式能被管理体系揪出来，而不是靠一次真实的连接失效才暴露：如何建立工具台账与编号体系、如何标识校准状态使其在使用点可见、如何在每次使用前确认工具功能正常、搬运与存放如何影响精度、一旦发现工具失准该如何隔离与追溯，以及校准记录应如何与该工具所完成工作的工程验收相关联。</p><p>本指南不给出任何扭矩数值、精度等级数字，也不给出校准周期数字，因为这些数字每一个都特定于具体的工具类型、应用场景以及工厂所采用的标准，在这里给出的通用数字，对读者实际管理的至少某些工具与应用而言都会是错的。本指南涵盖的，是这些数字周围的结构：工厂如何组织、追踪与管控自己的扭矩工具，使工厂自己的工程团队设定的具体数值，无论是什么，在实际操作中真正得到遵循。</p>"
       }
     },
@@ -155,6 +155,50 @@
         "en": "<p>The articles below cover related aspects of fastener assembly quality: incoming verification of high-strength bolt connection sets, go/no-go thread gauge inspection systems, and general fastener quality control inspection procedures.</p><ul><li><a href=\"/en/industry/high-strength-bolt-connection-set-incoming-verification-2026/\">High-strength bolt connection set incoming verification</a></li><li><a href=\"/en/industry/thread-gauge-go-nogo-inspection-system-2026/\">Thread gauge go/no-go inspection system</a></li><li><a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">Fastener quality control inspection procedures</a></li></ul>",
         "zh": "<p>以下文章涵盖紧固件装配质量的相关内容：高强度螺栓连接组件的来料验证、螺纹规通止检验系统，以及紧固件质量管控检验流程的一般性介绍。</p><ul><li><a href=\"/en/industry/high-strength-bolt-connection-set-incoming-verification-2026/\">高强度螺栓连接组件来料验证</a></li><li><a href=\"/en/industry/thread-gauge-go-nogo-inspection-system-2026/\">螺纹规通止检验系统</a></li><li><a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">紧固件质量管控检验流程</a></li></ul>"
       }
+    },
+    {
+      "id": "faq",
+      "heading": {
+        "en": "Frequently Asked Questions",
+        "zh": "常见问题",
+        "es": "Preguntas frecuentes",
+        "fr": "Questions fréquentes",
+        "pt": "Perguntas frequentes",
+        "ar": "الأسئلة الشائعة",
+        "ru": "Часто задаваемые вопросы",
+        "ja": "よくある質問",
+        "de": "Häufige Fragen",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न"
+      },
+      "body": {
+        "en": ""
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What accuracy check applies before using a click-type torque wrench on critical joints?"
+          },
+          "a": {
+            "en": "Verify the wrench against a calibrated torque analyzer across its working range and confirm the current calibration sticker matches ISO 6789 requirements."
+          }
+        },
+        {
+          "q": {
+            "en": "Can an out-of-calibration wrench pass visual inspection?"
+          },
+          "a": {
+            "en": "No. Internal spring drift produces no visible sign on the handle; only load-cell verification detects torque error."
+          }
+        },
+        {
+          "q": {
+            "en": "Should torque wrenches be wound down to minimum scale after each shift?"
+          },
+          "a": {
+            "en": "Yes for adjustable spring-type wrenches, to reduce spring relaxation and preserve repeatable clamp load between calibration intervals."
+          }
+        }
+      ]
     }
   ]
 }

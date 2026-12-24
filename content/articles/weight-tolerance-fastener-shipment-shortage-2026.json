@@ -146,7 +146,7 @@
         "zh": "我们提供什么，不声称什么"
       },
       "body": {
-        "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022. Our fasteners are produced to SABS 1195, DIN and ISO dimensions, and each order is supplied with a mill test certificate and a dimensional inspection report.</p><p>On weight, we state on the packing list and invoice whether the weights are measured or calculated, and we define gross and net in the same way on every document. We record weights at loading, tie the carton labels and lot numbers to the documents, and photograph the loaded container and the sealed doors. When a buyer reports a difference, we start from the records: the weighing record, the lot record and the dimensional inspection report, and we say what they show.</p><p>We do not state tolerance figures, theoretical weight figures or prices in this article, because they depend on the product, the standard and the contract. We do not teach under-declaration, we do not help anyone avoid an inspection, and we do not alter weights, descriptions or origin on any document. We do not promise shipping dates.</p><p>A short brief helps us prepare the right records:</p><ul><li>whether the order is priced per piece or by weight;</li><li>which weight, gross or net, should govern, and how it should be defined;</li><li>whether you want weighing at loading witnessed or photographed in a particular way;</li><li>the scale and method you expect to use at the destination.</li></ul><p>Send it with your order and we will confirm how we propose to record and document the weights.</p>",
+        "en": "<p>On weight, we state on the packing list and invoice whether the weights are measured or calculated, and we define gross and net in the same way on every document. We record weights at loading, tie the carton labels and lot numbers to the documents, and photograph the loaded container and the sealed doors. When a buyer reports a difference, we start from the records: the weighing record, the lot record and the dimensional inspection report, and we say what they show.</p><p>We do not state tolerance figures, theoretical weight figures or prices in this article, because they depend on the product, the standard and the contract. We do not teach under-declaration, we do not help anyone avoid an inspection, and we do not alter weights, descriptions or origin on any document. We do not promise shipping dates.</p><p>A short brief helps us prepare the right records:</p><ul><li>whether the order is priced per piece or by weight;</li><li>which weight, gross or net, should govern, and how it should be defined;</li><li>whether you want weighing at loading witnessed or photographed in a particular way;</li><li>the scale and method you expect to use at the destination.</li></ul><p>Send it with your order and we will confirm how we propose to record and document the weights.</p>",
         "zh": "<p>TradeGo 拥有 20 年的生产经验，并自 2022 年起以自有名义出口。我们的紧固件按 SABS 1195、DIN 和 ISO 的尺寸生产，每一笔订单随货提供材质证明书（MTC）和尺寸检验报告。</p><p>在重量方面，我们在装箱单和发票上说明重量是实测还是计算得出，并在每份文件上以同样的方式定义毛重和净重。我们在装货时记录重量，把纸箱标签和批号与文件联系起来，并给装好的集装箱和上封的箱门拍照。当买方反映有差异时，我们从记录入手：称重记录、批次记录和尺寸检验报告，并说明它们显示了什么。</p><p>本文不给出公差百分比、理论重量数字或价格，因为它们取决于产品、标准和合同。我们不教低报，不帮助任何人规避查验，也不在任何文件上更改重量、描述或原产地。我们不承诺出货日期。</p><p>一份简短的说明有助于我们准备正确的记录：</p><ul><li>订单是按件定价还是按重量定价；</li><li>应以哪种重量（毛重还是净重）为准，以及应如何定义；</li><li>您是否希望对装货时的称重进行见证，或以特定方式拍照；</li><li>您预期在目的地使用的秤和方法。</li></ul><p>把它与您的订单一起发给我们，我们会确认我们建议如何记录和证明重量。</p>"
       }
     },
@@ -157,9 +157,89 @@
         "zh": "相关阅读"
       },
       "body": {
-        "en": "<p>Related reading from this site: the <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">shortage and damage claim procedure</a>, the <a href=\"/en/industry/fastener-pricing-per-tonne-vs-per-piece-2026/\">pricing per tonne versus per piece guide</a> and the <a href=\"/en/industry/gs1-labeling-barcode-fastener-shipments-2026/\">labelling and barcode guide</a>.</p>",
+        "en": "<p>Related reading from this site: the <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">shortage and damage claim procedure</a>, the <a href=\"/en/industry/fastener-pricing-per-tonne-vs-per-piece-2026/\">pricing per tonne versus per piece guide</a> and the <a href=\"/en/industry/gs1-labeling-barcode-fastener-shipments-2026/\">labelling and barcode guide</a>.</p><p>For this line, <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",
         "zh": "<p>站内延伸阅读：<a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">短少与破损索赔程序</a>、<a href=\"/en/industry/fastener-pricing-per-tonne-vs-per-piece-2026/\">按吨与按件定价指南</a>以及<a href=\"/en/industry/gs1-labeling-barcode-fastener-shipments-2026/\">标签与条码指南</a>。</p>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "What should a packing list mean by net and gross weight?",
+            "zh": "装箱单中的净重和毛重是什么意思？",
+            "es": "¿Qué debe entenderse por peso neto y bruto en una lista de embalaje?",
+            "fr": "Que doit signifier une liste de colisage par poids net et brut ?",
+            "pt": "O que uma lista de embalagem deve significar por peso líquido e bruto?",
+            "ar": "ما الذي يجب أن تعنيه قائمة التعبئة بالوزن الصافي والإجمالي؟",
+            "ru": "Что должен означать в упаковочном листе вес нетто и брутто?",
+            "ja": "パッキングリストの正味重量と総重量は何を意味しますか?",
+            "de": "Was sollte eine Packliste mit Netto- und Bruttogewicht bedeuten?",
+            "hi": "पैकिंग सूची का शुद्ध और सकल वजन से क्या तात्पर्य होना चाहिए?"
+          },
+          "a": {
+            "en": "Define net as product alone and gross as product plus packaging, and use those meanings consistently across shipment documents.",
+            "zh": "将净值定义为单独的产品，将毛额定义为产品加包装，并在装运单据中一致地使用这些含义。",
+            "es": "Defina neto como producto solo y bruto como producto más embalaje, y utilice esos significados de forma coherente en todos los documentos de envío.",
+            "fr": "Définissez le net comme le produit seul et le brut comme le produit plus l'emballage, et utilisez ces significations de manière cohérente dans les documents d'expédition.",
+            "pt": "Defina líquido como apenas produto e bruto como produto mais embalagem e use esses significados de forma consistente em todos os documentos de remessa.",
+            "ar": "قم بتعريف الصافي كمنتج بمفرده والإجمالي كمنتج بالإضافة إلى التغليف، واستخدم هذه المعاني بشكل متسق عبر مستندات الشحن.",
+            "ru": "Определите нетто как продукт отдельно, а брутто как продукт плюс упаковка и последовательно используйте эти значения во всех документах отгрузки.",
+            "ja": "ネットを製品単体として定義し、グロスを製品とパッケージを合わせたものとして定義し、これらの意味を出荷書類全体で一貫して使用します。",
+            "de": "Definieren Sie Netto als Produkt allein und Brutto als Produkt plus Verpackung und verwenden Sie diese Bedeutungen konsistent in allen Versanddokumenten.",
+            "hi": "नेट को अकेले उत्पाद और ग्रॉस को उत्पाद प्लस पैकेजिंग के रूप में परिभाषित करें, और उन अर्थों को शिपमेंट दस्तावेज़ों में लगातार उपयोग करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "How should I verify a reported weight shortage?",
+            "zh": "我该如何验证报告的重量短缺？",
+            "es": "¿Cómo debo verificar una escasez de peso reportada?",
+            "fr": "Comment dois-je vérifier un manque de poids signalé ?",
+            "pt": "Como devo verificar uma falta de peso relatada?",
+            "ar": "كيف يمكنني التحقق من نقص الوزن المبلغ عنه؟",
+            "ru": "Как мне проверить сообщение о недостаче веса?",
+            "ja": "報告された重量不足を確認するにはどうすればよいですか?",
+            "de": "Wie soll ich einen gemeldeten Gewichtsmangel überprüfen?",
+            "hi": "मुझे रिपोर्ट की गई वजन में कमी की पुष्टि कैसे करनी चाहिए?"
+          },
+          "a": {
+            "en": "Compare origin and destination measurements made on a consistent basis and record the scale, date, cartons and measured weights.",
+            "zh": "比较始发地和目的地的测量结果，并记录秤重、日期、纸箱和测量重量。",
+            "es": "Compare las mediciones de origen y destino realizadas de manera consistente y registre la báscula, la fecha, las cajas y los pesos medidos.",
+            "fr": "Comparez les mesures d'origine et de destination effectuées de manière cohérente et enregistrez la balance, la date, les cartons et les poids mesurés.",
+            "pt": "Compare as medições de origem e destino feitas de forma consistente e registre a balança, a data, as caixas e os pesos medidos.",
+            "ar": "مقارنة قياسات المنشأ والوجهة التي تم إجراؤها على أساس ثابت وتسجيل الميزان والتاريخ والكرتون والأوزان المقاسة.",
+            "ru": "Сравните измерения в пункте отправления и назначения, выполненные на постоянной основе, и запишите вес, дату, коробки и измеренный вес.",
+            "ja": "一貫した基準で行われた出発地と目的地の測定値を比較し、スケール、日付、カートン、測定された重量を記録します。",
+            "de": "Vergleichen Sie die auf einheitlicher Basis durchgeführten Ursprungs- und Zielmessungen und zeichnen Sie Waage, Datum, Kartons und gemessene Gewichte auf.",
+            "hi": "सुसंगत आधार पर किए गए मूल और गंतव्य माप की तुलना करें और पैमाने, तिथि, डिब्बों और मापा वजन को रिकॉर्ड करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What should I do before moving disputed cargo?",
+            "zh": "在搬运有争议的货物之前我应该​​做什么？",
+            "es": "¿Qué debo hacer antes de mover una carga en disputa?",
+            "fr": "Que dois-je faire avant de déplacer une cargaison litigieuse ?",
+            "pt": "O que devo fazer antes de movimentar cargas contestadas?",
+            "ar": "ماذا يجب أن أفعل قبل نقل البضائع المتنازع عليها؟",
+            "ru": "Что мне следует сделать перед перемещением спорного груза?",
+            "ja": "係争中の貨物を移動する前に何をすべきですか?",
+            "de": "Was sollte ich tun, bevor ich umstrittene Fracht bewege?",
+            "hi": "विवादित कार्गो ले जाने से पहले मुझे क्या करना चाहिए?"
+          },
+          "a": {
+            "en": "Pause handling and record the container, seal, carton count, package condition and measured weights before repacking.",
+            "zh": "重新包装前暂停处理并记录容器、密封件、纸箱计数、包装状况和测量重量。",
+            "es": "Haga una pausa en la manipulación y registre el contenedor, el sello, el número de cajas, el estado del paquete y los pesos medidos antes de volver a empaquetar.",
+            "fr": "Suspendez la manipulation et enregistrez le conteneur, le sceau, le nombre de cartons, l'état de l'emballage et les poids mesurés avant de réemballer.",
+            "pt": "Pause o manuseio e registre o recipiente, o selo, a contagem das caixas, a condição da embalagem e os pesos medidos antes de reembalar.",
+            "ar": "إيقاف التعامل مؤقتًا وتسجيل الحاوية والختم وعدد الكرتون وحالة العبوة والأوزان المقاسة قبل إعادة التعبئة.",
+            "ru": "Приостановите обработку и запишите контейнер, запечатайте, количество коробок, состояние упаковки и измеренный вес перед повторной упаковкой.",
+            "ja": "再梱包する前に、取り扱いを一時停止し、コンテナ、シール、カートン数、パッケージの状態、および測定重量を記録します。",
+            "de": "Unterbrechen Sie die Handhabung und notieren Sie den Behälter, die Versiegelung, die Anzahl der Kartons, den Verpackungszustand und die gemessenen Gewichte, bevor Sie erneut verpacken.",
+            "hi": "हैंडलिंग रोकें और दोबारा पैकिंग से पहले कंटेनर, सील, कार्टन की गिनती, पैकेज की स्थिति और मापा वजन रिकॉर्ड करें।"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [

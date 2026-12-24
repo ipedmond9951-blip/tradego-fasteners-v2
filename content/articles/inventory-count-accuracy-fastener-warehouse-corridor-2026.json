@@ -154,7 +154,87 @@
       "body": {
         "en": "<p>The articles below cover related aspects of fastener inventory management: FIFO and slow-moving stock practices, min-max replenishment for a mine store, and general fastener warehouse management best practices.</p><ul><li><a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">FIFO and slow-moving fastener stock management</a></li><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">Mine store fastener min-max replenishment</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">Fastener warehouse management best practices</a></li></ul>",
         "zh": "<p>以下文章涵盖紧固件库存管理的相关内容：先进先出与滞销库存管理做法、矿区库房的最小最大补货法，以及紧固件仓库管理的一般最佳实践。</p><ul><li><a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">先进先出与滞销紧固件库存管理</a></li><li><a href=\"/en/industry/mine-store-fastener-min-max-replenishment-2026/\">矿区库房紧固件最小最大补货法</a></li><li><a href=\"/en/industry/fastener-warehouse-management-best-practices/\">紧固件仓库管理最佳实践</a></li></ul>"
-      }
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "How should I count mixed fastener inventory accurately?",
+            "zh": "如何准确统计混合紧固件库存？",
+            "es": "¿Cómo debo contar con precisión el inventario de sujetadores mixtos?",
+            "fr": "Comment dois-je compter avec précision les stocks de fixations mixtes ?",
+            "pt": "Como devo contar com precisão o estoque misto de fixadores?",
+            "ar": "كيف يمكنني حساب مخزون أدوات التثبيت المختلطة بدقة؟",
+            "ru": "Как правильно подсчитать запасы смешанного крепежа?",
+            "ja": "混合ファスナーの在庫を正確に数えるにはどうすればよいですか?",
+            "de": "Wie soll ich den Bestand an gemischten Verbindungselementen genau zählen?",
+            "hi": "मुझे मिश्रित फास्टनर इन्वेंट्री की सटीक गणना कैसे करनी चाहिए?"
+          },
+          "a": {
+            "en": "Separate stock by the article’s item identity and lot, then count using the same unit recorded in the inventory system.",
+            "zh": "按商品的项目标识和批次分隔库存，然后使用库存系统中记录的相同单位进行计数。",
+            "es": "Separe el stock por identidad de artículo y lote del artículo, luego cuente usando la misma unidad registrada en el sistema de inventario.",
+            "fr": "Séparez le stock par identité d'article et lot de l'article, puis comptez en utilisant la même unité enregistrée dans le système d'inventaire.",
+            "pt": "Separar o estoque por identidade e lote do item do artigo e depois contar usando a mesma unidade registrada no sistema de estoque.",
+            "ar": "قم بفصل المخزون حسب هوية صنف الصنف والدفعة، ثم يتم الجرد باستخدام نفس الوحدة المسجلة في نظام المخزون.",
+            "ru": "Разделите запас по идентичности товара и партии, затем подсчитайте, используя ту же единицу, записанную в системе инвентаризации.",
+            "ja": "商品のアイテム ID とロットによって在庫を分離し、在庫システムに記録されているのと同じ単位を使用してカウントします。",
+            "de": "Trennen Sie den Bestand nach Artikelidentität und Charge des Artikels und zählen Sie ihn dann unter Verwendung derselben im Bestandssystem erfassten Einheit.",
+            "hi": "लेख की आइटम पहचान और लॉट के आधार पर स्टॉक को अलग करें, फिर इन्वेंट्री सिस्टम में दर्ज उसी इकाई का उपयोग करके गणना करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "What records help explain a stock-count difference?",
+            "zh": "哪些记录有助于解释库存数量差异？",
+            "es": "¿Qué registros ayudan a explicar una diferencia en el recuento de acciones?",
+            "fr": "Quels enregistrements aident à expliquer une différence d'inventaire ?",
+            "pt": "Que registros ajudam a explicar uma diferença na contagem de estoques?",
+            "ar": "ما هي السجلات التي تساعد في تفسير الفرق في عدد المخزون؟",
+            "ru": "Какие записи помогают объяснить разницу в количестве запасов?",
+            "ja": "在庫数の違いを説明するのに役立つ記録は何ですか?",
+            "de": "Welche Datensätze helfen, eine Differenz bei der Bestandszählung zu erklären?",
+            "hi": "कौन से रिकॉर्ड स्टॉक-गणना अंतर को समझाने में मदद करते हैं?"
+          },
+          "a": {
+            "en": "Compare the physical count with receipts, issues, transfers and lot records before assigning a cause.",
+            "zh": "在分配原因之前将实际计数与收货、发货、转移和批次记录进行比较。",
+            "es": "Compare el recuento físico con recibos, salidas, transferencias y registros de lotes antes de asignar una causa.",
+            "fr": "Comparez le décompte physique avec les réceptions, les sorties, les transferts et les enregistrements de lots avant d'attribuer une cause.",
+            "pt": "Compare a contagem física com recebimentos, saídas, transferências e registros de lote antes de atribuir uma causa.",
+            "ar": "قارن الجرد الفعلي بالإيصالات والإصدارات والتحويلات وسجلات الدفعة قبل تعيين السبب.",
+            "ru": "Сравните физический подсчет с поступлениями, расходами, перемещениями и записями партий, прежде чем определять причину.",
+            "ja": "原因を割り当てる前に、物理的なカウントを受入、発行、転送、およびロットのレコードと比較します。",
+            "de": "Vergleichen Sie die physische Zählung mit Eingängen, Ausgängen, Transfers und Chargendatensätzen, bevor Sie eine Ursache zuweisen.",
+            "hi": "कारण बताने से पहले प्राप्तियों, मुद्दों, स्थानांतरणों और लॉट रिकॉर्ड के साथ भौतिक गणना की तुलना करें।"
+          }
+        },
+        {
+          "q": {
+            "en": "How do I prevent a count issue from becoming a supply problem?",
+            "zh": "如何防止计数问题变成供应问题？",
+            "es": "¿Cómo evito que un problema de conteo se convierta en un problema de suministro?",
+            "fr": "Comment puis-je éviter qu'un problème de comptage ne devienne un problème d'approvisionnement ?",
+            "pt": "Como posso evitar que um problema de contagem se torne um problema de abastecimento?",
+            "ar": "كيف يمكنني منع تحول مشكلة العدد إلى مشكلة توريد؟",
+            "ru": "Как предотвратить превращение проблемы подсчета в проблему с поставками?",
+            "ja": "カウントの問題が供給の問題にならないようにするにはどうすればよいですか?",
+            "de": "Wie verhindere ich, dass aus einem Zählproblem ein Versorgungsproblem wird?",
+            "hi": "मैं गिनती की समस्या को आपूर्ति समस्या बनने से कैसे रोकूँ?"
+          },
+          "a": {
+            "en": "Record the discrepancy promptly and reconcile the affected stock before promising availability from that location.",
+            "zh": "在承诺该地点的可用性之前，立即记录差异并核对受影响的库存。",
+            "es": "Registre la discrepancia con prontitud y concilie el stock afectado antes de prometer disponibilidad desde esa ubicación.",
+            "fr": "Enregistrez rapidement l'écart et rapprochez le stock concerné avant de promettre la disponibilité à partir de cet emplacement.",
+            "pt": "Registre a discrepância imediatamente e reconcilie o estoque afetado antes de prometer disponibilidade naquele local.",
+            "ar": "قم بتسجيل التناقض على الفور وقم بتسوية المخزون المتأثر قبل الوعد بالتوفر من ذلك الموقع.",
+            "ru": "Незамедлительно зафиксируйте расхождение и выверите затронутые запасы, прежде чем обещать наличие товара в этом месте.",
+            "ja": "その場所からの入手可能性を約束する前に、差異を速やかに記録し、影響を受ける在庫を調整します。",
+            "de": "Erfassen Sie die Abweichung umgehend und gleichen Sie den betroffenen Bestand ab, bevor Sie die Verfügbarkeit an diesem Standort zusagen.",
+            "hi": "विसंगति को तुरंत रिकॉर्ड करें और उस स्थान से उपलब्धता का वादा करने से पहले प्रभावित स्टॉक का मिलान करें।"
+          }
+        }
+      ]
     }
   ]
 }
