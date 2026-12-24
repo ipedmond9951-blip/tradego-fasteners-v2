@@ -1150,29 +1150,34 @@ async function handleEmailWebhook(request, env) {
 
 // ---- /api/product-upload：仅收集并回执（与原实现一致，不落库）----
 async function handleProductUpload(request) {
-  try {
-    const form = await request.formData();
-    const get = (k) => { const v = form.get(k); return typeof v === 'string' ? v : null; };
-    const data = {
-      nameEn: get('nameEn'), nameZh: get('nameZh'), category: get('category'),
-      descEn: get('descEn'), descZh: get('descZh'),
-      specs: {
-        size: get('spec_size'), material: get('spec_material'), standard: get('spec_standard'),
-        finish: get('spec_finish'), grade: get('spec_grade'), moq: get('spec_moq'),
-      },
-      priceUsd: get('priceUsd'), moq: get('moq'), leadTime: get('leadTime'),
-      image: (form.get('image') && form.get('image').name) || null,
-      images: form.getAll('images').map((f) => (f && f.name) || null).filter(Boolean),
-      submittedAt: new Date().toISOString(),
-    };
-    return apiJson({
-      success: true,
-      message: 'Product submitted successfully. Our team will review within 24 hours.',
-      data,
-    });
-  } catch {
-    return apiJson({ success: false, message: 'Failed to submit product' }, 500);
+  const ct = (request.headers.get('content-type') || '').toLowerCase();
+  if (!ct.includes('multipart/form-data')) {
+    return apiJson({ success: false, message: 'Expected multipart/form-data' }, 400);
   }
+  let form;
+  try {
+    form = await request.formData();
+  } catch {
+    return apiJson({ success: false, message: 'Invalid multipart form' }, 400);
+  }
+  const get = (k) => { const v = form.get(k); return typeof v === 'string' ? v : null; };
+  const data = {
+    nameEn: get('nameEn'), nameZh: get('nameZh'), category: get('category'),
+    descEn: get('descEn'), descZh: get('descZh'),
+    specs: {
+      size: get('spec_size'), material: get('spec_material'), standard: get('spec_standard'),
+      finish: get('spec_finish'), grade: get('spec_grade'), moq: get('spec_moq'),
+    },
+    priceUsd: get('priceUsd'), moq: get('moq'), leadTime: get('leadTime'),
+    image: (form.get('image') && form.get('image').name) || null,
+    images: form.getAll('images').map((f) => (f && f.name) || null).filter(Boolean),
+    submittedAt: new Date().toISOString(),
+  };
+  return apiJson({
+    success: true,
+    message: 'Product submitted successfully. Our team will review within 24 hours.',
+    data,
+  });
 }
 
 // ---- /api/unsubscribe：RFC 8058 一键退订（验签 + 转发 unsubscribe@，由本机 unsub-sync 落库）----
