@@ -316,7 +316,7 @@ if [ "$P0_COUNT" -gt 0 ]; then
 fi
 
 if [ "$AVG_SCORE" -lt "$TARGET_SCORE" ]; then
-    echo "- [优化] 平均分 $AVG_SCORE 低于目标 $TARGET_SCORE，需要提升" >> "$TODAY_REPORT"
+    echo "- [优化] 平均分 $AVG_SCORE 低于目标 ${TARGET_SCORE}，需要提升" >> "$TODAY_REPORT"
 fi
 
 echo "" | tee -a "$SEO_LOG"

@@ -32,7 +32,7 @@ if grep -q '"postbuild"' package.json 2>/dev/null; then
 fi
 for f in public/sitemap.xml public/sitemap-1.xml public/sitemap-index.xml public/robots.txt; do
   if [ -e "$f" ]; then
-    say "❌ 存在静态冲突文件 $f（应只由 src/app/sitemap.xml|robots.ts 生成）"
+    say "❌ 存在静态冲突文件 ${f}（应只由 src/app/sitemap.xml|robots.ts 生成）"
     FAIL=1
   fi
 done

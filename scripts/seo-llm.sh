@@ -112,7 +112,7 @@ $SEG_OUT"
   elif [ "$HAS_ROUTER" = "1" ]; then
     OUT=$(timeout --kill-after=10 "$CH_TIMEOUT" bash "$SCRIPT_DIR/seo-ai-router-call.sh" "$CH" "$PROMPT_WITH_NONCE" "$CH_TIMEOUT" 2>/dev/null)
   else
-    echo "[seo-llm] 跳过 $CH（浏览器通道需要 Chrome 18800）" >&2
+    echo "[seo-llm] 跳过 ${CH}（浏览器通道需要 Chrome 18800）" >&2
     continue
   fi
   OUT=$(printf '%s' "$OUT" | clean_output)

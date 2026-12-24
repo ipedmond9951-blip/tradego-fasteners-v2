@@ -159,7 +159,7 @@ for path in "/en" "/zh" "/en/products"; do
     fi
 done
 if [ $SCHEMA_COUNT -ge 2 ]; then
-    log "   ✅ 结构化数据完整 ($SCHEMA_COUNT个页面)"
+    log "   ✅ 结构化数据完整 (${SCHEMA_COUNT}个页面)"
     log "   📋 Schema类型: ${SCHEMA_TYPES%, }"
     add_score 5
 else
@@ -416,10 +416,10 @@ for social in "facebook.com" "twitter.com" "linkedin.com" "instagram.com"; do
     fi
 done
 if [ $SOCIAL_PRESENT -ge 2 ]; then
-    log "   ✅ 发现$SOCIAL_PRESENT个社媒平台集成"
+    log "   ✅ 发现${SOCIAL_PRESENT}个社媒平台集成"
     add_score 3
 elif [ $SOCIAL_PRESENT -ge 1 ]; then
-    log "   ⚠️ 发现$SOCIAL_PRESENT个社媒平台集成"
+    log "   ⚠️ 发现${SOCIAL_PRESENT}个社媒平台集成"
     add_score 1
 else
     log "   ❌ 未发现社媒集成"
@@ -465,9 +465,9 @@ for url in $SAMPLE_URLS; do
 done
 
 if [ $BROKEN_LINKS -eq 0 ]; then
-    log "   ✅ 检查了$CHECKED_LINKS个链接，无损坏链接"
+    log "   ✅ 检查了${CHECKED_LINKS}个链接，无损坏链接"
 else
-    log "   ⚠️ 发现$BROKEN_LINKS个损坏链接"
+    log "   ⚠️ 发现${BROKEN_LINKS}个损坏链接"
 fi
 
 # ==========================================
