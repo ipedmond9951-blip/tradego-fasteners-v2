@@ -106,3 +106,12 @@ openssl s_client -connect www.tradego-fasteners.com:443 -servername www.tradego-
 - `docs/cloudflare-migration/dns-backup-oulibang/records-before.json` — oulibang 迁前 DNS 备份（回滚依据）
 - `logs/vercel-usage-watch.md` — 巡检台账（gitignored，只在本机）
 - 定时任务口径：每小时巡检（只读 5 项）、每日 Cloudflare 合规审计（查是否绕过 Actions）、周内容运营（D.4 已改为 CF 发布路径且无次数上限）
+
+## 2026-12-24 变更：SSL/TLS 模式 full → full (strict)
+
+- 变更前值：`full`（实际是「Automatic SSL/TLS」自动模式，最近扫描结果 Full，下次扫描 2027-01-15）；现已显式钉成 `full (strict)`。
+- 变更方式：Dashboard → SSL/TLS → Configure encryption mode → Full (Strict) → Save（账号 56922fda…，zone 405456b54…）。
+- 验证：`curl https://api.cloudflare.com/...` 无法用 wrangler OAuth token（已过期/无写权限），改在后台页内 API 读回，`settings/ssl` = `strict`；线上 `/en/ /zh/ /de/ /en/contact/ /api/steel-prices/ /api/seo-stats/ /sitemap.xml /llms.txt` 全 200，`POST /api/chat/` 200 有答复，无 526。
+- 回滚：Dashboard 同路径选回 `Full`（或选回「Automatic SSL/TLS」）→ Save，约 1 分钟内全网生效。
+- 未做：HSTS（`security_header.strict_transport_security.enabled` 仍为 false）。如需启用，按 `max-age=86400` 起，不带 `preload`、不带 `includeSubDomains`。
+- 另注：`always_use_https` 显示 off，但 `http://` 仍 301 到 https（由 Pages/Worker 侧完成）；`min_tls_version` 仍是 1.0，可另行评估升到 1.2。
