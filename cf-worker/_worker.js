@@ -1360,6 +1360,17 @@ export default {
       }
     }
 
+    // 2026-12-24：/blog/* 是历史幽灵路径（站点无 blog 页面，sitemap 与内链均无引用）。
+    // 旧行为：/blog/x 无语言前缀 → geo 302 成 /en/blog/x → 404，白送一条死链。
+    // 现在统一 301 到同语言的行业栏目页（/en/industry/ 等），把可能残留的外链权重收口。
+    {
+      const mBlog = p.match(/^\/(?:([a-z]{2})\/)?blog(?:\/|$)/i);
+      if (mBlog) {
+        const lang = (mBlog[1] && LOCALES.includes(mBlog[1].toLowerCase())) ? mBlog[1].toLowerCase() : 'en';
+        return Response.redirect(url.origin + `/${lang}/industry/` + (url.search || ''), 301);
+      }
+    }
+
     const hasLocale = LOCALES.some((l) => p === `/${l}` || p === `/${l}/` || p.startsWith(`/${l}/`));
     if (!hasLocale && !p.startsWith('/assets') && !p.startsWith('/images')) {
       const suffix = p === '/' ? '/' : p.endsWith('/') ? p : p + '/';
