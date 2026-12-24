@@ -211,6 +211,7 @@ for _ in $(seq 1 20); do
 done
 [ -n "$RUN_ID" ] || die "拿不到 run id"
 
+CANCELLED_STREAK=0
 for i in $(seq 1 90); do
   # 同一 sha 可能被重复触发（push 触发 vs dispatch 触发），workflow 有 concurrency cancel-in-progress。
   # 2026-12-24 修：gh run list --commit 有时先返回被取代的 cancelled run，旧逻辑会一直对着那一行空转
@@ -229,7 +230,16 @@ for i in $(seq 1 90); do
   fi
   case "$STATE" in
     "completed success") log "run $RID success（sha ${AFTER:0:8}）"; RUN_ID="$RID"; break ;;
-    "completed cancelled") log "该 sha 只有被取代的 run（$RID），等最新一次出现" ;;
+    "completed cancelled")
+      # 该 sha 的全部 run 都被 concurrency 取消：只可能是这之后又有新提交推上来
+      # （2026-12-24 实测：卡在这里空转 15 分钟，直到人工杀进程）。三次确认后快速失败，
+      # 把新 sha 报出来让调用方重跑，不再等满 30 分钟。
+      CANCELLED_STREAK=$((CANCELLED_STREAK + 1))
+      if [ "$CANCELLED_STREAK" -ge 3 ]; then
+        NEWEST=$(git -C "$WT" ls-remote origin "refs/heads/$BRANCH_WORKER" 2>/dev/null | awk '{print $1}')
+        die "该 sha（${AFTER:0:8}）的 run 全部被取消，说明之后又有新提交（远端 ${BRANCH_WORKER:0:9}=${NEWEST:0:8}）；请重跑 cf-deploy.sh，本次不再空等"
+      fi
+      log "该 sha 只有被取代的 run（$RID），等最新一次出现（$CANCELLED_STREAK/3）" ;;
     "completed "*)
       log "run 失败：$STATE"
       gh run view "$RID" --log-failed 2>/dev/null | tail -30 | tee -a "$LOG"
