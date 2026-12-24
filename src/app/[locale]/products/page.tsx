@@ -5,7 +5,7 @@ import MaterialsSection from '@/components/MaterialsSection'
 import ProductSearchSection from '@/components/ProductSearchSection'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
 import { navLabels, pick } from '@/lib/uiCopy'
-import { clampDescription } from '@/lib/seo'
+import { clampDescription, ogLocaleOf } from '@/lib/seo'
 import ProductsContentSection from '@/components/ProductsContentSection'
 import StatisticsSection from '@/components/StatisticsSection'
 import SpecSheetsSection from '@/components/SpecSheetsSection'
@@ -68,6 +68,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     openGraph: {
       title: titles[locale] || titles.en,
       description: descriptions[locale] || descriptions.en,
+      locale: ogLocaleOf(locale),
       url: `${siteUrl}/${locale}/products/`,
       type: 'website',
       // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补

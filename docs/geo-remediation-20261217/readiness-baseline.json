@@ -1,0 +1,2473 @@
+{
+ "total": 435,
+ "avg": 93.9,
+ "buckets": {
+  "<50": 1,
+  "50-69": 20,
+  "70-84": 31,
+  "85+": 383
+ },
+ "gaps": {
+  "lead": 20,
+  "std": 31,
+  "faq": 85,
+  "entity": 29,
+  "link": 1,
+  "fresh": 1
+ },
+ "items": [
+  {
+   "slug": "fastener-failure-analysis-report-reading-2026",
+   "score": 40,
+   "gaps": [
+    "lead",
+    "std",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "capa-8d-closed-loop-supplier-audit-2026",
+   "score": 55,
+   "gaps": [
+    "lead",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "gs1-labeling-barcode-fastener-shipments-2026",
+   "score": 55,
+   "gaps": [
+    "lead",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "supplier-capacity-schedule-commitment-fastener-2026",
+   "score": 55,
+   "gaps": [
+    "lead",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "anti-loosening-method-selection-bolted-joint-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "coating-system-selection-dacromet-zinc-flake-hot-dip-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "commissioning-spares-package-fastener-project-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "container-loading-lashing-fastener-cargo-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "fastener-failure-analysis-fracture-surface-liability-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "knockdown-assembly-vs-finished-import-africa-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "new-market-demand-forecast-without-history-fastener-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "steel-structure-bolting-sequence-erection-africa-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "supplier-capacity-ramp-support-fastener-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "tooling-die-life-management-fastener-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "warranty-claim-evidence-chain-fastener-2026",
+   "score": 60,
+   "gaps": [
+    "lead",
+    "faq"
+   ]
+  },
+  {
+   "slug": "agricultural-machinery-fastener-aftermarket-zimbabwe-2026",
+   "score": 65,
+   "gaps": [
+    "std",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "pre-engineered-building-fastener-package-africa-2026",
+   "score": 65,
+   "gaps": [
+    "std",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "technical-deviation-schedule-tender-fastener-2026",
+   "score": 65,
+   "gaps": [
+    "std",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "thread-repair-insert-supply-mining-africa-2026",
+   "score": 65,
+   "gaps": [
+    "std",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "torque-tool-calibration-management-plant-2026",
+   "score": 65,
+   "gaps": [
+    "std",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "zimbabwe-pre-shipment-inspection-fastener-2026",
+   "score": 65,
+   "gaps": [
+    "std",
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "anti-counterfeit-fastener-import-verification-africa-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "installation-mismatch-field-response-fastener-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "inventory-count-accuracy-fastener-warehouse-corridor-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "packaging-strength-vs-cost-tradeoff-fastener-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "packing-list-invoice-discrepancy-fastener-import-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "project-mobilization-fastener-prefetch-plan-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "rail-vs-road-freight-fastener-corridor-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "return-material-authorization-fastener-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "site-store-fastener-issue-control-mining-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "site-visit-application-review-fastener-africa-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "supplier-onboarding-audit-trail-fastener-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "warehouse-layout-picking-fastener-corridor-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "warehouse-staff-training-fastener-africa-2026",
+   "score": 70,
+   "gaps": [
+    "std",
+    "faq"
+   ]
+  },
+  {
+   "slug": "bolt-grip-length-thread-engagement-selection-2026",
+   "score": 72,
+   "gaps": [
+    "lead"
+   ]
+  },
+  {
+   "slug": "bolted-joint-bolt-reuse-after-disassembly-2026",
+   "score": 72,
+   "gaps": [
+    "lead"
+   ]
+  },
+  {
+   "slug": "drc-mining-fastener-batch-traceability-mtc-consistency-2026",
+   "score": 72,
+   "gaps": [
+    "lead"
+   ]
+  },
+  {
+   "slug": "hydrogen-embrittlement-risk-plated-high-strength-bolts-2026",
+   "score": 72,
+   "gaps": [
+    "lead"
+   ]
+  },
+  {
+   "slug": "welding-studs-vs-through-bolts-structure-2026",
+   "score": 72,
+   "gaps": [
+    "lead"
+   ]
+  },
+  {
+   "slug": "beira-corridor-border-post-queue-management-2026",
+   "score": 77,
+   "gaps": [
+    "std",
+    "entity"
+   ]
+  },
+  {
+   "slug": "beira-corridor-multi-country-container-consolidation-2026",
+   "score": 77,
+   "gaps": [
+    "std",
+    "entity"
+   ]
+  },
+  {
+   "slug": "beira-corridor-rainy-season-ordering-calendar-2026",
+   "score": 77,
+   "gaps": [
+    "std",
+    "entity"
+   ]
+  },
+  {
+   "slug": "beira-vs-durban-fastener-routing-decision-matrix-2026",
+   "score": 77,
+   "gaps": [
+    "std",
+    "entity"
+   ]
+  },
+  {
+   "slug": "mozambique-nacala-vs-beira-northern-fastener-routing-2026",
+   "score": 77,
+   "gaps": [
+    "std",
+    "entity"
+   ]
+  },
+  {
+   "slug": "zambia-copperbelt-maintenance-shutdown-fastener-plan-2026",
+   "score": 77,
+   "gaps": [
+    "std",
+    "entity"
+   ]
+  },
+  {
+   "slug": "zimbabwe-mining-camp-solar-mounting-fasteners-2026",
+   "score": 77,
+   "gaps": [
+    "std",
+    "entity"
+   ]
+  },
+  {
+   "slug": "port-congestion-rerouting-decision-africa-2026",
+   "score": 80,
+   "gaps": [
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "rfq-package-content-fastener-sourcing-2026",
+   "score": 80,
+   "gaps": [
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "surface-defect-visual-inspection-acceptance-fastener-2026",
+   "score": 80,
+   "gaps": [
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "tender-compliance-matrix-fastener-quotation-2026",
+   "score": 80,
+   "gaps": [
+    "faq",
+    "entity"
+   ]
+  },
+  {
+   "slug": "beira-to-lubumbashi-last-mile-fastener-logistics-2026",
+   "score": 82,
+   "gaps": [
+    "std"
+   ]
+  },
+  {
+   "slug": "zimbabwe-fastener-wholesaler-stocking-sku-list-2026",
+   "score": 82,
+   "gaps": [
+    "std"
+   ]
+  },
+  {
+   "slug": "africa-fastener-channel-tiers-sourcing-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "africa-origin-rules-antidumping-fastener-import-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "anchor-in-cracked-concrete-selection-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "approved-vendor-list-project-spec-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "cable-tray-support-fastener-plant-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "coating-damage-touch-up-boundary-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "cold-heading-vs-hot-forging-large-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "cold-room-insulation-panel-fastener-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "corridor-document-retention-audit-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "corrosion-category-selection-fastener-environment-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "crane-runway-bolt-inspection-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "crusher-liner-bolt-replacement-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "distributor-technical-support-enablement-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "eu-de-minimis-removal-fastener-samples-2026",
+   "score": 85,
+   "gaps": [
+    "std"
+   ]
+  },
+  {
+   "slug": "fastener-part-number-sku-coding-system-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "fcl-vs-lcl-fastener-shipment-corridor-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "foreign-currency-shortage-procurement-rhythm-zimbabwe-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "head-mark-grade-identification-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "heat-treatment-capability-audit-fastener-supplier-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "high-strength-bolt-connection-set-incoming-verification-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "inventory-fifo-slow-moving-fastener-stock-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "mro-spare-parts-fastener-list-plant-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "order-change-management-ecn-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "project-payment-milestone-structure-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "project-quality-dossier-handover-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "purchase-contract-warranty-claim-terms-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "reach-rohs-compliance-fastener-coating-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "saz-sabs-standard-adoption-zimbabwe-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "scaffold-coupler-fastener-safety-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "scrap-rework-control-fastener-production-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "screen-deck-chute-wear-liner-fastener-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "site-communication-protocol-fastener-issues-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "slip-critical-vs-bearing-bolted-connection-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "slow-moving-fastener-inventory-disposal-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "south-africa-fastener-anti-dumping-2027-reroute",
+   "score": 85,
+   "gaps": [
+    "std"
+   ]
+  },
+  {
+   "slug": "stainless-passivation-surface-condition-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "standard-equivalence-gb-iso-din-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "subcontractor-fastener-control-main-contractor-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "supplier-change-notification-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "supplier-delivery-performance-scorecard-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "supplier-plating-process-audit-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "tapered-parallel-thread-identification-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "thread-gauge-go-nogo-inspection-system-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "value-engineering-substitution-proposal-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "vendor-prequalification-dossier-africa-project-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "warehouse-receiving-inspection-workflow-africa-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "weight-tolerance-fastener-shipment-shortage-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "wire-rod-material-grade-traceability-fastener-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "wrong-fastener-selection-cost-review-2026",
+   "score": 85,
+   "gaps": [
+    "faq"
+   ]
+  },
+  {
+   "slug": "drc-kolwezi-fastener-stockist-network-2026",
+   "score": 87,
+   "gaps": [
+    "link"
+   ]
+  },
+  {
+   "slug": "beira-corridor-shortage-damage-claim-procedure-2026",
+   "score": 92,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "beira-corridor-warehouse-in-transit-storage-2026",
+   "score": 92,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "drc-lubumbashi-fastener-distributor-onboarding-2026",
+   "score": 92,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "fastener-drawing-tolerance-review-checklist-2026",
+   "score": 92,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "fastener-export-packing-marking-africa-shipment-2026",
+   "score": 92,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "zambia-copperbelt-fastener-consignment-stock-2026",
+   "score": 92,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "zim-construction-anchor-bolts-supplier-evaluation-corrosion-resistance",
+   "score": 92,
+   "gaps": [
+    "fresh"
+   ]
+  },
+  {
+   "slug": "er70s-6-mig-wire-sourcing-guide",
+   "score": 95,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "mozambique-lng-construction-fasteners-maputo",
+   "score": 95,
+   "gaps": [
+    "entity"
+   ]
+  },
+  {
+   "slug": "a2-vs-a4-stainless-fastener-chloride-application-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "africa-corridor-customs-document-set-three-country-comparison-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "africa-customs-valuation-dispute-fastener-import-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "africa-tender-fastener-clause-review-red-flags-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "africa-tender-hot-dip-galvanizing-thickness-control-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "algeria-fastener-market-complete-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "aql-sampling-plan-fastener-incoming-inspection-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "beira-corridor-buyer-factory-audit-agenda-china-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "beira-corridor-demurrage-detention-free-time-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "beira-corridor-prepositioned-stock-vs-order-on-demand-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "bolt-grade-markings-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "cameroon-fastener-market-complete-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "carriage-bolts-specifications",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "egypt-fastener-market-complete-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "ethiopia-fastener-market-complete-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-frame-agreement-vs-spot-order-total-cost-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-pricing-per-tonne-vs-per-piece-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-salt-spray-report-interpretation-buyer-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-sample-approval-first-article-process-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-storage-humidity-control-africa-corridor-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "flange-bolting-torque-sequence-leak-prevention-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "ibr-nails-sizes-specification-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "ispm15-pallet-fastener-export-packing-compliance-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "kenya-fastener-market-case-study",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "mine-store-fastener-min-max-replenishment-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "morocco-fastener-market-complete-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-agro-processing-fastener-corrosion-control-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-beira-port-customs-broker-selection-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-hardware-retailer-restock-cycle-lcl-planning-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-roofing-project-fastener-estimating-takeoff-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "nonstandard-fastener-tooling-cost-ownership-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "pipe-support-hanger-fastener-selection-plant-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "roofing-screws-cyclone-wind-uplift-specification-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "roofing-top-nails-roof-top-nails-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "senegal-fastener-market-complete-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "silo-hopper-fastener-vibration-fatigue-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "solar-epc-fastener-vendor-qualification-checklist-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "solar-panel-mounting-fasteners-africa",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "solar-panel-mounting-fasteners",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "solar-tracker-fastener-selection-dynamic-load-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "stainless-fastener-galling-prevention-assembly-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "structural-steel-connection-fasteners",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "supplier-line-change-subcontracting-detection-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "tanzania-fastener-market-complete-guide",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "thread-rolling-vs-machining-fastener-strength-selection-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "washer-types-applications",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zambia-cement-plant-fastener-wear-replacement-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zambia-chingola-kasumbalesa-border-fastener-import-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zambia-solar-mini-grid-fastener-specification-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zambia-water-treatment-plant-stainless-fastener-selection-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-bolts-screws-b2b-construction-exports-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-contractor-fastener-credit-terms-structure-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-fastener-import-payment-documents-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-fastener-import-third-party-inspection-arrangement-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-hwange-power-station-fastener-retrofit-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-mine-conveyor-structure-fastener-inspection-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-mine-winder-bolt-inspection-cycle-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-site-fastener-control-rainy-season-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-transmission-line-tower-fastener-galvanizing-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-zambia-legacy-bsw-unc-thread-matching-2026",
+   "score": 97,
+   "gaps": []
+  },
+  {
+   "slug": "africa-automotive-fastener-oem-sourcing",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-fastener-market-opportunities-2026",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-informal-construction-fastener-demand",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-oil-refinery-high-pressure-fastener-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-railway-modernization-fastener-demand",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-railway-sleeper-fastener-specification",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-solar-energy-fastener-procurement-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-solar-farm-fastener-procurement-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "africa-wind-energy-fastener-grade-specifications",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "african-ftz-fastener-import-procedures",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "agricultural-fasteners-for-implements-sheds-and-irrigation",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "agricultural-machinery-fastener-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "agrifastener-water-infrastructure",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "algeria-algiers-oil-gas-fastener-specifications",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "anchor-bolts-foundation-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "anchor-bolts-selection-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "anchor-bolts-suppliers-africa",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "angola-construction-boom-fastener-demand",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "angola-lng-project-fastener-procurement",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "asphalt-flash-band-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "automotive-commercial-vehicle-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "automotive-fastener-grade-comparison",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "automotive-fasteners-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "benin-cotonou-fastener-wholesale-market",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "binding-wire-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "bolt-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "bolt-markings-identify-grade",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "bolt-tightening-torque-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "bolt-types-applications-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "botswana-construction-boom-fastener-import",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "botswana-fastener-supplier",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "bulk-fastener-ordering-strategies",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "bulk-fastener-quantity-discounts",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "butyl-tape-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "buy-construction-fasteners-wholesale-china",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "carriage-bolts-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "chemical-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "china-fastener-exports-2026-q3-data-buyer-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "china-fastener-supplier-price-list-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "china-fasteners-zimbabwe-procurement-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "china-hex-nuts-manufacturer",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "china-iso-9001-fastener-manufacturer-directory",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "china-zimbabwe-fastener-shipping-container-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "chipboard-screws-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "clout-nails-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "coach-screws-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "coil-nails-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "common-nails-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "concrete-anchors-fasteners-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "concrete-anchors-selection-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "concrete-nails-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "concrete-screws-anchors-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "congo-brazzaville-fastener",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "construction-building-self-tapping-screws-tco-analysis-joint-stiffness",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "construction-building-self-tapping-screws-tco-analysis-uv-degradation",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "construction-fastener-rough-in-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "construction-fastener-standards-comparison",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "conveyor-belt-fasteners-tools",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "conveyor-belt-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "din-iso-fastener-standards-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "dr-congo-drc-mining-fastener-market",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "drc-diamond-mining-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "drc-mining-concession-fastener-logistics",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "drop-in-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "drywall-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "drywall-screws-bulk-price-africa-procurement",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "drywall-screws-complete-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "duplex-nails-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "durban-fastener-supplier",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "east-africa-construction-fastener-market",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "egypt-cairo-construction-fastener-wholesale",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "egypt-suez-canal-industrial-fastener-tariff",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "emergency-2026-07-06-fastener-sourcing-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ethiopia-industrial-park-fastener-sourcing",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ethiopia-industrial-park-fastener-supply",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "expansion-bolts-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "extended-length-self-tapping-screws-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-applications-construction-solar-telecom",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-coating-systems-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-common-problems-solutions",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-corrosion-resistance-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-cost-analysis-template",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-cost-reduction-china-vs-turkey",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-export-china-to-africa-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-failure-analysis-case-studies",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-galvanic-corrosion-prevention-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-glossary-africa-procurement",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-lubrication-thread-locking-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-material-selection-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-negotiation-supplier-china",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-packaging-export-requirements",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-packaging-shipping-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-preload-torque-calculation-methods",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-quality-certification-comparison",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-quality-control-inspection-procedures",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-quality-control-iso9001",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-quality-inspection-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-selection-guide-african-construction",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-standards-din-iso-astm-comparison",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-storage-handling-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-supplier-verification-checklist",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-supply-chain-africa-beira-corridor",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-testing-quality-certification",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fastener-warehouse-management-best-practices",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "fender-washers-simplate-washers",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "flat-washers-vs-spring-washers",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "food-beverage-fastener-hygiene-standards",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "frp-grp-composite-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "full-thread-half-thread-coarse-fine-thread-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "galvanic-corrosion-fastener-selection",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "galvanized-vs-stainless-steel-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "gaskets-specialty-washers-high-temp-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "gb-din-ansi-fastener-standards-export-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ghana-building-materials",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ghana-fastener-market-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ghana-tema-port-fastener-import-procedure",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "green-building-fastener-requirements",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "harare-fastener-distributor-supplier-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "hex-bolt-dimensions-chart",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "hex-nuts-selection-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "high-strength-bolting-structural-steel",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "high-strength-bolts-8-8-10-9-12-9-grade-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "high-tensile-bolts-grade-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "high-tensile-structural-bolts-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ibr-roofing-nails-installation-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "imperial-metric-hex-nut-export-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "industrial-washers-flat-spring-lock-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ivory-coast-abidjan-port-fastener-tariff",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "ivory-coast-fastener-market-complete-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "j-bolts-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "kenya-affordable-housing-fasteners-wholesale",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "kenya-construction-fastener-imports-face-cost-and-customs-pressure",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "kenya-east-africa-fastener-distribution-hub",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "kenya-fastener-market-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "kenya-infrastructure-fastener-demand",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "kenya-mombasa-port-fastener-warehouse-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "lag-screws-timber-connections",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "lagos-industrial-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "libya-tripoli-construction-fastener-sourcing",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "lobito-corridor-railway-fastener-procurement",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "lock-nuts-flange-nuts-vibration-proof-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "lock-nuts-nyloc-self-locking",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "lock-nuts-selflocking-nuts-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "m10-galvanized-bolt-fob-china-price",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "machine-screws-specifications",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "madagascar-antananarivo-fastener-sourcing",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "malawi-fastener-market-case-study",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "marine-fasteners-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "marine-grade-fastener-selection-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "marine-outdoor-corrosion-resistant-bolts-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "micro-precision-screws-electronic-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "mining-equipment-fasteners-zambia-southafrica",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "mining-fasteners-africa",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "mombasa-port-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "morocco-casablanca-port-fastener-import-procedure",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "morocco-tangier-med-port-fastener-re-export",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-fastener-import-market-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-fastener-market-case-study",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-hardware-supplier",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "mozambique-lng-construction-fasteners-standards",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nairobi-construction-hardware",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "namibia-uranium-mining-fastener-corrosion",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nigeria-abuja-construction-fastener-standards",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nigeria-fastener-market-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nigeria-lagos-fastener-import-wholesale-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nigeria-lekki-port-construction-fastener-logistics",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nigeria-port-upgrades-and-fastener-import-lead-times",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "non-standard-special-shape-screws-custom-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "non-woven-fabric-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nuts-bolts-glossary-terminology",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "nylon-nuts-bolts-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "offshore-fasteners-fire-protection-and-certification",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "payment-terms-international-fastener-trade",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "plastic-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "precast-concrete-fastener-applications",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "railway-track-fastener-specifications",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "republic-of-congo-fastener-supplier",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "rivets-blind-rivet-nut-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "rivets-blind-rivets-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "roofing-screws-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "roofing-screws-epdm-washer-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "roofing-screws-vs-ibr-nails",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "rwanda-construction-fastener-market-2026",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "rwanda-construction-fastener-standards",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "saudi-arabia-2027-budget-fastener-demand",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "screws-different-materials-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "self-drilling-screws-market-demand-and-procurement-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "self-drilling-screws-selection-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "self-drilling-tek-screws-price-list",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "self-tapping-screws-complete-classification-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "self-tapping-screws-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "self-tapping-sheet-metal-screws",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "senegal-dakar-construction-fastener-wholesale",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "senegal-fastener-market",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "set-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "set-screws-dowel-pins-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "shooting-nails-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "sleeve-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "socket-head-cap-screws-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "solar-mounting-hex-bolt-solution-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "solar-panel-mounting-fastener-requirements",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "south-africa-fastener-market-case-study",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "south-africa-fastener-market-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "south-africa-fasteners-china-import-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "south-africa-sabs-fastener-import-requirements",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "south-africa-sabs-stainless-steel-fastener-audit",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "southern-africa-fastener-market-southafrica-botswana",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "stainless-steel-bolts-africa-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "stainless-steel-fasteners-304-316",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "stainless-steel-fasteners-africa",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "stainless-steel-hex-bolt-304-316-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "stainless-steel-hex-nuts-304-316-heavy-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "structural-heavy-duty-bolts-building-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "structural-steel-connections-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "tanzania-dar-es-salaam-port-fastener-import-procedure",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "tanzania-fastener-market-opportunities-2026",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "tanzania-ibr-roofing-fasteners-dar-es-salaam",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "tanzania-sgr-railway-fastener-specifications",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "telecom-tower-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "thread-types-guide-metric-imperial",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "threaded-rod-applications-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "threaded-rod-studding-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "threaded-rods-fasteners-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "timber-construction-fasteners-africa",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "timber-fasteners-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "timber-screws-construction-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "togo-lome-port-fastener-import-procedure",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "torque-tensioning-critical-fasteners",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "tunisia-mediterranean-fastener-export-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "u-bolts-pipe-clamps-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "uganda-construction-fastener-market-2026",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "uganda-oil-refinery-fastener-requirements",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "washer-types-applications-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "waterproof-coating-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "waterproof-membrane-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "wedge-anchors-buying-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "welding-nuts-square-nut-special-nut-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "wind-energy-fastener-requirements-2026",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "wind-power-machinery-high-strength-bolts-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "wood-screws-machine-screws-furniture-guide",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zambia-copper-mining-fasteners-grade-selection-2026",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zambia-fastener-market-case-study",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zambia-fastener-supplier",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-anchor-bolts-lifecycle-cost-salt-spray",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-anchor-bolts-rfq-template-corrosion-resistance",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-flat-washers-standard-explainer-lead-time",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-lock-nuts-rfq-template-bolt-pattern",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-lock-washers-tco-analysis-stress-cracking",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-threaded-rods-supplier-evaluation-cost-optimization",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-u-bolts-spec-checklist-mill-cert-traceability",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zim-construction-u-bolts-supplier-evaluation-galvanic-corrosion",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-agricultural-fastener-requirements",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-bulawayo-construction-hardware-supply",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-construction-fastener-market",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-construction-megaprojects-fastener-demand",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-fastener-market-case-study",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-fastener-supplier",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-import-duty-fastener-tariff-2026",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-mining-fastener-grade-selection",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-road-bridge-rehabilitation-fastener-supply",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-rural-electrification-fastener-specifications",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zimbabwe-warehousing-racking-fastener-safety",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zinc-plated-vs-black-phosphate-screws",
+   "score": 100,
+   "gaps": []
+  },
+  {
+   "slug": "zinc-plated-vs-galvanized",
+   "score": 100,
+   "gaps": []
+  }
+ ]
+}

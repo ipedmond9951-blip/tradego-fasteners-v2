@@ -1,6 +1,6 @@
 import { type Locale, t, locales } from '@/i18n'
 import { OG_IMAGE } from '@/lib/og'
-import { clampDescription } from '@/lib/seo'
+import { clampDescription, ogLocaleOf } from '@/lib/seo'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getAllArticles, getArticleTitle } from '@/lib/articles'
@@ -51,6 +51,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       title: titles[locale] || titles.en,
       // 2026-12-11：德语/阿语原文能到 185 宽，按显示宽度截到 SERP 可显示范围
     description: clampDescription(descriptions[locale] || descriptions.en),
+      locale: ogLocaleOf(locale),
       url: `${siteUrl}/${locale}/industry/`,
       type: 'website',
       // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
@@ -133,7 +134,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ local
                 >
                   {/* Image */}
                   <div className="relative w-full md:w-56 h-48 md:h-auto bg-gray-100 flex-shrink-0 overflow-hidden">
-                    <Image src={optImagePath(article.image, 'thumb')} alt={title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" loading="lazy" />
+                    <Image src={optImagePath(article.image, 'thumb')} alt={title} width={600} height={450} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" loading="lazy" />
                     <span className="absolute top-3 left-3 bg-primary-600 text-white text-xs font-semibold px-2.5 py-1 rounded-full">{categoryLabel(article.category, locale)}</span>
                   </div>
 

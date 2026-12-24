@@ -110,3 +110,21 @@ export function composeTitle(opts: {
   // 兜底：单个 core 本身就超宽（比如带规格区间的英文产品名），直接按宽度切
   return clampTitle(t, maxW)
 }
+
+/** 10 语种到 Open Graph locale 的统一映射（供所有子页面 openGraph.locale 透传，避免浅覆盖丢失） */
+export const OG_LOCALE_MAP: Record<string, string> = {
+  en: 'en_US',
+  zh: 'zh_CN',
+  es: 'es_ES',
+  fr: 'fr_FR',
+  pt: 'pt_PT',
+  ar: 'ar_AR',
+  ru: 'ru_RU',
+  ja: 'ja_JP',
+  de: 'de_DE',
+  hi: 'hi_IN',
+}
+
+export function ogLocaleOf(locale: string): string {
+  return OG_LOCALE_MAP[locale] || 'en_US'
+}

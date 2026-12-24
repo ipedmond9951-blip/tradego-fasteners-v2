@@ -71,18 +71,11 @@ pre_check() {
     log "${YELLOW}  → No fingerprint library yet, will create on first failure${NC}"
   fi
   
-  # 3. 预检 Vercel 队列
-  log "${BLUE}[3/4] Vercel queue pre-check...${NC}"
+  # 3. 预检发布队列（2026-12-24：Vercel 已退役，CF Pages 无排队配额，只读看待发布 commit）
+  log "${BLUE}[3/4] 发布队列预检（Cloudflare Pages）...${NC}"
   cd "$PROJECT_DIR"
-  QUEUE=$(npx vercel ls --prod 2>/dev/null | grep -c "Queued" || true)
-  [ -z "$QUEUE" ] && QUEUE=0
-  log "  → Queue: $QUEUE deployments"
-  if [ "$QUEUE" -ge 2 ]; then
-    log "${YELLOW}  → Preemptive queue cleanup (avoid mid-run congestion)${NC}"
-    npx vercel ls --prod 2>/dev/null | grep "Queued" | awk '{print $NF}' | while read url; do
-      [ -n "$url" ] && npx vercel rm "$url" --yes 2>&1 | tail -1 | tee -a "$LOG_FILE"
-    done
-  fi
+  PENDING=$(git fetch -q origin 2>/dev/null; git rev-list --count origin/cf-pages-preview..origin/main 2>/dev/null || echo 0)
+  log "  → 待发布 commit: ${PENDING:-0}（>0 时由 scripts/cf-deploy.sh 合并到 cf-pages-preview 再 dispatch）"
   
   # 4. 知识库 sanity
   log "${BLUE}[4/4] Google SEO knowledge base sanity...${NC}"

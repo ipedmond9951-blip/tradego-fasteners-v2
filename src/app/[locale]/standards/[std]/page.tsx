@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { OG_IMAGE } from '@/lib/og'
+import { ogLocaleOf } from '@/lib/seo'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
@@ -63,7 +64,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         ...locales.map(l => [l, `${SITE_URL}/${l}/standards/${std}/`]),
       ]),
     },
-    openGraph: { title, description, url: canonical, type: 'website',
+    openGraph: { title, description, locale: ogLocaleOf(locale), url: canonical, type: 'website',
       // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
       images: [OG_IMAGE],
     },
@@ -362,7 +363,7 @@ export default async function StandardPage({ params }: { params: Promise<{ local
               return (
                 <Link key={p.slug} href={`/${locale}/products/${p.slug}/`} className="group bg-white rounded-xl border border-gray-100 shadow-sm overflow-hidden hover:shadow-md transition">
                   <div className="relative h-32 md:h-36 bg-gray-100">
-                    <Image src={p.image} alt={name} fill sizes="(max-width:768px) 50vw, 25vw" className="object-cover" />
+                    <Image src={p.image} alt={name} width={400} height={300} sizes="(max-width:768px) 50vw, 25vw" className="w-full h-full object-cover" loading="lazy" />
                   </div>
                   <div className="p-3 md:p-4">
                     <h3 className="font-semibold text-sm md:text-base text-primary-900 group-hover:text-primary-700 line-clamp-2">{name}</h3>

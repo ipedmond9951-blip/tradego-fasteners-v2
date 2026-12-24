@@ -109,7 +109,7 @@ export const productGeoCopy: Record<string, ProductGeoCopy> = {
     ],
   },
   "bolts-nuts": {
-    h1: "Hex Bolts and Nuts to DIN 933 / 934",
+    h1: "Hex Bolts & Nuts (DIN 933/934, M5–M30)",
     meta: "Hex bolts and nuts in M5–M30 × 20–300mm to DIN 933/934, grades 4.8/8.8/10.9, zinc/HDG/black, for construction and industrial fastener supply.",
     summary: "TradeGo bolts and nuts are hex head bolts with matching nuts, made to DIN 933 and DIN 934, with ISO 4014 as an alternative bolt reference, in Q235 / Q345 steel covered by property classes 4.8, 8.8 and 10.9. The range runs M5–M30 in lengths of 20–300 mm, as full-thread or part-thread versions, in zinc plated, hot-dip galvanised (HDG), black or YZP finish. This family fits bolted joints: a clearance hole is prepared in the parts being clamped and the joint is made up by the bolt and nut pair, rather than by a thread formed in the support. Selection boundary: choose here when the drawing calls for a hex bolt and nut of a listed size, class and finish, and note that the upper size listed for this family is M30 × 300 mm.",
     contrast: "Against self-drilling screws, the difference is in fixing method: a bolt passes through prepared holes and is clamped by a separate DIN 934 nut, and can be made up and taken apart as a bolted joint, while a screw drills and taps in one pass. Against anchor bolts, the difference is also fixing method and purpose, because this family is made to DIN 933 / 934 and ISO 4014 for joints between steel parts, not to the foundation-anchor standards used to hold column feet and equipment bases into concrete.",

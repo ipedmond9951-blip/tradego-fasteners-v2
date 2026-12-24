@@ -91,3 +91,6 @@ content/trends/
 # 文章写锁（本地并发控制，不进 git）
 /content/.locks/
 public/sitemap-*.xml
+
+# 本地备份目录（1.2G+，仅留本机）
+/backups/

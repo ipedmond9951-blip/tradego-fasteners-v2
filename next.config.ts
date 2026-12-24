@@ -110,7 +110,7 @@ const nextConfig: NextConfig = {
       ...retiredProductRedirects,
       {
         source: '/',
-        destination: '/en',
+        destination: '/en/',
         permanent: true, // 308
       },
       // 2026-07-16 23:30 修复 GSC 索引问题: 移除 8 语言 301 重定向

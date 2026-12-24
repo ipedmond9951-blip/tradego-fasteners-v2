@@ -1,5 +1,3 @@
-'use client'
-
 import Image from 'next/image'
 import { type Locale, t } from '@/i18n'
 import { allProducts } from '@/lib/products'
@@ -41,8 +39,9 @@ export default function ProductGrid({ locale = 'en' }: ProductGridProps) {
           <Image
             src={product.image}
             alt={name}
-            fill
-            className="object-cover"
+            width={600}
+            height={450}
+            className="w-full h-full object-cover"
             sizes={big ? '(max-width: 768px) 100vw, 50vw' : '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw'}
             loading="lazy"
             quality={78}

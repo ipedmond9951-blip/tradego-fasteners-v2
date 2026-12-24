@@ -1,6 +1,6 @@
 import { type Locale, locales } from '@/i18n'
 import { OG_IMAGE } from '@/lib/og'
-import { clampDescription } from '@/lib/seo'
+import { clampDescription, ogLocaleOf } from '@/lib/seo'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getAllArticles, isThinArticle } from '@/lib/articles'
@@ -225,6 +225,7 @@ export async function generateMetadata({
     openGraph: {
       title,
       description: pick(categoryPageCopy.ogDesc, locale)(catLabel),
+      locale: ogLocaleOf(locale),
       url: `${siteUrl}/${locale}/industry/category/${catSlug}/`,
       type: 'website',
       // 2026-12-11：页面级 openGraph 浅覆盖会丢掉 layout 的 images，统一从这里补
@@ -294,7 +295,7 @@ export default async function CategoryPage({
                 >
                   {/* Image */}
                   <div className="relative w-full md:w-56 h-48 md:h-auto bg-gray-100 flex-shrink-0 overflow-hidden">
-                    <Image src={optImagePath(article.image, 'thumb')} alt={title} fill className="object-cover group-hover:scale-105 transition-transform duration-500" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" loading="lazy" />
+                    <Image src={optImagePath(article.image, 'thumb')} alt={title} width={600} height={450} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" loading="lazy" />
                     <span className="absolute top-3 left-3 bg-primary-600 text-white text-xs font-semibold px-2.5 py-1 rounded-full">{catLabel}</span>
                   </div>
 

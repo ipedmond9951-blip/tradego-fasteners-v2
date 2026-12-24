@@ -53,10 +53,11 @@ function ResultCard({ entry, locale, query }: { entry: SearchEntry; locale: Loca
         <Image
           src={optImagePath(entry.image, 'thumb')}
           alt={entry.title}
-          fill
+          width={96}
+          height={80}
           loading="lazy"
           sizes="96px"
-          className="object-cover"
+          className="w-full h-full object-cover"
         />
       </div>
       <div className="min-w-0 flex-1">

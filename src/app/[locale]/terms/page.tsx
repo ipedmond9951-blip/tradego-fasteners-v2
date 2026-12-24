@@ -1,3 +1,4 @@
+import { ogLocaleOf } from '@/lib/seo'
 import { Metadata } from 'next'
 import { OG_IMAGE } from '@/lib/og'
 import { locales, type Locale } from '@/i18n'
@@ -47,6 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     openGraph: {
       title: `${titles[loc] || titles.en} | TradeGo Fasteners`,
       description: descriptions[loc] || descriptions.en,
+      locale: ogLocaleOf(loc),
       url: `https://www.tradego-fasteners.com/${loc}/terms/`,
       type: 'website',
       images: [OG_IMAGE],

@@ -41,8 +41,10 @@ export default function AboutSection({ locale = 'en' }: AboutSectionProps) {
                 <Image
                   src={scene.src}
                   alt={t(locale, `about.${scene.key}Alt`)}
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
+                  width={800}
+                  height={450}
+                  loading="lazy"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3 md:p-4">

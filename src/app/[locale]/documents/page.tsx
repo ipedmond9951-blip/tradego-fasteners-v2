@@ -3,7 +3,7 @@ import { OG_IMAGE } from '@/lib/og'
 import Link from 'next/link'
 import { locales, type Locale } from '@/i18n'
 import BreadcrumbSchema from '@/components/BreadcrumbSchema'
-import { clampDescription } from '@/lib/seo'
+import { clampDescription, ogLocaleOf } from '@/lib/seo'
 
 const SITE = 'https://www.tradego-fasteners.com'
 
@@ -351,6 +351,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     openGraph: {
       title: c.title,
       description: c.desc,
+      locale: ogLocaleOf(loc),
       url: `${SITE}/${loc}/documents/`,
       siteName: 'TradeGo Fasteners',
       type: 'website',

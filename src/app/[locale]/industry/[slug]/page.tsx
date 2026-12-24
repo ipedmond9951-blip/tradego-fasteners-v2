@@ -6,12 +6,12 @@ import { getAllSlugs, getArticleBySlug, getRelatedByCategory, getArticleTitle, h
 import { type Locale, t, locales } from '@/i18n'
 import type { ArticleSection } from '@/lib/articles'
 import ShareButtons from '@/components/ShareButtons'
-import { clampDescription, clampTitle, visWidth } from '@/lib/seo'
+import { clampDescription, clampTitle, visWidth, ogLocaleOf } from '@/lib/seo'
 import { optImagePath } from '@/lib/optImages'
-import { backToArticles, pick, articleCta, navLabels, articleSources } from '@/lib/uiCopy'
+import { backToArticles, pick, articleCta, navLabels, articleSources, articleAuthor } from '@/lib/uiCopy'
 import { productNames } from '@/lib/productI18n'
 import { categoryLabel, categorySlug } from '@/lib/categoryLabels'
-import { getFreshness, resolveArticleDates } from '@/lib/freshness'
+import { resolveArticleDates } from '@/lib/freshness'
 import { isCorridorArticle } from '@/lib/corridorArticles'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
@@ -25,7 +25,6 @@ const SOURCE_HOST_LABEL: Record<string, string> = {
   'cen.eu': 'CEN — European Committee for Standardization',
   'sabs.co.za': 'SABS — South African Bureau of Standards',
   'afdb.org': 'African Development Bank',
-  'doingbusiness.org': 'World Bank — Doing Business',
   'worldbank.org': 'World Bank',
   'trade.gov': 'US International Trade Administration',
   'asminternational.org': 'ASM International',
@@ -82,8 +81,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     }
   }
 
-  // 发布日以 freshness 缓存为准（校正后只许比 JSON 原值更早）；缺失时回退 article.date
-  const freshPublished = getFreshness(article.slug)?.published || article.date
+  // 发布日与 JSON-LD / 正文 Hero 完全同源（resolveArticleDates）
+  const { published: freshPublished } = resolveArticleDates(article.slug, article.date, article.updated)
 
   const rawTitle = (article.title as Record<string, string>)[locale] || (article.title as Record<string, string>).en
   // 2026-12-11：改成按显示宽度管标题。原来的 55 字符截断对中文是"截不到"（55 汉字 ≈ 110 宽），
@@ -109,10 +108,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     openGraph: {
       title: fullTitle,
       description: rawDesc,
-      url: `${SITE_URL}/${locale}/industry/${slug}`,
+      locale: ogLocaleOf(locale),
+      url: `${SITE_URL}/${locale}/industry/${slug}/`,
       type: 'article',
       publishedTime: freshPublished,
-      authors: ['TradeGo Fasteners'],
+      authors: ['Edmond'],
       images: [{ url: `${SITE_URL}${article.image}`, width: 1200, height: 630, alt: rawTitle }],
     },
     // 2026-12-02: hreflang 只指向真正可索引的语种。原先无条件输出 10 个语种 + x-default，
@@ -203,9 +203,13 @@ function localizedText(obj: Record<string, string> | undefined, locale: string):
 // 只处理以 / 开头的站内路径：跳过带 # 、带 ? 的锚点/查询，跳过已是 / 结尾的，跳过静态文件。
 function withTrailingSlash(html: string): string {
   if (!html) return html
-  return html.replace(/href="(\/[^"#?]*[^"#?/])"/g, (match, path: string) => {
-    if (/\/[^/]*\.[a-zA-Z0-9]{1,8}$/.test(path)) return match
-    return `href="${path}/"`
+  return html.replace(/href="(\/[^"#?]*)"/g, (match, rawPath: string) => {
+    // 跳过协议相对 URL（//example.com/...）
+    if (/^\/\/[a-zA-Z0-9]/.test(rawPath)) return match
+    const normalized = rawPath.replace(/\/{2,}/g, '/')
+    if (normalized === '/' || normalized.endsWith('/')) return `href="${normalized}"`
+    if (/\/[^/]*\.[a-zA-Z0-9]{1,8}$/.test(normalized)) return `href="${normalized}"`
+    return `href="${normalized}/"`
   })
 }
 
@@ -301,7 +305,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
 
   // Old article slug redirected to new URL
   if (article.redirectTo) {
-    permanentRedirect(`/${locale}/industry/${article.redirectTo}`)
+    permanentRedirect(`/${locale}/industry/${cleanSlug(article.redirectTo)}/`)
   }
 
   // 新鲜度信号统一来自 freshness 缓存（scripts/content-freshness.py 生成）：
@@ -337,7 +341,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
   // 现按「去语种前缀 → 拆锚点 → 归一化路径 → quote 归并到 contact → 拼 locale + 单尾斜杠 + 锚点」处理。
   const buildCtaHref = (raw: string | undefined) => {
     const [pathPart, hash] = (raw || '/contact').split('#')
-    let p = pathPart.replace(/^\/+/, '').replace(/^en(?=\/|$)/, '').replace(/\/+$/, '')
+    let p = pathPart
+      .replace(/\/{2,}/g, '/')
+      .replace(/^\/+/, '')
+      .replace(/^(en|zh|es|ar|fr|pt|ru|ja|de|hi)(?=\/|$)/, '')
+      .replace(/^\/+/, '')
+      .replace(/\/+$/, '')
     if (p === 'quote') p = 'contact'
     const base = p ? `/${locale}/${p}/` : `/${locale}/`
     return hash ? `${base}#${hash}` : base
@@ -353,6 +362,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
   const faqSchema = faqItems.length > 0 ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    inLanguage: locale === 'zh' ? 'zh-CN' : locale,
     mainEntity: faqItems.map(item => ({
       '@type': 'Question',
       name: item.q,
@@ -395,15 +405,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
       '@type': 'WebPage',
       '@id': `https://www.tradego-fasteners.com/${locale}/industry/${slug}/`,
     },
-    // 作者是真实联系人（Person），publisher 才是机构；worksFor 挂到 TradeGo Fasteners
+    // 作者是真实联系人（Person），publisher 才是机构；url/worksFor.url 按当前 locale 对齐，与正文可见作者栏一致
     author: {
       '@type': 'Person',
       name: 'Edmond',
-      url: 'https://www.tradego-fasteners.com/en/about/',
+      url: `${SITE_URL}/${locale}/about/`,
       worksFor: {
         '@type': 'Organization',
         name: 'TradeGo Fasteners',
-        url: 'https://www.tradego-fasteners.com',
+        url: `${SITE_URL}/${locale}/`,
       },
     },
     publisher: {
@@ -437,7 +447,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
       <section className="relative bg-gradient-to-br from-primary-900 to-primary-800 text-white py-12 md:py-16 overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           {/* P2-5: 去掉 fill 模式（next/image 不输出 width/height），补显式尺寸避免 CLS；绝对定位铺满与 object-cover 保留 */}
-          <Image src={optImagePath(article.image, 'hero')} alt={title} width={1200} height={675} className="absolute inset-0 w-full h-full object-cover" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" priority quality={80} />
+          <Image src={optImagePath(article.image, 'hero')} alt={title} width={1200} height={675} className="absolute inset-0 w-full h-full object-cover" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" priority fetchPriority="high" quality={80} />
         </div>
         <div className="container mx-auto px-4 sm:px-6 relative z-10 max-w-3xl">
           <Link href={`/${locale}/industry/`} className="inline-flex items-center gap-1 text-primary-200 hover:text-white text-sm mb-6 transition-colors">
@@ -445,8 +455,18 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
           </Link>
           <span className="inline-block bg-primary-500 text-white text-xs font-semibold px-3 py-1 rounded-full mb-4">{categoryLabel(article.category, locale)}</span>
           <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">{title}</h1>
-          <div className="flex items-center gap-4 text-sm text-primary-200">
-            <span>{article.date}</span>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-primary-200">
+            <span>
+              {pick(articleAuthor.by, locale)}{' '}
+              <Link href={`/${locale}/about/`} className="underline underline-offset-2 hover:text-white">
+                Edmond
+              </Link>
+              {' · TradeGo Fasteners'}
+            </span>
+            <span>· <time dateTime={datePublished}>{datePublished}</time></span>
+            {dateModified > datePublished && (
+              <span>· {pick(articleAuthor.updated, locale)} <time dateTime={dateModified}>{dateModified}</time></span>
+            )}
             <span>· ~{isThinArticle(article) ? 1 : article.readTime} {t(locale, 'industry.minRead')}</span>
           </div>
         </div>
@@ -459,7 +479,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
         {/* Social Share Buttons */}
         <ShareButtons 
           label={t(locale, "industry.share")}
-          url={`${SITE_URL}/${locale}/industry/${slug}`}
+          url={`${SITE_URL}/${locale}/industry/${slug}/`}
           title={title}
           description={desc}
         />

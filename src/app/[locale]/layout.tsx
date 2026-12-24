@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 import { GeoProvider } from '@/contexts/GeoContext'
 import { CurrencyProvider } from '@/contexts/CurrencyContext'
 import { locales, type Locale } from '@/i18n'
-import { clampDescription } from '@/lib/seo'
+import { clampDescription, ogLocaleOf } from '@/lib/seo'
 const AIChatWidget = dynamic(() => import('@/components/AIChatWidget'))
 import Analytics from '@/components/Analytics'
 import { SpeedInsights } from '@vercel/speed-insights/next'
@@ -83,7 +83,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     },
     openGraph: {
       type: 'website',
-      locale: ({ en: 'en_US', zh: 'zh_CN', es: 'es_ES', fr: 'fr_FR', pt: 'pt_PT', ar: 'ar_AR', ru: 'ru_RU', ja: 'ja_JP', de: 'de_DE', hi: 'hi_IN' } as Record<string, string>)[loc] || 'en_US',
+      locale: ogLocaleOf(loc),
       url: `${siteUrl}/${loc}/`,
       siteName: 'TradeGo Fasteners',
       title: titles[loc] || titles.en,

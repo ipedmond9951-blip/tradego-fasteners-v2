@@ -43,10 +43,11 @@ export default function LatestArticles({ locale, limit = 6 }: LatestArticlesProp
                   <Image
                     src={optImagePath(article.image, 'thumb')}
                     alt={article.imageAlt?.[locale] || article.imageAlt?.en || title}
-                    fill
+                    width={600}
+                    height={450}
                     loading="lazy"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                   {article.category && (
                     <span className="absolute top-3 left-3 bg-primary-600 text-white text-xs font-medium px-2.5 py-1 rounded-full">

@@ -81,7 +81,7 @@ export default function HeroSection({ locale = 'en' }: HeroSectionProps) {
               </a>
             </div>
             <div className="grid grid-cols-3 gap-2 sm:gap-3">
-              {heroProducts.map((p) => (
+              {heroProducts.map((p, i) => (
                 <a
                   key={p.slug}
                   href={`/${locale}/products/${p.slug}/`}
@@ -95,6 +95,9 @@ export default function HeroSection({ locale = 'en' }: HeroSectionProps) {
                     height={480}
                     sizes="(max-width: 640px) 33vw, 200px"
                     className="aspect-square w-full object-cover"
+                    priority={i < 3}
+                    fetchPriority={i === 0 ? 'high' : undefined}
+                    loading={i < 3 ? 'eager' : 'lazy'}
                   />
                   <span className="flex min-h-[2.6em] items-center px-3 py-2 text-[12.5px] font-semibold leading-tight text-[#1B3A50] group-hover:text-primary-900">
                     {t(locale, `hero.${p.nameKey}`)}

@@ -1,0 +1,35 @@
+type,query_or_phrase,page_or_scope,evidence,action,owner
+A-snippet,agricultural fasteners,/en/industry/agricultural-machinery-fastener-guide/,125impr pos14 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,carriage bolt,/en/industry/carriage-bolts-guide/,67impr pos8.1 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,corrugated roof washers,/en/industry/roofing-screws-epdm-washer-guide/,61impr pos23 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,doppelkopfnagel,/de/industry/duplex-nails-buying-guide/,55impr pos9.5 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,doppelkopfnägel,/de/industry/duplex-nails-buying-guide/,47impr pos8.1 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,ibr nails,/en/industry/ibr-roofing-nails-installation-guide/,44impr pos3.1 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,self drilling screw market,/en/industry/self-drilling-screws-selection-guide/,40impr pos15.5 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,carriage bolt,/fr/industry/carriage-bolts-guide/,36impr pos6.6 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,doppelkopf nägel,/de/industry/duplex-nails-buying-guide/,34impr pos9.7 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,doppelkopf nagel,/de/industry/duplex-nails-buying-guide/,30impr pos7.5 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,oil and gas project fastener supplier nigeria,/en/industry/lagos-industrial-fasteners/,28impr pos6.3 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,mining power generation construction fastener distributor zimbabwe,/en/industry/zimbabwe-construction-fastener-market/,23impr pos4.5 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,oil and gas project fastener supplier zambia,/en/industry/zambia-fastener-supplier/,22impr pos5 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+A-snippet,black phosphate vs zinc plated,/en/industry/zinc-plated-vs-black-phosphate-screws/,20impr pos4.5 0click,改写标题+首段对齐查询意图；不堆关键词；交内容模型,pipeline
+B-thin,229 words,/en/industry/zambia-copperbelt-maintenance-shutdown-fastener-plan-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,235 words,/en/industry/mozambique-nacala-vs-beira-northern-fastener-routing-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,298 words,/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,298 words,/en/industry/zimbabwe-mining-camp-solar-mounting-fasteners-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,314 words,/en/industry/beira-corridor-border-post-queue-management-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,453 words,/en/industry/beira-vs-durban-fastener-routing-decision-matrix-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,496 words,/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,516 words,/en/industry/beira-corridor-multi-country-container-consolidation-2026/,2026-12-04,补实小节/合并到相邻长文；先判有无独立检索价值,pipeline
+B-thin,521 words,/en/industry/beira-to-lubumbashi-last-mile-fastener-logistics-2026/,2026-12-04,补足至≥1200词并补实体/FAQ,pipeline
+B-thin,749 words,/en/industry/self-tapping-screws-guide/,2026-04-16,补足至≥1200词并补实体/FAQ,pipeline
+B-thin,792 words,/en/industry/senegal-fastener-market-complete-guide/,2026-02-17,补足至≥1200词并补实体/FAQ,pipeline
+B-thin,792 words,/en/industry/algeria-fastener-market-complete-guide/,2026-02-23,补足至≥1200词并补实体/FAQ,pipeline
+B-thin,792 words,/en/industry/egypt-fastener-market-complete-guide/,2026-02-25,补足至≥1200词并补实体/FAQ,pipeline
+B-thin,794 words,/en/industry/ethiopia-fastener-market-complete-guide/,2026-05-17,补足至≥1200词并补实体/FAQ,pipeline
+B-thin,796 words,/en/industry/tanzania-fastener-market-complete-guide/,2026-03-16,补足至≥1200词并补实体/FAQ,pipeline
+C-boilerplate,"""20 years of production""",133 articles,跨篇重复脚手架句,厂龄/自有品牌出口年限声明，133篇复用；先核实年限口径再逐篇弱化变体,pipeline
+C-boilerplate,"""we produce to sabs""",88 articles,跨篇重复脚手架句,标准适配套话，95篇复用,pipeline
+C-boilerplate,"""for b2b buyers in africa""",83 articles,跨篇重复脚手架句,地域开场套话，83篇复用,pipeline
+C-boilerplate,"""standardized specifications that travel""",76 articles,跨篇重复脚手架句,标准化论述套话，76篇复用,pipeline
+C-boilerplate,"""standards-based procurement requires""",78 articles,跨篇重复脚手架句,采购论述套话，79篇复用,pipeline

@@ -267,6 +267,7 @@ export default function VideoSection({ locale }: VideoSectionProps) {
                   alt=""
                   aria-hidden="true"
                   fill
+                  loading="lazy"
                   sizes="100vw"
                   className="object-cover -z-10"
                 />

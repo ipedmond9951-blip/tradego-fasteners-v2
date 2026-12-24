@@ -171,6 +171,19 @@ a{color:#0b63a8}
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
 
+  // P0-1: 连续双斜杠（如 /de//products/duplex-nails/）统一 308 到单斜杠 canonical
+  let rawPathname = pathname
+  try {
+    rawPathname = new URL(request.url).pathname
+  } catch {
+    rawPathname = pathname
+  }
+  if (/\/{2,}/.test(rawPathname)) {
+    const cleanUrl = request.nextUrl.clone()
+    cleanUrl.pathname = rawPathname.replace(/\/{2,}/g, '/')
+    return NextResponse.redirect(cleanUrl, 308)
+  }
+
   // 破例入口 /go?k=<token>：给自家人在国内自查用，写入 30 天 cookie 后回首页
   if (pathname === '/go' || pathname === '/go/') {
     const k = request.nextUrl.searchParams.get('k') || ''
@@ -247,7 +260,10 @@ export const config = {
   // 交回 CDN 静态缓存（省 Edge 调用 / Fast Origin Transfer）。
   // 只保留三类请求：根路径 / 无语种前缀的旧路径 / /go 破例入口。
   // 静态资源、API、带点号的路径(robots/sitemap/图片)照旧不匹配。
+  // P0-1: 同时兜住含连续双斜杠的 locale 路径（如 /de//products/...），避免被上面的负前瞻漏掉返回 200
+  // 正常单斜杠 locale 页面仍由 CDN 静态缓存直接提供，不增加回源压力。
   matcher: [
     '/((?!en/|zh/|es/|ar/|fr/|pt/|ru/|ja/|de/|hi/|api|_next|favicon|.*\\.).*)',
+    '/((?!api|_next|favicon|.*\\.).*//.*)',
   ],
 }

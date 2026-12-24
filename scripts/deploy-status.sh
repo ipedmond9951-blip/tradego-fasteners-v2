@@ -1,21 +1,30 @@
 #!/usr/bin/env bash
-# 查看生产部署队列：最新 Ready 版本 + 正在排队/构建的条数
+# 查看生产发布状态（2026-12-24 起：Cloudflare Pages，不再看 Vercel）
+# 输出：最近一次 CF Preview workflow 结果 + 待发布 commit 数 + 线上 title/接口抽查
 set -uo pipefail
 cd "$(dirname "$0")/.." || exit 1
-OUT=$(npx vercel ls tradego-fasteners --json 2>/dev/null)
-python3 - "$OUT" <<'PY'
-import json,sys
-try:
-    d=json.loads(sys.argv[1]); ds=d.get('deployments') or d
-except Exception:
-    print("⚠️ 无法获取部署列表（检查 vercel CLI 登录）"); raise SystemExit(1)
-ready=[x for x in ds if x.get('state')=='READY' and x.get('target')=='production']
-busy=[x for x in ds if x.get('state') in ('QUEUED','BUILDING','INITIALIZING')]
-if ready:
-    m=ready[0].get('meta') or {}
-    print(f"最新 Ready: {ready[0]['url'].split('-')[1]} commit {m.get('githubCommitSha','')[:7]}")
-for x in busy[:5]:
-    m=x.get('meta') or {}
-    print(f"  {x.get('state'):12s} {m.get('githubCommitSha','')[:7]} {x['url'].split('-')[1]}")
-print("建议: " + ("队列空闲，可以 push" if not busy else "已有构建在跑，攒批等 Ready 再推"))
-PY
+
+SITE="https://www.tradego-fasteners.com"
+
+git fetch -q origin 2>/dev/null || true
+PENDING=$(git rev-list --count origin/cf-pages-preview..origin/main 2>/dev/null || echo "?")
+WORKER=$(git rev-parse --short origin/cf-pages-preview 2>/dev/null || echo "?")
+MAIN=$(git rev-parse --short origin/main 2>/dev/null || echo "?")
+
+echo "仓库: main=${MAIN}  cf-pages-preview=${WORKER}  待发布 commit=${PENDING}"
+
+LAST=$(gh run list --workflow=cf-preview.yml --limit 1 \
+  --json databaseId,status,conclusion,headSha,createdAt \
+  -q '.[0]|"\(.databaseId) \(.status)/\(.conclusion//"-") sha=\(.headSha[0:7]) \(.createdAt)"' 2>/dev/null)
+[ -n "${LAST:-}" ] && echo "最近构建: ${LAST}" || echo "最近构建: 取不到（检查 gh 登录）"
+
+CODE=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$SITE/en/" || echo "000")
+TITLE=$(curl -s -m 20 "$SITE/en/" | grep -o '<title>[^<]*' | head -1 | sed 's/<title>//')
+API=$(curl -sI -m 20 "$SITE/api/steel-prices/" | tr -d '\r' | grep -i '^x-cf-api-local' || true)
+echo "线上: HTTP=${CODE} title=${TITLE:-<无>} ${API:-<无 api 标记>}"
+
+if [ "${PENDING}" = "0" ] && [ "${CODE}" = "200" ] && [ -n "${API:-}" ]; then
+  echo "建议: 线上与 main 一致且健康，可直接发布新内容"
+else
+  echo "建议: 有待发布 commit 或线上异常 → 跑 bash scripts/cf-deploy.sh（只读检查用 --check）"
+fi
