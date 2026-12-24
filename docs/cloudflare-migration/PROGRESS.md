@@ -67,3 +67,34 @@
 1. **Resend 未配**：`RESEND_API_KEY` 在 Vercel 是 sensitive 变量，取不回。当前只发 Telegram，客户侧「已收到询盘」回执与销售邮件暂缺；代码已按 `env.RESEND_API_KEY` 门控，配一个 key 即恢复，无需再改代码。
 2. `email-webhook` / `unsubscribe` / `seo-stats` / `product-upload` 仍 402（站内页面只用到 `seo-stats` 的 /analytics，非关键）。
 3. 三个兄弟站（kk / chinatianmai / oulibang）冻结到 2027-01-22。
+
+
+---
+
+## 2026-12-24T00:16Z 收尾：邮件恢复 + 9 接口全自托管 + KV 去重 + CI 长期 token + oulibang 迁移
+
+### Resend 邮件通路（已恢复并实测）
+- 在 Resend 新建 key「TradeGo CF Worker」（Sending access，限域名 tradego-fasteners.com），先自发一封 `[CF] mail path self-test` 验证可用（Resend 返回 id 且面板 Delivered）。
+- Pages production + preview 均写入 `RESEND_API_KEY`、`UNSUB_SECRET`（沿用 TradeBrain `~/Projects/tradebrain-v2/server/.env` 原值，历史退订链接继续有效）、`UNSUB_FORWARD_TO=unsubscribe@tradego-fasteners.com`；Telegram 与 INQUIRY_EMAIL 保留。
+- 生产实测：`POST /api/inquiry` → `ok:true state:received delivered:true`；`POST /api/email-webhook`（email.received）→ `forwarded:3`（三封转发均被 Resend 接受）；退订用原算法签名 token，GET 200 确认页、POST 200 Unsubscribed、坏 token 400。
+
+### 剩余 4 接口自托管（9/9 完成）
+- `seo-stats` 本地演示数据、`email-webhook` 三收件人转发、`product-upload` 收集回执、`unsubscribe` base64url+HMAC-SHA256(前32hex) 验签、GET 确认页、POST/RFC8058 退订并转发 `UNSUB <addr>`。
+- 只有未知新 /api 路径才回源 legacy Vercel（`x-cf-api-upstream: legacy-vercel`）。
+- `claimInquiry` 增加 INQUIRY_KV：heap → KV `k:<hash>` → 投递后写回 15min TTL；KV namespace `tradego-inquiries`（id 62f6baf46b564837a06e78761643ee69），production/preview 均绑定。本地用两个全新 module 实例 + 共享 KV mock 验证第二实例返回 deduped:true。
+- 部署：预览 CI run 51469146774 成功；生产 run 51469909598 成功（deployment 445e49e6）。生产验证 /en /zh /en/products /en/steel-prices 全 200，/api/seo-stats/ 与 /api/steel-prices/ 200 带 x-cf-api-local: 1。
+- 回滚：Pages 生产回退到上一部署；代码在分支 cf-pages-preview（worker + workflow）。
+
+### CI 长期 token
+- `ci-pages-deploy-2026-12`：Pages Write + Account Settings Read（account scoped）。只授 Pages Write 时 wrangler 报「Failed to automatically retrieve account IDs」，补 Account Settings Read 并在 workflow 显式传 CLOUDFLARE_ACCOUNT_ID 后成功。
+- 两个仓库（tradego-fasteners-v2、oulibang）均已设置 CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets。
+
+### oulibang.com 迁移（已上线）
+- 来源：Vercel 项目 chinatianmai 下的静态站，GitHub ipedmond9951-blip/oulibang main。新增 `.github/workflows/deploy-cf-pages.yml`，Actions 部署到 Pages 项目 `oulibang`。
+- DNS 仍托管 Vercel DNS：www 改真实 CNAME → oulibang.pages.dev，apex 用 ALIAS 同名（Vercel 不允许 apex CNAME）；原记录已备份到 `docs/cloudflare-migration/dns-backup-oulibang/records-before.json`。
+- 外部验收：https://oulibang.com/ 与 https://www.oulibang.com/ 均 200，标题「山东欧利邦新材料有限公司 - 环氧树脂 E-12/604 E-20/601 E-03/609」，产品/新闻/联系方式完整。
+- 另建 CF zone oulibang.com（pending，NS 未切）：仅作可选优化，不影响现状；若日后切换需在阿里云万网登录改 NS，并先核对 CAA/MX。
+
+### 兄弟站现状
+- kk-electric.com 主站正常，不动。
+- chinatianmai.com 为 503 upstream connect error（非 Vercel 402），未定位。
