@@ -1,0 +1,180 @@
+#!/bin/bash
+# cf-deploy.sh — TradeGo 唯一发布入口（Cloudflare Pages，2026-12-23 起）
+#
+# 背景：2026-12-24 站点与 9 个 /api 全部迁到 Cloudflare Pages（项目 tradego-preview），
+# Vercel 只剩域名注册商角色（暂停至 2027-01-22）。原 deploy-flush.sh / vercel-promote.sh /
+# vercel-audit.sh 全部作废；CF Pages 没有每日部署次数上限，不再有预算闸门。
+#
+# 唯一发布路径（写死在这里，别再发明第二条）：
+#   1) 内容/代码提交留在 main
+#   2) 把 origin/main 合进 cf-pages-preview（worker + CI 在这个分支）并 push
+#   3) gh workflow run cf-preview.yml --ref cf-pages-preview -f branch=main
+#   4) 等 run success，再回读线上 title / 接口标记验收
+#
+# 用法：
+#   bash scripts/cf-deploy.sh            # 完整发布（合并+push+dispatch+等结果+验收）
+#   bash scripts/cf-deploy.sh --no-wait  # 触发后不等
+#   bash scripts/cf-deploy.sh --check    # 只做线上只读验收，不发布
+#   bash scripts/cf-deploy.sh --force    # 兼容旧调用方，等同默认（无预算闸门）
+#
+# fail-closed：任何一步读不到/合并冲突/run 失败，都不谎报成功，退出码非 0。
+set -uo pipefail
+
+REPO="${TG_REPO:-$HOME/workspace/tradego-fasteners-v2}"
+WT="${TG_CF_WORKTREE:-$HOME/.cache/tg-cf-deploy}"
+BRANCH_SRC="main"
+BRANCH_WORKER="cf-pages-preview"
+WF_NAME="CF Preview (Pages)"
+WF_FILE="cf-preview.yml"
+SITE="https://www.tradego-fasteners.com"
+LOG_DIR="$REPO/logs"
+LOG="$LOG_DIR/cf-deploy.log"
+mkdir -p "$LOG_DIR"
+
+log() { echo "[$(TZ=Asia/Shanghai date '+%F %T %Z')] $*" | tee -a "$LOG"; }
+die() { log "FATAL: $*"; exit 1; }
+
+CHECK_ONLY=0; NO_WAIT=0; FORCE=0
+for a in "$@"; do
+  case "$a" in
+    --check) CHECK_ONLY=1 ;;
+    --no-wait) NO_WAIT=1 ;;
+    --force) FORCE=1 ;;
+    *) die "未知参数 $a" ;;
+  esac
+done
+MARK_FILE="$REPO/logs/.cf-deploy-last"
+
+verify_live() {
+  local title code hdr
+  code=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$SITE/en/") || true
+  title=$(curl -s -m 20 "$SITE/en/" | grep -o "<title>[^<]*" | head -1)
+  hdr=$(curl -sI -m 20 "$SITE/api/steel-prices/" | tr -d '\r' | grep -i '^x-cf-api-local' || true)
+  log "线上: HTTP=$code title=${title:-<无>} api标记=${hdr:-<无>}"
+  [ "$code" = "200" ] && [ -n "$title" ] && [ -n "$hdr" ] || return 1
+  return 0
+}
+
+if [ "$CHECK_ONLY" = "1" ]; then
+  verify_live || die "线上只读验收未通过"
+  log "只读验收通过"
+  exit 0
+fi
+
+[ -d "$REPO/.git" ] || die "仓库不可达 $REPO"
+command -v gh >/dev/null || die "gh 不可用"
+cd "$REPO" || die "cd 失败"
+
+# 1) 先确保 main 已推到远端（内容源）
+if [ "$(git branch --show-current)" = "$BRANCH_SRC" ]; then
+  if [ -n "$(git status --porcelain --untracked-files=no | head -1)" ]; then
+    log "注意：工作区有未提交改动，本次只发布已提交内容"
+  fi
+  if ! git push origin "$BRANCH_SRC" >>"$LOG" 2>&1; then
+    if git merge-base --is-ancestor HEAD origin/main 2>/dev/null; then
+      log "本地 main 落后于远端，发布以 origin/main 为准（本地可稍后 git pull 对齐）"
+    else
+      log "WARN: 本地 main 有提交但推送失败，发布仍用已推送的 origin/main，请人工检查"
+    fi
+  fi
+fi
+git fetch origin --prune >>"$LOG" 2>&1 || die "git fetch 失败"
+
+# 2) 在独立 worktree 上把 main 合进 worker 分支（不碰当前工作区的脏改动）
+# 若 worker 分支已被别的 worktree 检出（如迁移期遗留的 /private/tmp 目录），直接复用那个路径
+EXISTING_WT=$(git -C "$REPO" worktree list --porcelain | awk -v b="refs/heads/$BRANCH_WORKER" '/^worktree /{p=substr($0,10)} $0=="branch "b{print p}')
+if [ -n "$EXISTING_WT" ] && [ -d "$EXISTING_WT" ]; then
+  WT="$EXISTING_WT"
+  log "复用已存在的 worktree: $WT"
+fi
+if [ ! -d "$WT/.git" ] && [ ! -f "$WT/.git" ]; then
+  mkdir -p "$(dirname "$WT")"
+  git worktree add "$WT" "$BRANCH_WORKER" >>"$LOG" 2>&1 || die "worktree add 失败 ${WT}"
+fi
+git -C "$WT" fetch origin >>"$LOG" 2>&1 || die "worktree fetch 失败"
+git -C "$WT" checkout "$BRANCH_WORKER" >>"$LOG" 2>&1 || die "checkout $BRANCH_WORKER 失败"
+git -C "$WT" reset --hard "origin/$BRANCH_WORKER" >>"$LOG" 2>&1 || die "reset $BRANCH_WORKER 失败"
+
+if ! git -C "$WT" merge --no-edit "origin/$BRANCH_SRC" >>"$LOG" 2>&1; then
+  # 只允许「纯文档/纯本地钩子冲突」自动收敛：冲突文件全在 docs/ 或 .githooks/ 下才取 origin/main 版本
+  # （docs 迁移记录以 main 为准；.githooks 只影响本地推送闸，不影响构建产物）。
+  # 任何代码/内容冲突一律 abort 并 fail-closed，交人工处理。
+  CONFLICTS=$(git -C "$WT" diff --name-only --diff-filter=U)
+  if [ -n "$CONFLICTS" ] && ! printf '%s\n' "$CONFLICTS" | grep -qvE '^(docs/|\.githooks/)'; then
+    log "仅文档冲突，按 main 版本收敛: $(printf '%s ' $CONFLICTS)"
+    for f in $CONFLICTS; do git -C "$WT" checkout --theirs -- "$f" && git -C "$WT" add -- "$f"; done
+    git -C "$WT" commit --no-edit >>"$LOG" 2>&1 || true
+  else
+    git -C "$WT" merge --abort >>"$LOG" 2>&1 || true
+    die "合并 origin/$BRANCH_SRC → $BRANCH_WORKER 冲突 ${CONFLICTS}，已 abort，需人工处理"
+  fi
+fi
+
+BEFORE=$(git -C "$WT" rev-parse "origin/$BRANCH_WORKER")
+AFTER=$(git -C "$WT" rev-parse HEAD)
+if [ "$BEFORE" != "$AFTER" ]; then
+  git -C "$WT" push origin "$BRANCH_WORKER" >>"$LOG" 2>&1 || die "push $BRANCH_WORKER 失败"
+  log "worker 分支已更新 ${BEFORE:0:8} → ${AFTER:0:8}"
+else
+  log "worker 分支无新提交"
+fi
+
+# 幂等闸：launchd 每 30 分钟调本脚本，没有新内容就不该重复构建（避免一天几十次无意义部署）
+LAST=$(cat "$MARK_FILE" 2>/dev/null || echo "")
+if [ "$AFTER" = "$LAST" ] && [ "$FORCE" != "1" ]; then
+  log "该 commit 已发布过 ${AFTER}，跳过 dispatch。需要强制重发用 --force"
+  exit 0
+fi
+
+# 3) 触发生产发布（内容取 main）
+gh workflow run "$WF_FILE" --ref "$BRANCH_WORKER" -f branch=main >>"$LOG" 2>&1 || die "workflow dispatch 失败"
+log "已 dispatch ${WF_NAME}（branch=main）"
+sleep 6
+
+if [ "$NO_WAIT" = "1" ]; then
+  log "已触发，未等待结果（--no-wait）"
+  exit 0
+fi
+
+# 4) 等结果（最多 30 分钟）
+RUN_ID=""
+for _ in $(seq 1 20); do
+  RUN_ID=$(gh run list --workflow "$WF_NAME" --limit 1 --json databaseId,status --jq '.[0].databaseId' 2>/dev/null)
+  [ -n "$RUN_ID" ] && [ "$RUN_ID" != "null" ] && break
+  sleep 6
+done
+[ -n "$RUN_ID" ] || die "拿不到 run id"
+
+for i in $(seq 1 90); do
+  # 同一 sha 可能被重复触发（push 触发 vs dispatch 触发），workflow 有 concurrency cancel-in-progress，
+  # 所以每次都按 head sha 取「最新那次 run」，被取代的 cancelled 不算失败。
+  RID=$(gh run list --workflow "$WF_NAME" --commit "$AFTER" --limit 1 --json databaseId --jq '.[0].databaseId' 2>/dev/null)
+  [ -z "$RID" ] && RID="$RUN_ID"
+  STATE=$(gh run view "$RID" --json status,conclusion --jq '.status+" "+(.conclusion//"")' 2>/dev/null)
+  case "$STATE" in
+    "completed success") log "run $RID success（sha ${AFTER:0:8}）"; RUN_ID="$RID"; break ;;
+    "completed cancelled") log "run $RID 被新 run 取代，继续等最新一次" ;;
+    "completed "*)
+      log "run 失败：$STATE"
+      gh run view "$RID" --log-failed 2>/dev/null | tail -30 | tee -a "$LOG"
+      exit 1 ;;
+  esac
+  [ $((i % 10)) -eq 0 ] && log "等待中… run=$RID state=$STATE"
+  sleep 20
+done
+[ "${STATE:-}" = "completed success" ] || die "等待超时，run=$RUN_ID state=${STATE:-unknown}"
+
+# 5) 验收
+sleep 5
+verify_live || die "部署完成但线上验收未通过"
+echo "$AFTER" > "$MARK_FILE"
+log "发布完成并验收通过（记录 ${AFTER}）"
+
+# 6) 上线后通知 Bing/Yandex（IndexNow）
+# 2026-12-24：原来由 deploy-flush.sh 在推送后后台调用；deploy-flush 已随 Vercel 退役，
+# 改挂到这里，否则新文章只能等自然重抓（GEO 靠 Bing 索引，不能断）。
+if [ -x "$REPO/scripts/indexnow-auto.sh" ]; then
+  nohup bash "$REPO/scripts/indexnow-auto.sh" >>"$REPO/logs/indexnow-auto.log" 2>&1 &
+  log "已后台触发 IndexNow 提交（见 logs/indexnow-auto.log）"
+fi
+
