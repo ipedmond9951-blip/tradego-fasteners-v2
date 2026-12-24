@@ -48,18 +48,8 @@ if [ -x "$ROOT/scripts/vercel-guard.sh" ]; then
     fi
 fi
 
-# 2026-11-25: 直推也要过部署预算闸门（只读校验，不计数）。
-# 之前只有 deploy-flush 内部查预算，脚本里裸的 git push 可以随便多推 —— 当天因此跑了 7 次构建。
-# 想明确强行推送：DEPLOY_FORCE=1 git push / DEPLOY_SKIP_BUDGET=1 git push
-if [ "${DEPLOY_SKIP_BUDGET:-0}" != "1" ] && [ "${DEPLOY_PUSHLESS:-0}" != "1" ] && [ -f "$ROOT/scripts/deploy-budget.sh" ]; then
-    # 注意：必须剔除继承来的 DEPLOY_FORCE，否则 deploy-budget.sh 自己会跳过检查（这就是漏洞根源）
-    if ! env -u DEPLOY_FORCE DEPLOY_BUDGET_READONLY=1 bash "$ROOT/scripts/deploy-budget.sh" >&2; then
-        echo "⛔ 当日部署预算已用完，本次 push 被拦住。"
-        echo "   合并提交等下一个窗口，或确认要烧额度时：DEPLOY_FORCE=1 git push"
-        exit 1
-    fi
-fi
-
+# 2026-12-24 Cloudflare 迁移：Vercel 部署预算闸已删除（CF Pages 无每日次数上限，
+# 生产发布 = push main 后 dispatch cf-preview.yml(branch=main)，见 docs/cloudflare-migration/HANDOVER-FOR-AGENTS.md §2）。
 # FAQ 伪翻译归一化（不阻断）：把"非英文语种=英文原文"的副本清掉，再查泄漏
 if [ -f "$ROOT/scripts/normalize-faq-i18n.py" ]; then
     CHANGED=$(git diff --name-only "$(git merge-base HEAD origin/main 2>/dev/null || echo HEAD)" HEAD -- content/articles 2>/dev/null | sed "s|^|$ROOT/|" | paste -sd, -)
@@ -95,33 +85,5 @@ if [ -f "$ROOT/scripts/check-body-len.py" ]; then
     echo "ℹ️  ${SL}（python3 scripts/check-body-len.py 看明细）"
 fi
 
-# 预算已过：显式 DEPLOY_FORCE=1 时不再因"队列忙"拦下（沿用原语义）
-[ "$FORCE" = "1" ] && exit 0
-
-while read -r local_ref local_sha remote_ref remote_sha; do
-    [ "$remote_ref" = "refs/heads/main" ] || continue
-    [ "$local_sha" = "0000000000000000000000000000000000000000" ] && continue
-
-    OUT=$(npx --yes vercel ls tradego-fasteners --json 2>/dev/null)
-    STATE=$(printf '%s' "$OUT" | python3 -c '
-import sys, json
-try:
-    d = json.load(sys.stdin); ds = d.get("deployments") or d
-except Exception:
-    print("unknown"); raise SystemExit
-busy = [x for x in ds if x.get("state") in ("QUEUED", "BUILDING", "INITIALIZING")]
-for x in busy[:3]:
-    m = x.get("meta") or {}
-    print("busy", x.get("state"), m.get("githubCommitSha", "")[:7])
-' 2>/dev/null)
-
-    if printf '%s' "$STATE" | grep -q '^busy'; then
-        echo "──────────────────────────────────────────────"
-        echo "⛔ 构建队列还没空，这次 push 先攒着："
-        printf '%s\n' "$STATE" | sed 's/^/   /'
-        echo "   等最新一次 Ready 后再推；确需立即部署用：DEPLOY_FORCE=1 git push"
-        echo "──────────────────────────────────────────────"
-        exit 1
-    fi
-done
+# 2026-12-24：原「Vercel 构建队列还空不空」检查已删除（npx vercel 不可用 + Vercel 已暂停）。
 exit 0
