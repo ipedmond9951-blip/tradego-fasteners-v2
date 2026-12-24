@@ -87,6 +87,11 @@ openssl s_client -connect www.tradego-fasteners.com:443 -servername www.tradego-
 6. ~~`cf-deploy.sh` 并跑会互踢 push；等 run 时对 cancelled run 空转 30 分钟误报失败~~ **已修复（2026-12-24，commit `12f3dd874` / `5378fc11c`）**：脚本开头有 mkdir 单实例锁（陈旧锁按 pid 自动接管），push 被拒会按最新远端重算重试一次；等待阶段改为在该 sha 的全部 run 里挑第一条非 `cancelled` 的。并发/重复派单不再是故障来源。
 7. `/api/email-webhook` 非法 JSON 已由 500 改为 400（commit `2b9aa49ca`）；Resend 正常事件路径不变。
 
+8. **根路径与双斜杠（2026-12-24 已修）**：`/` 一跳 308 直达 `/en/`（旧表 `/en` 少尾斜杠导致两跳）；路径含 `//` 时 worker 先 301 归一，`//en/` 不再落 404。改 redirects 表后须重跑 `node --experimental-strip-types scripts/cf-gen-redirects.mjs` 并更新 `cf-worker/.nextconfig.sha256`。
+9. **发布等待遇到「全 cancelled」**：若某 sha 的全部 run 都被 concurrency 取消（说明之后又有新提交），脚本 3 次确认后快速失败并报出远端新 sha，重跑 `cf-deploy.sh` 即可，不会再空转 30 分钟。
+10. **Vercel 时代脚本仍在 `scripts/`**（`vercel-*.sh|py`、`deploy-ledger.py`、`_vercel-deploy-error.sh` 等 20+ 个）：launchd 任务已全部 `.disabled`，cf-deploy/巡检均不引用，生产零依赖；如需清理按清单整体归档，别单独删 `_prev-prod-sha.py` 的依赖。
+11. **冷邮追踪未启用**：`PUBLIC_URL=http://localhost:3000` → `getPublicBaseUrl()` 返回 null，`/api/marketing/track/*` 从未被注入过邮件，404 不影响在发邮件；要开追踪需改 `tradebrain-v2/server/.env` 的 `PUBLIC_URL`，属外发邮件内容变更，需 Edmond 批准。
+
 ---
 
 ## 6. 明确不做 / 不做主的事

@@ -178,3 +178,13 @@
 3. **`/blog/*` 301（worker）**：旧行为 `/blog/x` 无语言前缀 → geo 302 成 `/en/blog/x` → 404。worker 里加一条前置规则：`/blog/*` 与 `/<lang>/blog/*` → **301** 到同语言的 `/<lang>/industry/`。commit `61c68c98a`。实测 `/blog/`、`/blog/old-post/`、`/en/blog/old/` → 301 `/en/industry/`；`/de/blog/alt/` → 301 `/de/industry/`；`/zh/blog/` → 301 `/zh/industry/`。
 
 发布后复验：`/en/ /zh/ /en/products/` 200；文章页 CTA 真渲染（`For supply of <a href="/en/products/self-drilling-screws/">…`）；德语文章里 `/de/products/*` 链接全部为真实路径；`cf-deploy` 等待阶段正确识别 success（换锁+换 run 选择的本次实战验证）。
+
+## 2026-12-24 11:15–11:40 CST ｜ 迁移遗留逐项清理（根路径/双斜杠/发布等待）
+
+按 Edmond「CF 迁移遗留问题逐项处理」逐条过，能修的都修完并上线（生产 run `51500319096` success，worker sha `2d81597e8`）。
+
+1. **根路径多一跳（已修）**：`/` 之前 308 → `/en`（少尾斜杠）→ 再 308 → `/en/`。原因是 `cf-worker/_redirects.generated.js` 里的 `["^/$","/en",308]` 是旧配置生成物，而 `next.config.ts` 早已改成 `destination: '/en/'`。按文档跑 `node --experimental-strip-types scripts/cf-gen-redirects.mjs` 重新生成（仅 1 处差异：`/en` → `/en/`），并更新 `cf-worker/.nextconfig.sha256`。现在 `https://www.tradego-fasteners.com/` 一跳 308 直达 `/en/`，apex `/` 同样一跳。
+2. **双斜杠白送死链（已修）**：`//en/` 之前被 geo 规则拼成 `/en//en/` → 404。worker 顶部加归一：路径含 `//` 时 301 收成单斜杠。实测 `//en/`、`//`、`/en//`、`/en//products/` 全部 301 到正确地址，不再产生 404。
+3. **等 run 卡死 30 分钟（已修）**：11:13 那次发布，该 sha 的两个 run 都被 concurrency 取消，脚本按「全被取消就退回最新一条」的分支一直刷 `run=null`，实测空转 15 分钟直到人工杀进程。改为：连续 3 次确认「该 sha 的 run 全被取消」就快速失败，并打出远端新 sha 让调用方重跑（`scripts/cf-deploy.sh`，备份 `scripts/cf-deploy.sh.bak-20261224-cancelwait`）。
+4. **复核既有项，均在位**：`/api/product-upload` 非 multipart → 400 `Expected multipart/form-data`；`/api/email-webhook` 坏 JSON → 400；`/blog/*` 与 `/<lang>/blog/*` → 301 同语言 `/industry/`；9 个 /api 全带 `x-cf-api-local: 1`。
+5. **记录在案、暂不动**：① `/no-such-path/` 走 geo 302 → `/<lang>/no-such-path/` → 404（语言跳转的固有行为，非随机错误）；② 仓库里 20+ 个 `scripts/vercel-*.sh|py`、`deploy-ledger.py` 等 Vercel 时代脚本仍在原处，launchd 已全部 `.disabled`，无生产依赖，属清理项不是故障；③ 冷邮追踪 `PUBLIC_URL=http://localhost:3000` 导致 `getPublicBaseUrl()` 返回 null（追踪像素从未注入），改它会动到外发邮件内容，等 Edmond 拍板。
