@@ -180,23 +180,33 @@ done
 [ -n "$RUN_ID" ] || die "拿不到 run id"
 
 for i in $(seq 1 90); do
-  # 同一 sha 可能被重复触发（push 触发 vs dispatch 触发），workflow 有 concurrency cancel-in-progress，
-  # 所以每次都按 head sha 取「最新那次 run」，被取代的 cancelled 不算失败。
-  RID=$(gh run list --workflow "$WF_NAME" --commit "$AFTER" --limit 1 --json databaseId --jq '.[0].databaseId' 2>/dev/null)
-  [ -z "$RID" ] && RID="$RUN_ID"
-  STATE=$(gh run view "$RID" --json status,conclusion --jq '.status+" "+(.conclusion//"")' 2>/dev/null)
+  # 同一 sha 可能被重复触发（push 触发 vs dispatch 触发），workflow 有 concurrency cancel-in-progress。
+  # 2026-12-24 修：gh run list --commit 有时先返回被取代的 cancelled run，旧逻辑会一直对着那一行空转
+  # （今天实测 51491922425 已 success，脚本还在刷 51491921743 cancelled 直到 30 分钟超时）。
+  # 现在直接在「该 sha 的 run 列表」里挑第一条没被 cancelled 的；全被取消时退回最新一条。
+  INFO=$(gh run list --workflow "$WF_NAME" --commit "$AFTER" --limit 20 \
+    --json databaseId,status,conclusion \
+    --jq '[.[]|select(.conclusion!="cancelled")]|.[0]|"\(.databaseId) \(.status) \(.conclusion//"")"' 2>/dev/null)
+  RID=""; STATE=""
+  if [ -n "$INFO" ] && [ "$INFO" != "null" ]; then
+    RID=$(echo "$INFO" | awk '{print $1}'); STATE=$(echo "$INFO" | cut -d' ' -f2-)
+  else
+    RID=$(gh run list --workflow "$WF_NAME" --commit "$AFTER" --limit 1 --json databaseId --jq '.[0].databaseId' 2>/dev/null)
+    [ -z "$RID" ] && RID="$RUN_ID"
+    STATE=$(gh run view "$RID" --json status,conclusion --jq '.status+" "+(.conclusion//"")' 2>/dev/null)
+  fi
   case "$STATE" in
     "completed success") log "run $RID success（sha ${AFTER:0:8}）"; RUN_ID="$RID"; break ;;
-    "completed cancelled") log "run $RID 被新 run 取代，继续等最新一次" ;;
+    "completed cancelled") log "该 sha 只有被取代的 run（$RID），等最新一次出现" ;;
     "completed "*)
       log "run 失败：$STATE"
       gh run view "$RID" --log-failed 2>/dev/null | tail -30 | tee -a "$LOG"
       exit 1 ;;
   esac
-  [ $((i % 10)) -eq 0 ] && log "等待中… run=$RID state=$STATE"
+  [ $((i % 10)) -eq 0 ] && log "等待中… run=${RID:-未知} state=${STATE:-无}"
   sleep 20
 done
-[ "${STATE:-}" = "completed success" ] || die "等待超时，run=$RUN_ID state=${STATE:-unknown}"
+[ "${STATE:-}" = "completed success" ] || die "等待超时，run=${RUN_ID:-未知} state=${STATE:-unknown}"
 
 # 5) 验收
 sleep 5
