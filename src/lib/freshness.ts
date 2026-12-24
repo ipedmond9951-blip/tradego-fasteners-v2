@@ -50,7 +50,9 @@ export function resolveArticleDates(
 ): { published: string; modified: string } {
   const fresh = getFreshness(slug)
   const published = fresh?.published || rawPublished
-  let modified = fresh?.modified || rawModified || published
+  // 取缓存与 JSON updated 较晚者，保证本地更新但未重建 freshness.json 时 dateModified 不滞后
+  const candidates = [fresh?.modified, rawModified].filter((d): d is string => Boolean(d)).sort()
+  let modified = candidates[candidates.length - 1] || published
   if (modified < published) modified = published
   return { published, modified }
 }

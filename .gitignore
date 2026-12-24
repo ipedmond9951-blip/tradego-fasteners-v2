@@ -94,3 +94,5 @@ public/sitemap-*.xml
 
 # CF 导出时临时挪走的 api/proxy
 .cf-disabled/
+# 本地备份目录（1.2G+，仅留本机）
+/backups/

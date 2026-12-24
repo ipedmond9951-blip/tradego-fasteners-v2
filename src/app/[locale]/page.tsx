@@ -22,6 +22,7 @@ import { productNames, productDescriptions, pick as pickPd } from '@/lib/product
 import { featuredSlugs } from '@/lib/productCategories'
 import { allProducts } from '@/lib/products'
 import { getFaq } from '@/lib/faqI18n'
+import { clampDescription } from '@/lib/seo'
 
 // 首页：canonical 必须按语种自指，否则 9 个非英语首页被 /en 吸收
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -57,7 +58,7 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
       item: {
         '@type': 'Product',
         name: pickPd(productNames[product.slug], locale),
-        description: pickPd(productDescriptions[product.slug], locale),
+        description: clampDescription(pickPd(productDescriptions[product.slug], locale), 90),
         url: `${site}/${locale}/products/${product.slug}/`,
         brand: { '@type': 'Brand', name: 'TradeGo' },
         // 2026-11-26 GSC「产品摘要缺 offers/review/aggregateRating」修复：
@@ -138,7 +139,7 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
         <div className="max-w-3xl mx-auto py-4">
           <ShareButtons 
             label={t(locale, 'industry.share')}
-            url={`https://www.tradego-fasteners.com/${locale}`}
+            url={`https://www.tradego-fasteners.com/${locale}/`}
             title={pick(shareCopy.title, locale)}
             description={pick(shareCopy.desc, locale)}
           />
@@ -154,7 +155,7 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-6">Fastener Applications & Industries</h2>
-          <p className="text-gray-600 text-center max-w-3xl mx-auto mb-10 text-sm md:text-base">Our fasteners serve African construction and industrial projects. From residential buildings to commercial developments, TradeGo delivers Made to SABS 1195 / DIN / ISO quality at mill-level prices with sea freight to Africa.</p>
+          <p className="text-gray-600 text-center max-w-3xl mx-auto mb-10 text-sm md:text-base">Our fasteners serve African construction and industrial projects. From residential buildings to commercial developments, TradeGo supplies fasteners for projects across the region with sea freight options.</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white rounded-xl p-6 shadow-sm">
               <h3 className="font-bold text-primary-900 mb-2">🏗️ Construction & Building</h3>
@@ -168,7 +169,7 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
             </div>
             <div className="bg-white rounded-xl p-6 shadow-sm">
               <h3 className="font-bold text-primary-900 mb-2">🏠 Roofing & Cladding</h3>
-              <p className="text-gray-600 text-sm">IBR nails with umbrella heads for corrugated roofing, self-drilling screws with EPDM washers for waterproof metal roof installations. SABS 1195 compliant for African market requirements.</p>
+              <p className="text-gray-600 text-sm">IBR nails with umbrella heads for corrugated roofing, self-drilling screws with EPDM washers for metal roof installations.</p>
               <a href={`/${locale}/industry/ibr-roofing-nails-installation-guide/`} className="text-primary-600 hover:underline text-sm mt-2 inline-block">→ Learn more: IBR Roofing Installation</a>
             </div>
           </div>
@@ -179,7 +180,7 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
       <section className="py-12 md:py-16">
         <div className="container mx-auto px-4 sm:px-6 max-w-5xl">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-6">Complete Fastener Technical Guide</h2>
-          <p className="text-gray-600 text-center mb-12 text-sm md:text-base">Expert reference for selecting the right fasteners for your application. Understand specifications, standards, and best practices from our 20+ years of Africa-focused manufacturing experience.</p>
+          <p className="text-gray-600 text-center mb-12 text-sm md:text-base">Expert reference for selecting the right fasteners for your application. Understand specifications, standards, and best practices (factory manufacturing since 2004; export entity established 2022).</p>
 
           {/* Drywall Screws Guide */}
           <div className="mb-10">
@@ -261,7 +262,7 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
           <div className="mb-10">
             <h3 className="text-xl md:text-2xl font-bold text-primary-900 mb-4">IBR Nails: Roofing Fasteners for Corrugated Steel</h3>
             <p className="text-gray-700 mb-4 text-sm md:text-base leading-relaxed">
-              IBR (Inverted Box Rib) nails are specialized roofing fasteners designed for securing corrugated steel roofing sheets to wooden or steel purlins. The distinctive umbrella head (also called dome head or button head) provides large bearing surface that prevents the nail from pulling through the roofing sheet. TradeGo&apos;s IBR nails are SABS 1195 compliant, meeting South African Bureau of Standards requirements essential for the African construction market. <a href={`/${locale}/industry/ibr-roofing-nails-installation-guide/`} className="text-primary-600 hover:underline">See our detailed IBR roofing installation guide</a> for best practices.
+              IBR (Inverted Box Rib) nails are specialized roofing fasteners designed for securing corrugated steel roofing sheets to wooden or steel purlins. The distinctive umbrella head (also called dome head or button head) provides a broad bearing surface on the roofing sheet. <a href={`/${locale}/industry/ibr-roofing-nails-installation-guide/`} className="text-primary-600 hover:underline">See our detailed IBR roofing installation guide</a> for best practices.
             </p>
             <div className="bg-primary-50 rounded-lg p-4 md:p-6 mb-4">
               <h4 className="font-semibold text-primary-900 mb-3">IBR Nail Specifications</h4>
@@ -270,7 +271,6 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
                 <div><strong>Length:</strong> 30mm to 100mm</div>
                 <div><strong>Head Diameter:</strong> 10mm to 14mm (umbrella/dome)</div>
                 <div><strong>Shank Types:</strong> Smooth, ring shank, screw shank</div>
-                <div><strong>Standard:</strong> SABS 1195, ISO 1052</div>
                 <div><strong>Finish:</strong> Hot-dip galvanized (HDG), sherardized</div>
               </div>
             </div>

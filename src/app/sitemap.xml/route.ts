@@ -5,8 +5,8 @@
 // 改为 route handler + force-static: 构建时就生成一份静态 XML, 之后由 CDN 直接返回,
 // 内容仍是同一份逻辑(文章/产品/标准/市场/分类页全量), SEO 侧零损失。
 import { locales } from '@/i18n'
-import { getIndexableSlugs, getAllArticles, isIndexableForLocale } from '@/lib/articles'
-import { getFreshness } from '@/lib/freshness'
+import { getIndexableSlugs, getAllArticles, indexableLocales, isIndexableForLocale } from '@/lib/articles'
+import { resolveArticleDates } from '@/lib/freshness'
 import { allProducts } from '@/lib/products'
 import { markets } from '@/lib/markets'
 import { standardEntries } from '@/lib/standards'
@@ -16,20 +16,32 @@ export const revalidate = false
 
 const BASE_URL = 'https://www.tradego-fasteners.com'
 
+interface AlternateLink {
+  hreflang: string
+  href: string
+}
+
 interface Entry {
   url: string
   lastModified?: string
   changeFrequency: string
   priority: number
+  alternates?: AlternateLink[]
+}
+
+function buildAllLocaleAlternates(buildPath: (loc: string) => string): AlternateLink[] {
+  return [
+    { hreflang: 'x-default', href: `${BASE_URL}${buildPath('en')}` },
+    ...locales.map((l) => ({ hreflang: l, href: `${BASE_URL}${buildPath(l)}` })),
+  ]
 }
 
 function buildEntries(): Entry[] {
-  // 与两页正文公开的最后更新日一致。其他静态页没有维护更新日。
+  // 与两页正文公开的最后更新日一致。其他静态页没有维护更新日，不编造假日期。
   const staticDates: Record<string, string> = {
     '/terms': '2026-01-15',
     '/privacy-policy': '2026-01-15',
   }
-  const now = new Date().toISOString() // 仅保留文章原有的末级回退
 
   const staticPages = ['', '/contact', '/about', '/products', '/industry', '/faq', '/steel-prices', '/zimbabwe-fasteners-wholesale', '/privacy-policy', '/terms']
   const enOnlyPages = new Set(['/steel-prices', '/zimbabwe-fasteners-wholesale'])
@@ -44,6 +56,24 @@ function buildEntries(): Entry[] {
 
   const entries: Entry[] = []
 
+  // 预计算各文章的可索引语种与 alternate 组（与页面 <link rel="alternate" hreflang> 同源）
+  const articleAlts = new Map<string, AlternateLink[]>()
+  for (const slug of articleSlugs) {
+    const article = articleBySlug.get(slug)
+    if (!article) continue
+    const ok = indexableLocales(article, locales)
+    if (ok.length < 2) continue
+    const encodedSlug = encodeURIComponent(slug)
+    const alts: AlternateLink[] = []
+    if (ok.includes('en')) {
+      alts.push({ hreflang: 'x-default', href: `${BASE_URL}/en/industry/${encodedSlug}/` })
+    }
+    for (const l of ok) {
+      alts.push({ hreflang: l, href: `${BASE_URL}/${l}/industry/${encodedSlug}/` })
+    }
+    articleAlts.set(slug, alts)
+  }
+
   for (const locale of locales) {
     for (const page of staticPages) {
       if (locale !== 'en' && enOnlyPages.has(page)) continue
@@ -53,6 +83,9 @@ function buildEntries(): Entry[] {
         lastModified: staticDates[page],
         changeFrequency: page === '' ? 'weekly' : 'monthly',
         priority: page === '' ? 1 : page === '/products' ? 1.0 : 0.7,
+        alternates: enOnlyPages.has(page)
+          ? undefined
+          : buildAllLocaleAlternates((l) => (page === '' ? `/${l}/` : `/${l}${page}/`)),
       })
     }
 
@@ -61,23 +94,25 @@ function buildEntries(): Entry[] {
         url: `${BASE_URL}/${locale}/products/${product.slug}/`,
         changeFrequency: 'monthly',
         priority: 0.9,
+        alternates: buildAllLocaleAlternates((l) => `/${l}/products/${product.slug}/`),
       })
     }
 
     for (const slug of articleSlugs) {
-      // 与页面 robots 同源判据：薄稿 / 该语种空壳一律不进 sitemap（页面同时 noindex），
-      // 避免薄内容占抓取预算，也避免 sitemap 与 hreflang 互相打架（2026-12-02 统一）
+      // 与页面 robots 同源判据：薄稿 / 该语种空壳一律不进 sitemap（页面同时 noindex）
       const article = articleBySlug.get(slug)
       if (article && !isIndexableForLocale(article, locale)) continue
       const encodedSlug = encodeURIComponent(slug)
-      // 文章 lastmod 用真实更新日（freshness 缓存，git 最后提交与 JSON 字段取较晚者）；
-      // 不再用构建时间戳冒充。缓存缺失时回退文章 JSON 日期，最后才退到构建日。
-      const articleDate = getFreshness(slug)?.modified || article?.updated || article?.date || now.slice(0, 10)
+      // 文章 lastmod 与页面 schema 同源（resolveArticleDates）
+      const articleDate = article
+        ? resolveArticleDates(slug, article.date, article.updated).modified
+        : undefined
       entries.push({
         url: `${BASE_URL}/${locale}/industry/${encodedSlug}/`,
         lastModified: articleDate,
         changeFrequency: 'monthly',
         priority: 0.8,
+        alternates: articleAlts.get(slug),
       })
     }
 
@@ -85,6 +120,7 @@ function buildEntries(): Entry[] {
       url: `${BASE_URL}/${locale}/markets/`,
       changeFrequency: 'monthly',
       priority: 0.8,
+      alternates: buildAllLocaleAlternates((l) => `/${l}/markets/`),
     })
     for (const m of markets) {
       if (m.slug === 'zimbabwe') continue
@@ -92,6 +128,7 @@ function buildEntries(): Entry[] {
         url: `${BASE_URL}/${locale}/markets/${m.slug}/`,
         changeFrequency: 'monthly',
         priority: 0.8,
+        alternates: buildAllLocaleAlternates((l) => `/${l}/markets/${m.slug}/`),
       })
     }
 
@@ -99,8 +136,9 @@ function buildEntries(): Entry[] {
       url: `${BASE_URL}/${locale}/standards/`,
       changeFrequency: 'monthly',
       priority: 0.8,
+      alternates: buildAllLocaleAlternates((l) => `/${l}/standards/`),
     })
-    // 2026-12-03: 贝拉走廊港页为英文独占（其余语种 301 到 /en/），只在 en 下声明，避免 hreflang 自相矛盾
+    // 2026-12-03: 贝拉走廊港页为英文独占（其余语种 301 到 /en/），只在 en 下声明且不伪造多语 alternate
     if (locale === 'en') {
       entries.push({
         url: `${BASE_URL}/en/ports/beira/`,
@@ -113,14 +151,17 @@ function buildEntries(): Entry[] {
         url: `${BASE_URL}/${locale}/standards/${std.slug}/`,
         changeFrequency: 'monthly',
         priority: 0.8,
+        alternates: buildAllLocaleAlternates((l) => `/${l}/standards/${std.slug}/`),
       })
     }
 
     for (const cat of categorySlugs) {
+      const encodedCat = encodeURIComponent(cat)
       entries.push({
-        url: `${BASE_URL}/${locale}/industry/category/${encodeURIComponent(cat)}/`,
+        url: `${BASE_URL}/${locale}/industry/category/${encodedCat}/`,
         changeFrequency: 'weekly',
         priority: 0.7,
+        alternates: buildAllLocaleAlternates((l) => `/${l}/industry/category/${encodedCat}/`),
       })
     }
   }
@@ -134,13 +175,17 @@ const xmlEscape = (s: string) =>
 export async function GET() {
   const entries = buildEntries()
   const body = entries
-    .map(
-      (e) =>
-        `  <url>\n    <loc>${xmlEscape(e.url)}</loc>${e.lastModified ? `\n    <lastmod>${xmlEscape(e.lastModified)}</lastmod>` : ''}\n    <changefreq>${e.changeFrequency}</changefreq>\n    <priority>${e.priority.toFixed(1)}</priority>\n  </url>`
-    )
+    .map((e) => {
+      const altXml = e.alternates
+        ? e.alternates
+            .map((a) => `\n    <xhtml:link rel="alternate" hreflang="${xmlEscape(a.hreflang)}" href="${xmlEscape(a.href)}" />`)
+            .join('')
+        : ''
+      return `  <url>\n    <loc>${xmlEscape(e.url)}</loc>${e.lastModified ? `\n    <lastmod>${xmlEscape(e.lastModified)}</lastmod>` : ''}\n    <changefreq>${e.changeFrequency}</changefreq>\n    <priority>${e.priority.toFixed(1)}</priority>${altXml}\n  </url>`
+    })
     .join('\n')
 
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${body}\n</urlset>\n`
 
   return new Response(xml, {
     headers: {

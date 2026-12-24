@@ -485,22 +485,14 @@ git commit -m "feat(seo): [AI-pipeline $TODAY] $SLUG (score $SCORE)" 2>&1 | tail
 log "📤 Pushing to main..."
 bash "$PROJECT_DIR/scripts/deploy-flush.sh" 2>&1 | tail -3
 
-log "🚀 Deploying to Vercel..."
-DEPLOY_OUT=$(timeout 180 bash "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/_deny-direct-deploy.sh" --yes --force 2>&1 | tail -5)
-echo "$DEPLOY_OUT"
-
-# 提取部署 URL
-DEPLOY_URL=$(echo "$DEPLOY_OUT" | grep -oE 'https://tradego-fasteners-[a-z0-9]+-ipedmond9951-8331s-projects\.vercel\.app' | head -1)
-
-if [ -n "$DEPLOY_URL" ]; then
-    log "🔗 Aliasing $DEPLOY_URL to www..."
-    npx vercel alias set "$DEPLOY_URL" www.tradego-fasteners.com 2>&1 | tail -2
-    
-    # 验证
-    sleep 30
-    HTTP_CODE=$(curl -sL --max-time 15 -o /dev/null -w "%{http_code}" "https://www.tradego-fasteners.com/en/industry/${SLUG}")
-    log "✅ Verification: HTTP $HTTP_CODE for /en/industry/${SLUG}"
+log "🚀 发布到 Cloudflare Pages（唯一入口 cf-deploy.sh：合同分支→dispatch→等 success→线上验收）..."
+if ! bash "$PROJECT_DIR/scripts/cf-deploy.sh" 2>&1 | tail -6; then
+    log "❌ CF 发布失败，见 logs/cf-deploy.log"
+    exit 1
 fi
+
+HTTP_CODE=$(curl -sL --max-time 20 -o /dev/null -w "%{http_code}" "https://www.tradego-fasteners.com/en/industry/${SLUG}")
+log "✅ Verification: HTTP $HTTP_CODE for /en/industry/${SLUG}"
 
 # 更新 state
 python3 << PYEOF

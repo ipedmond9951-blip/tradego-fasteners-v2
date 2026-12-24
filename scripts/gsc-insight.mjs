@@ -1,11 +1,10 @@
 // GSC 周报：总量 / 页面类型 / 语种 / 零点击 / 机会词
 // 用法: node scripts/gsc-insight.mjs [天数，默认31]
-import { GoogleAuth } from 'google-auth-library';
+import { getAccessToken } from './lib/gsc-token.mjs';
 
 const days = Number(process.argv[2] || 31);
 const SITE = 'sc-domain:tradego-fasteners.com';
-const auth = new GoogleAuth({ keyFile: '/Users/zhangming/.env/tradebrain-ga4.json', scopes: ['https://www.googleapis.com/auth/webmasters.readonly'] });
-const token = (await (await auth.getClient()).getAccessToken()).token;
+const token = await getAccessToken();
 const H = { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' };
 const end = new Date(Date.now() - 3 * 86400000).toISOString().slice(0, 10);
 const start = new Date(Date.now() - (days + 3) * 86400000).toISOString().slice(0, 10);

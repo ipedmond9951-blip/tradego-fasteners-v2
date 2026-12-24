@@ -7,9 +7,9 @@ import { phrase } from '@/lib/productPhrases'
 import { allProducts } from '@/lib/products'
 import { productGeoCopy } from '@/lib/productGeoCopy'
 import { productNames, productDescriptions, uiLabels, specLabels, pick } from '@/lib/productI18n'
-import { clampDescription, composeTitle } from '@/lib/seo'
+import { clampDescription, composeTitle, ogLocaleOf } from '@/lib/seo'
 import { getArticleBySlug, getArticleTitle } from '@/lib/articles'
-import { productGuides } from '@/lib/productGuides'
+import { productGuides, productExtraGuides } from '@/lib/productGuides'
 import { siblingsOf, categoryOf } from '@/lib/productCategories'
 import ProductBuyingNotes from '@/components/ProductBuyingNotes'
 import QuoteForm from '@/components/QuoteForm'
@@ -47,9 +47,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   // 浪费一半 SERP 展示位，体检里 79 个中文产品页被判 title-short），阿语/葡语又常拼到 70+ 被截。
   // composeTitle 会按宽度决定保留限定词还是放弃、太短时补一个本地化补位词。
   const filler: Record<string, string> = {
-    en: 'Factory Direct', zh: '厂家直供', es: 'Fábrica directa', fr: 'Direct usine',
-    pt: 'Direto da fábrica', ar: 'من المصنع مباشرة', ru: 'От завода', ja: '工場直送',
-    de: 'Direkt ab Werk', hi: 'सीधे फ़ैक्टरी से',
+    en: 'B2B Export Supply', zh: '出口批发供应', es: 'Suministro B2B', fr: 'Fourniture B2B',
+    pt: 'Fornecimento B2B', ar: 'توريد جملة B2B', ru: 'Оптовые поставки', ja: 'B2B 輸出供給',
+    de: 'B2B-Großhandel', hi: 'B2B थोक आपूर्ति',
   }
   const title = geoSeo?.h1
     ? composeTitle({ core: geoSeo.h1, brand: 'TradeGo', filler: filler[locale] })
@@ -70,6 +70,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     openGraph: {
       title,
       description,
+      locale: ogLocaleOf(locale),
       url: canonical,
       type: 'website',
       images: [{ url: `${SITE_URL}${product.image}`, width: 1200, height: 900, alt: name }],
@@ -113,7 +114,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     .filter((p): p is (typeof allProducts)[number] => Boolean(p))
   const category = categoryOf(slug)
   const specs = Object.entries(product.specs)
-  const moq = product.specs.minOrder || (product.slug === 'ibr-nails' || product.slug === 'drywall-screws' ? '100 kg' : '500 pcs')
+  // P0-3: MOQ 严格取自 products.ts 唯一事实源，缺失时不编造兜底值（避免与 FAQ 口径冲突）
+  const moq = product.specs.minOrder || null
 
   // 2026-12-03 P1: "Where this ships" 反向内链目标 —— 仅 en 渲染，按分类分桶，数据来自本页已有 category/slug
   // 注：任务书原文给的 roofing/IBR/drywall 分桶第三个目的地是 /en/markets/malawi/，
@@ -143,9 +145,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   })()
   // 2026-12-03: 同品类兄弟产品的攻略文章也一起链出来（原来只链 1 篇，产品页几乎无出站语义关联）。
   // 数据源复用 productGuides，不新增维护成本；按品类兄弟顺序取，去重后最多 4 篇。
-  const relatedGuides = Array.from(new Set(
-    [slug, ...siblingsOf(slug, 8)].map(s => productGuides[s]).filter((g): g is string => Boolean(g))
-  )).map(g => {
+  // P1-4: 优先使用本产品主指南 + 高相关固定指南（2–3 篇），不足再用同品类兄弟指南补齐，去重后最多 4 篇。
+  const relatedGuides = Array.from(new Set([
+    ...(productGuides[slug] ? [productGuides[slug]] : []),
+    ...(productExtraGuides[slug] || []),
+    ...siblingsOf(slug, 8).map(s => productGuides[s]).filter((g): g is string => Boolean(g)),
+  ])).map(g => {
     const a = getArticleBySlug(g)
     return a ? { slug: g, title: getArticleTitle(a, locale) } : null
   }).filter((g): g is { slug: string, title: string } => Boolean(g)).slice(0, 4)
@@ -183,7 +188,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       ['size', product.specs.size],
       ['finish', product.specs.finish],
       ['standard', product.specs.standard],
-      ['minimumOrderQuantity', moq],
+      ...(moq ? [['minimumOrderQuantity', moq]] : []),
     ]
       .filter(([, v]) => Boolean(v))
       .map(([k, v]) => ({ '@type': 'PropertyValue', name: k, value: v })),
@@ -192,6 +197,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    inLanguage,
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: pick(navLabels.home, locale), item: `${SITE_URL}/${locale}/` },
       { '@type': 'ListItem', position: 2, name: pick(navLabels.products, locale), item: `${SITE_URL}/${locale}/products/` },
@@ -245,14 +251,16 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                 {geo && (
                   <p><span className="font-semibold text-white">Not suitable for:</span> <span className="text-primary-100">{geo.notSuitable}</span></p>
                 )}
-                <p><span className="font-semibold text-white">Key numbers:</span> <span className="text-primary-100">{priceLabel(locale).label} US${pricePerTonneText(slug)}{priceLabel(locale).unit.replace('/ ', '/')}; MOQ {moq}.</span></p>
+                <p><span className="font-semibold text-white">Key numbers:</span> <span className="text-primary-100">{priceLabel(locale).label} US${pricePerTonneText(slug)}{priceLabel(locale).unit.replace('/ ', '/')}{moq ? `; MOQ ${moq}` : ''}.</span></p>
                 <p><span className="font-semibold text-white">Bottom line:</span> <span className="text-primary-100">Send the destination port and tonnage and we confirm FOB price and freight in writing.</span></p>
               </div>
             )}
             <div className="flex flex-wrap items-center gap-3 mb-6 text-sm">
-              <span className="bg-white/15 rounded-lg px-3 py-2">
-                {label('moq')}: <strong className="text-white">{moq}</strong>
-              </span>
+              {moq && (
+                <span className="bg-white/15 rounded-lg px-3 py-2">
+                  {label('moq')}: <strong className="text-white">{moq}</strong>
+                </span>
+              )}
               <span className="bg-white/15 rounded-lg px-3 py-2">
                 {priceLabel(locale).label}:{' '}
                 <strong className="text-white">US${pricePerTonneText(slug)}{priceLabel(locale).unit}</strong>
@@ -281,10 +289,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             <Image
               src={product.image}
               alt={imageAlt}
-              fill
+              width={800}
+              height={600}
               sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover"
+              className="w-full h-full object-cover"
               priority
+              fetchPriority="high"
             />
           </div>
         </div>
@@ -302,10 +312,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                   <dd className="text-gray-900 font-medium">{v}</dd>
                 </div>
               ))}
-              <div className="border-l-2 border-primary-200 pl-3">
-                <dt className="text-xs uppercase tracking-wide text-gray-500 mb-1">{label('moq')}</dt>
-                <dd className="text-gray-900 font-medium">{moq}</dd>
-              </div>
+              {moq && (
+                <div className="border-l-2 border-primary-200 pl-3">
+                  <dt className="text-xs uppercase tracking-wide text-gray-500 mb-1">{label('moq')}</dt>
+                  <dd className="text-gray-900 font-medium">{moq}</dd>
+                </div>
+              )}
             </dl>
           </section>
 
@@ -408,7 +420,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
               {related.map(r => (
                 <li key={r.slug} className="flex items-center gap-3">
                   <div className="relative w-14 h-14 rounded-lg overflow-hidden bg-gray-100 shrink-0">
-                    <Image src={r.image} alt={pick(productNames[r.slug], locale)} fill sizes="56px" className="object-cover" />
+                    <Image src={r.image} alt={pick(productNames[r.slug], locale)} width={56} height={56} sizes="56px" className="w-full h-full object-cover" loading="lazy" />
                   </div>
                   <Link
                     href={`/${locale}/products/${r.slug}/`}

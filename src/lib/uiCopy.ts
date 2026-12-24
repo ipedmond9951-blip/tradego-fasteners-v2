@@ -229,16 +229,16 @@ export const navLabels = {
 
 export const orgCopy = {
   description: L10(
-    'TradeGo is a fastener manufacturer and exporter specializing in serving African construction markets for 20+ years. Products include drywall screws, self-drilling screws, hex bolts, nuts, IBR nails. Mill-direct pricing with sea freight to Durban, Lagos, Mombasa and 20+ African countries.',
-    'TradeGo 是按 SABS 1195 / DIN / ISO 规格生产的紧固件生产商与出口商，专注服务非洲建筑市场 20 余年。产品包括干墙螺丝、自钻螺丝、螺栓螺母、IBR 钉等。工厂直采价，海运至德班、拉各斯、蒙巴萨等 20 余个非洲国家。',
-    'TradeGo es un fabricante y exportador de fijaciones que produce según SABS 1195 / DIN / ISO, especializado en el mercado de la construcción africano desde hace más de 20 años. Productos: tornillos para placas de yeso, autotaladrantes, pernos hexagonales, tuercas, clavos IBR. Precios de fábrica con flete marítimo a Durban, Lagos, Mombasa y más de 20 países africanos.',
-    "TradeGo est un fabricant et exportateur de visserie produisant selon SABS 1195 / DIN / ISO, spécialisé sur les marchés de la construction africains depuis plus de 20 ans. Produits : vis plaque de plâtre, vis autoforeuses, boulons hexagonaux, écrous, pointes IBR. Prix départ usine, fret maritime vers Durban, Lagos, Mombasa et plus de 20 pays africains.",
-    'A TradeGo é uma fabricante e exportadora de fixadores que produz conforme SABS 1195 / DIN / ISO, especializada no mercado de construção africano há mais de 20 anos. Produtos: parafusos para drywall, autoatarraxantes, parafusos sextavados, porcas, pregos IBR. Preço de fábrica com frete marítimo para Durban, Lagos, Mombaça e mais de 20 países africanos.',
-    'TradeGo مصنّع ومصدّر مثبتات ينتج وفق SABS 1195 / DIN / ISO، متخصص في أسواق البناء الأفريقية منذ أكثر من 20 عاماً. تشمل المنتجات براغي الجبس وذاتية الحفر ومسامير سداسية وصواميل ومسامير IBR. أسعار المنشأ مع شحن بحري إلى ديربان ولاغوس ومومباسا وأكثر من 20 دولة أفريقية.',
-    'TradeGo — производитель и экспортёр крепежа, работающий по SABS 1195 / DIN / ISO, специализируется на строительных рынках Африки более 20 лет. Продукция: винты для гипсокартона, саморезы, болты с шестигранной головкой, гайки, гвозди IBR. Заводские цены, морская доставка в Дурбан, Лагос, Момбасу и более 20 африканских стран.',
-    'TradeGo は SABS 1195 / DIN / ISO 規格で製造するファスナーメーカー兼輸出業者で、20 年以上にわたりアフリカ建設市場に特化しています。石膏ボード用ねじ、自穿孔ねじ、六角ボルト、ナット、IBR くぎなどを扱い、メーカー価格でダーバン、ラゴス、モンバサなど 20 カ国以上へ海上輸送します。',
-    'TradeGo ist ein Befestigungselemente-Hersteller, der nach SABS 1195 / DIN / ISO fertigt und Exporteur mit über 20 Jahren Fokus auf afrikanische Baumärkte. Sortiment: Trockenbauschrauben, Bohrschrauben, Sechskantschrauben, Muttern, IBR-Nägel. Herstellerpreise mit Seefracht nach Durban, Lagos, Mombasa und über 20 afrikanische Länder.',
-    'TradeGo SABS 1195 / DIN / ISO मानक पर उत्पादन करने वाला फास्टनर निर्माता एवं निर्यातक है, जो 20 से अधिक वर्षों से अफ्रीकी निर्माण बाज़ारों पर केंद्रित है। उत्पाद: ड्राईवॉल स्क्रू, सेल्फ-ड्रिलिंग स्क्रू, हेक्स बोल्ट, नट, IBR कील। निर्माता मूल्य और डरबन, लागोस, मोम्बासा सहित 20+ अफ्रीकी देशों तक समुद्री ढुलाई।',
+    'TradeGo Fasteners is a China-based fastener exporter; its factory has manufactured fasteners since 2004, and the export entity (Weifang Aiming Import & Export Co., Ltd.) was established in 2022. Products include drywall screws, self-drilling screws, hex bolts, nuts, and IBR nails. Mill-direct pricing with sea freight to Durban, Lagos, Mombasa and 20+ African countries.',
+    'TradeGo 紧固件由潍坊爱明进出口有限公司（2022 年成立）负责出口，工厂自 2004 年起按 SABS 1195 / DIN / ISO 规格生产紧固件，服务非洲建筑市场。产品包括干墙螺丝、自钻螺丝、螺栓螺母、IBR 钉等。工厂直采价，海运至德班、拉各斯、蒙巴萨等 20 余个非洲国家。',
+    'TradeGo Fasteners es un exportador de fijaciones en China; su fábrica produce fijaciones según SABS 1195 / DIN / ISO desde 2004 y su entidad exportadora (Weifang Aiming Import & Export Co., Ltd.) se constituyó en 2022. Productos: tornillos para placas de yeso, autotaladrantes, pernos hexagonales, tuercas y clavos IBR. Precios de fábrica con flete marítimo a Durban, Lagos, Mombasa y más de 20 países africanos.',
+    "TradeGo Fasteners est un exportateur de visserie basé en Chine ; son usine fabrique des fixations selon SABS 1195 / DIN / ISO depuis 2004 et son entité exportatrice (Weifang Aiming Import & Export Co., Ltd.) a été créée en 2022. Produits : vis plaque de plâtre, vis autoforeuses, boulons hexagonaux, écrous, pointes IBR. Prix départ usine, fret maritime vers Durban, Lagos, Mombasa et plus de 20 pays africains.",
+    'A TradeGo Fasteners é uma exportadora de fixadores na China; sua fábrica produz fixadores conforme SABS 1195 / DIN / ISO desde 2004 e sua entidade exportadora (Weifang Aiming Import & Export Co., Ltd.) foi constituída em 2022. Produtos: parafusos para drywall, autoatarraxantes, parafusos sextavados, porcas, pregos IBR. Preço de fábrica com frete marítimo para Durban, Lagos, Mombaça e mais de 20 países africanos.',
+    'TradeGo Fasteners مصدّر مثبتات في الصين؛ يعمل مصنعها وفق SABS 1195 / DIN / ISO منذ 2004، وتأسست شركة التصدير (Weifang Aiming Import & Export Co., Ltd.) عام 2022. تشمل المنتجات براغي الجبس وذاتية الحفر ومسامير سداسية وصواميل ومسامير IBR. أسعار المنشأ مع شحن بحري إلى ديربان ولاغوس ومومباسا وأكثر من 20 دولة أفريقية.',
+    'TradeGo Fasteners — экспортёр крепежа из Китая; завод выпускает крепёж по SABS 1195 / DIN / ISO с 2004 года, а экспортная компания (Weifang Aiming Import & Export Co., Ltd.) основана в 2022 году. Продукция: винты для гипсокартона, саморезы, болты с шестигранной головкой, гайки, гвозди IBR. Заводские цены, морская доставка в Дурбан, Лагос, Момбасу и более 20 африканских стран.',
+    'TradeGo Fasteners は中国のファスナー輸出企業です。工場は 2004 年から SABS 1195 / DIN / ISO 規格で製造しており、輸出主体（Weifang Aiming Import & Export Co., Ltd.）は 2022 年に設立されました。石膏ボード用ねじ、自穿孔ねじ、六角ボルト、ナット、IBR くぎなどを扱い、メーカー価格でダーバン、ラゴス、モンバサなど 20 カ国以上へ海上輸送します。',
+    'TradeGo Fasteners ist ein chinesischer Exporteur von Befestigungselementen; das Werk fertigt seit 2004 nach SABS 1195 / DIN / ISO, die Exportgesellschaft (Weifang Aiming Import & Export Co., Ltd.) wurde 2022 gegründet. Sortiment: Trockenbauschrauben, Bohrschrauben, Sechskantschrauben, Muttern, IBR-Nägel. Herstellerpreise mit Seefracht nach Durban, Lagos, Mombasa und über 20 afrikanische Länder.',
+    'TradeGo Fasteners चीन का एक फास्टनर निर्यातक है; इसका कारखाना 2004 से SABS 1195 / DIN / ISO मानक पर उत्पादन कर रहा है और निर्यात इकाई (Weifang Aiming Import & Export Co., Ltd.) 2022 में स्थापित हुई। उत्पाद: ड्राईवॉल स्क्रू, सेल्फ-ड्रिलिंग स्क्रू, हेक्स बोल्ट, नट, IBR कील। निर्माता मूल्य और डरबन, लागोस, मोम्बासा सहित 20+ अफ्रीकी देशों तक समुद्री ढुलाई।',
   ),
   slogan: L10(
     'Reliable Fasteners, Delivered to Africa',
@@ -681,6 +681,12 @@ export const legalNoteCopy = L10(
 )
 
 export const lastUpdatedCopy = L10('Last updated: {d}', '最后更新：{d}', 'Última actualización: {d}', 'Dernière mise à jour : {d}', 'Última atualização: {d}', 'آخر تحديث: {d}', 'Обновлено: {d}', '最終更新: {d}', 'Zuletzt aktualisiert: {d}', 'अंतिम अद्यतन: {d}')
+
+// 文章可见作者栏（与 JSON-LD author.name = "Edmond" 严格一致，链接指向当前 locale 的 /about/）
+export const articleAuthor = {
+  by: L10('By', '作者：', 'Por', 'Par', 'Por', 'بقلم', 'Автор:', '執筆：', 'Von', 'लेखक:'),
+  updated: L10('Updated', '更新于', 'Actualizado', 'Mis à jour', 'Atualizado', 'محدّث', 'Обновлено', '更新日', 'Aktualisiert', 'अद्यतन'),
+}
 
 // 正文引用来源区（GEO：给回答引擎可核验的出处，同时给读者一个"这篇依据什么写成"的交代）
 export const articleSources = {

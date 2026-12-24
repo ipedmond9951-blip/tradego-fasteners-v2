@@ -174,42 +174,24 @@ run_one_article() {
   if [ "$SKIP_DEPLOY" = "true" ]; then
     log "${YELLOW}Step 5: Deploy SKIPPED${NC}"
   else
-    log "${BLUE}Step 5: Vercel deploy (queue-aware)${NC}"
+    log "${BLUE}Step 5: Cloudflare Pages deploy${NC}"
 
-    # 自主决策 A: 队列拥堵 → rm
-    QUEUE_COUNT=$(npx vercel ls --prod 2>/dev/null | grep -c "Queued" || true)
-    [ -z "$QUEUE_COUNT" ] && QUEUE_COUNT=0
-    log "  Current queue: $QUEUE_COUNT"
-    if [ "$QUEUE_COUNT" -ge 2 ]; then
-      log "${YELLOW}Cleaning $QUEUE_COUNT stuck deployments...${NC}"
-      npx vercel ls --prod 2>/dev/null | grep "Queued" | awk '{print $NF}' | while read url; do
-        [ -n "$url" ] && npx vercel rm "$url" --yes 2>&1 | tail -1
-      done
-    fi
-
-    # 自主决策 B: 3 次部署重试
+    # 2026-12-24：Vercel 已退役。CF Pages 无排队配额，也没有队列可清；
+    # 唯一发布入口是 cf-deploy.sh（合并 main→cf-pages-preview → dispatch → 等 run success → 线上验收，自带锁与幂等闸）。
     DEPLOYED=false
-    for attempt in 1 2 3; do
-      log "  Deploy attempt $attempt/3:"
-      DEPLOY_OUTPUT=$(bash "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/_deny-direct-deploy.sh" --force --yes 2>&1 | tail -20)
+    for attempt in 1 2; do
+      log "  Deploy attempt $attempt/2:"
+      DEPLOY_OUTPUT=$(bash "$SCRIPTS_DIR/cf-deploy.sh" 2>&1 | tail -20)
       echo "$DEPLOY_OUTPUT" | tee -a "$LOG_FILE"
-      if echo "$DEPLOY_OUTPUT" | grep -qE "(Production|Aliased|✅)"; then
+      if echo "$DEPLOY_OUTPUT" | grep -qE "(发布完成并验收通过|已发布过|跳过)"; then
         DEPLOYED=true
         break
       fi
-      # 自主决策: 失败 → 等 60s + 清队列 + 重试
       sleep 60
-      QUEUE_COUNT=$(npx vercel ls --prod 2>/dev/null | grep -c "Queued" || true)
-      [ -z "$QUEUE_COUNT" ] && QUEUE_COUNT=0
-      if [ "$QUEUE_COUNT" -ge 2 ]; then
-        npx vercel ls --prod 2>/dev/null | grep "Queued" | awk '{print $NF}' | while read url; do
-          [ -n "$url" ] && npx vercel rm "$url" --yes 2>&1 | tail -1
-        done
-      fi
     done
 
     if [ "$DEPLOYED" = "false" ]; then
-      log "${RED}Deploy failed 3 times, skipping verify${NC}"
+      log "${RED}Deploy failed 2 times, skipping verify${NC}"
     fi
   fi
 
@@ -233,7 +215,7 @@ run_one_article() {
     python3 "$SCRIPTS_DIR/hybrid-auto-fix.py" "$article_file" 2>&1 | tail -3 | tee -a "$LOG_FILE"
 
     if [ "$SKIP_DEPLOY" != "true" ]; then
-      bash "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/_deny-direct-deploy.sh" --force --yes 2>&1 | tail -5 | tee -a "$LOG_FILE"
+      bash "$SCRIPTS_DIR/cf-deploy.sh" 2>&1 | tail -5 | tee -a "$LOG_FILE"
       sleep 90
     fi
 

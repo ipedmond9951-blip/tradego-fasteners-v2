@@ -32,6 +32,11 @@ export interface Article {
   sections: ArticleSection[]
   /** 旧 slug 重定向目标（存在时该篇不移入索引、直接 301） */
   redirectTo?: string
+  /**
+   * 显式不进索引（2026-12-20 起）。用于"模板文/待重写"页面：robots、sitemap、hreflang 三处同步摘掉，
+   * 内容仍可访问（对外报价/邮件里还能引用）。重写完成后把该字段删掉或改 true 即恢复收录。
+   */
+  indexable?: boolean
   /** OG/图片的按语言 alt 文案 */
   imageAlt?: Record<string, string>
   /** 部分老文章的按语言 meta description（优先于 description 用于 SEO） */
@@ -129,6 +134,7 @@ export function isThinForLocale(article: Article, locale: string): boolean {
  */
 export function isIndexableForLocale(article: Article, locale: string): boolean {
   if (article.redirectTo) return false
+  if (article.indexable === false) return false
   if (isThinArticle(article)) return false
   return !isThinForLocale(article, locale)
 }

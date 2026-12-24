@@ -149,17 +149,9 @@ log "${GREEN}✅ 已提交，上线由 deploy-flush 决定${NC}"
 if [ "$SKIP_DEPLOY" = "true" ]; then
   log "${YELLOW}STEP 6: Skipped (--skip-deploy)${NC}"
 else
-  step "STEP 6: Vercel deploy"
-  # First check queue
-  QUEUE_COUNT=$(npx vercel ls --prod 2>/dev/null | grep -c "Queued" || echo 0)
-  log "Current queue: $QUEUE_COUNT"
-  if [ "$QUEUE_COUNT" -ge 2 ]; then
-    log "${YELLOW}Cleaning $QUEUE_COUNT stuck deployments...${NC}"
-    npx vercel ls --prod 2>/dev/null | grep "Queued" | awk '{print $4}' | while read url; do
-      [ -n "$url" ] && npx vercel rm "$url" --yes 2>&1 | tail -1
-    done
-  fi
-  bash "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/_deny-direct-deploy.sh" --yes 2>&1 | tail -5 | tee -a "$LOG_FILE"
+  step "STEP 6: Cloudflare Pages deploy"
+  # 2026-12-24：Vercel 已退役，CF Pages 无排队配额；唯一发布入口 cf-deploy.sh（自带上锁+幂等闸+线上验收）
+  bash "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/cf-deploy.sh" 2>&1 | tail -5 | tee -a "$LOG_FILE"
   log "${GREEN}✅ Deploy initiated${NC}"
 fi
 
