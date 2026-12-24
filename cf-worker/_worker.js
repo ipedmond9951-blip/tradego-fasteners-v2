@@ -433,7 +433,6 @@ function blockedPage(country) {
 //   RESEND_API_KEY / INQUIRY_EMAIL         销售邮件 + 客户回执
 // ════════════════════════════════════════════════════════════════════════════
 
-const API_LEGACY_UPSTREAM = 'https://tradego-fasteners.vercel.app';
 const API_SITE = 'https://www.tradego-fasteners.com';
 const API_TG_CHAT_DEFAULT = '8758157215';
 
@@ -1302,20 +1301,9 @@ export default {
     if (p.startsWith('/api/')) {
       const handled = await handleApi(request, env, ctx, url);
       if (handled) return handled;
-      // 全部 9 个 /api 接口已自托管；此处仅兜底未来新增的未知 /api 路径。
-      // 上游 Vercel 自 2026-12-23 起被 Hobby 暂停（402，至 2027-01-22），不再依赖它。
-      const target = API_LEGACY_UPSTREAM + p + (url.search || '');
-      const init = {
-        method: request.method,
-        headers: request.headers,
-        body: ['GET', 'HEAD'].includes(request.method) ? undefined : request.body,
-        redirect: 'manual',
-      };
-      const res = await fetch(target, init);
-      const out = new Response(res.body, res);
-      out.headers.set('x-cf-api-proxy', '1');
-      out.headers.set('x-cf-api-upstream', 'legacy-vercel');
-      return out;
+      // 全部 9 个 /api 接口已自托管（2026-12-24）。
+      // 未知 /api 路径直接 404，不再回源 Vercel（该团队已被 Hobby fair-use 暂停，旧兜底只会返回 402）。
+      return apiJson({ ok: false, error: 'not_found', message: 'Unknown API endpoint' }, 404);
     }
 
     if (p.startsWith('/_next') || p.startsWith('/favicon') || p.includes('.')) {
