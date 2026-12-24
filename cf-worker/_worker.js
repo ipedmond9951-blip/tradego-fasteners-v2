@@ -1291,6 +1291,12 @@ export default {
     const url = new URL(request.url);
     const p = url.pathname;
 
+    // 2026-12-24：路径里出现连续斜杠（//en/、/en//、///）时先 301 归一到单斜杠。
+    // 不归一的话 geo 规则会拼出 /en//en/ 这种畸形地址，最终落 404（白送死链给爬虫）。
+    if (/\/{2,}/.test(p)) {
+      return Response.redirect(url.origin + p.replace(/\/{2,}/g, '/') + (url.search || ''), 301);
+    }
+
     if (p === '/go' || p === '/go/') {
       const k = url.searchParams.get('k') || '';
       if (k !== BYPASS_TOKEN) return new Response('Not found', { status: 404 });
