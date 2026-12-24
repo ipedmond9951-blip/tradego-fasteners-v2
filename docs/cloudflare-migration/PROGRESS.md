@@ -2,12 +2,6 @@
 ## 2026-12-23 16:40 CST ｜ DNS 记录瘦身（200 → 18）
 
 - 起因：zone `tradego-fasteners.com` 撞上 Free 计划 **200/200 DNS 记录上限**（面板红字 "This domain has reached its DNS record limit"），新记录加不进去。
-- 内容：200 条里 **186 条是 A 记录，覆盖 93 个主机名**，全部是 Vercel 在添加域名时自动铺的"常见子域兜底"（admin / cpanel / webmail / ns1 / wp / shop …），每条 2 个 A 指向 Vercel anycast，域名实际一个都没在用。
-- 处置：删掉 91 个无关子域的 182 条 A 记录；保留 apex 与 www 各 2 条 A（仍指向 Vercel，等 NS 切换时替换为 Pages CNAME）。MX / SPF / DKIM（google、resend）/ DMARC / CAA / google-site-verification / `_domainconnect` 一条未动。
-- 结果：**200 → 18 条**，容量回到 9
-## 2026-12-23 16:40 CST ｜ DNS 记录瘦身（200 → 18）
-
-- 起因：zone `tradego-fasteners.com` 撞上 Free 计划 **200/200 DNS 记录上限**（面板红字 "This domain has reached its DNS record limit"），新记录加不进去。
 - 内容：200 条里 **186 条是 A 记录，覆盖 93 个主机名**，全部是 Vercel 添加域名时自动铺的"常见子域兜底"（admin / cpanel / webmail / ns1 / wp / shop …），每条 2 个 A 指向 Vercel anycast，域名实际一个都没在用。
 - 处置：删掉 91 个无关子域的 182 条 A 记录；保留 apex 与 www 各 2 条 A（仍指向 Vercel，等 NS 切换时替换为 Pages CNAME）。MX / SPF / DKIM（google、resend）/ DMARC / CAA / google-site-verification / `_domainconnect` 一条未动。
 - 结果：**200 → 18 条**，占用降到 9%，Pages 自定义域名的 CNAME 有位置了。
@@ -174,3 +168,13 @@
 - 「每小时健康巡检」5 项只读、口径正确。
 - launchd：`vercel-alert / vercel-audit / vercel-mail-watch / vercel-promote-guard` 已于 12-23 全部 `.disabled`，`deploy-flush` 已归档；现存 tradego 任务（web-leads / ctr-health / offsite-guard / backlink-send）代码里无 vercel 依赖。
 - 仍待 Edmond 拍板：① `/blog/*` 是否加 301；② `content/articles/*.json` 约 437 个未提交改动怎么合；③ 是否顺手摘掉 pre-push 里残留的 Vercel 规范自检（只产生警告，不拦提交）。
+
+## 2026-12-24 11:02 CST ｜ 内容积压收编 + `/blog/*` 301 + 33 处本地化坏链修正（同一次发布）
+
+按 Edmond「发现的问题逐步解决」执行，这次发布把三件事一起上线（cf-deploy 单次 dispatch，run `51496278286` success，sha `e05bfa22`）。
+
+1. **内容积压收编**：`content/articles/*.json` 401 个未提交改动 = 内容管线的多语种正文补齐 + 产品 CTA 内链（+13,293/−7,230）。提交前做了三项体检：401 个文件 JSON 全部可解析；新增行里无价格/MOQ/交期表述（272 处疑似命中全是 "Use South…/Months 4-9" 这类误匹配）；把 diff 里出现的 770 条站内链接逐条 curl，发现 **9 条 404**。commit `7b506d105`。
+2. **坏链修正（9 条 → 0）**：8 条是德语正文里的本地化产品路径 `/de/produkte/<德语 slug>/`（德语站真实路径是 `/de/products/<英文 slug>/`），1 条是 `/en/washer-types-applications-guide/`（真实路径在 `/en/industry/` 下）。按语义映射修正 33 处（涉及 3 篇文章）：`ankerschrauben→anchor-bolts`、`scheiben→washers`、`selbstbohrende-schrauben→self-drilling-screws`、`sicherungsmuttern→nylon-lock-nuts`、`hochfeste-schrauben→hex-bolt-grade-10-9-hdg`、`sechskantschrauben→din931-hex-bolt-grade-8-8-hdg`；`edelstahlschrauben`/`innensechskantschrauben`/`zylinderschrauben` 无对应产品页，统一收到 `/de/products/` 栏目页。修正后 10 个新目标全部 200。
+3. **`/blog/*` 301（worker）**：旧行为 `/blog/x` 无语言前缀 → geo 302 成 `/en/blog/x` → 404。worker 里加一条前置规则：`/blog/*` 与 `/<lang>/blog/*` → **301** 到同语言的 `/<lang>/industry/`。commit `61c68c98a`。实测 `/blog/`、`/blog/old-post/`、`/en/blog/old/` → 301 `/en/industry/`；`/de/blog/alt/` → 301 `/de/industry/`；`/zh/blog/` → 301 `/zh/industry/`。
+
+发布后复验：`/en/ /zh/ /en/products/` 200；文章页 CTA 真渲染（`For supply of <a href="/en/products/self-drilling-screws/">…`）；德语文章里 `/de/products/*` 链接全部为真实路径；`cf-deploy` 等待阶段正确识别 success（换锁+换 run 选择的本次实战验证）。
