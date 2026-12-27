@@ -363,6 +363,27 @@ const nextConfig: NextConfig = {
         destination: '/en/industry/:slug*/',
         permanent: true,
       },
+      // 2026-12-27: 收敛 /blog 幽灵路径，避免 302 -> /en/blog/* -> 404 浪费爬虫预算
+      {
+        source: '/blog',
+        destination: '/en/industry/',
+        permanent: true,
+      },
+      {
+        source: '/blog/:path*',
+        destination: '/en/industry/',
+        permanent: true,
+      },
+      {
+        source: '/:locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)/blog',
+        destination: '/:locale/industry/',
+        permanent: true,
+      },
+      {
+        source: '/:locale(en|zh|es|ar|fr|pt|ru|ja|de|hi)/blog/:path*',
+        destination: '/:locale/industry/',
+        permanent: true,
+      },
     ];
   },
   // 静态资源长缓存：优化衍生图与字体内容不变，可 immutable
