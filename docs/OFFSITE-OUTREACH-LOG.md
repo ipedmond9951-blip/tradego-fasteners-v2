@@ -582,3 +582,10 @@
 - 内容：认下「直采＋本地」双渠道；要对方 WhatsApp；给我方 +86 159 6340 9951；问①常规采购品（靴/手套/头盔/高可视）②下阶段采购与时间③是否已有在手订单；告知报价在 WhatsApp 给，并提供拼箱（LCL consolidation）到 Dar es Salaam；**全程零价格、零 MOQ、零交期**。
 - 序列：`enr_0787cde49c2fe57e6f` 已置 completed（原定 12-27 01:04 自动发第 2 封），线索 id 14151 `last_contact_at` 已回写；追踪名单第 7 行改「待对方回（等 WhatsApp 号）/ 2026-12-26」。
 - 全文留档：`~/Doubao/tradego-social/inbox/2026-12-24-回信-GeitaSafety-已发送.md`（Gmail 不保存 SMTP 外发副本，本地 md 即凭证）。
+
+## 2026-12-24 11:50 CST ｜ Geita Safety Supplies 回信：给了 WhatsApp，未答三问
+
+- 客户 `Philip Tindika <info@geitasafetysupplies.com>`（坦桑 TZ）回我方 12-24 更正信，正文仅 `+255769719391`，即 WhatsApp 号；常规采购品／下阶段采购／在手订单三问未答。
+- 判读：更正信未劝退客户，但邮件线已到边际——按口径转人工 WhatsApp（桌面/手机手动发），邮件不再追问。
+- 动作：追踪名单第 7 行改「已转人工（WhatsApp）/ 下次动作 2026-12-25」；冷邮序列早前已停（`enr_0787cde49c2fe57e6f` completed）。
+- 巡检记录：`inbox/2026-12-25-邮箱巡检.md`（本轮 A 类 1 封、B/C 各 0、E 4、F 3）。
