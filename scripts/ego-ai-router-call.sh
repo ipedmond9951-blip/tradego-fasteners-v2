@@ -28,12 +28,23 @@ if [ -z "$EGO_BIN" ]; then
   exit 3
 fi
 
+# 会话复用（2026-12-28）：每个 AI 固定一条会话，问完把 URL 记下来下次继续用，
+# 免得每问一次就在 Gemini / ChatGPT 侧新建一条会话来污染会话列表。
+#   AI_ROUTER_THREAD=off        每问都开新会话（旧行为）
+#   AI_ROUTER_THREAD_MAX=30     同一条会话用到第 N 次就换新的一条（避免上下文过长拖慢/跑偏）
+#   rm ~/.cache/tg-ai-router/threads.json   手动重置
+STATE_DIR="${XDG_CACHE_HOME:-$HOME/.cache}/tg-ai-router"
+STATE_FILE="$STATE_DIR/threads.json"
+mkdir -p "$STATE_DIR" 2>/dev/null
+THREAD_MODE="${AI_ROUTER_THREAD:-on}"
+THREAD_MAX="${AI_ROUTER_THREAD_MAX:-30}"
+
 GEN="$(mktemp -t ego-router-js)"
 trap 'rm -f "$GEN"' EXIT
 
-python3 - "$AI" "$PROMPT_FILE" "$TIMEOUT" "$SCRIPT_DIR/ego-ai-router.js" "$GEN" <<'PY'
-import json, sys
-ai, pf, timeout, tpl_path, out_path = sys.argv[1:6]
+python3 - "$AI" "$PROMPT_FILE" "$TIMEOUT" "$SCRIPT_DIR/ego-ai-router.js" "$GEN" "$STATE_FILE" "$THREAD_MODE" "$THREAD_MAX" <<'PY'
+import json, sys, os
+ai, pf, timeout, tpl_path, out_path, state_file, mode, tmax = sys.argv[1:9]
 CFG = {
     'gemini': dict(url='https://gemini.google.com/app', host='gemini.google.com',
                    composer=['div.ql-editor', "rich-textarea div[contenteditable='true']", "div[contenteditable='true']"],
@@ -49,6 +60,23 @@ CFG = {
 }[ai]
 prompt = open(pf, encoding='utf-8').read().strip()
 CFG.update(ai=ai, prompt=prompt, timeoutMs=int(timeout) * 1000)
+
+# 会话复用：读到既有会话地址就带上；达到轮换次数或 mode=off 时不带，开新会话
+thread = ''
+try:
+    st = json.load(open(state_file, encoding='utf-8'))
+    ent = st.get(ai) or {}
+    url = (ent.get('url') or '').strip()
+    uses = int(ent.get('uses') or 0)
+    if mode != 'off' and url.startswith('http') and uses < int(tmax):
+        thread = url
+        print(f'[ego-router] {ai} 复用会话（已用 {uses}/{tmax} 次）: {url}', file=sys.stderr)
+    elif url:
+        print(f'[ego-router] {ai} 会话已用 {uses} 次（上限 {tmax}），本轮另开新会话', file=sys.stderr)
+except Exception:
+    pass
+if thread:
+    CFG['threadUrl'] = thread
 tpl = open(tpl_path, encoding='utf-8').read()
 open(out_path, 'w', encoding='utf-8').write(tpl.replace('__CFG__', json.dumps(CFG, ensure_ascii=False)))
 PY
@@ -60,7 +88,43 @@ else
   RAW=$("$EGO_BIN" nodejs < "$GEN" 2>&1)
 fi
 
+# 既定会话被删除 / 打不开（AI 侧清过历史）：清掉记录，下一轮开新会话
+if printf '%s' "$RAW" | grep -q '\[\[EGO_THREAD_INVALID\]\]'; then
+  printf '%s' "$RAW" | python3 -c "
+import sys, re, json, os
+t = sys.stdin.read()
+m = re.search(r'\[\[EGO_THREAD_INVALID\]\]([\s\S]*?)\[\[/EGO_THREAD_INVALID\]\]', t)
+path = sys.argv[1]; ai = sys.argv[2]
+if not m: sys.exit(0)
+try: st = json.load(open(path, encoding='utf-8'))
+except Exception: st = {}
+if ai in st:
+    st.pop(ai, None)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(st, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(f'[ego-router] {ai} 旧会话已失效，记录已清除', file=sys.stderr)
+" "$STATE_FILE" "$AI"
+fi
+
 if printf '%s' "$RAW" | grep -q '\[\[EGO_REPLY\]\]'; then
+  # 落盘本次会话地址，下一轮继续用同一条
+  printf '%s' "$RAW" | python3 -c "
+import sys, re, json, os
+t = sys.stdin.read()
+m = re.search(r'\[\[EGO_THREAD\]\]([\s\S]*?)\[\[/EGO_THREAD\]\]', t)
+if not m: sys.exit(0)
+url = m.group(1).strip()
+if not url.startswith('http'): sys.exit(0)
+path = sys.argv[1]; ai = sys.argv[2]; tmax = int(sys.argv[3])
+try: st = json.load(open(path, encoding='utf-8'))
+except Exception: st = {}
+ent = st.get(ai) or {}
+uses = (int(ent.get('uses') or 0) + 1) if ent.get('url') == url else 1
+st[ai] = {'url': url, 'uses': uses, 'updated': __import__('datetime').datetime.now().isoformat(timespec='seconds')}
+os.makedirs(os.path.dirname(path), exist_ok=True)
+json.dump(st, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(f'[ego-router] {ai} 会话已记录（第 {uses}/{tmax} 次）: {url}', file=sys.stderr)
+" "$STATE_FILE" "$AI" "$THREAD_MAX"
   printf '%s' "$RAW" | python3 -c "
 import sys, re
 t = sys.stdin.read()

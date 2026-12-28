@@ -9,7 +9,6 @@ import { locales, type Locale } from '@/i18n'
 import { clampDescription, ogLocaleOf } from '@/lib/seo'
 const AIChatWidget = dynamic(() => import('@/components/AIChatWidget'))
 import Analytics from '@/components/Analytics'
-import { SpeedInsights } from '@vercel/speed-insights/next'
 const CookieConsent = dynamic(() => import('@/components/CookieConsent') )
 const WhatsAppCTA = dynamic(() => import('@/components/WhatsAppCTA') )
 const LeadCaptureModal = dynamic(() => import('@/components/LeadCaptureModal'))
@@ -148,7 +147,6 @@ export default async function LocaleLayout({
             <WhatsAppCTA locale={loc} />
             <LeadCaptureModal locale={loc} />
             <Analytics />
-            <SpeedInsights />
             <CookieConsent locale={locale} />
           </CurrencyProvider>
         </GeoProvider>
