@@ -605,3 +605,11 @@
 - 本封按 Edmond 2026-12-28 口头指示：**邮件内直接给单价 US$0.146/pc**（未标 FOB/CIF、未给总价、未给 MOQ/交期），同时要对方 WhatsApp、给我方 +86 159 6340 9951、问采购月份、问卸货港、要现用锚栓照片定型式与表面处理。
 - Message-ID `<179843702169.34516.16466637254596427530@tradego-fasteners.com>`，SMTP 无拒收，退信检索 0。
 - **口径变更备案**：本封打破 2026-12-16「对外邮件一律不报价」的既定口径，属 Edmond 当场授权；后续是否延续由 Edmond 决定。Lead id 13715 已回写 engaged=2；追踪名单第 3 行下次动作日 2027-01-04，7 天无回归档「已联系未回」，不发第 4 封。
+
+### 2026-12-28 14:08 CST ｜ 斯里兰卡 UMEC Lanka：11,150 套 HDG 螺栓螺母组正式报价已发
+
+- 收件人 `thilina.rathnayake@umeclanka.co`，Cc `qs@umeclanka.co`、`info@umeclanka.com`；接客户 12-20 10:34 +0000 那封。Message-ID `<179843811499.45108.599472332128315219@tradego-fasteners.com>`，Sent 副本已核，退信检索 0。
+- 内容：23 行价表**正文贴一份 + Excel 附件一份**，USD/千套，合计 **USD 1,358.61**（11,150 套）；附件 `quotes/TradeGo-Quotation-UMEC-11150-Sets-20261228.xlsx`。
+- 口径：按 Edmond 指示**不在邮件里写贸易术语**（不写 ex-works/FOB/CIF，运费方案等客户问了再说）；未给交期、MOQ、付款条件、有效期；同时索要对方 WhatsApp、给出 +86 159 6340 9951、问何时开始订货、问螺栓标准与 ISO 1461 镀锌等级。
+- **Edmond 2026-12-28 立规**：对外邮件不要写太详细，客户真需要会再问（邮件或 WhatsApp）。本次据此删掉了原稿里的 ex-works/FOB/CIF 整段。
+- CRM：`inquiries` id 26（Umeclanka）状态 contacted 未改；`customer_leads` 无该客户记录（历史线索只在 inquiries），未新增。追踪名单第 6 行改「已报价待回」，下次动作 2027-01-04。
