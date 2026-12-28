@@ -229,16 +229,16 @@ export const navLabels = {
 
 export const orgCopy = {
   description: L10(
-    'TradeGo Fasteners is a China-based fastener exporter; its factory has manufactured fasteners since 2004, and the export entity (Weifang Aiming Import & Export Co., Ltd.) was established in 2022. Products include drywall screws, self-drilling screws, hex bolts, nuts, and IBR nails. Mill-direct pricing with sea freight to Durban, Lagos, Mombasa and 20+ African countries.',
-    'TradeGo 紧固件由潍坊爱明进出口有限公司（2022 年成立）负责出口，工厂自 2004 年起按 SABS 1195 / DIN / ISO 规格生产紧固件，服务非洲建筑市场。产品包括干墙螺丝、自钻螺丝、螺栓螺母、IBR 钉等。工厂直采价，海运至德班、拉各斯、蒙巴萨等 20 余个非洲国家。',
-    'TradeGo Fasteners es un exportador de fijaciones en China; su fábrica produce fijaciones según SABS 1195 / DIN / ISO desde 2004 y su entidad exportadora (Weifang Aiming Import & Export Co., Ltd.) se constituyó en 2022. Productos: tornillos para placas de yeso, autotaladrantes, pernos hexagonales, tuercas y clavos IBR. Precios de fábrica con flete marítimo a Durban, Lagos, Mombasa y más de 20 países africanos.',
-    "TradeGo Fasteners est un exportateur de visserie basé en Chine ; son usine fabrique des fixations selon SABS 1195 / DIN / ISO depuis 2004 et son entité exportatrice (Weifang Aiming Import & Export Co., Ltd.) a été créée en 2022. Produits : vis plaque de plâtre, vis autoforeuses, boulons hexagonaux, écrous, pointes IBR. Prix départ usine, fret maritime vers Durban, Lagos, Mombasa et plus de 20 pays africains.",
-    'A TradeGo Fasteners é uma exportadora de fixadores na China; sua fábrica produz fixadores conforme SABS 1195 / DIN / ISO desde 2004 e sua entidade exportadora (Weifang Aiming Import & Export Co., Ltd.) foi constituída em 2022. Produtos: parafusos para drywall, autoatarraxantes, parafusos sextavados, porcas, pregos IBR. Preço de fábrica com frete marítimo para Durban, Lagos, Mombaça e mais de 20 países africanos.',
-    'TradeGo Fasteners مصدّر مثبتات في الصين؛ يعمل مصنعها وفق SABS 1195 / DIN / ISO منذ 2004، وتأسست شركة التصدير (Weifang Aiming Import & Export Co., Ltd.) عام 2022. تشمل المنتجات براغي الجبس وذاتية الحفر ومسامير سداسية وصواميل ومسامير IBR. أسعار المنشأ مع شحن بحري إلى ديربان ولاغوس ومومباسا وأكثر من 20 دولة أفريقية.',
-    'TradeGo Fasteners — экспортёр крепежа из Китая; завод выпускает крепёж по SABS 1195 / DIN / ISO с 2004 года, а экспортная компания (Weifang Aiming Import & Export Co., Ltd.) основана в 2022 году. Продукция: винты для гипсокартона, саморезы, болты с шестигранной головкой, гайки, гвозди IBR. Заводские цены, морская доставка в Дурбан, Лагос, Момбасу и более 20 африканских стран.',
-    'TradeGo Fasteners は中国のファスナー輸出企業です。工場は 2004 年から SABS 1195 / DIN / ISO 規格で製造しており、輸出主体（Weifang Aiming Import & Export Co., Ltd.）は 2022 年に設立されました。石膏ボード用ねじ、自穿孔ねじ、六角ボルト、ナット、IBR くぎなどを扱い、メーカー価格でダーバン、ラゴス、モンバサなど 20 カ国以上へ海上輸送します。',
-    'TradeGo Fasteners ist ein chinesischer Exporteur von Befestigungselementen; das Werk fertigt seit 2004 nach SABS 1195 / DIN / ISO, die Exportgesellschaft (Weifang Aiming Import & Export Co., Ltd.) wurde 2022 gegründet. Sortiment: Trockenbauschrauben, Bohrschrauben, Sechskantschrauben, Muttern, IBR-Nägel. Herstellerpreise mit Seefracht nach Durban, Lagos, Mombasa und über 20 afrikanische Länder.',
-    'TradeGo Fasteners चीन का एक फास्टनर निर्यातक है; इसका कारखाना 2004 से SABS 1195 / DIN / ISO मानक पर उत्पादन कर रहा है और निर्यात इकाई (Weifang Aiming Import & Export Co., Ltd.) 2022 में स्थापित हुई। उत्पाद: ड्राईवॉल स्क्रू, सेल्फ-ड्रिलिंग स्क्रू, हेक्स बोल्ट, नट, IBR कील। निर्माता मूल्य और डरबन, लागोस, मोम्बासा सहित 20+ अफ्रीकी देशों तक समुद्री ढुलाई।',
+    'TradeGo Fasteners exports screws, bolts, nuts and roofing nails from China to Africa. The factory began production in 2004 and the export company was established in 2022.',
+    'TradeGo 从中国向非洲出口螺丝、螺栓、螺母和屋面钉。工厂于 2004 年投产，出口公司于 2022 年成立。',
+    'TradeGo Fasteners exporta tornillos, pernos, tuercas y clavos para cubiertas de China a África. La fábrica inició la producción en 2004 y la empresa exportadora se fundó en 2022.',
+    'TradeGo Fasteners exporte de Chine vers l’Afrique des vis, boulons, écrous et pointes de toiture. L’usine a démarré sa production en 2004 et la société d’exportation a été créée en 2022.',
+    'A TradeGo Fasteners exporta parafusos, porcas e pregos para telhados da China para a África. A fábrica iniciou a produção em 2004 e a empresa exportadora foi fundada em 2022.',
+    'تصدّر TradeGo Fasteners البراغي والمسامير والصواميل ومسامير الأسقف من الصين إلى أفريقيا. بدأ المصنع الإنتاج عام 2004 وتأسست شركة التصدير عام 2022.',
+    'TradeGo Fasteners экспортирует из Китая в Африку винты, болты, гайки и кровельные гвозди. Завод начал производство в 2004 году, а экспортная компания основана в 2022 году.',
+    'TradeGo Fasteners は中国からアフリカへねじ、ボルト、ナット、屋根用釘を輸出しています。工場は 2004 年に操業を開始し、輸出会社は 2022 年に設立されました。',
+    'TradeGo Fasteners exportiert Schrauben, Bolzen, Muttern und Dachnägel aus China nach Afrika. Das Werk produziert seit 2004. Die Exportgesellschaft wurde 2022 gegründet.',
+    'TradeGo Fasteners चीन से अफ्रीका को स्क्रू, बोल्ट, नट और छत की कीलें निर्यात करती है। कारखाने में उत्पादन 2004 में शुरू हुआ और निर्यात कंपनी की स्थापना 2022 में हुई।',
   ),
   slogan: L10(
     'Reliable Fasteners, Delivered to Africa',
@@ -326,18 +326,7 @@ export const teamText = L10(
 )
 
 export const siteSchemaCopy = {
-  description: L10(
-    'Made to SABS 1195 / DIN / ISO China fastener manufacturer. 20+ years manufacturing, exporting to Africa. Mill-direct prices for drywall screws, IBR nails, and construction fasteners.',
-    '按 SABS 1195 / DIN / ISO 规格生产的中国紧固件制造商。20 余年对非供货经验。干墙螺丝、IBR 钉、建筑紧固件工厂直采价。',
-    'Fabricante chino de fijaciones que produce según SABS 1195 / DIN / ISO. Más de 20 años de fabricación, exportando a África. Precios de fábrica para tornillos para placas de yeso, clavos IBR y fijaciones de construcción.',
-    "Fabricant produisant selon SABS 1195 / DIN / ISO. Plus de 20 ans de fabrication, export vers l'Afrique. Prix de production pour vis plaque de plâtre, pointes IBR et visserie de construction.",
-    'Fabricante chinês de fixadores que produce según SABS 1195 / DIN / ISO. Mais de 20 anos de fabricação, exportando para a África. Preços de fábrica para parafusos para drywall, pregos IBR e fixadores de construção.',
-    'مصنّع صيني للمثبتات ينتج وفق SABS 1195 / DIN / ISO. أكثر من 20 عاماً من التصنيع، ويصدّر إلى أفريقيا. أسعار المنشأ لبراغي الجبس ومسامير IBR ومثبتات البناء.',
-    'Китайский производитель крепежа по SABS 1195 / DIN / ISO. Более 20 лет производства, поставки в Африку. Заводские цены на винты для гипсокартона, гвозди IBR и строительный крепёж.',
-    'SABS 1195 / DIN / ISO 規格で製造する中国ファスナーメーカー。20 年以上の製造実績、アフリカへ輸出。石膏ボード用ねじ、IBR くぎ、建築ファスナーをメーカー価格で供給。',
-    'Chinesischer Befestigungselemente-Hersteller, gefertigt nach SABS 1195 / DIN / ISO. Über 20 Jahre Fertigung, Export nach Afrika. Herstellerpreise für Trockenbauschrauben, IBR-Nägel und Baubefestigungen.',
-    'SABS 1195 / DIN / ISO मानक पर उत्पादन करने वाला चीनी फास्टनर निर्माता। 20+ वर्षों से उत्पादन, अफ्रीका को निर्यात। ड्राईवॉल स्क्रू, IBR कील और निर्माण फास्टनर निर्माता मूल्य पर।',
-  ),
+  description: orgCopy.description,
   keywords: L10(
     'drywall screws, IBR nails, fastener, China manufacturer, Africa, construction, wholesale',
     '干墙螺丝,IBR钉,紧固件,中国制造商,非洲,建筑,批发',
@@ -380,18 +369,6 @@ export const siteSchemaCopy = {
 
 export const imageSchemaCopy = {
   logoCaption: L10('TradeGo Fasteners Logo', 'TradeGo 紧固件标志', 'Logotipo de TradeGo Fasteners', 'Logo TradeGo Fasteners', 'Logotipo da TradeGo Fasteners', 'شعار TradeGo Fasteners', 'Логотип TradeGo Fasteners', 'TradeGo Fasteners ロゴ', 'TradeGo Fasteners Logo', 'TradeGo Fasteners लोगो'),
-  productDesc: {
-    en: (c: string) => `High-quality ${c}, Made to SABS 1195 / DIN / ISO`,
-    zh: (c: string) => `高质量${c}，按 SABS 1195 / DIN / ISO 规格生产`,
-    es: (c: string) => `Producto de alta calidad: ${c}, que produce según SABS 1195 / DIN / ISO`,
-    fr: (c: string) => `Produit de haute qualité : ${c}, produit selon SABS 1195 / DIN / ISO`,
-    pt: (c: string) => `Produto de alta qualidade: ${c}, que produce según SABS 1195 / DIN / ISO`,
-    ar: (c: string) => `${c} عالي الجودة، وفق SABS 1195 / DIN / ISO`,
-    ru: (c: string) => `${c} высокого качества, по SABS 1195 / DIN / ISO`,
-    ja: (c: string) => `高品質な${c}、SABS 1195 / DIN / ISO 規格`,
-    de: (c: string) => `Hochwertige ${c}, gefertigt nach SABS 1195 / DIN / ISO`,
-    hi: (c: string) => `उच्च गुणवत्ता वाला ${c}, SABS 1195 / DIN / ISO मानक पर उत्पादन`,
-  },
   articleDesc: {
     en: (c: string) => `${c} - TradeGo GEO Article Image`,
     zh: (c: string) => `${c} - TradeGo GEO 文章配图`,
@@ -592,7 +569,7 @@ export const footerExtra = {
   beira: L10('Beira 20-25 days', '贝拉 20–25 天', 'Beira 20-25 días', 'Beira 20-25 jours', 'Beira 20-25 dias', 'بيرا 20-25 يومًا', 'Бейра 20-25 дней', 'ベイラ 20〜25 日', 'Beira 20-25 Tage', 'बेइरा 20-25 दिन'),
   mombasa: L10('Mombasa 28-32 days', '蒙巴萨 28–32 天', 'Mombasa 28-32 días', 'Mombasa 28-32 jours', 'Mombasa 28-32 dias', 'مومباسا 28-32 يومًا', 'Момбаса 28-32 дней', 'モンバサ 28〜32 日', 'Mombasa 28-32 Tage', 'मोम्बासा 28-32 दिन'),
   dinStandards: L10('DIN Standards', 'DIN 标准', 'Normas DIN', 'Normes DIN', 'Normas DIN', 'معايير DIN', 'Стандарты DIN', 'DIN 規格', 'DIN-Normen', 'DIN मानक'),
-  sabs: L10('SABS (South Africa)', 'SABS（南非）', 'SABS (Sudáfrica)', 'SABS (Afrique du Sud)', 'SABS (África do Sul)', 'SABS (جنوب أفريقيا)', 'SABS (ЮАР)', 'SABS（南アフリカ）', 'SABS (Südafrika)', 'SABS (दक्षिण अफ्रीका)'),
+  standards: L10('Standards', '技术标准', 'Normas', 'Normes', 'Normas', 'المعايير', 'Стандарты', '規格', 'Normen', 'मानक'),
   astmStandards: L10('ASTM Standards', 'ASTM 标准', 'Normas ASTM', 'Normes ASTM', 'Normas ASTM', 'معايير ASTM', 'Стандарты ASTM', 'ASTM 規格', 'ASTM-Normen', 'ASTM मानक'),
   privacy: L10('Privacy Policy', '隐私政策', 'Política de privacidad', 'Politique de confidentialité', 'Política de privacidade', 'سياسة الخصوصية', 'Политика конфиденциальности', 'プライバシーポリシー', 'Datenschutzerklärung', 'गोपनीयता नीति'),
   terms: L10('Terms of Service', '服务条款', 'Términos de servicio', 'Conditions d’utilisation', 'Termos de serviço', 'شروط الخدمة', 'Условия использования', '利用規約', 'Nutzungsbedingungen', 'सेवा की शर्तें'),

@@ -21,7 +21,7 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
     image: 'https://www.tradego-fasteners.com/images/factory.jpg',
     description: pick(orgCopy.description, locale),
     slogan: pick(orgCopy.slogan, locale),
-    // 出口法律主体（Weifang Aiming Import & Export Co., Ltd.）注册于 2022；工厂自 2004 起生产（见 description）。
+    // 出口主体成立年份，区别于工厂投产年份。
     foundingDate: '2022',
     foundingLocation: {
       '@type': 'Place',
@@ -37,25 +37,15 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
       value: '50000000',
       unitCode: 'USD',
     },
-    legalName: 'Weifang Aiming Import & Export Co., Ltd.',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'West side of Beiyangtou Village, Taitou Town, Shouguang',
-      addressLocality: 'Weifang',
-      addressRegion: 'Shandong',
-      postalCode: '262735',
       addressCountry: 'CN',
     },
-    // P2-2: 明确标示工厂物理地点，与 LocalBusiness 避免无差别重复描述
     location: {
       '@type': 'Place',
       name: 'TradeGo Fasteners Production Facility',
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'West side of Beiyangtou Village, Taitou Town, Shouguang',
-        addressLocality: 'Weifang',
-        addressRegion: 'Shandong',
-        postalCode: '262735',
         addressCountry: 'CN',
       },
     },
@@ -122,7 +112,7 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
       'binding wire and tie wire',
       'hot-dip galvanizing (ISO 1461)',
       'zinc plating and Ruspert-class coatings',
-      'fastener standards: SABS 1195, DIN 931/933/934, ISO 4014/4017/4032, ISO 898-1, ASTM F1667, ASTM A153, ISO 4042',
+      'fastener standards: DIN 931/933/934, ISO 4014/4017/4032, ISO 898-1, ASTM F1667, ASTM A153, ISO 4042',
       'African construction and mining fastener procurement',
     ],
 

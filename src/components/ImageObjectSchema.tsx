@@ -21,7 +21,7 @@ const productImages = [
   },
   {
     url: '/images/products/ibr-nails-1.webp',
-    caption: 'IBR Roofing Nails - made to SABS 1195 spec',
+    caption: 'Umbrella-Head IBR Roofing Nails',
   },
   {
     url: '/images/products/anchor-bolts.webp',
@@ -76,7 +76,6 @@ export default function ImageObjectSchema({ locale }: ImageObjectSchemaProps) {
         caption: img.caption,
         contentUrl: `${siteUrl}${img.url}`,
         encodingFormat: 'image/webp',
-        description: pick(imageSchemaCopy.productDesc, locale)(img.caption),
         creator: {
           '@type': 'Organization',
           '@id': `${siteUrl}/#organization`,

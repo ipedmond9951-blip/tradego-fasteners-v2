@@ -244,7 +244,7 @@ export const productNames: Record<string, Dict> = {
   'self-tapping-pan-head-screws': { en: 'Pan Head Self-Tapping Screws', zh: '盘头自攻钉', es: 'Tornillos autoperforantes cabeza de lenteja', ar: 'براغي ذاتية اللولبة برأس مسطح', fr: 'Vis autotaraudeuses tête cylindrique', pt: 'Parafusos autoatarraxantes cabeça panela', ru: 'Самонарезающие винты с полукруглой головкой', ja: 'トラス頭タッピングねじ', de: 'Selbstschneidende Schrauben Linsenkopf', hi: 'पैन हेड सेल्फ-टैपिंग स्क्रू' },
   'solar-end-clamp': { en: 'Solar End Clamp', zh: '光伏边压块', es: 'Grapa final para solar', ar: 'مشبك طرفي للطاقة الشمسية', fr: 'Bride d\'extrémité solaire', pt: 'Grampo final solar', ru: 'Концевой зажим для солнечных панелей', ja: 'ソーラー端部クランプ', de: 'Solar-Endklemme', hi: 'सोलर एंड क्लैंप' },
   'solar-mid-clamp': { en: 'Solar Mid Clamp', zh: '光伏中压块', es: 'Grapa central para solar', ar: 'مشبك وسطي للطاقة الشمسية', fr: 'Bride centrale solaire', pt: 'Grampo central solar', ru: 'Средний зажим для солнечных панелей', ja: 'ソーラー中間クランプ', de: 'Solar-Mittelklemme', hi: 'सोलर मिड क्लैंप' },
-  'anchor-bolts-sabs-153': { en: 'SABS 153 Anchor Bolts', zh: 'SABS 153 地脚螺栓', es: 'Pernos de anclaje SABS 153', ar: 'براغي تثبيت SABS 153', fr: 'Boulons d\'ancrage SABS 153', pt: 'Chumbadores SABS 153', ru: 'Анкерные болты SABS 153', ja: 'SABS 153 アンカーボルト', de: 'Ankerbolzen nach SABS 153', hi: 'SABS 153 एंकर बोल्ट' },
+  'anchor-bolts-sabs-153': { en: 'Cast-In Anchor Bolts', zh: '预埋地脚螺栓', es: 'Pernos de anclaje embebidos', ar: 'مسامير تثبيت مصبوبة في الخرسانة', fr: 'Boulons d’ancrage à sceller', pt: 'Chumbadores concretados', ru: 'Закладные анкерные болты', ja: '埋込みアンカーボルト', de: 'Ankerbolzen zum Einbetonieren', hi: 'कास्ट-इन एंकर बोल्ट' },
   'chemical-anchor-capsule': { en: 'Chemical Anchor Capsule', zh: '化学锚栓玻璃管药剂', es: 'Cápsula de anclaje químico', ar: 'كبسولة تثبيت كيميائي', fr: 'Capsule d\'ancrage chimique', pt: 'Cápsula de chumbador químico', ru: 'Капсула химического анкера', ja: 'ケミカルアンカーカプセル', de: 'Verbundanker-Kapsel', hi: 'केमिकल एंकर कैप्सूल' },
 }
 
@@ -299,16 +299,16 @@ export const productDescriptions: Record<string, Dict> = {
     hi: 'ग्रेड 4.8 / 8.8 / 10.9 के हेक्स बोल्ट और नट, कार्बन स्टील या स्टेनलेस 304/316, M5–M30, लंबाई 20–300 मिमी। फुल थ्रेड DIN 933 और पार्टियल थ्रेड DIN 931।',
   },
   'ibr-nails': {
-    en: 'Umbrella-head roofing nails for IBR and corrugated sheeting, made to SABS 1195 dimensions. Smooth or ring shank, electro-galvanized, 2.5–4.0 mm × 30–100 mm.',
-    zh: '伞形头屋面钉，专用于 IBR 与波纹屋面板，按 SABS 1195 规格生产。光杆或环纹杆，电镀锌，规格 2.5–4.0mm × 30–100mm。',
-    es: 'Clavos de cubierta con cabeza paraguas para chapa IBR y ondulada, conformes a SABS 1195. Vástago liso o anillado, electrocincado, 2,5–4,0 mm × 30–100 mm.',
-    fr: 'Pointes de toiture à tête parapluie pour bacs IBR et ondulés, conformes SABS 1195. Tige lisse ou annelée, électrozinguée, 2,5–4,0 mm × 30–100 mm.',
-    pt: 'Pregos de cobertura com cabeça guarda-chuva para chapa IBR e ondulada, conformes SABS 1195. Haste lisa ou anelada, eletrozincada, 2,5–4,0 mm × 30–100 mm.',
-    ar: 'مسامير أسقف برأس مظلي لألواح IBR والمموجة، مطابقة لـ SABS 1195. ساق ملساء أو محززة حلقيًا، مجلفنة كهربائياً، 2.5–4.0 مم × 30–100 مم.',
-    ru: 'Кровельные гвозди с головкой-зонтом для профилированного листа IBR, соответствуют SABS 1195. Гладкие или с кольцевой насечкой, электрогальванизированные, 2,5–4,0 мм × 30–100 мм.',
-    de: 'Dachnägel mit Schirmkopf für IBR- und Wellbleche, konform zu SABS 1195. Glatt oder Ringschaft, elektroverzinkt, 2,5–4,0 mm × 30–100 mm.',
-    ja: 'IBR・波板用の傘頭ルーフィング釘。SABS 1195準拠。ストレートまたはリングシャンク、電気亜鉛メッキ、2.5～4.0mm × 30～100mm。',
-    hi: 'IBR और कोरुगेटेड शीटिंग के लिए छाता-सिरा रूफिंग नेल, SABS 1195 अनुरूप। स्मूथ या रिंग शैंक, इलेक्ट्रो-गैल्वनाइज़्ड, 2.5–4.0 मिमी × 30–100 मिमी।',
+    en: 'Umbrella-head roofing nails for IBR and corrugated sheeting. Smooth or ring shank, electro-galvanized, 2.5–4.0 mm × 30–100 mm.',
+    zh: '伞形头屋面钉，专用于 IBR 与波纹屋面板。光杆或环纹杆，电镀锌，规格 2.5–4.0mm × 30–100mm。',
+    es: 'Clavos de cubierta con cabeza paraguas para chapa IBR y ondulada. Vástago liso o anillado, electrocincado, 2,5–4,0 mm × 30–100 mm.',
+    fr: 'Pointes de toiture à tête parapluie pour bacs IBR et ondulés. Tige lisse ou annelée, électrozinguée, 2,5–4,0 mm × 30–100 mm.',
+    pt: 'Pregos de cobertura com cabeça guarda-chuva para chapa IBR e ondulada. Haste lisa ou anelada, eletrozincada, 2,5–4,0 mm × 30–100 mm.',
+    ar: 'مسامير أسقف برأس مظلي لألواح IBR والمموجة. ساق ملساء أو محززة حلقيًا، مجلفنة كهربائياً، 2.5–4.0 مم × 30–100 مم.',
+    ru: 'Кровельные гвозди с головкой-зонтом для профилированного листа IBR. Гладкие или с кольцевой насечкой, электрогальванизированные, 2,5–4,0 мм × 30–100 мм.',
+    de: 'Dachnägel mit Schirmkopf für IBR- und Wellbleche. Glatt oder Ringschaft, elektroverzinkt, 2,5–4,0 mm × 30–100 mm.',
+    ja: 'IBR・波板用の傘頭ルーフィング釘。ストレートまたはリングシャンク、電気亜鉛メッキ、2.5～4.0mm × 30～100mm。',
+    hi: 'IBR और कोरुगेटेड शीटिंग के लिए छाता-सिरा रूफिंग नेल। स्मूथ या रिंग शैंक, इलेक्ट्रो-गैल्वनाइज़्ड, 2.5–4.0 मिमी × 30–100 मिमी।',
   },
   'roofing-top-nails': {
     en: 'Umbrella-head roofing nails with PVC, EPDM or EVA cap washers, also sold as Roof Top Nails. Twisted shank, 2.8-5.0 mm × 50-120 mm, galvanized, supplied as nail + cap + washer sets for IBR and corrugated sheeting.',
@@ -323,16 +323,16 @@ export const productDescriptions: Record<string, Dict> = {
     hi: 'अम्ब्रेला हेड रूफिंग नेल, PVC/EPDM/EVA कैप वॉशर के साथ, Roof Top Nails के नाम से भी बिकते हैं। ट्विस्टेड शैंक, 2.8-5.0 मिमी × 50-120 मिमी, जस्ता चढ़ा, नेल + कैप + वॉशर सेट में, IBR और कोरगेटेड शीटिंग के लिए।',
   },
   'anchor-bolts': {
-    en: 'Heavy-duty foundation and anchor bolts, M10–M30 with lengths 75–600 mm, hot-dip galvanized. DIN 529, ASTM F1554 and SABS 153 grades available.',
-    zh: '重型地脚/锚固螺栓，M10–M30、长度 75–600mm，热镀锌。可提供 DIN 529、ASTM F1554 与 SABS 153 等级。',
-    es: 'Pernos de anclaje y de cimentación de alta resistencia, M10–M30 con longitudes de 75–600 mm, galvanizados en caliente. Grados DIN 529, ASTM F1554 y SABS 153 disponibles.',
-    fr: 'Boulons d’ancrage et de fondation haute résistance, M10–M30 et longueurs 75–600 mm, galvanisés à chaud. Classes DIN 529, ASTM F1554 et SABS 153 disponibles.',
-    pt: 'Chumbadores e parafusos de fundação de alta resistência, M10–M30 com comprimentos de 75–600 mm, galvanizados a quente. Classes DIN 529, ASTM F1554 e SABS 153 disponíveis.',
-    ar: 'مراسي وبراغي تثبيت عالية التحمل، M10–M30 وأطوال 75–600 مم، مجلفنة بالغمس الساخن. درجات DIN 529 وASTM F1554 وSABS 153 متوفرة.',
-    ru: 'Фундаментные и анкерные болты высокой нагрузки, M10–M30, длина 75–600 мм, горячее цинкование. Доступны классы DIN 529, ASTM F1554 и SABS 153.',
-    de: 'Schwerlast-Fundament- und Ankerbolzen, M10–M30, Längen 75–600 mm, feuerverzinkt. Erhältlich nach DIN 529, ASTM F1554 und SABS 153.',
-    ja: '重量用途の基礎・アンカーボルト。M10～M30、長さ75～600mm、溶融亜鉛メッキ。DIN 529、ASTM F1554、SABS 153のグレードを用意。',
-    hi: 'भारी-ड्यूटी फाउंडेशन और एंकर बोल्ट, M10–M30, लंबाई 75–600 मिमी, हॉट-डिप गैल्वनाइज़्ड। DIN 529, ASTM F1554 और SABS 153 ग्रेड उपलब्ध।',
+    en: 'Heavy-duty foundation and anchor bolts, M10–M30 with lengths 75–600 mm, hot-dip galvanized. Available to DIN 529 and ASTM F1554.',
+    zh: '重型地脚/锚固螺栓，M10–M30、长度 75–600mm，热镀锌。可按 DIN 529 和 ASTM F1554 供货。',
+    es: 'Pernos de anclaje y de cimentación de alta resistencia, M10–M30 con longitudes de 75–600 mm, galvanizados en caliente. Disponibles según DIN 529 y ASTM F1554.',
+    fr: 'Boulons d’ancrage et de fondation haute résistance, M10–M30 et longueurs 75–600 mm, galvanisés à chaud. Disponibles selon DIN 529 et ASTM F1554.',
+    pt: 'Chumbadores e parafusos de fundação de alta resistência, M10–M30 com comprimentos de 75–600 mm, galvanizados a quente. Disponíveis conforme DIN 529 e ASTM F1554.',
+    ar: 'مراسي وبراغي تثبيت عالية التحمل، M10–M30 وأطوال 75–600 مم، مجلفنة بالغمس الساخن. متوفرة وفق DIN 529 وASTM F1554.',
+    ru: 'Фундаментные и анкерные болты высокой нагрузки, M10–M30, длина 75–600 мм, горячее цинкование. Доступны по DIN 529 и ASTM F1554.',
+    de: 'Schwerlast-Fundament- und Ankerbolzen, M10–M30, Längen 75–600 mm, feuerverzinkt. Erhältlich nach DIN 529 und ASTM F1554.',
+    ja: '重量用途の基礎・アンカーボルト。M10～M30、長さ75～600mm、溶融亜鉛メッキ。DIN 529、ASTM F1554 に対応。',
+    hi: 'भारी-ड्यूटी फाउंडेशन और एंकर बोल्ट, M10–M30, लंबाई 75–600 मिमी, हॉट-डिप गैल्वनाइज़्ड। DIN 529 और ASTM F1554 के अनुसार उपलब्ध।',
   },
   'washers': {
     en: 'Flat, spring and lock washers M6–M36 to DIN 125 / ISO 7089 / DIN 127, in zinc plated carbon steel, hot-dip galvanized or stainless 304/316.',
@@ -779,7 +779,7 @@ export const productDescriptions: Record<string, Dict> = {
   'self-tapping-pan-head-screws': { en: 'Pan head self-tapping screw with a Phillips drive, for sheet metal, plastic and light timber where a clean low head and a standard bit are wanted.', zh: '盘头自攻钉带十字槽，通用批头即可旋入，低平头部不干涉装配面，用于薄钢板、塑料件与轻木基材，牙型按 AB、B、F 三档对应不同厚度。' },
   'solar-end-clamp': { en: 'Solar end clamp that holds the outer edge of a PV module to the rail, anodised aluminium with a stainless bolt, sized for 30 or 35 mm frames.', zh: '光伏边压块，用于组件外缘与导轨的连接，阳极氧化铝配不锈钢螺栓，适配 30 或 35mm 边框。' },
   'solar-mid-clamp': { en: 'Solar mid clamp joining two adjacent PV modules on one rail, anodised aluminium with a stainless bolt, for 30 or 35 mm frames.', zh: '光伏中压块，在同一导轨上连接相邻两块组件，阳极氧化铝配不锈钢螺栓，适配 30 或 35mm 边框。' },
-  'anchor-bolts-sabs-153': { en: 'Anchor bolt made to SABS 153 dimensions for cast-in foundation work: a long threaded end, a hooked or bent tail, sized for columns and plant bases.', zh: '按 SABS 153 尺寸生产的地脚螺栓，用于预埋基础：一端长螺纹、一端弯钩或弯尾，适配立柱与设备基础。' },
+  'anchor-bolts-sabs-153': { en: 'Anchor bolt for cast-in foundation work: a long threaded end, a hooked or bent tail, sized for columns and plant bases.', zh: '地脚螺栓，用于预埋基础：一端长螺纹、一端弯钩或弯尾，适配立柱与设备基础。' },
   'chemical-anchor-capsule': { en: 'Glass capsule of two-component resin, spun in the drilled hole by the rod to mix and cure, the capsule format used with a standard hammer drill.', zh: '双组份树脂玻璃管药剂，靠螺杆旋转破管混合固化，配合普通电锤即可施工的药剂管形式。' },
 }
 
@@ -791,6 +791,14 @@ export const uiLabels: Record<string, Dict> = {
   specifications: {
     en: 'Specifications', zh: '技术规格', es: 'Especificaciones', ar: 'المواصفات', fr: 'Spécifications',
     pt: 'Especificações', ru: 'Характеристики', ja: '仕様', de: 'Technische Daten', hi: 'विनिर्देश',
+  },
+  specification: {
+    en: 'Specification', zh: '参数', es: 'Característica', ar: 'الخاصية', fr: 'Caractéristique',
+    pt: 'Característica', ru: 'Параметр', ja: '項目', de: 'Merkmal', hi: 'विशेषता',
+  },
+  value: {
+    en: 'Value', zh: '参数值', es: 'Valor', ar: 'القيمة', fr: 'Valeur',
+    pt: 'Valor', ru: 'Значение', ja: '内容', de: 'Wert', hi: 'मान',
   },
   features: {
     en: 'Key features', zh: '核心特点', es: 'Características', ar: 'الميزات الرئيسية', fr: 'Caractéristiques',
@@ -838,6 +846,9 @@ export const specLabels: Record<string, Dict> = {
   grade: { en: 'Grade', zh: '强度等级', es: 'Grado', ar: 'الدرجة', fr: 'Grade', pt: 'Grau', ru: 'Класс прочности', ja: '強度等級', de: 'Festigkeitsklasse', hi: 'ग्रेड' },
   packing: { en: 'Packing', zh: '包装', es: 'Embalaje', ar: 'التعبئة', fr: 'Conditionnement', pt: 'Embalagem', ru: 'Упаковка', ja: '梱包', de: 'Verpackung', hi: 'पैकिंग' },
   shielding: { en: 'Shielding gas', zh: '保护气体', es: 'Gas de protección', ar: 'غاز الحماية', fr: 'Gaz de protection', pt: 'Gás de proteção', ru: 'Защитный газ', ja: 'シールドガス', de: 'Schutzgas', hi: 'शील्डिंग गैस' },
+  washer: { en: 'Washer', zh: '垫圈', es: 'Arandela', ar: 'وردة', fr: 'Rondelle', pt: 'Arruela', ru: 'Шайба', ja: '座金', de: 'Unterlegscheibe', hi: 'वॉशर' },
+  fixing: { en: 'Fixing method', zh: '固定方式', es: 'Método de fijación', ar: 'طريقة التثبيت', fr: 'Mode de fixation', pt: 'Método de fixação', ru: 'Способ крепления', ja: '固定方法', de: 'Befestigungsart', hi: 'फिक्सिंग विधि' },
+  angle: { en: 'Tilt angle', zh: '倾角', es: 'Ángulo de inclinación', ar: 'زاوية الميل', fr: 'Angle d’inclinaison', pt: 'Ângulo de inclinação', ru: 'Угол наклона', ja: '傾斜角', de: 'Neigungswinkel', hi: 'झुकाव का कोण' },
   minOrder: { en: 'MOQ', zh: '最小起订量', es: 'Pedido mínimo', ar: 'الحد الأدنى للطلب', fr: 'Quantité minimum', pt: 'Pedido mínimo', ru: 'Минимальный заказ', ja: '最小注文数', de: 'Mindestbestellmenge', hi: 'न्यूनतम ऑर्डर' },
 }
 
