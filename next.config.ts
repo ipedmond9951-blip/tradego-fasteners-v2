@@ -252,6 +252,12 @@ const nextConfig: NextConfig = {
           'high-strength-structural-bolts': 'astm-a325-structural-bolt-set',
           'structural-bolts': 'astm-a325-structural-bolt-set',
           'structural-anchor-bolts': 'astm-a325-structural-bolt-set',
+          // 2026-12-28：文章内链扫出 5 个仍在裸 404 的历史 slug（实链在 uganda/angola/agri 页里）
+          'plow-bolts': 'carriage-bolts',
+          'astm-a325-bolts': 'astm-a325-structural-bolt-set',
+          'astm-a490-bolts': 'astm-a325-structural-bolt-set',
+          'iso-898-1-bolts': 'din931-hex-bolt-grade-8-8-hdg',
+          'astm-a193-b7': 'astm-a193-b7-stud-bolts',
           'washers-flat': 'washers',
           'epdm-washers': 'washers',
           'nylon-washers': 'washers',
