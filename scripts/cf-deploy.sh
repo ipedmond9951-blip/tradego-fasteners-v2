@@ -117,7 +117,24 @@ if [ "$(git branch --show-current)" = "$BRANCH_SRC" ]; then
     fi
   fi
 fi
-git fetch origin --prune >>"$LOG" 2>&1 || die "git fetch 失败"
+# git fetch 带 3 次重试（家宽/代理抖动时会偶发 fetch 失败，重试比直接中止更稳）
+git_fetch_retry() {
+  local target_dir="$1"
+  shift
+  local attempt
+  for attempt in 1 2 3; do
+    if git -C "$target_dir" fetch "$@" >>"$LOG" 2>&1; then
+      [ "$attempt" -gt 1 ] && log "git fetch 第 ${attempt} 次尝试成功（$(basename "$target_dir")）"
+      return 0
+    fi
+    log "WARN: git fetch 第 ${attempt} 次失败，$((attempt * 2)) 秒后重试（$(basename "$target_dir")）"
+    sleep $((attempt * 2))
+  done
+  log "FATAL: git fetch 连续 3 次失败（$target_dir）"
+  return 1
+}
+
+git_fetch_retry "$REPO" origin --prune || die "git fetch 失败"
 
 # 2) 在独立 worktree 上把 main 合进 worker 分支（不碰当前工作区的脏改动）
 # 若 worker 分支已被别的 worktree 检出（如迁移期遗留的 /private/tmp 目录），直接复用那个路径
@@ -130,7 +147,7 @@ if [ ! -d "$WT/.git" ] && [ ! -f "$WT/.git" ]; then
   mkdir -p "$(dirname "$WT")"
   git worktree add "$WT" "$BRANCH_WORKER" >>"$LOG" 2>&1 || die "worktree add 失败 ${WT}"
 fi
-git -C "$WT" fetch origin >>"$LOG" 2>&1 || die "worktree fetch 失败"
+git_fetch_retry "$WT" origin || die "worktree fetch 失败"
 git -C "$WT" checkout "$BRANCH_WORKER" >>"$LOG" 2>&1 || die "checkout $BRANCH_WORKER 失败"
 git -C "$WT" reset --hard "origin/$BRANCH_WORKER" >>"$LOG" 2>&1 || die "reset $BRANCH_WORKER 失败"
 
