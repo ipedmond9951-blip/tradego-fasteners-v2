@@ -141,10 +141,30 @@ try {
   if (!composer) throw new Error('找不到输入框: ' + CFG.composer.join(' | '));
 
   // 清空草稿：ChatGPT 会把未发送的草稿持久化到会话，不清空就会一次次追加，最后超出上限发不出去
+  // 【2026-12-28 修 Gemini 通道】不能用 innerHTML：Gemini 页面有 Trusted Types CSP，
+  // 赋值 innerHTML 直接抛 "This document requires 'TrustedHTML' assignment"，整轮调用 exit 3。
+  // 改成 textContent / replaceChildren（两者都不受 TrustedHTML 约束），textarea 走 value。
   await page.evaluate((s) => {
     const el = document.querySelector(s);
     if (!el) return;
-    el.innerHTML = '';
+    const tag = (el.tagName || '').toUpperCase();
+    if (tag === 'TEXTAREA' || tag === 'INPUT') {
+      el.value = '';
+    } else if (el.isContentEditable || el.getAttribute('contenteditable') === 'true') {
+      try {
+        el.focus();
+        const sel = window.getSelection();
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        sel.removeAllRanges();
+        sel.addRange(range);
+        document.execCommand('delete', false, null);
+      } catch (e) {
+        el.replaceChildren ? el.replaceChildren() : (el.textContent = '');
+      }
+    } else {
+      el.replaceChildren ? el.replaceChildren() : (el.textContent = '');
+    }
     el.dispatchEvent(new InputEvent('input', { bubbles: true, composed: true }));
   }, composer);
   await page.waitForTimeout(300);
