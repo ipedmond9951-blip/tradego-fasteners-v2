@@ -5,9 +5,9 @@
   "readTime": 8,
   "image": "/images/articles/concrete-anchors-fasteners-guide.png",
   "title": {
-    "en": "Complete Guide to Concrete Anchors and Fasteners",
+    "en": "Concrete Anchor Types: Drill Size, Embedment & Load Chart",
     "zh": "混凝土锚栓紧固件完全指南",
-    "es": "Anclajes para hormigón: 3 tipos, carga y empotramiento",
+    "es": "Anclajes para hormigón: broca, empotramiento y par de apriete",
     "ar": "دليل شامل لمثبتات وأدوات التثبيت في الخرسانة",
     "fr": "Guide Complet des Ancrages et Fixations pour Béton",
     "pt": "Guia completo de ancoragens e fixadores para concreto",
@@ -28,7 +28,7 @@
     "de": "Leitfaden zu Betonankern: Erfahren Sie mehr über Typen, Tragfähigkeiten und Montageverfahren und wählen Sie die passende Befestigung für Ihr Bauvorhaben.",
     "hi": "कंक्रीट एंकर के बारे में सब कुछ जानें — प्रकार, भार क्षमता, स्थापना विधियाँ, और सही एंकर का चयन।"
   },
-  "keywords": "concrete anchors, masonry fasteners, wedge anchors, sleeve anchors, drop-in anchors, concrete bolt types",
+  "keywords": "concrete anchors, masonry fasteners, wedge anchors, sleeve anchors, drop-in anchors, concrete bolt types, concrete anchor drill size, wedge anchor torque, concrete anchor embedment depth, anclaje broca, par de apriete anclaje",
   "sections": [
     {
       "id": "types-of-concrete-anchors",
@@ -318,6 +318,122 @@
       ]
     },
     {
+      "id": "drill-embedment-torque-matrix",
+      "heading": {
+        "en": "Drill bit, embedment and torque by diameter",
+        "es": "Broca, empotramiento y par de apriete por diámetro"
+      },
+      "table": {
+        "headers": [
+          "Anchor Ø",
+          "Drill bit",
+          "Min. embedment",
+          "Tightening torque",
+          "Typical tension (kN)"
+        ],
+        "rows": [
+          [
+            "M6",
+            "6 mm",
+            "30 mm",
+            "10–15 N·m",
+            "3–6"
+          ],
+          [
+            "M8",
+            "8 mm",
+            "40 mm",
+            "20–25 N·m",
+            "5–9"
+          ],
+          [
+            "M10",
+            "10 mm",
+            "50 mm",
+            "40–45 N·m",
+            "8–15"
+          ],
+          [
+            "M12",
+            "12 mm",
+            "60 mm",
+            "60–75 N·m",
+            "14–22"
+          ],
+          [
+            "M16",
+            "16 mm",
+            "80 mm",
+            "120–150 N·m",
+            "22–35"
+          ],
+          [
+            "M20",
+            "20 mm",
+            "100 mm",
+            "200–250 N·m",
+            "35–55"
+          ],
+          [
+            "M24",
+            "24 mm",
+            "120 mm",
+            "300–350 N·m",
+            "50–80"
+          ]
+        ]
+      },
+      "body": {
+        "en": "<p>Wedge and sleeve anchors use a drill bit equal to their nominal diameter — an M10 anchor needs a 10 mm carbide masonry bit, not 12 mm. Oversize holes are the single most common reason an anchor pulls out at half its rated load, because the expansion collar cannot develop bearing pressure on the hole wall.</p><p>Embedment and torque in the table are practical starting points; the governing figures are in the manufacturer's test report for the specific product. Drill 10 mm deeper than the required embedment so dust and the tip of the anchor do not bottom out, blow the hole clean, and torque in two passes to the value on the datasheet rather than \"until it feels tight\".</p><p>Concrete screws are the exception: they use the supplier's slightly undersized bit (typically 0.5–1 mm below nominal), and over-drilling removes the thread engagement they depend on.</p>",
+        "es": "<p>Los anclajes de expansión (cuña y camisa) se taladran con broca del mismo diámetro nominal: un anclaje M10 pide broca de 10 mm para hormigón, no de 12 mm. El agujero sobredimensionado es la causa más frecuente de que el anclaje salga con la mitad de la carga de catálogo, porque el collar de expansión no llega a apoyar en la pared del taladro.</p><p>Las cifras de la tabla son puntos de partida prácticos; el valor de proyecto es el del informe de ensayo del producto concreto. Taladre 10 mm más profundo que el empotramiento requerido para que el polvo y la punta del anclaje no hagan tope, limpie el agujero con soplado y cepillo, y aplique el par en dos pasadas hasta el valor de la ficha técnica, no «hasta que aguante».</p><p>El tornillo de hormigón es la excepción: usa la broca ligeramente menor que indica el fabricante (normalmente 0,5–1 mm por debajo del nominal), porque sobretaladrar elimina la rosca que lo sostiene.</p>"
+      }
+    },
+    {
+      "id": "which-standard-backs-the-number",
+      "heading": {
+        "en": "Which standard backs the load figure",
+        "es": "Qué norma respalda cada cifra de carga"
+      },
+      "table": {
+        "headers": [
+          "Document",
+          "What it actually covers",
+          "What it does not give you"
+        ],
+        "rows": [
+          [
+            "EAD 330232 (ETA)",
+            "European assessment of a mechanical fastener for concrete; the ETA carries the characteristic tension and shear values",
+            "A design for your project — loads must still be checked against the concrete you have"
+          ],
+          [
+            "EN 1992-4",
+            "Design of fastenings in concrete: partial factors, edge and spacing rules, cracked-concrete cases",
+            "Product test data — it refers back to the ETA"
+          ],
+          [
+            "ACI 355.2",
+            "Qualification testing of post-installed mechanical anchors in the US system",
+            "Installation torque for a specific brand"
+          ],
+          [
+            "ASTM E488 / E1512",
+            "Strength testing of anchors in concrete and masonry",
+            "Any qualification for seismic or fire exposure on its own"
+          ],
+          [
+            "Mill test certificate (EN 10204 3.1)",
+            "Chemical composition and mechanical properties of the steel the anchor is made from",
+            "Anchor performance in concrete — that is the ETA/test report"
+          ]
+        ]
+      },
+      "body": {
+        "en": "<p>Buyers conflate these documents, and suppliers let them. An ETA tells you what the anchor reached in test; a mill certificate tells you what steel went into it. Neither is a design, and neither is an installation instruction for your slab. When a tender asks for \"certified anchors\", ask which of the five documents on the list is meant, because the price and the lead time differ.</p><p>For export lots we issue the 3.1 mill certificate per heat number and a dimensional inspection report per lot; ETA documents belong to the licensed product and are supplied as the manufacturer's PDF when the ordered item is the assessed one.</p>",
+        "es": "<p>Estos documentos se confunden a menudo, y algunos proveedores lo aprovechan. Un ETA dice qué alcanzó el anclaje en ensayo; un certificado de colada dice qué acero lleva. Ninguno de los dos es un cálculo de proyecto ni una instrucción de montaje para su losa. Cuando un pliego exige «anclajes certificados», conviene preguntar a cuál de los cinco documentos de la tabla se refiere: cambian el precio y el plazo.</p><p>En nuestros lotes de exportación emitimos el certificado de colada 3.1 por número de colada y un informe dimensional por lote; los documentos ETA pertenecen al producto evaluado y se entregan como PDF del fabricante cuando el artículo pedido es el evaluado.</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
@@ -393,16 +509,24 @@
   },
   "relatedArticles": [
     {
+      "slug": "wedge-anchors-buying-guide",
+      "title": "Wedge Anchors: M6–M24 Sizing, Torque & Concrete Loads"
+    },
+    {
+      "slug": "sleeve-anchors-buying-guide",
+      "title": "Sleeve Anchors Buying Guide"
+    },
+    {
+      "slug": "concrete-anchors-selection-guide",
+      "title": "Concrete Anchor Selection Guide"
+    },
+    {
       "slug": "anchor-bolts-selection-guide",
       "title": "Anchor Bolts Selection Guide: Types and Load Ratings"
     },
     {
-      "slug": "concrete-screws-anchors-guide",
-      "title": "Concrete Screws and Anchors: Selection and Installation"
-    },
-    {
-      "slug": "conveyor-belt-fasteners-tools",
-      "title": "Conveyor Belt Fasteners and Tools Guide"
+      "slug": "fastener-standards-din-iso-astm-comparison",
+      "title": "DIN / ISO / ASTM fastener standards comparison"
     }
   ],
   "dataSource": [
@@ -423,9 +547,9 @@
   ],
   "region": "global",
   "metaDescription": {
-    "en": "Concrete anchors secure objects to concrete, brick or masonry. Compare chemical, expansion and screw-in types, then get a matched quote.",
+    "en": "Concrete anchor types compared by drill bit size, minimum embedment and tightening torque, with the standard behind each load figure and M10–M20 examples.",
     "zh": "了解混凝土锚栓紧固件：类型、载荷能力、安装方法，以及如何选择合适的锚栓。",
-    "es": "Anclajes para hormigón: compara químico, expansión y atornillado por carga admisible, profundidad de empotramiento y errores de montaje frecuentes.",
+    "es": "Anclajes para hormigón por tipo: broca correcta, empotramiento mínimo y par de apriete por diámetro M6–M24, con la norma que respalda cada cifra de carga.",
     "ar": "تعرف على كل شيء عن أنظمة التثبيت الخرسانية: الأنواع والقدرات وأساليب التركيب وكيفية اختيار المرابط المناسبة.",
     "fr": "Tout savoir sur les ancrages pour béton : types, capacités de charge, méthodes d'installation et comment choisir le bon ancrage.",
     "pt": "Aprenda tudo sobre ancoragens para concreto: tipos, capacidades de carga, métodos de instalação e como escolher a ancoragem certa.",
@@ -436,9 +560,17 @@
   },
   "metaOptimized": {
     "date": "2026-12-28",
-    "reason": "GSC high impressions low CTR — batch-1 title/meta rewrite",
+    "reason": "Gemini P2 hub: 加钻头/埋深/扭矩规格矩阵 + 标准交叉对照（es 677 展示/位次8.9/0点击）",
     "keyword": "anclajes para hormigón",
     "prevTitle": "Anclajes para hormigón: químico, expansión o tornillo",
-    "prevMeta": "Qué anclaje elegir según el hormigón: químico, de expansión y atornillado, con carga, profundidad de empotramiento y errores de instalación frecuentes."
+    "prevMeta": "Qué anclaje elegir según el hormigón: químico, de expansión y atornillado, con carga, profundidad de empotramiento y errores de instalación frecuentes.",
+    "es": {
+      "prevTitle": "Anclajes para hormigón: 3 tipos, carga y empotramiento",
+      "prevMeta": "Anclajes para hormigón: compara químico, expansión y atornillado por carga admisible, profundidad de empotramiento y errores de montaje frecuentes."
+    },
+    "en": {
+      "prevTitle": "Complete Guide to Concrete Anchors and Fasteners",
+      "prevMeta": "Concrete anchors secure objects to concrete, brick or masonry. Compare chemical, expansion and screw-in types, then get a matched quote."
+    }
   }
 }
