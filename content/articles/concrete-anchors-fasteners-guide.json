@@ -324,64 +324,426 @@
         "es": "Broca, empotramiento y par de apriete por diámetro"
       },
       "table": {
-        "headers": [
-          "Anchor Ø",
-          "Drill bit",
-          "Min. embedment",
-          "Tightening torque",
-          "Typical tension (kN)"
-        ],
-        "rows": [
-          [
-            "M6",
-            "6 mm",
-            "30 mm",
-            "10–15 N·m",
-            "3–6"
+        "en": {
+          "headers": [
+            "Anchor Ø",
+            "Drill bit",
+            "Min. embedment",
+            "Tightening torque",
+            "Typical tension (kN)"
           ],
-          [
-            "M8",
-            "8 mm",
-            "40 mm",
-            "20–25 N·m",
-            "5–9"
-          ],
-          [
-            "M10",
-            "10 mm",
-            "50 mm",
-            "40–45 N·m",
-            "8–15"
-          ],
-          [
-            "M12",
-            "12 mm",
-            "60 mm",
-            "60–75 N·m",
-            "14–22"
-          ],
-          [
-            "M16",
-            "16 mm",
-            "80 mm",
-            "120–150 N·m",
-            "22–35"
-          ],
-          [
-            "M20",
-            "20 mm",
-            "100 mm",
-            "200–250 N·m",
-            "35–55"
-          ],
-          [
-            "M24",
-            "24 mm",
-            "120 mm",
-            "300–350 N·m",
-            "50–80"
+          "rows": [
+            [
+              "M6",
+              "6 mm",
+              "30 mm",
+              "10–15 N·m",
+              "3–6"
+            ],
+            [
+              "M8",
+              "8 mm",
+              "40 mm",
+              "20–25 N·m",
+              "5–9"
+            ],
+            [
+              "M10",
+              "10 mm",
+              "50 mm",
+              "40–45 N·m",
+              "8–15"
+            ],
+            [
+              "M12",
+              "12 mm",
+              "60 mm",
+              "60–75 N·m",
+              "14–22"
+            ],
+            [
+              "M16",
+              "16 mm",
+              "80 mm",
+              "120–150 N·m",
+              "22–35"
+            ],
+            [
+              "M20",
+              "20 mm",
+              "100 mm",
+              "200–250 N·m",
+              "35–55"
+            ],
+            [
+              "M24",
+              "24 mm",
+              "120 mm",
+              "300–350 N·m",
+              "50–80"
+            ]
           ]
-        ]
+        },
+        "es": {
+          "headers": [
+            "Ø anclaje",
+            "Broca",
+            "Empotramiento mín.",
+            "Par de apriete",
+            "Tracción típica (kN)"
+          ],
+          "rows": [
+            [
+              "M6",
+              "6 mm",
+              "30 mm",
+              "10–15 N·m",
+              "3–6"
+            ],
+            [
+              "M8",
+              "8 mm",
+              "40 mm",
+              "20–25 N·m",
+              "5–9"
+            ],
+            [
+              "M10",
+              "10 mm",
+              "50 mm",
+              "40–45 N·m",
+              "8–15"
+            ],
+            [
+              "M12",
+              "12 mm",
+              "60 mm",
+              "60–75 N·m",
+              "14–22"
+            ],
+            [
+              "M16",
+              "16 mm",
+              "80 mm",
+              "120–150 N·m",
+              "22–35"
+            ],
+            [
+              "M20",
+              "20 mm",
+              "100 mm",
+              "200–250 N·m",
+              "35–55"
+            ],
+            [
+              "M24",
+              "24 mm",
+              "120 mm",
+              "300–350 N·m",
+              "50–80"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "锚栓直径",
+            "钻头",
+            "最小埋深",
+            "拧紧扭矩",
+            "典型抗拉（kN）"
+          ],
+          "rows": [
+            [
+              "M6",
+              "6 mm",
+              "30 mm",
+              "10–15 N·m",
+              "3–6"
+            ],
+            [
+              "M8",
+              "8 mm",
+              "40 mm",
+              "20–25 N·m",
+              "5–9"
+            ],
+            [
+              "M10",
+              "10 mm",
+              "50 mm",
+              "40–45 N·m",
+              "8–15"
+            ],
+            [
+              "M12",
+              "12 mm",
+              "60 mm",
+              "60–75 N·m",
+              "14–22"
+            ],
+            [
+              "M16",
+              "16 mm",
+              "80 mm",
+              "120–150 N·m",
+              "22–35"
+            ],
+            [
+              "M20",
+              "20 mm",
+              "100 mm",
+              "200–250 N·m",
+              "35–55"
+            ],
+            [
+              "M24",
+              "24 mm",
+              "120 mm",
+              "300–350 N·m",
+              "50–80"
+            ]
+          ]
+        },
+        "de": {
+          "headers": [
+            "Anker-Ø",
+            "Bohrer",
+            "Mindest-Verankerungstiefe",
+            "Drehmoment",
+            "Zuglast typ. (kN)"
+          ],
+          "rows": [
+            [
+              "M6",
+              "6 mm",
+              "30 mm",
+              "10–15 N·m",
+              "3–6"
+            ],
+            [
+              "M8",
+              "8 mm",
+              "40 mm",
+              "20–25 N·m",
+              "5–9"
+            ],
+            [
+              "M10",
+              "10 mm",
+              "50 mm",
+              "40–45 N·m",
+              "8–15"
+            ],
+            [
+              "M12",
+              "12 mm",
+              "60 mm",
+              "60–75 N·m",
+              "14–22"
+            ],
+            [
+              "M16",
+              "16 mm",
+              "80 mm",
+              "120–150 N·m",
+              "22–35"
+            ],
+            [
+              "M20",
+              "20 mm",
+              "100 mm",
+              "200–250 N·m",
+              "35–55"
+            ],
+            [
+              "M24",
+              "24 mm",
+              "120 mm",
+              "300–350 N·m",
+              "50–80"
+            ]
+          ]
+        },
+        "fr": {
+          "headers": [
+            "Ø ancre",
+            "Foret",
+            "Encastrement min.",
+            "Couple de serrage",
+            "Traction typ. (kN)"
+          ],
+          "rows": [
+            [
+              "M6",
+              "6 mm",
+              "30 mm",
+              "10–15 N·m",
+              "3–6"
+            ],
+            [
+              "M8",
+              "8 mm",
+              "40 mm",
+              "20–25 N·m",
+              "5–9"
+            ],
+            [
+              "M10",
+              "10 mm",
+              "50 mm",
+              "40–45 N·m",
+              "8–15"
+            ],
+            [
+              "M12",
+              "12 mm",
+              "60 mm",
+              "60–75 N·m",
+              "14–22"
+            ],
+            [
+              "M16",
+              "16 mm",
+              "80 mm",
+              "120–150 N·m",
+              "22–35"
+            ],
+            [
+              "M20",
+              "20 mm",
+              "100 mm",
+              "200–250 N·m",
+              "35–55"
+            ],
+            [
+              "M24",
+              "24 mm",
+              "120 mm",
+              "300–350 N·m",
+              "50–80"
+            ]
+          ]
+        },
+        "pt": {
+          "headers": [
+            "Ø chumbador",
+            "Broca",
+            "Embutimento mín.",
+            "Torque",
+            "Tração típica (kN)"
+          ],
+          "rows": [
+            [
+              "M6",
+              "6 mm",
+              "30 mm",
+              "10–15 N·m",
+              "3–6"
+            ],
+            [
+              "M8",
+              "8 mm",
+              "40 mm",
+              "20–25 N·m",
+              "5–9"
+            ],
+            [
+              "M10",
+              "10 mm",
+              "50 mm",
+              "40–45 N·m",
+              "8–15"
+            ],
+            [
+              "M12",
+              "12 mm",
+              "60 mm",
+              "60–75 N·m",
+              "14–22"
+            ],
+            [
+              "M16",
+              "16 mm",
+              "80 mm",
+              "120–150 N·m",
+              "22–35"
+            ],
+            [
+              "M20",
+              "20 mm",
+              "100 mm",
+              "200–250 N·m",
+              "35–55"
+            ],
+            [
+              "M24",
+              "24 mm",
+              "120 mm",
+              "300–350 N·m",
+              "50–80"
+            ]
+          ]
+        },
+        "ru": {
+          "headers": [
+            "Ø анкера",
+            "Сверло",
+            "Мин. глубина",
+            "Момент затяжки",
+            "Растяжение, тип. (кН)"
+          ],
+          "rows": [
+            [
+              "M6",
+              "6 mm",
+              "30 mm",
+              "10–15 N·m",
+              "3–6"
+            ],
+            [
+              "M8",
+              "8 mm",
+              "40 mm",
+              "20–25 N·m",
+              "5–9"
+            ],
+            [
+              "M10",
+              "10 mm",
+              "50 mm",
+              "40–45 N·m",
+              "8–15"
+            ],
+            [
+              "M12",
+              "12 mm",
+              "60 mm",
+              "60–75 N·m",
+              "14–22"
+            ],
+            [
+              "M16",
+              "16 mm",
+              "80 mm",
+              "120–150 N·m",
+              "22–35"
+            ],
+            [
+              "M20",
+              "20 mm",
+              "100 mm",
+              "200–250 N·m",
+              "35–55"
+            ],
+            [
+              "M24",
+              "24 mm",
+              "120 mm",
+              "300–350 N·m",
+              "50–80"
+            ]
+          ]
+        }
       },
       "body": {
         "en": "<p>Wedge and sleeve anchors use a drill bit equal to their nominal diameter — an M10 anchor needs a 10 mm carbide masonry bit, not 12 mm. Oversize holes are the single most common reason an anchor pulls out at half its rated load, because the expansion collar cannot develop bearing pressure on the hole wall.</p><p>Embedment and torque in the table are practical starting points; the governing figures are in the manufacturer's test report for the specific product. Drill 10 mm deeper than the required embedment so dust and the tip of the anchor do not bottom out, blow the hole clean, and torque in two passes to the value on the datasheet rather than \"until it feels tight\".</p><p>Concrete screws are the exception: they use the supplier's slightly undersized bit (typically 0.5–1 mm below nominal), and over-drilling removes the thread engagement they depend on.</p>",
@@ -395,38 +757,244 @@
         "es": "Qué norma respalda cada cifra de carga"
       },
       "table": {
-        "headers": [
-          "Document",
-          "What it actually covers",
-          "What it does not give you"
-        ],
-        "rows": [
-          [
-            "EAD 330232 (ETA)",
-            "European assessment of a mechanical fastener for concrete; the ETA carries the characteristic tension and shear values",
-            "A design for your project — loads must still be checked against the concrete you have"
+        "en": {
+          "headers": [
+            "Document",
+            "What it actually covers",
+            "What it does not give you"
           ],
-          [
-            "EN 1992-4",
-            "Design of fastenings in concrete: partial factors, edge and spacing rules, cracked-concrete cases",
-            "Product test data — it refers back to the ETA"
-          ],
-          [
-            "ACI 355.2",
-            "Qualification testing of post-installed mechanical anchors in the US system",
-            "Installation torque for a specific brand"
-          ],
-          [
-            "ASTM E488 / E1512",
-            "Strength testing of anchors in concrete and masonry",
-            "Any qualification for seismic or fire exposure on its own"
-          ],
-          [
-            "Mill test certificate (EN 10204 3.1)",
-            "Chemical composition and mechanical properties of the steel the anchor is made from",
-            "Anchor performance in concrete — that is the ETA/test report"
+          "rows": [
+            [
+              "EAD 330232 (ETA)",
+              "European assessment of a mechanical fastener for concrete; the ETA carries the characteristic tension and shear values",
+              "A design for your project — loads must still be checked against the concrete you have"
+            ],
+            [
+              "EN 1992-4",
+              "Design of fastenings in concrete: partial factors, edge and spacing rules, cracked-concrete cases",
+              "Product test data — it refers back to the ETA"
+            ],
+            [
+              "ACI 355.2",
+              "Qualification testing of post-installed mechanical anchors in the US system",
+              "Installation torque for a specific brand"
+            ],
+            [
+              "ASTM E488 / E1512",
+              "Strength testing of anchors in concrete and masonry",
+              "Any qualification for seismic or fire exposure on its own"
+            ],
+            [
+              "Mill test certificate (EN 10204 3.1)",
+              "Chemical composition and mechanical properties of the steel the anchor is made from",
+              "Anchor performance in concrete — that is the ETA/test report"
+            ]
           ]
-        ]
+        },
+        "es": {
+          "headers": [
+            "Documento",
+            "Qué cubre realmente",
+            "Qué no le da"
+          ],
+          "rows": [
+            [
+              "EAD 330232 (ETA)",
+              "Evaluación europea del anclaje mecánico para hormigón; el ETA contiene los valores característicos de tracción y cortante",
+              "Un cálculo para su obra — la carga debe comprobarse contra el hormigón que tenga"
+            ],
+            [
+              "EN 1992-4",
+              "Cálculo de fijaciones en hormigón: coeficientes parciales, reglas de borde y separación, casos de hormigón fisurado",
+              "Datos de ensayo del producto — remite al ETA"
+            ],
+            [
+              "ACI 355.2",
+              "Ensayos de cualificación de anclajes mecánicos posinstalados (sistema estadounidense)",
+              "El par de apriete de una marca concreta"
+            ],
+            [
+              "ASTM E488 / E1512",
+              "Ensayos de resistencia de anclajes en hormigón y fábrica",
+              "Cualquier cualificación sísmica o al fuego por sí sola"
+            ],
+            [
+              "Certificado de colada (EN 10204 3.1)",
+              "Composición química y propiedades mecánicas del acero del que está hecho el anclaje",
+              "El comportamiento del anclaje en el hormigón — eso es el ETA o el informe de ensayo"
+            ]
+          ]
+        },
+        "zh": {
+          "headers": [
+            "文件",
+            "实际覆盖什么",
+            "不提供什么"
+          ],
+          "rows": [
+            [
+              "EAD 330232（ETA）",
+              "混凝土机械锚栓的欧洲评估，ETA 里给的是抗拉与抗剪特征值",
+              "你项目的设计计算——仍需按实际混凝土核算"
+            ],
+            [
+              "EN 1992-4",
+              "混凝土紧固件设计：分项系数、边距与间距规则、开裂混凝土工况",
+              "产品试验数据——它反过来引用 ETA"
+            ],
+            [
+              "ACI 355.2",
+              "美标体系下后置机械锚栓的资格试验",
+              "某个具体品牌的安装扭矩"
+            ],
+            [
+              "ASTM E488 / E1512",
+              "混凝土与砌体中锚栓的强度试验",
+              "单独的抗震或防火资格"
+            ],
+            [
+              "材质单（EN 10204 3.1）",
+              "锚栓所用钢材的化学成分与力学性能",
+              "锚栓在混凝土中的性能——那是 ETA 或试验报告"
+            ]
+          ]
+        },
+        "de": {
+          "headers": [
+            "Dokument",
+            "Was es wirklich abdeckt",
+            "Was es nicht liefert"
+          ],
+          "rows": [
+            [
+              "EAD 330232 (ETA)",
+              "Europäische Bewertung des mechanischen Dübels für Beton; die ETA enthält die charakteristischen Zug- und Querlastwerte",
+              "Eine Bemessung für Ihr Projekt — die Last muss gegen Ihren Beton geprüft werden"
+            ],
+            [
+              "EN 1992-4",
+              "Bemessung von Befestigungen in Beton: Teilsicherheitsbeiwerte, Rand- und Achsabstände, gerissener Beton",
+              "Produktprüfdaten — verweist auf die ETA"
+            ],
+            [
+              "ACI 355.2",
+              "Qualifizierungsprüfung nachträglich montierter mechanischer Anker (US-System)",
+              "Das Anzugsdrehmoment eines bestimmten Herstellers"
+            ],
+            [
+              "ASTM E488 / E1512",
+              "Festigkeitsprüfung von Ankern in Beton und Mauerwerk",
+              "Eine eigenständige Erdbeben- oder Brandqualifikation"
+            ],
+            [
+              "Werkszeugnis (EN 10204 3.1)",
+              "Chemische Zusammensetzung und mechanische Eigenschaften des Stahls",
+              "Das Verhalten im Beton — das ist die ETA bzw. der Prüfbericht"
+            ]
+          ]
+        },
+        "fr": {
+          "headers": [
+            "Document",
+            "Ce qu'il couvre réellement",
+            "Ce qu'il ne donne pas"
+          ],
+          "rows": [
+            [
+              "EAD 330232 (ETA)",
+              "European assessment of a mechanical fastener for concrete; the ETA carries the characteristic tension and shear values",
+              "A design for your project — loads must still be checked against the concrete you have"
+            ],
+            [
+              "EN 1992-4",
+              "Design of fastenings in concrete: partial factors, edge and spacing rules, cracked-concrete cases",
+              "Product test data — it refers back to the ETA"
+            ],
+            [
+              "ACI 355.2",
+              "Qualification testing of post-installed mechanical anchors in the US system",
+              "Installation torque for a specific brand"
+            ],
+            [
+              "ASTM E488 / E1512",
+              "Strength testing of anchors in concrete and masonry",
+              "Any qualification for seismic or fire exposure on its own"
+            ],
+            [
+              "Mill test certificate (EN 10204 3.1)",
+              "Chemical composition and mechanical properties of the steel the anchor is made from",
+              "Anchor performance in concrete — that is the ETA/test report"
+            ]
+          ]
+        },
+        "pt": {
+          "headers": [
+            "Documento",
+            "O que realmente cobre",
+            "O que não entrega"
+          ],
+          "rows": [
+            [
+              "EAD 330232 (ETA)",
+              "European assessment of a mechanical fastener for concrete; the ETA carries the characteristic tension and shear values",
+              "A design for your project — loads must still be checked against the concrete you have"
+            ],
+            [
+              "EN 1992-4",
+              "Design of fastenings in concrete: partial factors, edge and spacing rules, cracked-concrete cases",
+              "Product test data — it refers back to the ETA"
+            ],
+            [
+              "ACI 355.2",
+              "Qualification testing of post-installed mechanical anchors in the US system",
+              "Installation torque for a specific brand"
+            ],
+            [
+              "ASTM E488 / E1512",
+              "Strength testing of anchors in concrete and masonry",
+              "Any qualification for seismic or fire exposure on its own"
+            ],
+            [
+              "Mill test certificate (EN 10204 3.1)",
+              "Chemical composition and mechanical properties of the steel the anchor is made from",
+              "Anchor performance in concrete — that is the ETA/test report"
+            ]
+          ]
+        },
+        "ru": {
+          "headers": [
+            "Документ",
+            "Что реально охватывает",
+            "Чего не даёт"
+          ],
+          "rows": [
+            [
+              "EAD 330232 (ETA)",
+              "European assessment of a mechanical fastener for concrete; the ETA carries the characteristic tension and shear values",
+              "A design for your project — loads must still be checked against the concrete you have"
+            ],
+            [
+              "EN 1992-4",
+              "Design of fastenings in concrete: partial factors, edge and spacing rules, cracked-concrete cases",
+              "Product test data — it refers back to the ETA"
+            ],
+            [
+              "ACI 355.2",
+              "Qualification testing of post-installed mechanical anchors in the US system",
+              "Installation torque for a specific brand"
+            ],
+            [
+              "ASTM E488 / E1512",
+              "Strength testing of anchors in concrete and masonry",
+              "Any qualification for seismic or fire exposure on its own"
+            ],
+            [
+              "Mill test certificate (EN 10204 3.1)",
+              "Chemical composition and mechanical properties of the steel the anchor is made from",
+              "Anchor performance in concrete — that is the ETA/test report"
+            ]
+          ]
+        }
       },
       "body": {
         "en": "<p>Buyers conflate these documents, and suppliers let them. An ETA tells you what the anchor reached in test; a mill certificate tells you what steel went into it. Neither is a design, and neither is an installation instruction for your slab. When a tender asks for \"certified anchors\", ask which of the five documents on the list is meant, because the price and the lead time differ.</p><p>For export lots we issue the 3.1 mill certificate per heat number and a dimensional inspection report per lot; ETA documents belong to the licensed product and are supplied as the manufacturer's PDF when the ordered item is the assessed one.</p>",
