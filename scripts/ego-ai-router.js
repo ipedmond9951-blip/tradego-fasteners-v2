@@ -35,10 +35,19 @@ function pickLast(nodes) {
 async function diffReply(page, prompt) {
   return await page.evaluate((p) => {
     const text = document.body.innerText || '';
-    const key = p.slice(0, 30).trim();
-    const i = text.lastIndexOf(key);
-    if (i < 0) return '';
-    let rest = text.slice(i + key.length);
+    // 【2026-12-28】原来只用提问前 30 字做锚点，会把"提问原文"当成回复（Gemini 尤甚），
+    // 现在优先按整段提问定位，取提问之后的文本；找不到整段再退回首 30 字锚点。
+    const full = (p || '').replace(/\s+/g, ' ').trim();
+    const norm = text.replace(/\s+/g, ' ');
+    let rest = '';
+    if (full && norm.includes(full)) {
+      rest = norm.slice(norm.lastIndexOf(full) + full.length);
+    } else {
+      const key = p.slice(0, 30).trim();
+      const i = text.lastIndexOf(key);
+      if (i < 0) return '';
+      rest = text.slice(i + key.length);
+    }
     const tails = ['ChatGPT can make mistakes', 'ChatGPT 可能会犯错', 'Latest response',
                    'Response complete', 'Think\n', 'Gemini can make mistakes', 'Gemini 可能会出错',
                    'Google 可能会出错', '查看结果', 'Copy code', 'Copy\n'];
@@ -205,16 +214,27 @@ try {
   const deadline = Date.now() + CFG.timeoutMs;
   while (Date.now() < deadline) {
     await page.waitForTimeout(2500);
-    const cur = await page.evaluate((sels) => {
+    const cur = await page.evaluate((sels, pHead) => {
       const nodes = sels.flatMap((s) => [...document.querySelectorAll(s)]);
       for (let i = nodes.length - 1; i >= 0; i--) {
         const t = (nodes[i].innerText || '').trim();
-        if (t) return t;
+        if (!t) continue;
+        // 跳过"用户提问回显/草稿"节点：ChatGPT 与 Gemini 都会把提问渲染成带 .markdown 的气泡
+        if (pHead && t.slice(0, 40) === pHead) continue;
+        if (pHead && t.indexOf(pHead) >= 0 && t.indexOf(pHead) < 80) continue;
+        return t;
       }
       return '';
-    }, CFG.answer);
+    }, CFG.answer, (CFG.prompt || '').slice(0, 40));
     let cand = cur;
     if (!cand || cand.length < MIN_REPLY) cand = await diffReply(page, CFG.prompt);
+    // Gemini 会把提问原文回显在回复容器里（提示词越长越容易抓成"回复就是提问"），先剥掉开头那段
+    const pHead = (CFG.prompt || '').slice(0, 40);
+    if (cand && pHead) {
+      const i = cand.indexOf(pHead);
+      if (i === 0) cand = cand.slice(pHead.length).trim();
+      else if (i > 0 && i < 80) cand = cand.slice(i + pHead.length).trim();
+    }
     if (cand && cand !== before) {
       if (cand === prev) { stable++; if (stable >= 2 && reply.length > MIN_REPLY) break; }
       else { reply = cand; prev = cand; stable = 0; }
