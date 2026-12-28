@@ -589,3 +589,12 @@
 - 判读：更正信未劝退客户，但邮件线已到边际——按口径转人工 WhatsApp（桌面/手机手动发），邮件不再追问。
 - 动作：追踪名单第 7 行改「已转人工（WhatsApp）/ 下次动作 2026-12-25」；冷邮序列早前已停（`enr_0787cde49c2fe57e6f` completed）。
 - 巡检记录：`inbox/2026-12-25-邮箱巡检.md`（本轮 A 类 1 封、B/C 各 0、E 4、F 3）。
+
+## 2026-12-28 10:40 CST ｜ 巡检：巴基斯坦 Petroseal 回冷邮（A 类 1 封）＋沙特 Polywed 退订压制
+
+- **Petroseal Enterprises（PK）** `info@petrosealenterprises.com`，2026-12-27 22:06 +0500 回我方当日 01:04（北京）发出的防水线冷邮首触（`track_1798391086717_ysu95s`，SBS/TPO 膜，From sales@outreach.tradego-fasteners.com），**间隔 2 分钟**。正文两句：`We are buying from a local importer.` / `We move the most is SBS/APP 3mm/4mm, self adhesive.` → 现走本地进口商，跑量 SBS/APP 3mm/4mm 自粘，属渠道确认＋规格交底，可往下谈。
+- Lead `customer_leads` id 17774（leadgen_search / wp-search PK / 官网已核实 / 电话 0321 8489737、0317 4058560）→ 置 `replied`；冷邮序列 `enr_522e772d3d12589845` 置 completed（原定 12-31 01:04 发第 2 封，不再发）。
+- 回信口径（待批准）：发 SBS/APP 3mm/4mm 规格书＋卷装清单（**零价格、零 MOQ、零交期**）；问自粘面类型（薄膜/矿物砂面）、卷宽卷长、清关港（Karachi vs Port Qasim）、月用量；要 WhatsApp 与现用卷标签/断面照；报价只走 WhatsApp +86 159 6340 9951。草稿 `tradego-social/inbox/2026-12-28-回信草稿-Petroseal.md`。
+- **Polywed（沙特）退订落库**：12-26 收 Apple Mail 一键退订，上轮只报未写。本轮补：`email_suppressions` 插 `info@polywed.com.sa / unsubscribe / email-reply`；lead id 15229 → `unsubscribed`；`enr_0aa35dbf432390547f` → completed（其 step 2 已逾期，随时会被下一批捞走）。
+- **风险记录**：冷邮链路实际仍在发——12-28 01:00 北京批次 150 封防水 step1＋2 封 prospect step3；12-27 亦有 68/35/21。防水 step 2 累计 0 封但队列 24 个入组已逾期（最早 12-26），下一批可能开闸，需先过抑制表与已回信客户。
+- 其余：B 0 / C 0 / D 0 / E 5（全 DMARC）/ F 0；站内表单新线索 0；真实站内积压 0（仅自家测试单 id 15611）；inquiries 24 条不变（Vorarc id 19 仍 new）；追踪名单 8 条、本轮 0 条新回信（Chris Commerce 今日到期、prmdsharma 逾期 2 天）。
