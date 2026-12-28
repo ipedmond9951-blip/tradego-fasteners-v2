@@ -104,7 +104,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title,
     description: desc,
     // 2026-11-26: 不再输出 meta keywords（Google 忽略，属噪音）；JSON-LD 的 keywords 属性保留
-    ...(!isIndexableForLocale(article, locale) ? { robots: { index: false, follow: true } } : {}),
+    // 2026-12-28 内耗合并：canonicalTo 存在时 canonical 指到主承接页，且不输出 noindex（noindex 会压掉 canonical 的合并信号）
+    ...(!article.canonicalTo && !isIndexableForLocale(article, locale) ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title: fullTitle,
       description: rawDesc,
@@ -119,7 +120,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     // 会把 noindex 的空壳页（如 8 篇日语完整度 <20% 的文章）也声明成"同一内容的语言版本"，
     // 属于明确冲突；Google 遇到指向 noindex 的 hreflang 会打折整组信号。
     alternates: {
-      canonical: `${SITE_URL}/${locale}/industry/${slug}/`,
+      canonical: article.canonicalTo
+        ? `${SITE_URL}/${locale}/industry/${article.canonicalTo}/`
+        : `${SITE_URL}/${locale}/industry/${slug}/`,
       languages: (() => {
         const ok = indexableLocales(article, locales)
         const map: Record<string, string> = {}

@@ -33,6 +33,12 @@ export interface Article {
   /** 旧 slug 重定向目标（存在时该篇不移入索引、直接 301） */
   redirectTo?: string
   /**
+   * 同意图内耗页的合并目标（2026-12-28 起）。与 redirectTo 的区别：不跳转、内容仍可访问，
+   * 只把 canonical 指到主承接页，并让它退出 sitemap/hreflang，避免两页抢同一个词。
+   * 用于"内容各有价值但不能各自独立排名"的重复簇；要真删页请用 redirectTo。
+   */
+  canonicalTo?: string
+  /**
    * 显式不进索引（2026-12-20 起）。用于"模板文/待重写"页面：robots、sitemap、hreflang 三处同步摘掉，
    * 内容仍可访问（对外报价/邮件里还能引用）。重写完成后把该字段删掉或改 true 即恢复收录。
    */
@@ -167,6 +173,8 @@ export function isPolicyNoindex(slug: string, locale: string): boolean {
  */
 export function isIndexableForLocale(article: Article, locale: string): boolean {
   if (article.redirectTo) return false
+  // 2026-12-28 内耗合并：canonical 已指向主承接页的页，不再进 sitemap/hreflang（否则 canonical 与 sitemap 互相打架）
+  if (article.canonicalTo) return false
   if (article.indexable === false) return false
   if (isThinArticle(article)) return false
   if (isPolicyNoindex(article.slug, locale)) return false
