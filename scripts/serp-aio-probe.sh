@@ -40,7 +40,7 @@ try {
     const url = 'https://www.google.com/search?q=' + encodeURIComponent(item.q)
       + '&num=20&pws=0&hl=' + encodeURIComponent(item.hl || 'en') + '&gl=' + encodeURIComponent(item.gl || 'us');
     try {
-      await page.goto(url, { timeout: 45000 });
+      await page.goto(url, { timeout: 90000 });
       await page.waitForTimeout(2800);
       const r = await page.evaluate(() => {
         const body = document.body.innerText || '';
