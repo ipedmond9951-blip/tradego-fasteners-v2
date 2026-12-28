@@ -239,6 +239,12 @@ fr/es/de/hi 样本 1,700–2,600 词完整译文；仅 ja 样本 244–305 词�
 - 会话不复用就用固定一条（2026-12-28 修）：每个 AI 固定一条会话，问完把地址记进 `~/.cache/tg-ai-router/threads.json`，下一轮直接进那条继续问，不再每问一次就在 Gemini / ChatGPT 侧新建一条会话。
   - 关掉复用（每问新会话）：`AI_ROUTER_THREAD=off`；轮换上限：`AI_ROUTER_THREAD_MAX=30`（默认，同一条用到 30 次换新）；手动重置：`rm ~/.cache/tg-ai-router/threads.json`。
   - 会话地址拿不到（比如只停在 `/app`、`/c`）时本轮不记录，避免下轮"复用"其实跳到新建页。
+  - 记下的会话在 AI 侧被删掉时：脚本打开会落到首页/新会话，路由检测到地址里的 id 不再匹配就打印 `[[EGO_THREAD_INVALID]]`，`ego-ai-router-call.sh` 随即清空该 AI 的记录、本轮另开一条，不会一直撞墙上（`scripts/ego-ai-router.js` + `-call.sh`）。
+  - ChatGPT 首页的输入框是 `div.ProseMirror`（没有 `#prompt-textarea`），发送按钮的 `aria-disabled` 常是旧状态却仍能用 Enter 提交，所以 `aria-disabled=true` 只告警不中止，真发没发以"输入框是否被清空"为准；输入超过 3000 字符才直接报错。
+  - 清掉测试留下的会话（标题就是首句，按标题正则整条匹配）：
+    - `bash scripts/ego-ai-thread-purge.sh gemini '^(确认收到|确认指令|简洁确认|简短确认|收到|好)$'`
+    - `bash scripts/ego-ai-thread-purge.sh chatgpt '^(OK|收到|回复收到)$'`
+    - 加 `DRY=1` 只看命中不删；脚本按"同类条数下降"判定成功，不依赖列表总条数（列表会异步补加载，总数不变）。
 - 落地顺序按 Gemini 口径：先做索引收敛与去重（`content/index-policy.json` + `scripts/build-index-policy.py`），再优化标题。
 - 回滚：删掉 `content/index-policy.json` 即恢复全量索引；单页加白写 `content/index-policy-keep.json`。
 

@@ -88,6 +88,24 @@ else
   RAW=$("$EGO_BIN" nodejs < "$GEN" 2>&1)
 fi
 
+# 既定会话被删除 / 打不开（AI 侧清过历史）：清掉记录，下一轮开新会话
+if printf '%s' "$RAW" | grep -q '\[\[EGO_THREAD_INVALID\]\]'; then
+  printf '%s' "$RAW" | python3 -c "
+import sys, re, json, os
+t = sys.stdin.read()
+m = re.search(r'\[\[EGO_THREAD_INVALID\]\]([\s\S]*?)\[\[/EGO_THREAD_INVALID\]\]', t)
+path = sys.argv[1]; ai = sys.argv[2]
+if not m: sys.exit(0)
+try: st = json.load(open(path, encoding='utf-8'))
+except Exception: st = {}
+if ai in st:
+    st.pop(ai, None)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    json.dump(st, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(f'[ego-router] {ai} 旧会话已失效，记录已清除', file=sys.stderr)
+" "$STATE_FILE" "$AI"
+fi
+
 if printf '%s' "$RAW" | grep -q '\[\[EGO_REPLY\]\]'; then
   # 落盘本次会话地址，下一轮继续用同一条
   printf '%s' "$RAW" | python3 -c "

@@ -54,7 +54,9 @@ async function diffReply(page, prompt) {
     const tails = ['ChatGPT can make mistakes', 'ChatGPT 可能会犯错', 'Latest response',
                    'Response complete', 'Think\n', 'Gemini can make mistakes', 'Gemini 可能会出错',
                    'Google 可能会出错', 'Gemini 是一款 AI 工具', 'Gemini 是一项 AI 工具',
-                   '查看结果', 'Copy code', 'Copy\n'];
+                   '查看结果', 'Copy code', 'Copy\n',
+                   // 2026-12-28：ChatGPT 回复底部粘的满意度提示，不是正文
+                   'Is this conversation helpful so far', '这段对话有帮助吗', '这对话有帮助吗'];
     let cut = rest.length;
     for (const t of tails) {
       const j = rest.indexOf(t);
@@ -149,6 +151,17 @@ try {
   await page.waitForTimeout(1200);
   if (CFG.threadUrl) console.error('[router] 复用会话 ' + CFG.threadUrl);
 
+  // 既定会话被删掉时，站点会落到首页/新会话（地址里不再有那串 id）：判定失效，本轮另开
+  if (CFG.threadUrl) {
+    const wantId = CFG.threadUrl.split('/').pop();
+    const nowUrl = await page.url();
+    if (!nowUrl.includes(wantId)) {
+      console.error('[[EGO_THREAD_INVALID]]' + CFG.threadUrl + '[[/EGO_THREAD_INVALID]]');
+      await page.goto(CFG.url, { timeout: 45000 });
+      await page.waitForTimeout(1500);
+    }
+  }
+
   // 输入框：按候选选择器逐个试，找到可见可编辑的那个
   let composer = null;
   for (const sel of CFG.composer) {
@@ -156,6 +169,18 @@ try {
       const loc = await page.waitForSelector(sel, { timeout: 8000 });
       if (loc) { composer = sel; break; }
     } catch (e) { /* 试下一个 */ }
+  }
+  if (!composer && CFG.threadUrl) {
+    // 既定会话已被删除 / 失效（页面没有输入框）：报给脚本清掉记录，本轮退回新会话
+    console.error('[[EGO_THREAD_INVALID]]' + CFG.threadUrl + '[[/EGO_THREAD_INVALID]]');
+    await page.goto(CFG.url, { timeout: 45000 });
+    await page.waitForTimeout(1500);
+    for (const sel of CFG.composer) {
+      try {
+        const loc = await page.waitForSelector(sel, { timeout: 8000 });
+        if (loc) { composer = sel; break; }
+      } catch (e) { /* 试下一个 */ }
+    }
   }
   if (!composer) throw new Error('找不到输入框: ' + CFG.composer.join(' | '));
 
@@ -200,7 +225,12 @@ try {
     return { len: el ? (el.innerText || '').length : -1, ariaDis };
   }, composer);
   if (probe.ariaDis) {
-    throw new Error('输入被拒：输入框 ' + probe.len + ' 字符，发送按钮 aria-disabled=true（提示词过长，需按 ≤3000 字符切片）');
+    // 【2026-12-28】首页 ProseMirror 输入框（会话失效后落到 chatgpt.com/ 时）aria-disabled 常常是旧状态，
+    // Enter 仍能提交；所以只告警不中止，是否真发出交给下面"输入框被清空"的判定。
+    console.error('[router] 警告：发送按钮 aria-disabled=true（' + probe.len + ' 字符），继续尝试 Enter 提交');
+  }
+  if (probe.len > 3000) {
+    throw new Error('输入过长：输入框 ' + probe.len + ' 字符，需按 ≤3000 字符切片');
   }
 
   // 发送前先记下当前最后一条回复的文本，用来判断"是否有新回复"
