@@ -35,10 +35,19 @@ function pickLast(nodes) {
 async function diffReply(page, prompt) {
   return await page.evaluate((p) => {
     const text = document.body.innerText || '';
-    const key = p.slice(0, 30).trim();
-    const i = text.lastIndexOf(key);
-    if (i < 0) return '';
-    let rest = text.slice(i + key.length);
+    // 【2026-12-28】原来只用提问前 30 字做锚点，会把"提问原文"当成回复（Gemini 尤甚），
+    // 现在优先按整段提问定位，取提问之后的文本；找不到整段再退回首 30 字锚点。
+    const full = (p || '').replace(/\s+/g, ' ').trim();
+    const norm = text.replace(/\s+/g, ' ');
+    let rest = '';
+    if (full && norm.includes(full)) {
+      rest = norm.slice(norm.lastIndexOf(full) + full.length);
+    } else {
+      const key = p.slice(0, 30).trim();
+      const i = text.lastIndexOf(key);
+      if (i < 0) return '';
+      rest = text.slice(i + key.length);
+    }
     const tails = ['ChatGPT can make mistakes', 'ChatGPT 可能会犯错', 'Latest response',
                    'Response complete', 'Think\n', 'Gemini can make mistakes', 'Gemini 可能会出错',
                    'Google 可能会出错', '查看结果', 'Copy code', 'Copy\n'];
@@ -141,10 +150,30 @@ try {
   if (!composer) throw new Error('找不到输入框: ' + CFG.composer.join(' | '));
 
   // 清空草稿：ChatGPT 会把未发送的草稿持久化到会话，不清空就会一次次追加，最后超出上限发不出去
+  // 【2026-12-28 修 Gemini 通道】不能用 innerHTML：Gemini 页面有 Trusted Types CSP，
+  // 赋值 innerHTML 直接抛 "This document requires 'TrustedHTML' assignment"，整轮调用 exit 3。
+  // 改成 textContent / replaceChildren（两者都不受 TrustedHTML 约束），textarea 走 value。
   await page.evaluate((s) => {
     const el = document.querySelector(s);
     if (!el) return;
-    el.innerHTML = '';
+    const tag = (el.tagName || '').toUpperCase();
+    if (tag === 'TEXTAREA' || tag === 'INPUT') {
+      el.value = '';
+    } else if (el.isContentEditable || el.getAttribute('contenteditable') === 'true') {
+      try {
+        el.focus();
+        const sel = window.getSelection();
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        sel.removeAllRanges();
+        sel.addRange(range);
+        document.execCommand('delete', false, null);
+      } catch (e) {
+        el.replaceChildren ? el.replaceChildren() : (el.textContent = '');
+      }
+    } else {
+      el.replaceChildren ? el.replaceChildren() : (el.textContent = '');
+    }
     el.dispatchEvent(new InputEvent('input', { bubbles: true, composed: true }));
   }, composer);
   await page.waitForTimeout(300);
@@ -185,16 +214,27 @@ try {
   const deadline = Date.now() + CFG.timeoutMs;
   while (Date.now() < deadline) {
     await page.waitForTimeout(2500);
-    const cur = await page.evaluate((sels) => {
+    const cur = await page.evaluate((sels, pHead) => {
       const nodes = sels.flatMap((s) => [...document.querySelectorAll(s)]);
       for (let i = nodes.length - 1; i >= 0; i--) {
         const t = (nodes[i].innerText || '').trim();
-        if (t) return t;
+        if (!t) continue;
+        // 跳过"用户提问回显/草稿"节点：ChatGPT 与 Gemini 都会把提问渲染成带 .markdown 的气泡
+        if (pHead && t.slice(0, 40) === pHead) continue;
+        if (pHead && t.indexOf(pHead) >= 0 && t.indexOf(pHead) < 80) continue;
+        return t;
       }
       return '';
-    }, CFG.answer);
+    }, CFG.answer, (CFG.prompt || '').slice(0, 40));
     let cand = cur;
     if (!cand || cand.length < MIN_REPLY) cand = await diffReply(page, CFG.prompt);
+    // Gemini 会把提问原文回显在回复容器里（提示词越长越容易抓成"回复就是提问"），先剥掉开头那段
+    const pHead = (CFG.prompt || '').slice(0, 40);
+    if (cand && pHead) {
+      const i = cand.indexOf(pHead);
+      if (i === 0) cand = cand.slice(pHead.length).trim();
+      else if (i > 0 && i < 80) cand = cand.slice(i + pHead.length).trim();
+    }
     if (cand && cand !== before) {
       if (cand === prev) { stable++; if (stable >= 2 && reply.length > MIN_REPLY) break; }
       else { reply = cand; prev = cand; stable = 0; }

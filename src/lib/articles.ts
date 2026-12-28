@@ -128,6 +128,39 @@ export function isThinForLocale(article: Article, locale: string): boolean {
 }
 
 /**
+ * 2026-12-28：按 GSC 90 天实测曝光做「索引收敛」。
+ * 规则见 content/index-policy.json（由 scripts/build-index-policy.py 生成）：
+ *   零曝光且非英语的行业页 → noindex。英语是主市场与 x-default，永不剪；
+ *   任何 90 天内被展示过的页面都不会进这份名单。
+ * 为什么在代码里读文件而不是写死：整份名单可整体回滚（删文件即恢复），
+ * 且 sitemap / hreflang 都走这个函数，三处判据不会漂移。
+ */
+type IndexPolicy = { noindex?: Record<string, string[]> }
+let indexPolicySets: Record<string, Set<string>> | null = null
+
+function loadIndexPolicy(): Record<string, Set<string>> {
+  if (indexPolicySets) return indexPolicySets
+  const out: Record<string, Set<string>> = {}
+  try {
+    const raw = fs.readFileSync(path.join(process.cwd(), 'content', 'index-policy.json'), 'utf-8')
+    const pol = JSON.parse(raw) as IndexPolicy
+    for (const [loc, slugs] of Object.entries(pol.noindex || {})) {
+      if (Array.isArray(slugs)) out[loc] = new Set(slugs)
+    }
+  } catch {
+    // 文件缺失 / 解析失败 → 不做任何剪裁（fail-open：宁可多索引，不可误杀）
+  }
+  indexPolicySets = out
+  return out
+}
+
+/** 该 slug+语种是否被索引策略判为 noindex。 */
+export function isPolicyNoindex(slug: string, locale: string): boolean {
+  const set = loadIndexPolicy()[locale]
+  return !!set && set.has(slug)
+}
+
+/**
  * 该语种版本是否可以进索引。文章级薄稿（<300 词）与语种级空壳（完整度 <20% 且本地正文 <800 字符）
  * 都会 robots:noindex，那么它也不能出现在任何页面的 hreflang 与 sitemap 里 ——
  * 指向 noindex 的 hreflang 是明确的冲突信号，Google 会整组忽略。
@@ -136,6 +169,7 @@ export function isIndexableForLocale(article: Article, locale: string): boolean 
   if (article.redirectTo) return false
   if (article.indexable === false) return false
   if (isThinArticle(article)) return false
+  if (isPolicyNoindex(article.slug, locale)) return false
   return !isThinForLocale(article, locale)
 }
 

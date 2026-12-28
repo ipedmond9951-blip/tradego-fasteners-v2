@@ -37,7 +37,8 @@ ai, pf, timeout, tpl_path, out_path = sys.argv[1:6]
 CFG = {
     'gemini': dict(url='https://gemini.google.com/app', host='gemini.google.com',
                    composer=['div.ql-editor', "rich-textarea div[contenteditable='true']", "div[contenteditable='true']"],
-                   answer=['.model-response-text', '.markdown'], send='enter'),
+                   answer=['model-response .markdown', 'message-content .markdown',
+                            '.model-response-text', '.markdown'], send='enter'),
     'chatgpt': dict(url='https://chatgpt.com/', host='chatgpt.com',
                     composer=['#prompt-textarea', "div[contenteditable='true']", 'textarea'],
                     answer=["[data-message-author-role='assistant'] .markdown",

@@ -228,3 +228,13 @@ fr/es/de/hi 样本 1,700–2,600 词完整译文；仅 ja 样本 244–305 词�
 
 *最后更新：2026-04-29*
 *来源：4次Hero迭代教训 + Vercel部署失败经验*
+
+## 双模型会诊工作流（2026-12-28 Edmond 立规）
+
+遇到技术 / SEO / 策略类问题，先问 Gemini 与 ChatGPT，再动手；两边意见不一致时**以 Gemini 为主**。
+
+- 入口：`bash scripts/seo-ai-router-call.sh <gemini|chatgpt|grok> <prompt_file> [timeout]`（ego lite 登录态，Gemini 账号 ipedmond9951@gmail.com）
+- 提问要**短、平、直**：600–900 字符、纯文本、一问一答式。长表格式 brief 会让 Gemini 回显提问或直接拒答（2026-12-28 实测三次）。
+- 抓取已修：`scripts/ego-ai-router.js` 现在按「整段提问」做锚点、并跳过提问回显节点；之前会把提问当回复返回。
+- 落地顺序按 Gemini 口径：先做索引收敛与去重（`content/index-policy.json` + `scripts/build-index-policy.py`），再优化标题。
+- 回滚：删掉 `content/index-policy.json` 即恢复全量索引；单页加白写 `content/index-policy-keep.json`。

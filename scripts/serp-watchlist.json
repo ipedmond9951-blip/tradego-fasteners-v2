@@ -1,0 +1,14 @@
+{
+  "note": "SERP/AIO 观测清单：AIO 出现即点击被压制，KPI 从 CTR 改为「是否被 AIO 引用 + 是否在无 AIO 词上排前列」",
+  "queries": [
+    {"q": "ibr nails", "hl": "en", "gl": "us"},
+    {"q": "ibr roofing nails", "hl": "en", "gl": "za"},
+    {"q": "doppelkopf nägel", "hl": "de", "gl": "de"},
+    {"q": "doppelkopfnägel", "hl": "de", "gl": "de"},
+    {"q": "carriage bolt", "hl": "en", "gl": "us"},
+    {"q": "black phosphate vs zinc plated", "hl": "en", "gl": "us"},
+    {"q": "bolt grade 4.6 meaning", "hl": "en", "gl": "us"},
+    {"q": "屋面螺丝", "hl": "zh-CN", "gl": "cn"},
+    {"q": "anclajes para hormigón", "hl": "es", "gl": "es"}
+  ]
+}
