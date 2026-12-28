@@ -3,6 +3,9 @@
 // 脚本里的 __CFG__ 会被替换成实际配置 JSON；prompt 直接内嵌（ego 不继承 shell 环境变量）。
 //
 // 输出协议：[[EGO_REPLY]]<回复文本>[[/EGO_REPLY]]，失败时 [[EGO_ERROR]]<原因>[[/EGO_ERROR]]
+// 会话复用（2026-12-28）：CFG.threadUrl 有值时直接在同一个会话里继续问，问完把当前 URL 用
+// [[EGO_THREAD]]<url>[[/EGO_THREAD]] 报给调用脚本落盘，下次继续用 —— 不再每问一次就新建一条会话。
+// 不传 threadUrl（首次 / 轮换 / AI_ROUTER_THREAD=off）则开新会话，行为与旧版一致。
 
 const CFG = __CFG__;
 const BASE_SPACE = 'seo-llm-' + CFG.ai + '-' + (Date.now() % 100000);  // 不复用固定名字：旧空间被用户接管后会让 taskSpace() 直接抛错
@@ -50,14 +53,17 @@ async function diffReply(page, prompt) {
     }
     const tails = ['ChatGPT can make mistakes', 'ChatGPT 可能会犯错', 'Latest response',
                    'Response complete', 'Think\n', 'Gemini can make mistakes', 'Gemini 可能会出错',
-                   'Google 可能会出错', '查看结果', 'Copy code', 'Copy\n'];
+                   'Google 可能会出错', 'Gemini 是一款 AI 工具', 'Gemini 是一项 AI 工具',
+                   '查看结果', 'Copy code', 'Copy\n'];
     let cut = rest.length;
     for (const t of tails) {
       const j = rest.indexOf(t);
       if (j >= 0 && j < cut) cut = j;
     }
     rest = rest.slice(0, cut);
-    rest = rest.replace(/^\s*(ChatGPT said:|Gemini said:|Grok said:|You said:|你说：|ChatGPT 说：|Gemini 说：)\s*/, '');
+    rest = rest.replace(/^\s*(ChatGPT said:|Gemini said:|Grok said:|You said:|你说[：:]|ChatGPT 说\s*[：:]?|Gemini 说\s*[：:]?|Grok 说\s*[：:]?)\s*/, '');
+    // Gemini 的模型/模式徽标（"自动"）会粘在回复末尾，单独出现时剪掉
+    rest = rest.replace(/(?:\s*自动\s*)+$/, '');
     return rest.trim();
   }, prompt);
 }
@@ -135,9 +141,13 @@ try {
   const page = space.page('p1');
 
   if (!(await page.url()).includes(CFG.host)) {
-    await page.goto(CFG.url, { timeout: 45000 });
+    await page.goto(CFG.threadUrl || CFG.url, { timeout: 45000 });
+  } else if (CFG.threadUrl && !(await page.url()).includes(CFG.threadUrl.split('/').pop())) {
+    // 复用的会话页被上一个任务留在别的会话上时，先切回既定会话
+    await page.goto(CFG.threadUrl, { timeout: 45000 });
   }
   await page.waitForTimeout(1200);
+  if (CFG.threadUrl) console.error('[router] 复用会话 ' + CFG.threadUrl);
 
   // 输入框：按候选选择器逐个试，找到可见可编辑的那个
   let composer = null;
@@ -212,8 +222,17 @@ try {
   let stable = 0;
   await page.waitForTimeout(2000);
   const deadline = Date.now() + CFG.timeoutMs;
+  let seenUrl = '';
+  const specific = (u) => {
+    const seg = String(u || '').replace(/^https?:\/\/[^/]+/, '').replace(/\/+$/, '');
+    return !!seg && seg !== '/' && seg !== '/app' && seg !== '/c';
+  };
   while (Date.now() < deadline) {
     await page.waitForTimeout(2500);
+    try {
+      const u = await page.url();
+      if (!seenUrl && specific(u)) seenUrl = u;
+    } catch (e) { /* 忽略 */ }
     const cur = await page.evaluate((sels, pHead) => {
       const nodes = sels.flatMap((s) => [...document.querySelectorAll(s)]);
       for (let i = nodes.length - 1; i >= 0; i--) {
@@ -245,6 +264,24 @@ try {
   if (!reply) reply = await diffReply(page, CFG.prompt);
   if (!reply) throw new Error('等待超时（' + Math.round((Date.now() - t0) / 1000) + 's）未拿到新回复，可能是未登录或被验证码拦截');
   console.log('[[EGO_REPLY]]' + reply + '[[/EGO_REPLY]]');
+  // 把当前会话地址交回给调用脚本：下一轮继续用同一条，不再新建。
+  // Gemini 的会话 id 有时比回复晚一两秒才写进地址栏，所以要轮询几次；只拿到站点根地址就不落盘，
+  // 否则下一轮"复用"会跳到新建页，等于没复用。
+  try {
+    let cur = seenUrl || (await page.url());
+    for (let i = 0; i < 8; i++) {
+      const seg = cur.replace(/^https?:\/\/[^/]+/, '').replace(/\/+$/, '');
+      if (seg && seg !== '/' && seg !== '/app' && seg !== '/c') break;
+      await page.waitForTimeout(800);
+      cur = await page.url();
+    }
+    const seg = cur.replace(/^https?:\/\/[^/]+/, '').replace(/\/+$/, '');
+    if (cur && cur.includes(CFG.host) && seg && seg !== '/' && seg !== '/app' && seg !== '/c') {
+      console.error('[[EGO_THREAD]]' + cur + '[[/EGO_THREAD]]');
+    } else {
+      console.error('[router] 未拿到会话地址（' + cur + '），本轮不记录，下轮另开');
+    }
+  } catch (e) { /* 取不到 URL 不影响本次回复 */ }
   await space.finish({ keep: [] });
 } catch (e) {
   console.log('[[EGO_ERROR]]' + String((e && e.message) || e).replace(/\s+/g, ' ').slice(0, 200) + '[[/EGO_ERROR]]');

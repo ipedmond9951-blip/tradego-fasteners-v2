@@ -236,6 +236,9 @@ fr/es/de/hi 样本 1,700–2,600 词完整译文；仅 ja 样本 244–305 词�
 - 入口：`bash scripts/seo-ai-router-call.sh <gemini|chatgpt|grok> <prompt_file> [timeout]`（ego lite 登录态，Gemini 账号 ipedmond9951@gmail.com）
 - 提问要**短、平、直**：600–900 字符、纯文本、一问一答式。长表格式 brief 会让 Gemini 回显提问或直接拒答（2026-12-28 实测三次）。
 - 抓取已修：`scripts/ego-ai-router.js` 现在按「整段提问」做锚点、并跳过提问回显节点；之前会把提问当回复返回。
+- 会话不复用就用固定一条（2026-12-28 修）：每个 AI 固定一条会话，问完把地址记进 `~/.cache/tg-ai-router/threads.json`，下一轮直接进那条继续问，不再每问一次就在 Gemini / ChatGPT 侧新建一条会话。
+  - 关掉复用（每问新会话）：`AI_ROUTER_THREAD=off`；轮换上限：`AI_ROUTER_THREAD_MAX=30`（默认，同一条用到 30 次换新）；手动重置：`rm ~/.cache/tg-ai-router/threads.json`。
+  - 会话地址拿不到（比如只停在 `/app`、`/c`）时本轮不记录，避免下轮"复用"其实跳到新建页。
 - 落地顺序按 Gemini 口径：先做索引收敛与去重（`content/index-policy.json` + `scripts/build-index-policy.py`），再优化标题。
 - 回滚：删掉 `content/index-policy.json` 即恢复全量索引；单页加白写 `content/index-policy-keep.json`。
 
