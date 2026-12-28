@@ -238,3 +238,12 @@ fr/es/de/hi 样本 1,700–2,600 词完整译文；仅 ja 样本 244–305 词�
 - 抓取已修：`scripts/ego-ai-router.js` 现在按「整段提问」做锚点、并跳过提问回显节点；之前会把提问当回复返回。
 - 落地顺序按 Gemini 口径：先做索引收敛与去重（`content/index-policy.json` + `scripts/build-index-policy.py`），再优化标题。
 - 回滚：删掉 `content/index-policy.json` 即恢复全量索引；单页加白写 `content/index-policy-keep.json`。
+
+## 内耗合并字段：canonicalTo（2026-12-28）
+
+同一意图被多个 URL 分流时，用 `content/articles/<slug>.json` 的 `canonicalTo: "<主承接页 slug>"`：
+- 页面不跳转、内容仍可访问、对外还能引用；canonical 指到主承接页；
+- 自动退出 sitemap/hreflang（`isIndexableForLocale` 返回 false），并**不输出 noindex**（noindex 会压掉 canonical 的合并信号）；
+- 要真删页用 `redirectTo`（301）；只想知道谁在分流用 `scripts/gsc-*.mjs` 拉 query×page。
+
+北极星基线：`node scripts/seo-baseline.mjs`（读 scripts/serp-watchlist.json，写 data/seo-baseline-<北京日期>.json）。
