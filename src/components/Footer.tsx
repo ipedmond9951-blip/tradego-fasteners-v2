@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { type Locale, t } from '@/i18n'
-import { footerExtra, navLabels, pick } from '@/lib/uiCopy'
+import { footerExtra, navLabels, orgCopy, pick } from '@/lib/uiCopy'
 
 interface FooterProps { locale?: Locale }
 
@@ -19,7 +19,7 @@ export default function Footer({ locale = 'en' }: FooterProps) {
               <Image src="/brand/logo-mark-white-96.png" alt="TradeGo Fasteners" width={32} height={32} className="h-8 w-8" />
               TradeGo Fasteners
             </h3>
-            <p className="text-gray-400 text-xs md:text-sm mb-0">{t(locale, 'footer.companyDesc')}</p>
+            <p className="text-gray-400 text-xs md:text-sm mb-0">{pick(orgCopy.description, locale)}</p>
           </div>
           
           {/* Quick Links */}
@@ -51,14 +51,12 @@ export default function Footer({ locale = 'en' }: FooterProps) {
             </div>
           </div>
 
-          {/* Certifications & Standards */}
+          {/* Standards */}
           <div>
-            <h4 className="font-semibold mb-3 text-sm">{t(locale, 'footer.certifications') || 'Certifications'}</h4>
+            <h4 className="font-semibold mb-3 text-sm">{pick(footerExtra.standards, locale)}</h4>
             <div className="space-y-1.5 text-xs md:text-sm">
-              <a href="https://www.iso.org/standard/62085.html" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">ISO 9001 certificates on order</a>
               <a href="https://www.din.de" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">{pick(footerExtra.dinStandards, locale)}</a>
               <a href="https://www.iso.org/standard/76502.html" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">ISO 4014 / 4017</a>
-              <a href="https://www.sabs.co.za" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">{pick(footerExtra.sabs, locale)}</a>
               <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">{pick(footerExtra.astmStandards, locale)}</a>
             </div>
           </div>

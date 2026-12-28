@@ -16,7 +16,6 @@ import QuoteForm from '@/components/QuoteForm'
 import { productAsideCopy, navLabels } from '@/lib/uiCopy'
 import { specSheetFor, specSheetCopy } from '@/lib/specSheets'
 import { googleCategory } from '@/lib/gCategory'
-import { priceLabel, pricePerTonneText, tonneOffer, freightNotes } from '@/lib/pricing'
 
 const SITE_URL = 'https://www.tradego-fasteners.com'
 
@@ -95,16 +94,16 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const sheet = specSheetFor(slug)
   const sheetCopy = specSheetCopy[locale] || specSheetCopy.en
   const sidebarNote = {
-    en: 'SGS/BV inspection on request factory, FOB Qingdao / Tianjin. Sample orders and mixed containers accepted.',
-    zh: '按 SABS 1195 / DIN / ISO 规格生产，FOB 青岛 / 天津。接受样品单与混柜装载。',
-    es: 'Producción según SABS 1195 / DIN / ISO, FOB Qingdao / Tianjin. Se aceptan pedidos de muestra y contenedores mixtos.',
-    fr: 'Usine produisant selon SABS 1195 / DIN / ISO, FOB Qingdao / Tianjin. Commandes d\'échantillons et conteneurs mixtes acceptés.',
-    pt: 'Producción según SABS 1195 / DIN / ISO, FOB Qingdao / Tianjin. Aceitamos pedidos de amostra e contêineres mistos.',
-    ar: 'مصنع ينتج وفق SABS 1195 / DIN / ISO، FOB تشينغداو / تيانجين. نقبل طلبات العينات والحاويات المختلطة.',
-    ru: 'Производство по SABS 1195 / DIN / ISO, FOB Циндао / Тяньцзинь. Принимаем пробные заказы и сборные контейнеры.',
-    ja: 'SABS 1195 / DIN / ISO 規格で製造する工場、FOB 青島 / 天津。サンプル注文・混載コンテナも承ります。',
-    de: 'Fabrik, die nach SABS 1195 / DIN / ISO fertigt, FOB Qingdao / Tianjin. Musterbestellungen und Mischcontainer möglich.',
-    hi: 'SABS 1195 / DIN / ISO मानक पर उत्पादन करने वाली फैक्टरी, FOB क्विंगदाओ / तियानजिन। नमूना ऑर्डर और मिश्रित कंटेनर स्वीकार्य।',
+    en: 'FOB Qingdao / Tianjin. Sample orders and mixed containers accepted.',
+    zh: 'FOB 青岛 / 天津。接受样品单与混柜装载。',
+    es: 'FOB Qingdao / Tianjin. Se aceptan pedidos de muestra y contenedores mixtos.',
+    fr: 'FOB Qingdao / Tianjin. Commandes d’échantillons et conteneurs mixtes acceptés.',
+    pt: 'FOB Qingdao / Tianjin. Aceitamos pedidos de amostra e contêineres mistos.',
+    ar: 'FOB تشينغداو / تيانجين. نقبل طلبات العينات والحاويات المختلطة.',
+    ru: 'FOB Циндао / Тяньцзинь. Принимаем пробные заказы и сборные контейнеры.',
+    ja: 'FOB 青島 / 天津。サンプル注文・混載コンテナも承ります。',
+    de: 'FOB Qingdao / Tianjin. Musterbestellungen und Mischcontainer möglich.',
+    hi: 'FOB क्विंगदाओ / तियानजिन। नमूना ऑर्डर और मिश्रित कंटेनर स्वीकार्य।',
   }
   const specLabelText = (key: string) => pick(specLabels[key], locale)
 
@@ -113,7 +112,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     .map(s => allProducts.find(p => p.slug === s))
     .filter((p): p is (typeof allProducts)[number] => Boolean(p))
   const category = categoryOf(slug)
-  const specs = Object.entries(product.specs)
+  const specs = Object.entries(product.specs).filter(([, value]) => value?.trim())
   // P0-3: MOQ 严格取自 products.ts 唯一事实源，缺失时不编造兜底值（避免与 FAQ 口径冲突）
   const moq = product.specs.minOrder || null
 
@@ -161,13 +160,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     .filter(Boolean)
     .join(' — ')
 
-  // 2026-11-26 P2-11: 曾整块移除 Product/Offer 标记。判定依据：本页不展示任何价格，站点口径禁写具体
-  // 报价，也无真实库存数据——只删 price 保留 offers，GSC 会报"offers 缺 price"；保留 price 又与正文
-  // 不一致（违反"标记须与正文一致"）。
-  // 2026-12-03 修正做法：**只输出 Product 实体标记，不输出 offers**。Product 的 name/sku/brand/
-  // manufacturer/material/category/additionalProperty 全部与本页可见规格一致，不含价格与库存断言，
-  // 既让搜索引擎和 AI 能把"这是一个可采购的 SKU"识别出来（含制造商指向 Organization），
-  // 又不制造任何不可见的报价/库存声明。等上线可见价格页再按 Merchant 规范补 offers。
+  // 与可见规格表共用同一组非空参数。
   const productSchema = {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -175,8 +168,6 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     description: desc.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(),
     image: [`${SITE_URL}${product.image}`],
     url: canonical,
-    // 2026-12-03: 页面上已有可见指示价（按公吨 FOB），标记与正文一致才补 offers
-    offers: tonneOffer(slug, canonical),
     sku: `TRADEGO-${slug.toUpperCase()}`,
     mpn: slug.toUpperCase(),
     brand: { '@type': 'Brand', name: 'TradeGo' },
@@ -184,14 +175,13 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     category: googleCategory(slug),
     material: product.specs.material,
     inLanguage,
-    additionalProperty: [
-      ['size', product.specs.size],
-      ['finish', product.specs.finish],
-      ['standard', product.specs.standard],
-      ...(moq ? [['minimumOrderQuantity', moq]] : []),
-    ]
-      .filter(([, v]) => Boolean(v))
-      .map(([k, v]) => ({ '@type': 'PropertyValue', name: k, value: v })),
+    additionalProperty: specs
+      .filter(([key]) => key !== 'material')
+      .map(([key, value]) => ({
+        '@type': 'PropertyValue',
+        name: key === 'minOrder' ? 'minimumOrderQuantity' : key,
+        value,
+      })),
   }
 
   const breadcrumbSchema = {
@@ -241,34 +231,17 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           <div>
             <h1 className="text-3xl md:text-4xl font-bold mb-4">{locale === 'en' && geo?.h1 ? geo.h1 : name}</h1>
             <p className="text-primary-100 leading-relaxed mb-6">{desc}</p>
-            {/* 2026-12-03 P1: 可摘取三件套摘要 —— 仅 en 渲染；数字只取 pricing.ts 与本页已有 moq/standard，不新造 */}
-            {locale === 'en' && (
+            {locale === 'en' && geo && (
               <div className="bg-white/10 border border-white/20 rounded-lg p-4 mb-6 text-sm space-y-1.5">
-                <p><span className="font-semibold text-white">In one line:</span> <span className="text-primary-100">{geo?.summary || `${name} is made to ${product.specs.standard || 'the standard shown below'}.`}</span></p>
-                {geo && (
-                  <p><span className="font-semibold text-white">Compare with:</span> <span className="text-primary-100">{geo.contrast}</span></p>
-                )}
-                {geo && (
-                  <p><span className="font-semibold text-white">Not suitable for:</span> <span className="text-primary-100">{geo.notSuitable}</span></p>
-                )}
-                <p><span className="font-semibold text-white">Key numbers:</span> <span className="text-primary-100">{priceLabel(locale).label} US${pricePerTonneText(slug)}{priceLabel(locale).unit.replace('/ ', '/')}{moq ? `; MOQ ${moq}` : ''}.</span></p>
-                <p><span className="font-semibold text-white">Bottom line:</span> <span className="text-primary-100">Send the destination port and tonnage and we confirm FOB price and freight in writing.</span></p>
+                <p><span className="font-semibold text-white">In one line:</span> <span className="text-primary-100">{geo.summary}</span></p>
+                <p><span className="font-semibold text-white">Compare with:</span> <span className="text-primary-100">{geo.contrast}</span></p>
+                <p><span className="font-semibold text-white">Not suitable for:</span> <span className="text-primary-100">{geo.notSuitable}</span></p>
               </div>
             )}
-            <div className="flex flex-wrap items-center gap-3 mb-6 text-sm">
-              {moq && (
-                <span className="bg-white/15 rounded-lg px-3 py-2">
-                  {label('moq')}: <strong className="text-white">{moq}</strong>
-                </span>
-              )}
-              <span className="bg-white/15 rounded-lg px-3 py-2">
-                {priceLabel(locale).label}:{' '}
-                <strong className="text-white">US${pricePerTonneText(slug)}{priceLabel(locale).unit}</strong>
-              </span>
-            </div>
-            <p className="text-xs text-primary-200 mb-2 max-w-xl">{priceLabel(locale).note}</p>
-            {freightNotes[locale] && (
-              <p className="text-xs text-primary-200 mb-6 max-w-xl">{freightNotes[locale]}</p>
+            {moq && (
+              <p className="inline-block bg-white/15 rounded-lg px-3 py-2 mb-6 text-sm">
+                {label('moq')}: <strong className="text-white">{moq}</strong>
+              </p>
             )}
             <div className="flex flex-wrap gap-3">
               <a
@@ -301,24 +274,38 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       </section>
 
       <div className="container mx-auto px-4 sm:px-6 py-10 grid lg:grid-cols-3 gap-10">
-        <div className="lg:col-span-2 space-y-10">
+        <div className="min-w-0 lg:col-span-2 space-y-10">
           {/* 规格 */}
-          <section className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
-            <h2 className="text-xl font-bold text-gray-900 mb-4">{label('specifications')}</h2>
-            <dl className="grid sm:grid-cols-2 gap-4">
-              {specs.map(([k, v]) => (
-                <div key={k} className="border-l-2 border-primary-200 pl-3">
-                  <dt className="text-xs uppercase tracking-wide text-gray-500 mb-1">{specLabelText(k) || k}</dt>
-                  <dd className="text-gray-900 font-medium">{v}</dd>
-                </div>
-              ))}
-              {moq && (
-                <div className="border-l-2 border-primary-200 pl-3">
-                  <dt className="text-xs uppercase tracking-wide text-gray-500 mb-1">{label('moq')}</dt>
-                  <dd className="text-gray-900 font-medium">{moq}</dd>
-                </div>
-              )}
-            </dl>
+          <section
+            dir={locale === 'ar' ? 'rtl' : undefined}
+            className="bg-white rounded-xl border border-gray-100 shadow-sm p-4 sm:p-6"
+          >
+            <h2 id="specifications" className="text-xl font-bold text-gray-900 mb-4">{label('specifications')}</h2>
+            <div className="overflow-x-auto rounded-lg border border-gray-200">
+              <table
+                aria-labelledby="specifications"
+                className="w-full table-fixed text-sm [overflow-wrap:anywhere] [&_th]:hyphens-auto [&_th]:text-start"
+              >
+                <thead className="bg-primary-50 text-primary-900">
+                  <tr>
+                    <th scope="col" className="w-[43%] sm:w-1/3 px-2 sm:px-4 py-3 font-semibold">{label('specification')}</th>
+                    <th scope="col" className="px-2 sm:px-4 py-3 font-semibold">{label('value')}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100 border-t border-gray-200">
+                  {specs.map(([key, value]) => (
+                    <tr key={key} className="align-top even:bg-gray-50">
+                      <th scope="row" className="px-2 sm:px-4 py-3 font-medium text-gray-700">
+                        {specLabelText(key) || key}
+                      </th>
+                      <td className="px-2 sm:px-4 py-3 text-gray-900">
+                        <bdi dir="ltr">{value}</bdi>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </section>
 
           {/* 特点 */}

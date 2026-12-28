@@ -99,3 +99,7 @@ public/sitemap-*.xml
 
 # CF 导出时临时挪走的 api/proxy
 .cf-disabled/
+
+# GSC CTR 每日体检快照（launchd com.tradego.ctr-health 自动生成，本机审计留痕，不入库）
+# 12-16～12-24 的历史快照已入库保留；往后每日本地累积，避免每天新增未跟踪文件
+docs/geo-remediation-*/ctr-health.json

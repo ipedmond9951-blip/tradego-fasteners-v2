@@ -11,7 +11,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'Standards and size range',
-        p: s => `Production follows the standard named in the specification table above — ${s.standard || 'the standard stated in the table'}. The size range we quote is ${s.size || 'as listed above'}. If your project calls for a different clause (DIN, ISO, ANSI/ASME, SABS or GB), send us the standard number and we quote against that clause instead of substituting a near-equivalent.`,
+        p: s => `The size range we quote is ${s.size || 'as listed above'}. If your project calls for a specific clause (DIN, ISO, ANSI/ASME or GB), send us the standard number and we quote against that clause instead of substituting a near-equivalent.`,
       },
       {
         h: 'Material and finish selection',
@@ -27,7 +27,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'Shipping terms, documents and clearance',
-        p: () => 'We quote FOB Qingdao / Tianjin as standard and CIF Beira or Durban on request. The document set is commercial invoice, packing list, bill of lading, certificate of origin and mill certificates; SABS-related test reports for roofing nails are available on request. If you clear through Beira for Zimbabwe, allow for the transit leg to Harare or Bulawayo when you plan the order.',
+        p: () => 'We quote FOB Qingdao / Tianjin as standard and CIF Beira or Durban on request. The document set is commercial invoice, packing list, bill of lading, certificate of origin and mill certificates. If you clear through Beira for Zimbabwe, allow for the transit leg to Harare or Bulawayo when you plan the order.',
       },
       {
         h: 'What to send for a same-day quote',
@@ -40,7 +40,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: '执行标准与尺寸范围',
-        p: s => `生产依据即上方规格表所列标准 —— ${s.standard || '见规格表'}；报价尺寸范围为 ${s.size || '见上方'}。若项目要求 DIN、ISO、ANSI/ASME、SABS 或 GB 的其他条款，请提供标准号，我们按该条款报盘，不用近似规格替代。`,
+        p: s => `报价尺寸范围为 ${s.size || '见上方'}。若项目要求 DIN、ISO、ANSI/ASME 或 GB 的其他条款，请提供标准号，我们按该条款报盘，不用近似规格替代。`,
       },
       {
         h: '材质与表面处理怎么选',
@@ -56,7 +56,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: '海运条款、单证与清关',
-        p: () => '默认 FOB 青岛/天津，可按需报 CIF 贝拉/德班。单证包含发票、装箱单、提单、原产地证与材质书；IBR 屋面钉的 SABS 相关检测报告可按需提供。经贝拉清关进津巴布韦的，排单时要把到哈拉雷/布拉瓦约的内陆段一并算进去。',
+        p: () => '默认 FOB 青岛/天津，可按需报 CIF 贝拉/德班。单证包含发票、装箱单、提单、原产地证与材质书。经贝拉清关进津巴布韦的，排单时要把到哈拉雷/布拉瓦约的内陆段一并算进去。',
       },
       {
         h: '当天出价需要提供什么',
@@ -69,7 +69,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'Normas y rango de medidas',
-        p: s => `La producción sigue la norma indicada en la tabla de especificaciones — ${s.standard || 'la norma indicada en la tabla'}. El rango de medidas que cotizamos es ${s.size || 'el indicado arriba'}. Si su proyecto exige otra cláusula (DIN, ISO, ANSI/ASME, SABS o GB), envíenos el número de norma y cotizamos contra esa cláusula, sin sustituirla por un equivalente aproximado.`,
+        p: s => `El rango de medidas que cotizamos es ${s.size || 'el indicado arriba'}. Si su proyecto exige otra cláusula (DIN, ISO, ANSI/ASME o GB), envíenos el número de norma y cotizamos contra esa cláusula, sin sustituirla por un equivalente aproximado.`,
       },
       {
         h: 'Elección de material y acabado',
@@ -85,7 +85,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'Términos de envío, documentos y despacho',
-        p: () => 'Cotizamos FOB Qingdao / Tianjin como estándar y CIF Beira o Durban a petición. El juego de documentos es factura comercial, lista de empaque, conocimiento de embarque, certificado de origen y certificados de colada; los informes SABS de clavos de cubierta están disponibles a petición. Si despacha por Beira hacia Zimbabue, incluya el tramo terrestre a Harare o Bulawayo al planificar el pedido.',
+        p: () => 'Cotizamos FOB Qingdao / Tianjin como estándar y CIF Beira o Durban a petición. El juego de documentos es factura comercial, lista de empaque, conocimiento de embarque, certificado de origen y certificados de colada. Si despacha por Beira hacia Zimbabue, incluya el tramo terrestre a Harare o Bulawayo al planificar el pedido.',
       },
       {
         h: 'Qué enviarnos para cotizar el mismo día',
@@ -98,7 +98,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'Normes et plage de dimensions',
-        p: s => `La production suit la norme indiquée dans le tableau de spécifications — ${s.standard || 'la norme indiquée dans le tableau'}. La plage de dimensions que nous cotons est ${s.size || 'celle indiquée ci-dessus'}. Si votre projet exige une autre clause (DIN, ISO, ANSI/ASME, SABS ou GB), communiquez-nous le numéro de norme : nous cotons sur cette clause, sans substitution par un équivalent approchant.`,
+        p: s => `La plage de dimensions que nous cotons est ${s.size || 'celle indiquée ci-dessus'}. Si votre projet exige une autre clause (DIN, ISO, ANSI/ASME ou GB), communiquez-nous le numéro de norme : nous cotons sur cette clause, sans substitution par un équivalent approchant.`,
       },
       {
         h: 'Choix de la matière et de la finition',
@@ -114,7 +114,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'Conditions de vente, documents et dédouanement',
-        p: () => "Nous cotons FOB Qingdao / Tianjin en standard et CIF Beira ou Durban sur demande. Le jeu de documents comprend facture commerciale, liste de colisage, connaissement, certificat d'origine et certificats de coulée ; les rapports d'essai SABS pour clous de toiture sont disponibles sur demande. Si vous dédouanez à Beira pour le Zimbabwe, intégrez le tronçon terrestre vers Harare ou Bulawayo dans votre planification.",
+        p: () => "Nous cotons FOB Qingdao / Tianjin en standard et CIF Beira ou Durban sur demande. Le jeu de documents comprend facture commerciale, liste de colisage, connaissement, certificat d'origine et certificats de coulée. Si vous dédouanez à Beira pour le Zimbabwe, intégrez le tronçon terrestre vers Harare ou Bulawayo dans votre planification.",
       },
       {
         h: "Ce qu'il nous faut pour coter le jour même",
@@ -127,7 +127,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'Normas e faixa de medidas',
-        p: s => `A produção segue a norma indicada na tabela de especificações — ${s.standard || 'a norma indicada na tabela'}. A faixa de medidas que cotamos é ${s.size || 'a indicada acima'}. Se seu projeto exigir outra cláusula (DIN, ISO, ANSI/ASME, SABS ou GB), envie o número da norma e cotamos por essa cláusula, sem substituir por um equivalente aproximado.`,
+        p: s => `A faixa de medidas que cotamos é ${s.size || 'a indicada acima'}. Se seu projeto exigir outra cláusula (DIN, ISO, ANSI/ASME ou GB), envie o número da norma e cotamos por essa cláusula, sem substituir por um equivalente aproximado.`,
       },
       {
         h: 'Escolha de material e acabamento',
@@ -143,7 +143,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'Termos de embarque, documentos e desembaraço',
-        p: () => 'Cotamos FOB Qingdao / Tianjin como padrão e CIF Beira ou Durban sob consulta. O conjunto de documentos é fatura comercial, packing list, conhecimento de embarque, certificado de origem e certificados de corrida; laudos SABS de pregos para cobertura estão disponíveis sob consulta. Se desembaraçar em Beira para o Zimbábue, inclua o trecho terrestre até Harare ou Bulawayo no planejamento.',
+        p: () => 'Cotamos FOB Qingdao / Tianjin como padrão e CIF Beira ou Durban sob consulta. O conjunto de documentos é fatura comercial, packing list, conhecimento de embarque, certificado de origem e certificados de corrida. Se desembaraçar em Beira para o Zimbábue, inclua o trecho terrestre até Harare ou Bulawayo no planejamento.',
       },
       {
         h: 'O que enviar para cotação no mesmo dia',
@@ -156,7 +156,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'المعايير ونطاق المقاسات',
-        p: s => `يتم الإنتاج وفق المعيار المذكور في جدول المواصفات — ${s.standard || 'المعيار المذكور في الجدول'}. ونطاق المقاسات الذي نعرضه هو ${s.size || 'المذكور أعلاه'}. إذا تطلب مشروعكم بنداً آخر (DIN أو ISO أو ANSI/ASME أو SABS أو GB) فأرسلوا رقم المعيار ونعرض السعر على ذلك البند دون استبداله ببديل قريب.`,
+        p: s => `نطاق المقاسات الذي نعرضه هو ${s.size || 'المذكور أعلاه'}. إذا تطلب مشروعكم بنداً آخر (DIN أو ISO أو ANSI/ASME أو GB) فأرسلوا رقم المعيار ونعرض السعر على ذلك البند دون استبداله ببديل قريب.`,
       },
       {
         h: 'اختيار المادة والتشطيب',
@@ -172,7 +172,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'شروط الشحن والمستندات والتخليص',
-        p: () => 'نعرض FOB تشينغداو / تيانجين كأساس، وCIF بيرا أو ديربان عند الطلب. مجموعة المستندات: فاتورة تجارية وقائمة تعبئة وبوليصة شحن وشهادة منشأ وشهادات المسبك؛ وتقارير SABS لمسامير التسقيف متاحة عند الطلب. وإذا كان التخليص عبر بيرا إلى زيمبابوي فأدرجوا المقطع البري إلى هراري أو بولاوايو في التخطيط.',
+        p: () => 'نعرض FOB تشينغداو / تيانجين كأساس، وCIF بيرا أو ديربان عند الطلب. مجموعة المستندات: فاتورة تجارية وقائمة تعبئة وبوليصة شحن وشهادة منشأ وشهادات المسبك. وإذا كان التخليص عبر بيرا إلى زيمبابوي فأدرجوا المقطع البري إلى هراري أو بولاوايو في التخطيط.',
       },
       {
         h: 'ما ترسلونه لعرض سعر في اليوم نفسه',
@@ -185,7 +185,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'Стандарты и диапазон размеров',
-        p: s => `Производство ведётся по стандарту, указанному в таблице характеристик — ${s.standard || 'стандарту из таблицы'}. Диапазон размеров, по которому мы даём цену, — ${s.size || 'указанный выше'}. Если проекту нужен другой раздел (DIN, ISO, ANSI/ASME, SABS или GB), пришлите номер стандарта — мы считаем по нему, не подменяя близким аналогом.`,
+        p: s => `Диапазон размеров, по которому мы даём цену, — ${s.size || 'указанный выше'}. Если проекту нужен другой раздел (DIN, ISO, ANSI/ASME или GB), пришлите номер стандарта — мы считаем по нему, не подменяя близким аналогом.`,
       },
       {
         h: 'Выбор материала и покрытия',
@@ -201,7 +201,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'Условия поставки, документы и таможня',
-        p: () => 'Стандартно котируем FOB Циндао / Тяньцзинь, по запросу — CIF Бейра или Дурбан. Комплект документов: коммерческий инвойс, упаковочный лист, коносамент, сертификат происхождения и сертификаты завода; протоколы SABS по кровельным гвоздям — по запросу. Если очищаете груз в Бейре для Зимбабве, при планировании учитывайте наземный участок до Хараре или Булавайо.',
+        p: () => 'Стандартно котируем FOB Циндао / Тяньцзинь, по запросу — CIF Бейра или Дурбан. Комплект документов: коммерческий инвойс, упаковочный лист, коносамент, сертификат происхождения и сертификаты завода. Если очищаете груз в Бейре для Зимбабве, при планировании учитывайте наземный участок до Хараре или Булавайо.',
       },
       {
         h: 'Что прислать для цены в тот же день',
@@ -214,7 +214,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'Normen und Größenbereich',
-        p: s => `Die Produktion folgt der in der Spezifikationstabelle genannten Norm — ${s.standard || 'der Norm aus der Tabelle'}. Der von uns angebotene Größenbereich ist ${s.size || 'der oben genannte'}. Wenn Ihr Projekt eine andere Ausführung verlangt (DIN, ISO, ANSI/ASME, SABS oder GB), senden Sie uns die Normnummer — wir kalkulieren dann nach dieser Ausführung, ohne sie durch ein ungefähres Äquivalent zu ersetzen.`,
+        p: s => `Der von uns angebotene Größenbereich ist ${s.size || 'der oben genannte'}. Wenn Ihr Projekt eine andere Ausführung verlangt (DIN, ISO, ANSI/ASME oder GB), senden Sie uns die Normnummer — wir kalkulieren dann nach dieser Ausführung, ohne sie durch ein ungefähres Äquivalent zu ersetzen.`,
       },
       {
         h: 'Werkstoff und Oberfläche',
@@ -230,7 +230,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'Lieferbedingungen, Dokumente und Zoll',
-        p: () => 'Standard ist FOB Qingdao / Tianjin, auf Anfrage CIF Beira oder Durban. Zum Dokumentensatz gehören Handelsrechnung, Packliste, Konnossement, Ursprungszeugnis und Werkszeugnisse; SABS-Prüfberichte für Dachnägel gibt es auf Anfrage. Wenn Sie über Beira nach Simbabwe verzollen, planen Sie die Landstrecke nach Harare oder Bulawayo mit ein.',
+        p: () => 'Standard ist FOB Qingdao / Tianjin, auf Anfrage CIF Beira oder Durban. Zum Dokumentensatz gehören Handelsrechnung, Packliste, Konnossement, Ursprungszeugnis und Werkszeugnisse. Wenn Sie über Beira nach Simbabwe verzollen, planen Sie die Landstrecke nach Harare oder Bulawayo mit ein.',
       },
       {
         h: 'Was für ein Angebot am selben Tag nötig ist',
@@ -243,7 +243,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: '規格とサイズ範囲',
-        p: s => `生産は上記の仕様表に記載の規格 — ${s.standard || '表の規格'} — に従います。見積のサイズ範囲は ${s.size || '上記のとおり'} です。プロジェクトが別の規定（DIN、ISO、ANSI/ASME、SABS、GB）を要求する場合は規格番号をお知らせください。近い同等品で置き換えるのではなく、その規定で見積ります。`,
+        p: s => `見積のサイズ範囲は ${s.size || '上記のとおり'} です。プロジェクトが別の規定（DIN、ISO、ANSI/ASME、GB）を要求する場合は規格番号をお知らせください。近い同等品で置き換えるのではなく、その規定で見積ります。`,
       },
       {
         h: '材質と表面処理の選定',
@@ -259,7 +259,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: '輸送条件・書類・通関',
-        p: () => '標準はFOB青島／天津、ご要望によりCIFベイラ／ダーバンです。書類は商業請求書、パッキングリスト、船荷証券、原産地証明、ミルシート。屋根釘のSABS関連試験報告書はご要望により提供します。ベイラ通関でジンバブエ向けの場合は、ハラレまたはブラワヨまでの陸送区間も計画に含めてください。',
+        p: () => '標準はFOB青島／天津、ご要望によりCIFベイラ／ダーバンです。書類は商業請求書、パッキングリスト、船荷証券、原産地証明、ミルシート。ベイラ通関でジンバブエ向けの場合は、ハラレまたはブラワヨまでの陸送区間も計画に含めてください。',
       },
       {
         h: '当日見積に必要な情報',
@@ -272,7 +272,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
     sections: [
       {
         h: 'मानक और आकार सीमा',
-        p: s => `उत्पादन ऊपर की स्पेसिफिकेशन तालिका में दिए मानक — ${s.standard || 'तालिका में दिया मानक'} — के अनुसार होता है। हम जिस आकार सीमा का कोट करते हैं वह ${s.size || 'ऊपर दी गई'} है। यदि आपके प्रोजेक्ट को कोई और क्लॉज़ (DIN, ISO, ANSI/ASME, SABS या GB) चाहिए तो मानक संख्या भेजें; हम निकट-समान विकल्प न लगाकर उसी क्लॉज़ पर कोट करेंगे।`,
+        p: s => `हम जिस आकार सीमा का कोट करते हैं वह ${s.size || 'ऊपर दी गई'} है। यदि आपके प्रोजेक्ट को कोई और क्लॉज़ (DIN, ISO, ANSI/ASME या GB) चाहिए तो मानक संख्या भेजें; हम निकट-समान विकल्प न लगाकर उसी क्लॉज़ पर कोट करेंगे।`,
       },
       {
         h: 'सामग्री और फिनिश का चयन',
@@ -288,7 +288,7 @@ const copy: Record<string, { title: string; sections: { h: string; p: (specs: Re
       },
       {
         h: 'शिपिंग शर्तें, दस्तावेज़ और क्लियरेंस',
-        p: () => 'मानक रूप में हम FOB क़िंगदाओ / तियानजिन और अनुरोध पर CIF बेइरा या डरबन कोट करते हैं। दस्तावेज़ सेट: कमर्शियल इनवॉइस, पैकिंग लिस्ट, बिल ऑफ लेडिंग, सर्टिफिकेट ऑफ ओरिजिन और मिल सर्टिफिकेट; रूफिंग नेल के SABS टेस्ट रिपोर्ट अनुरोध पर उपलब्ध हैं। ज़िम्बाब्वे के लिए बेइरा से क्लियर कर रहे हों तो हरारे या बुलावायो तक का थल मार्ग भी योजना में रखें।',
+        p: () => 'मानक रूप में हम FOB क़िंगदाओ / तियानजिन और अनुरोध पर CIF बेइरा या डरबन कोट करते हैं। दस्तावेज़ सेट: कमर्शियल इनवॉइस, पैकिंग लिस्ट, बिल ऑफ लेडिंग, सर्टिफिकेट ऑफ ओरिजिन और मिल सर्टिफिकेट। ज़िम्बाब्वे के लिए बेइरा से क्लियर कर रहे हों तो हरारे या बुलावायो तक का थल मार्ग भी योजना में रखें।',
       },
       {
         h: 'उसी दिन कोट के लिए क्या भेजें',
