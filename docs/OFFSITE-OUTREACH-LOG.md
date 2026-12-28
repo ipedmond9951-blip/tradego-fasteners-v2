@@ -598,3 +598,10 @@
 - **Polywed（沙特）退订落库**：12-26 收 Apple Mail 一键退订，上轮只报未写。本轮补：`email_suppressions` 插 `info@polywed.com.sa / unsubscribe / email-reply`；lead id 15229 → `unsubscribed`；`enr_0aa35dbf432390547f` → completed（其 step 2 已逾期，随时会被下一批捞走）。
 - **风险记录**：冷邮链路实际仍在发——12-28 01:00 北京批次 150 封防水 step1＋2 封 prospect step3；12-27 亦有 68/35/21。防水 step 2 累计 0 封但队列 24 个入组已逾期（最早 12-26），下一批可能开闸，需先过抑制表与已回信客户。
 - 其余：B 0 / C 0 / D 0 / E 5（全 DMARC）/ F 0；站内表单新线索 0；真实站内积压 0（仅自家测试单 id 15611）；inquiries 24 条不变（Vorarc id 19 仍 new）；追踪名单 8 条、本轮 0 条新回信（Chris Commerce 今日到期、prmdsharma 逾期 2 天）。
+
+### 2026-12-28 13:50 CST ｜ 匈牙利 Chris Commerce 第三封：按 Edmond 指示在邮件内给单价
+
+- `chriscommerceltd@gmail.com`（Chris Commerce kft，HU，Czumpf Chris），站内表单 `QT-202612062028-TCHJ`（12-06，M12×100 混凝土锚栓 10,000 支，目的港填 belgrad）。此前我方 12-16、12-21 已发两封，客户 **零回信 11 天**。
+- 本封按 Edmond 2026-12-28 口头指示：**邮件内直接给单价 US$0.146/pc**（未标 FOB/CIF、未给总价、未给 MOQ/交期），同时要对方 WhatsApp、给我方 +86 159 6340 9951、问采购月份、问卸货港、要现用锚栓照片定型式与表面处理。
+- Message-ID `<179843702169.34516.16466637254596427530@tradego-fasteners.com>`，SMTP 无拒收，退信检索 0。
+- **口径变更备案**：本封打破 2026-12-16「对外邮件一律不报价」的既定口径，属 Edmond 当场授权；后续是否延续由 Edmond 决定。Lead id 13715 已回写 engaged=2；追踪名单第 3 行下次动作日 2027-01-04，7 天无回归档「已联系未回」，不发第 4 封。
