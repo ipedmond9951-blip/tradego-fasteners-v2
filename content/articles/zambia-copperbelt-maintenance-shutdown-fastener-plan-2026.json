@@ -91,8 +91,8 @@
         "hi": "शटडाउन तारीख से पीछे गिनना, ऑर्डर तारीख से आगे नहीं"
       },
       "body": {
-        "en": "<p>A Copperbelt maintenance shutdown has a fixed start date set well in advance, which means the fastener order should be planned backward from that date using the Beira Corridor's published ranges — 15-30 days production plus 20-30 days sea freight to Beira, the figures already quoted on the <a href=\"/en/ports/beira/\">Beira Corridor page</a> — rather than forward from whenever the order happens to be placed. The conclusion for a shutdown planner is to treat the order date as a dependent variable, derived from the shutdown date and the published ranges, not an independent choice.</p>",
-        "zh": "<p>铜带省的检修停机有一个提前很久就定好的固定开始日期，这意味着紧固件下单应该从这个日期倒推规划，使用贝拉走廊已发布的区间——15-30天生产加20-30天海运到贝拉，这些数字已经列在<a href=\"/en/ports/beira/\">贝拉走廊页面</a>上——而不是从订单实际下单的那一天顺推。对停机规划者来说，结论是把下单日期当作一个由停机日期和已发布区间推导出的因变量，而不是一个独立的自主选择。</p>"
+        "en": "<p>A Copperbelt maintenance shutdown has a fixed start date set well in advance, which means the fastener order should be planned backward from that date using the Beira Corridor's published ranges — 15-30 days production plus 20-30 days sea freight to Beira, the figures already quoted on the <a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">Beira Corridor page</a> — rather than forward from whenever the order happens to be placed. The conclusion for a shutdown planner is to treat the order date as a dependent variable, derived from the shutdown date and the published ranges, not an independent choice.</p><p>A shutdown spares list is not a general catalogue order. Each line is tied to a work order, a machine envelope and a torque specification, so the property class, coating and thread tolerance must be fixed before a production slot is confirmed. The delivery risk rarely sits with standard M12 or M20 hex bolts; it sits with the short list of non-standard lengths, fine-pitch variants and high-strength 10.9 connections that hold up a crusher liner change or a conveyor frame rebuild once the plant is stopped. Treat those lines as the critical path of the bolting package and document each one by diameter, length, class, finish and lot traceability.</p>",
+        "zh": "<p>铜带省的检修停机有一个提前很久就定好的固定开始日期，这意味着紧固件下单应该从这个日期倒推规划，使用贝拉走廊已发布的区间——15-30天生产加20-30天海运到贝拉，这些数字已经列在<a href=\"/zh/industry/fastener-supply-chain-africa-beira-corridor/\">贝拉走廊页面</a>上——而不是从订单实际下单的那一天顺推。对停机规划者来说，结论是把下单日期当作一个由停机日期和已发布区间推导出的因变量，而不是一个独立的自主选择。</p><p>停机备件清单不是一份普通的产品目录订单。清单上的每一行都对应具体工单、设备包络尺寸和拧紧扭矩要求，因此性能等级、表面处理与螺纹公差必须在确认生产排期之前就定稿。风险通常不在常规的 M12 或 M20 六角螺栓上，而在少数非标长度、细牙变型和 10.9 级高强连接点上：一旦装置停下来，正是这些件会卡住破碎机衬板更换或输送机机架重建。请按公称直径、长度、性能等级、涂层与批次追溯把这少数几行单独列为关键路径，逐行写进采购确认书，不要用「同规格常规件」一笔带过。</p><p>把清单按「关键路径」和「常规补货」分开还有一层作用：停机工单往往按设备分区下发给不同承包商，若螺栓包只按规格汇总而不标工单号，一个区域临时借走几只 10.9 级件，另一个区域就会在开工时出现等级缺口。因此每份备件表至少应包含工单号、安装部位、公称规格、性能等级、涂层、数量与批号七列，并在发料台上按工单号复数点交，剩余件当日退库重贴标签，不留在开放式周转箱里。</p>"
       }
     },
     {
@@ -189,8 +189,8 @@
         "hi": "कौन से बोल्टिंग स्पेक्स शुरू में तय करने चाहिए, और क्यों"
       },
       "body": {
-        "en": "<p>Grade 8.8 and 10.9 structural bolts to DIN 931/933 or ISO 4014, the standards already listed on the corridor's <a href=\"/en/zimbabwe-fasteners-wholesale/\">product pages</a>, are the specs most likely to hold up a shutdown if they are finalised late, because changing the grade or size after production has started restarts the 15-30 day production window from the point of the change. Confirming the exact grade, size and coating before the 8-10 week mark avoids that restart risk entirely.</p>",
-        "zh": "<p>符合DIN 931/933或ISO 4014标准的8.8级和10.9级结构螺栓——这些标准已经列在走廊<a href=\"/en/zimbabwe-fasteners-wholesale/\">产品页面</a>上——是最可能因为晚定稿而拖住停机计划的规格，因为在生产已经开始后更改级别或尺寸，会从更改那一刻起重新启动15-30天的生产窗口。在8-10周这个节点之前就确认好确切的级别、尺寸和涂层，能完全避开这个重启风险。</p>"
+        "en": "<p>Grade 8.8 and 10.9 structural bolts to DIN 931/933 or ISO 4014, the standards already listed on the corridor's <a href=\"/en/industry/zimbabwe-fastener-supplier/\">product pages</a>, are the specs most likely to hold up a shutdown if they are finalised late, because changing the grade or size after production has started restarts the 15-30 day production window from the point of the change. Confirming the exact grade, size and coating before the 8-10 week mark avoids that restart risk entirely.</p><p>Three attributes need separate confirmation, not one blanket statement: the mechanical property class under ISO 898-1 or ISO 3506, the coating system with its specified thickness band, and the thread tolerance plus length tolerance on the drawing. A mill certificate to EN 10204 3.1 can be supplied against the order when the plant requires heat-level traceability, but the certificate must carry the same heat or lot number that is marked on the carton. If any one of those three attributes is left verbal, the production window restarts at the moment the wording is resolved, and the revision has to be re-checked against the shutdown work order.</p>",
+        "zh": "<p>符合DIN 931/933或ISO 4014标准的8.8级和10.9级结构螺栓——这些标准已经列在走廊<a href=\"/zh/industry/zimbabwe-fastener-supplier/\">产品页面</a>上——是最可能因为晚定稿而拖住停机计划的规格，因为在生产已经开始后更改级别或尺寸，会从更改那一刻起重新启动15-30天的生产窗口。在8-10周这个节点之前就确认好确切的级别、尺寸和涂层，能完全避开这个重启风险。</p><p>有三项属性必须分别确认，不能用一句笼统的话带过：按 ISO 898-1 或 ISO 3506 确定的机械性能等级、带明确厚度区间的涂层体系，以及图纸上的螺纹公差与长度公差。如果矿山要求炉批级追溯，可按订单提供符合 EN 10204 3.1 的材质证明书，但证明书上的炉号或批号必须与纸箱唛头一致。三项中任何一项只停留在口头约定，一旦书面定稿就会把生产窗口从定稿那一刻重新起算，而且修订后的每一行都要重新对照停机工单复核，不能只改发票描述。</p><p>把三项属性拆开确认，也方便在变更时定位责任：等级变化影响强度与热处理，需要重新核对扭矩与预紧力；涂层变化影响螺纹配合与防腐蚀，需要确认去氢或螺母放大余量；尺寸变化影响孔位与咬合牙数，需要回到装配图复核。任何一项改动都应生成带版本号的规格修订单，由采购、检修与供应商三方确认后，再决定已排产部分是否需要返工或重排，而不是在邮件里随口同意替换。</p>"
       }
     },
     {
@@ -208,8 +208,141 @@
         "hi": "कॉपरबेल्ट साइटों के लिए रूटिंग नोट"
       },
       "body": {
-        "en": "<p>The Copperbelt is served through Beira via Zimbabwe as the shortest published route, so a shutdown order for Lusaka or the Copperbelt carries the same production and sea-freight ranges as a Zimbabwe-bound order, plus the onward leg north; see <a href=\"/en/markets/zambia/\">fastener wholesale for Zambia</a> for that routing in full.</p><p>This guide works with <a href=\"/en/products/anchor-bolts/\">anchor bolts</a> to DIN 529 / ASTM F1554 / SABS 153 (M10-M30 × 75-600mm) and <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm), and TradeGo states the standard and finish on the quotation so each line can be checked before the deposit is paid.</p>",
-        "zh": "<p>铜带省经由贝拉通过津巴布韦服务，这是已发布的最短路线，所以发往卢萨卡或铜带省的停机订单，承担的生产和海运区间与发往津巴布韦的订单相同，再加上继续北上的后续路段；完整的路线信息参见<a href=\"/en/markets/zambia/\">赞比亚紧固件批发</a>。</p>"
+        "en": "<p>The Copperbelt is served through Beira via Zimbabwe as the shortest published route, so a shutdown order for Lusaka or the Copperbelt carries the same production and sea-freight ranges as a Zimbabwe-bound order, plus the onward leg north; see <a href=\"/en/industry/zambia-fastener-supplier/\">fastener wholesale for Zambia</a> for that routing in full.</p><p>This guide works with <a href=\"/en/products/anchor-bolts/\">anchor bolts</a> to DIN 529 / ASTM F1554 / SABS 153 (M10-M30 × 75-600mm) and <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm), and TradeGo states the standard and finish on the quotation so each line can be checked before the deposit is paid.</p><p>For the Copperbelt spares package, keep the standard-to-drawing mapping explicit: full-thread hex bolts to DIN 933 mirror the fully threaded form of ISO 4017, while partially threaded hex bolts to DIN 931 align with ISO 4014 and matching nuts to DIN 934 with ISO 4032. The published product ranges cover anchor bolts in M10-M30 × 75-600mm and hex bolting in M5-M30 × 20-300mm; anything outside those ranges must be flagged as a made-to-order line at the specification review rather than discovered at the packing table. State the finish and the lot number on both the carton and the packing list so that receiving at the mine store can close the loop against the inspection report without opening every box.</p>",
+        "zh": "<p>铜带省经由贝拉通过津巴布韦服务，这是已发布的最短路线，所以发往卢萨卡或铜带省的停机订单，承担的生产和海运区间与发往津巴布韦的订单相同，再加上继续北上的后续路段；完整的路线信息参见<a href=\"/zh/industry/zambia-fastener-supplier/\">赞比亚紧固件批发</a>。</p><p>对铜带省备件包，要把「标准对应图纸」写清楚：全螺纹六角螺栓按 DIN 933 与 ISO 4017 的全螺纹形式对应，部分螺纹六角螺栓按 DIN 931 与 ISO 4014 对应，配套螺母按 DIN 934 与 ISO 4032 对应。已发布的产品区间覆盖锚栓 M10-M30 × 75-600mm 与六角螺栓 M5-M30 × 20-300mm；超出区间的尺寸必须在规格评审时就标成按单定制行，不能等到装箱台才发现。把涂层类型与批号同时写在纸箱唛头和装箱单上，使矿山仓库收货时无需逐箱开箱，就能与检验报告逐批闭环核对。</p><p>路线说明与规格锁定要一起读：同一份停机包里如果既有 M10-M30 × 75-600mm 的锚栓，又有 M5-M30 × 20-300mm 的六角件，应按产品线分别列明执行标准、涂层与包装方式，不要把所有条目合并成一个笼统的「螺栓」描述。对超出产品区间或需要细牙、特殊头型的件，应在规格评审阶段单独标记并按单确认，避免货物到港后才发现某个非标长度与已发布的常规批次不能同批生产。唛头与装箱单上的批号一旦与材质证明书不一致，收货方有权要求暂扣核对，而不是先入账再补单。</p>"
+      }
+    },
+    {
+      "id": "specs-and-tolerances",
+      "heading": {
+        "en": "Bolt specifications and dimensional tolerances for shutdown spares",
+        "zh": "停机备件的螺栓规格与尺寸公差",
+        "es": "Especificaciones de pernos y tolerancias dimensionales para repuestos de parada",
+        "fr": "Spécifications des boulons et tolérances dimensionnelles pour pièces d'arrêt",
+        "pt": "Especificações de parafusos e tolerâncias dimensionais para peças de parada",
+        "ar": "مواصفات المسامير والتفاوتات البعدية لقطع غيار التوقف",
+        "ru": "Спецификации болтов и размерные допуски для запасных частей при остановке",
+        "ja": "停止用予備品のボルト仕様と寸法公差",
+        "de": "Schraubenspezifikationen und Maßtoleranzen für Stillstandsersatzteile",
+        "hi": "शटडाउन स्पेयर पार्ट्स के लिए बोल्ट विशिष्टियाँ और आयामी सहनशीलता"
+      },
+      "body": {
+        "en": "<p>Shutdown bolts are normally called off as metric hex bolts to DIN 931/933 and ISO 4014/4017 in diameters M8 to M36, with lengths from 25 mm to 400 mm in 5 mm or 10 mm steps. Coarse metric pitch is the default; fine pitch must be written out in full on the purchase order because a fine-pitch M20 × 1.5 mm bolt will not engage a coarse M20 × 2.5 mm tapped hole even though the nominal diameter matches. General dimensional tolerances follow ISO 4759-1 product grades A, B and C, with grade B the common band for hex head hardware, and thread fit follows ISO 965: 6g external and 6H internal for general assembly.</p><p>Three dimensions deserve explicit limits in the order confirmation: length under the head, width across flats and head height, plus straightness over the shank. A bolt that is short by 1.5 mm can still be run home, yet leave too little thread engagement in a tapped mine frame; an oversized head or a reduced across-flats width stops a socket from seating on a crusher flange. The representative tolerances below are for an M20 grade B hex bolt and must be checked against the edition of the standard cited on the drawing.</p><table><thead><tr><th>M20 dimension</th><th>Nominal</th><th>Representative tolerance</th><th>Check method</th></tr></thead><tbody><tr><td>Coarse pitch</td><td>2.5 mm</td><td>+/-0.03 mm</td><td>thread gauge</td></tr><tr><td>Across flats (s)</td><td>30 mm</td><td>-0.52 / +0 mm</td><td>caliper</td></tr><tr><td>Head height (k)</td><td>12.5 mm</td><td>+/-0.42 mm</td><td>caliper</td></tr><tr><td>Length (L), 120-300 mm band</td><td>as ordered</td><td>+/-1.5 mm</td><td>steel rule / gauge blocks</td></tr><tr><td>Shank straightness</td><td>100 mm reference</td><td>1.0 mm max deviation</td><td>surface plate and feeler</td></tr></tbody></table><p>Chamfered ends and dog points are specified where bolts pass through stacked plates; thread runout is checked before coating and rechecked after coating, because zinc build-up can move a go/no-go result by a fraction of a turn. Record the measured values per lot rather than a single pass mark.</p>",
+        "zh": "<p>停机螺栓一般按米制外六角订货，DIN 931/933 与 ISO 4014/4017 覆盖 M8 至 M36，长度多为 25 mm 至 400 mm，按 5 mm 或 10 mm 分档。默认粗牙公制螺纹；细牙必须在订单上完整写出，因为细牙 M20 × 1.5 mm 的螺栓即便公称直径相同，也旋不进粗牙 M20 × 2.5 mm 的攻丝孔。一般尺寸公差按 ISO 4759-1 的 A、B、C 三个产品等级，六角件常用 B 级；螺纹配合按 ISO 965，通用装配取外螺纹 6g、内螺纹 6H。</p><p>订单确认书里应单独限定三项尺寸：头下长度、对边宽度与头高，再加杆部直线度。短了 1.5 mm 的螺栓照样能拧到底，但在矿山攻丝机架里的咬合牙数可能不够；头高偏大或对边偏小，会让套筒在破碎机法兰上坐不平。下表以 M20 的 B 级六角螺栓为例给出代表值，实际判定必须回到图纸所引用的标准版本。</p><table><thead><tr><th>M20 尺寸</th><th>公称值</th><th>代表公差</th><th>检验方法</th></tr></thead><tbody><tr><td>粗牙螺距</td><td>2.5 mm</td><td>+/-0.03 mm</td><td>螺纹规</td></tr><tr><td>对边宽（s）</td><td>30 mm</td><td>-0.52 / +0 mm</td><td>卡尺</td></tr><tr><td>头高（k）</td><td>12.5 mm</td><td>+/-0.42 mm</td><td>卡尺</td></tr><tr><td>长度（L），120-300 mm 档</td><td>按订单</td><td>+/-1.5 mm</td><td>钢尺 / 量块</td></tr><tr><td>杆部直线度</td><td>100 mm 基准</td><td>最大偏差 1.0 mm</td><td>平尺与塞尺</td></tr></tbody></table><p>穿过叠板的螺栓要注明倒角端或犬头端；螺纹退刀段在涂镀前与涂镀后各查一次，因为锌层堆积会让通止规的结果差出小半扣。请把每批复测的实测值随批次记录归档，不要只写一个「合格」了事。</p><p>采购现场最容易忽略的是「长度量法」：六角螺栓的长度从支承面量到末端，内六角与沉头件的量法并不相同；把不同头型的图纸长度混用，会导致实测合格而装配后螺纹外露不足。另外，镀层厚度会占用螺纹配合间隙，6g/6H 的外螺纹在电镀锌后仍可用原通规复核，热浸镀锌则要改用留有余量的配套螺母，并在镀后用通规抽验，不能用镀前报告代替放行依据。所有实测值应与批号绑定存档，便于日后追溯某一次拧紧异常。</p>"
+      }
+    },
+    {
+      "id": "material-grades",
+      "heading": {
+        "en": "Property classes 4.8, 8.8, 10.9 and stainless A2/A4 for mine connections",
+        "zh": "矿山连接用4.8、8.8、10.9级与不锈钢A2/A4",
+        "es": "Clases de propiedad 4.8, 8.8, 10.9 y acero inoxidable A2/A4 para uniones mineras",
+        "fr": "Classes de propriété 4.8, 8.8, 10.9 et inox A2/A4 pour assemblages miniers",
+        "pt": "Classes de propriedade 4.8, 8.8, 10.9 e inox A2/A4 para juntas de mineração",
+        "ar": "فئات الخواص 4.8 و8.8 و10.9 والستانلس A2/A4 لوصلات المناجم",
+        "ru": "Классы прочности 4.8, 8.8, 10.9 и нержавеющие A2/A4 для шахтных соединений",
+        "ja": "鉱山接続用の性能等級4.8・8.8・10.9とステンレスA2/A4",
+        "de": "Festigkeitsklassen 4.8, 8.8, 10.9 und Edelstahl A2/A4 für Bergbauverbindungen",
+        "hi": "खनन कनेक्शन के लिए प्रॉपर्टी क्लास 4.8, 8.8, 10.9 और स्टेनलेस A2/A4"
+      },
+      "body": {
+        "en": "<p>Carbon-steel shutdown bolts are specified by property class under ISO 898-1. The first digit multiplied by 100 is the minimum ultimate tensile strength in MPa; the two digits multiplied together and by 10 give the minimum yield or proof strength. Class 4.8 therefore gives 400 MPa tensile and 320 MPa yield, class 8.8 gives 800 MPa and 640 MPa up to M16 (830 MPa and 690 MPa above M16), and class 10.9 gives 1000 MPa and 900 MPa. Typical hardness windows are about 250-320 HV (22-32 HRC) for 8.8 and 320-380 HV (32-39 HRC) for 10.9; hardness is a lot-release check, not a substitute for the tensile requirement.</p><p>Stainless fasteners use ISO 3506 instead. A2-70 is a molybdenum-free austenitic grade (commonly 18 percent chromium and 8 percent nickel) rated at 700 MPa tensile and 450 MPa 0.2 percent proof strength; A4-70 carries the same strength with 2 to 3 percent molybdenum for chloride resistance, and A4-80 reaches 800 MPa tensile and 600 MPa proof. Austenitic stainless work-hardens during thread rolling and does not reach the 10.9 strength band, so it is selected for corrosion exposure, not as a direct high-strength substitute.</p><table><thead><tr><th>Class / grade</th><th>Min tensile</th><th>Min yield / proof</th><th>Hardness (ref)</th><th>Shutdown application</th></tr></thead><tbody><tr><td>4.8</td><td>400 MPa</td><td>320 MPa</td><td>115-206 HV</td><td>guards, light brackets, non-structural covers</td></tr><tr><td>8.8 (M5-M16)</td><td>800 MPa</td><td>640 MPa</td><td>250-320 HV / 22-32 HRC</td><td>conveyor frames, chutes, general structure</td></tr><tr><td>8.8 (above M16)</td><td>830 MPa</td><td>690 MPa</td><td>250-320 HV / 22-32 HRC</td><td>heavy flange and support connections</td></tr><tr><td>10.9</td><td>1000 MPa</td><td>900 MPa</td><td>320-380 HV / 32-39 HRC</td><td>compact high-load joints, crusher housings</td></tr><tr><td>A2-70</td><td>700 MPa</td><td>450 MPa</td><td>work-hardened austenitic</td><td>dry plant areas, general service</td></tr><tr><td>A4-70 / A4-80</td><td>700 / 800 MPa</td><td>450 / 600 MPa</td><td>work-hardened austenitic</td><td>wet, acidic or chloride-exposed zones</td></tr></tbody></table><p>Head markings are the controlling visual evidence at the mine store: 4.8, 8.8 or 10.9 for carbon steel, A2-70 or A4-80 for stainless. Never substitute a lower class into a critical shutdown joint without a signed engineering concession, and never mix classes inside one bolted assembly.</p>",
+        "zh": "<p>碳钢停机螺栓按 ISO 898-1 的性能等级订货。第一位数字乘 100 等于最小抗拉强度（MPa），两位数字相乘再乘 10 等于最小屈服或规定强度。因此 4.8 级为 400 MPa 抗拉与 320 MPa 屈服；8.8 级在 M16 及以下为 800 MPa 与 640 MPa，M16 以上为 830 MPa 与 690 MPa；10.9 级为 1000 MPa 与 900 MPa。硬度参考区间：8.8 级约 250-320 HV（22-32 HRC），10.9 级约 320-380 HV（32-39 HRC）；硬度是放行抽检项，不能替代抗拉强度要求。</p><p>不锈钢紧固件改用 ISO 3506。A2-70 为不含钼奥氏体（常见 18% 铬、8% 镍），最小抗拉 700 MPa、0.2% 规定强度 450 MPa；A4-70 强度相同，但含约 2% 至 3% 钼以提高抗氯离子能力；A4-80 达到 800 MPa 抗拉与 600 MPa 规定强度。奥氏体不锈钢在滚丝时冷作硬化，达不到 10.9 的强度档，因此选它是为了耐蚀，不能把它当成高强等级的等价替代品。</p><table><thead><tr><th>等级</th><th>最小抗拉</th><th>最小屈服/规定</th><th>硬度（参考）</th><th>停机适用场景</th></tr></thead><tbody><tr><td>4.8</td><td>400 MPa</td><td>320 MPa</td><td>115-206 HV</td><td>防护罩、轻型支架、非结构盖板</td></tr><tr><td>8.8（M5-M16）</td><td>800 MPa</td><td>640 MPa</td><td>250-320 HV / 22-32 HRC</td><td>输送机机架、溜槽、一般结构</td></tr><tr><td>8.8（M16 以上）</td><td>830 MPa</td><td>690 MPa</td><td>250-320 HV / 22-32 HRC</td><td>重型法兰与支承连接</td></tr><tr><td>10.9</td><td>1000 MPa</td><td>900 MPa</td><td>320-380 HV / 32-39 HRC</td><td>紧凑高载荷节点、破碎机壳体</td></tr><tr><td>A2-70</td><td>700 MPa</td><td>450 MPa</td><td>加工硬化奥氏体</td><td>干燥厂区、一般检修</td></tr><tr><td>A4-70 / A4-80</td><td>700 / 800 MPa</td><td>450 / 600 MPa</td><td>加工硬化奥氏体</td><td>潮湿、酸性或含氯区域</td></tr></tbody></table><p>头部压印是矿山仓库最直接的目视凭证：碳钢打 4.8、8.8 或 10.9，不锈钢打 A2-70 或 A4-80。没有签署工程让步单，绝不能把低等级件换进关键停机节点，也不能在同一组螺栓连接里混用不同等级。</p>"
+      }
+    },
+    {
+      "id": "surface-finishes",
+      "heading": {
+        "en": "Zinc plating, hot-dip galvanizing and Dacromet for Copperbelt atmospheres",
+        "zh": "铜带省工况下的电镀锌、热浸镀锌与达克罗",
+        "es": "Zincado electrolítico, galvanizado en caliente y Dacromet para atmósferas del Copperbelt",
+        "fr": "Zingage électrolytique, galvanisation à chaud et Dacromet pour les atmosphères du Copperbelt",
+        "pt": "Zincagem eletrolítica, galvanização a fogo e Dacromet para atmosferas do Copperbelt",
+        "ar": "الطلاء الكهربائي بالزنك والجلفنة بالغمس الساخن وداسكروت لأجواء حزام النحاس",
+        "ru": "Электролитическое цинкование, горячее цинкование и Даскромет для атмосферы Коппербелт",
+        "ja": "銅鉱帯の環境向け電気亜鉛めっき・溶融亜鉛めっき・ダクロメット",
+        "de": "Elektrolytische Verzinkung, Feuerverzinkung und Dacromet für Copperbelt-Atmosphären",
+        "hi": "कॉपरबेल्ट वातावरण के लिए इलेक्ट्रो-जिंक प्लेटिंग, हॉट-डिप गैल्वनाइज़िंग और डैक्रोमेट"
+      },
+      "body": {
+        "en": "<p>Three coating families cover most shutdown spares. Electro-galvanized zinc is thin and bright, typically 5 to 12 micrometres, with clear or coloured passivation; it suits covered plant areas and indoor spare stores, and reaches 24 to 72 hours to red rust in a neutral salt-spray test. Hot-dip galvanizing to ISO 1461 builds a metallurgical zinc layer commonly 45 to 85 micrometres, corresponding to roughly 320 to 610 g/m2 of zinc mass at a density of 7.14 g/cm3; the thicker coat changes thread fit, so mating nuts need an oversize allowance such as 6AZ/6AX or a tap oversize of 0.2 to 0.5 mm. Dacromet is a chromium-free zinc-flake bonded coating in the 5 to 10 micrometre band, applied by dipping and baking at about 300 to 330 degrees C, giving 480 to 1000 laboratory hours to red rust without electro-deposited hydrogen.</p><p>Copperbelt sites combine underground humidity, dust and acidic drainage around concentrators and tailings facilities, so finish selection follows both the exposure zone and the property class. Class 10.9 parts that are electroplated must receive a documented hydrogen-relief bake at 190 to 230 degrees C as soon as possible after plating, normally within 4 hours; Dacromet or hot-dip galvanizing avoids that plating hydrogen entirely. All salt-spray figures below are laboratory results under GB/T 10125 or ASTM B117 on witness samples, recorded to white rust and first red rust; they are witness-panel comparison data only and are not used to infer field endurance.</p><table><thead><tr><th>Finish</th><th>Thickness</th><th>Approx. zinc mass</th><th>Lab salt spray to red rust</th><th>Hydrogen note</th></tr></thead><tbody><tr><td>Electro-galvanized</td><td>5-12 um</td><td>35-85 g/m2</td><td>24-72 h</td><td>relief bake required for 10.9</td></tr><tr><td>Hot-dip galvanized</td><td>45-85 um</td><td>320-610 g/m2</td><td>several hundred h</td><td>no plating hydrogen; nut allowance needed</td></tr><tr><td>Dacromet</td><td>5-10 um</td><td>bonded zinc flake</td><td>480-1000 h</td><td>baked, no electro-deposited hydrogen</td></tr></tbody></table><p>Measure coating thickness on each lot with a magnetic gauge, and for hot-dip work confirm coating mass by the strip-and-weigh method or the standard thickness table. Coating build-up on the thread must be verified with a go ring gauge after finishing, not before.</p>",
+        "zh": "<p>三类涂层可覆盖大多数停机备件。电镀锌薄而光亮，常见 5 至 12 微米，可做本色或彩色钝化，适合有遮挡的厂区与室内备件库，中性盐雾到红锈约 24 至 72 小时。按 ISO 1461 的热浸镀锌形成冶金结合锌层，常见 45 至 85 微米；按锌密度 7.14 g/cm3 折算约合 320 至 610 g/m2 的锌层质量；厚锌层会改变螺纹配合，配套螺母需留放大余量，例如采用 6AZ/6AX 或将螺母攻丝放大 0.2 至 0.5 mm。达克罗是无铬锌鳞片黏结涂层，厚度多在 5 至 10 微米，经浸涂后约 300 至 330 ℃ 烘烤固化，中性盐雾到红锈可达 480 至 1000 实验室小时，且不引入电镀吸氢。</p><p>铜带省现场同时存在井下潮气、粉尘以及选矿厂与尾矿设施周边的酸性排水，因此涂层要同时按暴露区域与性能等级来选。10.9 级件若采用电镀锌，镀后须尽快、通常在 4 小时内做 190 至 230 ℃ 的去氢烘焙并留存记录；改用达克罗或热浸镀锌则没有电镀吸氢问题。下表盐雾数据均为 GB/T 10125 或 ASTM B117 条件下见证样品的实验室结果，记录白锈与首次红锈出现小时数，仅作涂镀层实验室对比，不据此推断现场耐久性。</p><table><thead><tr><th>处理</th><th>厚度</th><th>锌层质量约值</th><th>实验室盐雾至红锈</th><th>氢脆注意</th></tr></thead><tbody><tr><td>电镀锌</td><td>5-12 um</td><td>35-85 g/m2</td><td>24-72 h</td><td>10.9 级须去氢烘焙</td></tr><tr><td>热浸镀锌</td><td>45-85 um</td><td>320-610 g/m2</td><td>数百小时</td><td>无电镀吸氢；螺母需配合余量</td></tr><tr><td>达克罗</td><td>5-10 um</td><td>锌鳞片黏结层</td><td>480-1000 h</td><td>烘烤固化，无电镀吸氢</td></tr></tbody></table><p>每批用磁性测厚仪抽测厚度；热浸镀锌件按标准厚度表或剥重法核实锌层质量。涂镀完成后的螺纹必须用通规复验，不能用涂镀前的通规结果代替。</p><p>选型时还要把「维修可拆解性」算进去：热浸镀锌层较厚，露天锚栓与支架抗蚀能力强，但高等级件经高温浸锌后要复核热处理状态与螺纹余量；达克罗涂层均匀、无氢脆风险，适合形状复杂或强度等级高的连接点，但表面较软，搬运与扳手夹持时要避免划伤；电镀锌外观光洁、尺寸受影响最小，适合室内备件与需要频繁拆装的部位。无论采用哪种处理，都要在订单里写明厚度下限与检验方法，并让见证试片随批留档；只写「镀锌」而不写微米数，进场时就失去了判定依据。</p>"
+      }
+    },
+    {
+      "id": "inspection-acceptance",
+      "heading": {
+        "en": "Lot inspection and acceptance criteria before shutdown issue",
+        "zh": "停机发料前的批次检验与验收判定",
+        "es": "Inspección de lotes y criterios de aceptación antes del suministro en parada",
+        "fr": "Contrôle des lots et critères d'acceptation avant distribution pendant l'arrêt",
+        "pt": "Inspeção de lotes e critérios de aceitação antes da liberação na parada",
+        "ar": "فحص الدفعات ومعايير القبول قبل الصرف أثناء التوقف",
+        "ru": "Контроль партий и критерии приёмки перед выдачей при остановке",
+        "ja": "停止前のロット検査と受入判定基準",
+        "de": "Chargenprüfung und Abnahmekriterien vor der Ausgabe beim Stillstand",
+        "hi": "शटडाउन जारी करने से पहले बैच निरीक्षण और स्वीकार मानदंड"
+      },
+      "body": {
+        "en": "<p>Incoming inspection answers a single question: does this lot match the purchase order and the documents, and may it be issued to the shutdown work order? Agree the sampling plan in the order, for example an inspection level and acceptable quality limit drawn from ISO 2859-1, and tie every checked lot to a carton number and to an EN 10204 3.1 mill certificate where heat traceability is required. The checks below apply to carbon-steel and stainless bolting alike, with hardness and coating requirements interpreted against the called class and finish.</p><table><thead><tr><th>Inspection item</th><th>Method</th><th>Pass condition</th><th>Disposition if failed</th></tr></thead><tbody><tr><td>Head marking</td><td>Visual check against order</td><td>Class and maker mark correct and legible</td><td>Hold lot; 100 percent marking sort</td></tr><tr><td>Dimensions</td><td>Caliper, micrometer, gauge blocks</td><td>Within the called ISO 4759-1 band</td><td>Sort, or reject the sub-lot</td></tr><tr><td>Thread fit</td><td>Go / no-go ring and plug gauge per ISO 1502</td><td>Go runs full length by hand; no-go engages 2 turns max</td><td>Quarantine; notify supplier with lot number</td></tr><tr><td>Hardness</td><td>HRC or HV on sample</td><td>Inside the class band, e.g. 8.8 250-320 HV</td><td>Reject lot; suspect heat treatment</td></tr><tr><td>Coating thickness / mass</td><td>Magnetic gauge; strip-and-weigh for HDG</td><td>Meets specified micrometres or g/m2</td><td>Re-coat or downgrade by agreement</td></tr><tr><td>Salt-spray witness</td><td>GB/T 10125 or ASTM B117 coupon</td><td>Meets the ordered lab-hour criterion</td><td>Hold lot; review coating process</td></tr><tr><td>Hydrogen relief</td><td>Bake record for plated 10.9</td><td>Bake completed within the agreed window</td><td>Re-bake before any release</td></tr></tbody></table><p>Keep a dated inspection record naming the inspector, the lot number, the measured values and the decision, and retain one unopened labelled reference sample per lot. Acceptance rule: a single failed critical characteristic — class marking, hardness, thread gauge or length — puts the lot on hold; a missing document puts the lot on hold even if the parts look sound. Return, 100 percent sort, re-coating or engineering concession are the only four dispositions, and a concession must be signed before installation, never after a bolt has been tightened.</p>",
+        "zh": "<p>进场检验只回答一个问题：这一批是否与订单及随货文件一致、能否发往停机工单？抽样方案应在订单中约定，例如取自 ISO 2859-1 的检验水平与可接收质量限；凡要求炉批追溯的批次，都要把受检批号同时对应到纸箱编号和 EN 10204 3.1 材质证明书。下表检验项对碳钢与不锈钢件同样适用，硬度与涂层要求按所订等级和涂层分别判定。</p><table><thead><tr><th>检验项</th><th>方法</th><th>合格判定</th><th>不合格处置</th></tr></thead><tbody><tr><td>头部标记</td><td>对照订单目视</td><td>等级与厂标齐全清晰</td><td>暂扣批次；按标记全检分选</td></tr><tr><td>尺寸</td><td>卡尺、千分尺、量块</td><td>落在所引 ISO 4759-1 公差带内</td><td>分选，或拒收该子批</td></tr><tr><td>螺纹配合</td><td>按 ISO 1502 用通止环规与塞规</td><td>通规徒手旋入全长，止规不超两扣</td><td>隔离并带批号书面通知供应商</td></tr><tr><td>硬度</td><td>取样测 HRC 或 HV</td><td>落在等级区间，如 8.8 为 250-320 HV</td><td>拒收整批，疑热处理异常</td></tr><tr><td>镀层厚度/质量</td><td>磁性测厚仪；热镀锌剥重法</td><td>达到所订微米数或 g/m2</td><td>重镀，或经协商降级使用</td></tr><tr><td>盐雾见证</td><td>按 GB/T 10125 或 ASTM B117 试片</td><td>达到订单约定的实验室小时数</td><td>暂扣批次，复核涂镀工艺</td></tr><tr><td>去氢记录</td><td>电镀 10.9 的烘焙记录</td><td>在约定窗口内完成烘焙</td><td>放行前重新烘焙</td></tr></tbody></table><p>每批留存带日期的检验记录，写明检验人、批号、实测值与结论，并保留一件未开封的贴标样品作争议对照。验收判定只有一条硬规则：关键特性中任何一项不合格——等级标记、硬度、螺纹规或长度——整批暂扣；单证缺失同样暂扣，哪怕零件外观完好。处置仅限退货、全检分选、返工重镀与工程让步四种，让步单必须在安装前签署，绝不能在螺栓已经拧紧之后再补签。</p><p>抽样与判定要事前写进订单，而不是到货后临时商量。对停机关键件，可在 ISO 2859-1 的基础上把头部等级标记、螺纹通止与长度列为零缺陷接收项，把外观划伤列为按可接收质量限判定的一般项；对常规件则按双方约定的检验水平执行。检验记录必须与纸箱编号一一对应：同一炉号若分装在多个纸箱，每箱都要能追到同一份报告；若一个批号在不同日期分两批到货，也应分别登记到货状态与检验结论，避免把未检批次混进已放行库存。</p>"
+      }
+    },
+    {
+      "id": "packing-marking",
+      "heading": {
+        "en": "Packing, carton marking and staging for the shutdown window",
+        "zh": "装箱、纸箱唛头与停机现场备料",
+        "es": "Embalaje, marcado de cajas y preparación en sitio para la parada",
+        "fr": "Emballage, marquage des cartons et préparation sur site pour l'arrêt",
+        "pt": "Embalagem, marcação de caixas e preparação no local para a parada",
+        "ar": "التغليف ووسم الصناديق وتجهيز الموقع لتوقف الصيانة",
+        "ru": "Упаковка, маркировка коробов и подготовка на площадке к остановке",
+        "ja": "梱包・箱唛・停止現場での準備",
+        "de": "Verpackung, Kartonkennzeichnung und Bereitstellung für den Stillstand",
+        "hi": "पैकिंग, कार्टन मार्किंग और शटडाउन साइट पर स्टेजिंग"
+      },
+      "body": {
+        "en": "<p>Shutdown cargo is packed for handling and traceability, not for display. The usual build is an inner polyethylene bag, a corrugated outer carton, cartons stacked on a 1200 × 1000 mm pallet with corner boards and strapping, and a desiccant or vapour corrosion inhibitor inside for humid storage. Keep manual-handling cartons at or below 25 to 30 kg net: a single M20 × 100 mm grade 8.8 hex bolt is roughly 250 to 300 g, so a carton of that size holds about 80 to 110 pieces before it becomes awkward to lift safely. Pallet loads are commonly capped near 1000 kg, and wood packaging crossing borders is heat treated under ISPM 15, typically to a 56 degrees C core temperature for at least 30 minutes, with the treatment mark visible.</p><p>The carton mark is the link between the physical bolt and the paperwork. Print the item description, nominal diameter and length, property class or stainless grade, coating type, quantity, lot number, net and gross weight, and country of origin (China). The lot number must be identical to the one on the mill certificate and the packing list. At the mine store, stage cartons off the floor on dunnage at least 100 mm high under cover, sort by work-order number rather than by carton arrival order, and keep different classes or lots in separate labelled bins. One unopened carton per lot stays as a reference until the shutdown is closed out.</p><table><thead><tr><th>Carton mark field</th><th>What to state</th></tr></thead><tbody><tr><td>Item / size</td><td>Description, M-diameter and length in mm</td></tr><tr><td>Class / grade</td><td>4.8, 8.8, 10.9 or A2-70 / A4-80</td></tr><tr><td>Finish</td><td>Electro-galvanized, hot-dip galvanized or Dacromet</td></tr><tr><td>Quantity and weights</td><td>Piece count or kg, net and gross matching packing list</td></tr><tr><td>Lot number</td><td>Same as on the mill certificate and inspection report</td></tr><tr><td>Country of origin</td><td>China</td></tr></tbody></table><p>Check the strapping and corner protection on arrival; a crushed carton can deform the first thread turns even when the outer box looks intact. Photograph damaged cartons before opening and record the carton number in the claim file.</p>",
+        "zh": "<p>停机货物按搬运与追溯来包装，不是按展示。常见做法是内衬聚乙烯袋、外套瓦楞纸箱，纸箱码在 1200 × 1000 mm 托盘上，加护角与打包带，潮湿存放时放入干燥剂或气相缓蚀剂。人工搬运的纸箱净重控制在 25 至 30 kg 以内：一根 M20 × 100 mm 的 8.8 级六角螺栓约 250 至 300 g，同规格一箱约 80 至 110 只就不宜再加重。整托通常不超过 1000 kg；跨境木质包装按 ISPM 15 热处理，典型为核心温度 56 ℃ 并保持至少 30 分钟，处理标识应清晰可见。</p><p>箱唛是把实物螺栓与单证连起来的唯一纽带。应印出品名、公称直径与长度、性能等级或不锈钢代号、涂层类型、数量、批号、净重毛重以及原产国中国；批号必须与材质证明书和装箱单完全一致。矿山仓库备料时，托盘应离地垫高至少 100 mm 并遮雨存放，按工单号而不是到货顺序分堆，不同等级或不同批次的件必须分库位并贴标。每批保留一箱未开封件作为对照样品，直到停机工单关闭。</p><table><thead><tr><th>箱唛栏目</th><th>应填内容</th></tr></thead><tbody><tr><td>品名/规格</td><td>名称、M 公称直径与长度（mm）</td></tr><tr><td>等级</td><td>4.8、8.8、10.9 或 A2-70、A4-80</td></tr><tr><td>涂层</td><td>电镀锌、热浸镀锌或达克罗</td></tr><tr><td>数量与重量</td><td>件数或公斤数，净重毛重与装箱单一致</td></tr><tr><td>批号</td><td>与材质证明书及检验报告同一号码</td></tr><tr><td>原产国</td><td>中国（China）</td></tr></tbody></table><p>到货时检查打包带与护角：外箱看着完好，内部也可能因挤压造成起始牙变形。发现破箱先拍照、登记箱号，再开箱复检螺纹通止规，并把记录归入索赔档案。</p><p>停机现场的发料节奏与常规补货不同：一个工单常在同一班次集中领用几十种规格，如果纸箱只按供应商内部货号堆放，检修人员就得翻箱找料，既耽误窗口又容易拿错等级。建议在到货验收后按工单号二次贴签，把原厂箱唛保留在箱侧、工单标签贴在正面，并在货架上将 4.8、8.8、10.9 与 A2、A4 分区。每批留存的未开封对照箱在停机结束前不得拆用；若确需领用，须先补取同批已检样品并登记去向，保证争议时仍有实物基准。</p>"
+      }
+    },
+    {
+      "id": "common-failures",
+      "heading": {
+        "en": "Common shutdown fastener failures and dispositions",
+        "zh": "停机紧固件常见失败与处置",
+        "es": "Fallos frecuentes de fijaciones en paradas y su disposición",
+        "fr": "Défaillances courantes des fixations d'arrêt et leur traitement",
+        "pt": "Falhas comuns de fixadores em paradas e suas disposições",
+        "ar": "أعطال المثبتات الشائعة أثناء التوقف وإجراءات معالجتها",
+        "ru": "Типичные отказы крепежа при остановке и порядок их устранения",
+        "ja": "停止時よくあるファスナー不具合と処置",
+        "de": "Häufige Ausfälle von Stillstandsbefestigungen und ihre Behandlung",
+        "hi": "शटडाउन फास्टनर की सामान्य विफलताएँ और निवारण"
+      },
+      "body": {
+        "en": "<p>Most shutdown fastener problems are traceable to specification or handling, not to exotic metallurgy. Mixed classes appear in one carton when packing tables do not segregate lots; the remedy is a 100 percent head-marking sort at origin and, for critical joints, a second sort before issue. Wrong length or coarse/fine pitch mix-ups are caught at the go/no-go gauge and length check, never by trying a bolt in the machine during the outage. Thin coating is caught with a magnetic thickness gauge and disposed of by re-coating or an agreed downgrade to a sheltered use.</p><p>Two failure modes carry the highest cost. Delayed hydrogen embrittlement fracture affects electroplated 10.9 and other high-strength bolts that did not receive a documented relief bake; it is invisible on arrival and appears under sustained load after installation, so the only real defence is the bake record and a lot hold until the record is confirmed. Thread galling on A2 and A4 stainless occurs when the passive film breaks under pressure and the pair seizes before reaching torque; use an anti-seize compound, lower installation speed, and replace the seized bolt and nut entirely rather than backing them out and reusing them.</p><p>Storage and transit damage belongs to packaging discipline: white rust on zinc-coated stock, condensation on threads, and scraped coating at pallet corners are handled by drying, re-gauging the thread and touch-up or re-coating where permitted, with heavily rusted or deformed pieces scrapped. In every case, tag and physically quarantine the suspect lot, photograph the defect, keep the carton and lot numbers, and notify the supplier in writing before any piece is discarded or modified. Cosmetic cleaning to make a suspect lot look acceptable is never a disposition.</p>",
+        "zh": "<p>停机紧固件的大多数问题都能追到规格或搬运环节，而非罕见冶金缺陷。同箱混级源于装箱台没有分批隔离；对策是出厂前按头部标记全检分选，关键节点在发料前再分一次。长度不对或粗牙细牙混装，靠通止规与长度复测发现，绝不能在停机窗口里拿设备试拧来验证。镀层偏薄用磁性测厚仪查出，处置方式是重镀或经双方同意降级用于有遮挡的场合。</p><p>代价最高的两类失效是：电镀 10.9 等高强件未取得去氢烘焙记录而发生的延迟氢脆断裂——到货时完全看不出来，安装后在持续载荷下才出现，唯一有效防线是烘焙记录，记录未确认前整批不得放行；以及 A2、A4 不锈钢的螺纹咬合——氧化膜在压力下破坏，未到扭矩就卡死，应使用抗咬合剂、降低拧紧速度，卡死的螺栓与螺母一并换新，不得反拧后复用。</p><p>储存与运输损伤属于包装管理：镀锌件白锈、螺纹冷凝水锈蚀、托盘角部涂层刮蹭，处置方式是烘干、重新过螺纹规，允许范围内做修补或重镀，严重锈蚀或变形件报废。无论哪一类，都要贴暂扣标签并物理隔离，拍照留证，保留箱号与批号，在丢弃或改动任何零件之前带批次书面通知供应商。把存疑批次表面擦干净冒充合格，从来都不是一种处置方案。</p><p>把失效的处理顺序固定下来，能显著减少停机窗口里的扯皮：第一步拍照、贴暂扣牌并隔离实物；第二步核对箱唛、批号、材质证明书与采购订单，确认是发错规格、运输损伤还是装配不当；第三步用通止规、卡尺、测厚仪与硬度计取证，必要时留见证试片；第四步书面通知供应商，给出「退货、全检分选、返工重镀、让步使用或报废」中的明确处置，并由责任方签署。特别要防止把同批疑似氢脆件重新上架：未取得去氢烘焙记录的电镀高强件，无论外观多好，都必须保持隔离直至记录核实或整批退回。</p>"
+      }
+    },
+    {
+      "id": "shutdown-qa",
+      "heading": {
+        "en": "Procurement Q&A for Copperbelt shutdown planners",
+        "zh": "铜带省停机规划采购方问答",
+        "es": "Preguntas y respuestas de compra para planificadores de parada del Copperbelt",
+        "fr": "Questions et réponses d'achat pour les planificateurs d'arrêt du Copperbelt",
+        "pt": "Perguntas e respostas de compra para planejadores de parada do Copperbelt",
+        "ar": "أسئلة وأجوبة الشراء لمخططي توقف حزام النحاس",
+        "ru": "Вопросы и ответы по закупкам для планировщиков остановки в Коппербелт",
+        "ja": "銅鉱帯停止計画担当者向け調達Q&A",
+        "de": "Einkaufsfragen und Antworten für Copperbelt-Stillstandsplaner",
+        "hi": "कॉपरबेल्ट शटडाउन योजनाकारों के लिए खरीद प्रश्नोत्तर"
+      },
+      "body": {
+        "en": "<p>These questions reflect what mine procurement and maintenance planners ask before releasing a shutdown bolting package. They are deliberately about specification, verification and disposition only; commercial terms are confirmed separately against the line list.</p><p><strong>Which lines should be locked first?</strong> The non-standard ones: lengths outside the M5-M30 × 20-300 mm hex range and M10-M30 × 75-600 mm anchor range, fine-pitch threads, class 10.9 connections, and any coating other than the plant standard. Common catalogue sizes can follow once those are frozen.</p><p><strong>Can 8.8 and 10.9 be mixed on one machine?</strong> Only where the drawing explicitly calls for each in separate joints. Within a single bolted connection, all bolts, nuts and washers should come from one specified class and one documented lot; mixed head markings are a hold condition.</p><p><strong>What document should come with each lot?</strong> A packing list tied to carton and lot numbers, a lot inspection report covering dimensions, thread gauges, hardness and coating thickness, and an EN 10204 3.1 mill certificate when heat traceability is required. Witness salt-spray results are reported as laboratory hours on witness coupons.</p><p><strong>How do we handle a finish change after order confirmation?</strong> Treat it as a specification revision, re-check thread fit for hot-dip zinc build-up and hydrogen-relief requirements for plated high-strength grades, then get the revision signed before production continues. A verbal finish swap is not acceptable on a shutdown critical path.</p><p><strong>What if a carton arrives damaged but the bolts look fine?</strong> Hold the carton, photograph the damage and record the number, then re-gauge the first thread turns and check length and coating. A dented carton that crushed the starting threads is a rejected sub-lot even if the shank looks straight.</p>",
+        "zh": "<p>以下问题来自矿山采购与检修计划人员在下达停机螺栓包之前最常确认的事项，聚焦规格、验证与处置；商务条款按清单另行确认。</p><p><strong>哪些行应最先定稿？</strong>非标行：超出 M5-M30 × 20-300 mm 六角范围与 M10-M30 × 75-600 mm 锚栓范围的长度、细牙螺纹、10.9 级连接点，以及不同于厂区标准的涂层。这些冻结之后，常规目录规格再跟随定稿即可。</p><p><strong>同一台设备上能否混用 8.8 与 10.9？</strong>仅在图纸对各自节点分别注明时才可以。同一组螺栓连接内，螺栓、螺母与垫圈应出自同一规定等级和同一有记录的批次；出现混的头标即属暂扣条件。</p><p><strong>每批应随附哪些文件？</strong>与箱号、批号对应的装箱单，覆盖尺寸、螺纹通止、硬度与镀层厚度的批次检验报告；要求炉批追溯时另附 EN 10204 3.1 材质证明书。盐雾见证结果为见证试片的实验室小时数。</p><p><strong>订单确认后要换涂层怎么办？</strong>按规格变更处理：热浸镀锌要重新核算螺纹配合余量，电镀高强等级要确认去氢烘焙要求，书面签署的修订须在生产继续之前完成确认。停机关键路径上不接受口头换涂层。</p><p><strong>外箱破损但螺栓看着没事如何处理？</strong>先暂扣该箱、拍照并登记箱号，再用螺纹规复验起始牙、复核长度与涂层。箱体受挤已压伤起始牙的子批即使杆部看起来笔直，也应拒收。</p><p>还有两个常被问到的问题值得写清。其一，能否把不同订单的同规格件合并成一个批次？只有在性能等级、涂层类型、螺纹公差与生产炉批均一致，且双方书面同意合并追溯时才可以；否则一旦后续出现争议，就无法判断责任属于哪一份订单。其二，见证样品应留多少？通常按每批留一件未开封成品件加一份盐雾见证试片，试片的涂镀工艺须与该批一致，并标注批号与制作日期；试片不能替代成品件的螺纹与尺寸检验，只是涂层耐蚀性的对照证据。</p>"
       }
     },
     {
@@ -276,6 +409,46 @@
             "en": "Yes. The countdown is built so cargo clears the inland leg 2-3 weeks before the shutdown, leaving time to check spares against the work order before work begins.",
             "zh": "是的。这份倒计时的设计是让货物在停机前2-3周就清关完内陆路段，留出时间在开工前对照工单核对备件。"
           }
+        },
+        {
+          "q": {
+            "en": "What hardness ranges correspond to 8.8 and 10.9 shutdown bolts?",
+            "zh": "8.8级与10.9级停机螺栓对应的硬度区间是多少？"
+          },
+          "a": {
+            "en": "Typical reference windows are 250-320 HV (about 22-32 HRC) for class 8.8 and 320-380 HV (about 32-39 HRC) for class 10.9, checked against the cited standard edition and the called class.",
+            "zh": "8.8级参考区间约 250-320 HV（约 22-32 HRC），10.9级约 320-380 HV（约 32-39 HRC），判定需回到所引标准版本与订单等级。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why does hot-dip galvanizing require an oversize nut allowance?",
+            "zh": "为什么热浸镀锌需要给螺母留放大余量？"
+          },
+          "a": {
+            "en": "A 45-85 micrometre zinc layer builds up on the external thread; mating nuts therefore use an allowance such as 6AZ/6AX or a 0.2-0.5 mm tap oversize so the pair still assembles, verified with a go ring gauge after coating.",
+            "zh": "45 至 85 微米的锌层会堆积在外螺纹上，因此配套螺母需采用 6AZ/6AX 或放大攻丝 0.2 至 0.5 mm 等配合余量，并在镀后用通规复验能否旋入。"
+          }
+        },
+        {
+          "q": {
+            "en": "Which inspection items can hold an entire shutdown lot?",
+            "zh": "哪些检验项会导致整批停机备件暂扣？"
+          },
+          "a": {
+            "en": "Head marking (property class), hardness, thread go/no-go gauge, length and coating thickness or mass are critical; any one failure, or a missing lot certificate, holds the lot pending sort, rework or rejection.",
+            "zh": "头部等级标记、硬度、螺纹通止规、长度及镀层厚度或质量均为关键项；任一项不合格，或缺少批次证明，整批都要暂扣，等待分选、返工或拒收。"
+          }
+        },
+        {
+          "q": {
+            "en": "What should the carton mark show for a Copperbelt shutdown order?",
+            "zh": "铜带省停机订单的纸箱唛头应包含哪些内容？"
+          },
+          "a": {
+            "en": "Description, M-size and length, property class or stainless grade, coating type, quantity, net and gross weight, lot number matching the mill certificate, and country of origin China.",
+            "zh": "品名、M 规格与长度、性能等级或不锈钢代号、涂层类型、数量、净重与毛重、与材质证明书一致的批号，以及原产国中国。"
+          }
         }
       ]
     }
@@ -299,6 +472,6 @@
       "en": "Get a quote",
       "zh": "获取报价"
     },
-    "link": "/contact"
+    "link": "/contact/"
   }
 }

@@ -3,8 +3,8 @@
   "category": "Logistics Guide",
   "region": "africa",
   "date": "2026-12-04",
-  "updated": "2026-12-04",
-  "readTime": 7,
+  "updated": "2026-12-28",
+  "readTime": 12,
   "image": "/images/articles/mozambique-nacala-vs-beira-northern-fastener-routing-2026.jpg",
   "imageAlt": {
     "en": "Fastener shipment comparison between Nacala and Beira ports for northern Mozambique",
@@ -208,8 +208,122 @@
         "hi": "इस तुलना के बावजूद बेइरा कब सही उत्तर बना रहता है"
       },
       "body": {
-        "en": "<p>For Harare or Bulawayo, see <a href=\"/en/zimbabwe-fasteners-wholesale/\">fastener wholesale for Zimbabwe</a>; for Lusaka or the Copperbelt, see <a href=\"/en/markets/zambia/\">fastener wholesale for Zambia</a>; for Tete or central Mozambique, see <a href=\"/en/markets/mozambique/\">fastener wholesale for Mozambique</a>.",
-        "zh": "<p>对于哈拉雷或布拉瓦约，参见<a href=\"/en/zimbabwe-fasteners-wholesale/\">津巴布韦紧固件批发</a>；对于卢萨卡或铜带省，参见<a href=\"/en/markets/zambia/\">赞比亚紧固件批发</a>；对于太特或莫桑比克中部，参见<a href=\"/en/markets/mozambique/\">莫桑比克紧固件批发</a>。贝拉对这三者而言都是走廊自己已发布的最短路线，本文所依据的完整区间数据都在<a href=\"/en/ports/beira/\">贝拉走廊页面</a>上。</p>"
+        "en": "<p>For Harare or Bulawayo, see <a href=\"/en/industry/zimbabwe-fastener-supplier/\">fastener wholesale for Zimbabwe</a>; for Lusaka or the Copperbelt, see <a href=\"/en/industry/zambia-fastener-supplier/\">fastener wholesale for Zambia</a>; for Tete or central Mozambique, see <a href=\"/en/industry/mozambique-fastener-import-market-guide/\">fastener wholesale for Mozambique</a>.",
+        "zh": "<p>对于哈拉雷或布拉瓦约，参见<a href=\"/zh/industry/zimbabwe-fastener-supplier/\">津巴布韦紧固件批发</a>；对于卢萨卡或铜带省，参见<a href=\"/zh/industry/zambia-fastener-supplier/\">赞比亚紧固件批发</a>；对于太特或莫桑比克中部，参见<a href=\"/zh/industry/mozambique-fastener-import-market-guide/\">莫桑比克紧固件批发</a>。贝拉对这三者而言都是走廊自己已发布的最短路线，本文所依据的完整区间数据都在<a href=\"/zh/industry/fastener-supply-chain-africa-beira-corridor/\">贝拉走廊页面</a>上。</p>"
+      }
+    },
+    {
+      "id": "grade-classes",
+      "heading": {
+        "en": "Material grades and property classes: 4.8, 8.8, 10.9 and A2/A4",
+        "zh": "材质等级与性能等级：4.8、8.8、10.9 与 A2/A4",
+        "es": "Calidades y clases de resistencia: 4.8, 8.8, 10.9 y A2/A4",
+        "fr": "Nuances et classes de résistance : 4.8, 8.8, 10.9 et A2/A4",
+        "pt": "Qualidades e classes de resistência: 4.8, 8.8, 10.9 e A2/A4",
+        "ar": "درجات المواد وفئات الصلادة: 4.8 و8.8 و10.9 وA2/A4",
+        "ru": "Марки и классы прочности: 4.8, 8.8, 10.9 и A2/A4",
+        "ja": "材質等級と強度区分：4.8、8.8、10.9、A2/A4",
+        "de": "Werkstoffe und Festigkeitsklassen: 4.8, 8.8, 10.9 und A2/A4",
+        "hi": "सामग्री ग्रेड और प्रतिबल वर्ग: 4.8, 8.8, 10.9 और A2/A4"
+      },
+      "body": {
+        "en": "<p>Carbon-steel fasteners are ordered by property class under ISO 898-1, and the two digits of the class are not arbitrary. The first digit multiplied by 100 gives the minimum ultimate tensile strength in MPa; the product of the two digits multiplied by 10 gives the minimum yield (0.2 percent proof) strength. So 4.8 means at least 400 MPa tensile and 320 MPa yield, 8.8 means at least 800 MPa and 640 MPa, and 10.9 means at least 1000 MPa and 900 MPa. The 10.9 class is normally a quenched-and-tempered medium-carbon or alloy steel, and the higher classes carry a higher hardness, which is why hydrogen embrittlement relief after plating matters more as the class rises. For sizes above M16 the 8.8 class uses slightly different minima (830 MPa tensile) under the same standard, so confirm the size break in the specification rather than carrying the M16 figure upward.</p><p>Stainless fasteners are ordered by the ISO 3506 designation instead of a 4.8-style class. A2-70 is a molybdenum-free austenitic grade (the common 18 percent chromium, 8 percent nickel family) with a minimum 700 MPa tensile and 450 MPa proof strength; A4-80 adds about 2 to 3 percent molybdenum for better resistance to chloride attack and is rated 800 MPa tensile and 600 MPa proof; an A4-70 condition sits at 700 MPa and 450 MPa. Austenitic stainless is work-hardened rather than through-hardened, so it does not reach the 10.9 strength band, and a buyer who specifies A2/A4 to save cost in a low-corrosion inland application loses nothing, while a coastal or industrial-atmosphere site should be steered toward A4 from the start.</p><table><thead><tr><th>Class / grade</th><th>Min tensile</th><th>Min yield or 0.2% proof</th><th>Hardness (ref)</th><th>Typical use</th></tr></thead><tbody><tr><td>4.8</td><td>400 MPa</td><td>320 MPa</td><td>150–250 HV</td><td>Light brackets, non-critical clamping</td></tr><tr><td>8.8 (M5–M16)</td><td>800 MPa</td><td>640 MPa</td><td>22–32 HRC</td><td>General structural bolting, flange bolts</td></tr><tr><td>8.8 (M18 up)</td><td>830 MPa</td><td>690 MPa</td><td>22–32 HRC</td><td>Same family, larger sizes</td></tr><tr><td>10.9</td><td>1000 MPa</td><td>900 MPa</td><td>32–39 HRC</td><td>High-load joints, machinery</td></tr><tr><td>A2-70</td><td>700 MPa</td><td>450 MPa</td><td>250–320 HV</td><td>Indoor, mild atmosphere</td></tr><tr><td>A4-80</td><td>800 MPa</td><td>600 MPa</td><td>270–380 HV</td><td>Coastal, chloride, food plant</td></tr></tbody></table><p>Order by the designation, not by the colour of the head. A class 8.8 bolt and a class 10.9 bolt can be finished to look identical, and the only reliable read is the marking rolled on the head plus the mill test certificate for that lot. When a mixed shipment arrives, segregate by the head marking before anything goes to the site: a 4.8 bolt used where the design called for 8.8 is a latent failure that visual inspection cannot undo after installation.</p>",
+        "zh": "<p>碳钢紧固件按 ISO 898-1 的性能等级订货，等级里两个数字并非随意。第一位乘 100 等于最小抗拉强度（MPa）；两位数字相乘再乘 10 等于最小屈服（0.2% 规定非比例伸长）强度。于是 4.8 至少 400 MPa 抗拉、320 MPa 屈服；8.8 至少 800 MPa 与 640 MPa；10.9 至少 1000 MPa 与 900 MPa。10.9 通常用中碳或合金钢经调质处理，等级越高硬度越高，这也是电镀后去氢处理随等级升高而更关键的原因。M16 以上的 8.8 在同一标准下改用略高的下限（抗拉 830 MPa），所以请以规格文件里的尺寸分界为准，不要把 M16 的数字直接往上套。</p><p>不锈钢件改用 ISO 3506 的代号，而不是 4.8 式等级。A2-70 为不含钼的奥氏体（常见 18% 铬、8% 镍系），最小 700 MPa 抗拉、450 MPa 规定强度；A4-80 增加约 2% 至 3% 钼以更好抵抗氯离子侵蚀，为 800 MPa 与 600 MPa；A4-70 则为 700 MPa 与 450 MPa。奥氏体不锈钢靠加工硬化而非整体淬火硬化，达不到 10.9 的强度档；内陆低腐蚀工况为省钱而选 A2/A4 并无损失，沿海或工业大气工况应从一开始就引导到 A4。</p><table><thead><tr><th>等级</th><th>最小抗拉</th><th>最小屈服/0.2% 规定</th><th>硬度（参考）</th><th>典型用途</th></tr></thead><tbody><tr><td>4.8</td><td>400 MPa</td><td>320 MPa</td><td>150–250 HV</td><td>轻型支架、非关键夹紧</td></tr><tr><td>8.8（M5–M16）</td><td>800 MPa</td><td>640 MPa</td><td>22–32 HRC</td><td>通用结构连接、法兰螺栓</td></tr><tr><td>8.8（M18 以上）</td><td>830 MPa</td><td>690 MPa</td><td>22–32 HRC</td><td>同族大规格</td></tr><tr><td>10.9</td><td>1000 MPa</td><td>900 MPa</td><td>32–39 HRC</td><td>高载荷接头、机械</td></tr><tr><td>A2-70</td><td>700 MPa</td><td>450 MPa</td><td>250–320 HV</td><td>室内、温和大气</td></tr><tr><td>A4-80</td><td>800 MPa</td><td>600 MPa</td><td>270–380 HV</td><td>沿海、氯化物、食品厂</td></tr></tbody></table><p>按代号订货，不要凭头部颜色判断。8.8 与 10.9 的螺栓表面可以做得一模一样，唯一可靠的读法是头部滚印标记加上该批次的材质证明书。混批到货时，在任何零件发往现场之前先按头部标记分选：把 4.8 用在设计上要求 8.8 的地方，是进场外观检验无法在事后挽回的潜在失效。</p>"
+      }
+    },
+    {
+      "id": "tolerance-threads",
+      "heading": {
+        "en": "Dimensional tolerance and thread fit: 6g and 6H, what they control",
+        "zh": "尺寸公差与螺纹配合：6g 与 6H 各管什么",
+        "es": "Tolerancias y ajuste de rosca: qué controlan 6g y 6H",
+        "fr": "Tolérances et ajustement de filetage : ce que contrôlent 6g et 6H",
+        "pt": "Tolerâncias e ajuste de rosca: o que 6g e 6H controlam",
+        "ar": "التفاوتات الأبعاد وملاءمة القلاووظ: ما الذي تتحكم به 6g و6H",
+        "ru": "Допуски и посадки резьбы: что задают 6g и 6H",
+        "ja": "寸法公差とねじ嵌合：6g と 6H が管理するもの",
+        "de": "Maßtoleranzen und Gewinde: Was 6g und 6H regeln",
+        "hi": "आयामी सहिष्णुता और थ्रेड फिट: 6g और 6H क्या नियंत्रित करते हैं"
+      },
+      "body": {
+        "en": "<p>General tolerances for metric fasteners follow ISO 4759-1, which groups dimensions into product grades A, B and C, the coarse being the most common for hex bolts and screws; the narrower the grade, the tighter the allowed deviation, and the permitted width grows with nominal size. Thread fit is called out separately: an external thread at 6g is the everyday general-purpose allowance, and a matching internal thread at 6H gives a free-running fit that assembles by hand without play that would alarm the inspector. A 6h external thread is one position tighter and is used when a snugger fit is wanted; going finer than that on stock hardware invites cross-threading in the field if the operator forces the run-on.</p><p>For a buyer the practical consequence is that a nut and bolt should be judged together, not apart. A batch of bolts machined at the bottom of 6g paired with nuts machined at the top of 6H can still feel tight, and the reverse can feel loose. Specify both classes, and at incoming inspection run the go and no-go ring or plug gauge on a sample from each lot rather than trusting hand feel alone: a thread that screws on by hand with no binding and no wobble is what you are trying to certify as received.</p><table><thead><tr><th>Dimension (M16 example)</th><th>Nominal</th><th>Grade B tolerance</th><th>Measure on receipt</th></tr></thead><tbody><tr><td>Thread pitch</td><td>2.0 mm</td><td>+/-0.02 mm</td><td>thread gauge</td></tr><tr><td>Across flats (s)</td><td>24 mm</td><td>-0.52/+0 mm</td><td>caliper</td></tr><tr><td>Head height (k)</td><td>10 mm</td><td>+/-0.43 mm</td><td>caliper</td></tr><tr><td>Length (L)</td><td>as ordered</td><td>+/-1.0 mm (40-63 mm range)</td><td>gauge blocks</td></tr></tbody></table><p>Length is where complaints concentrate, because a bolt that is a millimetre short will still torque up but can bury the threads and leave nothing for the nut to bite. Fix the length tolerance band in the order acknowledgement and sample against it. Treat the figures above as representative for the grade, not as a substitute for the standard revision the specification cites.</p>",
+        "zh": "<p>米制紧固件的一般公差遵循 ISO 4759-1，它把尺寸分为 A、B、C 三个产品等级；外六角螺栓螺钉常用较粗的一档，等级越窄允许偏差越小，且允许宽度随公称尺寸增大而放宽。螺纹配合单独规定：外螺纹 6g 是通用的日常公差，内螺纹相配用 6H，得到能徒手旋入、又没有会让检验员警觉的旷量的松配合；6h 外螺纹紧一档，用于想要更紧的场合；在通用件上再往细走，一旦工人强拧导入就容易乱扣。</p><p>对采购方的实际后果是：螺母与螺栓要放在一起判，不能分开判。一批加工在 6g 下限的螺栓，配上加工在 6H 上限的螺母，仍可能手感发紧；反过来则可能偏旷。请把两个等级都写进规格，并在进场时用通止环规或塞规对每批取样旋试，而不是只信手感：你要判定为“合格到货”的，是能徒手旋入、既不卡滞也不晃动的螺纹。</p><table><thead><tr><th>尺寸（以 M16 为例）</th><th>公称</th><th>B 级公差</th><th>收货时量法</th></tr></thead><tbody><tr><td>螺距</td><td>2.0 mm</td><td>+/-0.02 mm</td><td>螺纹规</td></tr><tr><td>对边宽（s）</td><td>24 mm</td><td>-0.52/+0 mm</td><td>卡尺</td></tr><tr><td>头部高度（k）</td><td>10 mm</td><td>+/-0.43 mm</td><td>卡尺</td></tr><tr><td>长度（L）</td><td>按订单</td><td>+/-1.0 mm（40-63 mm 档）</td><td>量块</td></tr></tbody></table><p>投诉最集中在长度上：短了一毫米的螺栓照样能拧到位，却可能把螺纹埋掉、给螺母留不下咬合量。请在订单确认书里锁定长度公差带并按此取样。上表数字是该等级的代表值，不能替代规格所引用的标准版本。</p>"
+      }
+    },
+    {
+      "id": "surface-treatment",
+      "heading": {
+        "en": "Surface treatment: zinc plating, hot-dip galvanizing and DACROMET",
+        "zh": "表面处理：电镀锌、热浸镀锌与达克罗",
+        "es": "Tratamiento superficial: galvanizado electrolítico, por inmersión en caliente y DACROMET",
+        "fr": "Traitement de surface : zingage électrolytique, galvanisation à chaud et DACROMET",
+        "pt": "Tratamento de superfície: galvanoplastia, galvanização a quente e DACROMET",
+        "ar": "المعالجة السطحية: الطلح بالكهرباء، والغلفنة بالغمس الساخن، ودَاكرُوميت",
+        "ru": "Покрытие: гальванический цинк, горячее цинкование и DACROMET",
+        "ja": "表面処理：電めっき亜鉛、溶融亜鉛めっき、ダクロメート",
+        "de": "Oberflächenschutz: Galvanisch verzinken, Feuerverzinken und DACROMET",
+        "hi": "सतह उपचार: जिंक प्लेटिंग, हॉट-डिप गैल्वेनाइज़िंग और DACROMET"
+      },
+      "body": {
+        "en": "<p>Three finishes cover most of the corridor demand. Electro-galvanized (zinc plated) is thin and bright, typically 5 to 12 micrometres, cheap and good for indoor or sheltered steelwork, and it takes a coloured passivation; it is the wrong choice for an outdoor Mozambican structure because the salt-spray endurance to red rust is modest. Hot-dip galvanizing builds a much thicker metallurgical zinc layer, commonly 45 to 85 micrometres depending on thread size and immersion, and reaches several hundred hours to red rust in a neutral salt-spray test; the thicker coat changes the thread fit, which is why 6g bolts must be galvanized against a nut allowance that still permits assembly, and why coarse or oversized threads are specified for heavy HDG hardware. DACROMET is a zinc-flake, chromium-free bonded coating in the 5 to 10 micrometre band that gives long salt-spray life without electro-deposition, and because it is baked rather than plated it does not load the part with absorbed hydrogen, so it is preferred on 10.9 and 12.9 class where a plated finish would need a mandatory hydrogen-relief bake. Every salt-spray hour quoted here is a laboratory result under GB/T 10125 or an equivalent neutral-spray method, not a service life, and a service-life figure is deliberately not given.</p><table><thead><tr><th>Finish</th><th>Typical thickness</th><th>Salt-spray to red rust</th><th>Hydrogen risk</th></tr></thead><tbody><tr><td>Electro-galvanized</td><td>5-12 um</td><td>24-72 h</td><td>Yes: relief bake 190-230 C within 24 h</td></tr><tr><td>Hot-dip galvanized</td><td>45-85 um</td><td>several hundred h</td><td>No plating hydrogen</td></tr><tr><td>DACROMET</td><td>5-10 um</td><td>480-1000 h</td><td>Baked, low risk</td></tr></tbody></table><p>Match the finish to the corrosion load and to the class together. Choosing a cheap plated finish on a high-strength part can trade money for a hidden embrittlement risk, while specifying heavy hot-dip on a fine-fit assembly can produce a thread that will not run on. State both in the order and verify the thickness on a few pieces per lot with a magnetic film-thickness gauge.</p>",
+        "zh": "<p>三种处理覆盖走廊上的大部分需求。电镀锌薄而光亮，常见 5 至 12 微米，便宜、适合室内或有遮挡的钢结构，可做彩色钝化；它不适合莫桑比克露天结构，因为到红锈的盐雾耐力有限。热浸镀锌形成厚得多的冶金锌层，按螺纹尺寸与浸渍通常 45 至 85 微米，中性盐雾到红锈可达数百小时；较厚的锌层会改变螺纹配合，这正是 6g 螺栓必须与留有配合余量的螺母匹配、重装件改用较粗或放大螺纹的原因。达克罗是无铬锌鳞片黏结涂层，厚度多在 5 至 10 微米，不经电镀而经烘烤，因此不会向零件引入吸收氢，在 10.9、12.9 这类高等级上更受青睐——电镀件在这类等级上需要强制去氢烘焙。本文给出的盐雾小时数都是在 GB/T 10125 或等效中性盐雾法下的实验室结果，不是服役寿命，故刻意不写寿命。</p><table><thead><tr><th>处理</th><th>典型厚度</th><th>盐雾至红锈</th><th>氢脆风险</th></tr></thead><tbody><tr><td>电镀锌</td><td>5-12 um</td><td>24-72 h</td><td>有：24 小时内 190-230 ℃ 去氢烘烤</td></tr><tr><td>热浸镀锌</td><td>45-85 um</td><td>数百小时</td><td>无电镀吸氢</td></tr><tr><td>达克罗</td><td>5-10 um</td><td>480-1000 h</td><td>烘烤，风险低</td></tr></tbody></table><p>把表面处理同时按腐蚀载荷和强度等级来选。在高等级件上选廉价电镀，可能拿钱换一项隐藏的脆断风险；在紧配合组件上选厚重热镀锌，可能做出旋不进的螺纹。两者都要写进订单，并用磁性测厚仪对每批几件抽测厚度。</p>"
+      }
+    },
+    {
+      "id": "incoming-inspection",
+      "heading": {
+        "en": "Incoming inspection and how a lot is judged",
+        "zh": "进场检验与批次判定",
+        "es": "Inspección de recepción y cómo se juzga un lote",
+        "fr": "Inspection à réception et jugement d'un lot",
+        "pt": "Inspeção de receção e como um lote é julgado",
+        "ar": "الفحص عند الاستلام وكيف تُحكم الدفعة",
+        "ru": "Входной контроль и как принимают партию",
+        "ja": "受入検査とロットの判定",
+        "de": "Wareneingangsprüfung und wie eine Charge beurteilt wird",
+        "hi": "इनकमिंग निरीक्षण और एक लॉट का निर्णय कैसे होता है"
+      },
+      "body": {
+        "en": "<p>Incoming inspection answers one question: is this lot what the order and the documents say, and may it be issued. The plan, including sample sizes, should come from the project specification or from agreement between buyer and supplier, for example an inspection level and an acceptable quality limit drawn from ISO 2859-1; this article names the checks but does not fix the numbers for you. Read the lot together with its mill test certificate, which ties the steel heat to the parts, and the dimensional report for the finished lot.</p><table><thead><tr><th>Item</th><th>Method</th><th>Pass condition</th><th>Disposition if it fails</th></tr></thead><tbody><tr><td>Head marking</td><td>Visual vs order</td><td>Class and maker mark present and correct</td><td>Segregate; hold lot</td></tr><tr><td>Dimensions</td><td>Caliper and gauge per lot sample</td><td>Within the called tolerance band</td><td>Sort, or reject the lot</td></tr><tr><td>Thread fit</td><td>Go / no-go ring or plug gauge</td><td>Runs on smooth, no bind, no play</td><td>Quarantine and notify supplier</td></tr><tr><td>Hardness</td><td>HRC or HV on sample</td><td>Within the class range</td><td>Reject lot; suspect heat treatment</td></tr><tr><td>Coating thickness</td><td>Magnetic gauge, few pieces</td><td>Meets the specified micrometres</td><td>Re-plate or downgrade use</td></tr><tr><td>Hydrogen relief</td><td>Bake record for plated 10.9</td><td>Baked within the window after plating</td><td>Re-bake before release</td></tr></tbody></table><p>Record, for every lot examined, the date, the inspector, what was checked, what was found, and the decision, and assign a hold number to anything questioned. Set aside one unopened, labelled sample per lot so that a later dispute has a reference. A lot that fails a single critical characteristic should be physically separated with a reject label and removed from the issue stock before it can reach a structure; a lot that merely raises a question is quarantined, not quietly used, until the supplier answers in writing.</p>",
+        "zh": "<p>进场检验只回答一个问题：这一批是否就是订单与文件所说、能否发放。包括样本量在内的检验方案应来自项目规范或买卖双方的约定，例如取自 ISO 2859-1 的检验水平与可接收质量限；本文列出检验项，但不替你定死数字。要把批次与它的材质证明书一起读——证明书把钢的炉号绑定到零件上——再加上该批成品的尺寸报告。</p><table><thead><tr><th>检验项</th><th>方法</th><th>判定合格</th><th>不合格处置</th></tr></thead><tbody><tr><td>头部标记</td><td>对照订单目视</td><td>等级与厂标齐全正确</td><td>隔离、暂扣批次</td></tr><tr><td>尺寸</td><td>每批取样卡尺与量规</td><td>落在所规定的公差带内</td><td>分选，或整批拒收</td></tr><tr><td>螺纹配合</td><td>通止环规或塞规</td><td>旋入顺滑、不卡不旷</td><td>隔离并书面通知供应商</td></tr><tr><td>硬度</td><td>取样测 HRC 或 HV</td><td>在对应等级区间内</td><td>拒收整批，疑热处理问题</td></tr><tr><td>涂层厚度</td><td>磁性测厚仪测几件</td><td>达到所定微米数</td><td>重镀或降级使用</td></tr><tr><td>去氢处理</td><td>电镀 10.9 的烘烤记录</td><td>镀后在窗口内烘焙</td><td>放行前重新烘烤</td></tr></tbody></table><p>对每个被检批次记录：日期、检验人、检了什么、发现什么、结论，并给有疑问的批次一个暂扣编号。每批留一件未开封、贴标的样品，以便日后争议时有对照。某一关键特性不合格的批次，要在它能到达结构之前贴上拒收标签、物理隔离并从发料库存中移除；只是存疑的批次应被隔离，而不是悄悄使用，直到供应商书面答复。</p>"
+      }
+    },
+    {
+      "id": "packing-stuffing",
+      "heading": {
+        "en": "Packing, marking and container stuffing",
+        "zh": "装箱、唛头与集装箱配载",
+        "es": "Embaldado, marcado y estiba en contenedor",
+        "fr": "Emballage, marquage et arrimage en conteneur",
+        "pt": "Embalagem, marcação e estufagem em contêiner",
+        "ar": "التعبئة والوسم والتحميل في الحاوية",
+        "ru": "Упаковка, маркировка и загрузка контейнера",
+        "ja": "梱包、マーキングとコンテナ詰め",
+        "de": "Verpackung, Kennzeichnung und Containerstauung",
+        "hi": "पैकिंग, मार्किंग और कंटेनर स्टफिंग"
+      },
+      "body": {
+        "en": "<p>Corridor cargo is packed for handling, not for display. The usual build is an inner polyethylene bag, a corrugated carton marked with the description, size, class, quantity, lot number, net and gross weight and country of origin, cartons stacked on a pallet, corner boards and strapping applied, and a desiccant or VCI emitter inside for the humid months. Small diameters ship by count, a common carton holding a few hundred pieces of M8 hardware; large structural bolts ship by weight, with cartons built up to a pallet that a forklift can move in one lift. Keep the lot on the carton, not buried on a paperwork folder in a distant office: a buyer who cannot tie a carton back to its mill test certificate cannot defend it at incoming inspection.</p><p>For a full container the plan is written by pallet count and by floor area, not by a hoped-for weight. A dry 20-foot box is limited more by the road limits at each end of the journey than by the box itself, so the practical upper band for dense steel cartons is reached well before the container's own volume, and a 40-foot high-cube is generally chosen when the order is mixed with bulkier roofing and self-drilling screw cartons that would otherwise be crushed. Lash and block so nothing shifts into the doors, and photograph the loaded and sealed container with the seal number readable.</p><table><thead><tr><th>Field on the carton mark</th><th>What to write</th></tr></thead><tbody><tr><td>Description / size</td><td>Item name and M-size and length</td></tr><tr><td>Class / grade</td><td>Property class or A2 / A4 code</td></tr><tr><td>Quantity</td><td>Pieces or weight, matching the packing list</td></tr><tr><td>Lot number</td><td>The same number as on the certificate</td></tr><tr><td>Weights</td><td>Net and gross of the carton</td></tr><tr><td>Origin</td><td>China</td></tr></tbody></table>",
+        "zh": "<p>走廊上的货物是按搬运来包装的，不是按展示。常见做法是内衬一个聚乙烯袋、外层贴唛纸箱，唛头写品名、规格、等级、数量、批号、净重毛重与原产国；纸箱码在托盘上，加护角与打包带，潮湿月份再在箱内放干燥剂或气相缓蚀剂。小直径按件数走，一个常规纸箱装 M8 件几百只即可；大规格结构螺栓按重量走，纸箱码成叉车一次可搬的整托。把批次号留在纸箱上，而不是埋在远处办公室的某个文件袋里：不能把一只纸箱追回到它的材质证明书的买方，在进场检验时无法为它辩护。</p><p>整箱配载是按托盘数与地面面积来排，而不是按希望的重量来排。一个干货 20 英尺箱更受行程两端公路限重的约束，而非箱体本身，因此密实钢件纸箱的实际上限往往在装满箱体之前就先到；当订单里混入更大的屋面钉、自钻螺钉纸箱、容易被压坏时，一般改用 40 英尺高箱。绑扎与塞挡到位，让任何东西都不要涌向箱门，并拍下已装封、铅封号可读的照片。</p><table><thead><tr><th>唛头栏目</th><th>应写内容</th></tr></thead><tbody><tr><td>品名/规格</td><td>名称、M 规格与长度</td></tr><tr><td>等级</td><td>性能等级或 A2/A4 代号</td></tr><tr><td>数量</td><td>件数或重量，与装箱单一致</td></tr><tr><td>批号</td><td>与证书上同一号码</td></tr><tr><td>重量</td><td>本箱净重与毛重</td></tr><tr><td>产地</td><td>中国（China）</td></tr></tbody></table>"
+      }
+    },
+    {
+      "id": "common-failures",
+      "heading": {
+        "en": "Common failures on the northern lane and how to dispose of them",
+        "zh": "北线常见失效与处置",
+        "es": "Fallos comunes en la ruta norte y cómo tratarlos",
+        "fr": "Défauts fréquents sur la voie nord et leur traitement",
+        "pt": "Falhas comuns na rota norte e como tratá-las",
+        "ar": "أعطال شائعة على المسار الشمالي وكيفية معالجتها",
+        "ru": "Типичные дефекты северного маршрута и что с ними делать",
+        "ja": "北部回廊でよくある不具合と対処",
+        "de": "Häufige Fehler auf der Nordroute und ihr Umgang",
+        "hi": "उत्तरी मार्ग पर आम विफलताएँ और उनका निपटान"
+      },
+      "body": {
+        "en": "<p>Most problems are not exotic. Mixed classes in one carton arrive when lots are not segregated at the packing table; the fix is a 100 percent head-marking sort at origin before shipment, and a second sort at destination if the lot is critical. Cross-threaded or crushed starts show up when cartons are overstuffed or when a container shifts; gauge a sample on receipt and reject the sub-lot where the first two turns fail to run on. Coating that is too thin for the called grade is caught with the magnetic thickness gauge on a few pieces per lot; the practical choice is re-plate or downgrade to an indoor use, decided with the buyer, not by the site.</p><p>Two failures cost the most. Hydrogen embrittlement delayed fracture follows electro-plated high-class parts that were not relieved within the bake window, and it is invisible on arrival; the only real defence is the documented relief bake plus keeping 10.9 plated parts out of service until that record is confirmed. Salt and moisture damage during the wet months is a packaging and storage failure, not a product failure: pallets left on open ground or broken shrink film let condensation rust the thread, and those pieces are quarantined, dried, re-inspected for the thread, and released or scrapped on the gauge, never cleaned up cosmetically and sent onward. In every case, keep the evidence, hold the suspect lot in place, and write to the supplier with the lot number before anything is discarded.</p>",
+        "zh": "<p>多数问题并不罕见。同箱混级，是装箱台没有把批次分开造成的；对策是出厂前按头部标记全检分选，关键批次在目的地再分一次。乱扣或压扁的起始圈，出现在纸箱装得过满或集装箱移位时；收货时取样用通止规，在前两牙就旋不进的子批拒收。涂层太薄达不到所定等级，用磁性测厚仪每批几件就能发现；实际选择是重镀，或与买方商定降级为室内使用，而不是由现场自行决定。</p><p>代价最大的是两种失效。电镀高等级件延迟氢脆断裂，发生在镀后没有在规定窗口内去氢的件上，且到货时看不见；唯一真正的防线是有记录的去氢烘烤，并在拿到该记录确认之前让电镀 10.9 件不上线。雨季的盐与潮气损伤是包装与存放问题，不是产品问题：托盘露天落地、缠绕膜破损会让冷凝水锈蚀螺纹，这类件要隔离、烘干、重新用螺纹规检查，按结果放行或报废，绝不能只做表面清理就发往现场。任何情形都要保留证据、就地暂扣存疑批次，并在丢弃任何东西之前带批号书面通知供应商。</p>"
       }
     },
     {
@@ -276,12 +390,228 @@
             "en": "On TradeGo's Mozambique market page, which lists Nacala as the gateway for the north alongside Beira for central Mozambique and Maputo for the south.",
             "zh": "发布在TradeGo的莫桑比克市场页面上，该页面把纳卡拉列为北部的门户港口，与服务中部的贝拉和服务南部的马普托并列。"
           }
+        },
+        {
+          "q": {
+            "en": "What should I check at arrival to release a lot of bolts?",
+            "zh": "进场时我应检查哪些项来判定一批螺栓可以发放？"
+          },
+          "a": {
+            "en": "Read the mill test certificate and the dimensional report against the packing first, then sample for head marking, the called tolerance band, thread fit with a gauge, hardness and coating thickness; keep one unopened labelled sample per lot.",
+            "zh": "先把材质证明书和尺寸报告对照装箱单核对，再取样查头部标记、规定的公差带、用螺纹规验配合、硬度与涂层厚度；每批留一件未开封贴标样品。"
+          }
+        },
+        {
+          "q": {
+            "en": "Hot-dip or electro-galvanized: which for a Mozambique site?",
+            "zh": "热浸镀锌和电镀锌，我该为莫桑比克工地选哪个？"
+          },
+          "a": {
+            "en": "For outdoor or humid coastal exposure specify hot-dip galvanizing, which is thicker and lasts longer in salt spray; electro-plating is only for indoor or sheltered work, and heavy hot-dip changes the thread fit, so confirm the nut allowance.",
+            "zh": "露天或沿海潮湿工况应选热浸镀锌，它更厚、耐盐雾更久；电镀只用于室内或有遮挡处。厚重热镀锌会改变螺纹配合，需确认螺母留有配合余量。"
+          }
+        },
+        {
+          "q": {
+            "en": "8.8 and 10.9 look alike; how do I stop field mix-ups?",
+            "zh": "8.8 与 10.9 外观一样，怎么防止现场混用？"
+          },
+          "a": {
+            "en": "Order and verify by the head marking and the certificate, not by colour. Pack each lot separately with its number, and sort any mixed carton 100 percent by marking before issue to the site.",
+            "zh": "按头部标记和证书订货与验收，而不是按颜色。每个批次单独装箱并标号，任何混装纸箱在发到现场前先按标记全检分选。"
+          }
+        },
+        {
+          "q": {
+            "en": "Why must plated high-class parts get a hydrogen-relief bake?",
+            "zh": "为什么高等级电镀件要求去氢烘烤？"
+          },
+          "a": {
+            "en": "Electro-plating can leave absorbed hydrogen in a hard, high-strength part, which shows up later as a sudden break; baking within the specified window after plating drives the hydrogen out. Ask for the bake record before releasing plated 10.9 hardware.",
+            "zh": "电镀会在高硬度的高强件里留下吸收氢，之后可能突发断裂；镀后在规定窗口内烘焙可把氢排出。放行电镀 10.9 件之前要索取烘烤记录。"
+          }
         }
       ],
       "body": {
         "en": "<p>These questions cover the northern-bound cases only; Zimbabwe and Zambia orders are addressed on the Beira Corridor pages.</p>",
         "zh": "<p>这些问题只覆盖北部线路；发往津巴布韦和赞比亚的订单请看贝拉走廊相关页面。</p>"
       }
+    },
+    {
+      "id": "specs-tolerances",
+      "heading": {
+        "en": "Fastener Specifications and Dimensional Tolerances",
+        "zh": "紧固件规格与尺寸公差",
+        "es": "Especificaciones de fijaciones y tolerancias dimensionales",
+        "fr": "Spécifications des fixations et tolérances dimensionnelles",
+        "pt": "Especificações de fixadores e tolerâncias dimensionais",
+        "ar": "مواصفات المثبتات والتفاوتات الأبعادية",
+        "ru": "Спецификации крепежа и размерные допуски",
+        "ja": "ファスナーの仕様と寸法公差",
+        "de": "Spezifikationen von Befestigungselementen und Maßtoleranzen",
+        "hi": "फास्टनर स्पेसिफिकेशन और आयामी सहनशीलता"
+      },
+      "body": {
+        "en": "<p>This section covers the fastener specifications that purchasing teams should lock into the purchase order before the discharge port is fixed. Structural hex bolts and studs are supplied to DIN 933 threaded to head and ISO 4014 partially threaded shank, with property classes under ISO 898-1 and stainless grades under ISO 3506.</p><p>Diameter range: M6 through M30. Standard lengths run from 12 mm to 300 mm in 5 mm or 10 mm steps; coarse metric thread is the default, and fine-pitch threads are available for precision assemblies. Thread tolerance is 6g for external threads and 6H for internal threads per ISO 965, keeping nut engagement consistent across batches. Head dimensions follow ISO 4014: width across flats, head height, and head runout are checked on every lot.</p><p>Straightness and thread runout limits keep a 100 mm M20 bolt within 1.5 mm of deviation over its shank length. Point types include chamfered and dog-point options for through-hole insertion. All dimensions are verified with calipers, thread micrometers, and optical comparators before coating, and rechecked after coating because plating build-up changes go/no-go results.</p><p>Purchase orders should state diameter, length, property class, coating, and lot traceability as separate line items; verbal agreement on grade is not sufficient for structural steelwork.</p>",
+        "zh": "<p>本节说明采购团队在确定卸货港前，就应把紧固件规格锁进采购订单。结构用外六角螺栓与螺柱按 DIN 933 全螺纹至螺头和 ISO 4014 部分螺纹杆供货，性能等级按 ISO 898-1，不锈钢等级按 ISO 3506。</p><p>直径覆盖 M6 至 M30；标准长度 12 mm 至 300 mm，以 5 mm 或 10 mm 为档距；默认粗牙公制螺纹，精密组装可选细牙。螺纹公差按 ISO 965：外螺纹 6g，内螺纹 6H，批次间螺母啮合一致。头部尺寸按 ISO 4014 检查：对边宽度、头高、头部跳动，每批次全数检。</p><p>直线度与螺纹跳动限值保证，例如 100 mm 长的 M20 螺栓，杆上偏差不超过 1.5 mm。端头有倒角与犬头尖两种，便于通孔插入。涂镀前后都要用卡尺、螺纹千分尺和光学比较仪测量，因为镀层堆积会改变通止规结果。</p><p>采购订单应把直径、长度、性能等级、涂层与批次追溯要求列为独立条目；口头约定等级不足以用于结构钢工程。</p>"
+      }
+    },
+    {
+      "id": "material-grades",
+      "heading": {
+        "en": "Material Grades: Carbon Steel 4.8/8.8/10.9 and Stainless A2/A4",
+        "zh": "材质等级：碳钢 4.8/8.8/10.9 与不锈钢 A2/A4",
+        "es": "Grados de material: acero al carbono 4.8/8.8/10.9 y acero inoxidable A2/A4",
+        "fr": "Qualités de matériaux : acier au carbone 4.8/8.8/10.9 et inox A2/A4",
+        "pt": "Graus de material: aço carbono 4.8/8.8/10.9 e inox A2/A4",
+        "ar": "درجات المواد: فولاذ كربوني 4.8/8.8/10.9 وفولاذ مقاوم للصدأ A2/A4",
+        "ru": "Марки материала: углеродистая сталь 4.8/8.8/10.9 и нержавеющая сталь A2/A4",
+        "ja": "材質グレード：炭素鋼 4.8/8.8/10.9 とステンレス A2/A4",
+        "de": "Materialgüten: Kohlenstoffstahl 4.8/8.8/10.9 und Edelstahl A2/A4",
+        "hi": "मैटेरियल ग्रेड: कार्बन स्टील 4.8/8.8/10.9 और स्टेनलेस A2/A4"
+      },
+      "body": {
+        "en": "<p>Carbon steel grades are marked by property class under ISO 898-1. Class 4.8 gives a nominal tensile strength of 400 MPa and yield strength of 320 MPa, suitable for light fixtures and non-structural bracing. Class 8.8 gives 800 MPa tensile and 640 MPa yield, the standard choice for structural connections, mining frames, and roofing-screw substrates. Class 10.9 gives 1000 MPa tensile and 940 MPa yield, used where the bolt diameter must stay small. Class 12.9 gives 1200 MPa tensile and 1080 MPa yield, reserved for critical connections that cannot be upsized.</p><p>Stainless grades follow ISO 3506. A2 AISI 304 equivalent austenitic is the default for general export packing and inland sites; A4 AISI 316 equivalent with molybdenum is specified for coastal warehouses and salt-spray exposure. Stainless classes are stamped A2-70 and A4-80, meaning 700 MPa and 800 MPa tensile strength respectively. Austenitic stainless is essentially non-magnetic after solution annealing and work-hardens during thread rolling.</p><p>Every bolt head carries the property-class stamp showing 8.8 or A2-70, so the grade can be verified visually at the discharge port while paperwork is still on its way.</p><p>When substituting grades, never replace 8.8 with 4.8 in a structural connection; the head marking is the controlling evidence on site.</p>",
+        "zh": "<p>碳钢按 ISO 898-1 性能等级标记。4.8 级抗拉强度标称 400 MPa、屈服强度 320 MPa，适合轻型固定与非结构拉筋；8.8 级抗拉 800 MPa、屈服 640 MPa，是结构连接、矿机架与屋面螺钉基材的常规选材；10.9 级抗拉 1000 MPa、屈服 940 MPa，用于螺栓直径需保持较小的节点；12.9 级抗拉 1200 MPa、屈服 1080 MPa，留给不能加大直径的关键连接。</p><p>不锈钢按 ISO 3506：A2 近似 304 奥氏体，是通用出口包装与内陆场地的默认选材；A4 近似 316 且含钼，用于沿海仓库与盐雾环境。不锈钢等级打头为 A2-70 与 A4-80，分别对应 700 MPa 与 800 MPa 抗拉强度。固溶处理后的奥氏体不锈钢基本非磁性，螺纹轧制时会冷作硬化。</p><p>每个螺栓头部压有性能等级标记，显示 8.8 或 A2-70，卸货港可凭目视核实等级，无需等待单证。</p><p>替换等级时，绝不要在结构连接里把 8.8 换成 4.8；头部标记是现场控制证据。</p>"
+      }
+    },
+    {
+      "id": "inspection-items",
+      "heading": {
+        "en": "Inspection Items: Dimensions, Go/No-Go Thread Gauges, Hardness, Coating Thickness and Salt Spray",
+        "zh": "检验项：尺寸、螺纹通止规、硬度、镀层厚度与盐雾",
+        "es": "Ítems de inspección: dimensiones, calibres roscados go/no-go, dureza, espesor de recubrimiento y niebla salina",
+        "fr": "Points de contrôle : dimensions, jeux de filetage go/no-go, dureté, épaisseur de revêtement et brouillard salin",
+        "pt": "Itens de inspeção: dimensões, rosca go/no-go, dureza, espessura do revestimento e neblina salina",
+        "ar": "عناصر الفحص: الأبعاد، مقاييس الخيط go/no-go، الصلابة، سمك الطلاء والرذاذ الملحي",
+        "ru": "Пункты контроля: размеры, резьбовые калибры go/no-go, твердость, толщина покрытия и соляной туман",
+        "ja": "検査項目：寸法、ねじ通り止まりゲージ、硬度、被膜厚さと塩水噴霧",
+        "de": "Prüfpunkte: Maße, Gewindelehren go/no-go, Härte, Schichtdicke und Salznebel",
+        "hi": "निरीक्षण आइटम: आयाम, धागा गो/नो-गो गेज, कठोरता, कोटिंग मोटाई और नमक स्प्रे"
+      },
+      "body": {
+        "en": "<p>Each lot is inspected before coating and again after coating. Dimensions are checked with calipers and micrometers: major diameter, pitch diameter, across-flats width, head height, and bolt length against ISO 4014 tolerance limits. Thread acceptance uses go and no-go ring gauges per ISO 1502 for the 6g external thread: the go gauge must screw on by hand over the full thread length, and the no-go gauge must not engage more than two turns.</p><p>Hardness is tested per ISO 898-1 sampling. Vickers HV or Rockwell HRC readings must fall inside the class band: class 8.8 is HV 170 to 235 about HRC 20 to 28 on conversion tables, and class 10.9 is HV 285 to 353 about HRC 30 to 37. Readings outside the band reject the lot.</p><p>Coating thickness is measured spot by spot with a magnetic or eddy-current gauge in micrometers; hot-dip galvanized coating weight is verified in grams per square meter per ISO 1461 sampling, and adhesion is checked by hammer tap or cross-cut test with no flaking or peeling at the thread runout. Salt spray per ASTM B117 runs on witness samples; white rust onset and first red rust hours are recorded with the lot record.</p><p>Visual inspection rejects cracks, laps, seams, burrs at the thread chamfer, and coating runs. Mill test certificates MTC are issued per heat lot, and the lot number is printed on the packaging so any rejection can be traced back to the mill roll. Keep the MTC and inspection report with the carton lot, not in a separate file, so port receiving can match paperwork to cargo.</p>",
+        "zh": "<p>每批次涂镀前后都要检验。尺寸用卡尺与千分尺测量：大径、中径、对边宽度、头高、螺栓长度，对照 ISO 4014 公差带。螺纹按 ISO 1502 用通止规环规验收（6g 外螺纹）：通规应能手动旋入全长，止规旋入不得超过两扣。</p><p>硬度按 ISO 898-1 抽样测试，维氏 HV 或洛氏 HRC 读数须落在等级带内：例如 8.8 级为 HV 170 至 235（换算表约 HRC 20 至 28），10.9 级为 HV 285 至 353（约 HRC 30 至 37）。读数超出带宽即拒收该批。</p><p>镀层厚度用磁感或涡流仪逐点测微米；热浸镀锌镀层重量按 ISO 1461 抽样以克每平方米核实，锤击或十字划痕法检查附着力，螺纹跳动处不得起皮剥落。ASTM B117 盐雾以见证样品做，记录白锈与首次红锈出现时间，随批次记录存档。</p><p>目视检验拒收裂纹、夹层、折叠、螺纹倒角毛刺以及镀层流坠。材质证明书 MTC 每炉批出具，批号印在包装上，拒收可追溯到炉批卷材。材质证明书与检验报告应随纸箱批次一起保管，不要单独存档，以便港口收货把单证与货物对应。</p>"
+      }
+    },
+    {
+      "id": "packaging-acceptance",
+      "heading": {
+        "en": "Packaging and Acceptance Criteria",
+        "zh": "装箱与验收判定",
+        "es": "Embalaje y criterios de aceptación",
+        "fr": "Emballage et critères d'acceptation",
+        "pt": "Embalagem e critérios de aceitação",
+        "ar": "التغليف ومعايير القبول",
+        "ru": "Упаковка и критерии приемки",
+        "ja": "梱包と受入判定基準",
+        "de": "Verpackung und Annahmekriterien",
+        "hi": "पैकेजिंग और स्वीकृति मानदंड"
+      },
+      "body": {
+        "en": "<p>Fasteners are packed in inner polyethylene bags, then outer cartons, then stacked on pallets. Pallet wood is heat-treated or fumigated per ISPM 15 where wood packaging crosses borders. Carton labels show nominal size, property class, coating type, lot number, piece count, and net weight so receivers can verify without opening the box.</p><p>The shipping reference used corridor-wide is a 20-foot general-purpose container at 25 to 28 tonnes gross, consistent with the published container loading reference for both Nacala and Beira routes. Cartons are banded to the pallet and corner-protected so coating edges are not scraped during port drayage.</p><p>Documents travel with the shipment: packing list, mill test certificate MTC, and the lot inspection report including coating thickness and salt-spray witness results. Acceptance at the discharge port starts with a carton count and visual check, then a sample is re-measured for dimensions, coating thickness, and go/no-go thread fit. Rejection triggers: any dimension outside ISO 4014 tolerance, coating below the specified micrometer or grams-per-square-meter band, or failed thread gauges. Disposition options are return to supplier, rework at the port warehouse, or scrap; use-as-is needs an engineering concession note signed before installation.</p><p>Rejected cartons are segregated and marked with the rejection reason before leaving the port warehouse.</p>",
+        "zh": "<p>紧固件先装聚乙烯内袋，再装外箱，最后码放在托盘上。跨境托盘木材按 ISPM 15 热处理或熏蒸。外箱标签标明公称尺寸、性能等级、涂层类型、批号、件数与净重，收货方无需开箱即可核对。</p><p>走廊通用的装柜参考是 20 英尺通用集装箱，毛重 25 至 28 吨，与纳卡拉、贝拉两条路线公布的装柜参考一致。纸箱打包带固定托盘并加角护，防止港口短驳时刮蹭镀层边角。</p><p>随货单证包括装箱单、材质证明书 MTC 和批次检验报告（镀层厚度与盐雾见证结果）。卸货港验收先数外箱并目视检查，再抽样复测尺寸、镀层厚度与螺纹通止规配合。拒收触发点：尺寸超出 ISO 4014 公差，镀层低于规定微米或克每平方米标准，螺纹规测试不通过。处置方式：退回供应商、港口仓库返工或报废；让步使用需在安装前签署工程让步单。</p><p>拒收纸箱在离开港口仓库前要隔离并标注拒收原因。</p>"
+      }
+    },
+    {
+      "id": "common-failures",
+      "heading": {
+        "en": "Common Failures and Dispositions",
+        "zh": "常见失败与处置",
+        "es": "Fallas comunes y disposiciones",
+        "fr": "Défaillances courantes et dispositions",
+        "pt": "Falhas comuns e disposições",
+        "ar": "الأخطاء الشائعة وطرق التعامل معها",
+        "ru": "Частые отказы и способы устранения",
+        "ja": "よくある不具合と処置",
+        "de": "Häufige Fehler und Entsorgung",
+        "hi": "सामान्य विफलताएं और निस्तारण"
+      },
+      "body": {
+        "en": "<p>The most expensive failure is hydrogen embrittlement in property class 10.9 and 12.9 bolts after electro-galvanizing. Acid pickling and the plating bath introduce atomic hydrogen into high-strength steel; without a bake-out cycle, delayed brittle cracks can appear hours or days after installation under sustained load. Disposition: scrap the affected lot, and specify hot-dip galvanizing, Dacromet, or a mandatory bake cycle for high-tensile grades instead.</p><p>Thread galling is common with stainless A2 and A4 fasteners: the austenitic oxide film breaks under pressure, threads seize, and the bolt twists off before reaching torque. Countermeasures are anti-seize lubricant, lower installation speed, and clean tapped holes. Galling damage is rework: replace the seized pair, and never back out and reuse the same bolt.</p><p>Torque errors show up as joint slack from under-torque or bolt yield before clamping from over-torque. Both are dispositioned from torque-wrench calibration records and re-torqued against the specification sheet, never by feel.</p><p>Coating damage in transit — scraped edges at pallet corners or white rust on electro-galvanized stock stored without airflow — is handled by touch-up coating for minor spots and re-coating or return for extensive damage. White rust storage rules: ventilated, under cover, and off the floor.</p><p>Wrong-grade substitution — for example 4.8 bolts sent where 8.8 is required — is caught by the head marking showing 4.8 or 8.8 on the head. Quarantine the lot, verify against the MTC, and return or re-supply; never mix grades in one structural connection. A failed lot is never re-tested after rework without full documentation of the rework step.</p>",
+        "zh": "<p>最昂贵的失效是高强度螺栓（10.9 级、12.9 级）电镀锌后发生氢脆。酸洗与镀槽让原子氢渗入高强度钢，未做烘烤排除，持续载荷下可能在安装后数小时或数天出现延迟脆断裂纹。处置：报废受影响批次，高强度等级改用热浸镀锌、达克罗或强制烘烤。</p><p>不锈钢 A2、A4 易发生螺纹咬合：奥氏体氧化膜在压力下破坏，螺纹卡死、螺栓在达到扭矩前扭断。对策：用抗咬合润滑剂、降低拧紧速度、保持攻丝孔清洁。咬合损伤属返工，卡死的一对要更换，不得反拧复用同一根螺栓。</p><p>扭矩失误表现为扭矩不足导致的节点松动，或扭矩过大导致螺栓先于夹紧力屈服。处置依据扭矩扳手校准记录，按规格书重扭矩，不凭手感。</p><p>运输中镀层损伤——托盘角部刮蹭边角，或无气流库存的电镀锌起白锈——轻微点蚀用修补涂层，严重的重镀或退货。白锈储存规则：通风、置于遮雨处、离地垫放。</p><p>错等级替换（例如本应 8.8 级却发 4.8 级）靠头部标记识别：螺栓头上显示 4.8 或 8.8 可见可辨。隔离批次，对照 MTC 核实后退货或重新供应；同一结构连接内不得混用等级。返工后的不合格批次，必须有完整返工记录才能复检。</p>"
+      }
+    },
+    {
+      "id": "procurement-qa",
+      "heading": {
+        "en": "Procurement Q&A for Buyers",
+        "zh": "采购方问答",
+        "es": "Preguntas y respuestas para compradores",
+        "fr": "Questions-réponses pour les acheteurs",
+        "pt": "Perguntas e respostas para compradores",
+        "ar": "أسئلة وأجوبة للمشترين",
+        "ru": "Вопросы и ответы для покупателей",
+        "ja": "バイヤー向け Q&A",
+        "de": "Fragen und Antworten für Käufer",
+        "hi": "क्रेताओं के लिए प्रश्नोत्तर"
+      },
+      "body": {
+        "en": "<p>These are the questions northern-Mozambique buyers ask most often before confirming the discharge port and placing the purchase order. They cover routing limits, material choice, coating selection, and what documents to expect with the shipment.</p><p>If the answer you need is not listed here, send the destination city, bolt grade, and estimated tonnage; the reply will state which port route applies and which documentation package ships with the cargo.</p><p>Buyers should also confirm the consignee name, notify party, and preferred discharge terminal before booking. Partial container loads are possible, but handling per tonne rises sharply below a full 20GP, so consolidation with other northern-Mozambique lines is worth checking.</p>",
+        "zh": "<p>本节收录莫桑比克北部买家在确认卸货港、下采购订单前最常问的问题，涵盖路线限制、材质选型、涂层选择与随货单证。</p><p>如果下面没有你要的答案，请提供目的地城市、螺栓等级与预计吨位；回复会说明适用哪条港口路线，以及随货的单证包。</p><p>买家也应在订舱前确认收货人、通知方与偏好卸货码头。拼柜可行，但未满一个 20GP 柜时每吨操作费用上升明显，值得先核对其他北线莫桑比克货物的拼装可能。</p>"
+      },
+      "faqItems": [
+        {
+          "q": {
+            "en": "Which port applies to a northern Mozambique project — Nacala or Beira?",
+            "zh": "北部项目该选纳卡拉还是贝拉？"
+          },
+          "a": {
+            "en": "Nacala applies only when the delivery site is in northern Mozambique itself; Beira remains the shortest published route for Harare, Lusaka, the Copperbelt, and Tete, where Nacala is not an alternative.",
+            "zh": "纳卡拉仅在交货地点本身位于莫桑比克北部时适用；哈拉雷、卢萨卡、铜带省和太特以贝拉为已发布的最短路线，纳卡拉不是替代选项。"
+          }
+        },
+        {
+          "q": {
+            "en": "Which material grades can I order?",
+            "zh": "可订哪些材质等级？"
+          },
+          "a": {
+            "en": "Carbon steel classes 4.8 8.8 10.9 and 12.9 per ISO 898-1, plus stainless A2-70 and A4-80 per ISO 3506. Class 8.8 is the standard structural choice; 10.9 and 12.9 fit joints where bolt diameter must stay small.",
+            "zh": "碳钢 4.8、8.8、10.9、12.9 级（ISO 898-1）以及不锈钢 A2-70、A4-80（ISO 3506）。8.8 级是常规结构选材；10.9 级与 12.9 级用于螺栓直径受限的节点。"
+          }
+        },
+        {
+          "q": {
+            "en": "Which coating suits coastal storage near Beira?",
+            "zh": "贝拉附近沿海储存该选什么涂层？"
+          },
+          "a": {
+            "en": "Hot-dip galvanizing per ISO 1461 or Dacromet for outdoor and coastal stacks; electro-galvanizing is for dry indoor storage only. Salt-spray witness results ship with each lot.",
+            "zh": "室外与沿海堆场选热浸镀锌 ISO 1461 或达克罗；电镀锌只用于干燥室内。每批随货附带盐雾见证结果。"
+          }
+        },
+        {
+          "q": {
+            "en": "How are threads inspected?",
+            "zh": "螺纹怎么检验？"
+          },
+          "a": {
+            "en": "Go and no-go ring gauges per ISO 1502 for 6g threads: the go gauge runs on by hand over the full thread length, and the no-go gauge must not engage more than two turns.",
+            "zh": "按 ISO 1502 用 6g 螺纹通止规环规：通规应能手动旋入全长，止规旋入不超过两扣。"
+          }
+        },
+        {
+          "q": {
+            "en": "Which documents ship with the cargo?",
+            "zh": "随货附哪些单证？"
+          },
+          "a": {
+            "en": "Packing list, mill test certificate MTC per heat lot, and the lot inspection report covering dimensions, coating thickness, and salt-spray witness results.",
+            "zh": "装箱单、每炉批材质证明书 MTC，以及覆盖尺寸、镀层厚度与盐雾见证结果的批次检验报告。"
+          }
+        },
+        {
+          "q": {
+            "en": "What happens if a lot fails acceptance?",
+            "zh": "批次验收失败怎么处置？"
+          },
+          "a": {
+            "en": "Rejection triggers are out-of-tolerance dimensions, coating below the specified band, or failed thread gauges. Disposition options are return to supplier, rework at the port warehouse, or scrap; use-as-is requires a signed engineering concession.",
+            "zh": "尺寸超出公差、镀层低于规定标准或螺纹规不通过均触发拒收；处置为退回供应商、港口仓库返工或报废，让步使用需签署工程让步单。"
+          }
+        }
+      ]
     }
   ],
   "relatedProducts": [
@@ -303,6 +633,6 @@
       "en": "Get a quote",
       "zh": "获取报价"
     },
-    "link": "/contact"
+    "link": "/contact/"
   }
 }
