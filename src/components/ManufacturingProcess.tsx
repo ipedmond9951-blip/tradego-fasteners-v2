@@ -143,7 +143,7 @@ export default function ManufacturingProcess({ locale }: ManufacturingProcessPro
         {/* CTA */}
         <div className="text-center mt-12">
           <button 
-            className="bg-primary-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-700 transition-colors"
+            className="bg-primary-700 text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-800 transition-colors"
             onClick={() => {
               const form = document.getElementById('inquiry-form')
               if (form) form.scrollIntoView({ behavior: 'smooth' })

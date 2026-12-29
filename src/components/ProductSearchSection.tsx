@@ -170,14 +170,14 @@ export default function ProductSearchSection({ products, locale, texts }: Produc
           </div>
 
           {/* Results count */}
-          <div className="mb-4 text-gray-600 text-sm">
+          <h2 className="mb-4 text-gray-600 text-sm font-normal">
             {pick(productSearchCopy.countLine, locale)(
               filteredProducts.length,
               selectedCategory !== 'All'
                 ? categoryLabels[categories.find(c => c.key === selectedCategory)?.label || selectedCategory]
                 : undefined,
             )}
-          </div>
+          </h2>
 
           {/* Grid */}
           {filteredProducts.length > 0 ? (
@@ -199,7 +199,7 @@ export default function ProductSearchSection({ products, locale, texts }: Produc
               </p>
               <button
                 onClick={() => { setSearchQuery(''); setSelectedCategory('All'); }}
-                className="px-4 py-2 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors"
+                className="px-4 py-2 bg-primary-700 text-white rounded-lg hover:bg-primary-800 transition-colors"
               >
                 {pick(productGridCopy.viewAll, locale)}
               </button>

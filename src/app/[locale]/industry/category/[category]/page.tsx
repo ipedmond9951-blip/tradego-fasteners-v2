@@ -296,23 +296,23 @@ export default async function CategoryPage({
                   {/* Image */}
                   <div className="relative w-full md:w-56 h-48 md:h-auto bg-gray-100 flex-shrink-0 overflow-hidden">
                     <Image src={optImagePath(article.image, 'thumb')} alt={title} width={600} height={450} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" loading="lazy" />
-                    <span className="absolute top-3 left-3 bg-primary-600 text-white text-xs font-semibold px-2.5 py-1 rounded-full">{catLabel}</span>
+                    <span className="absolute top-3 left-3 bg-primary-700 text-white text-xs font-semibold px-2.5 py-1 rounded-full">{catLabel}</span>
                   </div>
 
                   {/* Content */}
                   <div className="p-5 md:p-6 flex-1 flex flex-col">
-                    <div className="flex items-center gap-3 text-xs text-gray-400 mb-2">
+                    <div className="flex items-center gap-3 text-xs text-gray-600 mb-2">
                       <span>{article.date}</span>
                       <span>·</span>
                       <span>{article.readTime} min</span>
                     </div>
-                    <h2 className="font-bold text-gray-900 text-base md:text-lg mb-2 leading-snug group-hover:text-primary-600 transition-colors line-clamp-2">
+                    <h2 className="font-bold text-gray-900 text-base md:text-lg mb-2 leading-snug group-hover:text-primary-700 transition-colors line-clamp-2">
                       {title}
                     </h2>
                     <p className="text-gray-600 text-sm leading-relaxed line-clamp-3 mt-auto">
                       {excerpt}
                     </p>
-                    <span className="inline-flex items-center gap-1 text-primary-600 font-semibold text-sm mt-4 group-hover:gap-2 transition-all">
+                    <span className="inline-flex items-center gap-1 text-primary-700 font-semibold text-sm mt-4 group-hover:gap-2 transition-all">
                       Read more →
                     </span>
                   </div>

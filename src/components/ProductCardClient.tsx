@@ -23,9 +23,11 @@ interface ProductCardClientProps {
   }
   locale: Locale
   name: string
+  /** 首屏第一张卡：eager + fetchpriority=high，避免 LCP 图被 lazy 拖慢 */
+  priority?: boolean
 }
 
-export default function ProductCardClient({ product, locale, name }: ProductCardClientProps) {
+export default function ProductCardClient({ product, locale, name, priority = false }: ProductCardClientProps) {
 
   const specLabels: Record<string, Record<string, string>> = {
     en: { size: 'Size', standard: 'Standard', material: 'Material', finish: 'Finish' },
@@ -53,6 +55,7 @@ export default function ProductCardClient({ product, locale, name }: ProductCard
           height={450}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 22vw"
+          priority={priority}
         />
         {/* Price Badge */}
       </div>

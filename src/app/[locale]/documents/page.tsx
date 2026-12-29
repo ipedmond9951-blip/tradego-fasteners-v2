@@ -425,7 +425,7 @@ export default async function DocumentsPage({ params }: { params: Promise<{ loca
               <ul className="space-y-2.5 text-sm text-gray-700">
                 {card.items.map((it) => (
                   <li key={it} className="flex gap-2">
-                    <span className="text-primary-600 flex-shrink-0">·</span>
+                    <span className="text-primary-700 flex-shrink-0">·</span>
                     <span>{it}</span>
                   </li>
                 ))}

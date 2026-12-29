@@ -60,7 +60,7 @@ export default function LanguageSwitcher() {
                 }`}
               >
                 <span>{info.nativeName}</span>
-                <span className="text-xs text-gray-400">{info.currency}</span>
+                <span className="text-xs text-gray-600">{info.currency}</span>
               </Link>
             )
           })}

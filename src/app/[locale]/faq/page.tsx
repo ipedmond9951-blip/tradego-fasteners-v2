@@ -108,7 +108,7 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
 
       <div className="container mx-auto px-4 sm:px-6 max-w-3xl">
         <nav className="text-xs text-gray-500 mb-6">
-          <Link href={`/${loc}/`} className="hover:text-primary-600">Home</Link>
+          <Link href={`/${loc}/`} className="hover:text-primary-700">Home</Link>
           <span className="mx-2">/</span>
           <span className="text-gray-700">FAQ</span>
         </nav>
@@ -119,9 +119,9 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
         <div className="space-y-3 md:space-y-4">
           {items.map((faq, i) => (
             <details key={i} className="bg-white rounded-lg shadow-sm border border-gray-100 group" open={i < 3}>
-              <summary className="px-4 md:px-6 py-3 md:py-4 cursor-pointer font-semibold text-gray-800 hover:text-primary-600 flex justify-between items-center text-sm md:text-base">
+              <summary className="px-4 md:px-6 py-3 md:py-4 cursor-pointer font-semibold text-gray-800 hover:text-primary-700 flex justify-between items-center text-sm md:text-base">
                 {faq.q}
-                <span className="text-gray-400 group-open:rotate-180 transition-transform ml-2 flex-shrink-0">▼</span>
+                <span className="text-gray-600 group-open:rotate-180 transition-transform ml-2 flex-shrink-0">▼</span>
               </summary>
               <div className="px-4 md:px-6 pb-3 md:pb-4 text-gray-600 text-xs md:text-sm leading-relaxed">{faq.a}</div>
             </details>

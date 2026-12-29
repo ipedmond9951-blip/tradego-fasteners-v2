@@ -46,7 +46,7 @@ interface ProductGridWithSkeletonProps {
 export default function ProductGridWithSkeleton({ products, locale, texts }: ProductGridWithSkeletonProps) {
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 md:gap-8">
-      {products.map((product) => {
+      {products.map((product, index) => {
         const text = texts[product.nameKey] || pick(productNames[product.slug], locale) || ''
         return (
           <ProductCardClient
@@ -54,6 +54,7 @@ export default function ProductGridWithSkeleton({ products, locale, texts }: Pro
             product={product}
             locale={locale}
             name={text}
+            priority={index === 0}
           />
         )
       })}

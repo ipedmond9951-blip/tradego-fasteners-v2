@@ -154,7 +154,7 @@ export default async function StandardsIndexPage({ params }: { params: Promise<{
           <section key={g}>
             <h2 className="text-lg md:text-xl font-bold text-gray-900 mb-3 border-b border-gray-200 pb-2">
               {g === '其他' ? ic.other : g}
-              <span className="ml-2 text-sm font-normal text-gray-400">{items.length}</span>
+              <span className="ml-2 text-sm font-normal text-gray-600">{items.length}</span>
             </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {items.map(e => (
@@ -165,7 +165,7 @@ export default async function StandardsIndexPage({ params }: { params: Promise<{
                 >
                   <div className="flex items-baseline justify-between gap-2">
                     <span className="font-semibold text-primary-900 group-hover:text-primary-700">{e.code}</span>
-                    <span className="text-xs text-gray-400">{e.products.length} {ic.unit}</span>
+                    <span className="text-xs text-gray-600">{e.products.length} {ic.unit}</span>
                   </div>
                   <p className="text-xs text-gray-600 mt-1 line-clamp-1">{stdNote(e.code, locale)}</p>
                 </Link>

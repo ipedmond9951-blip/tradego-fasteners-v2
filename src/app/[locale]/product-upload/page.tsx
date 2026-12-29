@@ -166,7 +166,7 @@ export default function ProductUploadPage() {
                   multiple
                   className="w-full border-2 border-dashed border-gray-300 rounded-lg p-4 text-sm hover:border-primary-400 cursor-pointer"
                 />
-                <p className="text-xs text-gray-400 mt-1">Max 5 images, JPG/PNG, each under 5MB</p>
+                <p className="text-xs text-gray-600 mt-1">Max 5 images, JPG/PNG, each under 5MB</p>
               </div>
             </div>
           </div>

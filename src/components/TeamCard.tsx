@@ -21,7 +21,7 @@ export default function TeamCard({ locale = 'en' }: TeamCardProps) {
             <p className="text-xs md:text-base text-gray-500 mb-2 md:mb-3 leading-relaxed">
               {pick(teamText, locale)}
             </p>
-            <div className="flex flex-wrap gap-x-3 gap-y-1 text-[11px] md:text-sm text-gray-400">
+            <div className="flex flex-wrap gap-x-3 gap-y-1 text-[11px] md:text-sm text-gray-600">
               <span className="inline-flex items-center gap-1">🏭 Factory 2004 · Export entity 2022</span>
               <span className="text-gray-300">·</span>
               <span className="inline-flex items-center gap-1">✅ SABS 1195 / DIN / ISO specs</span>

@@ -200,7 +200,7 @@ export default function AnalyticsDashboard() {
             <h2 className="text-xl font-semibold text-gray-900 mb-4">Technical SEO Score</h2>
             <div className="flex items-center justify-center mb-6">
               <div className={`text-6xl font-bold ${seoScoreColor}`}>{data.technicalSeo.score}</div>
-              <div className="text-2xl text-gray-400 ml-2">/100</div>
+              <div className="text-2xl text-gray-600 ml-2">/100</div>
             </div>
             <div className="grid grid-cols-3 gap-4">
               <div className="text-center">

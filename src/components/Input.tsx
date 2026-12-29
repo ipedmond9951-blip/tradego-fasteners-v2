@@ -213,7 +213,7 @@ export const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(
           type="checkbox"
           className={`
             w-5 h-5 mt-0.5 rounded border-gray-300
-            text-primary-600
+            text-primary-700
             focus:ring-2 focus:ring-primary-500 focus:ring-offset-0
             cursor-pointer
             ${error ? 'border-error-500' : 'border-gray-300'}
@@ -249,7 +249,7 @@ export const Radio = React.forwardRef<HTMLInputElement, RadioProps>(
           type="radio"
           className={`
             w-5 h-5 mt-0.5
-            text-primary-600
+            text-primary-700
             border-gray-300
             focus:ring-2 focus:ring-primary-500 focus:ring-offset-0
             cursor-pointer

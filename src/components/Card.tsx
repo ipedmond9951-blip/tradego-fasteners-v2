@@ -80,7 +80,7 @@ export function FeatureCard({ icon, title, description, className = '' }: Featur
       transition-all duration-200 ease-out
       ${className}
     `}>
-      <div className="w-12 h-12 rounded-full bg-primary-100 text-primary-600 flex items-center justify-center mb-4">
+      <div className="w-12 h-12 rounded-full bg-primary-100 text-primary-700 flex items-center justify-center mb-4">
         {icon}
       </div>
       <h3 className="text-lg font-semibold text-gray-900 mb-2">{title}</h3>
@@ -120,7 +120,7 @@ export function StatCard({ value, label, icon, trend, className = '' }: StatCard
           )}
         </div>
         {icon && (
-          <div className="w-10 h-10 rounded-lg bg-primary-100 text-primary-600 flex items-center justify-center">
+          <div className="w-10 h-10 rounded-lg bg-primary-100 text-primary-700 flex items-center justify-center">
             {icon}
           </div>
         )}
@@ -155,7 +155,7 @@ export function CertBadge({ name, issuer, validUntil, className = '' }: CertBadg
           <p className="font-semibold text-gray-900">{name}</p>
           <p className="text-xs text-gray-500">{issuer}</p>
           {validUntil && (
-            <p className="text-xs text-gray-400">Valid until: {validUntil}</p>
+            <p className="text-xs text-gray-600">Valid until: {validUntil}</p>
           )}
         </div>
       </div>

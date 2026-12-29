@@ -258,7 +258,7 @@ export default async function BeiraCorridorPage({ params }: { params: Promise<{ 
             </Link>
             <a
               href="https://wa.me/8615963409951"
-              className="bg-green-500 text-white px-6 py-3 rounded font-semibold hover:bg-green-600"
+              className="bg-green-700 text-white px-6 py-3 rounded font-semibold hover:bg-green-600"
             >
               WhatsApp: +86-159-6340-9951
             </a>

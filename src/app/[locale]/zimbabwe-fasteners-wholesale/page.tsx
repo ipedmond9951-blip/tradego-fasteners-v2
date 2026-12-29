@@ -133,7 +133,7 @@ export default async function ZimbabweFastenersPage({ params }: { params: Promis
             <a href={`/${locale}/products/`} className="bg-white text-[#0A3D62] px-6 py-3 rounded font-semibold hover:bg-gray-100">
               View Products
             </a>
-            <a href="https://wa.me/8615963409951" className="bg-green-500 text-white px-6 py-3 rounded font-semibold hover:bg-green-600 flex items-center gap-2">
+            <a href="https://wa.me/8615963409951" className="bg-green-700 text-white px-6 py-3 rounded font-semibold hover:bg-green-600 flex items-center gap-2">
               WhatsApp: +86-159-6340-9951
             </a>
           </div>

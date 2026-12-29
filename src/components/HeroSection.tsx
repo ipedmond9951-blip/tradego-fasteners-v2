@@ -43,7 +43,7 @@ export default function HeroSection({ locale = 'en' }: HeroSectionProps) {
               {t(locale, 'hero.tagline')}
             </p>
             {/* 规格小字：真实 DOM 文本，字号小但可被爬虫与 AI 直接读取 */}
-            <p className="mt-3 md:mt-4 text-[12.5px] font-medium tracking-[0.06em] text-[#8A95A3]">
+            <p className="mt-3 md:mt-4 text-[12.5px] font-medium tracking-[0.06em] text-[#5B6672]">
               {t(locale, 'hero.spec')}
             </p>
 
@@ -58,14 +58,14 @@ export default function HeroSection({ locale = 'en' }: HeroSectionProps) {
 
             <div className="mt-6 md:mt-7 flex flex-wrap gap-x-5 gap-y-2">
               {[t(locale, 'hero.iso'), t(locale, 'hero.global'), t(locale, 'hero.experience')].map((label, i) => (
-                <span key={i} className="inline-flex items-center gap-1.5 text-xs text-[#7C8794]">
+                <span key={i} className="inline-flex items-center gap-1.5 text-xs text-[#5B6672]">
                   <svg className="w-3.5 h-3.5 text-success-700 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/></svg>
                   {label}
                 </span>
               ))}
             </div>
 
-            <p className="mt-4 text-[10px] leading-relaxed text-[#98A2AE]">
+            <p className="mt-4 text-[10px] leading-relaxed text-[#5B6672]">
               {heroNote[locale] || heroNote.en}
             </p>
           </div>
@@ -90,7 +90,7 @@ export default function HeroSection({ locale = 'en' }: HeroSectionProps) {
                 >
                   <ResponsiveImg
                     src={p.src}
-                    alt={t(locale, `hero.${p.nameKey}`)}
+                    alt=""
                     width={480}
                     height={480}
                     sizes="(max-width: 640px) 30vw, (max-width: 1024px) 22vw, 160px"
