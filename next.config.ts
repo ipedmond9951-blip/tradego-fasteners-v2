@@ -84,6 +84,10 @@ const nextConfig: NextConfig = {
     root: "..",
   },
   experimental: {
+    // 2026-12-29 PageSpeed 整改【已试过又撤掉】：experimental.inlineCss 在 Next 16.2.3 上
+    // 会把同一份 CSS 写进 HTML 三遍（<style> 一次 + RSC flight 两份），实测 /en/ 原始 HTML
+    // 622KB → 836KB、gzip 70KB → 105KB，等于用 180KB 下载换 200ms 阻塞，不划算。
+    // 结论：CSS 保持外链（11.4KB gzip、一个请求），别再开 inlineCss。
     // Vercel 构建机自报 2 核，Next 于是只用 1 个 worker 生成 2784 个静态页（6.9 分钟）。
     // 强制多开 worker，页面生成是 IO/JSON 解析为主，超配也能明显加速。
     cpus: 4,

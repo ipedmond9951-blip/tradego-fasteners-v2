@@ -112,6 +112,15 @@ export default async function LocaleLayout({
       <head>
         {/* GSC 已 DNS 验证, 不需要 HTML meta tag */}
 
+        {/* 2026-12-29 PageSpeed：首屏 h1 用 Inter，字体文件 48KB 原来要等 CSS 解析才发现，
+            预加载后 LCP 文本能提前一轮拿到字体（PSI 移动端 LCP 3.6s，h1 就是 LCP 元素）。 */}
+        <link
+          rel="preload"
+          href="/fonts/Inter-variable-latin.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
         <link rel="icon" href="/favicon.ico" />
         <link rel="manifest" href="/manifest.json" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
