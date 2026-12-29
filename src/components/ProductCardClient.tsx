@@ -2,7 +2,7 @@
 
 import { phrase } from '@/lib/productPhrases'
 import { pick, uiLabels } from '@/lib/productI18n'
-import Image from 'next/image'
+import ResponsiveImg from '@/components/ResponsiveImg'
 import { type Locale, t } from '@/i18n'
 import { ButtonLink } from './Button'
 
@@ -46,14 +46,13 @@ export default function ProductCardClient({ product, locale, name }: ProductCard
     <div className="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 hover:shadow-lg transition-all duration-200 hover:-translate-y-0.5 group flex flex-col">
       {/* Image */}
       <div className="relative h-44 md:h-52 bg-gray-100 overflow-hidden">
-        <Image 
-          src={product.image} 
-          alt={`${name} - ${product.specs.size} - TradeGo Fasteners Manufacturer`} 
+        <ResponsiveImg
+          src={product.image}
+          alt={`${name} - ${product.specs.size} - TradeGo Fasteners Manufacturer`}
           width={600}
           height={450}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-          sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 25vw"
-          loading="lazy"
+          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          sizes="(max-width:640px) 92vw, (max-width:1024px) 46vw, 22vw"
         />
         {/* Price Badge */}
       </div>

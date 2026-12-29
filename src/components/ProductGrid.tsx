@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import ResponsiveImg from '@/components/ResponsiveImg'
 import { type Locale, t } from '@/i18n'
 import { allProducts } from '@/lib/products'
 import { productNames, productDescriptions, pick } from '@/lib/productI18n'
@@ -36,15 +36,13 @@ export default function ProductGrid({ locale = 'en' }: ProductGridProps) {
     return (
       <div key={product.slug} className="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow flex flex-col">
         <a href={imageHref} className={`block relative ${big ? 'h-48 md:h-56' : 'h-40 sm:h-44 lg:h-48'} bg-gradient-to-br from-gray-100 to-gray-200`}>
-          <Image
+          <ResponsiveImg
             src={product.image}
             alt={name}
             width={600}
             height={450}
             className="w-full h-full object-cover"
-            sizes={big ? '(max-width: 768px) 100vw, 50vw' : '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw'}
-            loading="lazy"
-            quality={78}
+            sizes={big ? '(max-width: 768px) 96vw, 50vw' : '(max-width: 640px) 46vw, (max-width: 1024px) 46vw, 22vw'}
           />
         </a>
 
