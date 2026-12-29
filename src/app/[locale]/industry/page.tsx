@@ -113,7 +113,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ local
             {categories.filter(c => c !== 'All').map((cat) => (
               <Link
                 key={cat}
-                href={`/${locale}/industry/category/${slugify(cat)}/`}
+                href={`/${locale}/industry/category/${slugify(cat)}/`} prefetch={false}
                 className="px-4 py-2 rounded-full text-sm font-medium transition-colors bg-white text-gray-600 hover:bg-gray-100 border border-gray-200"
               >
                 {categoryLabel(cat, locale)}
@@ -168,7 +168,7 @@ export default async function IndustryPage({ params }: { params: Promise<{ local
               {categories.filter(c => c !== 'All').map((cat) => (
                 <Link
                   key={`all-${cat}`}
-                  href={`/${locale}/industry/category/${slugify(cat)}/`}
+                  href={`/${locale}/industry/category/${slugify(cat)}/`} prefetch={false}
                   className="px-3 py-1.5 rounded-full text-sm bg-gray-50 text-gray-700 border border-gray-200 hover:bg-primary-50 hover:text-primary-700 hover:border-primary-200 transition-colors"
                 >
                   {categoryLabel(cat, locale)} <span className="text-gray-600">({categoryCounts[cat]})</span>

@@ -91,8 +91,8 @@
         "hi": "कोटिंग निर्णय, स्थान के बजाय एक्सपोज़र समय द्वारा परिभाषित"
       },
       "body": {
-        "en": "<p>Solar mounting hardware at a mining camp — brackets, clamps, hooks and the aluminium profiles or steel channels they attach to — stays outdoors for the life of the installation, which is the condition that decides the coating, not the mine site's distance from the coast. TradeGo's own published standards reference hot-dip galvanizing to ISO 1461 as a corrosion-resistant coating for parts that stay outdoors long-term. The conclusion for a camp solar installation is to specify that coating for the mounting hardware itself, independent of whatever finish the panels or racking carry. Camp solar arrays rely on stainless bolts, flange nuts, flat washers, and ground anchors matched to outdoor exposure.</p>\n<p>Outdoor solar arrays specify HDG ground screws finished to ISO 1461 together with stainless or HDG DIN 934 hex nuts and DIN 125 / ISO 7089 flat washers.</p>",
-        "zh": "<p>矿业营地的光伏安装硬件——支架、夹具、挂钩，以及它们所固定的铝型材或钢槽——会在整个安装周期内一直暴露在户外，决定涂层的是这个条件，而不是矿区离海岸有多远。TradeGo自己已发布的标准把符合ISO 1461的热浸镀锌列为适用于长期户外部件的耐腐蚀涂层。对营地光伏安装而言，结论是应该为安装硬件本身指定这种涂层，与光伏板或支架本身用什么表面处理无关。</p>"
+        "en": "<p>Solar mounting hardware at a mining camp — brackets, clamps, hooks and the aluminium profiles or steel channels they attach to — stays outdoors for the life of the installation, which is the condition that decides the coating, not the mine site's distance from the coast. TradeGo's own published standards reference hot-dip galvanizing to ISO 1461 as a corrosion-resistant coating for parts that stay outdoors long-term. The conclusion for a camp solar installation is to specify that coating for the mounting hardware itself, independent of whatever finish the panels or racking carry. Camp solar arrays rely on stainless bolts, flange nuts, flat washers, and ground anchors matched to outdoor exposure.</p>\n<p>Outdoor solar arrays specify HDG ground screws finished to ISO 1461 together with stainless or HDG DIN 934 hex nuts and DIN 125 / ISO 7089 flat washers.</p>\n<p>One detail sits behind the coating choice. Where a steel fastener clamps an aluminium profile, the two metals form a galvanic couple, so the design calls for an insulating washer or pad at that interface regardless of the zinc thickness. Specifying that isolation at the same time as the coating avoids a common assembly miss. Because the array is expected to stay in place across many seasonal cycles without a full tear-down, the mounting fastener is treated as a design component rather than a consumable, so the record should hold the coating standard, the material grade and the re-torque interval together, which lets the same part be re-ordered for a later expansion without re-deriving the requirement.</p>",
+        "zh": "<p>矿业营地的光伏安装硬件——支架、夹具、挂钩，以及它们所固定的铝型材或钢槽——会在整个安装周期内一直暴露在户外，决定涂层的是这个条件，而不是矿区离海岸有多远。TradeGo自己已发布的标准把符合ISO 1461的热浸镀锌列为适用于长期户外部件的耐腐蚀涂层。对营地光伏安装而言，结论是应该为安装硬件本身指定这种涂层，与光伏板或支架本身用什么表面处理无关。</p>\n<p>涂层选择背后还有一个细节：当钢制紧固件夹紧铝型材时，两种金属会形成电偶对，因此无论锌层多厚，该接触面都应配绝缘垫圈或垫片。把绝缘要求与涂层同时写清，可避免装配中的常见疏漏。由于阵列预期在多个季节循环内保持原位、不做整体拆卸，安装紧固件按设计件而非耗材对待，所以规格记录要把涂层标准、材料等级与复拧间隔一并留档，便于后续扩容时按同一要求重新下单，而不必重新推导需求。</p>"
       }
     },
     {
@@ -110,8 +110,8 @@
         "hi": "शामिल फास्टनर श्रेणियां"
       },
       "body": {
-        "en": "<p>A camp solar mounting system draws on the same solar-mounting product category used across the catalogue: solar brackets and hooks to anchor the array, solar clamps to secure panels within the array, and aluminium profiles or steel channels as the structural rail the brackets attach to. Each of these already has its own product page with published specifications; this guide does not introduce a separate mining-camp specification beyond the coating decision above.</p>",
-        "zh": "<p>营地光伏安装系统使用的是整个产品目录中同一类光伏安装产品：用于固定阵列的光伏支架和挂钩、用于在阵列内固定光伏板的光伏夹具，以及支架所连接的铝型材或钢槽作为结构导轨。这些产品每一个都已经有自己的产品页面和已发布规格；本指南除了上述涂层决策外，不引入单独的矿业营地专用规格。</p>"
+        "en": "<p>A camp solar mounting system draws on the same solar-mounting product category used across the catalogue: solar brackets and hooks to anchor the array, solar clamps to secure panels within the array, and aluminium profiles or steel channels as the structural rail the brackets attach to. Each of these already has its own product page with published specifications; this guide does not introduce a separate mining-camp specification beyond the coating decision above.</p>\n<p>Within that category the practical split is between the structural fixing and the panel fixing. The structural fixing is the bolt, nut and washer set that clamps a bracket or clamp to the rail and carries the wind and gravity load; it is normally a hex or flange bolt in a carbon-steel grade hot-dip galvanized to ISO 1461, or an austenitic stainless bolt where the camp is near a coastal or chemically aggressive site. The panel fixing is the mid clamp and end clamp that grips the module frame to the rail; its screw size follows the clamp manufacturer's frame thickness, and its coating must match the structural fixing so a single galvanic pair is not created inside one joint.</p>",
+        "zh": "<p>营地光伏安装系统使用的是整个产品目录中同一类光伏安装产品：用于固定阵列的光伏支架和挂钩、用于在阵列内固定光伏板的光伏夹具，以及支架所连接的铝型材或钢槽作为结构导轨。这些产品每一个都已经有自己的产品页面和已发布规格；本指南除了上述涂层决策外，不引入单独的矿业营地专用规格。</p>\n<p>在这同一品类内，实际可拆为结构件与组件件两类。结构件是把支架或压块夹紧到导轨上、承担风载与自重的那一组螺栓、螺母与垫圈，通常采用符合 ISO 1461 热浸镀锌的碳钢级六角或法兰螺栓；当营地靠近海岸或化工腐蚀环境时改用奥氏体不锈钢螺栓。组件件则是把光伏板边框夹固到导轨上的中压块与边压块，其螺钉尺寸随压块厂给的边框厚度而定，且其涂层要与结构件保持一致，避免在同一个接头内形成电偶副。</p>"
       }
     },
     {
@@ -219,6 +219,120 @@
       "body": {
         "en": "<p>Solar mounting hardware for a Zimbabwe mining camp ships through the same route as any other fastener order; see <a href=\"/en/industry/zimbabwe-fastener-supplier/\">fastener wholesale for Zimbabwe</a> and the <a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">Beira Corridor page</a> for the production and transit ranges this applies against. The same coating logic applies to camps on the <a href=\"/en/industry/zambia-fastener-supplier/\">Zambia</a> side of the Copperbelt.</p><p>For ordering, The two families behind these sizes are <a href=\"/en/products/solar-hooks/\">HDG and stainless roof hooks for tile</a> to Project design (Hook 200-400 mm, plate 40-60 mm) and <a href=\"/en/products/solar-brackets/\">Galvanized and aluminium solar mounting br</a> to Project design, 6005-T5 extrusion (Rail 1.5-3 m, hook 200-400 mm), both kept by TradeGo in the export range and packed for container loading.</p>",
         "zh": "<p>发往津巴布韦矿业营地的光伏安装硬件，走的是与任何其他紧固件订单相同的路线；适用的生产和运输区间参见<a href=\"/zh/industry/zimbabwe-fastener-supplier/\">津巴布韦紧固件批发</a>和<a href=\"/zh/industry/fastener-supply-chain-africa-beira-corridor/\">贝拉走廊页面</a>。同样的涂层逻辑也适用于铜带省<a href=\"/zh/industry/zambia-fastener-supplier/\">赞比亚</a>一侧的营地。</p>"
+      }
+    },
+    {
+      "id": "specification-anchors",
+      "heading": {
+        "en": "What to put in the specification: sizes, grades, torque",
+        "zh": "该写进规格的内容：尺寸、等级与扭矩",
+        "es": "Qué incluir en la especificación: tamaños, grados y par",
+        "fr": "Que indiquer dans la spécification : tailles, classes et couple",
+        "pt": "O que incluir na especificação: tamanhos, classes e binário",
+        "ar": "ما يجب تضمينه في المواصفات: المقاسات والفئات وعزم الربط",
+        "ru": "Что включать в спецификацию: размеры, классы и момент затяжки",
+        "ja": "仕様に書くべき内容：寸法・強度等級・トルク",
+        "de": "Was in die Spezifikation gehört: Größen, Festigkeitsklassen, Drehmoment",
+        "hi": "विनिर्देश में क्या लिखें: आकार, श्रेणी और टॉर्क"
+      },
+      "body": {
+        "en": "<p>A complete mounting-fastener specification is a short list of verifiable numbers rather than a description. For bolts and screws the drawing should record the size and length (for example M10 by 40 mm or M12 by 60 mm), the product standard that fixes the head and thread geometry (hex bolt to ISO 4014 or fully threaded to ISO 4017, or the matching DIN 933 family), the strength class (8.8 or 10.9 for carbon steel, A2-70 or A4-80 for austenitic stainless), the thread tolerance class (the external 6g and internal 6H metric grades), and the coating (hot-dip galvanized to ISO 1461 with a stated minimum average coating thickness). For the nut the standard is ISO 4032 or DIN 934, and for the flat washer it is DIN 125 or ISO 7089, with an enlarged plate washer to ISO 7089 where the bearing surface is timber or thin gauge.</p><p>Torque is specified as a number, not an expectation. A clean, unlubricated assembly of an 8.8 bolt follows the published tightening-torque tables by property class and coarse pitch, and the installer uses a calibrated click wrench or a torque-value tool, never an impact gun for final tightening. Flange nuts spread the clamp load across a larger bearing face, which matters where the rail wall is thin. A2-70 corresponds to the common 304 austenitic group and A4-80 to the molybdenum-bearing 316 group, so the choice between them tracks the corrosion exposure, and because stainless is softer than 8.8 carbon steel its allowable torque is read from the stainless property class rather than copied from the carbon-steel value. The extruded aluminium rail itself is normally a 6005-T5 or 6063-T5 alloy, and its threaded inserts or t-nuts should be listed with the same dimensional precision so a bolt length selected for the aluminium will not bottom out before the joint is tight.</p>",
+        "zh": "<p>一份完整的光伏支架紧固件规格是几条可核对的数字，而不是一段描述。对螺栓与螺钉，图纸应写明尺寸与长度（例如 M10×40 毫米或 M12×60 毫米）、确定头部与螺纹几何的产品标准（六角头按 ISO 4014、全螺纹按 ISO 4017，或对应的 DIN 933 系列）、强度等级（碳钢用 8.8 或 10.9，奥氏体不锈钢用 A2-70 或 A4-80）、螺纹公差等级（外螺纹 6g、内螺纹 6H 的公制等级）以及涂层（按 ISO 1461 热浸镀锌并写明最小平均厚度）。螺母按 ISO 4032 或 DIN 934，平垫按 DIN 125 或 ISO 7089；当承力面是木材或薄板时改用放大的垫圈。扭矩要写成数字而非笼统期望。清洁、未润滑的 8.8 级装配按公开的按强度等级与粗牙螺距给出的拧紧扭矩表取值，终拧用校准过的咔嗒扳手或定扭矩工具，绝不用风炮终拧。法兰螺母把夹紧力分散到更大的承压面，在导轨壁较薄时尤为重要。A2-70 对应常见的 304 奥氏体组，A4-80 对应含钼约 2 到 3 个百分点的 316 组，两者取舍随腐蚀暴露而定；由于不锈钢比 8.8 碳钢软，其许用扭矩要按不锈钢等级读取，不能照搬碳钢数值。挤压铝导轨本身通常是 6005-T5 或 6063-T5 合金，其螺纹嵌件或弹性螺母也应按同样的尺寸精度列出，以便按铝材选定的螺栓长度不会在接头拧紧之前就已顶死。</p>"
+      }
+    },
+    {
+      "id": "coating-verification",
+      "heading": {
+        "en": "Verifying the hot-dip galvanized coating on arrival",
+        "zh": "到货时如何核验热浸镀锌涂层",
+        "es": "Cómo verificar el galvanizado en caliente a la llegada",
+        "fr": "Vérifier le revêtement galvanisé à chaud à la réception",
+        "pt": "Como verificar a galvanização a quente na chegada",
+        "ar": "التحقق من طلاء الجلفنة على الغمر الساخن عند الاستلام",
+        "ru": "Как проверить горячее цинкование при приёмке",
+        "ja": "納品時の溶融亜鉛めっき層の確認",
+        "de": "Die Feuerverzinkung bei der Anlieferung prüfen",
+        "hi": "आगमन पर हॉट-डिप गैल्वेनिंग की जाँच"
+      },
+      "body": {
+        "en": "<p>Hot-dip galvanizing to ISO 1461 is checked with a gauge and a record, not by eye alone. The coating thickness is measured with a magnetic thickness gauge at several points and judged against the minimum average for the relevant ISO 1461 thickness category, which is set by the substrate material thickness, so a thin washer is allowed less coating than a heavy channel. The inspector should see a continuous zinc layer with no bare spots, no uncoated recesses on the underside of a head, and no heavy drips or flux inclusions that would foul a thread. A simple appearance and continuity check catches most coating defects without a laboratory.</p><p>A salt-spray test run to ISO 9227 gives an independent read on the coating. A neutral salt-spray duration in the range of 72 to 240 hours to red rust is a reasonable expectation for a sound galvanized layer used outdoors, and the figure should be read from the supplier's own coating test record for the lot, kept as goods-acceptance evidence. What the buyer should require on every lot is the product and coating test documentation, a stated minimum coating thickness, and a sample plan for incoming inspection. That documentation is a product-conformity record tied to the goods; it is not a claim about the supplier's management systems, and it should be requested and filed as evidence for the shipment, never summarized as if it were the buyer's own test report.</p>",
+        "zh": "<p>按 ISO 1461 的热浸镀锌是靠量具和记录来核验的，而不只靠肉眼。涂层厚度用磁性测厚仪在若干点测量，并与相应厚度类别的最低平均值对照——该类别按基体材料厚度确定，所以薄垫圈允许的锌层比厚钢槽更少。检验时应看到连续完整的锌层，没有裸露斑点、没有头部下侧未镀到的凹陷、也没有会卡住螺纹的锌瘤或助镀夹渣。一套简单的外观与连续性检查就能发现多数镀层缺陷，无需实验室。按 ISO 9227 做的中性盐雾试验（例如以出现红锈为终点、时长在 72 到 240 小时区间）能为户外使用的完好镀锌层提供一个独立读数；该数值应取自供应商针对该批次的镀层检测记录，作为收货凭证保留。买方对每一批都应索取产品与镀层检测文件、注明的最小涂层厚度，以及一份到货抽检方案。这些文件是与货物挂钩的产品符合性记录，并不是对供应商管理体系的主张，应作为该批货物的凭证索取并归档，绝不能把它写成像是买方自己的检测报告。</p>"
+      }
+    },
+    {
+      "id": "inbound-inspection",
+      "heading": {
+        "en": "Inbound mechanical and dimensional checks",
+        "zh": "到货的机械与尺寸检验项",
+        "es": "Comprobaciones mecánicas y dimensionales a la recepción",
+        "fr": "Contrôles mécaniques et dimensionnels à la réception",
+        "pt": "Verificações mecânicas e dimensionais na receção",
+        "ar": "الفحوصات الميكانيكية والأبعاد عند الاستلام",
+        "ru": "Механические и размерные проверки при приёмке",
+        "ja": "受入時の機械・寸法検査項目",
+        "de": "Mechanische und maßliche Eingangsprüfungen",
+        "hi": "प्राप्ति पर यांत्रिक और विमीय जाँच"
+      },
+      "body": {
+        "en": "<p>Before any of the hardware goes onto a roof, a small incoming-inspection set confirms that the goods match the numbers in the specification. Thread fit is checked with a Go and No-Go gauge: a 6H nut should run onto a 6g bolt by hand without binding, and a galvanized nut that requires force is often a sign of zinc build-up on the thread crest, which is corrected by an over-tapped (cut-thread) nut rather than by forcing it. Across-flats is measured with calipers to confirm the head is not undersized against the socket or wrench it will be driven with. The hardness of a carbon-steel bolt is read on a calibrated tester and cross-checked against its class, and a wedge tensile test on a sample confirms the proof load for the property class.</p><p>Because carbon-steel fasteners that are electro-galvanized or acid-processed can suffer hydrogen embrittlement, the sample plan should include the hydrogen-embrittlement relief check specified for the product class, and any batch that fails it is quarantined rather than reworked on the spot. Sampling follows a defined plan, commonly attribute sampling at an agreed acceptable quality limit level, drawn across cartons rather than taken from the top of one box. A few millimetres of lost thread engagement or a head that rounds at the correct torque is a receiving decision, not an installation problem to be discovered at height on a camp array.</p>",
+        "zh": "<p>在任何硬件上屋顶之前，一小套到货检验要先确认货物与规格里的数字相符。螺纹配合用通规与止规检查：6H 螺母应能徒手顺上 6g 螺栓而不发卡；若镀锌螺母需要用力才能旋入，往往是螺纹顶部锌层堆积的信号，应改用攻过丝（加切削）的螺母处理，而不是硬拧。对边宽度用卡尺测量，确认头部没有偏小、与要用的套筒或扳手相匹配。碳钢螺栓硬度在校准过的硬度计上读取并与等级对照，再对样本做楔形拉伸试验确认该强度等级的保证载荷。由于经电镀或酸洗的碳钢件可能发生氢脆，抽样方案应包含该等级规定的去氢检验，任一批次若未通过即隔离封存，而不是现场返工。抽样按既定方案进行，常见为在约定的接收质量限水平上做计数抽样，并跨纸箱取样而非只从同一箱顶部取。损失的几毫米螺纹咬合，或在正确扭矩下就打滑的头部，都是收货环节就该判定的问题，不该留到营地屋顶高处安装时才暴露。</p>"
+      }
+    },
+    {
+      "id": "packing-handling",
+      "heading": {
+        "en": "Packing and handling for container transit",
+        "zh": "面向集装箱运输的包装与搬运",
+        "es": "Embalaje y manipulación para el tránsito en contenedor",
+        "fr": "Emballage et manutention pour le transport en conteneur",
+        "pt": "Embalagem e movimentação para o trânsito em contentor",
+        "ar": "التغليف والمناولة للنقل بالحِويات",
+        "ru": "Упаковка и погрузка при контейнерной перевозке",
+        "ja": "コンテナ輸送向けの梱包と取り扱い",
+        "de": "Verpackung und Handhabung für den Containertransport",
+        "hi": "कंटेनर परिवहन के लिए पैकेजिंग और हेरफेर"
+      },
+      "body": {
+        "en": "<p>How the goods are packed decides how much of the coating survives the voyage. Small fasteners ship in cartons sized so that a full carton lifts within a comfortable single-person weight, typically in the 15 to 25 kilogram band, with a fixed piece count per SKU printed on the end label together with size, strength class, product standard, coating and lot number so a stock-take does not need to recount. Heavier hardware, such as ground anchors and long rail, ships bundled or palletized with edge protection; loose profiles rattling against each other abrade the zinc at contact points, so the bundle should be strapped with separators between layers. A desiccant bag inside sealed cartons limits condensation in the temperature swing a container sees from a hot deck to a cool night.</p><p>For mixed solar kits the cartons should be grouped by the joint they belong to rather than by commodity, so the crew unloading in camp can follow the assembly sequence without sorting. The end label carries the same fields in each language used on site, and the lot number links the carton to its goods-acceptance file so any later inspection finding can be traced to a shipment. Nothing in the packing note should read as a delivery promise; the packing record documents what was loaded, and delivery commitments live only on the purchase order.</p>",
+        "zh": "<p>货物如何包装，决定了有多少锌层能挺过运输。小型紧固件用纸箱装，整箱重量控制在一个人在舒适区间内可搬动的范围（常见 15 到 25 公斤），每个料号按固定数量装箱，端标上印明数量、尺寸、强度等级、产品标准、涂层与批次号，以便盘存时无需重新计数。较重部件（如地锚、长导轨）以打捆或码托盘并加护角运输；型材若相互晃动会在接触点磨损锌层，因此每层之间要加隔垫再打包封带。密封纸箱内放干燥剂，可抑制集装箱在甲板高温与夜间降温之间温差造成的结露。对成套光伏套件，纸箱应按所属接头分组，而非按物料种类分组，让营地卸货班组能顺着装配顺序取用而不必先分拣。端标上的字段在现场使用的各语言里保持一致，批次号把纸箱与它的收货档案关联起来，便于日后任何检验发现都能追溯到具体一票货。装箱单里的任何内容都不应写成交付时点承诺；装箱记录只说明装了哪些货，到货时点的任何承诺只体现在采购订单上。</p>"
+      }
+    },
+    {
+      "id": "common-failures",
+      "heading": {
+        "en": "Common failure modes and how to correct them",
+        "zh": "常见失效模式与处置",
+        "es": "Modos de fallo comunes y cómo corregirlos",
+        "fr": "Modes de défaillance courants et corrections",
+        "pt": "Modos de falha comuns e como corrigi-los",
+        "ar": "أنماط الأعطال الشائعة وكيفية إصلاحها",
+        "ru": "Типичные режимы отказа и их устранение",
+        "ja": "よくある故障モードとその対処",
+        "de": "Übliche Fehlermodi und ihre Korrektur",
+        "hi": "सामान्य विफलता मोड और उनका निवारण"
+      },
+      "body": {
+        "en": "<p>Most field problems in camp solar mounting trace to a few repeatable causes. Galvanic corrosion starts where a steel bolt touches an aluminium rail without an insulating barrier; the fix is a sleeve and washer that break the metal-to-metal contact, specified up front rather than improvised on site. Under-torqued panel clamps let a module creep or rattle under wind cycling; the correction is a torque value drawn from the clamp manufacturer's instruction and a witness mark on each clamp after tightening so a shifted clamp is visible from the walkway. Cross-threading on a galvanized internal thread comes from zinc build-up, and is solved with an over-tapped nut, not force. Stainless galling under preload seizes a fastener mid-tightening; controlled torque, a suitable lubricant film and a fresh fastener each time address it.</p><p>Where a field cut, drill or weld breaks through the zinc layer on a steel part, the exposed edge should be touched up with a zinc-rich repair coating applied to the thickness the relevant coating standard allows for repair, so the cut does not become the origin of rust. In dusty camp conditions a loose connection can also heat under load, so periodic re-torque on a stated interval, recorded against the lot number, is treated as preventive maintenance rather than a repair. None of these corrections is a reason to switch the whole array to a more expensive alloy; they are reasons to specify the isolation, the torque, the thread class and the touch-up material at the time of order.</p>",
+        "zh": "<p>营地光伏现场的多数问题都能追溯到少数几个可复现的原因。电偶腐蚀始于钢螺栓在无绝缘隔离的情况下接触到铝导轨；处置办法是加一套把金属间接触切断的衬套与垫圈，并在下单时就写明，而不是到现场临时凑合。压块欠拧会让组件在风振下位移或颤动；纠正办法是按压块厂说明取定扭矩，并在拧紧后在每个压块上打一条见证标记，使移位的压块从通道上一眼可辨。镀锌内螺纹咬牙多因锌层堆积，应改用攻过丝的螺母，而不是用力硬拧。预紧下不锈钢的咬合（锁死）会在拧紧中途卡住紧固件，靠受控扭矩、合适的润滑膜以及每次用新件来应对。当现场的切割、钻孔或焊接破坏了钢件上的锌层时，裸露的边缘应按相关涂层标准允许修补的厚度涂一层富锌修补涂层，使切口不会成为锈蚀起点。在多尘的营地环境下，松动的接头还可能因接触电阻而在受力时发热，因此按既定周期复拧、并按批次号留档，应作为预防性维护而非事后修理。以上处置都不是把整组阵列换成更贵合金的理由，而是提醒你在下单时就把绝缘、扭矩、螺纹等级与修补材料一并写进规格。</p>"
+      }
+    },
+    {
+      "id": "buyer-questions",
+      "heading": {
+        "en": "Questions to put to a supplier before ordering",
+        "zh": "下单前应抛给供应商的问题",
+        "es": "Preguntas que plantear al proveedor antes de pedir",
+        "fr": "Questions à poser au fournisseur avant de commander",
+        "pt": "Perguntas a fazer ao fornecedor antes de encomendar",
+        "ar": "أسئلة تُطرح على المورّد قبل الطلب",
+        "ru": "Вопросы поставщику перед заказом",
+        "ja": "発注前にサプライヤーへ投げる質問",
+        "de": "Fragen an den Lieferanten vor der Bestellung",
+        "hi": "ऑर्डर से पहले आपूर्तिकर्ता से पूछे जाने वाले प्रश्न"
+      },
+      "body": {
+        "en": "<p>Ordering mounting hardware for a camp goes more smoothly when a short list of questions is answered before the order is placed. Ask the supplier to confirm the product standard and strength class actually being shipped, not just the size, because a bolt supplied to the wrong property class is the difference between a joint that holds and one that does not. Ask which coating standard applies and what minimum average thickness that implies for the part thickness being bought. Ask for the nut and washer standards by number, since a galvanized nut that is not over-tapped will not run onto a galvanized bolt cleanly. Ask what incoming inspection the buyer should perform against the delivered goods and what sampling plan and acceptable quality limit should be used, so acceptance is agreed before the container arrives rather than argued after.</p><p>For solar-specific items, ask how the aluminium-to-steel interface is isolated, what clamp frame thickness the panel screw is sized for, and whether the rail inserts are included in the order or sourced locally. Ask how the parts are packed and labelled, and whether the lot number on the carton will let the buyer tie a carton to its goods-acceptance file. The documentation to request is the product and coating test evidence for the lot and a clear specification sheet; what the buyer should not do is accept a vague assurance in place of a stated standard and a measurable thickness, because on a camp roof a coating that is merely described, not verified, is the failure that shows up years later.</p>",
+        "zh": "<p>为营地采购光伏安装硬件时，如果在下单前先把几个关键问题问清，会顺畅很多。请供应商确认实际发货的产品标准与强度等级，而不仅仅是尺寸——螺栓按错误的强度等级交付，就是接头到底扛不扛得住的差别。请明确按哪个涂层标准执行，以及对所采购零件的厚度该标准意味着多少最小平均厚度。请按标准号索取螺母与垫圈的规范：没有攻过丝的镀锌螺母在镀锌螺栓上不会顺畅旋入。请问清买方应对到货做哪些检验、采用什么抽样方案与接收质量限，让验收标准在集装箱到达之前就敲定，而不是到货之后再争论。对光伏专用件，应问铝-钢接触面如何绝缘、组件压块螺钉是按多大边框厚度选取、导轨嵌件是随单提供还是就地采购。还应问零件如何包装与贴标、纸箱上的批次号能否让买方把这一箱与它的收货档案关联起来。应索取的是该批次的产品与镀层检测凭证，以及一份清晰的规格表；买方不应做的是，用一句笼统的保证去替代明确的标准与可测量的厚度——因为在营地的屋顶上，一个只是被口头描述、而没有经过实测验证的涂层，正是那种多年以后才暴露出来的隐患。</p>"
       }
     },
     {
