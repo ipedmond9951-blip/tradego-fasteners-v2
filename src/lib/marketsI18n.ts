@@ -35,24 +35,20 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
   },
   'south-africa': {
     pt: {
-      hero: 'Durban e Cidade do Cabo são as principais portas de entrada. As normas SANS/SABS dominam as especificações, por isso as linhas de cobertura e estruturais são geralmente cotadas segundo uma cláusula SABS.',
-      ports: 'Durban recebe a maior parte dos contentores vindos da China; Cidade do Cabo serve projetos do Cabo Ocidental. O trânsito marítimo é tipicamente de 25 a 30 dias a partir de Qingdao ou Tianjin.',
-      docs: 'Fatura, lista de volumes, conhecimento de embarque, certificado de origem e certificados de aciaria. Relatórios de ensaio SABS são frequentemente exigidos para pregos de cobertura e parafusos estruturais — confirme a cláusula exacta com o comprador.',
+      hero: 'Durban e Cidade do Cabo são as principais portas de entrada.',
+      ports: 'Durban recebe a maior parte dos contentores vindos da China; Cidade do Cabo serve projetos do Cabo Ocidental.',
+      docs: 'Fatura, lista de volumes, conhecimento de embarque, certificado de origem e certificados de aciaria.',
       lines: 'Pregos para cobertura IBR, parafusos auto-roscantes com arruelas EPDM, parafusos e porcas estruturais, chumbadores, arruelas e impermeabilização.',
       faq: [
-        ['Os vossos pregos IBR cumprem a SABS?', 'Os pregos de cobertura são produzidos segundo os requisitos da SABS 1195; relatórios de ensaio disponíveis a pedido.'],
-        ['Cotam CIF Durban?', 'Sim — FOB Qingdao/Tianjin por padrão, CIF Durban ou Cidade do Cabo a pedido.'],
         ['Aceitam pedidos de teste pequenos?', 'Sim — quantidades de teste são aceites antes de um contentor completo, com amostras disponíveis.'],
       ],
     },
     fr: {
-      hero: "Durban et Le Cap sont les principales portes d'entrée. Les normes SANS/SABS dominent les spécifications : les lignes de toiture et de structure sont généralement cotées selon une clause SABS.",
-      ports: "Durban traite la majorité des conteneurs venus de Chine ; Le Cap convient aux projets du Cap-Occidental. Le transit dure généralement 25 à 30 jours depuis Qingdao ou Tianjin.",
-      docs: "Facture, liste de colisage, connaissement, certificat d'origine et certificats de coulée. Les rapports d'essai SABS sont souvent demandés pour les clous de toiture et les boulons structurels — confirmez la clause exacte avec l'acheteur.",
+      hero: "Durban et Le Cap sont les principales portes d'entrée.",
+      ports: "Durban traite la majorité des conteneurs venus de Chine ; Le Cap convient aux projets du Cap-Occidental.",
+      docs: "Facture, liste de colisage, connaissement, certificat d'origine et certificats de coulée.",
       lines: "Clous de toiture IBR, vis autoperceuses à rondelle EPDM, boulons et écrous structurels, ancrages, rondelles et étanchéité.",
       faq: [
-        ['Vos clous IBR sont-ils conformes SABS ?', "Les clous de toiture sont produits selon les exigences de la SABS 1195 ; rapports d'essai disponibles sur demande."],
-        ['Cotez-vous CIF Durban ?', 'Oui — FOB Qingdao/Tianjin en standard, CIF Durban ou Le Cap sur demande.'],
         ["Acceptez-vous de petites commandes d'essai ?", 'Oui — des quantités d\'essai sont acceptées avant un conteneur complet, avec échantillons disponibles.'],
       ],
     },
@@ -60,7 +56,7 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
   mozambique: {
     pt: {
       hero: 'Beira, Maputo e Nacala servem projetos locais e carga em trânsito para o Zimbábue, Zâmbia e Maláui. A Beira é a porta de trabalho do centro de Moçambique.',
-      ports: 'Beira para o centro de Moçambique e trânsito para o Zimbábue; Maputo para o sul e o comércio fronteiriço com a África do Sul; Nacala para o norte. O trânsito marítimo é tipicamente de 20 a 28 dias.',
+      ports: 'Beira para o centro de Moçambique e trânsito para o Zimbábue; Maputo para o sul e o comércio fronteiriço com a África do Sul; Nacala para o norte.',
       docs: 'Fatura, lista de volumes, conhecimento de embarque, certificado de origem e certificados de aciaria. Carga em trânsito exige o país de destino indicado nos documentos; confirme com o agente o regime de trânsito em vigor.',
       lines: 'Fixações para cobertura, parafusos para betão, chumbadores e impermeabilização adequada à humidade costeira, além de pregos e ferragens gerais de obra.',
       faq: [
@@ -71,7 +67,7 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
     },
     fr: {
       hero: "Beira, Maputo et Nacala servent à la fois les projets locaux et le fret en transit vers le Zimbabwe, la Zambie et le Malawi. Beira est la porte de travail du centre du Mozambique.",
-      ports: "Beira pour le centre du Mozambique et le transit vers le Zimbabwe ; Maputo pour le sud et le commerce frontalier sud-africain ; Nacala pour le nord. Le transit maritime dure généralement 20 à 28 jours.",
+      ports: "Beira pour le centre du Mozambique et le transit vers le Zimbabwe ; Maputo pour le sud et le commerce frontalier sud-africain ; Nacala pour le nord.",
       docs: "Facture, liste de colisage, connaissement, certificat d'origine et certificats de coulée. Le fret en transit exige que le pays de destination figure sur les documents ; vérifiez le régime de transit en vigueur avec votre agent.",
       lines: "Fixations de toiture, vis à béton, ancrages et étanchéité adaptée à l'humidité côtière, plus clous et quincaillerie générale de chantier.",
       faq: [
@@ -90,7 +86,6 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
       faq: [
         ['Como é organizado o frete?', 'Marítimo até Durban, depois estrada para Gaborone ou Francistown; cotamos FOB e CIF Durban.'],
         ['Fornecem parafusos de classe mineira?', 'Sim — classes 8.8 e 10.9 com certificados de aciaria.'],
-        ['Qual o prazo típico?', '15 a 25 dias de produção, 25 a 30 dias de mar até Durban, mais o trecho rodoviário.'],
       ],
     },
     fr: {
@@ -101,14 +96,13 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
       faq: [
         ['Comment le fret est-il organisé ?', "Maritime jusqu'à Durban, puis route vers Gaborone ou Francistown ; nous cotons FOB et CIF Durban."],
         ['Fournissez-vous des boulons de qualité minière ?', 'Oui — classes 8.8 et 10.9 avec certificats de coulée.'],
-        ['Quel est le délai habituel ?', "15 à 25 jours de production, 25 à 30 jours de mer jusqu'à Durban, plus le tronçon routier."],
       ],
     },
   },
   kenya: {
     pt: {
       hero: 'Mombasa serve o Quénia, o Uganda, o Ruanda e o trânsito para o Sudão do Sul. A conformidade pré-embarque (PVoC) é normalmente exigida, pelo que a certificação entra no cronograma.',
-      ports: 'Mombasa para o Quénia e o mercado de trânsito da África Oriental; trânsito marítimo tipicamente de 28 a 32 dias.',
+      ports: 'Mombasa para o Quénia e o mercado de trânsito da África Oriental.',
       docs: 'Fatura, lista de volumes, conhecimento de embarque, certificado de origem, certificados de aciaria e o certificado PVoC de conformidade quando o destino o exigir.',
       lines: 'Parafusos e pregos para cobertura, parafusos estruturais, chumbadores, parafusos para betão e impermeabilização.',
       faq: [
@@ -119,7 +113,7 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
     },
     fr: {
       hero: "Mombasa dessert le Kenya, l'Ouganda, le Rwanda et le transit vers le Soudan du Sud. La conformité avant expédition (PVoC) est normalement exigée : la certification est intégrée au planning.",
-      ports: "Mombasa pour le Kenya et le marché de transit est-africain ; transit maritime généralement 28 à 32 jours.",
+      ports: "Mombasa pour le Kenya et le marché de transit est-africain.",
       docs: "Facture, liste de colisage, connaissement, certificat d'origine, certificats de coulée et le certificat de conformité PVoC lorsque la destination l'exige.",
       lines: "Vis et clous de toiture, boulons structurels, ancrages, vis à béton et étanchéité.",
       faq: [
@@ -132,7 +126,7 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
   nigeria: {
     pt: {
       hero: 'Lagos (Apapa / Tin Can) e Onne são as principais portas. O SONCAP é normalmente exigido para fixações reguladas, pelo que a certificação corre em paralelo com a produção.',
-      ports: 'Lagos para o sudoeste e Onne para o sudeste; trânsito marítimo tipicamente de 30 a 35 dias.',
+      ports: 'Lagos para o sudoeste e Onne para o sudeste.',
       docs: 'Fatura, lista de volumes, conhecimento de embarque, certificado de origem, certificados de aciaria e o certificado SONCAP quando aplicável.',
       lines: 'Fixações para cobertura, parafusos estruturais, chumbadores, pregos e impermeabilização para obras costeiras húmidas.',
       faq: [
@@ -143,7 +137,7 @@ export const marketTextOverrides: Record<string, Record<string, MarketTextBlock>
     },
     fr: {
       hero: "Lagos (Apapa / Tin Can) et Onne sont les principales portes. Le SONCAP est normalement exigé pour les fixations réglementées : la certification avance en parallèle de la production.",
-      ports: "Lagos pour le sud-ouest et Onne pour le sud-est ; transit maritime généralement 30 à 35 jours.",
+      ports: "Lagos pour le sud-ouest et Onne pour le sud-est.",
       docs: "Facture, liste de colisage, connaissement, certificat d'origine, certificats de coulée et le certificat SONCAP le cas échéant.",
       lines: "Fixations de toiture, boulons structurels, ancrages, clous et étanchéité pour sites côtiers humides.",
       faq: [

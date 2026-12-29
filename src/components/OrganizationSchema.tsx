@@ -114,6 +114,12 @@ export default function OrganizationSchema({ locale = 'en' }: OrganizationSchema
       'zinc plating and Ruspert-class coatings',
       'fastener standards: DIN 931/933/934, ISO 4014/4017/4032, ISO 898-1, ASTM F1667, ASTM A153, ISO 4042',
       'African construction and mining fastener procurement',
+      'Direct manufacturing at multiple plants in China and export to Africa',
+      'Third-party pre-shipment inspection by SGS, BV or Intertek',
+      'Nigeria SONCAP Product Certificate (PC) and SONCAP Certificate (SC)',
+      'PVoC Certificates of Conformity (CoC) for Kenya, Tanzania and Uganda',
+      'EN 10204 3.1 mill test certificates',
+      'Export packing in 25 kg cartons or bags on fumigated pallets',
     ],
 
     // hasCredential 已移除（2026-11-25）。结构化数据里的 "made to SABS 1195 spec" 属无条件的强断言，
