@@ -613,3 +613,11 @@
 - 口径：按 Edmond 指示**不在邮件里写贸易术语**（不写 ex-works/FOB/CIF，运费方案等客户问了再说）；未给交期、MOQ、付款条件、有效期；同时索要对方 WhatsApp、给出 +86 159 6340 9951、问何时开始订货、问螺栓标准与 ISO 1461 镀锌等级。
 - **Edmond 2026-12-28 立规**：对外邮件不要写太详细，客户真需要会再问（邮件或 WhatsApp）。本次据此删掉了原稿里的 ex-works/FOB/CIF 整段。
 - CRM：`inquiries` id 26（Umeclanka）状态 contacted 未改；`customer_leads` 无该客户记录（历史线索只在 inquiries），未新增。追踪名单第 6 行改「已报价待回」，下次动作 2027-01-04。
+
+### 2026-12-29 10:36 CST ｜ 巴基斯坦 Petroseal Enterprises：回信已发（防水线，首封两段式）
+
+- 收件人 `info@petrosealenterprises.com`；接客户 2026-12-27 22:06 +0500 那封（主题 `Re: SBS & TPO membranes - spec sheet for Pakistan?`）。
+- 客户**未提问**，只答我方两个问题：「buying from a local importer」＋主销 **SBS/APP 3mm/4mm 自粘**。
+- 回信按 Edmond 2026-12-28 定的口径（客户不问的不写），全文 58 词：仅确认这两点 ＋ 固定尾块（要对方 WhatsApp、我方 +86 159 6340 9951、本站 aimwaterproof.com）。**无附件、无报价、无 MOQ/交期/认证、无追问**。
+- 发信域 `sales@mail.aimwaterproof.com`（SES raw MIME，保持防水线不串紧固件线），Reply-To `sales@tradego-fasteners.com`；Message-ID `<179851178747.67558.9360034985820857769@mail.aimwaterproof.com>`，SES MessageId `010001a2bfa8214c-5290127a-fe57-451a-aedf-7814bc9516d1-000000`，HTTP 200。
+- Lead id 17774 回写 `contacted`＋last_contact_at；冷邮序列 `enr_522e772d3d12589845` completed=true，不再发第 2 封。追踪名单第 8 行改「已回待跟进」，下次动作 2027-01-05。
