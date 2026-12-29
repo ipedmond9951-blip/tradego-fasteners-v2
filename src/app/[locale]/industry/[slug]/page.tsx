@@ -178,16 +178,16 @@ function nativeText(obj: Record<string, string> | undefined, locale: string): st
 // 在 es/fr/pt/de 页面上直接漏出英文整段）。FAQ 条目已由 native-only 折叠块 + FAQPage
 // JSON-LD 承载，这里改为渲染一条本地化的引导语，并带上指向产品页与询价页的内链。
 const FAQ_INTRO: Record<string, string> = {
-  en: 'Browse the <a class="text-primary-600 underline" href="/{l}/products">fastener catalogue</a> or <a class="text-primary-600 underline" href="/{l}/contact">send your specification</a> and we will quote grades, coatings and lead time.',
-  zh: '可查看<a class="text-primary-600 underline" href="/{l}/products">紧固件产品目录</a>，或<a class="text-primary-600 underline" href="/{l}/contact">提交规格清单</a>，我们会按钢级、涂层与交期报价。',
-  es: 'Consulte el <a class="text-primary-600 underline" href="/{l}/products">catálogo de fijaciones</a> o <a class="text-primary-600 underline" href="/{l}/contact">envíe su especificación</a> y cotizaremos grados, recubrimientos y plazo.',
-  fr: 'Consultez le <a class="text-primary-600 underline" href="/{l}/products">catalogue de fixations</a> ou <a class="text-primary-600 underline" href="/{l}/contact">envoyez votre spécification</a> : nous chiffrons nuances, revêtements et délais.',
-  pt: 'Veja o <a class="text-primary-600 underline" href="/{l}/products">catálogo de fixadores</a> ou <a class="text-primary-600 underline" href="/{l}/contact">envie sua especificação</a> e cotamos graus, revestimentos e prazo.',
-  de: 'Im <a class="text-primary-600 underline" href="/{l}/products">Verbindungselemente-Katalog</a> stöbern oder <a class="text-primary-600 underline" href="/{l}/contact">Spezifikation senden</a> – wir kalkulieren Festigkeitsklassen, Beschichtung und Lieferzeit.',
-  ru: 'Смотрите <a class="text-primary-600 underline" href="/{l}/products">каталог крепежа</a> или <a class="text-primary-600 underline" href="/{l}/contact">пришлите спецификацию</a> — рассчитаем классы прочности, покрытие и срок.',
-  ja: '「<a class="text-primary-600 underline" href="/{l}/products">ファスナー製品カタログ</a>」をご覧いただくか、<a class="text-primary-600 underline" href="/{l}/contact">仕様書をお送り</a>ください。強度区分・表面処理・納期でお見積りします。',
-  ar: 'تصفّح <a class="text-primary-600 underline" href="/{l}/products">كتالوج المثبتات</a> أو <a class="text-primary-600 underline" href="/{l}/contact">أرسل مواصفاتك</a> لنقدّم عرضاً للدرجات والطلاء ومدة التسليم.',
-  hi: 'फ़ासनर <a class="text-primary-600 underline" href="/{l}/products">उत्पाद सूची</a> देखें या <a class="text-primary-600 underline" href="/{l}/contact">अपनी विशिष्टता भेजें</a>, हम ग्रेड, कोटिंग और समय-सीमा का कोटेशन देंगे।',
+  en: 'Browse the <a class="text-primary-700 underline" href="/{l}/products">fastener catalogue</a> or <a class="text-primary-700 underline" href="/{l}/contact">send your specification</a> and we will quote grades, coatings and lead time.',
+  zh: '可查看<a class="text-primary-700 underline" href="/{l}/products">紧固件产品目录</a>，或<a class="text-primary-700 underline" href="/{l}/contact">提交规格清单</a>，我们会按钢级、涂层与交期报价。',
+  es: 'Consulte el <a class="text-primary-700 underline" href="/{l}/products">catálogo de fijaciones</a> o <a class="text-primary-700 underline" href="/{l}/contact">envíe su especificación</a> y cotizaremos grados, recubrimientos y plazo.',
+  fr: 'Consultez le <a class="text-primary-700 underline" href="/{l}/products">catalogue de fixations</a> ou <a class="text-primary-700 underline" href="/{l}/contact">envoyez votre spécification</a> : nous chiffrons nuances, revêtements et délais.',
+  pt: 'Veja o <a class="text-primary-700 underline" href="/{l}/products">catálogo de fixadores</a> ou <a class="text-primary-700 underline" href="/{l}/contact">envie sua especificação</a> e cotamos graus, revestimentos e prazo.',
+  de: 'Im <a class="text-primary-700 underline" href="/{l}/products">Verbindungselemente-Katalog</a> stöbern oder <a class="text-primary-700 underline" href="/{l}/contact">Spezifikation senden</a> – wir kalkulieren Festigkeitsklassen, Beschichtung und Lieferzeit.',
+  ru: 'Смотрите <a class="text-primary-700 underline" href="/{l}/products">каталог крепежа</a> или <a class="text-primary-700 underline" href="/{l}/contact">пришлите спецификацию</a> — рассчитаем классы прочности, покрытие и срок.',
+  ja: '「<a class="text-primary-700 underline" href="/{l}/products">ファスナー製品カタログ</a>」をご覧いただくか、<a class="text-primary-700 underline" href="/{l}/contact">仕様書をお送り</a>ください。強度区分・表面処理・納期でお見積りします。',
+  ar: 'تصفّح <a class="text-primary-700 underline" href="/{l}/products">كتالوج المثبتات</a> أو <a class="text-primary-700 underline" href="/{l}/contact">أرسل مواصفاتك</a> لنقدّم عرضاً للدرجات والطلاء ومدة التسليم.',
+  hi: 'फ़ासनर <a class="text-primary-700 underline" href="/{l}/products">उत्पाद सूची</a> देखें या <a class="text-primary-700 underline" href="/{l}/contact">अपनी विशिष्टता भेजें</a>, हम ग्रेड, कोटिंग और समय-सीमा का कोटेशन देंगे।',
 }
 
 function localizedText(obj: Record<string, string> | undefined, locale: string): string {
@@ -492,7 +492,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
         {/* CTA */}
         <div className="mt-12 bg-primary-50 rounded-xl p-6 md:p-8 text-center">
           <p className="text-lg font-medium text-gray-900 mb-4">{ctaText}</p>
-          <Link href={ctaHref} className="inline-block bg-primary-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-700 transition-colors">
+          <Link href={ctaHref} className="inline-block bg-primary-700 text-white px-8 py-3 rounded-lg font-semibold hover:bg-primary-800 transition-colors">
             {ctaBtn}
           </Link>
         </div>
@@ -579,7 +579,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
                       key={a.slug}
                       className="group block p-4 border border-gray-200 rounded-lg hover:border-primary-300 hover:bg-primary-50 transition-colors"
                     >
-                      <div className="text-sm text-primary-600 font-medium mb-1">{categoryLabel(a.category, locale)}</div>
+                      <div className="text-sm text-primary-700 font-medium mb-1">{categoryLabel(a.category, locale)}</div>
                       {/* P2-4: 锚文本只含文章标题；类目名与日期留在锚外，避免提取成「类目名+标题+日期」粘连文本 */}
                       <Link
                         href={`/${locale}/industry/${cleanSlug(a.slug)}/`}
@@ -604,7 +604,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
             <ol className="space-y-1 text-sm">
               {sources.map((d) => (
                 <li key={d.url} className="flex gap-2">
-                  <span className="text-gray-400 shrink-0">{'·'}</span>
+                  <span className="text-gray-600 shrink-0">{'·'}</span>
                   <a
                     href={d.url}
                     target="_blank"

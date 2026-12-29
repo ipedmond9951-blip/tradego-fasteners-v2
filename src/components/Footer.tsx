@@ -19,34 +19,34 @@ export default function Footer({ locale = 'en' }: FooterProps) {
               <Image src="/brand/logo-mark-white-96.png" alt="TradeGo Fasteners" width={32} height={32} className="h-8 w-8" />
               TradeGo Fasteners
             </h3>
-            <p className="text-gray-400 text-xs md:text-sm mb-0">{pick(orgCopy.description, locale)}</p>
+            <p className="text-gray-300 text-xs md:text-sm mb-0">{pick(orgCopy.description, locale)}</p>
           </div>
           
           {/* Quick Links */}
           <div>
             <h4 className="font-semibold mb-3 text-sm">{t(locale, 'footer.quickLinks')}</h4>
             <div className="space-y-1.5 text-xs md:text-sm">
-              <Link href={`/${locale}/`} className="block text-gray-400 hover:text-white">{t(locale, 'nav.home')}</Link>
-              <Link href={`/${locale}/#products`} className="block text-gray-400 hover:text-white">{t(locale, 'nav.products')}</Link>
-              <Link href={`/${locale}/industry/`} className="block text-gray-400 hover:text-white">{pick(navLabels.industry, locale)}</Link>
-              <Link href={`/${locale}/documents/`} className="block text-gray-400 hover:text-white">{t(locale, 'nav.documents')}</Link>
-              <Link href={`/${locale}/#about`} className="block text-gray-400 hover:text-white">{t(locale, 'nav.about')}</Link>
-              <Link href={`/${locale}/#inquiry`} className="block text-gray-400 hover:text-white">{t(locale, 'nav.contact')}</Link>
+              <Link href={`/${locale}/`} className="block py-1.5 text-gray-300 hover:text-white">{t(locale, 'nav.home')}</Link>
+              <Link href={`/${locale}/#products`} className="block py-1.5 text-gray-300 hover:text-white">{t(locale, 'nav.products')}</Link>
+              <Link href={`/${locale}/industry/`} className="block py-1.5 text-gray-300 hover:text-white">{pick(navLabels.industry, locale)}</Link>
+              <Link href={`/${locale}/documents/`} className="block py-1.5 text-gray-300 hover:text-white">{t(locale, 'nav.documents')}</Link>
+              <Link href={`/${locale}/#about`} className="block py-1.5 text-gray-300 hover:text-white">{t(locale, 'nav.about')}</Link>
+              <Link href={`/${locale}/#inquiry`} className="block py-1.5 text-gray-300 hover:text-white">{t(locale, 'nav.contact')}</Link>
             </div>
           </div>
 
           {/* Contact */}
           <div>
             <h4 className="font-semibold mb-3 text-sm">{t(locale, 'footer.contactUs')}</h4>
-            <div className="space-y-1.5 text-xs md:text-sm text-gray-400">
+            <div className="space-y-1.5 text-xs md:text-sm text-gray-300">
               <p>📍 {t(locale, 'footer.address')}</p>
               <p>📧 {t(locale, 'footer.email')}</p>
               <p>📱 WhatsApp: +86 159 6340 9951</p>
               <div className="mt-2 pt-2 border-t border-gray-700">
-                <p className="text-gray-500 text-xs">🚢 {pick(footerExtra.seaFreight, locale)}</p>
-                <p className="text-gray-500 text-xs">{pick(footerExtra.durban, locale)}</p>
-                <p className="text-gray-500 text-xs">{pick(footerExtra.beira, locale)}</p>
-                <p className="text-gray-500 text-xs">{pick(footerExtra.mombasa, locale)}</p>
+                <p className="text-gray-300 text-xs">🚢 {pick(footerExtra.seaFreight, locale)}</p>
+                <p className="text-gray-300 text-xs">{pick(footerExtra.durban, locale)}</p>
+                <p className="text-gray-300 text-xs">{pick(footerExtra.beira, locale)}</p>
+                <p className="text-gray-300 text-xs">{pick(footerExtra.mombasa, locale)}</p>
               </div>
             </div>
           </div>
@@ -55,17 +55,17 @@ export default function Footer({ locale = 'en' }: FooterProps) {
           <div>
             <h4 className="font-semibold mb-3 text-sm">{pick(footerExtra.standards, locale)}</h4>
             <div className="space-y-1.5 text-xs md:text-sm">
-              <a href="https://www.din.de" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">{pick(footerExtra.dinStandards, locale)}</a>
-              <a href="https://www.iso.org/standard/76502.html" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">ISO 4014 / 4017</a>
-              <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" className="block text-gray-400 hover:text-white">{pick(footerExtra.astmStandards, locale)}</a>
+              <a href="https://www.din.de" target="_blank" rel="noopener noreferrer" className="block py-1.5 text-gray-300 hover:text-white">{pick(footerExtra.dinStandards, locale)}</a>
+              <a href="https://www.iso.org/standard/76502.html" target="_blank" rel="noopener noreferrer" className="block py-1.5 text-gray-300 hover:text-white">ISO 4014 / 4017</a>
+              <a href="https://www.astm.org" target="_blank" rel="noopener noreferrer" className="block py-1.5 text-gray-300 hover:text-white">{pick(footerExtra.astmStandards, locale)}</a>
             </div>
           </div>
         </div>
         
-        <div className="border-t border-gray-700 pt-6 text-center text-gray-500 text-xs md:text-sm">
+        <div className="border-t border-gray-700 pt-6 text-center text-gray-300 text-xs md:text-sm">
           <div className="mb-2">
-            <Link href={`/${locale}/privacy-policy/`} className="hover:text-white mx-2">{pick(footerExtra.privacy, locale)}</Link>
-            <Link href={`/${locale}/terms/`} className="hover:text-white mx-2">{pick(footerExtra.terms, locale)}</Link>
+            <Link href={`/${locale}/privacy-policy/`} className="text-gray-200 hover:text-white mx-2">{pick(footerExtra.privacy, locale)}</Link>
+            <Link href={`/${locale}/terms/`} className="text-gray-200 hover:text-white mx-2">{pick(footerExtra.terms, locale)}</Link>
           </div>
           © {CURRENT_YEAR} TradeGo Fasteners. {t(locale, 'footer.rights')}
         </div>

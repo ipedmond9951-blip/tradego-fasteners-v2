@@ -355,7 +355,7 @@ export default async function StandardPage({ params }: { params: Promise<{ local
 
       <div className="container mx-auto px-4 sm:px-6 py-10 space-y-10">
         <section>
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-5">{c.lines} <span className="text-sm font-normal text-gray-400">{items.length}</span></h2>
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-5">{c.lines} <span className="text-sm font-normal text-gray-600">{items.length}</span></h2>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-5">
             {items.map(p => {
               const name = pick(productNames[p.slug], locale)
@@ -368,7 +368,7 @@ export default async function StandardPage({ params }: { params: Promise<{ local
                   <div className="p-3 md:p-4">
                     <h3 className="font-semibold text-sm md:text-base text-primary-900 group-hover:text-primary-700 line-clamp-2">{name}</h3>
                     <p className="text-xs text-gray-500 mt-1">{p.specs.size}</p>
-                    {cat && <p className="text-[11px] text-gray-400 mt-1">{cat.label[locale] || cat.label.en}</p>}
+                    {cat && <p className="text-[11px] text-gray-600 mt-1">{cat.label[locale] || cat.label.en}</p>}
                   </div>
                 </Link>
               )

@@ -32,17 +32,17 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 
     const variantClasses = {
       primary: `
-        bg-primary-600 text-white
-        hover:bg-primary-700 hover:-translate-y-0.5 hover:shadow-primary
+        bg-primary-700 text-white
+        hover:bg-primary-800 hover:-translate-y-0.5 hover:shadow-primary
         active:bg-primary-800 active:translate-y-0
       `,
       secondary: `
-        bg-transparent text-primary-600 border-2 border-primary-600
+        bg-transparent text-primary-700 border-2 border-primary-600
         hover:bg-primary-50 hover:-translate-y-0.5
         active:bg-primary-100 active:translate-y-0
       `,
       ghost: `
-        bg-transparent text-primary-600 border-none
+        bg-transparent text-primary-700 border-none
         hover:bg-primary-50
         active:bg-primary-100
       `,
@@ -119,19 +119,19 @@ export function ButtonLink({
 
   const variantClasses = {
     primary: `
-      bg-primary-600 text-white
-      hover:bg-primary-700 hover:-translate-y-0.5 hover:shadow-primary
+      bg-primary-700 text-white
+      hover:bg-primary-800 hover:-translate-y-0.5 hover:shadow-primary
       active:bg-primary-800 active:translate-y-0
       focus-visible:ring-primary-600
     `,
     secondary: `
-      bg-transparent text-primary-600 border-2 border-primary-600
+      bg-transparent text-primary-700 border-2 border-primary-600
       hover:bg-primary-50 hover:-translate-y-0.5
       active:bg-primary-100 active:translate-y-0
       focus-visible:ring-primary-600
     `,
     ghost: `
-      bg-transparent text-primary-600 border-none
+      bg-transparent text-primary-700 border-none
       hover:bg-primary-50
       active:bg-primary-100
       focus-visible:ring-primary-600
@@ -189,8 +189,8 @@ export function IconButton({
   `;
 
   const variantClasses = {
-    primary: 'bg-primary-600 text-white hover:bg-primary-700',
-    secondary: 'bg-transparent text-primary-600 border-2 border-primary-600 hover:bg-primary-50',
+    primary: 'bg-primary-700 text-white hover:bg-primary-800',
+    secondary: 'bg-transparent text-primary-700 border-2 border-primary-600 hover:bg-primary-50',
     ghost: 'bg-transparent text-gray-600 hover:bg-gray-100 hover:text-gray-900',
   };
 

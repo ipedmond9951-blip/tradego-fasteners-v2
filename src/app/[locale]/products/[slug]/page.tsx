@@ -314,7 +314,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             <ul className="grid sm:grid-cols-2 gap-2">
               {product.features.map(f => (
                 <li key={f} className="flex items-start gap-2 text-gray-700">
-                  <span className="mt-1 text-primary-600">✓</span>
+                  <span className="mt-1 text-primary-700">✓</span>
                   <span>{phrase(f, locale)}</span>
                 </li>
               ))}

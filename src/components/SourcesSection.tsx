@@ -77,12 +77,12 @@ export default function SourcesSection({ locale = 'en' }: SourcesSectionProps) {
             >
               <div className="flex items-start gap-3">
                 <div className="flex-shrink-0 w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center group-hover:bg-primary-600 transition-colors">
-                  <svg className="w-5 h-5 text-primary-600 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-5 h-5 text-primary-700 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                   </svg>
                 </div>
                 <div className="flex-1 min-w-0">
-                  <h3 className="font-semibold text-gray-900 text-sm mb-1 group-hover:text-primary-600 transition-colors">
+                  <h3 className="font-semibold text-gray-900 text-sm mb-1 group-hover:text-primary-700 transition-colors">
                     {isZh ? source.nameZh : source.name}
                   </h3>
                   <p className="text-xs text-gray-500">
@@ -90,7 +90,7 @@ export default function SourcesSection({ locale = 'en' }: SourcesSectionProps) {
                   </p>
                 </div>
               </div>
-              <div className="mt-3 flex items-center text-xs text-primary-600 opacity-0 group-hover:opacity-100 transition-opacity">
+              <div className="mt-3 flex items-center text-xs text-primary-700 opacity-0 group-hover:opacity-100 transition-opacity">
                 <span>{pick(sourcesCopy.visit, locale)}</span>
                 <svg className="w-3 h-3 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />

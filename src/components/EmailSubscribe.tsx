@@ -95,7 +95,7 @@ export default function EmailSubscribe({ locale }: EmailSubscribeProps) {
         {/* Close button */}
         <button
           onClick={() => setIsVisible(false)}
-          className="absolute top-2 right-2 text-gray-400 hover:text-gray-600 p-2"
+          className="absolute top-2 right-2 text-gray-600 hover:text-gray-600 p-2"
           aria-label="Close"
         >
           <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -137,7 +137,7 @@ export default function EmailSubscribe({ locale }: EmailSubscribeProps) {
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold py-3 px-4 rounded-lg transition-colors disabled:opacity-50"
+                className="w-full bg-primary-700 hover:bg-primary-800 text-white font-semibold py-3 px-4 rounded-lg transition-colors disabled:opacity-50"
               >
                 {status === 'loading' ? content.loading : content.button}
               </button>

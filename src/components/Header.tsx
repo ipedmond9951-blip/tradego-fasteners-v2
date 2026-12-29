@@ -1,7 +1,6 @@
 'use client'
 
 import { useState } from 'react'
-import Image from 'next/image'
 import { type Locale, t } from '@/i18n'
 import LanguageSwitcher from './LanguageSwitcher'
 import CurrencySwitcher from './CurrencySwitcher'
@@ -40,8 +39,12 @@ export default function Header({ locale = 'en' }: HeaderProps) {
       <nav className="container mx-auto px-4">
         <div className="flex justify-between items-center h-14 md:h-16">
           <a href={`/${locale}/`} className="flex items-center flex-shrink-0">
-            <Image
-              src="/brand/logo-mark-96.png"
+            {/* 用 64/96 两个档位，避免 96px 原图缩到 28px 白扛字节（Lighthouse uses-responsive-images） */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/brand/logo-mark-64.png"
+              srcSet="/brand/logo-mark-64.png 64w, /brand/logo-mark-96.png 96w"
+              sizes="(max-width: 768px) 28px, 36px"
               alt="TradeGo Fasteners"
               width={28}
               height={28}
@@ -127,7 +130,7 @@ export default function Header({ locale = 'en' }: HeaderProps) {
                   ) : (
                     // Item with children only: render parent as label, then children
                     <>
-                      <p className="px-4 py-2 text-xs font-semibold text-gray-400 uppercase tracking-wider">{item.label}</p>
+                      <p className="px-4 py-2 text-xs font-semibold text-gray-600 uppercase tracking-wider">{item.label}</p>
                       {item.children && item.children.map((child) => (
                         <a key={child.href} href={child.href + (child.anchor ? `#${child.anchor}` : '')} onClick={() => setMenuOpen(false)} className="block pl-8 pr-4 py-3 min-h-[44px] text-gray-700 hover:text-primary-700 text-sm">
                           {child.icon && <span className="mr-2">{child.icon}</span>}

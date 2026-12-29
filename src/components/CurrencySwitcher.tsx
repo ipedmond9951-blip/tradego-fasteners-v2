@@ -56,7 +56,7 @@ export default function CurrencySwitcher() {
         <div className="absolute right-0 top-full mt-1 w-48 bg-white border border-gray-200 rounded-lg shadow-lg z-50 py-1 max-h-72 overflow-y-auto text-sm">
           {allCurrencyGroups.map((group) => (
             <div key={group.label}>
-              <div className="px-3 py-1 text-xs font-semibold text-gray-400 uppercase sticky top-0 bg-gray-50">
+              <div className="px-3 py-1 text-xs font-semibold text-gray-600 uppercase sticky top-0 bg-gray-50">
                 {group.label}
               </div>
               {group.currencies.map((c) => (

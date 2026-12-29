@@ -227,7 +227,7 @@ export default function VideoSection({ locale }: VideoSectionProps) {
               }}
               className={`px-4 py-2 rounded-full font-medium text-sm transition-all ${
                 activeVideo === video.id
-                  ? 'bg-primary-600 text-white shadow-md'
+                  ? 'bg-primary-700 text-white shadow-md'
                   : 'bg-white text-gray-600 hover:bg-gray-100 border border-gray-200'
               }`}
             >
@@ -272,8 +272,8 @@ export default function VideoSection({ locale }: VideoSectionProps) {
                   className="object-cover -z-10"
                 />
                 <div className="text-center">
-                  <button className="w-20 h-20 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-xl transition-all hover:scale-105 mb-4">
-                    <svg className="w-8 h-8 text-primary-600 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                  <button type="button" aria-label="Play video" className="w-20 h-20 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-xl transition-all hover:scale-105 mb-4">
+                    <svg className="w-8 h-8 text-primary-700 ml-1" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M8 5v14l11-7z"/>
                     </svg>
                   </button>

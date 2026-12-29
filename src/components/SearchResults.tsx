@@ -69,7 +69,7 @@ function ResultCard({ entry, locale, query }: { entry: SearchEntry; locale: Loca
             <Highlighted text={entry.metaDescription} query={query} />
           </p>
         )}
-        {badge && <span className="text-xs text-gray-400">{badge}</span>}
+        {badge && <span className="text-xs text-gray-600">{badge}</span>}
       </div>
     </Link>
   )
@@ -139,7 +139,7 @@ export default function SearchResults({ locale }: SearchResultsProps) {
             aria-label={t(locale, 'search.placeholder')}
             autoComplete="off"
             enterKeyHint="search"
-            className="min-w-0 flex-1 bg-transparent px-3 py-2 text-base text-gray-900 outline-none placeholder:text-gray-400"
+            className="min-w-0 flex-1 bg-transparent px-3 py-2 text-base text-gray-900 outline-none placeholder:text-gray-600"
           />
           <button
             type="submit"

@@ -232,7 +232,7 @@ export default function TestimonialsSection({ locale = 'en' }: TestimonialsSecti
                     <span key={j} className="text-yellow-400 text-lg">★</span>
                   ))}
                 </div>
-                <span className="text-xs text-gray-400 font-medium">{pick(badgeCopy.b2b, locale)}</span>
+                <span className="text-xs text-gray-600 font-medium">{pick(badgeCopy.b2b, locale)}</span>
               </div>
               
               {/* Project Context Badge */}
@@ -261,7 +261,7 @@ export default function TestimonialsSection({ locale = 'en' }: TestimonialsSecti
               <div className="border-t border-gray-100 pt-4">
                 <p className="font-semibold text-gray-900 text-sm md:text-base">{lc?.author ?? item.author}</p>
                 <p className="text-primary-700 text-xs md:text-sm font-medium">{item.company}</p>
-                <p className="text-gray-400 text-xs">{item.location}</p>
+                <p className="text-gray-600 text-xs">{item.location}</p>
               </div>
             </div>
             )
@@ -269,7 +269,7 @@ export default function TestimonialsSection({ locale = 'en' }: TestimonialsSecti
         </div>
         
         {/* Schema.org markup notice for SEO */}
-        <p className="text-center text-xs text-gray-400 mt-8">
+        <p className="text-center text-xs text-gray-600 mt-8">
           {t(locale, 'testimonials.disclaimer')}
         </p>
       </div>

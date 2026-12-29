@@ -50,7 +50,7 @@ export default function LatestArticles({ locale, limit = 6 }: LatestArticlesProp
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                   {article.category && (
-                    <span className="absolute top-3 left-3 bg-primary-600 text-white text-xs font-medium px-2.5 py-1 rounded-full">
+                    <span className="absolute top-3 left-3 bg-primary-700 text-white text-xs font-medium px-2.5 py-1 rounded-full">
                       {categoryLabel(article.category, locale)}
                     </span>
                   )}
@@ -62,13 +62,13 @@ export default function LatestArticles({ locale, limit = 6 }: LatestArticlesProp
                     <span>·</span>
                     <span>{article.readTime} min read</span>
                   </div>
-                  <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-primary-600 transition-colors line-clamp-2">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2 group-hover:text-primary-700 transition-colors line-clamp-2">
                     {title}
                   </h3>
                   <p className="text-gray-600 text-sm line-clamp-2 mb-3">
                     {desc}
                   </p>
-                  <span className="text-primary-600 text-sm font-medium group-hover:underline">
+                  <span className="text-primary-700 text-sm font-medium group-hover:underline">
                     {readMore}
                   </span>
                 </div>
@@ -80,7 +80,7 @@ export default function LatestArticles({ locale, limit = 6 }: LatestArticlesProp
         <div className="text-center mt-10">
           <Link
             href={`/${locale}/industry/`}
-            className="inline-flex items-center gap-2 px-6 py-3 border border-primary-600 text-primary-600 rounded-lg font-medium hover:bg-primary-50 transition-colors"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-primary-600 text-primary-700 rounded-lg font-medium hover:bg-primary-50 transition-colors"
           >
             {viewAll}
             <span>→</span>

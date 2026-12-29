@@ -79,7 +79,7 @@ export function GeoPromotion() {
     return (
       <div className="bg-primary-50 border border-primary-200 rounded-lg p-4 mb-6">
         {promo && <p className="text-primary-800 font-medium">🎉 {promo}</p>}
-        {ship && <p className="text-primary-600 text-sm mt-1">🚢 {ship}</p>}
+        {ship && <p className="text-primary-700 text-sm mt-1">🚢 {ship}</p>}
       </div>
     )
   }
@@ -96,7 +96,7 @@ export function GeoPromotion() {
     return (
       <div className="bg-primary-50 border border-primary-200 rounded-lg p-4 mb-6">
         {defaultPromo && <p className="text-primary-800 font-medium">🎉 {defaultPromo}</p>}
-        {defaultShipping && <p className="text-primary-600 text-sm mt-1">🚢 {defaultShipping}</p>}
+        {defaultShipping && <p className="text-primary-700 text-sm mt-1">🚢 {defaultShipping}</p>}
       </div>
     )
   }
@@ -104,8 +104,8 @@ export function GeoPromotion() {
   return (
     <div className="bg-primary-50 border border-primary-200 rounded-lg p-4 mb-6">
       {content.promotion && <p className="text-primary-800 font-medium">🎉 {content.promotion}</p>}
-      {content.shipping && <p className="text-primary-600 text-sm mt-1">🚢 {content.shipping}</p>}
-      {content.payment && <p className="text-primary-600 text-sm mt-1">💳 {content.payment}</p>}
+      {content.shipping && <p className="text-primary-700 text-sm mt-1">🚢 {content.shipping}</p>}
+      {content.payment && <p className="text-primary-700 text-sm mt-1">💳 {content.payment}</p>}
     </div>
   )
 }

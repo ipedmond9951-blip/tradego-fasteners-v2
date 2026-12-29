@@ -103,7 +103,7 @@ const channels: Channel[] = [
     href: 'https://vk.com/club243755689',
     bg: 'hover:bg-sky-600',
     ring: 'border-sky-200',
-    iconWrap: 'bg-[#0077FF] text-white group-hover:bg-white/25',
+    iconWrap: 'bg-[#0057B8] text-white group-hover:bg-white/25',
     icon: (
       <span className="text-[14px] font-extrabold leading-none tracking-tight">VK</span>
     ),
@@ -179,7 +179,6 @@ export default function SocialLinksSection({ locale = 'en' }: SocialLinksSection
               href={ch.href}
               target="_blank"
               rel="noopener noreferrer me"
-              aria-label={`${ch.brand} — ${c.cta}`}
               title={`${ch.brand} ${ch.handle}`}
               onClick={() => trackGA4Event('click_social', { event_category: 'outbound', platform: ch.key, locale })}
               className={`group flex flex-col items-center justify-center gap-2 rounded-xl border ${ch.ring} bg-white px-3 py-4 text-center transition-colors duration-200 text-gray-800 ${ch.bg} hover:text-white focus:outline-none focus:ring-2 focus:ring-primary-500`}

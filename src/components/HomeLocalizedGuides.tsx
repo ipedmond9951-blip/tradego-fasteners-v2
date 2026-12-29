@@ -45,7 +45,7 @@ function card(slug: string, locale: string, more: string) {
     >
       <h3 className="font-semibold text-primary-900 mb-2 leading-snug">{title}</h3>
       <p className="text-sm text-gray-600 mb-3 leading-relaxed">{desc}…</p>
-      <span className="text-sm text-primary-600">{more} →</span>
+      <span className="text-sm text-primary-700">{more} →</span>
     </Link>
   )
 }

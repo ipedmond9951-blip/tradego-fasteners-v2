@@ -42,8 +42,8 @@ export function Badge({
       ? 'border border-error-500 text-error-500 bg-transparent'
       : 'bg-error-100 text-error-600',
     info: outline
-      ? 'border border-primary-600 text-primary-600 bg-transparent'
-      : 'bg-info-100 text-primary-600',
+      ? 'border border-primary-600 text-primary-700 bg-transparent'
+      : 'bg-info-100 text-primary-700',
     neutral: outline
       ? 'border border-gray-300 text-gray-600 bg-transparent'
       : 'bg-gray-100 text-gray-600',

@@ -82,7 +82,7 @@ export default function InquiryForm({ locale = 'en' }: InquiryFormProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackConversion('click_whatsapp', { event_category: 'engagement', event_label: 'inquiry_fallback_button', locale: locale })}
-                className="flex-1 bg-green-600 text-white py-2.5 md:py-3 rounded-lg font-bold hover:bg-green-500 transition-colors text-sm md:text-base"
+                className="flex-1 bg-green-700 text-white py-2.5 md:py-3 rounded-lg font-bold hover:bg-green-600 transition-colors text-sm md:text-base"
               >
                 💬 {t(locale, 'inquiry.whatsapp')}
               </a>
@@ -186,9 +186,8 @@ export default function InquiryForm({ locale = 'en' }: InquiryFormProps) {
               href="https://wa.me/8615963409951"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Contact via WhatsApp for quick response"
               onClick={() => trackConversion('click_whatsapp', { event_category: 'engagement', event_label: 'inquiry_form_button', locale: locale })}
-              className="flex-1 bg-green-600 text-white py-2.5 md:py-3 rounded-lg font-bold hover:bg-green-500 transition-colors text-center text-sm md:text-base"
+              className="flex-1 bg-green-700 text-white py-2.5 md:py-3 rounded-lg font-bold hover:bg-green-600 transition-colors text-center text-sm md:text-base"
             >
               💬 {t(locale, 'inquiry.whatsapp')}
             </a>

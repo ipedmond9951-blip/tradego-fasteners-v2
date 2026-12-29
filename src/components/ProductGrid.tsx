@@ -42,7 +42,7 @@ export default function ProductGrid({ locale = 'en' }: ProductGridProps) {
             width={600}
             height={450}
             className="w-full h-full object-cover"
-            sizes={big ? '(max-width: 768px) 96vw, 50vw' : '(max-width: 640px) 46vw, (max-width: 1024px) 46vw, 22vw'}
+            sizes={big ? '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 22vw' : '(max-width: 640px) 46vw, (max-width: 1024px) 46vw, 22vw'}
           />
         </a>
 
@@ -87,7 +87,7 @@ export default function ProductGrid({ locale = 'en' }: ProductGridProps) {
               className="rounded-full border border-gray-200 bg-white px-3.5 py-1.5 text-xs md:text-sm font-medium text-gray-700 hover:border-primary-600 hover:text-primary-700 transition-colors"
             >
               {cat.label[locale] || cat.label.en}
-              <span className="ml-1 text-gray-400">{cat.slugs.length}</span>
+              <span className="ml-1 text-gray-600">{cat.slugs.length}</span>
             </a>
           ))}
         </div>
@@ -100,7 +100,7 @@ export default function ProductGrid({ locale = 'en' }: ProductGridProps) {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6 mb-14">
           {featured.map(p => p && (
             <div key={p.slug} className="relative">
-              <span className="absolute z-10 left-3 top-3 rounded-full bg-amber-500 text-white text-[11px] font-semibold px-2.5 py-1 shadow">
+              <span className="absolute z-10 left-3 top-3 rounded-full bg-amber-500 text-primary-900 text-[11px] font-semibold px-2.5 py-1 shadow">
                 {h.tag}
               </span>
               {renderCard(p, true)}
@@ -120,7 +120,7 @@ export default function ProductGrid({ locale = 'en' }: ProductGridProps) {
                 <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-gray-200 pb-2 mb-5">
                   <h4 className="text-lg md:text-xl font-bold text-gray-900">
                     {cat.label[locale] || cat.label.en}
-                    <span className="ml-2 text-sm font-normal text-gray-400">{items.length}</span>
+                    <span className="ml-2 text-sm font-normal text-gray-600">{items.length}</span>
                   </h4>
                   <p className="text-gray-500 text-xs md:text-sm max-w-xl">{cat.blurb[locale] || cat.blurb.en}</p>
                 </div>
