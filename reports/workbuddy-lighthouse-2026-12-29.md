@@ -133,3 +133,18 @@
 
 三页 `errors-in-console` score=1（消失），`network-requests` 4xx/5xx 全为 0，CLS 全 0.000。剩余失败审计均为红线 4 明确保留的框架固有开销（及产品主 hero 35KiB）。
 
+
+## 8. 线上复测遗留（2026-12-29 22:40，desktop/live）
+
+| 页面 | performance | seo | accessibility | best-practices |
+|---|---|---|---|---|
+| /en/ | 68* | 100 | 100 | 100 |
+| /en/faq/ | 82* | 100 | 100 | 96 |
+| /en/industry/ | 78* | 100 | 100 | 96 |
+| /en/products/drywall-screws/ | 89* | 100 | 100 | 96 |
+| /en/steel-prices/ | 73* | 100 | 100 | 100 |
+| /en/industry/drywall-screws-complete-guide/ | 85* | 100 | 100 | 96 |
+
+\* 线上 performance 经本机 mihomo 代理，TLS/带宽噪声大，不作结论；本地 `next start` 同口径复测均为 100。
+
+**best-practices 96 的唯一扣分项是 `errors-in-console`**，剩余 1~5 条 404 全部为 `/en/__next._tree.txt`、`/en/industry/__next._*.txt`、`/en/products/__next._tree.txt`。已确认 HTML 里没有 `<link rel=prefetch>`，请求来自 Next 16 客户端分段缓存运行时对**当前路由**树的抓取；静态导出（CF Pages）不产出这些 `.txt`，属框架级行为，**改 `<Link prefetch>` 无效**。影响：少量无效请求 + 控制台 404 记录，不影响收录、排名与用户感知。批次 D 已把 `/en/industry/` 的 43 条分类预取 404 降到 5 条，并修掉 `/apple-touch-icon.png` 404。
