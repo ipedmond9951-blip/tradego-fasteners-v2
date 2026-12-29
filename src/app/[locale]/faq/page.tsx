@@ -108,7 +108,7 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
 
       <div className="container mx-auto px-4 sm:px-6 max-w-3xl">
         <nav className="text-xs text-gray-500 mb-6">
-          <Link href={`/${loc}/`} className="hover:text-primary-700">Home</Link>
+          <Link href={`/${loc}/`} className="text-gray-600 hover:text-primary-700">Home</Link>
           <span className="mx-2">/</span>
           <span className="text-gray-700">FAQ</span>
         </nav>
@@ -129,10 +129,10 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
         </div>
 
         <div className="mt-10 flex flex-wrap gap-3 text-sm">
-          <Link href={`/${loc}/industry/`} className="px-4 py-2 rounded-lg border border-gray-200 hover:border-primary-600 hover:text-primary-700">
+          <Link href={`/${loc}/industry/`} className="px-4 py-2 rounded-lg border border-gray-200 text-primary-700 hover:border-primary-600 hover:text-primary-800">
             {links.industry}
           </Link>
-          <Link href={`/${loc}/products/`} className="px-4 py-2 rounded-lg border border-gray-200 hover:border-primary-600 hover:text-primary-700">
+          <Link href={`/${loc}/products/`} className="px-4 py-2 rounded-lg border border-gray-200 text-primary-700 hover:border-primary-600 hover:text-primary-800">
             {links.products}
           </Link>
         </div>

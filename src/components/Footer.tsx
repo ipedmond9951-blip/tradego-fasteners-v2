@@ -15,16 +15,16 @@ export default function Footer({ locale = 'en' }: FooterProps) {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-8">
           {/* Company */}
           <div className="col-span-2 lg:col-span-1">
-            <h3 className="text-lg md:text-xl font-bold mb-3 flex items-center gap-2">
+            <h2 className="text-lg md:text-xl font-bold mb-3 flex items-center gap-2">
               <Image src="/brand/logo-mark-white-96.png" alt="TradeGo Fasteners" width={32} height={32} className="h-8 w-8" />
               TradeGo Fasteners
-            </h3>
+            </h2>
             <p className="text-gray-300 text-xs md:text-sm mb-0">{pick(orgCopy.description, locale)}</p>
           </div>
           
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold mb-3 text-sm">{t(locale, 'footer.quickLinks')}</h4>
+            <h3 className="font-semibold mb-3 text-sm">{t(locale, 'footer.quickLinks')}</h3>
             <div className="space-y-1.5 text-xs md:text-sm">
               <Link href={`/${locale}/`} className="block py-1.5 text-gray-300 hover:text-white">{t(locale, 'nav.home')}</Link>
               <Link href={`/${locale}/#products`} className="block py-1.5 text-gray-300 hover:text-white">{t(locale, 'nav.products')}</Link>
@@ -37,7 +37,7 @@ export default function Footer({ locale = 'en' }: FooterProps) {
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold mb-3 text-sm">{t(locale, 'footer.contactUs')}</h4>
+            <h3 className="font-semibold mb-3 text-sm">{t(locale, 'footer.contactUs')}</h3>
             <div className="space-y-1.5 text-xs md:text-sm text-gray-300">
               <p>📍 {t(locale, 'footer.address')}</p>
               <p>📧 {t(locale, 'footer.email')}</p>
@@ -53,7 +53,7 @@ export default function Footer({ locale = 'en' }: FooterProps) {
 
           {/* Standards */}
           <div>
-            <h4 className="font-semibold mb-3 text-sm">{pick(footerExtra.standards, locale)}</h4>
+            <h3 className="font-semibold mb-3 text-sm">{pick(footerExtra.standards, locale)}</h3>
             <div className="space-y-1.5 text-xs md:text-sm">
               <a href="https://www.din.de" target="_blank" rel="noopener noreferrer" className="block py-1.5 text-gray-300 hover:text-white">{pick(footerExtra.dinStandards, locale)}</a>
               <a href="https://www.iso.org/standard/76502.html" target="_blank" rel="noopener noreferrer" className="block py-1.5 text-gray-300 hover:text-white">ISO 4014 / 4017</a>

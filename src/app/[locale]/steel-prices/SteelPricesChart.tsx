@@ -75,14 +75,16 @@ export default function SteelPricesChart({ locale, messages: m }: Props) {
   }, [m.loadFailed])
 
   if (loading) {
+    // 骨架高度与数据到位后的布局严格一致（8 张 156px 价格卡 + 460px 图表区），避免 fetch 后整体下移产生 CLS
     return (
-      <div className="bg-white rounded-lg shadow p-6 mb-8 animate-pulse">
-        <div className="h-8 bg-gray-200 rounded w-64 mb-6"></div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {[...Array(4)].map((_, i) => (
-            <div key={i} className="h-32 bg-gray-200 rounded"></div>
+      <div className="animate-pulse">
+        <div className="h-5 w-64 bg-gray-200 rounded mb-4"></div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+          {[...Array(8)].map((_, i) => (
+            <div key={i} className="h-[156px] bg-gray-200 rounded"></div>
           ))}
         </div>
+        <div className="h-[460px] bg-gray-200 rounded-lg mb-8"></div>
       </div>
     )
   }
@@ -91,7 +93,7 @@ export default function SteelPricesChart({ locale, messages: m }: Props) {
     return (
       <div className="bg-red-50 border border-red-200 rounded-lg p-6 mb-8">
         <h2 className="text-red-800 font-semibold">{m.error}</h2>
-        <p className="text-red-600">{error}</p>
+        <p className="text-red-700">{error}</p>
       </div>
     )
   }
@@ -111,7 +113,7 @@ export default function SteelPricesChart({ locale, messages: m }: Props) {
               <span className="text-sm font-medium text-gray-500">{item.symbol}</span>
               <span
                 className={`text-sm font-medium ${
-                  item.change >= 0 ? 'text-green-600' : 'text-red-600'
+                  item.change >= 0 ? 'text-green-700' : 'text-red-700'
                 }`}
               >
                 {item.change >= 0 ? '↑' : '↓'} {Math.abs(item.changePercent).toFixed(2)}%
@@ -182,14 +184,14 @@ export default function SteelPricesChart({ locale, messages: m }: Props) {
                   </td>
                   <td
                     className={`py-4 text-right ${
-                      item.change >= 0 ? 'text-green-600' : 'text-red-600'
+                      item.change >= 0 ? 'text-green-700' : 'text-red-700'
                     }`}
                   >
                     {item.change >= 0 ? '+' : ''}{item.change}
                   </td>
                   <td
                     className={`py-4 text-right ${
-                      item.changePercent >= 0 ? 'text-green-600' : 'text-red-600'
+                      item.changePercent >= 0 ? 'text-green-700' : 'text-red-700'
                     }`}
                   >
                     {item.changePercent >= 0 ? '+' : ''}{item.changePercent}%

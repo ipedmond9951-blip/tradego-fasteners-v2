@@ -901,3 +901,115 @@ export const imgVariants: Record<string, number[]> = {
     600
   ]
 }
+
+// 文章列表封面：public/images/opt/cover/ 400/480/800 (16:9)
+export const coverVariants: Record<string, number[]> = {
+  "/images/articles/africa-construction-1.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/africa-hardware-1.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/africa-industrial-1.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/africa-logistics-1.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/africa-port-1.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/africa-steel-1.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/african-ftz-fastener-import-procedures.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/china-africa-shipping-containers.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/china-fastener-exports-2026.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/china-zimbabwe-fastener-shipping-container-guide.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/er70s-6-mig-wire-sourcing-guide.webp": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/eu-de-minimis-fastener-2026.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/fastener-applications-construction-solar-telecom.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/fastener-warehouse-management-best-practices.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/saudi-2027-budget-fastener-demand-2026.jpg": [
+    400,
+    480,
+    800
+  ],
+  "/images/articles/south-africa-fastener-anti-dumping-2026.jpg": [
+    400,
+    480,
+    800
+  ]
+}
+
+// 产品详情页相关缩略图：public/images/opt/thumb/ 64/128
+export const thumbVariants: Record<string, number[]> = {
+  "/images/products/coach-screws.webp": [
+    64,
+    128
+  ],
+  "/images/products/concrete-screws.jpg": [
+    64,
+    128
+  ],
+  "/images/products/machine-screws.jpg": [
+    64,
+    128
+  ],
+  "/images/products/self-drilling-screws-1.webp": [
+    64,
+    128
+  ],
+  "/images/products/self-tapping-screws.jpg": [
+    64,
+    128
+  ],
+  "/images/products/timber-screws.jpg": [
+    64,
+    128
+  ]
+}
