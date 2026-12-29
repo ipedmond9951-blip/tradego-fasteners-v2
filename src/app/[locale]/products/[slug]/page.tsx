@@ -13,6 +13,7 @@ import { productGuides, productExtraGuides } from '@/lib/productGuides'
 import { siblingsOf, categoryOf } from '@/lib/productCategories'
 import ProductBuyingNotes from '@/components/ProductBuyingNotes'
 import QuoteForm from '@/components/QuoteForm'
+import ResponsiveImg from '@/components/ResponsiveImg'
 import { productAsideCopy, navLabels } from '@/lib/uiCopy'
 import { specSheetFor, specSheetCopy } from '@/lib/specSheets'
 import { googleCategory } from '@/lib/gCategory'
@@ -217,9 +218,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       {/* 面包屑 */}
       <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100">
         <div className="container mx-auto px-4 sm:px-6 py-3 text-sm text-gray-500 flex flex-wrap items-center gap-1">
-          <Link href={`/${locale}/`} className="hover:text-primary-700">{pick(navLabels.home, locale)}</Link>
+          <Link href={`/${locale}/`} className="text-gray-600 hover:text-primary-700">{pick(navLabels.home, locale)}</Link>
           <span>/</span>
-          <Link href={`/${locale}/products/`} className="hover:text-primary-700">{pick(navLabels.products, locale)}</Link>
+          <Link href={`/${locale}/products/`} className="text-gray-600 hover:text-primary-700">{pick(navLabels.products, locale)}</Link>
           <span>/</span>
           <span className="text-gray-800 font-medium">{name}</span>
         </div>
@@ -407,7 +408,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
               {related.map(r => (
                 <li key={r.slug} className="flex items-center gap-3">
                   <div className="relative w-14 h-14 rounded-lg overflow-hidden bg-gray-100 shrink-0">
-                    <Image src={r.image} alt={pick(productNames[r.slug], locale)} width={56} height={56} sizes="56px" className="w-full h-full object-cover" loading="lazy" />
+                    <ResponsiveImg src={r.image} alt="" width={56} height={56} sizes="56px" group="thumb" className="w-full h-full object-cover" />
                   </div>
                   <Link
                     href={`/${locale}/products/${r.slug}/`}

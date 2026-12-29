@@ -254,13 +254,13 @@ function renderSection(section: ArticleSection, locale: string) {
     <section key={section.id} className="mb-8" id={section.id}>
       <h2 className="text-2xl font-bold text-gray-900 mb-4">{localizedText(section.heading, locale)}</h2>
       {isFaqSection && (
-        <p className="text-gray-700 mb-4 leading-relaxed" dangerouslySetInnerHTML={{ __html: withTrailingSlash((FAQ_INTRO[locale] || FAQ_INTRO.en).replace(/\{l\}/g, locale)) }} />
+        <p className="article-body text-gray-700 mb-4 leading-relaxed" dangerouslySetInnerHTML={{ __html: withTrailingSlash((FAQ_INTRO[locale] || FAQ_INTRO.en).replace(/\{l\}/g, locale)) }} />
       )}
       {isFaqSection && faqBodyHtml && (
-        <div className="text-gray-700 mb-4 leading-relaxed" dangerouslySetInnerHTML={{ __html: withTrailingSlash(faqBodyHtml) }} />
+        <div className="article-body text-gray-700 mb-4 leading-relaxed" dangerouslySetInnerHTML={{ __html: withTrailingSlash(faqBodyHtml) }} />
       )}
       {!isFaqSection && section.body && (
-        <p className="text-gray-700 mb-4 leading-relaxed" dangerouslySetInnerHTML={{ __html: withTrailingSlash(localizedText(section.body, locale)) }} />
+        <div className="article-body text-gray-700 mb-4 leading-relaxed" dangerouslySetInnerHTML={{ __html: withTrailingSlash(localizedText(section.body, locale)) }} />
       )}
       {table && Array.isArray(table.headers) && Array.isArray(table.rows) && (
         <div className="overflow-x-auto mb-4">
@@ -456,7 +456,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
           <Link href={`/${locale}/industry/`} className="inline-flex items-center gap-1 text-primary-200 hover:text-white text-sm mb-6 transition-colors">
             ← {pick(backToArticles, locale)}
           </Link>
-          <span className="inline-block bg-primary-500 text-white text-xs font-semibold px-3 py-1 rounded-full mb-4">{categoryLabel(article.category, locale)}</span>
+          <span className="inline-block bg-primary-700 text-white text-xs font-semibold px-3 py-1 rounded-full mb-4">{categoryLabel(article.category, locale)}</span>
           <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">{title}</h1>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-primary-200">
             <span>

@@ -219,6 +219,13 @@
   }
 }
 
+/* Article body links: visible underline + one-shade darker blue for contrast */
+.article-body a {
+  color: #1E5F8B;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* ========== KEYFRAME ANIMATIONS ========== */
 
 @keyframes spin {
