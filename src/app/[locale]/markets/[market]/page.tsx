@@ -1,3 +1,4 @@
+import { exportCopy } from '@/lib/exportCopy'
 import type { Metadata } from 'next'
 import { OG_IMAGE } from '@/lib/og'
 import { clampDescription, visWidth, ogLocaleOf } from '@/lib/seo'
@@ -41,18 +42,6 @@ const marketTitlesShort: Record<string, string> = {
   hi: '{c} के लिए फ़ासनर थोक | TradeGo',
 }
 
-const marketDescriptions: Record<string, string> = {
-  en: 'Wholesale fasteners for {c}: structural bolts, roofing screws, anchors, screws and waterproofing. made to SABS 1195 / DIN / ISO, FOB/CIF quotes with port and document guidance.',
-  zh: '{c}市场紧固件批发：结构螺栓、屋面钉、锚栓、螺丝与防水材料，按 SABS 1195 / DIN / ISO 规格生产，FOB/CIF 报价，含港口与单证说明。',
-  es: 'Fijaciones al por mayor para {c}: pernos estructurales, tornillos de tejado, anclajes, tornillos e impermeabilización. Producción según SABS 1195 / DIN / ISO, cotización FOB/CIF con guía de puertos y documentos.',
-  fr: 'Visserie en gros pour {c} : boulons de structure, vis de toiture, ancrages, vis et étanchéité. Production selon SABS 1195 / DIN / ISO, devis FOB/CIF avec guide des ports et documents.',
-  pt: 'Fixadores por atacado para {c}: parafusos estruturais, parafusos de telhado, chumbadores, parafusos e impermeabilização. Producción según SABS 1195 / DIN / ISO, cotação FOB/CIF com guia de portos e documentos.',
-  ar: 'مواد تثبيت بالجملة إلى {c}: براغي إنشائية وبراغي أسقف ومراسي وبراغي ومواد عزل مائي. وفق SABS 1195 / DIN / ISO، عرض FOB/CIF مع دليل الموانئ والمستندات.',
-  ru: 'Крепёж оптом — {c}: конструкционные болты, кровельные саморезы, анкеры, саморезы и гидроизоляция. Поставки по SABS 1195 / DIN / ISO, цены FOB/CIF с данными по портам и документам.',
-  ja: '{c}向けファスナー卸：構造用ボルト、屋根用ビス、アンカー、ビス、防水資材。SABS 1195 / DIN / ISO 規格で製造、港と書類の案内付きのFOB/CIF見積。',
-  de: 'Verbindungselemente im Großhandel für {c}: Konstruktionsbolzen, Dachschrauben, Anker, Schrauben und Abdichtung. gefertigt nach SABS 1195 / DIN / ISO, FOB/CIF-Angebot mit Hafen- und Dokumentenberatung.',
-  hi: '{c} के लिए थोक फ़ासनर: स्ट्रक्चरल बोल्ट, रूफिंग स्क्रू, एंकर, स्क्रू और वॉटरप्रूफिंग। SABS 1195 / DIN / ISO मानक पर निर्मित, बंदरगाह और दस्तावेज़ मार्गदर्शन के साथ FOB/CIF कोटेशन।',
-}
 
 // 津巴布韦已有独立落地页（/zimbabwe-fasteners-wholesale），此处不重复生成，避免自我竞争
 const EXCLUDED = ['zimbabwe']
@@ -74,7 +63,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const title = visWidth(rawTitle) > 60
     ? (marketTitlesShort[locale] || marketTitlesShort.en).replace('{c}', country)
     : rawTitle
-  const description = clampDescription((marketDescriptions[locale] || marketDescriptions.en).replace('{c}', country))
+  const description = clampDescription(country + ' — ' + exportCopy[locale].manufacturing)
   const canonical = `${SITE_URL}/${locale}/markets/${market}/`
 
   return {
@@ -96,7 +85,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 type Copy = {
   home: string; markets: string; portsLabel: string; docsLabel: string; linesLabel: string
-  faqLabel: string; cta: string; allMarkets: string; sub: string; h1: string; seeAll: string
+  faqLabel: string; cta: string; allMarkets: string; h1: string; seeAll: string
 }
 
 const copy: Record<string, Copy> = {
@@ -104,70 +93,60 @@ const copy: Record<string, Copy> = {
     home: 'Home', markets: 'Markets',
     portsLabel: 'Ports and routing', docsLabel: 'Documents and clearance', linesLabel: 'What sells in this market',
     faqLabel: 'FAQ', cta: 'Request a quote', allMarkets: 'All markets',
-    sub: 'Mill-direct from Qingdao / Tianjin; SABS 1195 spec lines; ISO 9001 and SABS approval can be applied for per order.',
     h1: 'Fasteners for {c}', seeAll: 'See all {n} product lines',
   },
   zh: {
     home: '首页', markets: '市场',
     portsLabel: '港口与航线', docsLabel: '单证与清关', linesLabel: '这个市场主要买什么',
     faqLabel: '常见问题', cta: '索取报价', allMarkets: '全部市场',
-    sub: '按 SABS 1195 / DIN / ISO 规格生产，青岛/天津起运；ISO 9001 与 SABS 认证可按订单申请办理。',
     h1: '{c}紧固件批发供应', seeAll: '查看全部 {n} 个品类',
   },
   es: {
     home: 'Inicio', markets: 'Mercados',
     portsLabel: 'Puertos y rutas', docsLabel: 'Documentos y despacho', linesLabel: 'Qué se vende en este mercado',
     faqLabel: 'Preguntas frecuentes', cta: 'Solicitar cotización', allMarkets: 'Todos los mercados',
-    sub: 'Directo de fábrica desde Qingdao / Tianjin, producción según SABS 1195 / DIN / ISO; certificados por pedido.',
     h1: 'Fijaciones para {c}', seeAll: 'Ver las {n} líneas de producto',
   },
   fr: {
     home: 'Accueil', markets: 'Marchés',
     portsLabel: 'Ports et itinéraires', docsLabel: 'Documents et dédouanement', linesLabel: 'Ce qui se vend sur ce marché',
     faqLabel: 'Questions fréquentes', cta: 'Demander un devis', allMarkets: 'Tous les marchés',
-    sub: 'Direct usine de Qingdao / Tianjin, production selon SABS 1195 / DIN / ISO ; certificats sur demande.',
     h1: 'Visserie et fixations pour {c}', seeAll: 'Voir les {n} gammes',
   },
   pt: {
     home: 'Início', markets: 'Mercados',
     portsLabel: 'Portos e rotas', docsLabel: 'Documentos e desembaraço', linesLabel: 'O que vende neste mercado',
     faqLabel: 'Perguntas frequentes', cta: 'Pedir cotação', allMarkets: 'Todos os mercados',
-    sub: 'Direto da fábrica em Qingdao / Tianjin, produção segundo SABS 1195 / DIN / ISO; certificados sob pedido.',
     h1: 'Fixadores para {c}', seeAll: 'Ver as {n} linhas de produto',
   },
   ar: {
     home: 'الرئيسية', markets: 'الأسواق',
     portsLabel: 'الموانئ والمسارات', docsLabel: 'المستندات والتخليص', linesLabel: 'ما يُطلب في هذا السوق',
     faqLabel: 'الأسئلة الشائعة', cta: 'طلب عرض سعر', allMarkets: 'كل الأسواق',
-    sub: 'من تشينغداو / تيانجين بسعر من المصدر، ومنتجات وفق SABS 1195 / DIN / ISO.',
     h1: 'مسامير ومواد تثبيت إلى {c}', seeAll: 'عرض {n} خط إنتاج',
   },
   ru: {
     home: 'Главная', markets: 'Рынки',
     portsLabel: 'Порты и маршруты', docsLabel: 'Документы и растаможка', linesLabel: 'Что покупают на этом рынке',
     faqLabel: 'Вопросы', cta: 'Запросить цену', allMarkets: 'Все рынки',
-    sub: 'Напрямую с завода в Циндао / Тяньцзине, производство по SABS 1195 / DIN / ISO; сертификаты под заказ.',
     h1: 'Крепёж — {c}', seeAll: 'Все {n} позиций',
   },
   ja: {
     home: 'ホーム', markets: '市場',
     portsLabel: '港と輸送ルート', docsLabel: '書類と通関', linesLabel: 'この市場で売れる品目',
     faqLabel: 'よくある質問', cta: '見積依頼', allMarkets: 'すべての市場',
-    sub: '青島・天津から出荷、SABS 1195 / DIN / ISO 規格で製造；ISO 9001・SABS 認証はご注文に応じ申請可能。',
     h1: '{c}向けファスナー卸', seeAll: '全{n}品目を見る',
   },
   de: {
     home: 'Start', markets: 'Märkte',
     portsLabel: 'Häfen und Routen', docsLabel: 'Dokumente und Zoll', linesLabel: 'Was sich in diesem Markt verkauft',
     faqLabel: 'Häufige Fragen', cta: 'Angebot anfordern', allMarkets: 'Alle Märkte',
-    sub: 'Direktpreis ab Werk in Qingdao / Tianjin; SABS 1195-Linien; ISO 9001 und SABS je Auftrag auf Anfrage.',
     h1: 'Verbindungselemente für {c}', seeAll: 'Alle {n} Produktlinien',
   },
   hi: {
     home: 'होम', markets: 'बाज़ार',
     portsLabel: 'बंदरगाह और मार्ग', docsLabel: 'दस्तावेज़ और क्लीयरेंस', linesLabel: 'इस बाज़ार में क्या बिकता है',
     faqLabel: 'सामान्य प्रश्न', cta: 'कोटेशन मांगें', allMarkets: 'सभी बाज़ार',
-    sub: 'किंगदाओ / तियानजिन से सीधे फ़ैक्टरी, SABS 1195 / DIN / ISO मानक पर उत्पादन; प्रमाण पत्र ऑर्डर पर।',
     h1: '{c} के लिए फ़ासनर', seeAll: 'सभी {n} उत्पाद लाइन देखें',
   },
 }
@@ -226,7 +205,7 @@ export default async function MarketPage({ params }: { params: Promise<{ locale:
             {c.h1.replace('{c}', country)}
           </h1>
           <p className="text-primary-100 max-w-3xl leading-relaxed mb-3">{hero}</p>
-          <p className="text-primary-200 text-sm mb-6">{c.sub}</p>
+          <p className="text-primary-200 text-sm mb-6">{exportCopy[locale].manufacturing}</p>
           {/* 2026-12-03 P2: 可摘取三件套 —— 仅 en；与上方 hero 段落错开信息，不复述 hero。
               品类名取 productI18n，路由句取本市场 ports 字段，不新造数字 */}
           {locale === 'en' && (
@@ -254,6 +233,10 @@ export default async function MarketPage({ params }: { params: Promise<{ locale:
           <section className="bg-white rounded-xl border border-gray-100 shadow-sm p-6">
             <h2 className="text-lg font-bold text-gray-900 mb-2">{c.docsLabel}</h2>
             <p className="text-sm text-gray-700 leading-relaxed">{docs}</p>
+            {market === 'nigeria' && <p className="mt-2 text-sm">{exportCopy[locale].nigeria}</p>}
+            {market === 'kenya' && <p className="mt-2 text-sm">{exportCopy[locale].eastAfrica}</p>}
+            <p className="mt-2 text-sm">{exportCopy[locale].inspection} {exportCopy[locale].mill}</p>
+            <p className="mt-2 text-sm">{exportCopy[locale].packing}</p>
           </section>
         </div>
 

@@ -29,24 +29,20 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
   },
   'south-africa': {
     de: {
-      hero: 'Durban und Kapstadt sind die wichtigsten Eingangshäfen. SANS/SABS-Normen bestimmen die Spezifikationen, daher werden Dach- und Konstruktionspositionen meist nach SABS-Klausel angeboten.',
-      ports: 'Über Durban läuft der größte Teil der Container aus China; Kapstadt bedient Projekte im Westkap. Die Seereise dauert meist 25 bis 30 Tage ab Qingdao oder Tianjin.',
-      docs: 'Rechnung, Packliste, Konossement, Ursprungszeugnis und Walzwerkszeugnisse. Für Dachnägel und Konstruktionsschrauben werden häufig SABS-Prüfberichte verlangt — die genaue Klausel mit dem Käufer abstimmen.',
+      hero: 'Durban und Kapstadt sind die wichtigsten Eingangshäfen.',
+      ports: 'Über Durban läuft der größte Teil der Container aus China; Kapstadt bedient Projekte im Westkap.',
+      docs: 'Rechnung, Packliste, Konossement, Ursprungszeugnis und Walzwerkszeugnisse.',
       lines: 'IBR-Dachnägel, selbstbohrende Schrauben mit EPDM-Scheibe, Konstruktionsschrauben und -muttern, Anker, Scheiben und Abdichtung.',
       faq: [
-        ['Entsprechen Ihre IBR-Nägel der SABS?', 'Dachnägel werden nach den Anforderungen der SABS 1195 gefertigt; Prüfberichte auf Anfrage.'],
-        ['Bieten Sie CIF Durban an?', 'Ja — standardmäßig FOB Qingdao/Tianjin, CIF Durban oder Kapstadt auf Anfrage.'],
         ['Sind kleine Testbestellungen möglich?', 'Ja — Testmengen vor einem Vollcontainer, Muster verfügbar.'],
       ],
     },
     hi: {
-      hero: 'डरबन और केप टाउन मुख्य प्रवेश बंदरगाह हैं। SANS/SABS मानक विनिर्देश तय करते हैं, इसलिए छत और संरचना श्रेणियाँ आमतौर पर SABS क्लॉज़ पर कोट होती हैं।',
-      ports: 'चीन से आने वाले अधिकांश कंटेनर डरबन से गुजरते हैं; केप टाउन पश्चिमी केप परियोजनाओं के लिए है। समुद्री यात्रा आमतौर पर छिंगदाओ या तियानजिन से 25–30 दिन।',
-      docs: 'चालान, पैकिंग सूची, बिल ऑफ लेडिंग, मूल प्रमाणपत्र और स्टील हीट प्रमाणपत्र। छत की कीलों और संरचनात्मक बोल्ट के लिए SABS परीक्षण रिपोर्ट अक्सर मांगी जाती है — सटीक क्लॉज़ खरीदार से पुष्टि करें।',
+      hero: 'डरबन और केप टाउन मुख्य प्रवेश बंदरगाह हैं।',
+      ports: 'चीन से आने वाले अधिकांश कंटेनर डरबन से गुजरते हैं; केप टाउन पश्चिमी केप परियोजनाओं के लिए है।',
+      docs: 'चालान, पैकिंग सूची, बिल ऑफ लेडिंग, मूल प्रमाणपत्र और स्टील हीट प्रमाणपत्र।',
       lines: 'IBR छत कीलें, EPDM वॉशर वाले सेल्फ-ड्रिलिंग स्क्रू, संरचनात्मक बोल्ट-नट, एंकर, वॉशर और वॉटरप्रूफिंग।',
       faq: [
-        ['क्या आपकी IBR कीलें SABS के अनुरूप हैं?', 'छत कीलें SABS 1195 की आवश्यकताओं के अनुसार बनती हैं; परीक्षण रिपोर्ट अनुरोध पर उपलब्ध।'],
-        ['क्या CIF डरबन पर कोट करते हैं?', 'हाँ — डिफ़ॉल्ट FOB छिंगदाओ/तियानजिन, अनुरोध पर CIF डरबन या केप टाउन।'],
         ['छोटे टेस्ट ऑर्डर स्वीकार हैं?', 'हाँ — पूरे कंटेनर से पहले परीक्षण मात्रा स्वीकार, नमूने उपलब्ध।'],
       ],
     },
@@ -54,7 +50,7 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
   mozambique: {
     de: {
       hero: 'Beira, Maputo und Nacala bedienen sowohl lokale Projekte als auch Transitfracht nach Simbabwe, Sambia und Malawi. Beira ist das Arbeitsportal der Landesmitte.',
-      ports: 'Beira für die Landesmitte und den Transit nach Simbabwe; Maputo für den Süden und den Grenzhandel mit Südafrika; Nacala für den Norden. Die Seereise dauert meist 20 bis 28 Tage.',
+      ports: 'Beira für die Landesmitte und den Transit nach Simbabwe; Maputo für den Süden und den Grenzhandel mit Südafrika; Nacala für den Norden.',
       docs: 'Rechnung, Packliste, Konossement, Ursprungszeugnis und Walzwerkszeugnisse. Bei Transitfracht muss das Bestimmungsland in den Dokumenten stehen; das geltende Transitregime mit dem Agenten abstimmen.',
       lines: 'Dachbefestigungen, Betonschrauben, Anker und eine an die Küstenfeuchte angepasste Abdichtung, dazu Nägel und allgemeiner Baubeschlag.',
       faq: [
@@ -65,7 +61,7 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
     },
     hi: {
       hero: 'बेइरा, मापुतो और नाकाला स्थानीय परियोजनाओं तथा ज़िम्बाब्वे, ज़ाम्बिया और मलावी के पारगमन माल दोनों की सेवा करते हैं। बेइरा मध्य मोज़ाम्बिक का कार्य-द्वार है।',
-      ports: 'बेइरा मध्य क्षेत्र और ज़िम्बाब्वे पारगमन के लिए; मापुतो दक्षिण और दक्षिण अफ्रीका सीमा व्यापार के लिए; नाकाला उत्तर के लिए। समुद्री यात्रा आमतौर पर 20–28 दिन।',
+      ports: 'बेइरा मध्य क्षेत्र और ज़िम्बाब्वे पारगमन के लिए; मापुतो दक्षिण और दक्षिण अफ्रीका सीमा व्यापार के लिए; नाकाला उत्तर के लिए।',
       docs: 'चालान, पैकिंग सूची, बिल ऑफ लेडिंग, मूल प्रमाणपत्र और स्टील हीट प्रमाणपत्र। पारगमन माल में दस्तावेज़ों पर गंतव्य देश लिखना ज़रूरी है; लागू पारगमन नियम एजेंट से पुष्टि करें।',
       lines: 'छत की फिक्सिंग, कंक्रीट स्क्रू, एंकर और तटीय नमी के अनुकूल वॉटरप्रूफिंग, साथ में कीलें और सामान्य बिल्डिंग हार्डवेयर।',
       faq: [
@@ -84,7 +80,6 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
       faq: [
         ['Wie ist der Frachtlauf organisiert?', 'Seewärts bis Durban, dann Straße nach Gaborone oder Francistown; wir bieten FOB und CIF Durban.'],
         ['Liefern Sie Schrauben in Bergbauqualität?', 'Ja — Klassen 8.8 und 10.9 mit Walzwerkszeugnissen.'],
-        ['Wie sind die üblichen Lieferzeiten?', '15 bis 25 Tage Produktion, 25 bis 30 Tage Seeweg bis Durban, plus Straßenabschnitt.'],
       ],
     },
     hi: {
@@ -95,14 +90,13 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
       faq: [
         ['माल ढुलाई कैसे होती है?', 'समुद्र से डरबन तक, फिर गाबोरोन या फ्रांसिसटाउन तक सड़क; हम FOB और CIF डरबन दोनों पर कोट करते हैं।'],
         ['क्या खनन-ग्रेड बोल्ट मिलते हैं?', 'हाँ — 8.8 और 10.9 श्रेणी, स्टील प्रमाणपत्र के साथ।'],
-        ['सामान्य लीड टाइम क्या है?', 'उत्पादन 15–25 दिन, डरबन तक समुद्री 25–30 दिन, फिर सड़क खंड।'],
       ],
     },
   },
   kenya: {
     de: {
       hero: 'Mombasa bedient Kenia, Uganda, Ruanda und den Transit in den Südsudan. Die Vorversandkonformität (PVoC) wird meist verlangt, daher ist die Zertifizierung eingeplant.',
-      ports: 'Mombasa für Kenia und den ostafrikanischen Transitmarkt; Seereise meist 28 bis 32 Tage.',
+      ports: 'Mombasa für Kenia und den ostafrikanischen Transitmarkt.',
       docs: 'Rechnung, Packliste, Konossement, Ursprungszeugnis, Walzwerkszeugnisse und das PVoC-Konformitätszeugnis, wenn das Bestimmungsland es verlangt.',
       lines: 'Dachschrauben und -nägel, Konstruktionsschrauben, Anker, Betonschrauben und Abdichtung.',
       faq: [
@@ -113,7 +107,7 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
     },
     hi: {
       hero: 'मोम्बासा केन्या, युगांडा, रवांडा और दक्षिण सूडान पारगमन की सेवा करता है। शिपमेंट-पूर्व अनुरूपता (PVoC) आमतौर पर ज़रूरी है, इसलिए प्रमाणन समय-सारणी में शामिल रहता है।',
-      ports: 'मोम्बासा केन्या और पूर्वी अफ्रीका पारगमन बाज़ार के लिए; समुद्री यात्रा आमतौर पर 28–32 दिन।',
+      ports: 'मोम्बासा केन्या और पूर्वी अफ्रीका पारगमन बाज़ार के लिए.',
       docs: 'चालान, पैकिंग सूची, बिल ऑफ लेडिंग, मूल प्रमाणपत्र, स्टील हीट प्रमाणपत्र और गंतव्य की मांग पर PVoC अनुरूपता प्रमाणपत्र।',
       lines: 'छत के स्क्रू और कीलें, संरचनात्मक बोल्ट, एंकर, कंक्रीट स्क्रू और वॉटरप्रूफिंग।',
       faq: [
@@ -126,7 +120,7 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
   nigeria: {
     de: {
       hero: 'Lagos (Apapa / Tin Can) und Onne sind die wichtigsten Häfen. Für regulierte Befestigungen wird meist SONCAP verlangt, daher läuft die Zertifizierung parallel zur Produktion.',
-      ports: 'Lagos für den Südwesten, Onne für den Südosten; Seereise meist 30 bis 35 Tage.',
+      ports: 'Lagos für den Südwesten, Onne für den Südosten.',
       docs: 'Rechnung, Packliste, Konossement, Ursprungszeugnis, Walzwerkszeugnisse und, soweit einschlägig, das SONCAP-Zeugnis.',
       lines: 'Dachbefestigungen, Konstruktionsschrauben, Anker, Nägel und Abdichtung für feuchte Küstenbaustellen.',
       faq: [
@@ -137,7 +131,7 @@ export const marketTextDeHi: Record<string, Record<string, MarketTextBlock> | un
     },
     hi: {
       hero: 'लागोस (अपापा / टिन कैन) और ओने मुख्य बंदरगाह हैं। नियंत्रित फास्टनरों के लिए आमतौर पर SONCAP ज़रूरी है, इसलिए प्रमाणन उत्पादन के समांतर चलता है।',
-      ports: 'लागोस दक्षिण-पश्चिम के लिए, ओने दक्षिण-पूर्व के लिए; समुद्री यात्रा आमतौर पर 30–35 दिन।',
+      ports: 'लागोस दक्षिण-पश्चिम के लिए, ओने दक्षिण-पूर्व के लिए.',
       docs: 'चालान, पैकिंग सूची, बिल ऑफ लेडिंग, मूल प्रमाणपत्र, स्टील हीट प्रमाणपत्र और जहाँ लागू हो वहाँ SONCAP प्रमाणपत्र।',
       lines: 'छत की फिक्सिंग, संरचनात्मक बोल्ट, एंकर, कीलें और नम तटीय साइटों के लिए वॉटरप्रूफिंग।',
       faq: [

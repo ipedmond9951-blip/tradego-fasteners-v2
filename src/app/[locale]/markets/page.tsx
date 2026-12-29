@@ -1,6 +1,7 @@
+import { exportCopy } from '@/lib/exportCopy'
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { type Locale, locales } from '@/i18n'
+import { type Locale, locales, t } from '@/i18n'
 import { markets } from '@/lib/markets'
 import { marketText } from '@/lib/marketText'
 import { zimbabweHero } from '@/lib/marketsI18n'
@@ -118,7 +119,7 @@ export default async function MarketsIndexPage({ params }: { params: Promise<{ l
         <div className="container mx-auto px-4 sm:px-6">
           <h1 className="text-3xl md:text-4xl font-bold mb-3">{mc.h1}</h1>
           <p className="text-primary-100 max-w-3xl leading-relaxed">
-            {mc.intro}
+            {exportCopy[locale].manufacturing} {mc.intro}
           </p>
         </div>
       </section>
@@ -136,6 +137,18 @@ export default async function MarketsIndexPage({ params }: { params: Promise<{ l
           )
         })}
       </div>
+
+      <section className="container mx-auto px-4 sm:px-6 pb-10">
+        <div className="max-w-3xl space-y-3 text-gray-700">
+          <h2 className="text-xl font-bold text-primary-900">
+            <Link className="underline" href={`/${locale}/documents/`}>{t(locale, 'nav.documents')}</Link>
+          </h2>
+          <p>{exportCopy[locale].nigeria}</p>
+          <p>{exportCopy[locale].eastAfrica}</p>
+          <p>{exportCopy[locale].inspection} {exportCopy[locale].mill}</p>
+          <p>{exportCopy[locale].packing}</p>
+        </div>
+      </section>
 
       {/* 2026-12-03: 走廊入口。贝拉走廊是津巴布韦/赞比亚/马拉维/莫桑比克主轴，目标页英文独占 */}
       {locale === 'en' && (

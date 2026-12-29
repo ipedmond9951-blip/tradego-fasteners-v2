@@ -24,8 +24,8 @@ export const markets: MarketPage[] = [
       zh: '贝拉（莫桑比克）到哈拉雷海运段最短；德班（南非）船期更密但海上更远。两港都要陆运，视 Forbes/Mutare 或 Beitbridge 口岸排队，约 1–3 天。',
     },
     docs: {
-      en: 'Commercial invoice, packing list, bill of lading, certificate of origin and mill certificates. SABS-related test reports are useful for roofing lines; confirm with your clearing agent before shipment.',
-      zh: '发票、装箱单、提单、原产地证与材质书。屋面类产品附 SABS 相关检测报告更好用；出货前与清关代理确认一遍。',
+      en: 'Commercial invoice, packing list, bill of lading, certificate of origin and mill certificates.',
+      zh: '发票、装箱单、提单、原产地证与材质书。',
     },
     lines: {
       en: 'Roofing (IBR nails, self-drilling screws with washers), drywall screws, hex bolts and nuts, anchors, waterproofing — the mix that matches IBR roof and block-work construction.',
@@ -36,12 +36,10 @@ export const markets: MarketPage[] = [
       en: [
         ['Which port is cheaper for Harare?', 'Beira is usually cheaper on sea freight and inland distance; Durban has more sailings and steadier schedules. We quote both so you can compare landed cost.'],
         ['Can you mix sizes in one container?', 'Yes — mixed sizes and mixed product lines can be loaded in one 20GP, with a loading plan issued before shipment.'],
-        ['What is the usual lead time?', '15–25 days production after deposit, then 20–30 days sea to Beira or Durban, plus the inland leg.'],
       ],
       zh: [
         ['到哈拉雷走哪个港更便宜？', '贝拉海运与内陆距离都更短，通常更省；德班船期更密、更稳。两港都报，便于比到岸成本。'],
         ['能否一个柜混装多个规格？', '可以，不同规格与不同品类可同柜，装柜前出装载方案。'],
-        ['常规交期多久？', '收定金后生产 15–25 天，海运至贝拉或德班 20–30 天，再加内陆段。'],
       ],
     },
   },
@@ -82,16 +80,16 @@ export const markets: MarketPage[] = [
     slug: 'south-africa',
     name: { en: 'South Africa', zh: '南非', es: 'Sudáfrica', fr: 'Afrique du Sud', pt: 'África do Sul', ar: 'جنوب أفريقيا', ru: 'ЮАР', ja: '南アフリカ', de: 'Südafrika', hi: 'दक्षिण अफ़्रीका' },
     hero: {
-      en: 'Durban and Cape Town are the main gates. SANS/SABS standards dominate specifications, so roofing and structural lines are usually quoted against a SABS clause.',
-      zh: '德班与开普敦是主要门户。当地以 SANS/SABS 标准为主，屋面与结构件通常按 SABS 条款报盘。',
+      en: 'Durban and Cape Town are the main gates.',
+      zh: '德班与开普敦是主要门户。',
     },
     ports: {
-      en: 'Durban handles most container traffic from China; Cape Town suits Western Cape projects. Transit is typically 25–30 days from Qingdao or Tianjin.',
-      zh: '德班承接中国来的大部分集装箱；西开普项目走开普敦。青岛/天津出发通常 25–30 天。',
+      en: 'Durban handles most container traffic from China; Cape Town suits Western Cape projects.',
+      zh: '德班承接中国来的大部分集装箱；西开普项目走开普敦。',
     },
     docs: {
-      en: 'Invoice, packing list, B/L, certificate of origin and mill certificates. SABS test reports are commonly asked for on roofing nails and structural bolts — confirm the exact clause with the buyer.',
-      zh: '发票、装箱单、提单、原产地证与材质书。屋面钉与结构螺栓常被要求 SABS 检测报告，条款需与买方确认到具体号。',
+      en: 'Invoice, packing list, B/L, certificate of origin and mill certificates.',
+      zh: '发票、装箱单、提单、原产地证与材质书。',
     },
     lines: {
       en: 'IBR roofing nails, self-drilling screws with EPDM washers, structural bolts and nuts, anchors, washers and waterproofing.',
@@ -100,13 +98,9 @@ export const markets: MarketPage[] = [
     topSlugs: ['ibr-nails', 'self-drilling-screws', 'bolts-nuts', 'washers', 'wedge-anchors', 'waterproof-membrane', 'roofing-screws', 'chemical-anchors'],
     faq: {
       en: [
-        ['Are your IBR nails SABS 1195 spec?', 'Roofing nails are produced to SABS 1195 requirements; test reports are available on request.'],
-        ['Do you quote CIF Durban?', 'Yes — FOB Qingdao/Tianjin as standard, CIF Durban or Cape Town on request.'],
         ['Can you supply small trial orders?', 'Yes — trial quantities are accepted before a full container, with samples available.'],
       ],
       zh: [
-        ['IBR 钉符合 SABS 吗？', '屋面钉按 SABS 1195 要求生产，检测报告可按需提供。'],
-        ['能报 CIF 德班吗？', '可以，默认 FOB 青岛/天津，按需报 CIF 德班或开普敦。'],
         ['能做小批量试单吗？', '可以，整柜前可先试单，样品可提供。'],
       ],
     },
@@ -119,8 +113,8 @@ export const markets: MarketPage[] = [
       zh: '贝拉、马普托与纳卡拉既服务本地项目，也承担发往津巴布韦、赞比亚、马拉维的转口货。贝拉是中部莫桑比克主力港。',
     },
     ports: {
-      en: 'Beira for central Mozambique and Zimbabwe transit; Maputo for the south and South African border trade; Nacala for the north. Sea transit is typically 20–28 days.',
-      zh: '贝拉服务中部与津巴布韦转口；马普托服务南部与南非边境贸易；纳卡拉服务北部。海运通常 20–28 天。',
+      en: 'Beira for central Mozambique and Zimbabwe transit; Maputo for the south and South African border trade; Nacala for the north.',
+      zh: '贝拉服务中部与津巴布韦转口；马普托服务南部与南非边境贸易；纳卡拉服务北部。',
     },
     docs: {
       en: 'Invoice, packing list, B/L, certificate of origin and mill certificates. Transit cargo needs the destination country named on the documents; check with your agent for the current transit regime.',
@@ -159,12 +153,10 @@ export const markets: MarketPage[] = [
       en: [
         ['How is freight arranged?', 'Sea to Durban, then road to Gaborone or Francistown; we quote FOB and CIF Durban.'],
         ['Do you supply mining-grade bolts?', 'Yes — Grade 8.8 and 10.9 with mill certificates.'],
-        ['What is typical lead time?', '15–25 days production, 25–30 days sea to Durban, plus the road leg.'],
       ],
       zh: [
         ['物流怎么安排？', '海运到德班，再陆运至哈博罗内或弗朗西斯敦；我们报 FOB 与 CIF 德班。'],
         ['有矿山级螺栓吗？', '有，8.8 与 10.9 级，附材质书。'],
-        ['常规交期？', '生产 15–25 天，海运至德班 25–30 天，加陆运。'],
       ],
     },
   },
@@ -175,7 +167,7 @@ export const markets: MarketPage[] = [
       en: 'Mombasa serves Kenya, Uganda, Rwanda and South Sudan transit. Pre-shipment conformity (PVoC) is normally required, so certification is planned into the schedule.',
       zh: '蒙巴萨服务肯尼亚、乌干达、卢旺达与南苏丹转口。通常需装运前合格认证（PVoC），认证时间要算进排期。',
     },
-    ports: { en: 'Mombasa for Kenya and the East African transit market; sea transit typically 28–32 days.', zh: '蒙巴萨服务肯尼亚与东非转口市场，海运通常 28–32 天。' },
+    ports: { en: 'Mombasa for Kenya and the East African transit market.', zh: '蒙巴萨服务肯尼亚与东非转口市场。' },
     docs: { en: 'Invoice, packing list, B/L, certificate of origin, mill certificates and the PVoC certificate of conformity where the destination requires it.', zh: '发票、装箱单、提单、原产地证、材质书，以及目的国要求的 PVoC 合格证书。' },
     lines: { en: 'Roofing screws and nails, structural bolts, anchors, concrete screws and waterproofing.', zh: '屋面螺丝与钉类、结构螺栓、锚栓、混凝土螺丝与防水材料。' },
     topSlugs: ['self-drilling-screws', 'ibr-nails', 'bolts-nuts', 'concrete-screws', 'sleeve-anchors', 'butyl-tape', 'drywall-anchors', 'plastic-anchors'],
@@ -199,7 +191,7 @@ export const markets: MarketPage[] = [
       en: 'Lagos (Apapa / Tin Can) and Onne are the main gates. SONCAP is normally required for regulated fasteners, so certification runs in parallel with production.',
       zh: '拉各斯（Apapa / Tin Can）与 Onne 是主要门户。受监管紧固件通常需 SONCAP，认证与生产并行推进。',
     },
-    ports: { en: 'Lagos for the southwest and Onne for the southeast; sea transit typically 30–35 days.', zh: '拉各斯服务西南部，Onne 服务东南部，海运通常 30–35 天。' },
+    ports: { en: 'Lagos for the southwest and Onne for the southeast.', zh: '拉各斯服务西南部，Onne 服务东南部。' },
     docs: { en: 'Invoice, packing list, B/L, certificate of origin, mill certificates and the SONCAP certificate where applicable.', zh: '发票、装箱单、提单、原产地证、材质书，以及适用的 SONCAP 证书。' },
     lines: { en: 'Roofing fasteners, structural bolts, anchors, nails and waterproofing for humid coastal sites.', zh: '屋面紧固件、结构螺栓、锚栓、钉类与适应高湿沿海环境的防水材料。' },
     topSlugs: ['bolts-nuts', 'ibr-nails', 'anchor-bolts', 'common-nails', 'waterproof-coating', 'sleeve-anchors', 'binding-wire', 'chemical-anchors'],

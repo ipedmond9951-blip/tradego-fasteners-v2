@@ -29,24 +29,20 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
   },
   'south-africa': {
     es: {
-      hero: 'Durban y Ciudad del Cabo son las principales puertas de entrada. Las normas SANS/SABS dominan las especificaciones, por lo que las líneas de cubierta y estructurales se cotizan normalmente bajo cláusula SABS.',
-      ports: 'Durban recibe la mayoría de los contenedores procedentes de China; Ciudad del Cabo sirve a los proyectos del Cabo Occidental. El tránsito marítimo es típicamente de 25 a 30 días desde Qingdao o Tianjin.',
-      docs: 'Factura, lista de bultos, conocimiento de embarque, certificado de origen y certificados de colada. Los informes de ensayo SABS se exigen con frecuencia para clavos de cubierta y pernos estructurales: confirme la cláusula exacta con el comprador.',
+      hero: 'Durban y Ciudad del Cabo son las principales puertas de entrada.',
+      ports: 'Durban recibe la mayoría de los contenedores procedentes de China; Ciudad del Cabo sirve a los proyectos del Cabo Occidental.',
+      docs: 'Factura, lista de bultos, conocimiento de embarque, certificado de origen y certificados de colada.',
       lines: 'Clavos de cubierta IBR, tornillos autotaladrantes con arandela EPDM, pernos y tuercas estructurales, anclajes, arandelas e impermeabilización.',
       faq: [
-        ['¿Sus clavos IBR cumplen SABS?', 'Los clavos de cubierta se fabrican conforme a los requisitos de la SABS 1195; informes de ensayo disponibles a solicitud.'],
-        ['¿Cotizan CIF Durban?', 'Sí: FOB Qingdao/Tianjin por defecto, CIF Durban o Ciudad del Cabo a solicitud.'],
         ['¿Aceptan pedidos de prueba pequeños?', 'Sí: se aceptan cantidades de prueba antes de un contenedor completo, con muestras disponibles.'],
       ],
     },
     ja: {
-      hero: 'ダーバンとケープタウンが主要な玄関口です。仕様はSANS／SABS規格が支配的で、屋根用と構造用は通常SABS条項に基づいて見積もられます。',
-      ports: '中国発コンテナの大半はダーバンで通関し、ケープタウンは西ケープ州の案件向けです。海上輸送は青島・天津発で通常25〜30日です。',
-      docs: 'インボイス、パッキングリスト、船荷証券、原産地証明、製鋼証明書。屋根用釘や構造用ボルトではSABS試験報告書が求められることが多いため、適用条項を買い手と確認してください。',
+      hero: 'ダーバンとケープタウンが主要な玄関口です。',
+      ports: '中国発コンテナの大半はダーバンで通関し、ケープタウンは西ケープ州の案件向けです。',
+      docs: 'インボイス、パッキングリスト、船荷証券、原産地証明、製鋼証明書。',
       lines: 'IBR屋根用釘、EPDM座金付き自穿孔ビス、構造用ボルト・ナット、アンカー、座金、防水材。',
       faq: [
-        ['IBR釘はSABSに適合していますか？', '屋根用釘はSABS 1195の要件に沿って製造しており、要望に応じて試験報告書を提出できます。'],
-        ['CIFダーバンで見積もれますか？', 'はい。標準はFOB青島／天津、要望によりCIFダーバンまたはケープタウンで提示します。'],
         ['小ロットの試注文は可能ですか？', 'はい。フルコンテナ前に試験的数量を受け付けており、サンプルも用意できます。'],
       ],
     },
@@ -54,7 +50,7 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
   mozambique: {
     es: {
       hero: 'Beira, Maputo y Nacala atienden proyectos locales y carga en tránsito hacia Zimbabue, Zambia y Malaui. Beira es la puerta de trabajo del centro de Mozambique.',
-      ports: 'Beira para el centro de Mozambique y el tránsito a Zimbabue; Maputo para el sur y el comercio fronterizo con Sudáfrica; Nacala para el norte. El tránsito marítimo es típicamente de 20 a 28 días.',
+      ports: 'Beira para el centro de Mozambique y el tránsito a Zimbabue; Maputo para el sur y el comercio fronterizo con Sudáfrica; Nacala para el norte.',
       docs: 'Factura, lista de bultos, conocimiento de embarque, certificado de origen y certificados de colada. La carga en tránsito exige indicar el país de destino en los documentos; confirme con su agente el régimen de tránsito vigente.',
       lines: 'Fijaciones de cubierta, tornillos para hormigón, anclajes e impermeabilización adaptada a la humedad costera, además de clavos y ferretería general de obra.',
       faq: [
@@ -65,7 +61,7 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
     },
     ja: {
       hero: 'ベイラ、マプト、ナカラは現地案件とジンバブエ・ザンビア・マラウイ向けの通過貨物の双方に対応します。ベイラはモザンビーク中部の実務的な玄関口です。',
-      ports: 'ベイラは中部とジンバブエ向け通過、マプトは南部と南アフリカ国境交易、ナカラは北部向けです。海上輸送は通常20〜28日です。',
+      ports: 'ベイラは中部とジンバブエ向け通過、マプトは南部と南アフリカ国境交易、ナカラは北部向けです。',
       docs: 'インボイス、パッキングリスト、船荷証券、原産地証明、製鋼証明書。通過貨物は書類に最終仕向国を明記する必要があるため、適用される通過制度を通関業者と確認してください。',
       lines: '屋根用固定具、コンクリート用ビス、アンカー、沿岸の湿度に適した防水材、および現場用の釘・金物。',
       faq: [
@@ -84,7 +80,6 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
       faq: [
         ['¿Cómo se organiza el flete?', 'Marítimo hasta Durban y luego carretera a Gaborone o Francistown; cotizamos FOB y CIF Durban.'],
         ['¿Suministran pernos de grado minero?', 'Sí: clases 8.8 y 10.9 con certificados de colada.'],
-        ['¿Cuál es el plazo habitual?', '15 a 25 días de producción, 25 a 30 días de tránsito marítimo a Durban, más el tramo por carretera.'],
       ],
     },
     ja: {
@@ -95,14 +90,13 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
       faq: [
         ['輸送はどう手配しますか？', 'ダーバンまで海上輸送し、そこからハボローネまたはフランシスタウンへ陸送します。FOBとCIFダーバンの双方で見積もります。'],
         ['鉱山グレードのボルトは供給できますか？', 'はい。8.8／10.9クラスを製鋼証明書付きで供給します。'],
-        ['標準的なリードタイムは？', '生産15〜25日、ダーバンまでの海上25〜30日、さらに陸送区間が加わります。'],
       ],
     },
   },
   kenya: {
     es: {
       hero: 'Mombasa sirve a Kenia, Uganda, Ruanda y el tránsito hacia Sudán del Sur. La conformidad previa al embarque (PVoC) se exige habitualmente, por lo que la certificación entra en el cronograma.',
-      ports: 'Mombasa para Kenia y el mercado de tránsito de África Oriental; tránsito marítimo típicamente de 28 a 32 días.',
+      ports: 'Mombasa para Kenia y el mercado de tránsito de África Oriental.',
       docs: 'Factura, lista de bultos, conocimiento de embarque, certificado de origen, certificados de colada y el certificado PVoC de conformidad cuando el destino lo exija.',
       lines: 'Tornillos y clavos de cubierta, pernos estructurales, anclajes, tornillos para hormigón e impermeabilización.',
       faq: [
@@ -113,7 +107,7 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
     },
     ja: {
       hero: 'モンバサはケニア、ウガンダ、ルワンダ、南スーダン向け通過貨物に対応します。出荷前適合証明（PVoC）が通常求められるため、認証を工程に組み込みます。',
-      ports: 'モンバサはケニアおよび東アフリカの通過市場向け。海上輸送は通常28〜32日です。',
+      ports: 'モンバサはケニアおよび東アフリカの通過市場向け。',
       docs: 'インボイス、パッキングリスト、船荷証券、原産地証明、製鋼証明書、および仕向地が求める場合はPVoC適合証明書。',
       lines: '屋根用ビスと釘、構造用ボルト、アンカー、コンクリート用ビス、防水材。',
       faq: [
@@ -126,7 +120,7 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
   nigeria: {
     es: {
       hero: 'Lagos (Apapa / Tin Can) y Onne son las principales puertas. El SONCAP se exige normalmente para fijaciones reguladas, por lo que la certificación avanza en paralelo con la producción.',
-      ports: 'Lagos para el suroeste y Onne para el sureste; tránsito marítimo típicamente de 30 a 35 días.',
+      ports: 'Lagos para el suroeste y Onne para el sureste.',
       docs: 'Factura, lista de bultos, conocimiento de embarque, certificado de origen, certificados de colada y el certificado SONCAP cuando corresponda.',
       lines: 'Fijaciones de cubierta, pernos estructurales, anclajes, clavos e impermeabilización para obras costeras húmedas.',
       faq: [
@@ -137,7 +131,7 @@ export const marketTextEsJa: Record<string, Record<string, MarketTextBlock>> = {
     },
     ja: {
       hero: 'ラゴス（アパパ／ティン・キャン）とオンネが主要な玄関口です。規制対象の固定具には通常SONCAPが求められるため、認証を生産と並行して進めます。',
-      ports: 'ラゴスは南西部、オンネは南東部向け。海上輸送は通常30〜35日です。',
+      ports: 'ラゴスは南西部、オンネは南東部向け。',
       docs: 'インボイス、パッキングリスト、船荷証券、原産地証明、製鋼証明書、該当する場合はSONCAP証明書。',
       lines: '屋根用固定具、構造用ボルト、アンカー、釘、湿潤な沿岸工事向け防水材。',
       faq: [
