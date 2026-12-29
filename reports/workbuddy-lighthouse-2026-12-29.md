@@ -107,3 +107,29 @@
 
 - 未完成项：仅剩工单红线 4 明确保留的框架固有审计（`unused-javascript`、`network-dependency-tree-insight`、`redirects` 等）及文章页 hero 响应式档（批次 B 范围外，`uses-responsive-images` 53KiB / `modern-image-formats` 44KiB）。
 - 一句话总结：A/B/C 三批全部完成，6 个复测页均达 100/100/100/100、CLS 全 0、无 console 错误，剩余图像 hero 档位与框架固有开销留给豆包/其他 Agent。
+
+## 7. 批次 D：Lighthouse 残留 404（完成）
+
+口径：红线照旧（仅改 `src/**` 与 `public/` 新增图标，未改 `content/**`、未 commit/push）；`npx tsc --noEmit` 0 错误，`npm run lint` 0 warning，`npm run build` 退出码 0；`npx next start -p 3210` + 工单 `psi.sh` desktop。
+
+| # | 改动文件 | 关键 diff | 效果 |
+|---|---|---|---|
+| D1 | `src/app/[locale]/industry/page.tsx:116,171` | Category tabs 与下方「浏览全部分类」两组指向 `/${locale}/industry/category/${slugify(cat)}/` 的 `<Link>` 均加 `prefetch={false}`（全仓库仅本页有此类分类 Link；其余文章卡 Link 此前已加） | 消除每次加载产生的 43 个 `/en/industry/category/<slug>/__next._tree.txt?_rsc=...` 404（静态导出无 `.txt`）；LH `network-requests` 4xx/5xx 由 43→0 |
+| D2 | `public/apple-touch-icon.png`（新增） | 由 `public/brand/icon-180.png`（与 `icon-192.png` 同源、180×180 品牌底 `#0A3D62` + 居中白 logo，无拉伸）复制生成，对应 `src/app/[locale]/layout.tsx:126` 的 `<link rel="apple-touch-icon">` | `/apple-touch-icon.png` 404→200（`Content-Type: image/png`，180×180） |
+
+### 批次 D 复测原文行（psi.sh desktop，本地 3210）
+
+`/en/industry/`：
+得分: performance=100  seo=100  accessibility=100  best-practices=100
+失败审计: lcp-discovery-insight, lcp-lazy-loaded, network-dependency-tree-insight, unused-javascript
+
+`/en/faq/`：
+得分: performance=100  seo=100  accessibility=100  best-practices=100
+失败审计: network-dependency-tree-insight, unused-javascript
+
+`/en/products/drywall-screws/`：
+得分: performance=100  seo=100  accessibility=100  best-practices=100
+失败审计: network-dependency-tree-insight, uses-responsive-images
+
+三页 `errors-in-console` score=1（消失），`network-requests` 4xx/5xx 全为 0，CLS 全 0.000。剩余失败审计均为红线 4 明确保留的框架固有开销（及产品主 hero 35KiB）。
+
