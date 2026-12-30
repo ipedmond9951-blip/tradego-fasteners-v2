@@ -232,6 +232,120 @@
       }
     },
     {
+      "id": "standard-and-property-class-reference-matrix",
+      "heading": {
+        "en": "Which standard numbers and property classes should a buyer specify?",
+        "zh": "买方应指定哪些标准号与性能等级？",
+        "es": "¿Qué números de norma y clases de propiedad debe especificar el comprador?",
+        "fr": "Quels numéros de norme et classes de propriété l’acheteur doit-il préciser ?",
+        "pt": "Quais números de norma e classes de propriedade o comprador deve especificar?",
+        "ar": "ما أرقام المعايير وفئات الخصائص التي يجب على المشتري تحديدها؟",
+        "ru": "Какие номера стандартов и классы прочности должен указать покупатель?",
+        "ja": "買い手はどの規格番号と性能等級を指定すべきですか？",
+        "de": "Welche Normnummern und Festigkeitsklassen sollte der Käufer angeben?",
+        "hi": "खरीदार को किस मानक संख्या और गुणधर्म श्रेणी को निर्दिष्ट करना चाहिए?"
+      },
+      "body": {
+        "en": "<p>A supplier directory is useful only when each listing can be read against a product standard. ISO 898-1 sets carbon and alloy steel bolt classes 8.8, 10.9 and 12.9, and ISO 898-2 sets the matching nut classes.</p><p>For stainless steel, ISO 3506-1 defines A2-70 and A4-80; ASTM A193 B7 and A194 2H cover stud and nut sets for pressure service. Hex geometry follows ISO 4014, ISO 4017 and ISO 4032.</p><p>The buyer should write the standard number, class, diameter, pitch and coating together in the enquiry, so that quotations from different suppliers describe the same technical object.</p>",
+        "zh": "<p>供应商名录只有在每条产品都能对应到具体标准号时才有比较价值。ISO 898-1 规定碳钢与合金钢螺栓的 8.8、10.9、12.9 级，ISO 898-2 规定配套螺母等级。</p><p>不锈钢按 ISO 3506-1 分为 A2-70 与 A4-80；压力工况的螺柱与螺母组合可参照 ASTM A193 B7 与 A194 2H；六角件几何尺寸按 ISO 4014、ISO 4017 与 ISO 4032。</p><p>买方应在询价中同时写明标准号、等级、直径、螺距与镀层，使不同供应商的回复对应同一技术对象。</p>"
+      }
+    },
+    {
+      "id": "dimension-and-thread-tolerance-control",
+      "heading": {
+        "en": "How are dimensions and thread tolerances controlled in production?",
+        "zh": "生产过程中如何控制尺寸与螺纹公差？",
+        "es": "¿Cómo se controlan las dimensiones y tolerancias de rosca en producción?",
+        "fr": "Comment les cotes et tolérances de filetage sont-elles contrôlées en production ?",
+        "pt": "Como as dimensões e tolerâncias de rosca são controladas na produção?",
+        "ar": "كيف تُضبط الأبعاد وتفاوتات الخيط أثناء الإنتاج؟",
+        "ru": "Как контролируются размеры и допуски резьбы в производстве?",
+        "ja": "製造工程で寸法とねじ公差はどのように管理されますか？",
+        "de": "Wie werden Maße und Gewindetoleranzen in der Fertigung kontrolliert?",
+        "hi": "उत्पादन में आयाम और थ्रेड सहनशीलता कैसे नियंत्रित होती है?"
+      },
+      "body": {
+        "en": "<p>Cold heading and thread rolling form the shank and threads; rolling after heat treatment is used selectively for high-strength sizes. ISO 965-1 defines the 6g external and 6H internal tolerance positions used on general metric fasteners.</p><p>Process control relies on GO and NO-GO ring and plug gauges, calipers for length and head height, and periodic checks of pitch diameter. Gauges should carry calibration records tied to the inspection date.</p><p>A buyer evaluating a supplier should ask which gauges are used per line, how often they are checked, and whether dimensional results are recorded by lot rather than only at final packing.</p>",
+        "zh": "<p>冷镦成形杆部、滚压成形螺纹；部分高强度规格会在热处理后滚丝。ISO 965-1 规定通用米制紧固件采用的外螺纹 6g 与内螺纹 6H 公差位置。</p><p>过程控制依靠通止环规与塞规、测量长度和头高的卡尺，以及定期检测中径。量规应保存校准记录，并与检验日期对应。</p><p>评估供应商时，买方应询问每条产线使用的量规、校准频次，以及尺寸结果是按批记录还是仅在最终装箱时抽查。</p><p>对外协滚丝或热处理工序，同样应保留首件检验与转序记录，确保外协环节的尺寸能力可被追溯和复核。</p>"
+      }
+    },
+    {
+      "id": "process-route-and-heat-treatment-control",
+      "heading": {
+        "en": "What process route and heat-treatment records should be reviewed?",
+        "zh": "应审查哪些工艺路线与热处理记录？",
+        "es": "¿Qué ruta de proceso y registros de tratamiento térmico se deben revisar?",
+        "fr": "Quel parcours de fabrication et quels registres de traitement thermique examiner ?",
+        "pt": "Qual rota de processo e quais registros de tratamento térmico devem ser revisados?",
+        "ar": "ما مسار التصنيع وسجلات المعالجة الحرارية التي يجب مراجعتها؟",
+        "ru": "Какой маршрут изготовления и какие журналы термообработки следует проверить?",
+        "ja": "どの工程ルートと熱処理記録を確認すべきですか？",
+        "de": "Welche Fertigungsroute und Wärmebehandlungsprotokolle sind zu prüfen?",
+        "hi": "किस प्रक्रिया मार्ग और ताप उपचार रिकॉर्ड की समीक्षा करनी चाहिए?"
+      },
+      "body": {
+        "en": "<p>Property classes 8.8 and 10.9 require quench and temper treatment of the finished part. The tempering temperature governs the hardness–toughness balance; decarburization or quench cracks at the thread root weaken the joint.</p><p>ISO 898-1 and ASTM F606 define tensile, proof load, hardness and impact verification. A hardness reading alone does not establish proof load, so the buyer should review the full mechanical test sheet for the lot.</p><p>Review the heat-treatment furnace batch record together with the heat number, and confirm that the marked class on the bolt head agrees with the released test values before shipment.</p>",
+        "zh": "<p>8.8 与 10.9 级需在成品状态下淬火并回火；回火温度决定硬度与韧性的平衡，螺纹根部脱碳或淬火裂纹会削弱接头承载能力。</p><p>ISO 898-1 与 ASTM F606 规定抗拉、保证载荷、硬度与冲击验证项目。单一硬度读数不能替代保证载荷，买方应审阅批次完整力学试验单。</p><p>应将热处理炉批记录与炉号一并核对，并确认螺栓头部等级标记与放行试验值一致后再安排出运。</p><p>硬度试验点位应按标准规定避开脱碳层与棱角，检验报告注明取样位置和换算方法，避免不同硬度标尺之间误读。</p>"
+      }
+    },
+    {
+      "id": "surface-treatment-and-hydrogen-control",
+      "heading": {
+        "en": "How are coating and hydrogen embrittlement controlled?",
+        "zh": "如何控制表面镀层与氢脆风险？",
+        "es": "¿Cómo se controlan el recubrimiento y la fragilización por hidrógeno?",
+        "fr": "Comment maîtriser le revêtement et la fragilisation par l’hydrogène ?",
+        "pt": "Como controlar o revestimento e a fragilização por hidrogênio?",
+        "ar": "كيف تُضبط الطلاءات وهشاشة الهيدروجين؟",
+        "ru": "Как контролируются покрытие и водородная хрупкость?",
+        "ja": "めっきと水素ぜい性はどのように管理されますか？",
+        "de": "Wie werden Beschichtung und Wasserstoffversprödung kontrolliert?",
+        "hi": "कोटिंग और हाइड्रोजन भंगुरता कैसे नियंत्रित होती है?"
+      },
+      "body": {
+        "en": "<p>Coating selection follows the exposure zone: ISO 1461 governs hot-dip galvanizing with minimum local thickness, ISO 10684 covers fastener zinc coatings, and ISO 4042 covers electroplated coatings with hydrogen relief requirements.</p><p>Electroplated parts with hardness above 320 HV require baking after plating to remove absorbed hydrogen. Zinc-flake coatings are often chosen for high-strength bolts to avoid that risk, with coating mass specified per lot.</p><p>Buyers should request coating thickness measurements on sampled threads, check nut thread clearance after coating, and verify that the relief step appears in the process record.</p>",
+        "zh": "<p>镀层按暴露环境选择：ISO 1461 规定热浸镀锌最小局部厚度，ISO 10684 覆盖紧固件锌涂层，ISO 4042 覆盖电镀层及去氢要求。</p><p>硬度高于 320 HV 的电镀件镀后须烘干去氢；高强度螺栓常改选锌片涂层规避该风险，并按批规定镀层质量。</p><p>买方应索取抽样螺纹处的镀层厚度实测值，检查镀后螺母螺纹间隙，并确认工艺记录中确有去氢工序。</p><p>镀层外观之外，还应核对螺纹通止规是否仍可通过；镀层过厚导致通规卡滞时，即使厚度达标也不应放行装配。</p>"
+      }
+    },
+    {
+      "id": "mill-test-report-and-traceability-audit",
+      "heading": {
+        "en": "How should a buyer audit a mill test report and lot traceability?",
+        "zh": "买方如何审核材质报告与批次追溯？",
+        "es": "¿Cómo auditar un certificado de ensayo y la trazabilidad del lote?",
+        "fr": "Comment auditer un certificat d’essai et la traçabilité du lot ?",
+        "pt": "Como auditar um relatório de ensaio e a rastreabilidade do lote?",
+        "ar": "كيف يراجع المشتري شهادة الاختبار وتتبع الدفعة؟",
+        "ru": "Как проверить сертификат испытаний и прослеживаемость партии?",
+        "ja": "ミルテスト証明書とロット追跡をどう監査するか？",
+        "de": "Wie prüft man ein Werkzeugzeugnis und die Chargenrückverfolgbarkeit?",
+        "hi": "खरीदार मिल टेस्ट रिपोर्ट और बैच ट्रेसेबिलिटी की जाँच कैसे करे?"
+      },
+      "body": {
+        "en": "<p>An EN 10204 3.1 report links chemical composition and mechanical results to a specific inspected lot. The steel grade, heat number, class marking and coating batch must agree with the packing list and carton labels.</p><p>Traceability breaks when several heats are blended under one carton label or when the test report carries a different diameter range from the goods. Both conditions justify holding the lot for clarification.</p><p>The buyer should retain the report with the delivery note and inspect a sample against the stated values. Consistency across marking, documents and physical parts is the real evidence of process discipline.</p>",
+        "zh": "<p>EN 10204 3.1 报告把化学成分与力学性能结果关联到具体受检批次；钢号、炉号、等级标记与镀层批次须与装箱单、箱唛一致。</p><p>若多个炉号混装在同一箱唛下，或报告覆盖的直径范围与实物不符，追溯链即中断，应暂停收货并要求供方澄清。</p><p>买方应将报告与送货单一起归档，并抽样核对实物与列明数值。标记、单据与实物三者一致，才是过程受控的真实证据。</p><p>报告中的试验方法标准号与样品直径应同时列明，便于买方按同一标准复核；复印件应清晰可辨炉号与签章。</p>"
+      }
+    },
+    {
+      "id": "rfq-specification-and-inspection-agreement",
+      "heading": {
+        "en": "What technical elements belong in an enquiry and inspection agreement?",
+        "zh": "询价与技术验收约定应包含哪些要素？",
+        "es": "¿Qué elementos técnicos debe incluir la consulta y el acuerdo de inspección?",
+        "fr": "Quels éléments techniques figurer dans la demande et l’accord d’inspection ?",
+        "pt": "Quais elementos técnicos devem constar na consulta e no acordo de inspeção?",
+        "ar": "ما العناصر التقنية التي يجب تضمينها في الاستفسار واتفاق الفحص؟",
+        "ru": "Какие технические элементы включать в запрос и соглашение о проверке?",
+        "ja": "照会と検査取り決めにはどの技術要素を含めるべきか？",
+        "de": "Welche technischen Angaben gehören in Anfrage und Prüfvereinbarung?",
+        "hi": "पूछताछ और निरीक्षण समझौते में किस तकनीकी तत्वों का समावेश हो?"
+      },
+      "body": {
+        "en": "<p>A complete enquiry states standard number, property class, diameter, pitch, length, head style, coating standard and minimum thickness, packing method and required test documents. Ambiguity in any field invites substitution.</p><p>Agree the inspection plan before order release: sampling standard such as ISO 3269, gauges and measuring tools, coating check method, and the action taken when a sampled piece fails. Define who retains the sealed lot sample.</p><p>Record nonconformity handling in writing so that a rejected lot is segregated and returned or reworked under a defined procedure, rather than mixed into site stock.</p>",
+        "zh": "<p>完整询价应写明标准号、性能等级、直径、螺距、长度、头部型式、涂层标准与最小厚度、包装方式及所需试验单据；任一项含糊都会带来替代风险。</p><p>下单前约定检验方案：抽样标准（如 ISO 3269）、量规与测量工具、镀层检测方法，以及抽样不合格时的处置方式，并明确封存样品的保管方。</p><p>将不合格品处置程序书面化，确保被拒收批次隔离并按约定退换或返工，不会混入工地库存。</p><p>验收约定还应明确复检与仲裁流程，由双方封存样品送约定的第三方检测，避免争议时缺少可复现的实物依据。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
@@ -247,7 +361,7 @@
       },
       "body": {
         "en": "<p>See frequently asked questions below.</p> <p>A supplier list is useful for finding candidates and almost useless for qualifying them, because a certificate is a statement about a management system rather than about a product. What the buyer actually needs to know is whether the system covers the processes that matter for this order: heading and threading, heat treatment, coating, sorting and packing, and whether those processes are performed in-house or subcontracted. A certificate whose scope excludes heat treatment tells you the mill buys treated parts, which is a different risk profile from one that treats in-house.</p>\n<p>Verification is a short sequence and should be done before the first order, not after the first complaint. Take the certificate number and issuing body, confirm the body is accredited by a recognised national accreditation service, and check the certificate on the body's own register rather than on a scan supplied by the seller. Read the scope wording, the site address and the validity dates. Then ask for the most recent surveillance audit summary and the corrective actions it raised; a mill that can produce that document has a working system, and one that cannot has a certificate.</p>\n<p>Certification is only one of several proofs, and the strongest buyers ask for all of them. A product certificate tied to the standard being bought - ISO 898-1 for property classes, EN 14399 for structural bolting systems, ASTM A325 or F1554 for inch-series structural bolts - is more informative than a system certificate. A laboratory report from an accredited facility, a dimensional and coating report per lot, and a third-party pre-shipment inspection complete the set. Where the end user is a mine, a utility or a public agency, the incoming inspection at destination is the step that will actually be applied, so it is worth rehearsing it before loading.</p>\n<p>Selecting among verified manufacturers then comes down to capability rather than paperwork. Ask what the mill can hold in tolerance on the sizes you buy, what its coating line can achieve in mass per unit area, how it controls heat numbers through coating and packing, and what its realistic lead time is for a repeat order. Ask for two references from buyers in a comparable market, and ask each reference the same three questions: did the documentation match the goods, did the delivery date hold, and how was the one problem handled.</p>\n<p>The pre-order checklist that follows from this is short enough to use: certificate verified on the issuer's register, scope including the relevant processes, product standard named on the purchase order, heat-number traceability agreed, coating specified by mass and tested, inspection step agreed with photographs before sealing, packing list matching the invoice, and a named contact who answers technical questions. If any line is blank, the order is not ready, however good the price looks.</p>",
-        "zh": "<p>常见问题见下文。</p> 相关资源：<a href=\"/zh/products/astm-a325-structural-bolt-set/\">高强度螺栓</a> <a href=\"/zh/products/anchor-bolts/\">锚栓</a> 不锈钢紧固件 <a href=\"/zh/products/din931-hex-bolt-grade-8-8-hdg/\">六角螺栓</a> <a href=\"/zh/products/nylon-lock-nuts/\">锁紧螺母</a> <a href=\"/zh/products/washers/\">垫圈</a> <a href=\"/zh/products/self-drilling-screws/\">自钻螺钉</a> 内六角螺钉。\n<p>供应商名单便于寻找候选对象，却几乎不能用于评定资质，因为证书说明的是管理体系，而非某件产品。买家真正需要确认的是：该体系是否覆盖本订单关键工序——打头与搓丝、热处理、镀层、分选与包装，以及这些工序是自产还是外包。证书范围不含热处理，说明工厂外购处理好的零件，其风险特征与自产热处理的工厂不同。</p>\n<p>核验流程很短，应在首单之前完成，而不是首次投诉之后。记下证书编号与发证机构，确认该机构经认可的国家认可机构授权，并在机构自身登记簿上核验证书，而不是看卖家提供的扫描件。核对范围表述、厂区地址和有效期。再索取最近一次监督审核摘要及其提出的纠正措施：能拿出这份文件的工厂体系在运转，拿不出的只是一张证书。</p>\n<p>认证只是多项证明之一，成熟买家会要求全部齐备。与所购标准挂钩的产品证书——性能等级对应 ISO 898-1，结构螺栓体系对应 EN 14399，英制结构螺栓对应 ASTM A325 或 F1554——比体系证书更有信息量。再加上认可实验室报告、逐批尺寸与镀层报告、第三方装船前检验，整套证明才算完整。当最终用户是矿山、公用事业或公共机构时，目的地到货检验才是真正会执行的环节，因此装柜前值得先演练一遍。</p>\n<p>在已核验的工厂之间筛选，最终看能力而非纸面材料。要问清：在所购规格上工厂能把公差控制到什么水平、镀层线能达到多大单位面积质量、如何在镀层与包装过程中控制炉批号、重复订单的实际交期。再要两个可比市场买家的推荐，对每个推荐对象问同样三个问题：单据是否与货物一致、交期是否兑现、出现过的一次问题是如何处理的。</p>\n<p>由此得到的下单前清单简短可用：证书已在发证机构登记簿核验、范围涵盖相关工序、采购订单写明产品标准、炉批号追溯达成一致、镀层按质量指定并检测、检验环节约定封箱前拍照、装箱单与发票一致、有能回答技术问题的指定联系人。任何一项空缺，价格再好看订单也不算就绪。</p>",
+        "zh": "<p>常见问题见下文。</p> 相关资源：<a href=\"/zh/products/astm-a325-structural-bolt-set/\">高强度螺栓</a> <a href=\"/zh/products/anchor-bolts/\">锚栓</a> 不锈钢紧固件 <a href=\"/zh/products/din931-hex-bolt-grade-8-8-hdg/\">六角螺栓</a> <a href=\"/zh/products/nylon-lock-nuts/\">锁紧螺母</a> <a href=\"/zh/products/washers/\">垫圈</a> <a href=\"/zh/products/self-drilling-screws/\">自钻螺钉</a> 内六角螺钉。\n<p>供应商名单便于寻找候选对象，却几乎不能用于评定资质，因为证书说明的是管理体系，而非某件产品。买家真正需要确认的是：该体系是否覆盖本订单关键工序——打头与搓丝、热处理、镀层、分选与包装，以及这些工序是自产还是外包。证书范围不含热处理，说明工厂外购处理好的零件，其风险特征与自产热处理的工厂不同。</p>\n<p>核验流程很短，应在首单之前完成，而不是首次投诉之后。记下证书编号与发证机构，确认该机构经认可的国家认可机构授权，并在机构自身登记簿上核验证书，而不是看卖家提供的扫描件。核对范围表述、厂区地址和有效期。再索取最近一次监督审核摘要及其提出的纠正措施：能拿出这份文件的工厂体系在运转，拿不出的只是一张证书。</p>\n<p>认证只是多项证明之一，成熟买家会要求全部齐备。与所购标准挂钩的产品证书——性能等级对应 ISO 898-1，结构螺栓体系对应 EN 14399，英制结构螺栓对应 ASTM A325 或 F1554——比体系证书更有信息量。再加上认可实验室报告、逐批尺寸与镀层报告、第三方装船前检验，整套证明才算完整。当最终用户是矿山、公用事业或公共机构时，目的地到货检验才是真正会执行的环节，因此装柜前值得先演练一遍。</p>\n<p>在已核验的工厂之间筛选，最终看能力而非纸面材料。要问清：在所购规格上工厂能把公差控制到什么水平、镀层线能达到多大单位面积质量、如何在镀层与包装过程中控制炉批号、重复订单的实际交期。再要两个可比市场买家的推荐，对每个推荐对象问同样三个问题：单据是否与货物一致、交期是否兑现、出现过的一次问题是如何处理的。</p>\n<p>由此得到的下单前清单简短可用：证书已在发证机构登记簿核验、范围涵盖相关工序、采购订单写明产品标准、炉批号追溯达成一致、镀层按质量指定并检测、检验环节约定封箱前拍照、装箱单与发票一致、有能回答技术问题的指定联系人。任何一项空缺，价格再好看订单也不算就绪。</p><p>对按批次交付的紧固件，建议将标准号、性能等级、炉号与试验报告编号写在同一个追溯表中，并在收货、入库与发料三个节点核对。任何一处标注不一致都应暂停流转，待供方提供书面说明与补正文件后再放行。</p>",
         "es": "<p>Consulte las preguntas frecuentes a continuación.</p> Recursos relacionados: <a href=\"/es/products/astm-a325-structural-bolt-set/\">pernos de alta resistencia</a> <a href=\"/es/products/anchor-bolts/\">pernos de anclaje</a> sujetadores de acero inoxidable <a href=\"/es/products/din931-hex-bolt-grade-8-8-hdg/\">pernos hexagonales</a> <a href=\"/es/products/nylon-lock-nuts/\">tuercas de seguridad</a> <a href=\"/es/products/washers/\">arandelas</a> <a href=\"/es/products/self-drilling-screws/\">tornillos autor perforantes</a> tornillos de cabeza hueca.",
         "ar": "<p>انظر الأسئلة الشائعة أدناه.</p> موارد ذات صلة: <a href=\"/ar/products/astm-a325-structural-bolt-set/\">براغي عالية الشد</a> <a href=\"/ar/products/anchor-bolts/\">براغي التثبيت</a> مثبتات من الفولاذ المقاوم للصدأ <a href=\"/ar/products/din931-hex-bolt-grade-8-8-hdg/\">براغي سداسية</a> <a href=\"/ar/products/nylon-lock-nuts/\">صواميل قفل</a> <a href=\"/ar/products/washers/\">حلقات</a> <a href=\"/ar/products/self-drilling-screws/\">براغي ذاتية الحفر</a> براغي مقبس.",
         "fr": "<p>Consultez les questions fréquemment posées ci-dessous.</p> Ressources connexes : <a href=\"/fr/products/astm-a325-structural-bolt-set/\">boulons à haute résistance</a> <a href=\"/fr/products/anchor-bolts/\">boulons d'ancrage</a> fixations en acier inoxydable <a href=\"/fr/products/din931-hex-bolt-grade-8-8-hdg/\">boulons à tête hexagonale</a> <a href=\"/fr/products/nylon-lock-nuts/\">écrous de blocage</a> <a href=\"/fr/products/washers/\">rondelles</a> <a href=\"/fr/products/self-drilling-screws/\">vis autoperceuses</a> vis à six pans creux.",
