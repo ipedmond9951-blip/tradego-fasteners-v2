@@ -296,6 +296,139 @@
           }
         }
       ]
+    },
+    {
+      "id": "port-mechanics",
+      "heading": {
+        "en": "From Kilindini to ICD Naivasha: how a fastener container actually moves",
+        "zh": "从基林迪尼到奈瓦沙内陆港：一个紧固件货柜的真实动线",
+        "es": "De Kilindini al ICD Naivasha: cómo se mueve realmente un contenedor",
+        "fr": "De Kilindini à l'ICD Naivasha : le parcours réel d'un conteneur",
+        "pt": "De Kilindini ao ICD Naivasha: como um contêiner realmente circula",
+        "ar": "من كيلنديني إلى ICD نيفاشا: كيف يتحرك حاوية فعلياً",
+        "ru": "От Килиндини до ICD Наиваша: как реально движется контейнер",
+        "ja": "キリンディニから ICD ナイバシャへ：コンテナの実際の流れ",
+        "de": "Von Kilindini zum ICD Naivasha: wie ein Container wirklich läuft",
+        "hi": "किलिंडिनी से ICD नाइवाशा तक: कंटेनर वास्तव में कैसे चलता है"
+      },
+      "body": {
+        "en": "<p>Mombasa is not one port but a set of handoffs. Cargo is discharged at Kilindini or the second container terminal, then either devanned at a container freight station for local delivery or moved under bond to an inland container depot, most often ICD Naivasha on the standard gauge railway or ICD Embakasi for Nairobi delivery.</p><p>Each handoff has its own clock. Discharge, terminal storage, CFS devanning, customs release and the rail or road leg are separate steps, and demurrage starts when free time at the terminal expires, not when the goods arrive at the buyer's gate. For a fastener container the practical consequence is: get the release documents to the agent before the vessel berths, not after.</p><p>Transit cargo bound for Uganda, Rwanda, South Sudan or eastern DRC leaves under a transit bond and is sealed, with the seal number recorded against the entry. The Northern Corridor route runs Mombasa to Kampala, roughly 1,200 km, and to Kigali a further 500 km; road condition and weighbridge compliance decide the schedule more than distance does. Overloaded trucks are turned back, and a container that is re-routed or re-sealed mid-transit triggers a reconciliation exercise that costs days.</p><p>Load accordingly: weight evenly distributed, heavy structural bolts low, and a stuffing plan that lets a CFS devan a partial consignment without disturbing the rest.</p>",
+        "zh": "<p>蒙巴萨不是一个港口，而是一串交接环节。货物在基林迪尼或第二个集装箱码头卸船，然后在集装箱货运站拆箱供本地交付，或者凭保税转运到内陆集装箱场站——最常见是标轨铁路的奈瓦沙 ICD，供内罗毕交付则走恩巴卡西 ICD。</p><p>每个环节都有自己的计时器。卸船、码头堆存、货运站拆箱、清关放行、铁路或公路段是分开的步骤，滞箱费从码头免费用期结束起算，不是从货到买方门口起算。对紧固件货柜的现实含义是：船靠泊之前把放行单据交到代理手上，不是靠泊之后。</p><p>发往乌干达、卢旺达、南苏丹或刚果（金）东部的过境货，走保税转运并施加关封，关封号要记在报关单上。北部走廊从蒙巴萨到坎帕拉约 1,200 公里，再往基加利加 500 公里；决定工期的是路况与地磅合规，而不是距离。超载车会被拦回，中途改道或重新加封会触发核销流程，代价是几天。</p><p>装载要照这个来：重量均匀分布、重型结构螺栓放低位，装柜方案要能让货运站拆一部分货而不动其余。</p>"
+      }
+    },
+    {
+      "id": "standards-route",
+      "heading": {
+        "en": "KEBS conformity route and EAC harmonised standards for fasteners",
+        "zh": "KEBS 合格评定路径与东共体统一标准",
+        "es": "Ruta de conformidad KEBS y normas armonizadas de la EAC",
+        "fr": "Voie de conformité KEBS et normes harmonisées EAC",
+        "pt": "Rota de conformidade KEBS e normas harmonizadas da EAC",
+        "ar": "مسار مطابقة KEBS والمعايير المنسقة في EAC",
+        "ru": "Маршрут соответствия KEBS и гармонизированные стандарты EAC",
+        "ja": "KEBS 適合ルートと EAC 整合規格",
+        "de": "KEBS-Konformitätsweg und harmonisierte EAC-Normen",
+        "hi": "KEBS अनुरूपता मार्ग और EAC सामंजस्य मानक"
+      },
+      "body": {
+        "en": "<p>Kenya requires pre-export verification of conformity for regulated products, and fasteners used in structural and safety-critical applications fall inside that net. The route is decided before production: a consignment-specific certificate of conformity through an appointed inspection body, or a route based on a registered quality system and periodic testing, depending on how the goods are classified and how often the buyer ships.</p><p>Practically, the buyer should confirm three things with the supplier before the order is placed. First, which route applies to the specific tariff line and end use. Second, who issues the certificate and what sampling the inspection body will require. Third, that the certificate will be issued against the actual shipment, with the invoice, packing list and test reports matching item by item.</p><p>On the standard side, Kenya works within the East African harmonised system, which draws heavily on ISO for fasteners: ISO 898-1 for mechanical properties, ISO 4014 and 4032 for hex bolts and nuts, ISO 4759-1 for tolerances, ISO 3506 for stainless. Where a Kenyan or EAC standard exists for a specific product it takes precedence for market access, so the purchase order should cite both the international reference and, where the buyer knows it, the local designation.</p><p>A certificate that lists a different quantity, a different item code or a different grade from the shipping documents is worse than no certificate: it stops the clearance and restarts it.</p>",
+        "zh": "<p>肯尼亚对受管制产品要求出口前合格评定，结构与安全关键用途的紧固件在这一网内。路径在生产前就要定：按批次出具合格证书，走指定检验机构；或基于已注册质量体系与周期检测的路径——取决于货物分类和买方发运频次。</p><p>实务上，买方在下单前应与供应商确认三件事：一、该税则号与最终用途适用哪条路径；二、证书由谁签发、检验机构会要求什么抽样；三、证书是否针对实际发运批次签发，且发票、装箱单、检测报告逐项对应。</p><p>标准层面，肯尼亚在东共体统一体系内运作，紧固件大量引用 ISO：力学性能 ISO 898-1、六角螺栓螺母 ISO 4014/4032、公差 ISO 4759-1、不锈钢 ISO 3506。若某产品有肯尼亚或东共体专门标准，市场准入以它为准，所以采购单应同时写明国际标准与（买方已知时）当地编号。</p><p>证书上的数量、料号或等级与运输单据不一致，比没有证书更糟：它会让清关停住并从头再来。</p>"
+      }
+    },
+    {
+      "id": "spec-tolerances",
+      "heading": {
+        "en": "Tolerances and thread fit for Kenyan structural and port applications",
+        "zh": "肯尼亚结构与港口应用的公差与螺纹配合",
+        "es": "Tolerancias y ajuste de rosca para aplicaciones estructurales y portuarias",
+        "fr": "Tolérances et ajustement du filetage pour applications structurelles et portuaires",
+        "pt": "Tolerâncias e ajuste de rosca para aplicações estruturais e portuárias",
+        "ar": "التحملات وملاءمة اللولب للتطبيقات الإنشائية والمينائية",
+        "ru": "Допуски и посадка резьбы для строительных и портовых применений",
+        "ja": "構造・港湾用途の公差とねじ嵌合",
+        "de": "Toleranzen und Gewindepassung für Bau- und Hafenanwendungen",
+        "hi": "संरचनात्मक और पोर्ट अनुप्रयोगों के लिए सहनशीलता और थ्रेड फिट"
+      },
+      "body": {
+        "en": "<p>Port and terminal work is where tolerance discipline pays: crane rails, container guides, mooring hardware and shed steelwork all depend on bolts that fit the first time, because the alternative is reaming on a live quay.</p><p>Specify <strong>ISO 4014</strong> bolts, <strong>ISO 4032</strong> nuts, <strong>ISO 4759-1</strong> tolerances, and the product grade that suits the process: A for machined bolts up to M24, B for normal commercial sizes, C where hot forging sets a wider allowance. Thread fit is 6g/6H per ISO 965-2 for plain and zinc-plated fasteners; hot-dip galvanized assemblies need 6AZ nuts per ISO 965-5, and this must be on the drawing rather than discovered at the quay.</p><p>Salt air changes one more thing: galvanized and stainless assemblies both need the thread to run freely after weeks at sea, so specify that every carton is checked with a nut run down the full thread before packing, not only at the sample stage. Length under head, thread length to ISO 4014, and a defined protrusion of at least two full threads past the nut complete the specification.</p>",
+        "zh": "<p>港口与码头工程最能体现公差纪律的价值：岸桥轨道、集装箱导槽、系泊件、库棚钢结构，都取决于螺栓一次装到位——否则就得在作业中的码头上铰孔。</p><p>指定 <strong>ISO 4014</strong> 螺栓、<strong>ISO 4032</strong> 螺母、<strong>ISO 4759-1</strong> 公差，以及适配工艺的等级：M24 及以下机加工螺栓用 A 级，常规商用规格用 B 级，热锻件因偏差更宽用 C 级。螺纹配合为 ISO 965-2 的 6g/6H（素件与镀锌件）；热浸镀锌组件必须配 ISO 965-5 的 6AZ 螺母，且要写在图纸上，而不是到码头才发现。</p><p>海上盐雾还多一条：镀锌与不锈钢组件都要保证在海上数周后螺纹仍能自由旋合，所以装箱前逐箱做螺母跑全程螺纹的检查，不能只做抽样阶段。头部下长度、按 ISO 4014 的螺纹长度、以及螺母外至少两扣的既定外露量，构成完整规格。</p>"
+      }
+    },
+    {
+      "id": "material-grades",
+      "heading": {
+        "en": "Grades for quay structures, reefer racks and container-handling equipment",
+        "zh": "码头结构、冷箱架与集装箱装卸设备的等级选择",
+        "es": "Grados para estructuras de muelle, racks de reefer y equipos de manejo",
+        "fr": "Nuances pour structures de quai, racks reefer et engins de manutention",
+        "pt": "Classes para estruturas de cais, racks reefer e equipamentos de movimentação",
+        "ar": "الدرجات لهياكل الأرصفة وحوامل المبردات ومعدات المناولة",
+        "ru": "Классы для причальных конструкций, рефрижераторных стоек и перегрузочной техники",
+        "ja": "岸壁構造・リーファーラック・荷役機械の等級",
+        "de": "Werkstoffklassen für Kaistrukturen, Reefer-Gestelle und Umschlagtechnik",
+        "hi": "क्वे संरचना, रीफर रैक और कंटेनर हैंडलिंग उपकरण के ग्रेड"
+      },
+      "body": {
+        "en": "<p>Property classes per <strong>ISO 898-1</strong> map cleanly onto port assets. Class 4.8 at 420 MPa nominal tensile is for guard rails, cable tray, signage and light cladding. Class 8.8 at 830 MPa with a 640 MPa proof load is the working grade for shed frames, reefer racks and conveyor supports. Class 10.9 at 1,040 MPa belongs on crane runway connections, spreader and lifting-equipment interfaces, and slip-critical joints where preload is part of the design.</p><p>Anything that touches seawater or constant washdown goes stainless: <strong>ISO 3506-1</strong> A4-70/A4-80 for mooring hardware, ladders, and the fasteners on reefer rack guides exposed to condensate. A2-70 is adequate inland but not on the quay. Where stainless is bolted to galvanized steel, isolate the contact; the couple corrodes the zinc and the resulting rust looks like a coating failure.</p><p>Lifting equipment deserves a separate note: fasteners on spreaders and lifting beams are part of a safety-critical assembly, so the grade, the certificate and the traceability have to be documented per assembly, not per container. If the buyer's engineer has designed to a specific class, supplying a higher one is not automatically acceptable, because it changes the preload and the failure mode.</p>",
+        "zh": "<p>按 <strong>ISO 898-1</strong> 的性能等级可以干净地对应到港口资产。4.8 级名义抗拉 420 MPa，用于护栏、桥架、标识与轻质围护。8.8 级抗拉 830 MPa、屈服载荷 640 MPa，是库棚钢架、冷箱架、输送机支架的常用等级。10.9 级抗拉 1,040 MPa，用于岸桥轨道连接、吊具与起重设备接口，以及预紧力属于设计条件的摩擦型节点。</p><p>凡接触海水或长期冲洗的部位一律不锈钢：<strong>ISO 3506-1</strong> 的 A4-70/A4-80 用于系泊件、爬梯，以及暴露在冷凝水中的冷箱架导槽紧固件。A2-70 在内陆够用，在码头不够。不锈钢与镀锌钢直接连接处要隔离；电偶会腐蚀锌层，锈迹看起来像涂层失效。</p><p>起重设备要单独说一句：吊具与吊梁上的紧固件属于安全关键装配，等级、证书与追溯要按装配件记录，不是按货柜记录。若买方工程师已按特定等级设计，供更高等级并不自动可接受——它会改变预紧力与失效模式。</p>"
+      }
+    },
+    {
+      "id": "coastal-coatings",
+      "heading": {
+        "en": "Coatings for salt air: what survives a Mombasa year",
+        "zh": "盐雾环境涂层：什么能扛住蒙巴萨一年",
+        "es": "Recubrimientos para aire salino: qué resiste un año en Mombasa",
+        "fr": "Revêtements pour air salin : ce qui survit un an à Mombasa",
+        "pt": "Revestimentos para ar salino: o que sobrevive a um ano em Mombaça",
+        "ar": "الطلاءات لهواء مالح: ما يصمد عاماً في مومباسا",
+        "ru": "Покрытия для морского воздуха: что выдерживает год в Момбасе",
+        "ja": "塩害環境の皮膜：モンバサで 1 年もつもの",
+        "de": "Beschichtungen für Salzwasserluft: was ein Jahr Mombasa übersteht",
+        "hi": "नमकीन हवा के लिए कोटिंग: मोम्बासा में एक साल क्या टिकता है"
+      },
+      "body": {
+        "en": "<p>Mombasa is a marine atmosphere with high humidity and chloride deposition, and the yard is often within sight of the water. Under those conditions electro-galvanized at 5-12 µm per <strong>ISO 4042</strong> is a protected-interior finish only; it has no business on an outdoor rack.</p><p>Hot-dip galvanizing per <strong>ISO 10684</strong> at 45-85 µm, typically 320-610 g/m², is the baseline for outdoor steelwork and gives years rather than months, provided the coating is thick enough on the thread flanks as well as the shank. Zinc flake at 5-10 µm is the route for 10.9 and above, where hot-dip heat would soften the part and electroplating would risk hydrogen embrittlement.</p><p>Salt spray results to <strong>ISO 9227</strong> are laboratory hours; treat them as supplier screening, and let measured thickness and coating mass decide acceptance. Two site rules matter more than any certificate: every cut, drilled hole and wrench mark gets a zinc-rich touch-up the same day, and stainless is never bolted directly against galvanized steel without an isolating washer. Fasteners stored in an open yard through a monsoon will fail inspection for reasons the supplier cannot fix.</p>",
+        "zh": "<p>蒙巴萨是海洋性大气，湿度高、氯盐沉积重，堆场常常就在水边视线内。这种条件下，按 <strong>ISO 4042</strong> 电镀锌 5-12 µm 只能算室内受保护环境的做法，室外货架不该用它。</p><p>按 <strong>ISO 10684</strong> 的热浸镀锌 45-85 µm、锌层通常 320-610 g/m²，是室外钢构的基准，做得好是以年计而不是以月计——前提是螺纹牙侧与杆部都够厚。锌铝涂层 5-10 µm 是 10.9 级以上的做法：热浸温度会软化零件，电镀又有氢脆风险。</p><p>按 <strong>ISO 9227</strong> 的盐雾结果是实验室小时数，只作供应商初筛，验收看实测厚度与锌层质量。现场有两条规矩比任何证书都重要：所有切头、钻孔、扳手打滑处当天富锌修补；不锈钢绝不在无隔离垫圈的情况下直接压在镀锌钢上。露天堆场放过一个雨季的紧固件，检验不合格的原因供应商修不了。</p>"
+      }
+    },
+    {
+      "id": "inspection-transit",
+      "heading": {
+        "en": "Inspection before stuffing, and what to check when the container is opened",
+        "zh": "装箱前检验，以及开柜时该查什么",
+        "es": "Inspección antes de estibar y qué revisar al abrir el contenedor",
+        "fr": "Inspection avant arrimage et contrôles à l'ouverture du conteneur",
+        "pt": "Inspeção antes de estufar e o que verificar na abertura",
+        "ar": "الفحص قبل التحميل وما يجب فحصه عند فتح الحاوية",
+        "ru": "Контроль перед погрузкой и что проверять при вскрытии контейнера",
+        "ja": " stuffing 前検査と開梱時の確認事項",
+        "de": "Prüfung vor der Beladung und Kontrolle beim Öffnen",
+        "hi": "भरने से पहले निरीक्षण और कंटेनर खुलने पर क्या जाँचें"
+      },
+      "body": {
+        "en": "<p>Two inspection moments decide whether a Mombasa shipment goes smoothly: before the container is stuffed, and when it is opened at the depot.</p><p>Before stuffing: mill certificate to <strong>EN 10204 3.1</strong> with heat numbers matching the carton labels; head markings legible with class symbol and manufacturer's mark; dimensional and thread gauging to ISO 1502 on a sample per lot; hardness recorded per lot; coating thickness at three points per sample and coating mass on a sample; de-embrittlement records for electroplated 10.9 and above. Then a nut run down the full thread on every carton of galvanized assemblies, because sea air plus a tight 6H/6AZ interface is where a seized nut shows up three weeks later.</p><p>At opening: count against the packing list, check carton condition for water damage, verify the seal number against the transit document, and confirm the certificate of conformity covers exactly what is inside. Photograph the first row as opened, with the seal and the container number in frame; that image is the evidence base for any claim.</p><p>Store under cover and off the ground. A fastener container left on a chassis in the yard through a rain week will show surface rust on the top layer, and that rust is a handling failure, not a material one.</p>",
+        "zh": "<p>两个检验节点决定蒙巴萨货走得顺不顺：装柜之前，和在内陆场站开柜之时。</p><p>装箱前：按 <strong>EN 10204 3.1</strong> 的材质书且炉号与箱标一致；头部标记清晰，含等级代号与制造者标记；每批抽样按 ISO 1502 做尺寸与螺纹通止规；每批记录硬度；每样本三点测厚并抽件测锌层质量；10.9 级以上电镀件的去氢记录。最后，镀锌组件每箱都试拧螺母跑完全程螺纹——海风加上紧配合的 6H/6AZ 界面，卡死的螺母往往三周后才冒出来。</p><p>开柜时：按装箱单点数，检查纸箱水损，核对关封号与转运单据，确认合格证书覆盖的正是柜内货物。开柜第一排拍照，画面里带关封与箱号；这张图就是日后索赔的证据基础。</p><p>垫高遮盖入库。雨季把紧固件货柜搁在堆场车架上放一周，顶层就会起浮锈，那是搬运与存储问题，不是材料问题。</p>"
+      }
+    },
+    {
+      "id": "procurement-qa",
+      "heading": {
+        "en": "Questions Kenyan and transit buyers raise before ordering",
+        "zh": "肯尼亚与过境买方下单前常问的问题",
+        "es": "Preguntas de compradores kenianos y de tránsito antes de pedir",
+        "fr": "Questions des acheteurs kényans et de transit avant commande",
+        "pt": "Perguntas de compradores quenianos e de trânsito antes de pedir",
+        "ar": "أسئلة المشترين الكينيين وعابري الترانزيت قبل الطلب",
+        "ru": "Вопросы кенийских покупателей и транзитных грузов до заказа",
+        "ja": "ケニアおよびトランジット買い手の事前質問",
+        "de": "Fragen kenianischer und Transit-Käufer vor der Bestellung",
+        "hi": "केन्याई और ट्रांज़िट खरीदारों के सामान्य प्रश्न"
+      },
+      "body": {
+        "en": "<p><strong>Which conformity route applies to us?</strong> It depends on the tariff line and the end use, and it should be settled before production. The buyer's clearing agent is the right person to confirm it in writing.</p><p><strong>Can the certificate match our exact shipment?</strong> It must, line by line, against invoice and packing list. Mismatched paperwork is the most common cause of a stalled clearance at Mombasa.</p><p><strong>Do galvanized bolts arrive with over-tapped nuts?</strong> Yes, 6AZ nuts are quoted with the bolts and stated on the drawing. Without them the assembly does not run.</p><p><strong>Can you ship to Kampala or Kigali under transit?</strong> Yes, with the transit bond and seal number recorded, and documents prepared for the corridor rather than for Mombasa delivery.</p><p><strong>How is the container loaded for partial devanning?</strong> Heavy bolts low, cartons labelled by item, and a stuffing plan that lets a CFS take part of the load without disturbing the rest.</p><p><strong>What should the enquiry contain?</strong> Application, standard, size and length, grade, coating, quantity, final destination and whether transit applies. Commercial terms, schedule and the documentation package are confirmed in the written offer for each order.</p>",
+        "zh": "<p><strong>我们适用哪条合格评定路径？</strong>取决于税则号与最终用途，应在生产前定下来。由买方的清关代理书面确认最稳妥。</p><p><strong>证书能与我们的实际批次对上吗？</strong>必须逐项对应发票与装箱单。单据不一致是蒙巴萨清关停摆最常见的原因。</p><p><strong>镀锌螺栓会配加大内螺纹螺母吗？</strong>会，6AZ 螺母与螺栓同单报出并写在图纸上。没有它装配根本跑不通。</p><p><strong>能按过境方式发到坎帕拉或基加利吗？</strong>可以，保税转运与关封号如实记录，单据按走廊而非蒙巴萨交付准备。</p><p><strong>柜内怎么装才能部分拆箱？</strong>重型螺栓放低位、纸箱按料号标识，装柜方案要能让货运站取走一部分而不动其余。</p><p><strong>询价该写什么？</strong>用途部位、标准、规格与长度、等级、表面处理、数量、最终目的地，以及是否过境。商务条款、交期与文件包，均在每单书面报价中确认。</p>"
+      }
     }
   ],
   "relatedProducts": [
