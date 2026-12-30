@@ -220,6 +220,120 @@
       }
     },
     {
+      "id": "property-class-and-standard-number-mapping-for-east-africa",
+      "heading": {
+        "en": "How do property classes and standard numbers map in East African tenders?",
+        "zh": "东非招标中性能等级与标准号如何对应？",
+        "es": "¿Cómo se corresponden las clases y normas en las licitaciones de África Oriental?",
+        "fr": "Comment les classes et numéros de norme correspondent-ils dans les appels d’offres d’Afrique de l’Est ?",
+        "pt": "Como as classes e normas correspondem nos editais da África Oriental?",
+        "ar": "كيف ترتبط فئات الخصائص وأرقام المعايير في مناقصات شرق أفريقيا؟",
+        "ru": "Как классы прочности и номера стандартов соответствуют в тендерах Восточной Африки?",
+        "ja": "東アフリカの入札では性能等級と規格番号がどう対応しますか？",
+        "de": "Wie entsprechen Festigkeitsklassen und Normnummern in Ausschreibungen Ostafrikas?",
+        "hi": "पूर्वी अफ़्रीका के टेंडर में गुणधर्म श्रेणियाँ और मानक कैसे मेल खाते हैं?"
+      },
+      "body": {
+        "en": "<p>East African construction tenders usually cite ISO or DIN numbers rather than local grade names. ISO 898-1 defines carbon steel classes 8.8 and 10.9 for bolts, and ISO 898-2 defines the matching nut classes.</p><p>Dimension standards such as ISO 4014, ISO 4017 and ISO 4032 set hex bolt and nut geometry; ISO 3506-1 covers A2-70 and A4-80 stainless grades for coastal or process work.</p><p>The buyer should list the standard number, class, diameter, pitch and finish on the enquiry, and check KEBS, TBS or UNBS import requirements separately from the product standard cited in the contract.</p>",
+        "zh": "<p>东非建筑招标通常引用 ISO 或 DIN 标准号，而非本地牌号名称。ISO 898-1 规定碳钢螺栓的 8.8、10.9 性能等级，ISO 898-2 规定配套螺母等级，两者应成对订购。</p><p>尺寸方面，ISO 4014、ISO 4017 与 ISO 4032 分别规定六角头螺栓与螺母的几何尺寸；ISO 3506-1 覆盖沿海或工艺装置用的 A2-70、A4-80 不锈钢等级。</p><p>买方应在询价中同时列出标准号、等级、直径、螺距与表面处理，并单独核对 KEBS、TBS 或 UNBS 的进口要求，不要把它与合同引用的产品标准混为一谈。</p>"
+      }
+    },
+    {
+      "id": "thread-diameter-and-hole-clearance-criteria",
+      "heading": {
+        "en": "Which thread diameters and clearance holes fit regional steelwork?",
+        "zh": "区域钢结构应选用哪些螺纹直径与通孔间隙？",
+        "es": "¿Qué diámetros de rosca y holguras de taladro convienen al acero regional?",
+        "fr": "Quels diamètres de filetage et jeux de perçage conviennent aux structures régionales ?",
+        "pt": "Quais diâmetros de rosca e folgas de furo servem para aço estrutural regional?",
+        "ar": "أي أقطار خيوط وفتحات تناسب الهياكل الفولاذية الإقليمية؟",
+        "ru": "Какие диаметры резьбы и зазоры отверстий подходят для региональных стальных конструкций?",
+        "ja": "地域の鋼構造に適するねじ径と下穴クリアランスは？",
+        "de": "Welche Gewindedurchmesser und Lochspiele passen zu regionalen Stahlbauten?",
+        "hi": "क्षेत्रीय स्टील संरचनाओं के लिए किस थ्रेड व्यास और छिद्र निकासी का उपयोग करें?"
+      },
+      "body": {
+        "en": "<p>Most structural and roofing connections in the region use M8, M10, M12, M16 and M20 metric threads; M12 and M16 dominate beam and column work. ISO 273 defines medium clearance hole diameters for these sizes.</p><p>ISO 965-1 sets 6g external and 6H internal metric tolerances, which suit general assembly. Thick coating on galvanized bolts reduces thread clearance, so nuts must be tapped with the coating allowance included.</p><p>Buyers moving between metric and inch markets should not substitute a nominal diameter without checking pitch and hole size. Mixed thread series on one site creates gauges that do not interchange and slows repair work.</p>",
+        "zh": "<p>本地区多数结构与屋面连接采用 M8、M10、M12、M16、M20 米制螺纹，其中梁柱节点以 M12 与 M16 最常见；ISO 273 规定了这些规格的中等通孔直径。</p><p>ISO 965-1 规定 6g 外螺纹与 6H 内螺纹公差，适合一般装配；镀锌螺栓的厚镀层会缩小螺纹间隙，螺母攻丝须预留镀层余量。</p><p>在米制与英制市场之间切换时，不能只按公称直径替代，还应核对螺距与孔径。同一工地混用螺纹系列会导致量规不通用，拖慢检修。</p>"
+      }
+    },
+    {
+      "id": "galvanizing-thickness-and-coating-match-by-zone",
+      "heading": {
+        "en": "How is coating thickness matched to coastal and inland exposure?",
+        "zh": "沿海与内陆暴露环境下如何匹配镀层厚度？",
+        "es": "¿Cómo se adapta el espesor de recubrimiento a la exposición costera e interior?",
+        "fr": "Comment adapter l’épaisseur du revêtement à l’exposition côtière ou intérieure ?",
+        "pt": "Como adaptar a espessura do revestimento à exposição costeira e interior?",
+        "ar": "كيف تُطابق سماكة الطلاء مع التعرض الساحلي والداخلي؟",
+        "ru": "Как подобрать толщину покрытия для прибрежного и континентального климата?",
+        "ja": "沿岸・内陸の暴露環境に応じてめっき厚をどう選ぶか？",
+        "de": "Wie wird die Schichtdicke an Küsten- und Binnenbelastung angepasst?",
+        "hi": "तटीय और आंतरिक परिवेश के अनुसार कोटिंग मोटाई कैसे चुनें?"
+      },
+      "body": {
+        "en": "<p>Coastal districts fall into the higher corrosivity classes of ISO 9223, while inland dry sites sit in lower classes. ISO 1461 sets minimum local zinc thickness for hot-dip galvanized parts, with threads commonly specified to 50 µm minimum.</p><p>ISO 10684 covers mechanically deposited and hot-dip zinc coatings on fasteners; for high-strength bolts where plating hydrogen is a concern, zinc-flake systems per ISO 4042 are specified with the required coating mass.</p><p>The buyer should state the exposure zone, coating standard and minimum thickness on the order, then check sampled pieces with a magnetic gauge before the lot is released to site.</p>",
+        "zh": "<p>沿海地区属于 ISO 9223 中较高的腐蚀性等级，内陆干燥地区等级较低。ISO 1461 规定热浸镀锌件的最小局部锌层厚度，螺纹部位通常要求不低于 50 µm。</p><p>ISO 10684 覆盖紧固件机械镀锌与热浸镀锌层；对担心电镀析氢的高强度螺栓，可按 ISO 4042 指定锌片涂层并注明镀层质量。</p><p>买方应在订单中写明暴露区域、涂层标准与最小厚度，批次发往工地前用磁性测厚仪抽检并确认结果。</p>"
+      }
+    },
+    {
+      "id": "port-clearance-and-test-document-checks",
+      "heading": {
+        "en": "Which documents should accompany a fastener consignment at port?",
+        "zh": "紧固件货物到港时应随附哪些单据？",
+        "es": "¿Qué documentos deben acompañar un envío de fijadores en el puerto?",
+        "fr": "Quels documents doivent accompagner un lot de fixations au port ?",
+        "pt": "Quais documentos devem acompanhar um lote de fixações no porto?",
+        "ar": "ما المستندات التي يجب أن ترافق شحنة المسامير في الميناء؟",
+        "ru": "Какие документы должны сопровождать партию крепежа в порту?",
+        "ja": "港到着時に締結部品ロットへ添付すべき書類は？",
+        "de": "Welche Dokumente sollten eine Verbindungselement-Sendung im Hafen begleiten?",
+        "hi": "बंदरगाह पर फास्टनर खेप के साथ कौन से दस्तावेज़ होने चाहिए?"
+      },
+      "body": {
+        "en": "<p>A clearance file normally contains the commercial invoice, packing list, bill of lading and any pre-export verification document required by the destination authority. Each file should identify the same consignment and line items.</p><p>For graded or coated fasteners, attach an EN 10204 3.1 test report showing chemical composition, mechanical results and coating data against the lot number. Markings on cartons must match the report.</p><p>Buyers should reconcile net weight, carton count and standard designation before customs entry, because a corrected declaration after arrival adds storage and re-inspection at Mombasa or Dar es Salaam.</p>",
+        "zh": "<p>清关文件通常包括商业发票、装箱单、提单以及目的国主管机构要求的装运前核验文件，各单据上的收货人与品名行项须彼此一致。</p><p>对有性能等级或涂层的紧固件，应附 EN 10204 3.1 试验报告，列明化学成分、力学性能与镀层数据，并对应到批号；箱唛标记须与报告一致。</p><p>买方在报关前核对净重、箱数与标准标注，因为到港后再修正申报会在蒙巴萨或达累斯萨拉姆产生额外仓储与复检。</p><p>如收货方为转口贸易商，还应确认提单收货人、通知方与目的地备注与转口单据一致，避免出现到港后改单。</p>"
+      }
+    },
+    {
+      "id": "incoming-lot-sampling-at-site-stores",
+      "heading": {
+        "en": "How should site stores sample and release incoming fastener lots?",
+        "zh": "工地仓库如何抽样并放行到货紧固件批次？",
+        "es": "¿Cómo muestrear y liberar lotes de fijadores en el almacén de obra?",
+        "fr": "Comment échantillonner et libérer les lots de fixations au magasin de chantier ?",
+        "pt": "Como amostrar e liberar lotes de fixações no almoxarifado da obra?",
+        "ar": "كيف تُسحب العينات وتُطلق دفعات المسامير في مستودع الموقع؟",
+        "ru": "Как отбирать пробы и принимать партии крепежа на склад прорабской?",
+        "ja": "現場倉庫で締結部品ロットをどのように抜き取り検査し放行するか？",
+        "de": "Wie sollten Baustellenlager eingehende Verbindungselement-Chargen stichprobenweise freigeben?",
+        "hi": "साइट स्टोर में आने वाले फास्टनर बैच का नमूना परीक्षण और रिलीज़ कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Use ISO 3269 sampling to set the number of pieces checked from each delivered lot. Inspect head marking, dimensions, thread fit with GO and NO-GO gauges, and coating thickness with a magnetic gauge.</p><p>Compare carton labels with the packing list and test report, then quarantine any carton whose label, lot number or coating class differs. Release only the verified portion to work fronts.</p><p>Keep one labelled sample per lot in a dry cabinet together with the inspection note. That record links a later loosening or corrosion report back to the delivered batch.</p>",
+        "zh": "<p>按 ISO 3269 抽样确定每批到货的检验件数，检查头部标记、尺寸、通止规螺纹配合以及磁性测厚仪读数。</p><p>将箱唛与装箱单、试验报告逐项比对；凡标签、批号或涂层等级不符的箱体先行隔离，只把核验合格的份额发往作业面。</p><p>每批留存一件带标签样品置于干燥柜，并附检验记录。日后若出现松动或腐蚀报告，可据此追溯到具体交付批次。</p><p>抽样结果应记录抽检数量、不合格件数与处置方式，由仓库与质检共同签字，作为后续批次对比的依据。</p>"
+      }
+    },
+    {
+      "id": "packing-and-labeling-for-multi-port-distribution",
+      "heading": {
+        "en": "How should cartons be labelled for re-export across the region?",
+        "zh": "面向区域转口时纸箱应如何贴标？",
+        "es": "¿Cómo etiquetar las cajas para la reexportación regional?",
+        "fr": "Comment étiqueter les cartons pour la réexportation régionale ?",
+        "pt": "Como rotular as caixas para reexportação regional?",
+        "ar": "كيف تُوسم الصناديق لإعادة التصدير الإقليمي؟",
+        "ru": "Как маркировать коробки для реэкспорта по региону?",
+        "ja": "地域再輸出向けに段ボールへどのようにラベルを付けるか？",
+        "de": "Wie sollten Kartons für den regionalen Reexport etikettiert werden?",
+        "hi": "क्षेत्रीय पुनः-निर्यात के लिए डिब्बों पर लेबल कैसे लगाएँ?"
+      },
+      "body": {
+        "en": "<p>Segregate cartons by standard, property class, diameter, length and coating so that a re-export order for Uganda or Rwanda can be picked without opening mixed boxes. Every carton carries the same lot reference as the test report.</p><p>Use inner moisture barriers and desiccant for cargo moving through humid ports, and strap pallets to prevent carton shift. Mark pallet numbers and total carton counts on the outside for port tally.</p><p>Buyers should ask for a packing list grouped by destination and item code, matching the carton labels. Clear labels reduce counting errors when a consignment is split between several inland depots.</p>",
+        "zh": "<p>按标准、性能等级、直径、长度与涂层分箱，使发往乌干达或卢旺达的转口订单无需拆混箱即可拣配；每箱标示的批号应与试验报告一致。</p><p>途经潮湿港口的货物应加内防潮层与干燥剂，托盘捆扎防止箱体移位，并在外包装标明托盘序号与总箱数以便港口点数。</p><p>买方应要求装箱单按目的地与物料编码分组，并与箱唛一致。标签清晰可减少一票货分拨至多个内陆仓时的计数差错。</p><p>箱唛建议使用耐水油墨或覆膜标签，防止多次装卸与露天堆存后字迹模糊；外箱还应标明毛重与净重，便于分拨核算。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
