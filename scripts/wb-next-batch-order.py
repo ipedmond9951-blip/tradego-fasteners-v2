@@ -17,6 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "logs/short-body-remaining.md"
+LEDGER_B = ROOT / "logs/short-body-remaining-b.md"
 ART = ROOT / "content/articles"
 
 TEMPLATE = """# WorkBuddy 派工单 · 短正文扩写 第 {batch} 批（{date}）
@@ -62,9 +63,9 @@ python3 scripts/check-internal-links.py | tail -3
 """
 
 
-def pending():
+def pending(ledger=None):
     rows = []
-    for line in LEDGER.read_text().splitlines():
+    for line in (ledger or LEDGER).read_text().splitlines():
         m = re.match(r"\| \[ \] \| (\d+) \| (\d+) \| ([a-z0-9-]+) \|", line.strip())
         if m:
             rows.append((int(m.group(2)), m.group(1), m.group(3)))
@@ -79,9 +80,10 @@ def main():
     ap.add_argument("--session", default=None)
     ap.add_argument("--date", default="20261230")
     ap.add_argument("--out", default=None)
+    ap.add_argument("--ledger", default="logs/short-body-remaining.md", help="台账路径（阶段 B 用 logs/short-body-remaining-b.md）")
     a = ap.parse_args()
 
-    rows = pending()
+    rows = pending(Path(os.path.expanduser(a.ledger)) if a.ledger.startswith("~") else ROOT / a.ledger if not a.ledger.startswith("/") else Path(a.ledger))
     if not rows:
         print("无剩余篇目")
         return 0
@@ -90,10 +92,13 @@ def main():
     for i, (wc, num, slug) in enumerate(pick, 1):
         d = json.loads((ART / f"{slug}.json").read_text())
         ids = [s["id"] for s in d["sections"]]
+        need = max(5, min(12, -(-(2000 - wc) // 230)))
+        extra = f"- 本篇现 {wc} 词，按 ~230 词/节测算**至少需补 {need} 个新节**（宁多勿少，目标 1,950–2,250）"
         arts.append(
             f"### {i}. `{slug}`（现 en {wc} 词，台账第 {num} 行，节数 {len(ids)}）\n"
             f"- 已有 id（**必须避开、不得重复主题**）：`{'` / `'.join(ids)}`\n"
             f"- 建议覆盖三层：规格判据（等级/尺寸/标准号）· 工艺失效（工序/失效模式/检验项）· 采购落地（询价要素/验货/包装/单据）\n"
+            f"{extra}\n"
         )
         cmds.append(f"python3 scripts/content-qa-batch.py {slug} --fix")
 
