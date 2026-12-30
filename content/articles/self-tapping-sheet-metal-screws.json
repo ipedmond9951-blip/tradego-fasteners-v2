@@ -200,6 +200,120 @@
       }
     },
     {
+      "id": "sheet-screw-standard-numbers",
+      "heading": {
+        "en": "Which standard numbers govern self-tapping sheet metal screws?",
+        "zh": "自攻薄板螺钉由哪些标准号规定？",
+        "es": "¿Qué números de norma rigen los tornillos autorroscantes para chapa?",
+        "fr": "Quels numéros de norme régissent les vis autotaraudeuses pour tôle ?",
+        "pt": "Quais números de norma regem os parafusos autoperfurantes para chapa?",
+        "ar": "ما أرقام المعايير التي تحكم مسامير الصفائح المعدنية ذاتية اللولبة؟",
+        "ru": "Какие номера стандартов регламентируют самонарезающие винты для листа?",
+        "ja": "板金用タッピングねじを規定する規格番号は？",
+        "de": "Welche Normnummern gelten für Blechschrauben?",
+        "hi": "शीट मेटल सेल्फ-टैपिंग स्क्रू को कौन से मानक संख्याएँ नियंत्रित करती हैं?"
+      },
+      "body": {
+        "en": "<p>Sheet metal screw standards are divided by forming method. DIN 7504 and ISO 15480/15481 cover self-drilling screws with hex, pan or countersunk heads; DIN 7513 and DIN 7516 cover thread-cutting screws; ISO 1478 defines thread-forming tapping screws and their thread profile. Drive recess dimensions are referenced separately, for example ISO 10664 for hexalobular drives.</p><p>These standards fix head dimensions, thread form and drill point designation, not the sheet gauge or coating. A line citing only DIN 7504 leaves drill point, length, head and finish open.</p><p>Put the product standard beside drill point, size, head, drive and coating on every line item.</p>",
+        "zh": "<p>薄板螺钉标准按成形方式划分。DIN 7504 与 ISO 15480/15481 覆盖六角头、盘头或沉头自钻螺钉；DIN 7513 与 DIN 7516 覆盖切削型自攻螺钉；ISO 1478 规定成形型自攻螺钉及其牙型。驱动槽尺寸另行引用，例如内六角花形按 ISO 10664。</p><p>这些标准规定头部尺寸、螺纹牙型、钻尖代号与标记，但不替买方决定板厚或镀层。订单若只写 DIN 7504 而未注明钻尖号、长度、头型与表面处理，关键应用变量仍处于空白。</p><p>买方应在每一行物料的产品标准旁并列写明钻尖号、规格、头型、驱动槽与镀层，并在生产前取得确认。</p>"
+      }
+    },
+    {
+      "id": "pilot-hole-and-sheet-ductility-rules",
+      "heading": {
+        "en": "When are pilot holes required for self-tapping screws?",
+        "zh": "自攻螺钉何时需要预钻孔？",
+        "es": "¿Cuándo se requiere orificio piloto para tornillos autorroscantes?",
+        "fr": "Quand un avant-trou est-il requis pour les vis autotaraudeuses ?",
+        "pt": "Quando é necessário furo-piloto para parafusos autoperfurantes?",
+        "ar": "متى يُطلب ثقب تجريبي لمسامير اللولبة الذاتية؟",
+        "ru": "Когда для самонарезающих винтов требуется направное отверстие?",
+        "ja": "タッピングねじで下穴が必要なのはいつか？",
+        "de": "Wann ist ein Pilotloch für Blechschrauben erforderlich?",
+        "hi": "सेल्फ-टैपिंग स्क्रू के लिए पायलट होल कब आवश्यक होता है?"
+      },
+      "body": {
+        "en": "<p>Thread-forming screws need a ductile sheet and enough thickness for the displaced metal to form a full thread, so a pilot hole is specified when the sheet is hard, brittle or too thin to flow. Thread-cutting screws can work in harder sheet but still need a pilot hole, because a cutting tap needs a controlled bore to keep the thread straight and avoid tearing.</p><p>Pilot diameter follows the thread minor diameter and sheet thickness; an oversized hole reduces engagement and pull-out. Clamp stacked sheets before drilling so the point does not walk.</p><p>The buyer should require the pilot drill size on the assembly drawing and confirm it in a trial on the actual production sheet and coating.</p>",
+        "zh": "<p>成形型自攻螺钉需要延性板材及足够厚度，让被挤开的金属形成完整螺纹；当板材偏硬、偏脆或太薄而无法塑性流动时，就须规定预钻孔。切削型自攻螺钉可用于较硬板材，但同样需要预钻孔，以便切削丝锥有受控孔径，保证螺纹不歪斜、不撕裂。</p><p>预钻直径与螺纹小径及板厚相关；孔径过大会减少啮合牙数并降低拉拔阻力。多层板叠合时须先夹紧再钻孔，防止钻尖在层间滑移。</p><p>买方应在装配图上写明预钻钻头尺寸，并用实际生产板材与镀层做试装确认。</p>"
+      }
+    },
+    {
+      "id": "coating-test-method-and-acceptance",
+      "heading": {
+        "en": "How are coating systems verified by test rather than name?",
+        "zh": "镀层体系如何用试验而非名称来验证？",
+        "es": "¿Cómo se verifican los sistemas de recubrimiento mediante ensayos?",
+        "fr": "Comment vérifier les systèmes de revêtement par essai plutôt que par nom ?",
+        "pt": "Como verificar sistemas de revestimento por ensaio e não por nome?",
+        "ar": "كيف تُتحقق أنظمة الطلاء بالاختبار لا بالاسم؟",
+        "ru": "Как проверяют систему покрытия испытанием, а не названием?",
+        "ja": "めっき体系を名称ではなく試験でどう検証するか？",
+        "de": "Wie werden Beschichtungssysteme per Prüfung statt per Bezeichnung geprüft?",
+        "hi": "कोटिंग सिस्टम नाम के बजाय परीक्षण से कैसे सत्यापित होते हैं?"
+      },
+      "body": {
+        "en": "<p>A coating name alone is not a verifiable specification. Zinc plating thickness is measured on flat faces by a magnetic or eddy-current method per ISO 2178 or ASTM B499, and the result is compared with the thickness class stated on the order. Organic or polymer coatings should have a specified dry film thickness and adhesion basis.</p><p>Where salt spray resistance is required, ASTM B117 or ISO 9227 should state exposure hours, sample preparation and acceptance endpoint, such as no red rust on the base metal. Results apply to the tested system and lot only.</p><p>The buyer should require the test method and endpoint with the lot inspection record and reject a lot whose coating measurement falls below the stated minimum.</p>",
+        "zh": "<p>仅有镀层名称并不是可核验的规格。镀锌厚度应在平面上按 ISO 2178 或 ASTM B499 用磁性或涡流法测量，并与订单注明的厚度等级比较；有机或聚合物涂层则应规定干膜厚度与附着力依据。</p><p>若要求耐盐雾性能，应在 ASTM B117 或 ISO 9227 中写明试验小时数、试样前处理及判定终点，例如基体金属无红锈，或对白锈设定明确限值。结果仅适用于受试镀层体系与批次，不代表其它基材或表面处理。</p><p>买方应要求随批检验记录给出试验方法与判定终点，镀层实测低于规定最小值的批次应予拒收。</p>"
+      }
+    },
+    {
+      "id": "pull-out-and-stripping-failure-checks",
+      "heading": {
+        "en": "Which failure modes should be checked on a trial sheet stack?",
+        "zh": "试装板叠上应核查哪些失效模式？",
+        "es": "¿Qué modos de fallo se comprueban en una pila de chapa de prueba?",
+        "fr": "Quels modes de défaillance vérifier sur un empilement de tôle d'essai ?",
+        "pt": "Quais modos de falha verificar em uma pilha de chapa de ensaio?",
+        "ar": "ما أنماط الفشل التي تُفحص على مجموعة صفائح تجريبية؟",
+        "ru": "Какие отказы проверяют на пробном пакете листов?",
+        "ja": "試験用板重ねで確認すべき破損モードは？",
+        "de": "Welche Ausfallarten sind an einem Probestapel zu prüfen?",
+        "hi": "ट्रायल शीट स्टैक पर कौन से विफलता मोड जाँचने चाहिए?"
+      },
+      "body": {
+        "en": "<p>A trial on the actual sheet stack exposes the four failures that drawing review cannot: thread stripping in the sheet, pull-out of the whole fixing, distortion or buckling around the head, and a drill point that burns out before completing the hole. Stripping appears when the sheet thread shears under torque; pull-out appears under load when engagement is too short.</p><p>Washer seating is a fifth check: an EPDM washer compressed unevenly leaks even when the screw holds. A bent shank or proud head signals a mismatched drill point length.</p><p>The buyer should record the drill speed, torque and resulting failure mode on the trial, then approve the drill point and length against that evidence rather than against a generic chart.</p>",
+        "zh": "<p>用实际板叠做试装，可暴露图纸审查查不出的四类失效：薄板内螺纹滑牙、整颗固定件被拉脱、头部周围板料翘曲变形，以及钻尖尚未钻透即烧损。滑牙表现为拧紧时板内螺纹被剪断；拉脱则在受力时因啮合长度不足而整体脱出。</p><p>屋面与墙面板还需核查第五项——垫圈就位：批头偏斜或板面翘曲使 EPDM 垫圈受压不均，即使螺钉紧固仍会渗漏。螺杆弯曲或头部凸出，也说明钻尖长度不匹配。</p><p>买方应记录试装中的转速、扭矩与失效模式，并据此而非通用图表批准钻尖号与长度。</p>"
+      }
+    },
+    {
+      "id": "driving-speed-torque-and-bit-control",
+      "heading": {
+        "en": "How are driving speed, torque and bit wear controlled?",
+        "zh": "拧入转速、扭矩与批头磨损如何控制？",
+        "es": "¿Cómo se controlan la velocidad de atornillado, el par y el desgaste de la punta?",
+        "fr": "Comment maîtriser la vitesse de vissage, le couple et l'usure de l'embout ?",
+        "pt": "Como controlar a velocidade de aperto, o torque e o desgaste da broca?",
+        "ar": "كيف تُضبط سرعة اللولبة والعزم وتآكل رأس المفك؟",
+        "ru": "Как контролировать частоту вращения, момент и износ биты?",
+        "ja": "締付け回転数・トルク・ビット摩耗をどう管理するか？",
+        "de": "Wie werden Eindrehgeschwindigkeit, Drehmoment und Bitverschleiß gesteuert?",
+        "hi": "ड्राइविंग गति, टॉर्क और बिट घिसाव को कैसे नियंत्रित करें?"
+      },
+      "body": {
+        "en": "<p>Self-drilling screws cut and tap in one pass, so excessive speed overheats the drill point and dulls its edges, while a clutch set too high strips the fresh thread as soon as the head seats. A speed-limited driver with an adjustable clutch gives a repeatable result across a roof or façade.</p><p>Bit wear changes recess contact before visible failure: a rounded bit cam-outs and marks the head. Replace bits by cycle count and keep one drive standard per work package.</p><p>The buyer should state the recommended speed range, clutch setting and bit replacement rule in the installation instruction and confirm them on the first fixed bay.</p>",
+        "zh": "<p>自钻螺钉一次完成钻孔与攻丝，转速过高会使钻尖过热变钝，离合扭矩设定过大则会在头部贴合瞬间拧坏新成形的螺纹。带限速与可调离合的驱动工具，才能在整片屋面或立面获得一致结果。</p><p>批头磨损在肉眼可见损坏之前就已改变凹槽接触：略微磨圆的批头容易滑脱、划伤头部并传递不足扭矩。应按使用循环次数更换批头，同一作业包内保持单一驱动标准，避免混用不同磨损程度的批头。</p><p>买方应在安装说明中写明推荐转速范围、离合设定与批头更换规则，并在首个固定单元上验证确认。</p>"
+      }
+    },
+    {
+      "id": "sheet-screw-inquiry-and-lot-verification",
+      "heading": {
+        "en": "What belongs in a sheet screw inquiry and incoming lot check?",
+        "zh": "薄板螺钉询价与到货批次核查应包含哪些内容？",
+        "es": "¿Qué debe incluir la consulta y la recepción de tornillos para chapa?",
+        "fr": "Que doit contenir la demande et le contrôle à la réception des vis pour tôle ?",
+        "pt": "O que deve constar na consulta e na conferência de lote de parafusos para chapa?",
+        "ar": "ما الذي يتضمنه طلب عرض و فحص دفعة مسامير الصفائح؟",
+        "ru": "Что включать в запрос и входной контроль винтов для листа?",
+        "ja": "板金ねじの照会と入荷ロット検査には何を含めるか？",
+        "de": "Was gehört in Anfrage und Wareneingangsprüfung von Blechschrauben?",
+        "hi": "शीट स्क्रू पूछताछ और इनकमिंग बैच जाँच में क्या शामिल हो?"
+      },
+      "body": {
+        "en": "<p>An inquiry should state the product standard, drill point number, total stack thickness, screw length, head and drive, coating standard and thickness, washer material, and the quantity per carton. Where the sheets are pre-painted or coastal-exposed, the coating system and test criterion should be stated explicitly rather than left to a colour sample.</p><p>At receipt, reconcile carton labels to the packing list and sample each carton range: gauge drill point and length, confirm head and drive, measure coating, and trial one screw in the actual stack.</p><p>The buyer should hold any carton with an unreadable drill point mark or mixed points, and require the lot inspection record before releasing the goods to site.</p>",
+        "zh": "<p>询价应写明产品标准、钻尖号、板叠总厚度、螺钉长度、头型与驱动槽、镀层标准与厚度、垫圈材质以及每箱数量。若板材为预涂装或处于沿海暴露环境，应明确镀层体系与试验判据，而不是仅凭色板约定。</p><p>收货时先核对箱标与装箱单，再按箱号范围抽样：用量规确认钻尖号与长度，核对头型与驱动槽，测量镀层厚度，并将样品拧入实际板叠以确认就位与拉拔表现。</p><p>凡钻尖标记不清或箱内混装不同钻尖号的纸箱，均应暂停放行；未收到批次检验记录前不得发往工地。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

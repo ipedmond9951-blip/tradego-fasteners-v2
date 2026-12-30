@@ -205,6 +205,120 @@
       }
     },
     {
+      "id": "metric-thread-tolerance-and-gauging",
+      "heading": {
+        "en": "How are metric thread tolerances gauged under GB, DIN and ISO?",
+        "zh": "GB、DIN 与 ISO 体系的公制螺纹公差如何用量规检验？",
+        "es": "¿Cómo se calibran las tolerancias métricas según GB, DIN e ISO?",
+        "fr": "Comment contrôler les tolérances de filetage métrique selon GB, DIN et ISO ?",
+        "pt": "Como aferir tolerâncias de rosca métrica segundo GB, DIN e ISO?",
+        "ar": "كيف تُفحص تفاوتات الخيط المتري وفق GB وDIN وISO؟",
+        "ru": "Как проверяют допуски метрической резьбы по GB, DIN и ISO?",
+        "ja": "GB・DIN・ISO のメートルねじ公差をゲージでどう検査するか？",
+        "de": "Wie werden metrische Gewindetoleranzen nach GB, DIN und ISO geprüft?",
+        "hi": "GB, DIN और ISO के मैट्रिक थ्रेड सहनशीलता कैसे मापी जाती है?"
+      },
+      "body": {
+        "en": "<p>Thread fit across GB, DIN and ISO is controlled by the tolerance position, not by the nominal diameter alone. ISO 965-1 and GB/T 197 define 6g for external threads and 6H for internal threads; DIN 13 carries the same metric tolerance framework. ANSI/ASME B1.1 uses separate 1A/2A/3A and 1B/2B/3B classes for Unified threads.</p><p>Verification uses go-no-go ring and plug gauges set to the stated tolerance position, with the gauge serial number recorded against the lot. A gauge set for 6g will not decide a 4h or 7e6e order, so the tolerance callout must appear beside the thread designation.</p><p>Require gauge results on the lot inspection sheet and confirm current gauge calibration before accepting the shipment.</p>",
+        "zh": "<p>GB、DIN 与 ISO 体系的螺纹配合由公差带位置控制，而不只由公称直径决定。ISO 965-1 与 GB/T 197 规定外螺纹 6g、内螺纹 6H；DIN 13 沿用同一公制公差框架。ANSI/ASME B1.1 对统一螺纹另有 1A/2A/3A 与 1B/2B/3B 等级。</p><p>核验采用按所标公差带设定的通止环规与塞规，并将量规编号与批次对应记录。按 6g 配置的量规无法判定 4h 或 7e6e 订单，因此公差标注必须紧邻螺纹代号。</p><p>买方应要求批次检验单附上量规检验结果，并确认量规在标定有效期内，方可接收货物。</p>"
+      }
+    },
+    {
+      "id": "property-class-marking-traceability",
+      "heading": {
+        "en": "How do head markings link a lot to its mechanical certificate?",
+        "zh": "头部标记如何将批次与力学证明关联起来？",
+        "es": "¿Cómo vinculan las marcas de cabeza un lote con su certificado mecánico?",
+        "fr": "Comment les marquages de tête relient-ils un lot à son certificat mécanique ?",
+        "pt": "Como as marcas na cabeça vinculam um lote ao certificado mecânico?",
+        "ar": "كيف تربط علامات الرأس الدفعة بشهادة الخواص الميكانيكية؟",
+        "ru": "Как маркировка головки связывает партию с сертификатом механических свойств?",
+        "ja": "頭部マーキングはロットと機械性能証明をどう対応させるか？",
+        "de": "Wie verknüpfen Kopfmarkierungen eine Charge mit dem Werkzeugzeugnis?",
+        "hi": "हेड मार्किंग बैच को यांत्रिक प्रमाणपत्र से कैसे जोड़ती है?"
+      },
+      "body": {
+        "en": "<p>Head markings are the traceability bridge between a delivered bolt and its mechanical test record. Under ISO 898-1 and GB/T 3098.1, a property class such as 8.8 or 10.9 is stamped together with the manufacturer identifier; SAE J429 grades use a different radial marking pattern for inch-series bolts.</p><p>The marking alone is not test evidence. The buyer should match the class stamped on the head to the EN 10204 2.2 or 3.1 inspection document, the heat number, and the carton label, and check that the document cites the same standard number and mechanical requirements as the purchase order.</p><p>Segregate any lot with unreadable head marks or a certificate citing another standard series.</p>",
+        "zh": "<p>头部标记是交付螺栓与力学试验记录之间的追溯桥梁。按 ISO 898-1 与 GB/T 3098.1，8.8 或 10.9 等等级需与制造厂标识一同压印；SAE J429 等级对英制螺栓采用不同的径向标记图形。</p><p>标记本身并非试验凭据。买方应将头部压印等级与 EN 10204 2.2 或 3.1 检验文件、炉号及箱标逐一核对，并确认文件引用的标准号与力学要求与采购订单一致。</p><p>若到货批次头部标记不清，或证明书所列标准系列与订单不符，应先隔离该批次待澄清，不得直接投入生产。</p>"
+      }
+    },
+    {
+      "id": "coating-standard-thickness-criteria",
+      "heading": {
+        "en": "Which coating standards and thickness criteria apply to exported lots?",
+        "zh": "出口批次适用哪些镀层标准与厚度判据？",
+        "es": "¿Qué normas de recubrimiento y criterios de espesor se aplican a lotes exportados?",
+        "fr": "Quelles normes de revêtement et critères d'épaisseur s'appliquent aux lots exportés ?",
+        "pt": "Quais normas de revestimento e critérios de espessura se aplicam aos lotes exportados?",
+        "ar": "ما معايير الطلاء ومعايير السماكة التي تُطبّق على دفعات التصدير؟",
+        "ru": "Какие стандарты покрытий и критерии толщины применяют к экспортным партиям?",
+        "ja": "輸出ロットに適用されるめっき規格と膜厚判定基準は？",
+        "de": "Welche Beschichtungsnormen und Dickenkriterien gelten für Exportchargen?",
+        "hi": "निर्यात बैच पर कोटिंग मानक और मोटाई मापदंड क्या लागू होते हैं?"
+      },
+      "body": {
+        "en": "<p>Coating requirements should be written as a standard number plus a minimum thickness or mass, never as a generic finish name. Hot-dip galvanized fasteners are commonly specified to ISO 1461 or GB/T 13912 with a minimum local coating thickness on threads; ASTM A153 covers galvanizing on iron and steel hardware for North American specifications.</p><p>For electroplated zinc, ISO 9799 or ASTM B633 defines thickness classes, and zinc flake coatings follow ISO 10683. Thickness is verified by magnetic or eddy-current measurement on flat faces and by appropriate thread gauging after coating.</p><p>Request lot coating results and state the post-coating tolerance class, since build-up can move a 6g thread out of fit.</p>",
+        "zh": "<p>镀层要求应写成\"标准号加最小厚度或镀层质量\"，而不能只写通用表面名称。热浸镀锌紧固件通常按 ISO 1461 或 GB/T 13912 规定螺纹处的最小局部镀层厚度；北美规范中钢铁五金热镀锌对应 ASTM A153。</p><p>电镀锌按 ISO 9799 或 ASTM B633 的厚度等级规定，锌片涂层遵循 ISO 10683。厚度在平面处用磁性或涡流法测量，镀后另行验证螺纹量规配合。</p><p>买方应索取批次镀层检测结果，并写明镀后螺纹公差带，因为镀层增厚可能使 6g 螺纹超出配合区间。</p>"
+      }
+    },
+    {
+      "id": "export-document-cross-reference",
+      "heading": {
+        "en": "How should export documents cross-reference the ordered standards?",
+        "zh": "出口单据应如何与订单标准相互对应？",
+        "es": "¿Cómo deben vincularse los documentos de exportación con las normas pedidas?",
+        "fr": "Comment les documents d'exportation doivent-ils référencer les normes commandées ?",
+        "pt": "Como os documentos de exportação devem cruzar as normas pedidas?",
+        "ar": "كيف تربط مستندات التصدير المعايير المطلوبة في الطلب؟",
+        "ru": "Как экспортные документы должны ссылаться на заказанные стандарты?",
+        "ja": "輸出書類で注文規格をどう照合させるか？",
+        "de": "Wie müssen Exportdokumente auf die bestellten Normen verweisen?",
+        "hi": "निर्यात दस्तावेज़ों में ऑर्डर किए गए मानकों का उल्लेख कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Every document in an export pack should carry the same standard number, property class and coating callout as the purchase order, using the same series of dimensions. A metric line item described in millimetres on the drawing but converted to inches on the packing list creates an avoidable mismatch at destination clearance.</p><p>The core set consists of the packing list, the inspection certificate, the material declaration and the marking list. Each should identify the lot number, carton range and governing standard, so that a customs or site inspector can tie a sampled carton back to a test record.</p><p>Reconcile these fields before shipment and require written confirmation of any correction.</p>",
+        "zh": "<p>出口资料包中的每一份单据，都应使用与采购订单相同的标准号、性能等级和镀层标注，并采用同一尺寸体系。图纸以毫米标注的公制行项若在装箱单上被换算为英寸，就会在目的地清关时造成本可避免的不一致。</p><p>核心单据包括装箱单、检验报告、材质声明与标记清单。每份均应注明批号、箱号范围及适用标准，使海关或工地检验员能把抽检纸箱对应到试验记录。</p><p>买方应在发运前核对这些字段，任何更正都须书面确认，不应任由手改单据随货流转。</p>"
+      }
+    },
+    {
+      "id": "mixed-standard-lot-segregation",
+      "heading": {
+        "en": "How are mixed GB, DIN and ANSI lots segregated in packing?",
+        "zh": "GB、DIN 与 ANSI 混装批次在包装上如何隔离？",
+        "es": "¿Cómo se separan en el embalaje lotes mixtos GB, DIN y ANSI?",
+        "fr": "Comment séparer des lots mixtes GB, DIN et ANSI lors de l'emballage ?",
+        "pt": "Como segregar lotes mistos GB, DIN e ANSI na embalagem?",
+        "ar": "كيف تُفصل الدفعات المختلطة GB وDIN وANSI أثناء التغليف؟",
+        "ru": "Как разделяют при упаковке смешанные партии GB, DIN и ANSI?",
+        "ja": "GB・DIN・ANSI 混在ロットを梱包時にどう分離するか？",
+        "de": "Wie werden gemischte GB-, DIN- und ANSI-Chargen beim Verpacken getrennt?",
+        "hi": "मिश्रित GB, DIN और ANSI बैच पैकिंग में कैसे अलग रखे जाते हैं?"
+      },
+      "body": {
+        "en": "<p>Mixed-standard orders should be packed by standard series and size, not by carton capacity alone. A carton containing both DIN 933 M10 and ANSI B18.2.1 3/8 in bolts invites mis-picking because the two sit comfortably in the same bin and differ mainly in head proportions and thread pitch.</p><p>Each carton label should carry the standard number, size, property class, coating, quantity and lot code, and inner bags should repeat the size and standard. Physically separate metric and inch cartons on the pallet and mark the pallet layout on the packing list.</p><p>The buyer should require carton-level labels rather than pallet-level labels only, and inspect a random carton from each standard series at receipt before putting stock away.</p>",
+        "zh": "<p>多标准订单应按标准系列与尺寸分别装箱，而不能只按纸箱容量拼装。同一箱内若同时放有 DIN 933 M10 与 ANSI B18.2.1 3/8 in 螺栓，很容易错拣：两者外形相近，差别主要在头部比例与螺距。</p><p>每只纸箱标签应列明标准号、尺寸、性能等级、镀层、数量与批号，内袋亦应重复尺寸与标准。托盘上应将公制与英制纸箱物理分开，并在装箱单上注明托盘排布。</p><p>买方应要求提供箱级标签而非仅有托盘级标签，收货时从每个标准系列中随机开箱核查后再入库。</p>"
+      }
+    },
+    {
+      "id": "mixed-standard-incoming-verification",
+      "heading": {
+        "en": "What should an incoming check cover for a multi-standard shipment?",
+        "zh": "多标准混装货物的到货核查应覆盖哪些项目？",
+        "es": "¿Qué debe cubrir la recepción de un envío con varias normas?",
+        "fr": "Que doit couvrir le contrôle à la réception d'un envoi multi-normes ?",
+        "pt": "O que a conferência de recebimento deve cobrir em remessa multi-normas?",
+        "ar": "ماذا يجب أن تغطي فحص الاستلام لشحنة متعددة المعايير؟",
+        "ru": "Что должна охватывать входная проверка multi-стандартной поставки?",
+        "ja": "複数規格混載便の受入検査では何を確認するか？",
+        "de": "Was muss die Wareneingangsprüfung bei einer Normenmix-Lieferung umfassen?",
+        "hi": "बहु-मानक शिपमेंट के इनकमिंग चेक में क्या शामिल करें?"
+      },
+      "body": {
+        "en": "<p>An incoming check for a multi-standard shipment should confirm that the standard series declared on each carton matches the contents before any downstream inspection begins. Sampling across cartons from every standard series catches the common error of a correct label on a mis-packed box.</p><p>On each sample, verify nominal diameter and pitch with the correct gauge, head dimensions against the cited standard, property class marking, and coating thickness. Record the carton number and standard on the nonconformance report if a value falls outside the cited tolerance.</p><p>The buyer should hold the entire standard series represented by the failing carton until the supplier confirms the cause and the re-inspection scope, instead of releasing the remaining cartons piecemeal.</p>",
+        "zh": "<p>多标准混装货物的到货核查，应在任何后续检验开始前先确认每只纸箱声明的标准系列与箱内实物一致。对每个标准系列跨箱抽样，可发现\"标签正确但装箱错误\"这一常见失误。</p><p>每件样品应用对应量规核对公称直径与螺距、按所引标准核对头部尺寸、等级标记及镀层厚度。若数值超出所引公差，应在不合格报告中记录箱号与标准号。</p><p>买方应暂停放行不合格纸箱所代表的整个标准系列，待供应商确认原因与复检范围后再处理，而不是逐箱零散放行。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
