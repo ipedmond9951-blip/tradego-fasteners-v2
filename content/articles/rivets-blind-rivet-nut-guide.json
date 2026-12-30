@@ -240,6 +240,120 @@
       }
     },
     {
+      "id": "rivet-types-and-joint-design",
+      "heading": {
+        "en": "How do blind rivet and rivet nut types map to joint design?",
+        "zh": "抽芯铆钉与盲铆螺母类型如何对应接头设计？",
+        "es": "¿Cómo se corresponden los tipos de remaches ciegos y tuercas remachables con el diseño de uniones?",
+        "fr": "Comment les types de rivets aveugles et d’écrous à riveter correspondent-ils à la conception des assemblages ?",
+        "pt": "Como os tipos de rebites cegos e porcas rebitáveis correspondem ao projeto de juntas?",
+        "ar": "كيف ترتبط أنواع المسامير العمياء وصواميل التثبيت بتصميم الوصلة؟",
+        "ru": "Как типы слепых заклёпок и заклёпочных гаек соответствуют расчёту соединения?",
+        "ja": "ブラインドリベットとリベットナットの種類は継手設計にどう対応するか？",
+        "de": "Wie ordnen sich Blindniete und Blindnietmuttern der Fugenkonstruktion zu?",
+        "hi": "ब्लाइंड रिवेट और रिवेट नट के प्रकार जोड़ डिज़ाइन से कैसे मेल खाते हैं?"
+      },
+      "body": {
+        "en": "<p>Choose the blind fastener by load path and access before diameter: open-end blind rivets suit non-sealed lap joints, closed-end types suit weather-exposed enclosures, structural blind rivets suit load-bearing sheet connections, and rivet nuts provide a reusable female thread where a bolt must later be removed.</p><p>Design the joint so the rivet carries shear rather than peel. Set edge distance from the hole diameter, keep the lap width adequate to avoid tearing, and use at least two fasteners in a load-carrying lap so the connection cannot rotate about a single point. Where the rear face is inaccessible, a rivet nut transfers bolt preload into the sheet through its expanded flange, not through thread engagement in the sheet itself.</p><p>Obtain the joint sketch and sheet gauge before confirming the type, then check that head profile and blind-side bulge clear adjacent ribs and gaskets.</p>",
+        "zh": "<p>选择盲紧固件应先看受力路径与安装可达性，再定直径：开口型抽芯铆钉适合非密封搭接，封闭型适合户外防渗外壳，结构型抽芯铆钉适合承载薄板连接，盲铆螺母则用于后续需拆装螺栓的可重复内螺纹点。</p><p>接头设计应让铆钉承受剪切而非剥离。边距按孔径比例设定，搭接宽度应足以防止板边撕裂；承载搭接至少布置两枚紧固件，避免连接绕单点转动。背面无法触及的场合，盲铆螺母通过膨胀翻边把螺栓预紧力传入板材，而不是靠薄板自身攻丝承载。</p><p>买方在确认紧固件类型前应先取得接头简图与板厚数据，再核对所选钉体形式、头部轮廓及盲端胀大外形是否与相邻加强筋、翻边或密封垫干涉。</p>"
+      }
+    },
+    {
+      "id": "grip-range-and-hole-size",
+      "heading": {
+        "en": "How are grip range and hole diameter matched on a blind rivet?",
+        "zh": "抽芯铆钉的夹紧范围与孔径如何配合？",
+        "es": "¿Cómo se ajustan el rango de agarre y el diámetro del taladro en un remache ciego?",
+        "fr": "Comment la plage de serrage et le diamètre du trou sont-ils appariés pour un rivet aveugle ?",
+        "pt": "Como a faixa de aperto e o diâmetro do furo são combinados em um rebite cego?",
+        "ar": "كيف يُطابق مدى الإمساك وقطر الثقب في المسمار الأعمى؟",
+        "ru": "Как подбираются диапазон зажима и диаметр отверстия для слепой заклёпки?",
+        "ja": "ブラインドリベットの掴み範囲と下穴径はどう合わせるか？",
+        "de": "Wie werden Greifbereich und Lochdurchmesser bei einem Blindniet abgestimmt?",
+        "hi": "ब्लाइंड रिवेट की ग्रिप रेंज और छेद व्यास कैसे मेल खाते हैं?"
+      },
+      "body": {
+        "en": "<p>Grip range is the total thickness of the sheets being joined, measured under the rivet head; a rivet outside its stated grip cannot form a sound blind head and may leave the mandrel or body unsupported.</p><p>Select a rivet whose minimum and maximum grip bracket the actual stack including coating and gasket thickness, then drill to the diameter stated in the product standard such as DIN 7337 or ISO 15977 rather than sizing the hole to the rivet body by eye. An oversized hole reduces expansion and pull-out resistance; an undersized hole raises installation force and can deform thin sheet or split the body.</p><p>Confirm hole tolerance on the drawing, check drill wear, and trial-install at both sheet-thickness limits before approving a lot.</p>",
+        "zh": "<p>夹紧范围指铆钉头下被连接板件的总厚度；若实际板叠超出标称夹紧区间，盲端无法形成完整镦头，钉体或芯轴可能失去可靠支撑。</p><p>所选铆钉的最小与最大夹紧值应包住实际板叠厚度，并计入涂层与密封垫厚度；孔径按 DIN 7337、ISO 15977 等产品标准给定值加工，不能凭钉体外径目测定孔。孔偏大会削弱胀大与拉脱抗力，孔偏小则会提高铆接力，甚至使薄板变形或钉体开裂。</p><p>买方应在图纸上确认孔径公差，检查车间钻头磨损，并在批准量产批次前，用板厚上下限分别做试铆样件验证。</p>"
+      }
+    },
+    {
+      "id": "rivet-material-and-coating",
+      "heading": {
+        "en": "Which body, mandrel and coating combinations suit each exposure class?",
+        "zh": "不同暴露等级下钉体、芯轴与镀层如何组合？",
+        "es": "¿Qué combinaciones de cuerpo, espiga y recubrimiento convienen a cada clase de exposición?",
+        "fr": "Quelles combinaisons corps / mandrin / revêtement conviennent à chaque classe d’exposition ?",
+        "pt": "Quais combinações de corpo, mandril e revestimento convêm a cada classe de exposição?",
+        "ar": "ما تركيبات الجسم والسنّ والطلاء تناسب كل فئة تعرّض؟",
+        "ru": "Какие сочетания корпуса, стержня и покрытия подходят для каждого класса воздействия?",
+        "ja": "露出環境ごとに素体・心棒・めっきのどの組み合わせが適するか？",
+        "de": "Welche Kombinationen aus Körper, Dorn und Beschichtung passen zu welcher Beanspruchungsklasse?",
+        "hi": "प्रत्येक एक्सपोज़र वर्ग के लिए बॉडी, मैंड्रेल और कोटिंग का कौन-सा संयोजन उपयुक्त है?"
+      },
+      "body": {
+        "en": "<p>Specify the rivet body, mandrel and any coating as one system, because pairing a coated body with an incompatible mandrel creates a weak point even when the body grade is correct.</p><p>Aluminium bodies with aluminium mandrels are common on aluminium sheet; steel mandrels in aluminium rivets add strength but should not remain exposed in wet joints without isolation. Zinc electroplating to ISO 4042 is selected by service class, while hot-dip galvanizing to ISO 1461 applies to heavier steel fixings. For coastal or wash-down exposure, A2 or A4 stainless bodies under ISO 3506 with stainless mandrels avoid galvanic attack, and closed-end bodies prevent moisture entering the hollow shank.</p><p>State body and mandrel materials, coating standard and minimum thickness on the order, then check coating continuity on installed samples.</p>",
+        "zh": "<p>钉体、芯轴与镀层应作为一个系统统一指定；即使钉体牌号正确，若钉体镀层与芯轴材质不匹配，仍会形成薄弱环节。</p><p>铝板常用铝钉体配铝芯轴；铝铆钉配钢芯轴可提高强度，但潮湿接头中裸露钢芯须做隔离。电镀锌按 ISO 4042 依使用等级选定，较重的钢制连接件可引用 ISO 1461 热浸镀锌。沿海或冲洗区宜采用 ISO 3506 的 A2、A4 不锈钢钉体配不锈钢芯轴，并选封闭型钉体防止水分进入空心钉杆。</p><p>买方应在订单上写明钉体材质、芯轴材质、镀层标准与最小局部厚度，并在铆接后的样件上检查镀层连续性，不能只依赖外箱标签。</p>"
+      }
+    },
+    {
+      "id": "blind-rivet-nut-installation-torque",
+      "heading": {
+        "en": "What controls blind rivet nut installation, and how is torque applied?",
+        "zh": "盲铆螺母的安装受什么控制，扭矩应如何施加？",
+        "es": "¿Qué controla la instalación de tuercas remachables y cómo se aplica el par?",
+        "fr": "Qu’est-ce qui pilote la pose d’un écrou à riveter et comment appliquer le couple ?",
+        "pt": "O que controla a instalação de porcas rebitáveis e como o torque é aplicado?",
+        "ar": "ما الذي يتحكم في تركيب صميلة التثبيت وكيف يُطبّق عزم الدوران؟",
+        "ru": "Что определяет установку заклёпочной гайки и как прикладывается момент?",
+        "ja": "リベットナットの取り付けは何で制御され、トルクはどう加えるか？",
+        "de": "Was steuert die Montage von Blindnietmuttern und wie wird das Drehmoment aufgebracht?",
+        "hi": "ब्लाइंड रिवेट नट की स्थापना किससे नियंत्रित होती है और टॉर्क कैसे लगाएँ?"
+      },
+      "body": {
+        "en": "<p>Installation force sets the blind-side bulge of a rivet nut; the tightening torque applied afterwards belongs to the mating bolt and is limited by the sheet and insert, not by the bolt's full property class.</p><p>Axial-compression tools pull the insert into a controlled bulge, while spin-install tools rotate the threaded body and can distort threads if over-driven. Follow the insert supplier's specified installation stroke or setting force, then tighten the mating bolt to the insert's rated torque with a calibrated wrench. Common failures are spin-out of the insert in the hole, thread stripping in thin sheet, and splitting of the expanded flange.</p><p>Record the tool setting, check hole diameter and sheet hardness, and run a torque and spin-out check on sample assemblies.</p>",
+        "zh": "<p>盲铆螺母的盲端胀形由安装力决定；随后施加的拧紧扭矩属于配套螺栓，其上限受板材与嵌件限制，不能直接取螺栓自身性能等级的全额扭矩。</p><p>轴向压缩式工具以受控行程拉胀嵌件，旋转式工具带动螺纹体旋转，过拧会损伤内螺纹。应按嵌件供应商给定的安装行程或设定力操作，再用经校准的扭矩扳手把配套螺栓拧至嵌件允许扭矩。典型失效包括嵌件在孔内打转、薄板内螺纹滑牙以及胀大翻边开裂。</p><p>买方应记录工具设定值，核查孔径与板材硬度，并在放行批次前对样件做拧紧与抗打转验证。</p>"
+      }
+    },
+    {
+      "id": "pull-out-and-shear-values",
+      "heading": {
+        "en": "How should pull-out and shear data sheets be read and used in design?",
+        "zh": "拉脱值与剪切值的数据表应如何读取并用于设计？",
+        "es": "¿Cómo leer y aplicar en el diseño los valores de arranque y cizalla?",
+        "fr": "Comment lire et utiliser les valeurs d’arrachement et de cisaillement dans le calcul ?",
+        "pt": "Como ler e aplicar os valores de arrancamento e cisalhamento no projeto?",
+        "ar": "كيف تُقرأ قيم الشد والقص من جداول البيانات وتُستخدم في التصميم؟",
+        "ru": "Как читать данные по вырыванию и срезу и применять их в расчёте?",
+        "ja": "引き抜き强度とせん断强度のデータシートの読み方と設計への使い方は？",
+        "de": "Wie liest man Auszug- und Scherwerte aus Datenblättern und nutzt sie im Entwurf?",
+        "hi": "पुल-आउट और शियर मानों की डेटा शीट कैसे पढ़ें और डिज़ाइन में कैसे उपयोग करें?"
+      },
+      "body": {
+        "en": "<p>Published pull-out and shear figures are test results under stated conditions, not universal allowable loads; they must be read together with the sheet thickness, sheet grade, hole diameter and test method used to obtain them.</p><p>Distinguish rivet shear from sheet tear-out and from blind-head pull-out, since a weak thin sheet can fail long before the rivet body shears. Also check whether a value is a single-shear or double-shear result and whether it is a typical ultimate value or a design allowable with a safety factor applied. Values obtained on one sheet material cannot be transferred to a softer or thinner sheet without re-testing.</p><p>Ask for the test standard and condition notes behind each figure, then apply the project safety factor to the lowest governing mode.</p>",
+        "zh": "<p>公开的拉脱值与剪切值是在特定条件下取得的试验结果，并非通用许用载荷；必须与取得该数值时的板厚、板材牌号、孔径和试验方法一起解读。</p><p>要区分铆钉杆剪切、板材撕裂与盲端镦头拉脱三种模式：薄板较弱时，板材可能远早于钉杆剪切而失效。还应核对数值是单剪还是双剪、是典型极限值还是已乘以安全系数的设计许用值。在一种板材上测得的数值，不能直接套用到更薄或更软的板材。</p><p>买方应索取每个数值对应的试验标准与完整条件说明，取各失效模式中最低的控制值再乘以项目安全系数，而不是把目录最大值直接写入计算书。</p>"
+      }
+    },
+    {
+      "id": "inspection-of-riveted-joints",
+      "heading": {
+        "en": "What should incoming inspection check on riveted joints and rivet lots?",
+        "zh": "铆接接头与铆钉批次到货检验应查哪些项？",
+        "es": "¿Qué debe comprobar la inspección de recepción en uniones remachadas y lotes de remaches?",
+        "fr": "Que doit vérifier le contrôle à la réception sur les assemblages rivetés et les lots de rivets ?",
+        "pt": "O que a inspeção de recebimento deve verificar em juntas rebitadas e lotes de rebites?",
+        "ar": "ما الذي يجب أن تفحصه معاينة الاستلام في الوصلات المبرشمة ودفعات المسامير؟",
+        "ru": "Что проверяет входной контроль клёпаных соединений и партий заклёпок?",
+        "ja": "リベット継手とリベットロットの受入検査では何を確認するか？",
+        "de": "Was sollte die Wareneingangsprüfung an genieteten Verbindungen und Nietchargen prüfen?",
+        "hi": "रिवेटेड जोड़ों और रिवेट बैचों के आवक निरीक्षण में क्या जाँचना चाहिए?"
+      },
+      "body": {
+        "en": "<p>Inspection should confirm setting quality on the assembly and dimensional and material consistency on the loose rivets, with the sampling plan agreed before production starts.</p><p>On installed joints, check head seating and flushness, blind-side head formation, mandrel break flush or retained mandrel where specified, hole distortion, and absence of cracked bodies or torn sheet edges. On loose hardware, check diameter, grip range marking, hole-gauge fit, coating continuity, head marking and lot-linked material reports. For closed-end rivets, verify seal integrity rather than assuming watertightness from the product name.</p><p>Record defects by location and failure mode, isolate the affected lot, and approve any drill-out and re-riveting with the design authority.</p>",
+        "zh": "<p>检验应覆盖两个方面：装配件上的铆接成形质量，以及散装铆钉的尺寸与材质一致性；抽样方案须在生产开始前约定。</p><p>已铆接接头应检查铆头贴合与沉平度、盲端镦头成形、芯轴断口平齐或按规定的保留芯轴、孔边变形，以及钉体裂纹与板边撕裂。散件则检查直径、夹紧范围标记、通止规配合、镀层连续性、头部标记和与批次对应的材质报告。封闭型铆钉须验证密封完整性，不能仅凭品名认定具备防水性。</p><p>买方应按位置与失效模式记录不良接头，隔离涉事批次；返工方式（如钻除后改用更大直径重铆）须经设计方批准后实施。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
