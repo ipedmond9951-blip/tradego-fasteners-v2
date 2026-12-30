@@ -629,3 +629,5 @@
 - 缺口：梁夹与 FLAT FITTING 无图纸（OL 为对方内部料号）、GI 强度等级与 SS 材质未给、交货地未给（Kolwezi 内陆，需定达累斯萨拉姆/德班/贝拉）。
 - 待核验：签名 `Chemaf S.A`（chemaf.com）与实际发件域 `mimdrc.com` 不一致，并列 `dkv@thriveni.com`；内容为真采购单，无链接无附件，判 A 不判 C，回信前先确认报价主体。
 - 动作：按 2026-12-28 邮件口径已起草两段式短回（不在邮件报价，引 WhatsApp，要对方 WhatsApp），草稿 `~/Doubao/tradego-social/inbox/2026-12-30-回信草稿-Chemaf.md`，**等 Edmond 批准后发**。
+
+- **2026-12-30 已发**：Edmond 批准后回信（53 词两段式：Glad to receive your request - we are now checking your list under PR 2000003106；报价只走 WhatsApp；要对方 WhatsApp、我方 +86 159 6340 9951、本站 tradego-fasteners.com）。From `edmond@tradego-fasteners.com`（GWS SMTP，紧固件线），Message-ID `<179859895815.41136.850839185140747965@tradego-fasteners.com>`，In-Reply-To/References 挂客户原信，无附件、无报价、无追问。追踪名单已新增第 9 行，下次动作 2027-01-06。
