@@ -166,6 +166,101 @@
       }
     },
     {
+      "id": "pilot-hole-and-countersink-geometry",
+      "heading": {
+        "en": "How do pilot holes and countersinks prevent splitting?",
+        "zh": "预钻孔与沉孔几何如何防止开裂",
+        "es": "¿Cómo previenen la división los taladros piloto y los avellanados?",
+        "fr": "Comment les avant-trous et les fraisures évitent-ils le fendage ?",
+        "pt": "Como os furos-piloto e os rebaixos evitam a rachadura?",
+        "ar": "كيف تمنع الثقوب التوجيهية والتخريزات الانشقاق؟",
+        "ru": "Как пилотные отверстия и зенковки предотвращают раскалывание?",
+        "ja": "下穴と座ぐり形状で割れをどう防ぐか",
+        "de": "Wie verhindern Pilotlöcher und Senkungen das Spalten?",
+        "hi": "पायलट छेद और काउंटरसिंक ज्यामिति दरार कैसे रोकते हैं?"
+      },
+      "body": {
+        "en": "<p>Pilot drilling controls two failure modes at once: splitting of the workpiece and excessive drive torque. In wood, the pilot diameter should relate to the screw core diameter and local timber density; dense hardwood and dried stock need a larger pilot than softwood, and end grain needs particular care because fibers offer little lateral resistance. Confirm the exact drill size against the screw datasheet or a trial joint in the actual material.</p><p>When a flat or countersunk head must sit flush, match the countersink angle to the head angle, commonly 90 degrees for standard countersunk screws, and cut the recess deep enough for the head to bear on its conical surface rather than on the rim. A shallow countersink leaves the head proud and concentrates load at the edge of the hole.</p><p>Partially threaded screws should place the unthreaded shank through the upper member so clamping pulls the pieces together instead of forcing threads against the joint interface. If the shank is too short, thread engagement in the upper piece can prevent full closure of the gap between substrates.</p>",
+        "zh": "<p>预钻孔同时控制两类失效：工件劈裂与装配扭矩过大。木材预孔直径应结合螺钉芯径与木材密度确定；硬木与干燥料所需预孔比软木更大，端纹处因纤维侧向约束弱尤须谨慎。具体钻头规格应按螺钉技术资料或实际材料的试装接头确认。</p><p>平头或沉头需要齐平安装时，沉孔角度须与头部锥角一致，标准沉头螺钉通常为 90 度，并应加工到足以让头部锥面受压承载，而不是只靠孔口边缘承托。沉孔过浅会使钉头凸出，并把载荷集中在孔缘。</p><p>半牙螺钉应让光杆段穿过上层连接件，使夹紧力把两件拉合，而不是让螺纹顶在接缝面上。若光杆过短，上层件内的螺纹啮合会阻碍两基材贴合，形成装配间隙。</p>"
+      }
+    },
+    {
+      "id": "withdrawal-and-edge-distance",
+      "heading": {
+        "en": "Which factors govern pull-out resistance in wood and metal?",
+        "zh": "木材与金属中抗拔出力由哪些因素决定",
+        "es": "¿Qué factores rigen la resistencia a la extracción en madera y metal?",
+        "fr": "Quels facteurs déterminent la résistance à l'arrachement dans le bois et le métal ?",
+        "pt": "Quais fatores regem a resistência à tração em madeira e metal?",
+        "ar": "ما العوامل التي تحكم مقاومة السحب في الخشب والمعدن؟",
+        "ru": "Какие факторы определяют сопротивление выдергиванию в дереве и металле?",
+        "ja": "木材と金属での引き抜き抵抗を左右する要因は？",
+        "de": "Welche Faktoren bestimmen die Auszugsfestigkeit in Holz und Metall?",
+        "hi": "लकड़ी और धातु में खींचने की प्रतिरोधकता किन कारकों पर निर्भर करती है?"
+      },
+      "body": {
+        "en": "<p>Pull-out capacity is governed by how much engaged material the thread can mobilize before shearing or stripping. In wood, longer engagement increases withdrawal resistance up to the point where the screw shank or drive fails; in sheet metal, resistance depends on sheet thickness, hole preparation, and thread form rather than on screw length alone.</p><p>Edge distance and spacing matter as much as embedment. A fastener placed too close to a board edge or an existing hole can split the substrate or tear out a block of material under load. End grain has markedly lower holding capacity than side grain, so joints loaded in withdrawal should avoid relying on end-grain engagement without design confirmation.</p><p>Clamping force and pull-out are not the same limit state. Over-torquing may strip the thread in the substrate or snap a high-strength screw before the joint reaches its intended clamp; under-torquing leaves the assembly loose and subject to vibration. Verify the required load and acceptance test against the project drawing or applicable design standard rather than selecting by diameter alone.</p>",
+        "zh": "<p>抗拔承载力取决于螺纹在剪切或滑牙前能够调动多少啮合材料。木材中啮合长度增加会提高抗拔力，直到螺钉杆或驱动部位先失效；薄板金属中，承载能力更多取决于板厚、制孔方式与螺纹成形，而非单纯取决于螺钉长度。</p><p>边距与间距和埋入深度同等重要。螺钉距板边或既有孔过近，受载时可能导致基材劈裂或局部撕裂。端纹的握钉力明显低于顺纹，承受拔出力且依赖端纹啮合的接头，须经设计确认后方可采用。</p><p>夹紧力与抗拔力属于不同极限状态。扭矩过大会在被连接件内滑牙或扭断高强度螺钉，使其未达到预定夹紧效果；扭矩不足则接头松动并受振动影响。应按项目图纸或适用设计标准核验所需载荷与验收试验，不能仅凭直径选型。</p>"
+      }
+    },
+    {
+      "id": "self-drilling-point-and-sheet-stack",
+      "heading": {
+        "en": "How do you match a self-drilling point to a sheet thickness stack?",
+        "zh": "自钻尾钻尖如何与叠板厚度匹配",
+        "es": "¿Cómo se adapta una punta autoperforante al espesor total de la chapa?",
+        "fr": "Comment adapter une pointe autoperforante à l'épaisseur totale des tôles ?",
+        "pt": "Como combinar uma ponta autoperfurante à espessura total das chapas?",
+        "ar": "كيف تُطابق رأس المثقاب الذاتي مع سماكة الصفائح المتراكبة؟",
+        "ru": "Как подобрать самосверлящее остриё под суммарную толщину листов?",
+        "ja": "セルフドリリングポイントを板の重ね厚さにどう合わせるか",
+        "de": "Wie passt man eine Bohrstückspitze an die Blechstapeldicke an?",
+        "hi": "सेल्फ-ड्रिलिंग पॉइंट को शीट स्टैक मोटाई से कैसे मिलाएँ?"
+      },
+      "body": {
+        "en": "<p>Self-drilling screws combine drilling and tapping in one operation, so the drill point must penetrate the full sheet stack before the formed thread reaches the metal. DIN 7504 defines point types and their intended sheet-thickness ranges; select the point number from the total stack thickness and confirm it with the fastener supplier, including any insulation or coating layer in between.</p><p>A point that is too short rubs and work-hardens the upper sheet without opening a clearance hole, causing excessive drive torque and broken bits. A point that extends far beyond the stack wastes drilling capacity and can damage material behind the joint. Keep the sheets clamped flat during driving so they do not separate and allow the drill to wander.</p><p>Where vibration or cyclic load is present, consider thread-locking features or sealing washers appropriate to the substrate and finish, and verify that the drill point clears the washer bore. Check the finished joint for burrs, lifted edges, and round or oversized holes, all of which indicate a mismatched point or uncontrolled drive speed.</p>",
+        "zh": "<p>自钻螺钉把钻孔与攻丝合为一次工序，因此钻尖必须在成形螺纹接触金属前穿透全部叠层。DIN 7504 规定了钻尖型式及适用板厚范围，应按叠层总厚度选择钻尖号，并与供应商确认，中间夹有保温层或涂层时也要计入厚度。</p><p>钻尖过短会只在上层板摩擦并产生加工硬化，无法形成足够通孔，导致装配扭矩骤升或钻尖折断；伸出叠层过长则浪费钻孔能力，还可能损伤接头后方材料。钻入时应压紧板材保持贴合，防止层间张开使钻头偏走。</p><p>存在振动或循环载荷时，可按基材与表面处理选用防松结构或密封垫圈，并确认钻尖能穿过垫圈内孔。装配后检查毛刺、翘边以及成孔是否偏大或失圆，这些现象均提示钻尖选型不当或转速控制失当。</p>"
+      }
+    },
+    {
+      "id": "concrete-hole-preparation-and-anchors",
+      "heading": {
+        "en": "What hole preparation separates reliable masonry anchors from failed ones?",
+        "zh": "怎样的制孔工艺决定砌体与混凝土锚栓成败",
+        "es": "¿Qué preparación del taladro distingue anclajes fiables de anclajes fallidos?",
+        "fr": "Quelle préparation du perçage distingue un ancrage fiable d'un ancrage défaillant ?",
+        "pt": "Qual preparação do furo separa âncoras confiáveis de âncoras falhas?",
+        "ar": "ما تحضير الثقب الذي يفصل بين مثبتات البناء الموثوقة والفاشلة؟",
+        "ru": "Какая подготовка отверстия отличает надёжный анкер от неисправного?",
+        "ja": "信頼できるアンカーと失敗品を分ける下穴処理は？",
+        "de": "Welche Lochvorbereitung unterscheidet zuverlässige von versagenden Dübeln?",
+        "hi": "किस छेद तैयारी से विश्वसनीय और विफल एंकर अलग होते हैं?"
+      },
+      "body": {
+        "en": "<p>Anchor performance starts with the drilled hole matching the anchor principle and the base material. Expansion anchors need a hole diameter and depth that allow the sleeve or wedge to develop bearing against solid concrete; adhesive anchors additionally require a clean, dust-free bore so the resin bonds to the substrate rather than to loose drilling fines.</p><p>Brush and blow out the hole before setting an adhesive or drop-in anchor, and check that the drill is not over-size from a worn bit. Hole depth must accommodate both the embedment and the dust pocket at the bottom. Edge distance, anchor spacing, and member thickness should be taken from the anchor technical data and the applicable concrete design rule, such as EN 1992-4 where it applies.</p><p>Do not transfer a sound concrete detail directly to hollow block, brick, or cracked concrete without checking the anchor approval basis. Common failures are pull-out from dust-contaminated resin holes, splitting from too-small edge distance, and spinning anchors in oversized or crumbled holes; each points back to hole preparation or substrate verification.</p>",
+        "zh": "<p>锚栓性能首先取决于钻孔是否与锚固原理及基材相匹配。膨胀锚栓需要合适的孔径与孔深，使套筒或楔块能在密实混凝土上形成承压；化学锚栓还要求孔壁洁净无粉尘，使树脂粘结基材而非松散钻屑。</p><p>安装化学锚栓或内爆式锚栓前须刷孔并吹净粉尘，同时检查钻头磨损是否导致孔径偏大。孔深应同时容纳有效埋深与孔底积灰空间。边距、间距与构件厚度应按锚栓技术资料及适用的混凝土设计规范（如适用时为 EN 1992-4）确定。</p><p>不得把密实混凝土的成熟做法直接套用于空心砌块、砖墙或开裂混凝土，须先核对锚栓适用依据。常见失效包括粉尘污染导致树脂孔拔出、边距过小引起劈裂、以及孔径过大或孔壁酥松造成锚栓空转，均可追溯到制孔或基材核验环节。</p>"
+      }
+    },
+    {
+      "id": "plastic-boss-design-and-creep",
+      "heading": {
+        "en": "How do boss geometry and creep affect screws in plastic?",
+        "zh": "凸台几何与蠕变如何影响塑料件中的螺钉",
+        "es": "¿Cómo afectan la geometría del boss y la fluencia a los tornillos en plástico?",
+        "fr": "Comment la géométrie des bosses et le fluage affectent-ils les vis dans le plastique ?",
+        "pt": "Como a geometria do boss e a fluência afetam parafusos em plástico?",
+        "ar": "كيف تؤثر هندسة الأعمدة والزحف على البراغي في البلاستيك؟",
+        "ru": "Как геометрия боссов и ползучесть влияют на винты в пластике?",
+        "ja": "ボス形状とクリープはプラスチックのねじにどう影響するか",
+        "de": "Wie beeinflussen Bossgeometrie und Kriechen Schrauben in Kunststoff?",
+        "hi": "बॉस ज्यामिति और क्रीप प्लास्टिक के स्क्रू को कैसे प्रभावित करते हैं?"
+      },
+      "body": {
+        "en": "<p>Plastic deforms under sustained clamp load, so a joint that feels tight at assembly can relax over time. Boss wall thickness, pilot hole diameter, and thread engagement length distribute hoop stress around the screw; a thin boss or an oversized pilot concentrates stress and leads to radial cracking, while excessive engagement increases drive torque without improving holding proportionally.</p><p>Thread-forming screws displace material and suit ductile thermoplastics with adequate wall thickness, whereas thread-cutting screws remove material and reduce hoop stress in brittle or filled compounds. For repeated disassembly or high clamp loads, use a molded or pressed-in metal insert instead of cutting a new plastic thread on every assembly cycle.</p><p>Set the tightening method with a torque or drive-depth limit verified on production parts, because the same torque can crack a thin-walled boss and barely engage a thick one. Check for white stress marks around the boss, boss bulge, and loss of clamp after environmental temperature changes before releasing the design.</p>",
+        "zh": "<p>塑料在持续夹紧载荷下会变形，因此装配时看似紧固的接头可能随时间松弛。凸台壁厚、预孔直径与螺纹啮合长度共同决定螺钉周围的环向应力分布：壁薄或预孔过大会造成应力集中与径向开裂，啮合过长则徒增装配扭矩而握持力不成比例提升。</p><p>自攻成形螺钉通过挤压材料成牙，适用于韧性较好且壁厚充足的热塑性塑料；切削成形螺钉去除材料，可降低脆性或填料增强材料中的环向应力。若需反复拆装或承受较高夹紧载荷，应采用预埋或压入金属嵌件，而不是每次装配都重新切削塑料内螺纹。</p><p>装配方法应在生产件上验证扭矩或拧入深度限值后确定，因为同一扭矩既可能拧裂薄壁凸台，也可能在厚壁件上尚未充分啮合。放行设计前应检查凸台周围发白应力痕、鼓包以及环境温度变化后的夹紧力衰减。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
