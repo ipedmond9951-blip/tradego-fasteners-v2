@@ -195,6 +195,139 @@
       }
     },
     {
+      "id": "thread-forming-and-drill-point-geometry",
+      "heading": {
+        "en": "How do thread-forming profiles and drill point sizes map to sheet thickness?",
+        "zh": "成形螺纹牙型与钻尾规格如何对应板材厚度？",
+        "es": "¿Cómo se corresponden los perfiles conformadores de rosca y los puntos de broca con el espesor de chapa?",
+        "fr": "Comment les profils de filetage et les pointes foreuses correspondent-ils à l'épaisseur de tôle ?",
+        "pt": "Como os perfis de rosca e pontas de broca correspondem à espessura da chapa?",
+        "ar": "كيف تقابل ملفات الخيوط وأحجام رأس الحفر سماكة الصفيحة؟",
+        "ru": "Как профили нарезания резьбы и размеры сверлящего наконечника соответствуют толщине листа?",
+        "ja": "ねじ転造プロファイルとドリルポイント番号は板厚にどう対応するか？",
+        "de": "Wie werden Gewindeformprofile und Bohrspitzengrößen der Blechdicke zugeordnet?",
+        "hi": "थ्रेड-फ़ॉर्मिंग प्रोफ़ाइल व ड्रिल पॉइंट आकार चादर की मोटाई से कैसे मेल खाते हैं?"
+      },
+      "body": {
+        "en": "<p>Self-tapping screws are divided by how they create a mating thread: thread-forming screws displace sheet material into a matching thread, while thread-cutting screws remove material with cutting flutes. ISO 15480, ISO 15481 and ISO 15482 cover tapping screw dimensions and mechanical characteristics for hex washer head, pan head and countersunk head forms, and ISO 1478 defines the thread profile. Thread-forming types need a ductile substrate and a controlled pilot hole in thicker sheet; thread-cutting types are used in harder or thinner materials where displacement would deform the sheet.</p><p>Self-drilling screws add a drill point, standardized under DIN 7504 with point size numbers that designate the total sheet thickness the point can penetrate before forming a thread. Point size, nominal diameter and the specified drilling capacity must be stated together on the order, because the same screw diameter can be supplied with different point lengths. For stack-ups of two sheets, the relevant thickness is the combined grip, plus allowance for any gap between layers.</p><p>The buyer should confirm the substrate grade and thickness range before selecting a point number, and run a trial installation on actual production sheet to verify that the drill point breaks through cleanly and the formed thread holds without stripping. A point that drills too short leaves an unthreaded upper sheet; one that drills too long loses thread engagement.</p>",
+        "zh": "<p>自攻螺钉按配对螺纹的形成方式分为两类：成形型将板材挤入匹配牙型，切削型则以切削槽去除材料。ISO 15480、ISO 15481 与 ISO 15482 分别覆盖六角垫圈头、盘头与沉头自攻螺钉的尺寸及机械特性，ISO 1478 规定自攻螺纹牙型。成形型要求基材具备塑性，较厚板材需控制预钻孔；切削型适用于较硬或较薄、挤压会导致板材变形的材料。</p><p>自钻螺钉在前端增加钻尾，按 DIN 7504 以点号标示可钻穿并成形的板材总厚度。下单时应同时写明点号、公称直径与规定钻穿能力，因为同一螺钉直径可能配不同长度的钻尾。两层板叠合时，应按总夹持厚度并计入层间间隙来选型。</p><p>买方应在选定钻尾号前确认基材牌号与厚度范围，并在实际生产板材上做试装，验证钻尾能干净穿透且成形螺纹不滑牙。钻尾过短会使上层板无螺纹，过长则会减少有效旋合长度。对镀锌板或涂层板，还应核对钻尾穿透涂层时的刃口磨损情况，并把试装件剖开检查上下层板的成形螺纹是否连续、孔口有无翻边或撕裂，再据此固化点号与预孔规格。</p>"
+      }
+    },
+    {
+      "id": "drive-system-and-head-seating-specification",
+      "heading": {
+        "en": "Which drive system and head style should be specified for an assembly line?",
+        "zh": "装配线应指定哪种驱动槽型与头部形式？",
+        "es": "¿Qué sistema de accionamiento y tipo de cabeza especificar en una línea de montaje?",
+        "fr": "Quel système d'entraînement et quelle forme de tête spécifier pour une ligne de montage ?",
+        "pt": "Qual sistema de acionamento e tipo de cabeça especificar para uma linha de montagem?",
+        "ar": "ما نظام القيادة وشكل الرأس الذي يُحدد لخط التجميع؟",
+        "ru": "Какую систему привода и форму головки задать для сборочной линии?",
+        "ja": "組立ラインで指定すべきドライブ方式と頭部形状は？",
+        "de": "Welches Antriebssystem und welchen Kopf sollte man für eine Montagelinie vorgeben?",
+        "hi": "असेंबली लाइन के लिए कौन-सा ड्राइव सिस्टम व हेड स्टाइल निर्दिष्ट करें?"
+      },
+      "body": {
+        "en": "<p>Drive selection affects installation torque transfer and stripping resistance more than most buyers expect. Phillips recesses cam out under high torque and are best suited to light-duty work; Pozidriv offers wider flank contact than Phillips; Torx and hex washer heads transfer torque with less recess damage and are preferred where repeatable tightening or high driving torque is needed. Recess dimensions and tolerances are covered by ISO 7045 for pan head and related product standards, while hex washer head self-drilling screws are commonly specified to DIN 7504.</p><p>Head style governs bearing area and sealing. A pan head with an integrated flange washer spreads load and reduces sheet deformation, a countersunk head requires a matching countersink angle and flush seating, and a hex washer head allows higher torque from a socket driver. Where a separate EPDM-bonded sealing washer is used, the head underside must be flat enough to compress the elastomer evenly without cutting into it.</p><p>The buyer should specify drive size, head style, recess depth and compatible driver bit in the request for quotation, and trial-fit the bit before running the line. A recess that is too shallow or poorly formed causes cam-out, damaged heads and inconsistent clamping even when the screw itself meets dimensional tolerances.</p>",
+        "zh": "<p>驱动槽型对安装扭矩传递与抗滑牙能力的影响常被低估。十字槽在高扭矩下容易脱出，适合轻载作业；米字槽的侧壁接触面积大于十字槽；梅花槽与六角法兰头传递扭矩时槽口损伤更小，适合要求重复拧紧或较高驱动扭矩的场合。盘头等产品的槽口尺寸与公差见 ISO 7045，六角法兰头自钻螺钉通常按 DIN 7504 指定。</p><p>头部形式决定承压面积与密封效果：带法兰的盘头可分散载荷、减少板材压痕；沉头须配相同角度的沉孔以实现平齐安装；六角法兰头便于套筒工具施加更高扭矩。使用独立 EPDM 复合密封垫圈时，头部支承面必须足够平整，才能均匀压缩橡胶而不切入其中。</p><p>买方应在询价单中写明槽型规格、头部形式、槽深及配套批头，并在上线前做批头试配。槽深不足或成形不良会导致脱出、头部损坏及夹紧力不一致，即使螺钉尺寸本身合格也难以稳定装配。</p>"
+      }
+    },
+    {
+      "id": "case-hardening-core-ductility-and-torsion",
+      "heading": {
+        "en": "How are case hardness, core ductility and torsion checked on tapping screws?",
+        "zh": "自攻螺钉的渗碳层硬度、芯部塑性与扭转性能如何检验？",
+        "es": "¿Cómo se comprueban la dureza superficial, la ductilidad del núcleo y la torsión en tornillos autorroscantes?",
+        "fr": "Comment contrôler la dureté de surface, la ductilité du noyau et la torsion des vis autotaraudeuses ?",
+        "pt": "Como verificar a dureza da camada, a ductilidade do núcleo e a torção em parafusos autorroscantes?",
+        "ar": "كيف تُفحص صلابة السطح وليونة القلب وعزم الالتواء في البراغي ذاتية التنصيب؟",
+        "ru": "Как контролировать поверхностную твердость, пластичность сердцевины и кручение самонарезающих винтов?",
+        "ja": "タッピングねじの浸炭層硬さ・芯部靭性・ねじり性能はどう検査するか？",
+        "de": "Wie werden Oberflächenhärte, Kernzähigkeit und Drehmoment bei selbstschneidenden Schrauben geprüft?",
+        "hi": "सेल्फ-टैपिंग स्क्रू की केस हार्डनेस, कोर डक्टिलिटी व टॉर्शन कैसे जाँचें?"
+      },
+      "body": {
+        "en": "<p>Tapping screws need a hard surface to cut or form a thread in sheet metal and a tougher core to absorb driving torque without snapping. That combination is normally achieved by carburizing or case hardening a low-carbon steel wire, followed by quenching and tempering; stainless tapping screws rely on the selected stainless grade and cold work instead. Mechanical requirements and test methods for self-drilling and tapping screws are covered by standards such as DIN 7504 and SAE J78, which the buyer should cite explicitly rather than applying ISO 898-1 bolt classes.</p><p>Two complementary checks matter: surface hardness and case depth, which govern wear and thread-forming ability, and core hardness plus torsion or bending strength, which govern resistance to head shear and shaft twist during installation. A screw that is too brittle snaps at the head-to-shank transition; one with an overly shallow case wears out the drive recess or rounds off the drill point. After electroplating, high-hardness parts should receive hydrogen embrittlement relief in accordance with ISO 9587.</p><p>The buyer should require lot-specific mechanical test results and hardness profiles on the inspection report, plus sampling under ISO 3269 with sample size and acceptance number stated. Prove suitability with a drive-to-strip trial on actual substrate sheet before approving a production lot.</p>",
+        "zh": "<p>自攻螺钉需要足够硬的表面以切削或成形薄板螺纹，同时需要韧性更好的芯部来承受装配扭矩而不折断。这一组合通常通过对低碳钢丝渗碳或表面淬火后回火实现；不锈钢自攻螺钉则依靠所选牌号与冷加工硬化。自钻与自攻螺钉的机械要求和试验方法见 DIN 7504、SAE J78 等标准，买方应明确引用，而不是套用 ISO 898-1 螺栓性能等级。</p><p>两类互补检验很关键：表面硬度与渗碳层深度决定耐磨性与成形能力；芯部硬度及扭转或弯曲强度决定抗头断与抗杆扭断能力。脆性过高会在头杆过渡处断裂，渗层过浅则易磨损驱动槽或磨钝钻尾。电镀后的高硬度零件应按 ISO 9587 做去氢处理。</p><p>买方应要求检验报告提供按批的机械试验结果、硬度梯度，并按 ISO 3269 抽样且写明抽样数量与接收数。批准量产批次前，应在真实基材薄板上做拧入至滑牙的对比试验，验证驱动与防滑牙余量。</p>"
+      }
+    },
+    {
+      "id": "strip-torque-and-pull-out-verification",
+      "heading": {
+        "en": "How are strip torque and pull-out resistance verified in sheet joints?",
+        "zh": "薄板连接的滑牙扭矩与抗拔力如何验证？",
+        "es": "¿Cómo se verifican el par de desbarrido y la resistencia a la extracción en uniones de chapa?",
+        "fr": "Comment vérifier le couple d'arrachement du filetage et la résistance à l'extraction dans les assemblages de tôle ?",
+        "pt": "Como verificar o torque de espanamento e a resistência à extração em juntas de chapa?",
+        "ar": "كيف يُتحقق من عزم تجريد الخيوط ومقاومة الخلع في وصلات الصفائح؟",
+        "ru": "Как проверять момент срыва резьбы и сопротивление вытягиванию в листовых соединениях?",
+        "ja": "薄板継手のなめりトルクと引抜き抵抗はどう検証するか？",
+        "de": "Wie werden Losdrehmoment und Auszugswiderstand an Blechverbindungen geprüft?",
+        "hi": "शीट जोड़ों में स्ट्रिप टॉर्क व पुल-आउट प्रतिरोध कैसे सत्यापित करें?"
+      },
+      "body": {
+        "en": "<p>Joint strength in thin sheet is limited by the substrate thread, not by the screw tensile strength. The useful margin is the gap between driving torque and strip torque: if the two are too close, normal installation variations will strip the tapped hole. For thread-forming screws, engagement length should generally be at least twice the sheet thickness where the formed thread carries the load; for thin sheet, increasing the number of engaged threads or using a larger head bearing area improves pull-out resistance more effectively than increasing screw strength alone.</p><p>Test on actual production material and stack-up, recording the driving torque at flush seating, the strip torque and the axial pull-out load, together with the observed failure mode. A pilot hole that is too large for a thread-forming screw reduces engagement and strip torque; one that is too small raises driving torque and may deform the sheet or break the screw. For thread-cutting screws, confirm that chips clear the flutes and do not jam the thread.</p><p>The buyer should require these test results with the substrate grade, thickness and hole diameter documented, and set an installation torque window below the measured strip torque. Verification on a coupon is what turns a generic screw specification into a repeatable joint criterion.</p>",
+        "zh": "<p>薄板连接的强度受基材螺纹限制，而不是受螺钉抗拉强度限制。关键余量是拧入扭矩与滑牙扭矩之间的间隔：两者过于接近时，正常装配波动就会拧坏板内螺纹。成形型螺钉在由板内螺纹承载时，有效旋合长度一般应不低于板厚的两倍；对更薄的板材，增加有效牙数或增大头部承压面积，比单纯提高螺钉强度更能改善抗拔性能。</p><p>试验应在真实生产板材与叠层上进行，记录贴合时的拧入扭矩、滑牙扭矩与轴向拔出力，并注明观察到的破坏模式。成形型螺钉的预钻孔过大，会减少旋合牙数与滑牙扭矩；过小则抬高拧入扭矩，可能导致板材变形或螺钉断裂。切削型螺钉还应确认切屑能顺利排出槽口，不卡死螺纹。</p><p>买方应要求供方提交带基材牌号、板厚与孔径记录的试验结果，并把安装扭矩窗口设定在实测滑牙扭矩之下。基于试片验证，才能把通用螺钉规格转化为可重复的接头判据。</p>"
+      }
+    },
+    {
+      "id": "installation-speed-clutch-and-seating-control",
+      "heading": {
+        "en": "How should driving speed, clutch torque and seating depth be controlled?",
+        "zh": "拧入转速、离合扭矩与压入深度应如何控制？",
+        "es": "¿Cómo controlar la velocidad de atornillado, el par del embrague y la profundidad de asiento?",
+        "fr": "Comment contrôler la vitesse de vissage, le couple de l'embrague et la profondeur d'assise ?",
+        "pt": "Como controlar a velocidade de aperto, o torque da embreagem e a profundidade de assentamento?",
+        "ar": "كيف تُضبط سرعة اللفّ وعزم القابض وعمق الجلوس؟",
+        "ru": "Как контролировать скорость завинчивания, момент муфты и глубину посадки?",
+        "ja": "締付け回転数・クラッチトルク・着座深さはどう管理するか？",
+        "de": "Wie werden Eindrehgeschwindigkeit, Kupplungsmoment und Sitz Tiefe gesteuert?",
+        "hi": "ड्राइविंग गति, क्लच टॉर्क व सीटिंग गहराई कैसे नियंत्रित करें?"
+      },
+      "body": {
+        "en": "<p>Installation parameters can decide whether a correctly specified screw performs in service. Driving speed should be matched to the drill point and sheet hardness: excessive rpm generates heat that dulls the point and burns the formed thread, while very low speed reduces productivity without improving joint quality. Use a clutch or torque-limiting driver set within the validated installation window, and keep the bit aligned perpendicular to the sheet so the drill point does not walk across the surface.</p><p>Seating depth is equally critical. Overdriving compresses an EPDM sealing washer beyond recovery, sinks the head below the sheet and strips the formed thread; underdriving leaves the washer unsealed and the joint loose. For self-drilling screws, the driver should disengage shortly after the head and washer seat, and the hole edge should be free of burrs that prevent flush contact. When fastening through coated or painted sheet, avoid damaging the coating around the head, since exposed steel becomes a corrosion initiation point.</p><p>The buyer should document the approved rpm range, clutch setting, bit type and seating check in the installation instruction, and audit the first pieces of each shift by checking head seating, washer compression and a periodic strip-torque check on test coupons.</p>",
+        "zh": "<p>安装参数往往决定规格正确的螺钉能否在服役中可靠工作。拧入转速应与钻尾及板材硬度匹配：转速过高会发热、磨钝钻尾并烧伤成形螺纹，速度过低则降低效率而不改善接头质量。应使用设定在已验证扭矩窗口内的离合或限扭工具，并保持批头与板面垂直，避免钻尾在表面滑移。</p><p>压入深度同样关键：拧得过深会压溃 EPDM 密封垫圈、使头部陷入板面并拧坏成形螺纹；拧得不足则垫圈未密封、接头松动。自钻螺钉应在头部与垫圈贴合后不久脱开驱动，孔边不得有妨碍平齐接触的毛刺。穿过涂层或涂漆板材时，应避免损伤头部周边涂层，因为裸露钢基会成为腐蚀起点。</p><p>买方应把批准的转速范围、离合设定、批头类型与贴合检查写入安装作业指导书，并在每班首件核查头部贴合、垫圈压缩状态，同时在试样上定期抽验滑牙扭矩。更换批头、钻尾批次或板材炉批后应重新做首件确认，记录转速、离合设定与实际压入状态，避免工具磨损或参数漂移造成成批隐性滑牙。</p>"
+      }
+    },
+    {
+      "id": "corrosion-and-galvanic-pairing-with-sheet",
+      "heading": {
+        "en": "How should self-tapping screw coatings be paired with sheet materials?",
+        "zh": "自攻螺钉镀层应如何与板材匹配？",
+        "es": "¿Cómo combinar el recubrimiento de tornillos autorroscantes con los materiales de chapa?",
+        "fr": "Comment associer le revêtement des vis autotaraudeuses au matériau de la tôle ?",
+        "pt": "Como combinar o revestimento de parafusos autorroscantes com o material da chapa?",
+        "ar": "كيف تُزاوج طلاء البراغي ذاتية التنصيب مع مواد الصفائح؟",
+        "ru": "Как сочетать покрытие самонарезающих винтов с материалом листа?",
+        "ja": "タッピングねじのめっきと板材の組合せはどう選ぶか？",
+        "de": "Wie werden Beschichtungen selbstschneidender Schrauben mit Blechwerkstoffen kombiniert?",
+        "hi": "सेल्फ-टैपिंग स्क्रू कोटिंग शीट सामग्री से कैसे मिलाएँ?"
+      },
+      "body": {
+        "en": "<p>Corrosion at a self-tapping screw junction is driven by the pairing of screw coating, sheet coating and water retention around the head. Electroplated zinc to ISO 4042 is common for interior or sheltered assemblies; outdoor roofing and cladding exposed to rain and industrial atmosphere call for a defined minimum coating thickness, hot-dip galvanizing to ISO 1461 where compatible with the drive geometry, or stainless steel A2-70 or A4-80 under ISO 3506-1 for chloride exposure. Where corrosion resistance must be demonstrated, state the test method and exposure hours together, for example neutral salt spray to ISO 9227 or ASTM B117.</p><p>Galvanic contact between a carbon steel screw and aluminum or zinc-aluminum coated sheet can accelerate attack of the sheet around the washer edge. Use an EPDM-bonded sealing washer or a non-conductive isolation layer, and ensure the washer covers the pierced coating edge. Avoid mixing zinc-plated screws with hot-dip galvanized sheet in continuously wet zones, since unequal coating thickness and hardness can cause premature wear at the bearing face.</p><p>The buyer should require lot-specific coating thickness measurement and sealing washer bond checks, inspect for white rust before installation, and record the sheet and fastener coating combination in the bill of materials so that field failures can be traced to a defined pairing.</p>",
+        "zh": "<p>自攻螺钉连接处的腐蚀由螺钉镀层、板材镀层与头部周围积水共同决定。室内或有遮蔽组件常用按 ISO 4042 电镀锌；露天屋面与墙面板受雨水与工业大气影响，应规定明确的最小镀层厚度，几何尺寸允许时按 ISO 1461 热浸镀锌，含氯环境则按 ISO 3506-1 选用 A2-70 或 A4-80 不锈钢。需要证明耐蚀性时，应同时写明试验方法与暴露小时数，例如按 ISO 9227 或 ASTM B117 的中性盐雾试验。</p><p>碳钢螺钉与铝板或铝锌镀层板接触，会在垫圈边缘加速板材电偶腐蚀。应使用 EPDM 复合密封垫圈或绝缘隔离层，并确认垫圈覆盖被穿刺的涂层边缘。长期潮湿区域避免将电镀锌螺钉与热浸镀锌板材混用，因为镀层厚度与硬度不均会加速支承面磨损。</p><p>买方应要求按批提供镀层厚度实测值与密封垫圈粘接检查，安装前查看有无白锈，并在物料清单中记录板材与螺钉的镀层组合，便于现场失效追溯到明确配对。</p>"
+      }
+    },
+    {
+      "id": "rfq-lot-inspection-and-packaging-controls",
+      "heading": {
+        "en": "What should a self-tapping screw RFQ and incoming inspection cover?",
+        "zh": "自攻螺钉询价与到货检验应覆盖哪些内容？",
+        "es": "¿Qué debe cubrir una RFQ y la inspección de entrada de tornillos autorroscantes?",
+        "fr": "Que doit couvrir une RFQ et le contrôle à la réception de vis autotaraudeuses ?",
+        "pt": "O que deve cobrir uma RFQ e a inspeção de entrada de parafusos autorroscantes?",
+        "ar": "ما الذي يجب أن تغطيه RFQ وفحص الاستلام للبراغي ذاتية التنصيب؟",
+        "ru": "Что должны охватывать запрос цены и входной контроль самонарезающих винтов?",
+        "ja": "タッピングねじの RFQ と入荷検査は何を対象にすべきか？",
+        "de": "Was sollten RFQ und Wareneingangsprüfung für selbstschneidende Schrauben umfassen?",
+        "hi": "सेल्फ-टैपिंग स्क्रू RFQ व इनकमिंग निरीक्षण में क्या शामिल हो?"
+      },
+      "body": {
+        "en": "<p>Each request for quotation line should state the product standard, screw type and point number, nominal diameter and length, thread pitch, head and drive size, sealing washer type, coating and minimum thickness, substrate thickness range, and quantity per carton. Self-drilling and thread-forming or thread-cutting screws must be separated into distinct lines, because a point number or thread profile cannot be inferred from diameter and length alone.</p><p>Incoming inspection should follow ISO 3269 sampling and record the sample size and acceptance number. Check nominal diameter, length, head dimensions, drive recess fit with the specified bit, drill point geometry and point length, thread profile with go/no-go gauges where applicable, coating thickness, and washer bond integrity. Verify that the mechanical test report cites DIN 7504 or SAE J78 as agreed, with hardness and torsion results tied to the lot number.</p><p>Packing should keep one type, one point number and one lot per carton, with moisture barrier and desiccant for sea freight and durable labels showing order number, line, standard, size, point, coating, quantity, net and gross weight, lot number and country of origin China. Quarantine any lot with damaged points, stripped drives or mismatched labels until the supplier confirms disposition.</p>",
+        "zh": "<p>询价单每一行应写明产品标准、螺钉类型与钻尾点号、公称直径与长度、螺距、头部与槽型规格、密封垫圈类型、镀层与最小厚度、适用板厚范围及每箱数量。自钻型与成形型、切削型必须分行列出，因为点号或牙型无法仅由直径与长度推断。</p><p>到货检验应按 ISO 3269 抽样并记录抽样数量与接收数，检查公称直径、长度、头部尺寸、与指定批头的槽口配合、钻尾几何形状与长度、适用时的螺纹通止规结果、镀层厚度以及垫圈粘接牢度。核对机械试验报告是否按约定引用 DIN 7504 或 SAE J78，且硬度与扭转结果与批号对应。</p><p>包装应做到每箱仅装一种类型、一个点号与一个批次，海运配防潮层与干燥剂，耐久标签注明订单号、行项、标准、规格、点号、镀层、数量、净重与毛重、批号及原产国 China。凡出现钻尾损伤、槽口滑牙或标签不符的批次，应隔离至供方确认处置后再处理。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

@@ -631,3 +631,5 @@
 - 动作：按 2026-12-28 邮件口径已起草两段式短回（不在邮件报价，引 WhatsApp，要对方 WhatsApp），草稿 `~/Doubao/tradego-social/inbox/2026-12-30-回信草稿-Chemaf.md`，**等 Edmond 批准后发**。
 
 - **2026-12-30 已发**：Edmond 批准后回信（53 词两段式：Glad to receive your request - we are now checking your list under PR 2000003106；报价只走 WhatsApp；要对方 WhatsApp、我方 +86 159 6340 9951、本站 tradego-fasteners.com）。From `edmond@tradego-fasteners.com`（GWS SMTP，紧固件线），Message-ID `<179859895815.41136.850839185140747965@tradego-fasteners.com>`，In-Reply-To/References 挂客户原信，无附件、无报价、无追问。追踪名单已新增第 9 行，下次动作 2027-01-06。
+
+- **2026-12-30 同日第二封已发**（逐行索要图纸与规格，Edmond 审后批准）：9 组问题覆盖梁夹三种（图+翼缘厚+配 M10/M12+铸造或冲压）、锥头螺钉（等级/长度）、弹簧螺母（配 41×21 或 41×41/塑翼可否）、OL 1062（孔距/孔径/板厚）、M12×40（等级/全牙半牙/cup point）、槽钢（2.5 是否壁厚/截面/开槽/锌层重）、GI（等级/50-70 是否螺杆长/螺纹长/垫圈标准）、SS（304 或 316/全牙半牙）、商务（交货港三选一 + 是否 EN 10204 3.1）。Message-ID `<179862690560.51126.23343748888187182@tradego-fasteners.com>`，In-Reply-To 挂第一封，无附件、无报价。发后 45 秒复查 mailer-daemon 0 封退信。

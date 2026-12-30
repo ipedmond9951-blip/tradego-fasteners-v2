@@ -240,6 +240,120 @@
       }
     },
     {
+      "id": "grade-and-standard-matrix-for-racking",
+      "heading": {
+        "en": "Which property classes and standards apply to solar racking fasteners?",
+        "zh": "光伏支架紧固件适用哪些性能等级与标准？",
+        "es": "¿Qué clases de propiedad y normas se aplican a los fijadores de estructuras solares?",
+        "fr": "Quelles classes de propriété et normes s'appliquent aux fixations de supports solaires ?",
+        "pt": "Quais classes de propriedade e normas se aplicam aos fixadores de estruturas solares?",
+        "ar": "ما فئات الخصائص والمعايير المطبقة على مسامير هياكل الألواح الشمسية؟",
+        "ru": "Какие классы прочности и стандарты применяются к крепежу солнечных конструкций?",
+        "ja": "太陽光発電架台締結部品にはどの性能等級と規格が適用されるか？",
+        "de": "Welche Festigkeitsklassen und Normen gelten für Solarbefestigungen?",
+        "hi": "सोलर रैकिंग फ़ास्टनरों पर कौन से गुणधर्म वर्ग और मानक लागू होते हैं?"
+      },
+      "body": {
+        "en": "<p>Solar racking mixes three fastening jobs, and each has its own standard basis. Structural steel frames and ground-screw brackets use carbon steel bolts to ISO 898-1 in property class 8.8, with ISO 4014 or ISO 4017 dimensions and matching ISO 898-2 nuts; exposed rail and clamp hardware is usually austenitic stainless to ISO 3506-1 in A2-70 or A4-80. Module clamps are commonly extruded aluminium alloy such as 6063-T5, so the bolt, nut and washer must be listed as a compatible set rather than as separate generic parts.</p><p>Coating choice follows the substrate: hot-dip galvanized steel brackets are specified to ISO 1461 or ISO 10684 with a thread local minimum commonly at 50 µm, while zinc flake coated high-strength sets follow ISO 10683. A4 stainless is reserved for coastal or industrial-corrosive sites where pitting from chloride deposits is credible. Do not substitute an electroplated class 8.8 bolt into a hot-dip galvanized structural bracket without verifying nut overtapping and coating compatibility.</p><p>Buyer action: build a grade and standard matrix by subsystem, stating bolt standard, property class, nut and washer class, coating and minimum thickness on each RFQ line, and check it against the racking designer's drawing before approval Cross-check against <a href=\"/en/industry/solar-panel-mounting-fastener-requirements/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">solar mounting fastener requirements</a> before approval.</p>",
+        "zh": "<p>光伏支架包含三类紧固作业，各有对应标准依据。钢结构框架与地脚螺旋桩支架采用符合 ISO 898-1 的 8.8 级碳钢螺栓，尺寸依据 ISO 4014 或 ISO 4017，螺母匹配 ISO 898-2；外露导轨与夹具五金通常采用符合 ISO 3506-1 的 A2-70 或 A4-80 奥氏体不锈钢。组件夹具多为 6063-T5 等挤压铝合金，因此螺栓、螺母与垫圈应作为配套组件列示，而不能拆成通用散件。</p><p>镀层随基材选择：热浸镀锌钢支架依据 ISO 1461 或 ISO 10684，螺纹局部最小厚度通常取 50 µm；高强度锌片涂层组件依据 ISO 10683。A4 不锈钢用于沿海或工业腐蚀环境，以防氯化物沉积引起点蚀。未核实螺母扩孔与镀层兼容性前，不得把电镀锌 8.8 级螺栓替代进热浸镀锌结构支架。</p><p>买方动作：按子系统建立等级与标准矩阵，在每条询价行项写明螺栓标准、性能等级、螺母与垫圈等级、镀层及最小厚度，并在批准前与支架设计图核对 批准前可与<a href=\"/zh/industry/solar-panel-mounting-fastener-requirements/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">光伏支架紧固件要求</a>交叉核对。</p>"
+      }
+    },
+    {
+      "id": "clamp-fit-and-tightening-control",
+      "heading": {
+        "en": "How do clamp geometry and tightening control prevent module frame damage?",
+        "zh": "夹具几何尺寸与拧紧控制如何避免组件边框受损？",
+        "es": "¿Cómo evitan la geometría de la abrazadera y el apriete daños en el marco del módulo?",
+        "fr": "Comment la géométrie de la bride et le serrage évitent-ils d'endommager le cadre ?",
+        "pt": "Como a geometria da braçadeira e o aperto evitam danos ao quadro do módulo?",
+        "ar": "كيف تمنع هندسة المشبك والتثبيت إتلاف إطار اللوحة؟",
+        "ru": "Как геометрия зажима и режим затяжки предотвращают повреждение рамы модуля?",
+        "ja": "クランプ形状と締付け管理でモジュール枠の損傷をどう防ぐか？",
+        "de": "Wie verhindern Klemmgeometrie und Anzugsdrehmoment Schäden am Modulrahmen?",
+        "hi": "क्लैंप ज्यामिति और टाइटनिंग नियंत्रण से मॉड्यूल फ़्रेम क्षति कैसे रोकी जाती है?"
+      },
+      "body": {
+        "en": "<p>End and mid clamps must match the module frame thickness, commonly in the 30 mm to 40 mm range, and their lip must engage the frame edge without riding on the glass. A clamp that is too tall leaves the module insufficiently retained; one that is too short or has the wrong lip depth can concentrate load on the anodized frame and crack the glass under wind uplift. Verify clamp height, slot width and bolt head clearance against a physical sample of the exact module to be installed.</p><p>Tightening is controlled by the racking supplier's specified torque for the bolt size, coating and washer combination, applied with a calibrated torque wrench and checked with a torque witness mark. Use a lock nut or spring washer appropriate to the material pair, and avoid reusing a nylon-insert lock nut after disassembly. Where stainless bolts run in aluminium slots, a compatible anti-seize compound reduces galling and keeps the achieved preload consistent.</p><p>Buyer action: require the clamp drawing, the stated module thickness range and the torque table with the subsystem package, then witness a trial assembly on a sample rail and module before bulk fixing.</p>",
+        "zh": "<p>端部夹与中部夹必须匹配组件边框厚度，常见范围为 30 mm 至 40 mm，夹唇应扣住边框边缘而不得压在玻璃上。夹具过高会导致组件压持不足；过低或夹唇深度不符，则会在风吸荷载下把应力集中到阳极氧化边框甚至压裂玻璃。应按待装组件的实物样件核对夹具高度、槽宽与螺栓头间隙。</p><p>拧紧应按支架供方针对螺栓规格、镀层与垫圈组合给出的规定扭矩，使用经校准的扭矩扳手施加，并以扭矩标记复核。依据材料组合选配锁紧螺母或弹簧垫圈，尼龙嵌件锁紧螺母拆装后不得复用。不锈钢螺栓在铝合金槽内使用时，相容的防咬合剂可减少咬死并保持预紧力一致性。</p><p>买方动作：随子系统包索取夹具图纸、适用组件厚度范围与扭矩表，并在批量安装前对样件导轨与组件做试装见证。</p>"
+      }
+    },
+    {
+      "id": "pull-out-and-uplift-verification",
+      "heading": {
+        "en": "How are pull-out and wind-uplift capacities verified before installation?",
+        "zh": "安装前如何验证抗拔与风吸承载力？",
+        "es": "¿Cómo se verifican la resistencia a extracción y al viento antes de instalar?",
+        "fr": "Comment vérifier l'arrachement et la soulèvement au vent avant la pose ?",
+        "pt": "Como verificar a resistência à extração e à succão do vento antes da instalação?",
+        "ar": "كيف تُتحقق مقاومة الانتزاع ورفع الرياح قبل التركيب؟",
+        "ru": "Как проверяют сопротивление выдергиванию и ветровому отрыву до монтажа?",
+        "ja": "施工前に引抜き抵抗と風圧上昇に対する耐性をどう検証するか？",
+        "de": "Wie werden Auszugswiderstand und Windabheben vor der Montage geprüft?",
+        "hi": "स्थापना से पहले पुल-आउट और पवन-उत्थान क्षमता कैसे सत्यापित होती है?"
+      },
+      "body": {
+        "en": "<p>Roof and ground fastening is a structural connection, so capacity is proved by substrate-specific testing rather than by bolt grade alone. On roofs, pull-out tests should be run on the actual purlin, rafter or concrete deck with the specified anchor or screw and the same washer and drilling procedure; the required resistance is derived from the site wind load under EN 1991-1-4 or the applicable local wind code. On ground mounts, axial and lateral load tests on representative ground screws establish capacity in the actual soil profile.</p><p>Record the substrate, embedment, hole diameter, tightening method, measured failure load and the acceptance criterion set by the structural engineer. A fastener that passes a concrete pull-out test says nothing about a timber rafter or a thin steel purlin, so each substrate needs its own evidence. Weaker-than-expected results call for a revised spacing, a different anchor type or a substrate repair before proceeding.</p><p>Buyer action: make the test report a hold point in the purchase or installation scope, and keep the tested configuration identical to the delivered hardware in diameter, length, coating and washer type.</p>",
+        "zh": "<p>屋顶与地面固定属于结构连接，承载力须通过针对具体基材的试验确认，而不能仅看螺栓等级。屋面应在真实檩条、椽条或混凝土板上，采用指定的锚栓或螺钉、相同垫圈与钻孔工艺做拉拔试验；所需抗力按 EN 1991-1-4 或当地风荷载规范由场地风载计算。地面支架则应在代表性土层中对螺旋桩做轴向与水平承载试验。</p><p>记录基材类型、锚固深度、孔径、拧紧方式、实测破坏荷载以及结构工程师设定的接收判据。在混凝土中通过的拉拔结果不能推论到木椽或薄钢檩条，因此每种基材都需独立证据。实测偏低时，应先调整间距、更换锚固形式或修复基材，再继续施工。</p><p>买方动作：把试验报告设为采购或安装范围的停检点，并确保试验配置的直径、长度、镀层与垫圈形式与交付五金完全一致。</p>"
+      }
+    },
+    {
+      "id": "coating-and-galvanic-isolation",
+      "heading": {
+        "en": "How are coating thickness and galvanic isolation specified in mixed-metal arrays?",
+        "zh": "异种金属光伏阵列中镀层厚度与电偶隔离如何规定？",
+        "es": "Cómo se especifican el espesor de recubrimiento y el aislamiento galvánico?",
+        "fr": "Comment spécifier l'épaisseur du revêtement et l'isolation galvanique ?",
+        "pt": "Como especificar a espessura do revestimento e o isolamento galvânico?",
+        "ar": "كيف تُحدد سماكة الطلاء والعزل الجلفاني في الهياكل المعدنية المختلطة؟",
+        "ru": "Как задают толщину покрытия и гальваническую изоляцию в смешанных конструкциях?",
+        "ja": "異種金属アレイの皮膜厚さとガルバニック絶縁はどう規定するか？",
+        "de": "Wie werden Beschichtungsdicke und galvanische Isolierung vorgeschrieben?",
+        "hi": "मिश्रित-धातु सरणी में कोटिंग मोटाई और गैल्वेनिक अलगाव कैसे निर्दिष्ट करें?"
+      },
+      "body": {
+        "en": "<p>Mixed aluminium rails, galvanized brackets and stainless clamps create galvanic couples wherever wet electrolyte bridges the contact. Keep the metal pairing declared on the bill of materials and insert EPDM or nylon isolating washers and bushings at stainless-to-aluminium and stainless-to-galvanized interfaces. Seal washers on roof penetrations must remain flexible under local temperature swings and be listed separately from plain flat washers.</p><p>Verify coating by measurement, not label: hot-dip galvanized steel to ISO 1461 or ISO 10684 with magnetic-gauge readings and a local thread minimum commonly at 50 µm, zinc flake to ISO 10683, and stainless surfaces passivated with the condition stated. For salt-spray comparison, reference ISO 9227 or ASTM B117 with exposure hours and a defined red-rust acceptance criterion rather than an unsupported service-life figure.</p><p>Buyer action: add an isolation detail to the assembly drawing, require a per-lot coating report, and reject lots where zinc thickness falls below the declared minimum or where isolating parts are omitted from the kit.</p>",
+        "zh": "<p>铝合金导轨、镀锌支架与不锈钢夹具混用时，只要潮湿电解质连通接触面就会形成电偶。应在物料清单中声明金属配对，并在不锈钢与铝、不锈钢与镀锌件界面加装 EPDM 或尼龙绝缘垫圈与套管。屋面穿孔处的密封垫圈须在当地温差下保持弹性，并与普通平垫圈分行列示。</p><p>镀层应以实测核验而非标签确认：热浸镀锌钢按 ISO 1461 或 ISO 10684 用磁性测厚仪取值，螺纹局部最小厚度通常取 50 µm；锌片涂层按 ISO 10683；不锈钢表面注明钝化状态。盐雾对比应引用 ISO 9227 或 ASTM B117，写明试验小时数与红锈接收判据，不采用无依据的寿命年限。</p><p>买方动作：在装配图中补充绝缘节点详图，要求逐批提供镀层报告；锌层低于声明最小值或套件漏发绝缘件的批次应予拒收。</p>"
+      }
+    },
+    {
+      "id": "bom-and-rfq-line-structure",
+      "heading": {
+        "en": "How should a solar bill of materials be structured for an unambiguous RFQ?",
+        "zh": "光伏物料清单应如何组织，才能形成无歧义询价？",
+        "es": "¿Cómo estructurar la lista de materiales solar para una RFQ sin ambigüedad?",
+        "fr": "Comment structurer le nomenclateur solaire pour une RFQ sans ambiguïté ?",
+        "pt": "Como estruturar o levantamento de materiais solar para uma RFQ sem ambiguidade?",
+        "ar": "كيف تُهيكل قائمة مواد الطاقة الشمسية لطلب عرض واضح؟",
+        "ru": "Как составить спецификацию солнечной системы для однозначного запроса?",
+        "ja": "太陽光設備の材料表を曖昧のない照会書にどう構成するか？",
+        "de": "Wie gliedert man eine Solar-Stückliste für eine eindeutige RFQ?",
+        "hi": "सौर सामग्री सूची को स्पष्ट RFQ के लिए कैसे संरचित करें?"
+      },
+      "body": {
+        "en": "<p>An ambiguous solar RFQ is the main source of wrong clamps and unusable bolts. Split the bill of materials by subsystem and roof or ground type: ground screws or roof hooks, L-feet, rails, end clamps, mid clamps, module bolts, nuts, flat and sealing washers, and earthing or bonding hardware. Each line should state the standard, property class or stainless group, material and coating, dimension, matching module frame thickness or rail slot, quantity and carton quantity.</p><p>Attach the module datasheet frame thickness, roof pitch and tile or corrugation profile, rail section drawing, and the required design wind load basis. Where a project uses both 30 mm and 35 mm framed modules, list the corresponding clamp heights on separate lines rather than hoping one clamp fits both. Ask the supplier to return a compatibility schedule mapping each line item to the drawing reference.</p><p>Buyer action: lock the technical schedule before issuing the RFQ and require any substitution to be submitted as a written deviation with the standard, grade and coating shown for comparison.</p>",
+        "zh": "<p>光伏询价含糊是错配夹具与螺栓无法使用的主要原因。物料清单应按子系统及屋面或地面形式拆分：地脚螺旋桩或屋钩、L 型支架、导轨、端部夹、中部夹、组件螺栓、螺母、平垫与密封垫圈，以及接地跨接五金。每行应写明标准、性能等级或不锈钢组别、材质与镀层、尺寸、适配的组件边框厚度或导轨槽宽、数量与每箱数量。</p><p>随询价附上组件数据表中的边框厚度、屋面坡度与瓦型或波纹板断面、导轨截面图以及设计风荷载依据。若项目同时有 30 mm 与 35 mm 边框组件，应按对应夹具高度分行列示，而不能假定一种夹具通用。要求供方回复适配对照表，把每个行项对应到图纸编号。</p><p>买方动作：发询价前锁定技术清单，任何替代须以书面偏离表提交，并列明标准、等级与镀层以便比对。</p>"
+      }
+    },
+    {
+      "id": "incoming-inspection-and-torque-audit",
+      "heading": {
+        "en": "What incoming checks and torque audits close a solar fastener lot?",
+        "zh": "光伏紧固件批次通过哪些到货检验与扭矩复核才能关闭？",
+        "es": "¿Qué controles de entrada y auditorías de par cierran un lote de fijación solar?",
+        "fr": "Quels contrôles à la réception et audits de couple clôturent un lot solaire ?",
+        "pt": "Quais inspeções de entrada e auditorias de torque encerram um lote solar?",
+        "ar": "ما الفحوص الواردة ومراجعات عزم الربط التي تُغلق دفعة تثبيت شمسية؟",
+        "ru": "Какие входные проверки и контроль момента закрывают партию солнечного крепежа?",
+        "ja": "太陽光締結部品ロットを閉じる入荷検査とトルク監査は？",
+        "de": "Welche Eingangsprüfungen und Drehmomentprüfungen schließen eine Solarcharge ab?",
+        "hi": "सौर फ़ास्टनर बैच को बंद करने वाली आवक जाँच और टॉर्क ऑडिट क्या हैं?"
+      },
+      "body": {
+        "en": "<p>Receiving inspection should confirm that the delivered hardware matches the approved compatibility schedule before cartons reach the installation team. Under an agreed plan such as ISO 3269, sample head markings, thread GO and NO-GO gauges to ISO 965-1, measured coating thickness, clamp height and slot geometry against the sample module frame, and carton label data against the packing list. Verify that isolating washers, sealing gaskets and lock nuts are present in the quantities listed in the kit.</p><p>During installation, audit the achieved torque with a calibrated wrench on a defined proportion of clamps and check torque witness marks for missed or double-tightened points. Record the rail, clamp and bolt lot numbers alongside the torque log so that a later uplift or leakage issue can be traced back to the exact component batch and the substrate test evidence.</p><p>Buyer action: keep any lot with wrong clamp height, missing isolating parts or inconsistent certificate heat numbers in quarantine, and release only after written disposition and re-inspection Torque audit methods align with <a href=\"/en/industry/bolt-tightening-torque-guide/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">bolt tightening guidance</a>.</p>",
+        "zh": "<p>收货检验应在纸箱送达安装班组前确认实物与已批准的适配清单一致。按 ISO 3269 等约定方案抽样核对头部标记、依 ISO 965-1 的螺纹通止规、实测镀层厚度、夹具高度与槽形是否匹配样件边框，以及箱唛与装箱单是否一致；同时核实绝缘垫圈、密封垫片与锁紧螺母是否按套件清单足量配齐。</p><p>安装过程中用经校准的扭矩扳手按约定比例抽查夹具实际扭矩，并核查扭矩标记，发现漏拧或重复拧紧点。扭矩记录应与导轨、夹具和螺栓批号一并归档，以便后续出现风吸或渗漏问题时追溯到具体批次及基材试验依据。</p><p>买方动作：夹具高度错误、绝缘件缺配或证书炉号不一致的批次应保持隔离，仅在书面处置并完成复检后放行 扭矩复核方法与<a href=\"/zh/industry/bolt-tightening-torque-guide/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">螺栓拧紧指南</a>一致。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

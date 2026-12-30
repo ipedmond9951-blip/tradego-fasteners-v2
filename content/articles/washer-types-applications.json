@@ -191,6 +191,139 @@
       }
     },
     {
+      "id": "washer-standards-and-dimensional-tolerances",
+      "heading": {
+        "en": "Which standards define washer dimensions and tolerances?",
+        "zh": "哪些标准规定了垫圈尺寸与公差？",
+        "es": "¿Qué normas definen las dimensiones y tolerancias de las arandelas?",
+        "fr": "Quelles normes définissent les dimensions et tolérances des rondelles ?",
+        "pt": "Quais normas definem as dimensões e tolerâncias das arruelas?",
+        "ar": "ما المعايير التي تحدد أبعاد الغسالات وتفاوتاتها؟",
+        "ru": "Какие стандарты определяют размеры и допуски шайб?",
+        "ja": "座金の寸法と公差を規定する規格は何か？",
+        "de": "Welche Normen legen Abmessungen und Toleranzen von Unterlegscheiben fest?",
+        "hi": "वॉशर के आयाम व सहनशीलता कौन-से मानक परिभाषित करते हैं?"
+      },
+      "body": {
+        "en": "<p>Washer dimensions are standardized by product family, so the buyer should cite a standard number rather than only a nominal bolt size. ISO 7089 covers normal-series plain washers, ISO 7090 chamfered normal series, ISO 7092 small series and ISO 7093 large series; DIN 125, DIN 126 and DIN 127 remain common call-ups on older drawings, while ASME B18.22.1 governs inch-series flat washers in North American specifications. Structural bolting uses dedicated washer standards such as EN 14399-6, whose outside diameter and thickness differ from general-purpose plain washers.</p><p>Three dimensions control fit: inside diameter, outside diameter and thickness. Inside diameter must clear the bolt thread without allowing excessive lateral movement, outside diameter must distribute bearing pressure over the substrate without overhanging slots or edges, and thickness must resist dishing under preload. ISO 4759-1 gives product tolerances for plain washers, and hardness is specified separately in Vickers hardness numbers because two washers with identical dimensions can behave very differently under a class 10.9 bolt.</p><p>The buyer should list the standard, series, nominal size, thickness and hardness on each request for quotation line, and verify incoming samples with calipers and a thickness gauge before release. Substituting a small-series washer for a normal-series part reduces the bearing area and is not a like-for-like replacement.</p>",
+        "zh": "<p>垫圈尺寸按产品系列标准化，因此买方应引用标准号，而不只是给出螺栓公称规格。ISO 7089 对应普通系列平垫圈，ISO 7090 为倒角普通系列，ISO 7092 为小系列，ISO 7093 为大系列；DIN 125、DIN 126 与 DIN 127 在旧图纸中仍常见，北美规范中的英制平垫圈则参照 ASME B18.22.1。结构螺栓连接使用专用标准如 EN 14399-6，其外径与厚度均不同于通用平垫圈。</p><p>决定装配适配性的三个尺寸是内径、外径与厚度：内径要能穿过螺栓螺纹且不过度晃动，外径要在不超出槽孔或基材边缘的前提下分散承压面积，厚度要能承受预紧力而不碟形变形。ISO 4759-1 给出平垫圈产品公差，硬度则以维氏硬度值单独规定，因为尺寸完全相同的两只垫圈在 10.9 级螺栓下表现可能截然不同。</p><p>买方应在询价行中逐项写明标准、系列、公称规格、厚度与硬度，到货时用卡尺与测厚仪核验样品后再放行。用小系列垫圈替代普通系列会减小承压面积，不属于等效替换。</p>"
+      }
+    },
+    {
+      "id": "washer-hardness-and-bearing-pressure-criteria",
+      "heading": {
+        "en": "How does washer hardness relate to bolt class and bearing pressure?",
+        "zh": "垫圈硬度与螺栓等级、承压应力如何匹配？",
+        "es": "¿Cómo se relaciona la dureza de la arandela con la clase del perno y la presión de apoyo?",
+        "fr": "Comment la dureté de la rondelle se rapporte-t-elle à la classe du boulon et à la pression d'appui ?",
+        "pt": "Como a dureza da arruela se relaciona com a classe do parafuso e a pressão de apoio?",
+        "ar": "كيف ترتبط صلابة الغسالة بفئة البراغي وضغط التحمل؟",
+        "ru": "Как твердость шайбы связана с классом болта и давлением на опору?",
+        "ja": "座金の硬さはボルト等級・面圧とどう対応するか？",
+        "de": "Wie hängt die Härte der Unterlegscheibe von Schraubenklasse und Flächenpressung ab?",
+        "hi": "वॉशर की कठोरता बोल्ट ग्रेड व बेयरिंग दबाव से कैसे जुड़ी है?"
+      },
+      "body": {
+        "en": "<p>Washer hardness must be selected together with the bolt property class, because a soft washer under a high-strength bolt will dish, embed or extrude and lose clamping force. For class 8.8 and 10.9 structural bolting, hardened washers are required; EN 14399-6 specifies washers with a minimum Vickers hardness of 300 HV for high-strength structural bolt assemblies, while general low-carbon plain washers are used with lighter class 4.6 or 8.8 connections where bearing pressure is modest.</p><p>The engineering check is bearing pressure under the washer on the connected material. A larger outside diameter spreads the bolt preload over a wider area, reducing indentation in timber, coated sheet or soft steel; a hardened washer with adequate thickness also prevents the washer itself from bending. Where a spring washer is used against a soft substrate, a hardened flat washer should be placed beneath it to provide a flat bearing face and prevent the split ends from digging into the surface.</p><p>The buyer should state minimum hardness in HV and the required series on the drawing, and verify hardness on a sample per lot as well as checking for dishing after a trial tightening. A washer that shows permanent concave deformation under normal assembly torque is mismatched to the joint, even if its dimensions pass inspection.</p>",
+        "zh": "<p>垫圈硬度必须与螺栓性能等级一并选定：高强度螺栓配软垫圈会发生碟形变形、压入或挤出，导致夹紧力衰减。8.8 级与 10.9 级结构螺栓连接应使用淬硬垫圈，EN 14399-6 对高强结构螺栓组件规定垫圈最低维氏硬度 300 HV；一般低碳平垫圈则用于承压较小的 4.6 级或 8.8 级轻载连接。</p><p>工程校核的核心是垫圈对被连接材料的承压应力：外径越大，预紧力分布面积越广，可减轻木材、涂层薄板或软钢上的压痕；足够厚度且经淬硬的垫圈也能防止自身弯曲。当弹垫用于软质基材时，应在其下方加一片淬硬平垫圈，提供平整支承面，避免开口端嵌入基材。</p><p>买方应在图纸上标明最低维氏硬度与系列，并按批抽样复验硬度，同时通过试拧紧检查是否出现碟形变形。在正常装配扭矩下出现永久凹形变形的垫圈，即使尺寸合格，也与连接不匹配。</p>"
+      }
+    },
+    {
+      "id": "coating-and-galvanic-compatibility-for-washers",
+      "heading": {
+        "en": "Which coating and galvanic rules apply to washers in exposed joints?",
+        "zh": "外露连接中的垫圈应遵循哪些镀层与电偶兼容规则？",
+        "es": "¿Qué reglas de recubrimiento y galvanismo se aplican a arandelas en uniones expuestas?",
+        "fr": "Quelles règles de revêtement et de galvanisme s'appliquent aux rondelles en extérieur ?",
+        "pt": "Quais regras de revestimento e galvânica se aplicam a arruelas em juntas expostas?",
+        "ar": "ما قواعد الطلاء والتآكل الغلفاني المطبقة على الغسالات في الوصلات المكشوفة؟",
+        "ru": "Какие правила покрытия и гальванической совместимости действуют для шайб открытых соединений?",
+        "ja": "露出接合の座金に適用されるめっき・ガルバニック規則は？",
+        "de": "Welche Beschichtungs- und Kontaktkorrosionsregeln gelten für Unterlegscheiben im Außenbereich?",
+        "hi": "बाहरी जोड़ों में वॉशर के लिए कौन-से कोटिंग व गैल्वेनिक नियम हैं?"
+      },
+      "body": {
+        "en": "<p>Washer coating should match the bolt and nut finish and the exposure zone rather than being chosen as a separate commodity. Electroplated zinc to ISO 4042 is typical for sheltered assemblies, while hot-dip galvanizing to ISO 1461 with a declared local minimum thickness is used for outdoor structural work; stainless steel A2-70 or A4-80 per ISO 3506-1 is specified for chloride exposure. Mixing a zinc-plated washer with a hot-dip galvanized bolt creates unequal coating thickness under preload and can accelerate wear of the bearing face.</p><p>When a carbon steel washer or bolt contacts aluminum sheet or anodized rails, galvanic corrosion can attack the aluminum around the washer edge. Isolate the dissimilar metals with a non-conductive barrier washer or an EPDM-bonded sealing washer, and specify the barrier material and thickness on the assembly drawing. EPDM-bonded washers also seal roof penetrations, but the elastomer must be compatible with the local temperature range and the coating system.</p><p>The buyer should require lot-specific coating thickness measurements, check for white rust on zinc surfaces before installation, and confirm that sealing washers remain pliable and free of cracks. A washer whose finish differs from the fastener set should be flagged at receiving rather than mixed on site.</p>",
+        "zh": "<p>垫圈镀层应与螺栓、螺母的表面处理及暴露环境一致，不能作为独立耗材随意选配。有遮蔽的组件通常采用按 ISO 4042 电镀锌，户外结构件按 ISO 1461 热浸镀锌并注明局部最小厚度，含氯环境则按 ISO 3506-1 指定 A2-70 或 A4-80 不锈钢。镀锌垫圈与热浸镀锌螺栓混用，会在预紧力下形成不均等镀层厚度，并加速支承面磨损。</p><p>碳钢垫圈或螺栓与铝板、阳极氧化导轨接触时，会在垫圈边缘产生电偶腐蚀，侵蚀铝材。应使用绝缘隔离垫圈或 EPDM 复合密封垫圈隔开异种金属，并在装配图上注明隔离材料与厚度。EPDM 复合密封垫圈同时承担屋面穿孔密封，但橡胶须与当地温度范围及涂层体系相容。</p><p>买方应要求按批提供镀层厚度实测值，安装前检查锌层是否出现白锈，并确认密封垫圈的弹性与表面无裂纹。凡表面处理与整套紧固件不一致的垫圈，应在收货环节标记隔离，不得在现场混用。</p>"
+      }
+    },
+    {
+      "id": "stamping-heat-treatment-and-flatness-control",
+      "heading": {
+        "en": "Which forming and heat-treatment defects occur in washer production?",
+        "zh": "垫圈生产中会出现哪些成形与热处理缺陷？",
+        "es": "¿Qué defectos de conformado y tratamiento térmico aparecen en la fabricación de arandelas?",
+        "fr": "Quels défauts de formage et de traitement thermique apparaissent à la fabrication des rondelles ?",
+        "pt": "Quais defeitos de conformação e tratamento térmico ocorrem na produção de arruelas?",
+        "ar": "ما عيوب التشكيل والمعالجة الحرارية التي تظهر في إنتاج الغسالات؟",
+        "ru": "Какие дефекты формовки и термообработки встречаются при производстве шайб?",
+        "ja": "座金の製造で生じる成形・熱処理欠陥は何か？",
+        "de": "Welche Umform- und Wärmebehandlungsfehler treten bei der Herstellung von Unterlegscheiben auf?",
+        "hi": "वॉशर उत्पादन में कौन-से फ़ॉर्मिंग व ताप-उपचार दोष उत्पन्न होते हैं?"
+      },
+      "body": {
+        "en": "<p>Flat washers are blanked or punched from strip or wire, then deburred, heat treated where hardness is required, and surface finished. Common forming defects include burrs on the inner and outer edges, ovality from off-centre punching, thickness variation across the strip and cracks at the cut edge. Burrs interfere with flat seating under the bolt head and can damage coating or timber surfaces, while excessive ovality prevents consistent bearing around the hole.</p><p>Heat treatment introduces its own risks: hardening and tempering must meet the specified hardness range without quench cracks or scale that compromises coating adhesion, and washers can warp during cooling, producing a non-flat part that rocks under the nut. For spring washers, the helix angle and cross-section must be controlled so that the spring rate is consistent; excessive set or cracking after compression indicates inappropriate heat treatment or material.</p><p>Inspection should combine visual checks for burrs, cracks and scale with dimensional checks of inside diameter, outside diameter, thickness and flatness on a surface plate, plus Vickers hardness testing on a sample per lot under ISO 3269 sampling principles. Reject a lot that shows edge cracking or measurable warp rather than attempting to flatten washers on site.</p>",
+        "zh": "<p>平垫圈通常由钢带或线材冲裁、去毛刺，需要硬度时再热处理，最后做表面处理。常见成形缺陷包括内外边缘毛刺、冲偏造成的椭圆度、钢带厚度波动以及切边裂纹。毛刺会妨碍螺栓头下平整贴合，并可能划伤镀层或木材表面；椭圆度过大则使孔周承压不均。</p><p>热处理同样带来风险：淬火与回火须达到规定硬度区间，且不得出现淬火裂纹或影响镀层结合力的氧化皮；冷却过程中垫圈可能翘曲，形成在螺母下晃动的非平面件。对弹簧垫圈，须控制螺旋角与截面尺寸以保证弹力一致；压缩后永久变形过大或开裂，说明热处理或材料选用不当。</p><p>检验应将毛刺、裂纹与氧化皮的外观检查，与内径、外径、厚度及平台上的平面度测量结合，并按 ISO 3269 抽样原则对每批抽样做维氏硬度试验。发现边缘裂纹或可测翘曲的批次应拒收，不要试图在现场强行压平后使用。</p>"
+      }
+    },
+    {
+      "id": "spring-washer-relaxation-and-vibration-control",
+      "heading": {
+        "en": "When do spring washers fail to control joint loosening?",
+        "zh": "弹簧垫圈在哪些情况下无法控制连接松动？",
+        "es": "¿Cuándo no controlan las arandelas elásticas el aflojamiento de la unión?",
+        "fr": "Quand les rondelles ressort ne contrôlent-elles pas le desserrage de l'assemblage ?",
+        "pt": "Quando as arruelas de mola não controlam o afrouxamento da junta?",
+        "ar": "متى تفشل الغسالات الزنبركية في منع ارتخاء الوصلة؟",
+        "ru": "Когда пружинные шайбы не предотвращают ослабление соединения?",
+        "ja": "バネ座金が締結部の緩みを抑えられないのはどんな場合か？",
+        "de": "Wann verhindern Federringe das Lösen einer Verbindung nicht zuverlässig?",
+        "hi": "स्प्रिंग वॉशर जोड़ का ढीला होना कब नियंत्रित नहीं कर पाते?"
+      },
+      "body": {
+        "en": "<p>Split spring washers to DIN 127 provide elastic compensation for minor embedding, but they do not create reliable prevailing torque under strong vibration or cyclic transverse loading. Once flattened, a split washer loses most of its spring action and cannot restore preload; under soft substrates it can cut into the surface instead of maintaining tension. For dynamic joints, a wedge-lock washer pair, a prevailing-torque lock nut or a correctly specified Belleville washer stack is a more appropriate control than a single split washer.</p><p>Belleville (disc) spring washers are selected by load-deflection characteristic, disc diameter, thickness and cone height, and must be installed in the specified orientation, with stacks arranged in series or parallel according to the required travel and load. Hardened flat washers should be used on both sides of a spring element to protect the connected surfaces. Cyclic loading also requires checking that the bolt preload stays above the joint separation threshold.</p><p>The buyer should ask which loosening mechanism the joint faces — embedding, vibration or thermal cycling — and specify the locking hardware accordingly. Verification should include a torque-tension or transverse vibration test for the chosen combination, plus a tightening log, rather than assuming that adding a spring washer automatically solves loosening.</p>",
+        "zh": "<p>DIN 127 开口弹簧垫圈可对轻微压陷提供弹性补偿，但在强振动或横向循环载荷下并不能形成可靠的有效防松力矩。一旦被压平，开口弹垫便基本失去弹性，无法恢复预紧力；在软基材上还可能切入表面而非维持张力。对动态载荷连接，楔形锁紧垫圈对、有效力矩锁紧螺母或按规定选型的碟形弹簧垫圈组合，比单片开口弹垫更合适。</p><p>碟形弹簧垫圈应按载荷-变形特性、外径、厚度与锥高选型，并按规定方向安装；叠合时依所需行程与载荷采用串联或并联。弹簧元件两侧宜配淬硬平垫圈保护被连接面。循环载荷下还须校核螺栓预紧力始终高于接头分离阈值。</p><p>买方应先明确连接面临的是压陷、振动还是热循环，再据此指定锁紧元件。验收应包含所选组合的扭矩-张力试验或横向振动试验与拧紧记录，而不能假定加装弹垫就自动解决松动问题。对承受交变载荷的接头，还应把复拧检查、螺纹锁固剂与防松元件的选择一并写入安装工艺，并在试装配后复测剩余预紧力，确认防松方案与基材、镀层和润滑状态相匹配。</p>"
+      }
+    },
+    {
+      "id": "incoming-washer-inspection-and-sampling",
+      "heading": {
+        "en": "How should incoming washer lots be sampled and inspected?",
+        "zh": "到货垫圈批次应如何抽样与检验？",
+        "es": "¿Cómo muestrear e inspeccionar lotes entrantes de arandelas?",
+        "fr": "Comment échantillonner et contrôler les lots de rondelles à la réception ?",
+        "pt": "Como amostrar e inspecionar lotes de arruelas recebidos?",
+        "ar": "كيف تُعاين دفعات الغسالات الواردة وتُفحص؟",
+        "ru": "Как отбирать пробы и проверять поступившие партии шайб?",
+        "ja": "入荷した座金ロットはどうサンプリング・検査するか？",
+        "de": "Wie werden eingehende Unterlegscheibenchargen stichprobenartig geprüft?",
+        "hi": "आने वाले वॉशर बैचों का नमूना व निरीक्षण कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Incoming washer inspection should verify that the lot matches the ordered standard, series, material and coating before any cartons are issued to production. Sampling follows ISO 3269 principles, with the sample size and acceptance number recorded on the inspection sheet; a single pass/fail mark without a defined sampling plan is not sufficient evidence for a traceable lot.</p><p>Physical checks cover inside diameter, outside diameter, thickness, flatness on a surface plate, burr and crack condition, and coating appearance. Measure inside diameter with a plug or bore gauge and compare it with the mating bolt diameter so that the washer clears the thread without excessive play. Verify hardness on the designated sample with a Vickers tester when hardened washers were ordered, and measure coating thickness with a magnetic gauge on plated or galvanized parts. For EPDM-bonded washers, check bond integrity and elastomer elasticity.</p><p>Quarantine the lot until all checks and document comparisons are closed, and record any nonconformance with photographs and the exact criterion failed. Hardness below the specified minimum, quench cracks or missing coating are grounds for lot rejection, because these defects cannot be corrected by sorting at the receiving dock.</p>",
+        "zh": "<p>到货垫圈检验应先确认批次与订购的标准、系列、材料及镀层一致，再向生产发料。抽样按 ISO 3269 原则执行，检验记录上须写明抽样数量与接收数；仅盖合格章而没有明确抽样方案，不足以构成可追溯批次的验收证据。</p><p>实物检查覆盖内径、外径、厚度、平台平面度、毛刺裂纹与镀层外观。内径可用塞规或内径量具测量，并与配套螺栓直径比对，确保穿过螺纹且不过度松动。订购淬硬垫圈时，应在规定样品上用维氏硬度计复验硬度；镀锌件用磁性测厚仪测厚。EPDM 复合垫圈还需检查粘接牢度与弹性。</p><p>全部检验与单证比对完成前，该批应保持隔离；不合格项须拍照并记录具体未通过判据。硬度低于规定下限、存在淬火裂纹或漏镀均属整批拒收理由，这类缺陷无法通过收货现场挑选来补救。检验完成后应把抽样记录、硬度实测值、镀层厚度读数与材质或镀层单证一并归档，并与批次标签和箱唛对应；后续复购出现质量争议时，这些记录是判定责任与追溯炉批的直接依据。</p>"
+      }
+    },
+    {
+      "id": "rfq-line-item-and-washer-packing-specification",
+      "heading": {
+        "en": "What should a washer RFQ line item and packing specification include?",
+        "zh": "垫圈询价行项目与包装规格应包含哪些内容？",
+        "es": "¿Qué debe incluir una línea de RFQ y la especificación de embalaje de arandelas?",
+        "fr": "Que doit inclure une ligne de RFQ et la spécification d'emballage des rondelles ?",
+        "pt": "O que deve incluir um item de RFQ e a especificação de embalagem de arruelas?",
+        "ar": "ما الذي يجب أن تتضمنه بند طلب العرض ومواصفات تغليف الغسالات؟",
+        "ru": "Что должны содержать позиция RFQ и-specification упаковки шайб?",
+        "ja": "座金の RFQ 明細と梱包仕様には何を含めるべきか？",
+        "de": "Was gehört in eine RFQ-Position und Verpackungsspezifikation für Unterlegscheiben?",
+        "hi": "वॉशर RFQ लाइन आइटम व पैकिंग विनिर्देश में क्या शामिल करें?"
+      },
+      "body": {
+        "en": "<p>A washer request for quotation should identify the product by standard and series, nominal size, inside and outside diameter, thickness, material or property class, minimum hardness in HV, coating type and minimum thickness, and quantity per line. Because washers of similar appearance can carry very different hardness and coating, listing the mating bolt class and the exposure zone on the same line removes ambiguity for the supplier.</p><p>Packing should keep one standard, one size and one lot per carton, with export-grade cartons, moisture barrier and desiccant for sea freight, and pallet strapping where cartons are stacked. Each carton label should show the purchase order number, line item, standard and series, size, hardness, coating, quantity, net and gross weight, lot number and country of origin China. Durable printed or stenciled labels prevent loss of identity during handling.</p><p>The buyer should request pre-packing label photographs and a packing list that matches the carton markings line by line, then store received cartons on raised pallets in a dry covered area by grade and coating. Mixed cartons or unlabeled bulk bags make traceability impossible and should be rejected at receiving.</p>",
+        "zh": "<p>垫圈询价单应按标准与系列、公称规格、内外径、厚度、材料或性能等级、最低维氏硬度、镀层类别与最小厚度以及每行数量来识别产品。外观相近的垫圈，其硬度与镀层可能相差很大，因此在同一行注明配套螺栓等级与暴露环境，可消除供方理解偏差。</p><p>包装应做到每箱仅装一种标准、一种规格与一个批次，使用出口级纸箱，海运配防潮层与干燥剂，堆码时做托盘捆扎。每箱标签须包含采购订单号、行项、标准与系列、规格、硬度、镀层、数量、净重与毛重、批号及原产国 China。采用印刷或模板喷涂的耐久标签，可避免搬运过程中标识脱落。</p><p>买方应索取装箱前的箱唛照片，以及逐行与箱唛一致的装箱单；到货纸箱按等级与镀层分区，置于干燥遮蔽处的升高托盘上。混装箱或无标识散装袋无法追溯，应在收货时拒收。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
