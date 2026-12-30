@@ -205,6 +205,101 @@
       ]
     },
     {
+      "id": "coating-thickness-and-measurement",
+      "heading": {
+        "en": "How is coating thickness specified and verified on plated and phosphated screws?",
+        "zh": "镀锌与磷化螺钉的膜厚如何规定与测量",
+        "es": "¿Cómo se especifica y verifica el espesor de recubrimiento en tornillos galvanizados y fosfatados?",
+        "fr": "Comment l'épaisseur de revêtement est-elle spécifiée et contrôlée sur les vis zinguées et phosphatées ?",
+        "pt": "Como a espessura do revestimento é especificada e verificada em parafusos zincados e fosfatados?",
+        "ar": "كيف يُحدَّد سُمك الطلاء ويُفحص على البراغي المجلفنة والمفسفاتة؟",
+        "ru": "Как задают и контролируют толщину покрытия на оцинкованных и фосфатированных винтах?",
+        "ja": "めっき・リン酸処理ねじの膜厚はどう指定し測定するか",
+        "de": "Wie wird die Schichtdicke bei verzinkten und phosphatierten Schrauben festgelegt und geprüft?",
+        "hi": "प्लेटेड और फॉस्फेटेड स्क्रू पर लेप मोटाई कैसे निर्धारित और जाँची जाती है?"
+      },
+      "body": {
+        "en": "<p>A finish name alone is not a specification. For electroplated zinc, ISO 4042 defines service classes and minimum local thickness by thread diameter, so the order should state the standard, the service class, and any supplementary chromate or sealer treatment. ASTM B633 uses a different thickness designation system; do not mix the two references on one purchase line.</p><p>Black phosphate is a conversion coating formed on the steel surface rather than a deposited metal layer. Its protective value depends on coating mass, crystal structure, and the oil or sealer applied afterwards. Specify the phosphate type, post-treatment, and acceptable appearance range by reference to the applicable standard or agreed sample rather than by colour words alone.</p><p>Measure zinc thickness with a calibrated magnetic or eddy-current gauge at defined points, avoiding thread crests, edges, and damaged areas unless the sampling plan calls for them. Phosphate layer mass is normally checked by stripping and mass determination on test pieces, not by a magnetic gauge. Record instrument calibration and accept or reject against the minimum specified value, not against an average that hides thin spots.</p>",
+        "zh": "<p>只写表面处理名称并不构成完整规范。电镀锌应依据 ISO 4042 按螺纹直径确定使用等级与最小局部膜厚，订单中须写明标准号、使用等级以及是否附加钝化或封闭处理。ASTM B633 采用另一套厚度代号体系，同一采购行不得混用两套标准引用。</p><p>黑磷化是在钢表面生成的转化膜，而非沉积金属层，其防护效果取决于膜重、晶粒结构以及后道浸油或封闭处理。应按适用标准或双方确认样件规定磷化类型、后处理方式与外观允许范围，不能仅用黑色深浅描述。</p><p>锌层厚度用校准磁性或涡流测厚仪在规定测点测量，除非抽样方案另有要求，应避开螺纹牙顶、棱边与损伤处。磷化膜重通常通过试件退膜称重法测定，不能用磁性测厚仪代替。记录量具校准状态，并按最小值判定合格与否，不得以掩盖局部薄点的平均值放行。</p>"
+      }
+    },
+    {
+      "id": "torque-friction-and-preload",
+      "heading": {
+        "en": "Why do zinc plated and black phosphate screws need different torque control?",
+        "zh": "为什么镀锌与黑磷化螺钉需要不同的扭矩控制",
+        "es": "¿Por qué los tornillos zinguados y fosfatados requieren un control de par distinto?",
+        "fr": "Pourquoi les vis zinguées et phosphatées nécessitent-elles un couple de serrage différent ?",
+        "pt": "Por que parafusos zincados e fosfatados exigem controle de torque diferente?",
+        "ar": "لماذا تحتاج البراغي المجلفنة والمفسفاتة إلى تحكم مختلف في عزم الشد؟",
+        "ru": "Почему оцинкованные и фосфатированные винты требуют разных режимов затяжки?",
+        "ja": "亜鉛めっきと黒リン酸ねじで締付けトルク管理が異なる理由は？",
+        "de": "Warum benötigen verzinkte und phosphatierte Schrauben eine unterschiedliche Drehmomentsteuerung?",
+        "hi": "ज़िंक प्लेटेड और ब्लैक फॉस्फेट स्क्रू के लिए टॉर्क नियंत्रण अलग क्यों होता है?"
+      },
+      "body": {
+        "en": "<p>Applied torque is converted into clamp force mainly through thread and under-head friction. A given torque value produces different preload on a bright zinc surface, a yellow chromated surface, and an oiled black phosphate surface because their friction coefficients differ. Treating one torque table as universal across finishes is a frequent cause of loose joints or stripped threads.</p><p>Friction also varies batch to batch on the same finish, especially when oil film thickness or lubricant condition changes. Where preload matters, establish the torque-tension relationship on actual production parts using the intended joint materials, washers, and lubrication state, then set the assembly window from that test rather than from a generic chart.</p><p>Control the assembly method as well as the tool. Torque-controlled tightening is sensitive to friction scatter, while turn-of-nut or direct tension methods reduce that dependence where the joint geometry permits. Re-check oil or sealer compatibility with rubber washers and joining surfaces, since之后的 contamination can change friction after the fastener leaves the supplier.</p>",
+        "zh": "<p>施加的扭矩主要通过螺纹与头下支承面的摩擦转化为夹紧力。同一扭矩值在亮锌、彩钝化与浸油黑磷化表面上产生的预紧力并不相同，原因是摩擦系数存在差异。把一张扭矩表不分表面处理通用，是接头松动或螺纹滑牙的常见诱因。</p><p>即便同一种表面处理，不同批次间的摩擦也会因油膜厚度或润滑状态变化而波动。预紧力有要求时，应使用实际生产件、配套接头材料、垫圈与润滑状态测定扭矩—轴力关系，并据此确定装配控制窗口，而不是套用通用图表。</p><p>除工具设定外还应控制装配工艺。扭矩法对摩擦离散度敏感；在接头几何允许时，转角法或直接测力法可降低这种依赖。同时复核防锈油或封闭剂与橡胶垫圈及被连接面的相容性，因为后续污染会改变出厂后的摩擦状态。</p>"
+      }
+    },
+    {
+      "id": "hydrogen-embrittlement-control",
+      "heading": {
+        "en": "Which screws need hydrogen embrittlement relief after finishing?",
+        "zh": "哪些螺钉在表面处理后需要去氢处理",
+        "es": "¿Qué tornillos requieren alivio de fragilización por hidrógeno tras el acabado?",
+        "fr": "Quelles vis nécessitent un traitement anti-fragilisation par hydrogène après finition ?",
+        "pt": "Quais parafusos exigem alívio de fragilização por hidrogênio após o acabamento?",
+        "ar": "أي براغي تحتاج إلى معالجة إزالة الهيدروجين بعد التشطيب؟",
+        "ru": "Какие винты требуют деэмбритиляции после нанесения покрытия?",
+        "ja": "表面処理後に水素脆化防止処理が必要なねじはどれか",
+        "de": "Welche Schrauben benötigen nach der Oberflächenbehandlung eine Wasserstoffentfernung?",
+        "hi": "फिनिशिंग के बाद किन स्क्रू को हाइड्रोजन एम्ब्रिटलमेन्ट राहत चिकित्सा चाहिए?"
+      },
+      "body": {
+        "en": "<p>Electroplating generates atomic hydrogen at the steel surface, and part of it enters high-strength fasteners. Hardened screws, including property classes 8.8, 10.9, and 12.9 under ISO 898-1, are susceptible to delayed brittle fracture under sustained tensile load. Acid pickling before either zinc plating or phosphate coating carries a similar risk and must be controlled.</p><p>Where the specification requires electroplated high-strength parts, call for baking after plating within the time window and at the temperature defined by ISO 4042 or the applicable ASTM standard, and require the test method and acceptance criterion to be stated in the order. ASTM F1940 describes a method for assessing susceptibility, but a test method reference alone does not prove that a delivered lot passed.</p><p>Document the heat treatment, pickling, plating, and baking sequence on the inspection record so relief cannot be skipped during subcontracting. Failure appears as a delayed head-off or thread fracture after assembly, often at load levels below the nominal proof load, which makes lot traceability essential for any investigation.</p>",
+        "zh": "<p>电镀过程中钢表面会产生原子氢，其中一部分会渗入高强度紧固件。按 ISO 898-1 属于 8.8、10.9 与 12.9 级的淬硬螺钉，在持续拉应力下存在延迟脆断风险。镀锌或磷化前的酸洗同样有渗氢风险，必须纳入工艺控制。</p><p>规范若要求高强度件电镀，应按 ISO 4042 或相应 ASTM 标准规定镀后烘烤的时间窗口与温度，并在订单中写明试验方法与判定准则。ASTM F1940 提供敏感性评估方法，但仅引用方法标准并不能证明交付批次已经通过检验。</p><p>应将热处理、酸洗、电镀与去氢烘烤的先后顺序记入检验记录，防止外协环节漏做。此类失效多表现为装配后延迟断头或螺纹脆断，发生时的应力常低于公称保证载荷，因此炉批追溯对原因分析至关重要。</p>"
+      }
+    },
+    {
+      "id": "thread-fit-after-finishing",
+      "heading": {
+        "en": "How does coating build-up affect thread fit and assembly?",
+        "zh": "涂层增厚对螺纹配合与装配有何影响",
+        "es": "¿Cómo afecta el espesor del recubrimiento al ajuste del roscado?",
+        "fr": "Comment l'accumulation de revêtement affecte-t-elle l'ajustement du filetage ?",
+        "pt": "Como o acúmulo de revestimento afeta o ajuste da rosca?",
+        "ar": "كيف يؤثر تراكم الطلاء على ملاءمة الخيط؟",
+        "ru": "Как толщина покрытия влияет на посадку резьбы?",
+        "ja": "皮膜の厚みはねじのはめ合いにどう影響するか",
+        "de": "Wie wirkt sich Schichtaufbau auf die Gewindepassung aus?",
+        "hi": "कोटिंग की मोटाई थ्रेड फिट और असेंबली को कैसे प्रभावित करती है?"
+      },
+      "body": {
+        "en": "<p>Any coating adds material to the thread flanks, reducing internal clearance between the external and internal thread. Thicker hot-dip galvanizing has a much larger effect than thin electro-zinc or phosphate, which is why hot-dip galvanized bolts are normally matched with over-tapped nuts rather than standard tapping. Confirm the mating nut and gauge with the drawing before ordering.</p><p>Check thread fit with GO and NO-GO gauges after finishing, not on bare steel before plating. A screw that gauges correctly before coating can fail to assemble with a standard nut after coating, especially at the pitch diameter and first threads near the point. Where coating thickness is at the upper limit of the specified range, assembly torque can rise sharply due to interference.</p><p>Do not chase interference by forcing the fastener with an impact tool; galling and thread stripping can result without reaching the intended clamp force. If a coated screw binds, check the gauge result, the nut thread condition, and the specified coating class, then agree a correction such as cleaner thread matching, approved tapping, or a different finish against the contract.</p>",
+        "zh": "<p>任何涂层都会在螺纹侧面增加材料，从而减小内外螺纹之间的配合间隙。较厚的热浸镀锌对间隙的影响远大于薄电镀锌或磷化层，因此热浸镀锌螺栓通常需配套扩攻螺母，而不是标准攻丝螺母。下单前应按图纸确认配套螺母与量规。</p><p>螺纹配合应在表面处理完成后用通止规检验，不能在镀前裸钢状态判定。镀前合格的螺钉，镀后可能因中径与末端前几牙增厚而无法与标准螺母旋合；膜厚接近规定上限时，干涉还会使装配扭矩骤升。</p><p>不要用冲击工具强行拧入以消除干涉，这样可能在未达到所需夹紧力前就发生咬死或滑牙。镀层螺钉卡滞时，应依次复核量规结果、螺母螺纹状态与规定涂层等级，再按合同协商对策，如匹配螺纹、批准扩攻或更换表面处理。</p>"
+      }
+    },
+    {
+      "id": "salt-spray-test-interpretation",
+      "heading": {
+        "en": "What can neutral salt spray results tell you about these two finishes?",
+        "zh": "中性盐雾试验结果能说明这两种表面处理的什么",
+        "es": "¿Qué pueden indicar los ensayos de niebla salina neutra sobre estos dos acabados?",
+        "fr": "Que révèlent les essais au brouillard salin neutre sur ces deux finitions ?",
+        "pt": "O que o ensaio de névoa salina neutra indica sobre esses dois acabamentos?",
+        "ar": "ماذا تفيد نتائج اختبار رذاذ الملح المحايد عن هذين التشطيبين؟",
+        "ru": "О чём говорят результаты нейтрального солевого тумана для этих покрытий?",
+        "ja": "中性塩水噴霧試験結果は両仕上げについて何を示すか",
+        "de": "Was sagen Ergebnisse des neutralen Salzsprühtests über diese beiden Oberflächen aus?",
+        "hi": "न्यूट्रल सॉल्ट स्प्रे परिणाम इन दोनों फिनिश के बारे में क्या बताते हैं?"
+      },
+      "body": {
+        "en": "<p>Neutral salt spray testing under ASTM B117 or ISO 9227 is a laboratory comparison tool, not a direct prediction of field performance. Test duration, specimen preparation, scribe or no scribe, and the endpoint definition must be agreed in the contract before results are used for acceptance; otherwise two reports with different endpoints cannot be compared.</p><p>For zinc coatings, distinguish white corrosion products from red rust of the steel substrate. White zinc corrosion in a cabinet may appear early without exposing steel, while red rust indicates the barrier has been breached. For black phosphate, the oil or sealer post-treatment strongly influences the result, so the tested specimen must match the delivered finish condition.</p><p>Field exposure adds factors the cabinet omits: wet-dry cycling, alkaline or acidic contamination, abrasion during installation, galvanic contact, and trapped moisture in joints. Use salt spray to rank finishes and detect process drift, then confirm critical applications with project-specific evaluation rather than converting cabinet hours into a claimed service duration.</p>",
+        "zh": "<p>按 ASTM B117 或 ISO 9227 进行的中性盐雾试验是实验室横向比较手段，不能直接换算为现场使用表现。用于验收前，必须在合同中约定试验时长、试样制备、是否划痕以及判定终点；否则两份终点定义不同的报告无法相互比较。</p><p>对锌层要区分白色腐蚀产物与钢基体的红锈。箱内较早出现白色锌腐蚀未必已露出钢基体，而红锈意味着屏障已被穿透。对黑磷化而言，后道浸油或封闭处理对结果影响很大，因此送试样的状态必须与交付产品的处理状态一致。</p><p>现场环境还包含盐雾箱未模拟的因素：干湿交替、酸碱污染、安装擦伤、电偶接触以及接头内积水。盐雾适合用于表面处理排序与工艺漂移监控；关键工况应结合项目专项评估，不能把箱内小时数换算成承诺的使用年限。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

@@ -139,6 +139,101 @@
       }
     },
     {
+      "id": "property-class-and-dimension-control",
+      "heading": {
+        "en": "How do property class and dimensional tolerances interact in Kenyan procurement?",
+        "zh": "肯尼亚采购中性能等级与尺寸公差如何联动控制",
+        "es": "¿Cómo interactúan la clase de propiedad y las tolerancias dimensionales en las compras en Kenia?",
+        "fr": "Comment la classe de propriété et les tolérances dimensionnelles interagissent-elles dans les achats au Kenya ?",
+        "pt": "Como a classe de propriedade e as tolerâncias dimensionais interagem nas compras no Quénia?",
+        "ar": "كيف يتفاعل تصنيف الخواص مع تفاوتات الأبعاد في مشتريات كينيا؟",
+        "ru": "Как класс прочности и допуски размеров связаны при закупках в Кении?",
+        "ja": "ケニア調達における性能等級と寸法公差の関係は？",
+        "de": "Wie hängen Festigkeitsklasse und Maßtoleranzen bei Beschaffungen in Kenia zusammen?",
+        "hi": "केन्या की खरीद में गुणधर्म श्रेणी और आयामी सहनशीलता कैसे जुड़ती हैं?"
+      },
+      "body": {
+        "en": "<p>Dimensional standards and mechanical property standards answer different questions. KS ISO 4017, KS ISO 4032, and KS ISO 7089 govern geometry for hexagon bolts, nuts, and plain washers, while ISO 898-1 governs the mechanical property class of carbon steel fasteners. A bolt can match the nominal thread and across-flats dimensions yet still fail the specified property class if the material or heat treatment is wrong.</p><p>State both the dimensional standard and the property class on every purchase line. Typical structural and machine-building orders specify class 4.6, 8.8, or 10.9, with the matching nut class and washer hardness called out separately; confirm the exact combination against the project drawing rather than assuming interchangeability.</p><p>Common non-conformances found at destination are short thread length, undersized across-flats, incorrect thread pitch on coarse versus fine series, and illegible or missing class markings. Each of these is detectable before installation with a calibrated gauge, micrometer, and hardness check, and each should be listed as a rejection criterion in the order.</p>",
+        "zh": "<p>尺寸标准与机械性能标准回答的是两个不同问题。KS ISO 4017、KS ISO 4032 与 KS ISO 7089 规定六角螺栓、螺母和平垫圈的几何尺寸，ISO 898-1 则规定碳钢紧固件的机械性能等级。螺栓的螺纹公称尺寸与对边宽度可能完全符合图纸，但若材料或热处理不符，仍会达不到指定性能等级。</p><p>每一条采购行都应同时写明尺寸标准与性能等级。结构与机械制造订单通常指定 4.6、8.8 或 10.9 级，并另行规定配套螺母等级与垫圈硬度；具体组合应按项目图纸确认，不能默认任意互换。</p><p>目的地常见的偏差包括螺纹长度不足、对边偏小、粗牙与细牙系列螺距选错，以及等级标记模糊或缺失。这些问题在安装前均可用校准量规、千分尺与硬度检测发现，应逐项写入订单的拒收判据。</p>"
+      }
+    },
+    {
+      "id": "coating-selection-by-exposure-zone",
+      "heading": {
+        "en": "Which surface finishes suit Mombasa coastal and Nairobi inland conditions?",
+        "zh": "蒙巴萨沿海与内罗毕内陆分别适用哪些表面处理",
+        "es": "¿Qué acabados superficiales convienen a la costa de Mombasa y al interior de Nairobi?",
+        "fr": "Quels traitements de surface conviennent au littoral de Mombasa et à l'intérieur de Nairobi ?",
+        "pt": "Quais acabamentos superficiais servem para a costa de Mombasa e o interior de Nairobi?",
+        "ar": "أي تشطيبات سطحية تناسب ساحل ممباسا وداخل نيروبي؟",
+        "ru": "Какие покрытия подходят для побережья Момбасы и внутренних районов Найроби?",
+        "ja": "モンバサ沿岸とナイロビ内陸に適した表面処理は？",
+        "de": "Welche Oberflächenbehandlungen eignen sich für Mombasas Küste und Nairobis Binnenland?",
+        "hi": "मोम्बासा तट और नैरोबी आंतरिक क्षेत्र के लिए कौन-सी सतह परत उपयुक्त है?"
+      },
+      "body": {
+        "en": "<p>Exposure, not geography alone, drives finish choice. Coastal sites around Mombasa see airborne chloride and persistent humidity, which attack thin electroplated zinc and unprotected phosphate finishes; inland sites around Nairobi and Kisumu are generally less aggressive but still see wet-season condensation and dusty handling.</p><p>Under ISO 4042, zinc electroplating thickness is selected by service class, so specify the service class and minimum local thickness in the contract instead of a decorative colour term. For heavier outdoor steelwork, hot-dip galvanizing to ISO 1461 gives a thicker barrier but changes thread clearance, which must be matched with the corresponding tapped nut or gauge.</p><p>Do not pair black phosphate with an unprotected outdoor coastal application unless the drawing defines an oil, sealer, or topcoat maintenance regime. Where stainless steel is considered for coastal fixings, check ISO 3506 grade selection and galvanic isolation against carbon steel members, since stainless bolts in wet carbon steel joints can accelerate corrosion of the adjacent part.</p>",
+        "zh": "<p>决定表面处理的依据是暴露环境，而不只是城市名称。蒙巴萨沿海存在空气中的氯盐与持续高湿，薄电镀锌层和无防护磷化层容易受损；内罗毕与基苏木一带侵蚀性通常较低，但雨季冷凝与粉尘搬运仍会造成腐蚀风险。</p><p>按 ISO 4042，电镀锌层厚度应依据使用等级选定，因此合同中要写明使用等级与最小局部厚度，而不是用亮银或彩锌等外观词代替。户外重钢构件可采用 ISO 1461 热浸镀锌获得更厚屏障，但会改变螺纹配合间隙，须配套相应攻丝螺母或量规。</p><p>除非图纸明确规定了防锈油、封闭剂或后续维护方案，否则不应把黑磷化直接用于无防护的沿海户外工况。考虑沿海改用不锈钢紧固件时，应依据 ISO 3506 选择牌号，并核查与碳钢构件之间的电偶隔离，避免潮湿接头加速相邻碳钢件腐蚀。</p>"
+      }
+    },
+    {
+      "id": "document-consistency-at-port",
+      "heading": {
+        "en": "Which document mismatches delay clearance at Mombasa?",
+        "zh": "哪些单证不一致会导致蒙巴萨清关受阻",
+        "es": "¿Qué discrepancias documentales retrasan el despacho en Mombasa?",
+        "fr": "Quelles incohérences de documents retardent le dédouanement à Mombasa ?",
+        "pt": "Quais divergências de documentos atrasam o desembaraço em Mombasa?",
+        "ar": "أي تعارضات في المستندات تؤخر التخليص في ممباسا؟",
+        "ru": "Какие расхождения в документах задерживают растаможку в Момбасе?",
+        "ja": "モンバサで通関遅延を招く書類の不一致は何か",
+        "de": "Welche Dokumentenabweichungen verzögern die Zollabfertigung in Mombasa?",
+        "hi": "मोम्बासा में कौन-से दस्तावेज़ी अंतर निकासी में देरी करते हैं?"
+      },
+      "body": {
+        "en": "<p>Consignments moving through Mombasa are checked as a document package, so inconsistencies between the invoice, packing list, bill of lading, and conformity file matter as much as the goods themselves. Product descriptions must identify the actual articles and their HS 7318 lines; a blanket term such as hardware on one document while the packing list lists distinct bolt and nut lines invites a re-check.</p><p>Quantities, net and gross weights, carton counts, and shipping marks must agree line by line. Where a consignment combines several grades or finishes, list them as separate lines rather than a single aggregate weight, so that an inspector can locate a specific lot without opening every pallet.</p><p>Keep the origin document, test or inspection records, and any pre-export verification reference under the same order identifier. If the importer amends an invoice after shipment, ensure the amended version and the accompanying documents are reconciled before submission. Confirm the exact filing sequence and required data fields with the clearing agent against current port requirements.</p>",
+        "zh": "<p>经蒙巴萨进口的货物按整套单证核查，因此发票、装箱单、提单与符合性文件之间的不一致，与货物本身瑕疵同样会造成阻碍。品名须写明实际商品及对应 HS 7318 税号；若某份单据只写笼统五金件，而装箱单分列螺栓与螺母明细，就容易触发复查。</p><p>数量、净重、毛重、箱数与唛头须逐行一致。一票货包含多个等级或表面处理时，应分行列示，不要合并成单一总重，以便查验人员定位具体批次，无需逐托盘拆箱。</p><p>原产地文件、检验记录及装运前核验编号应归入同一订单标识下管理。若进口方在发运后修改发票，须在递交前完成修改版与配套单据的一致性复核。具体申报顺序与必填字段，应由清关代理按港口现行要求确认。</p>"
+      }
+    },
+    {
+      "id": "incoming-lot-inspection",
+      "heading": {
+        "en": "What incoming inspection separates a sound fastener lot from a suspect one?",
+        "zh": "来料检验如何区分合格紧固件批次与可疑批次",
+        "es": "¿Qué inspección de recepción distingue un lote correcto de uno sospechoso?",
+        "fr": "Quel contrôle à la réception distingue un lot conforme d'un lot suspect ?",
+        "pt": "Qual inspeção de recebimento separa um lote conforme de um lote suspeito?",
+        "ar": "ما الفحص عند الاستلام الذي يميّز الدفعة السليمة من المشبوهة؟",
+        "ru": "Какой входной контроль отличает годную партию крепежа от сомнительной?",
+        "ja": "受入検査で健全なロットと疑わしいロットをどう見分けるか",
+        "de": "Welche Wareneingangsprüfung trennt eine einwandfreie von einer verdächtigen Charge?",
+        "hi": "आवक निरीक्षण अच्छे और संदिग्ध बैच को कैसे अलग करता है?"
+      },
+      "body": {
+        "en": "<p>Start incoming inspection with identification, not measurement: confirm carton marks, heat or batch codes, and inspection documents against the purchase order before breaking seals. Only then draw samples across the lot. Sampling from one carton is not enough to represent a multi-heat delivery, and mixed codes in a single carton should be quarantined pending clarification.</p><p>Verify dimensions with GO and NO-GO thread gauges and calibrated calipers or micrometers; check head height, across-flats, and length against the referenced ISO or DIN standard. Where the order specifies a property class, confirm the head marking and perform hardness testing on a defined sample. For coated parts, measure coating thickness with a calibrated gauge and look for blistering, bald spots, or white corrosion powder.</p><p>Record pass and fail results per lot with the instrument reference and inspector signature. Segregate rejected material physically and label the reason; returning a suspect lot to usable stock before disposition is a common source of mixed-grade installation failures.</p>",
+        "zh": "<p>来料检验应先核对身份，再谈测量：拆封前先对照采购订单确认箱唛、炉批号与检验文件。确认无误后再跨批抽样，仅从一个纸箱取样不足以代表多炉号交付；同一箱内出现混批编码时，应先隔离待查。</p><p>用通止规及校准卡尺或千分尺核对尺寸，检查头高、对边与长度是否符合所引用的 ISO 或 DIN 标准。订单规定性能等级时，须核对头部等级标记并按规定抽样做硬度试验。涂层件应用校准测厚仪测量膜厚，并查看起泡、露底或白色腐蚀粉末。</p><p>按批次记录合格与不合格结果，注明量具编号与检验员签字。拒收物料须物理隔离并标明原因；未完成处置前把可疑批次放回可用库存，是混等级安装失效的常见来源。</p>"
+      }
+    },
+    {
+      "id": "storage-and-stock-rotation",
+      "heading": {
+        "en": "How should stocked fasteners be stored and rotated before inland delivery?",
+        "zh": "内陆转运前库存紧固件应如何存放与周转",
+        "es": "¿Cómo almacenar y rotar el stock de fijaciones antes del envío al interior?",
+        "fr": "Comment stocker et rotacionner les fixations avant livraison à l'intérieur du pays ?",
+        "pt": "Como armazenar e rotacionar o estoque de fixadores antes da entrega interior?",
+        "ar": "كيف تُخزَّن المخزونات وتُدوّر قبل التسليم إلى الداخل؟",
+        "ru": "Как хранить и оборачивать складской крепеж перед доставкой вглубь страны?",
+        "ja": "内陸輸送前の在庫ファスナーの保管と回転方法は？",
+        "de": "Wie sollten gelagerte Verbindungselemente vor der Inlandslieferung gelagert und umgeschlagen werden?",
+        "hi": "आंतरिक डिलीवरी से पहले स्टॉक फास्टनर कैसे रखें और घुमाएँ?"
+      },
+      "body": {
+        "en": "<p>Store cartons off the floor on pallets or racking, away from damp walls and roof leaks, with airflow around stacks. Keep relative humidity and temperature under a recorded store routine rather than relying on a single desiccant packet; lined bags help during handling but do not replace a dry warehouse. Separate carbon steel, coated, and stainless products so labels and residues cannot cross-contaminate.</p><p>Rotate stock first-in-first-out by heat number and receipt date, not merely by order number. A carton from an older heat sitting behind a newer delivery can create an unrecorded mix on a project if the warehouse picks by proximity. Keep the original heat label on partial cartons and reclose opened boxes with a dated pick record.</p><p>Before dispatching to Nairobi, Kisumu, or coastal job sites, re-check outer cartons for crushed corners, water marks, and corroded staples, and protect loads from rain during road transport. Any carton showing moisture ingress should be opened and its contents inspected before issue rather than passed on to the site.</p>",
+        "zh": "<p>纸箱应离地置于托盘或货架上，远离潮湿墙体与屋面渗漏点，堆垛之间留出通风间隙。仓库应建立温湿度记录制度，不能只依赖单包干燥剂；内衬袋可辅助搬运防护，但不能替代干燥库房。碳钢、镀层与不锈钢产品分区存放，防止标签与残留物交叉污染。</p><p>按炉批号与入库日期执行先进先出，而不是只按订单号发货。较早炉号的纸箱压在新货后面，仓库若按就近取货，就可能在项目现场形成无记录的混批。拆零后应保留原炉批标签，并在重新封箱时附上注明日期的拣货记录。</p><p>发往内罗毕、基苏木或沿海工地前，复检外箱有无压角、水渍与锈蚀订书钉，并在公路运输中做好防雨覆盖。发现受潮迹象的纸箱须开箱检验内容物后再发放，不得直接转交现场。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

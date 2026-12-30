@@ -166,6 +166,101 @@
       }
     },
     {
+      "id": "heat-lot-traceability",
+      "heading": {
+        "en": "How do heat numbers and inspection documents follow an export lot?",
+        "zh": "炉批号与检验文件如何跟随时出口批次",
+        "es": "¿Cómo siguen el número de colada y los documentos de inspección a un lote de exportación?",
+        "fr": "Comment les numéros de coulée et les documents d'inspection suivent-ils un lot d'exportation ?",
+        "pt": "Como os números de corrida e os documentos de inspeção acompanham um lote de exportação?",
+        "ar": "كيف يتبع رقم الصهرة ومستندات الفحص دفعة التصدير؟",
+        "ru": "Как номер плавки и документы контроля сопровождают экспортную партию?",
+        "ja": "輸出ロットに溶解番号と検査書類をどう紐付けるか",
+        "de": "Wie begleiten Schmelznummern und Prüfdokumente eine Exportcharge?",
+        "hi": "निर्यात बैच के साथ हीट नंबर और निरीक्षण दस्तावेज़ कैसे जुड़ते हैं?"
+      },
+      "body": {
+        "en": "<p>A mixed fastener consignment should never rely on a single blanket description. Split each order line by product standard, property class, and heat number so that a carton can be traced back to its melting and finishing record. ISO 898-1 defines the marking of mechanical property classes on carbon steel bolts and nuts; keep that marking legible after coating and packing.</p><p>Request an EN 10204 inspection document against the purchase contract, stating the exact product, quantity, heat number, and the tests actually performed. Do not treat a typed mill sheet as proof of dimensional conformity to a project drawing; dimensional and thread checks remain separate acceptance items.</p><p>Before loading, reconcile the carton labels with the packing list line by line. If a lot is repacked or consolidated, record the original heat number on the new label rather than replacing it with a generic order code. A broken heat-to-carton link makes any downstream rejection or quality inquiry unresolvable.</p>",
+        "zh": "<p>混合紧固件货批不能只靠一句笼统品名交货。应按产品标准、性能等级与炉批号拆开每一订单行，使每箱都能追溯到熔炼与加工记录。ISO 898-1 规定了碳钢螺栓与螺母机械性能等级的标记方式，涂层和包装之后仍须保持标记清晰可辨。</p><p>按采购合同申请 EN 10204 检验文件，文件须写明具体产品、数量、炉号以及实际完成的试验项目。不能把一张打印的材质单当作符合项目图纸的尺寸证明，尺寸与螺纹检验仍属于独立的验收项目。</p><p>装柜前逐行核对箱唛与装箱单。若发生并箱或重新包装，应在新箱唛上保留原炉批号，不要用泛化的订单号取代。炉批号与箱号一旦断链，后续退货判定与质量追溯都无法落实。</p>"
+      }
+    },
+    {
+      "id": "carton-and-pallet-specification",
+      "heading": {
+        "en": "What packaging limits apply to threaded parts before ocean loading?",
+        "zh": "螺纹件装海运柜前的包装限值如何确定",
+        "es": "¿Qué límites de embalaje se aplican a las piezas roscadas antes del cargamento marítimo?",
+        "fr": "Quelles limites d'emballage s'appliquent aux pièces filetées avant le chargement maritime ?",
+        "pt": "Quais limites de embalagem se aplicam às peças roscadas antes do embarque marítimo?",
+        "ar": "ما حدود التغليف التي تطبق على القطع الملولبة قبل الشحن البحري؟",
+        "ru": "Какие ограничения упаковки действуют для резьбовых изделий перед морской погрузкой?",
+        "ja": "海上積み込み前のねじ部品の梱包上限は何か",
+        "de": "Welche Verpackungsgrenzen gelten für Gewindeteile vor der Seeverschiffung?",
+        "hi": "समुद्री लोडिंग से पहले थ्रेडेड भागों पर क्या पैकेजिंग सीमाएँ लागू होती हैं?"
+      },
+      "body": {
+        "en": "<p>Pack by weight and by finish rather than by order volume alone. Inner cartons should stay light enough for manual handling at destination without bursting at the seams; heavy bolts and anchors belong in smaller cartons or on pallets with strapping confirmed against the agreed packing specification. Mixed finishes in one carton invite cross-contamination and misidentification.</p><p>Protect plated and phosphated threads from moisture during a sea crossing with lined cartons or sealed inner bags plus desiccant where the contract calls for it. Avoid direct contact with untreated timber, which can transfer acid vapors and staining. Mark each outer carton with HS 7318 product description, grade, size, quantity, and heat number on two adjacent faces.</p><p>Palletized cargo needs uniform carton dimensions, interlayer sheets where specified, and corner protection so strapping does not crush the board. State the maximum stack height in the packing instruction and verify it against the actual container internal height before sealing the doors.</p>",
+        "zh": "<p>装箱应按重量与表面处理分项，而不是只按订单体积随意装箱。内盒重量须便于目的地人工搬运，且接缝不胀裂；重型螺栓与锚栓宜采用较小纸箱，或按约定包装规范打托并捆扎。不同表面处理混装一箱，容易造成交叉污染与错发。</p><p>海运途中应以内衬纸箱或密封内袋保护镀层与磷化螺纹，合同有要求时加放干燥剂。避免与未处理木材直接接触，以免酸性气体与污渍转移。每个外箱相邻两面标注 HS 7318 品名、等级、规格、数量与炉批号。</p><p>托盘货物须保证纸箱尺寸一致，按规范加隔层板与护角，防止打包带勒坏纸板。包装说明中应写明最大堆码高度，并在封柜门前对照柜内实际净高复核。</p>"
+      }
+    },
+    {
+      "id": "tariff-lines-and-origin-consistency",
+      "heading": {
+        "en": "Which HS 7318 lines and origin statements must agree across documents?",
+        "zh": "HS 7318 税号与原产地声明在各单证间如何保持一致",
+        "es": "¿Qué partidas HS 7318 y declaraciones de origen deben coincidir en todos los documentos?",
+        "fr": "Quelles lignes HS 7318 et déclarations d'origine doivent concorder entre les documents ?",
+        "pt": "Quais linhas HS 7318 e declarações de origem devem coincidir nos documentos?",
+        "ar": "أي بنود HS 7318 وبيانات المنشأ يجب أن تتطابق في المستندات؟",
+        "ru": "Какие коды HS 7318 и указания происхождения должны совпадать в документах?",
+        "ja": "HS 7318 区分と原産地表示を各書類でどう一致させるか",
+        "de": "Welche HS-7318-Positionen und Ursprungsangaben müssen in allen Dokumenten übereinstimmen?",
+        "hi": "HS 7318 पंक्तियाँ और मूल-देश घोषणा दस्तावेज़ों में कैसे मेल खाएँ?"
+      },
+      "body": {
+        "en": "<p>Threaded goods are generally classified under HS 7318, but the subheading depends on the exact article: bolts, nuts, washers, wood screws, machine screws, and anchors do not share one code. Assign the subheading per order line from the physical product and confirm any destination-specific tariff interpretation with the importer before the invoice is issued.</p><p>Commercial invoice, packing list, bill of lading, and certificate of origin must carry the same product descriptions, quantities, weights, and marks. A generic description on one document that does not match the detailed packing list is a frequent cause of customs queries and held cargo. Origin statements must match the actual manufacturing country and the applicable trade agreement wording.</p><p>Where goods transit a third port, keep the through bill of lading and origin evidence consistent so the origin is not read as changed by transshipment. Confirm the invoicing and origin details required by the destination authority against the contract before documents are finalized.</p>",
+        "zh": "<p>螺纹类商品通常归入 HS 7318，但具体子目取决于实物：螺栓、螺母、垫圈、木螺钉、机螺钉与锚栓并不共用同一编码。应按订单行依据实物确定子目，并在开票前与进口方核对目的地海关的归类口径。</p><p>商业发票、装箱单、提单与原产地证上的品名、数量、重量及唛头必须完全一致。某一份单据使用笼统品名而与装箱单明细不符，是海关质疑与货物滞留的常见原因。原产地声明须与实际制造国及所适用贸易协定的表述一致。</p><p>货物经第三港中转时，应使联程提单与原产地证据相互吻合，避免被误读为因转运而变更原产国。单据定稿前，按合同核对目的地主管机关要求的开票与原产地信息。</p>"
+      }
+    },
+    {
+      "id": "pre-shipment-sampling-plan",
+      "heading": {
+        "en": "What should a pre-shipment sampling check cover?",
+        "zh": "装船前抽样检验应覆盖哪些项目",
+        "es": "¿Qué debe cubrir un plan de muestreo previo al envío?",
+        "fr": "Que doit couvrir un contrôle par échantillonnage avant expédition ?",
+        "pt": "O que deve abranger uma amostragem antes do embarque?",
+        "ar": "ماذا يجب أن يغطي فحص العينات قبل الشحن؟",
+        "ru": "Что должен охватывать предотгрузочный выборочный контроль?",
+        "ja": "出荷前サンプリング検査では何を確認するか",
+        "de": "Was sollte eine Stichprobenprüfung vor dem Versand abdecken?",
+        "hi": "शिपमेंट से पहले सैंपलिंग जाँच में क्या शामिल होना चाहिए?"
+      },
+      "body": {
+        "en": "<p>Define the acceptance sampling level in the purchase contract rather than deciding it at packing time. For each heat and size, draw samples across the whole lot, not only from the top cartons. Record the lot size, sample count, and acceptance criteria on a single inspection sheet tied to the order line.</p><p>Check nominal diameter, length, across-flats or head dimensions, thread pitch, and thread fit with GO and NO-GO gauges appropriate to the stated tolerance class. Verify property class marking and hardness against the specified grade, and measure coating thickness by a method suitable for the finish. Confirm that surface defects such as burrs, cracks, or coating damage stay within the agreed visual standard.</p><p>Photograph the samples, carton marks, and sealing sequence, and keep the signed report with the shipment file. If a sample fails, isolate the affected heat before loading and agree the disposition in writing; do not blend a failing lot into a passing consignment to balance quantities.</p>",
+        "zh": "<p>验收抽样水平应在采购合同中约定，而不是在装箱时临时决定。按炉号与规格从整批均匀抽取样品，不能只取最上层纸箱。将批量、抽样数与判定准则记录在与订单行对应的同一张检验单上。</p><p>用与规定公差等级相符的通止规检查公称直径、长度、对边或头部尺寸、螺距与螺纹配合；核对性能等级标记及硬度是否符合指定等级，并以适配该表面处理的方法测量镀层厚度。毛刺、裂纹或镀层损伤等外观缺陷须符合约定目视标准。</p><p>对样品、箱唛与封箱过程拍照存证，并将签字报告归入该批货运档案。抽样不合格时，装柜前先隔离受影响炉批并书面确认处置方式，不得为凑足数量将不合格批混入合格货批。</p>"
+      }
+    },
+    {
+      "id": "discrepancy-and-claim-handling",
+      "heading": {
+        "en": "How are short shipments, damage, and rust claims documented?",
+        "zh": "短装、破损与锈蚀索赔应如何留存证据",
+        "es": "¿Cómo se documentan faltantes, daños y reclamaciones por óxido?",
+        "fr": "Comment documenter les manquants, les avaries et les réclamations pour rouille ?",
+        "pt": "Como documentar faltas, danos e reclamações por ferrugem?",
+        "ar": "كيف تُوثّق حالات النقص والتلف ومطالبات الصدأ؟",
+        "ru": "Как оформляются недостача, повреждения и претензии по коррозии?",
+        "ja": "数量不足・破損・錆のクレームをどう記録するか",
+        "de": "Wie werden Fehlmengen, Beschädigungen und Rostreklamationen dokumentiert?",
+        "hi": "कमी, क्षति और जंग के दावे का दस्तावेज़ीकरण कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Assign responsibility by stage using documents created before and at discharge. Pre-shipment photos, the packing list, container seal number, and clean bill of lading establish what left origin in sound condition. At destination, count cartons and inspect seal integrity before opening; any shortage or outer damage must be noted on the delivery receipt and confirmed by the carrier.</p><p>For suspected corrosion, distinguish moisture ingress during storage or transit from coating inadequacy at production. Photograph affected cartons, inner liners, desiccant condition, and individual parts with their batch marks, then retain sealed samples for joint review. Surface staining from condensation on packaging alone should not be treated as a coating defect without opening and testing the parts.</p><p>Keep all claim evidence tied to the order line, heat number, and inspection report. Agree the remedy and responsibility split in writing under the contract terms, including whether re-inspection, sorting, or replacement applies. Do not dispose of disputed goods before both sides have recorded the findings.</p>",
+        "zh": "<p>应依据装运前及卸货时形成的单证按阶段划分责任。装前照片、装箱单、柜封号与清洁提单可证明货物离厂时包装完好。目的地在开箱前先清点箱数并查验封条，短少或外包装破损须在签收单上注明并由承运人确认。</p><p>发现疑似锈蚀时，要区分仓储或运输受潮与生产环节镀层不足。拍摄受潮纸箱、内衬、干燥剂状态及带批号的零件照片，并封存样品供双方复核。若仅外包装出现冷凝水渍，未开箱检测零件前不应直接判为镀层缺陷。</p><p>所有索赔证据均须关联订单行、炉批号与检验报告。按合同条款书面确认处理方式与责任划分，明确是复检、挑选还是补货。双方完成记录前，不得擅自处置争议货物。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
