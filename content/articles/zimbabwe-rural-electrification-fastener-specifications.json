@@ -298,6 +298,82 @@
           }
         }
       ]
+    },
+    {
+      "id": "pole-line-hardware",
+      "heading": {
+        "en": "Pole line hardware: crossarm bolts, insulator pins and their coatings",
+        "zh": "杆线金具：横担螺栓、绝缘子脚钉及其涂层",
+        "es": "Herrajes de línea: pernos de cruceta, espigas y recubrimientos",
+        "fr": "Accessoires de ligne : boulons de traverse, broches et revêtements",
+        "pt": "Ferragens de linha: parafusos de cruzeta, pinos e revestimentos",
+        "ar": "عُدد الخط: براغي العارضة ودبابيس العازل والطلاءات",
+        "ru": "Линейная арматура: болты траверсы, штыри изоляторов, покрытия",
+        "ja": "電柱金物：腕木ボルト・碍子ピン・コーティング",
+        "de": "Mastarmaturen: Traversenbolzen, Isolatorstifte und Beschichtungen",
+        "hi": "पोल लाइन हार्डवेयर: क्रॉसआर्म बोल्ट, इंसुलेटर पिन और कोटिंग"
+      },
+      "body": {
+        "en": "<p>A rural electrification line is a long, thin, highly repetitive structure. The fastener count per kilometre is high, the failure of a single crossarm bolt drops a conductor, and the maintenance cost of a repair at distance is many times the cost of the part. That combination makes coating quality and dimensional consistency more important than unit price.</p><p>Crossarm bolts are usually galvanized, with a square or oval neck to stop rotation in the timber or concrete arm, and a nut plus washer on the far side. Insulator pins and spindles carry a thread that must mate with the insulator cap without galling; a pin that is dimensionally off will crack an insulator when tightened, and the crack is invisible until it flashes over in rain.</p><p>Specify by standard and by coating mass, not by description. Where the utility has a standard drawing, supply to the drawing; where it does not, agree a dimensional sheet with tolerances and a coating mass in grams per square metre before the first batch.</p>",
+        "zh": "<p>农村电气化线路是长、细、高度重复的结构。每公里紧固件数量大，一支横担螺栓失效就会掉线，而远距离抢修的成本是零件成本的许多倍。这个组合让涂层质量与尺寸一致性比单价更重要。</p><p>横担螺栓通常镀锌，方颈或椭圆颈防止在木担或混凝土担上转动，另一侧配螺母与垫圈。绝缘子脚钉与心轴的螺纹必须与绝缘子帽正常配合，不能咬死；尺寸超差的脚钉在拧紧时会把绝缘子压裂，而裂纹要到雨天闪络才看得见。</p><p>按标准与涂层质量指定，不要按描述指定。电力公司有标准图纸就按图供货；没有就与对方先定一份含公差与每平方米克重的尺寸表，再谈首批。</p>"
+      }
+    },
+    {
+      "id": "guy-and-anchor",
+      "heading": {
+        "en": "Guy wires, anchor rods and the parts that hold the line in wind",
+        "zh": "拉线、地锚杆，以及在大风中拉住线路的部件",
+        "es": "Retenidas, anclajes y piezas que sostienen la línea con viento",
+        "fr": "Haubans, ancrages et pièces qui tiennent la ligne au vent",
+        "pt": "Estais, chumbadores e peças que seguram a linha no vento",
+        "ar": "أسلاك الشد ومثبتات الأرض والأجزاء التي تحمل الخط في الريح",
+        "ru": "Оттяжки, анкерные стержни и детали, держащие линию на ветру",
+        "ja": "支線・アンカー・風に耐える部品",
+        "de": "Abspannungen, Ankerstangen und windfeste Teile",
+        "hi": "गाय वायर, एंकर रॉड और हवा में लाइन थामने वाले भाग"
+      },
+      "body": {
+        "en": "<p>Guy assemblies fail at the connections, not in the wire. A thimble that is too small, a guy clamp of the wrong size for the strand, or an anchor rod that is under-sized for the soil condition all lead to the same result on the first storm: the pole leans, the span slackens, and the fault looks like a conductor problem.</p><p>Anchor rods are usually galvanized steel with an eye or a threaded end and a plate, and their capacity depends on the soil as much as on the rod. For rural lines through sandy or clay soils, the plate area and the embedment depth are the design variables; the rod specification is the easy part.</p><p>Guy clamps must match the strand diameter range exactly and be tightened to the maker's figure with the correct tool. A clamp that is over-tightened crushes strands and loses strength; one that is under-tightened slips under load. Both failures are invisible at installation and only appear after a season of wind.</p>",
+        "zh": "<p>拉线组件失效在连接处，不在钢绞线本体。绳套环太小、拉线线夹与钢绞线规格不匹配、地锚杆相对于土质偏小，在头一场风暴里结果都一样：杆倾斜、档距松弛，故障看起来像导线问题。</p><p>地锚杆通常是镀锌钢，端部为环或螺纹加锚板，其承载力取决于土质不亚于杆本身。穿越砂土或黏土的农村线路，锚板面积与埋深才是设计变量，杆的规格反而是简单部分。</p><p>拉线线夹必须与钢绞线直径范围严格匹配，并按厂家数据用正确工具拧紧。过紧会压伤股线、损失强度；欠紧会在荷载下滑移。两种失效在安装时都看不出来，只在一个风季后显现。</p>"
+      }
+    },
+    {
+      "id": "corrosion-class",
+      "heading": {
+        "en": "Corrosion classes for rural lines: C3, C4 and C5 in practice",
+        "zh": "农村线路的腐蚀等级：C3、C4、C5 的实操区分",
+        "es": "Clases de corrosión en líneas rurales: C3, C4 y C5",
+        "fr": "Classes de corrosion en zone rurale : C3, C4 et C5",
+        "pt": "Classes de corrosão em linhas rurais: C3, C4 e C5",
+        "ar": "درجات التآكل في الخطوط الريفية: C3 وC4 وC5",
+        "ru": "Классы коррозии для сельских линий: C3, C4 и C5",
+        "ja": "農村线路の腐食クラス：C3・C4・C5",
+        "de": "Korrosionsklassen für Freileitungen: C3, C4, C5",
+        "hi": "ग्रामीण लाइनों के लिए जंग वर्ग: C3, C4, C5"
+      },
+      "body": {
+        "en": "<p>ISO 12944 corrosion categories give a defensible basis for choosing a coating instead of an argument. C3 covers inland sheltered conditions with moderate humidity; C4 covers industrial and coastal areas with moderate salinity; C5 covers high salinity or heavy industrial atmosphere. Most rural lines in Zimbabwe sit in C3 to C4, but a line running near a fertilizer plant or within a few kilometres of a salt lake is C5 whether or not the drawing says so.</p><p>Hot-dip galvanizing to a stated coating mass per area is the normal specification for pole line hardware, and the mass, not the presence of zinc, is what determines life. A thin hot-dip layer and a heavy electroplated layer are not interchangeable, and the total coating mass on a batch can be verified by weighing before and after stripping.</p><p>Where the atmosphere is C5, a duplex system (galvanizing plus a topcoat) or zinc flake with a sealer is the practical answer, and stainless is reserved for small critical parts because of cost and because it brings its own galling and galvanic issues.</p>",
+        "zh": "<p>ISO 12944 的腐蚀等级为选择涂层提供了可辩护的依据，而不是争论。C3 覆盖内陆遮蔽、湿度中等的环境；C4 覆盖工业区与中等盐分的沿海；C5 覆盖高盐或重工业大气。津巴布韦多数农村线路处在 C3 到 C4，但靠近化肥厂或距盐湖几公里的线路就是 C5，无论图纸怎么写。</p><p>杆线金具的常规规格是按单位面积涂层质量指定的热浸镀锌，决定寿命的是这个质量，而不是“有锌”。薄的热浸层与厚的电镀层不能互换；批次的涂层总质量可以通过镀前镀后称重来验证。</p><p>C5 大气下，现实答案是双涂层体系（镀锌加面漆）或带封闭剂的锌铝涂层；不锈钢因成本、以及自身的咬死与电偶问题，只用于小型关键件。</p>"
+      }
+    },
+    {
+      "id": "torque-and-inspection",
+      "heading": {
+        "en": "Torque, sag and the inspection round that catches loose hardware",
+        "zh": "扭矩、弧垂，以及能抓出松动金具的巡检",
+        "es": "Par, flecha y la ronda de inspección",
+        "fr": "Couple, flèche et la tournée d'inspection",
+        "pt": "Torque, flecha e a ronda de inspeção",
+        "ar": "العزم والتهدل وجولة الفحص",
+        "ru": "Момент, стрела провеса и обход, выявляющий ослабления",
+        "ja": "トルク・弛度・緩みを見つける巡視",
+        "de": "Drehmoment, Durchhang und die Prüfrunde",
+        "hi": "टॉर्क, सैग और ढीली फिटिंग पकड़ने वाला निरीक्षण"
+      },
+      "body": {
+        "en": "<p>Pole line hardware has its own torque culture, and it is usually thinner than in structural steelwork. Crossarm bolts need enough preload to stop the arm moving under wind, guy clamps need the maker's figure, and anchor rod nuts need to be checked after the first tensioning because the plate settles into the soil.</p><p>An inspection round that finds loose hardware before it fails has a fixed checklist: nut and bolt condition at every crossarm, guy tension and clamp condition, anchor plate and rod at ground line, and coating damage with bare steel showing. Each item can be judged without instruments except guy tension, which needs a tension meter or a deflection check.</p><p>Record the findings by pole number. Repeated looseness at the same pole is not bad luck; it is a foundation, alignment or vibration problem, and the fix is at the pole, not in the fastener specification.</p>",
+        "zh": "<p>杆线金具自有一套扭矩习惯，通常比钢结构更松散。横担螺栓要有足够预紧力阻止横担在风中移位；拉线线夹按厂家数据；地锚杆螺母要在首次张紧后复检，因为锚板会沉入土中。</p><p>能在失效前发现松动金具的巡检有固定清单：每处横担的螺栓螺母状况、拉线张力与线夹状况、地面处的锚板与杆、以及露出裸钢的涂层损伤。除拉线张力需要张力计或测挠度外，其余项目都可凭目视判断。</p><p>按杆号记录结果。同一根杆反复松动不是运气问题，而是基础、对中或振动问题，处理在该根杆上，不在紧固件规格里。</p>"
+      }
     }
   ],
   "relatedProducts": [
