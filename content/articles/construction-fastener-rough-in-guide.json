@@ -227,6 +227,120 @@
       }
     },
     {
+      "id": "concrete-strength-and-embedment-criteria",
+      "heading": {
+        "en": "How do concrete strength and embedment govern anchor selection?",
+        "zh": "混凝土强度与锚固深度如何决定锚栓选型？",
+        "es": "¿Cómo rigen la resistencia del hormigón y la profundidad de anclaje la elección?",
+        "fr": "Comment la résistance du béton et la profondeur d'ancrage déterminent-elles le choix ?",
+        "pt": "Como a resistência do concreto e a profundidade de embebimento regem a escolha da âncora?",
+        "ar": "كيف تحكم قوة الخرسانة وعمق التثبيت اختيار المرساة؟",
+        "ru": "Как прочность бетона и глубина заделки определяют выбор анкера?",
+        "ja": "コンクリート強度と埋め込み深さはアンカー選定をどう左右するか？",
+        "de": "Wie bestimmen Betonfestigkeit und Verankerungstiefe die Ankerwahl?",
+        "hi": "कंक्रीट की मजबूती और एम्बेडमेंट एंकर चयन को कैसे नियंत्रित करते हैं?"
+      },
+      "body": {
+        "en": "<p>Anchor capacity is limited by the concrete or masonry around it, so the substrate strength must be stated before the anchor size is fixed. References such as EN 1992-4 relate design resistance to concrete class (for example C20/25), effective embedment depth, edge distance and spacing.</p><p>Drilling must reach the stated depth in the correct diameter, and the hole must be cleaned of dust before setting. Rebar scanning avoids drilling through reinforcement, and cast-in anchor bolts need their projection and setting template checked before the pour.</p><p>Require the anchor schedule to name concrete class, embedment, edge distance and pull-out testing, then verify the first installed anchors.</p>",
+        "zh": "<p>锚栓承载力受周围混凝土或砌体限制，因此必须先明确基材强度，再确定锚栓规格。EN 1992-4 等依据把设计承载力与混凝土等级（如 C20/25）、有效锚固深度、边距与间距关联起来。</p><p>钻孔须按正确直径达到规定深度，安放前清除孔内粉尘。钻前探测钢筋可避免钻断受力钢筋；预埋锚栓则须在浇筑前核对伸出长度与定位模板。</p><p>买方应要求锚栓计划表写明混凝土等级、锚固深度、边距与拉拔试验要求，并在首批锚栓安装后先行验证再放行施工。</p>"
+      }
+    },
+    {
+      "id": "coating-thickness-and-exposure-criteria",
+      "heading": {
+        "en": "Which coating criteria apply to each exposure zone?",
+        "zh": "不同暴露环境适用哪些镀层判据？",
+        "es": "¿Qué criterios de recubrimiento se aplican a cada zona de exposición?",
+        "fr": "Quels critères de revêtement s'appliquent à chaque zone d'exposition ?",
+        "pt": "Quais critérios de revestimento se aplicam a cada zona de exposição?",
+        "ar": "ما معايير الطلاء التي تُطبّق على كل منطقة تعرّض؟",
+        "ru": "Какие критерии покрытия применяют для каждой зоны воздействия?",
+        "ja": "暴露区分別にどのめっき判定基準を適用するか？",
+        "de": "Welche Beschichtungskriterien gelten für die einzelnen Expositionszonen?",
+        "hi": "प्रत्येक एक्सपोज़र ज़ोन के लिए कोटिंग मापदंड क्या हैं?"
+      },
+      "body": {
+        "en": "<p>Coating selection should follow the exposure zone and a measurable thickness requirement, not a general term such as rust-resistant. Hot-dip galvanizing to ISO 1461 or GB/T 13912 is common for external structural and roofing fixings; ISO 12944 defines corrosion protection systems for steel structures by environment category.</p><p>Where stainless steel is chosen for coastal or humid interiors, ISO 3506-1 grades A2-70 and A4-80 define the material class. Salt spray testing follows ASTM B117 or ISO 9227 with a stated exposure period and endpoint; hot-dip galvanized threads may need oversized tapping so the coating does not block assembly.</p><p>State the coating standard, minimum thickness or grade, and post-coating gauge check on the order, with lot measurements.</p>",
+        "zh": "<p>镀层选择应依据暴露分区与可测量的厚度要求，而不能只写\"防锈\"这类笼统说法。室外结构与屋面固定件常按 ISO 1461 或 GB/T 13912 热浸镀锌；ISO 12944 按环境类别规定钢结构防腐体系。</p><p>沿海或潮湿室内选用不锈钢时，ISO 3506-1 的 A2-70 与 A4-80 规定材料等级。盐雾试验按 ASTM B117 或 ISO 9227 执行并注明时长与判定终点；热浸镀锌螺纹可能需要加大攻丝，以免镀层阻碍装配。</p><p>买方应将镀层标准、最小厚度或等级以及镀后量规检验写入订单，并要求随货提供批次镀层实测记录。</p>"
+      }
+    },
+    {
+      "id": "bolt-nut-class-and-length-matching",
+      "heading": {
+        "en": "How are bolt, nut and length matched on a rough-in schedule?",
+        "zh": "备料计划中螺栓、螺母与长度如何匹配？",
+        "es": "¿Cómo se emparejan tornillo, tuerca y longitud en la lista de obra?",
+        "fr": "Comment apparier boulons, écrous et longueurs dans le tableau de chantier ?",
+        "pt": "Como combinar parafuso, porca e comprimento na lista de obra?",
+        "ar": "كيف تُطابق البراغي والصواميل والأطوال في جدول التوريد؟",
+        "ru": "Как подбирают болт, гайку и длину в спецификации?",
+        "ja": "校本列表中ボルト・ナット・長さをどう組み合わせるか？",
+        "de": "Wie werden Schraube, Mutter und Länge in der Baustellenliste abgestimmt?",
+        "hi": "रफ़-इन सूची में बोल्ट, नट और लंबाई कैसे मेल खाते हैं?"
+      },
+      "body": {
+        "en": "<p>A bolt schedule is incomplete unless it names the mating nut class, washer type and thread tolerance. Under ISO 898-1 and ISO 4032, class 8.8 bolts pair with class 8 nuts and class 10.9 bolts with class 10 nuts; ISO 965-1 6g/6H is the default metric fit for general construction, and hot-dip galvanized assemblies need the post-coating fit stated.</p><p>Bolt length should be chosen so the thread protrudes two to three pitches beyond the nut after tightening, with grip length and washer stack included in the calculation. A bolt that bottoms out in the thread before the joint is tight gives a false torque reading.</p><p>Check these pairings line by line before release and flag any substitution for written approval.</p>",
+        "zh": "<p>螺栓计划表若未写明配套螺母等级、垫圈类型与螺纹公差，就不完整。按 ISO 898-1 与 ISO 4032，8.8 级螺栓配 8 级螺母，10.9 级螺栓配 10 级螺母；一般建筑默认采用 ISO 965-1 的 6g/6H 公制配合，热浸镀锌组件须另行注明镀后配合。</p><p>螺栓长度应使紧固后螺纹伸出螺母 2 至 3 个螺距，计算时需计入夹持长度与垫圈叠厚。若螺纹在接头压紧前已顶死，扭矩读数就是假象。</p><p>买方应在下单前逐行核对这些配套关系，螺母等级或垫圈类型的任何替代都须书面批准。</p>"
+      }
+    },
+    {
+      "id": "torque-tension-and-friction-control",
+      "heading": {
+        "en": "What controls bolt preload during rough-in tightening?",
+        "zh": "粗装紧固阶段螺栓预紧力由哪些因素控制？",
+        "es": "¿Qué controla la precarga del perno durante el apriete de obra?",
+        "fr": "Qu'est-ce qui maîtrise la précontrainte des boulons au serrage de chantier ?",
+        "pt": "O que controla a pré-carga do parafuso durante o aperto na obra?",
+        "ar": "ما الذي يتحكم في قوة شد البرغي أثناء الشد الأولي؟",
+        "ru": "Что контролирует предварительную затяжку болтов на монтаже?",
+        "ja": "仮締め時のボルト軸力は何で管理するか？",
+        "de": "Was steuert die Vorspannung von Schrauben beim Montageanzug?",
+        "hi": "रफ़-इन टाइटनिंग में बोल्ट प्रीलोड क्या नियंत्रित करता है?"
+      },
+      "body": {
+        "en": "<p>A torque value only produces the intended preload when the friction coefficient of the bolt, nut, washer and coating is known. The relation between torque and axial force depends on thread friction and bearing friction, so changing from oiled to galvanized surfaces changes the preload delivered by the same wrench setting.</p><p>Control starts with calibrated torque wrenches, a defined tightening sequence from the centre of the joint outward, and a stated pass or verification method such as torque-angle or direct tension indication where the connection is critical. Nuts and bearing faces should be clean and free of burrs or paint build-up.</p><p>Require the tightening procedure and wrench calibration record, and reject joints without preload evidence.</p>",
+        "zh": "<p>只有当螺栓、螺母、垫圈与镀层的摩擦系数已知时，扭矩值才能产生预期预紧力。扭矩与轴力的关系取决于螺纹摩擦与承压面摩擦，因此从涂油表面改为镀锌表面，同一把扳手设定所产生的预紧力就会改变。</p><p>控制要点包括：经校准的扭矩扳手、自接头中心向外的规定紧固顺序，以及关键连接处注明的扭矩—转角或直接张力验证方法。螺母与承压面应清洁，无毛刺或漆膜堆积。</p><p>买方应要求结构资料中包含紧固作业程序与扳手校准记录，无法证明达到规定预紧力的接头不予验收。</p>"
+      }
+    },
+    {
+      "id": "drill-point-and-seating-failure-checks",
+      "heading": {
+        "en": "How are drilling and seating faults caught on site?",
+        "zh": "现场如何发现钻孔与就位不良？",
+        "es": "¿Cómo se detectan fallos de perforación y asiento en obra?",
+        "fr": "Comment détecter les défauts de perçage et d'assise sur chantier ?",
+        "pt": "Como detectar falhas de furação e assentamento na obra?",
+        "ar": "كيف تُكتشف عيوب الحفر والمقعد في الموقع؟",
+        "ru": "Как выявляют ошибки сверления и посадки на площадке?",
+        "ja": "現場で穿孔不良と座着不良をどう見つけるか？",
+        "de": "Wie werden Bohr- und Sitzfehler auf der Baustelle erkannt?",
+        "hi": "साइट पर ड्रिलिंग और बैठने की खामियाँ कैसे पकड़ी जाती हैं?"
+      },
+      "body": {
+        "en": "<p>Drilling and seating faults are the main cause of premature failure in sheet and board fixings. A drill point shorter than the sheet stack rubs instead of cutting, a hole that is too large reduces pull-out resistance, and dust left in the hole prevents the anchor or plug from reaching its full embedment.</p><p>On roofing, an EPDM washer tilted by an angled driver leaks even when the screw is tight; a screw driven too deep crushes the sheet, while one left proud catches wind and water. On drywall, a crushed paper face loses holding power without any visible sign on the finished surface.</p><p>Require a first-fix check of drill diameter, washer seating, head depth and pull-out resistance before fixing the remaining bays.</p>",
+        "zh": "<p>钻孔与就位不良是薄板及板材固定件早期失效的主要原因。钻尖长度不足时只会磨擦而非切削；孔径过大会降低拉拔阻力；孔内积尘会使锚栓或胀塞无法达到全锚固深度。</p><p>屋面部位，批头偏斜使 EPDM 垫圈歪压，即使螺钉已拧紧仍会渗漏；拧得过深会压坏板料，未拧到位则会迎风积水。干墙螺钉压碎纸面后，饰面外观看不出异常，却已丧失握持力。</p><p>买方应要求首件固定核查钻孔直径、垫圈就位、头部深度与拉拔阻力，并在其余部位施工前记录整改结果。</p>"
+      }
+    },
+    {
+      "id": "phase-labeled-packing-and-site-issue",
+      "heading": {
+        "en": "How should fasteners be packed and issued by construction phase?",
+        "zh": "紧固件如何按施工阶段包装与领用？",
+        "es": "¿Cómo empaquetar y expedir fijadores por fase de obra?",
+        "fr": "Comment emballer et distribuer les fixations par phase de chantier ?",
+        "pt": "Como embalar e emitir fixações por fase de obra?",
+        "ar": "كيف تُعبّأ المثبتات وتُصرف حسب مرحلة البناء؟",
+        "ru": "Как упаковывать и выдавать крепеж по этапам строительства?",
+        "ja": "工事段階別に締結材を梱包・払い出すには？",
+        "de": "Wie werden Befestigungsmittel nach Bauphase verpackt und ausgegeben?",
+        "hi": "निर्माण चरण के अनुसार फास्टनर पैकिंग और जारी कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Packing by construction phase reduces site mis-issue, because structural bolting, roofing screws and interior fixings are bought in different quantities and handled by different crews. Each carton should be labeled with the phase, item code, standard, size, grade, coating, quantity and lot number, matching the packing list line by line.</p><p>Inner bags should repeat the item code and count, and cartons for one phase should be palletized together rather than mixed with finishing items. At the site store, issue against a phase requisition and record the carton number so any defective batch can be traced back quickly.</p><p>The buyer should require phase-level packing lists and verify a sample carton from each phase at receipt before releasing stock to the trades.</p>",
+        "zh": "<p>按施工阶段包装可减少工地错领，因为结构螺栓、屋面螺钉与室内固定件的采购数量不同、领用班组也不同。每只纸箱应标明阶段、物料编码、标准、尺寸、等级、镀层、数量与批号，并与装箱单逐行对应。</p><p>内袋应重复物料编码与数量，同一阶段的纸箱宜集中码放在同一托盘，不与收尾物料混装。工地仓库按阶段领料单发料并记录箱号，便于出现质量问题时快速追溯隔离。</p><p>买方应要求提供分阶段装箱单，收货时从每个阶段抽查一箱核对后再向班组发料。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
