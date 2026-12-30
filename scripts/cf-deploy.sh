@@ -62,10 +62,15 @@ if [ "$CHECK_ONLY" != "1" ]; then
 fi
 
 verify_live() {
-  local title code hdr
-  code=$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$SITE/en/") || true
-  title=$(curl -s -m 20 "$SITE/en/" | grep -o "<title>[^<]*" | head -1)
-  hdr=$(curl -sI -m 20 "$SITE/api/steel-prices/" | tr -d '\r' | grep -i '^x-cf-api-local' || true)
+  # 家宽到 CF 边缘偶发 SSL_ERROR_SYSCALL / 空响应，验收重试 3 轮再判失败
+  local title code hdr try
+  for try in 1 2 3; do
+    code=$(curl -s --http1.1 -o /dev/null -m 20 -w '%{http_code}' "$SITE/en/" 2>/dev/null) || code=000
+    title=$(curl -s --http1.1 -m 20 "$SITE/en/" 2>/dev/null | grep -o "<title>[^<]*" | head -1)
+    hdr=$(curl -sI --http1.1 -m 20 "$SITE/api/steel-prices/" 2>/dev/null | tr -d '\r' | grep -i '^x-cf-api-local' || true)
+    [ "$code" = "200" ] && [ -n "$title" ] && [ -n "$hdr" ] && break
+    [ "$try" -lt 3 ] && { log "验收第 $try 轮未过（code=$code title=${title:-<无>} api=${hdr:-<无>}），8 秒后重试"; sleep 8; }
+  done
   log "线上: HTTP=$code title=${title:-<无>} api标记=${hdr:-<无>}"
   [ "$code" = "200" ] && [ -n "$title" ] && [ -n "$hdr" ] || return 1
   return 0

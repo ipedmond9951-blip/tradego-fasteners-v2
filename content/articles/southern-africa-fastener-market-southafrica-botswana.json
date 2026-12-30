@@ -193,6 +193,120 @@
       }
     },
     {
+      "id": "sans-and-iso-standard-number-mapping",
+      "heading": {
+        "en": "How do South African SANS numbers map to ISO fastener standards?",
+        "zh": "南非 SANS 标准号与 ISO 紧固件标准如何对应？",
+        "es": "¿Cómo se corresponden las normas SANS sudafricanas con las normas ISO de fijaciones?",
+        "fr": "Comment les numéros SANS sud-africains correspondent-ils aux normes ISO de fixation ?",
+        "pt": "Como os números SANS sul-africanos correspondem às normas ISO de fixadores?",
+        "ar": "كيف تقابل أرقام SANS الجنوب أفريقية معايير ISO للمثبتات؟",
+        "ru": "Как южноафриканские стандарты SANS соответствуют стандартам ISO на крепеж?",
+        "ja": "南アフリカのSANS番号はISO締結具規格とどう対応しますか？",
+        "de": "Wie entsprechen südafrikanische SANS-Nummern den ISO-Befestigungsnormen?",
+        "hi": "दक्षिण अफ्रीकी SANS संख्याएँ ISO फास्टनर मानकों से कैसे मेल खाती हैं?"
+      },
+      "body": {
+        "en": "<p>South African fastener procurement often cites SANS designations that mirror ISO documents, so the first step is to translate the local number into the ISO reference before writing an enquiry. Common mappings include SANS 135 to ISO 4014 for partially threaded hex bolts, SANS 1431 to ISO 4017 for fully threaded hex bolts, and the SANS 1700 series for related component dimensions.</p><p>Nuts, washers and mechanical properties are normally referenced directly to ISO 4032, ISO 7089, ISO 898-1 and ISO 898-2. The buyer should confirm the edition year on the contract and require the supplier to state both the SANS and the ISO number on the offer.</p>",
+        "zh": "<p>南非紧固件采购常引用与 ISO 文件对应的 SANS 编号，因此询价前第一步是把本地编号换算成 ISO 参照号。常见对应包括：部分螺纹六角螺栓 SANS 135 对 ISO 4014，全螺纹六角螺栓 SANS 1431 对 ISO 4017，以及 SANS 1700 系列对应相关零件尺寸。</p><p>螺母、垫圈与机械性能通常直接引用 ISO 4032、ISO 7089、ISO 898-1 与 ISO 898-2。采购方应在合同中确认标准版本年份，并要求供应方在报盘中同时列出 SANS 与 ISO 编号。</p>"
+      }
+    },
+    {
+      "id": "property-class-and-marking-requirements",
+      "heading": {
+        "en": "Which property class and head markings are required by regional buyers?",
+        "zh": "区域买家要求哪些性能等级与头部标记？",
+        "es": "¿Qué clase de resistencia y marcado de cabeza exigen los compradores regionales?",
+        "fr": "Quelle classe de résistance et quel marquage de tête les acheteurs régionaux exigent-ils ?",
+        "pt": "Qual classe de resistência e marcação de cabeça os compradores regionais exigem?",
+        "ar": "ما فئة المتانة وعلامات الرأس التي يطلبها المشترون الإقليميون؟",
+        "ru": "Какой класс прочности и маркировку головки требуют региональные покупатели?",
+        "ja": "地域の買い手が求める性能等級と頭部マークは何ですか？",
+        "de": "Welche Festigkeitsklasse und Kopfkennzeichnung verlangen regionale Abnehmer?",
+        "hi": "क्षेत्रीय खरीदारों को कौन-सी गुणधर्म श्रेणी व हेड मार्किंग चाहिए?"
+      },
+      "body": {
+        "en": "<p>Property class 8.8 is the baseline for structural bolting in South African and Botswanan projects, with class 10.9 specified where higher preload or fatigue resistance is required. Under ISO 898-1 the class number and manufacturer identification are marked on the bolt head, and ISO 898-2 defines the matching nut class, normally class 8 or class 10.</p><p>Unmarked bolts should be treated as unclassified regardless of their appearance. The buyer should specify bolt class and nut class together, check head markings during receiving inspection, and ask for a lot test report to EN 10204 3.1 showing hardness and tensile results.</p>",
+        "zh": "<p>在南非与博茨瓦纳项目中，8.8 级是结构螺栓的基准等级，需要更高预紧力或抗疲劳性能时指定 10.9 级。按 ISO 898-1，等级数字与制造厂标识打在螺栓头部；配套螺母等级由 ISO 898-2 定义，通常为 8 级或 10 级。</p><p>无标记螺栓无论外观如何都应按未分级件处理。采购方应同时注明螺栓与螺母等级，收货时检查头部标记，并索取符合 EN 10204 3.1、列出硬度与抗拉结果的批次报告。</p>"
+      }
+    },
+    {
+      "id": "galvanizing-thickness-and-thread-clearance",
+      "heading": {
+        "en": "How is hot-dip galvanizing specified for threaded fasteners?",
+        "zh": "螺纹紧固件的热浸镀锌如何规定？",
+        "es": "¿Cómo se especifica la galvanización en caliente para fijaciones roscadas?",
+        "fr": "Comment spécifier la galvanisation à chaud des fixations filetées ?",
+        "pt": "Como especificar a galvanização a fogo para fixadores roscados?",
+        "ar": "كيف تُحدد الجلفنة بالغمس الساخن للمثبتات الملولبة؟",
+        "ru": "Как задать горячее цинкование для резьбовых крепежных изделий?",
+        "ja": "ねじ付き締結具の溶融亜鉛めっきはどう指定しますか？",
+        "de": "Wie wird Feuerverzinkung für Gewindebefestigungen spezifiziert?",
+        "hi": "थ्रेडेड फास्टनरों के लिए हॉट-डिप गैल्वेनाइज़िंग कैसे निर्दिष्ट करें?"
+      },
+      "body": {
+        "en": "<p>Hot-dip galvanising to ISO 1461 or ISO 10684 is common for outdoor steelwork in Southern Africa, including mining and transmission structures. Coating thickness on threads is measured on the external thread and is commonly specified with a minimum of 50 µm, while ISO 10684 also sets rules for oversized nuts so that the assembled thread still runs freely.</p><p>The buyer should state the coating standard, minimum thread thickness and nut tapping allowance in the same clause, then verify thickness with a magnetic gauge and check nut-to-bolt fit on assembly samples. Mixed galvanised and ungalvanised parts in one joint should be avoided.</p>",
+        "zh": "<p>按 ISO 1461 或 ISO 10684 热浸镀锌常用于南部非洲户外钢结构，包括矿山与输电设施。螺纹处镀层在外螺纹上测量，通常规定最低 50 µm；ISO 10684 同时对加大攻丝螺母作出规定，以保证装配后螺纹仍可顺畅旋合。</p><p>采购方应在同一条款中写明镀层标准、螺纹最小厚度与螺母加大攻丝余量，再用磁性测厚仪核验厚度，并在装配样件上检查螺母与螺栓的配合。同一连接中不宜混用镀锌件与未镀锌件。</p>"
+      }
+    },
+    {
+      "id": "test-report-and-border-document-consistency",
+      "heading": {
+        "en": "Which inspection and customs documents must agree at the border?",
+        "zh": "清关时哪些检验与贸易单据必须一致？",
+        "es": "¿Qué documentos de inspección y aduana deben coincidir en la frontera?",
+        "fr": "Quels documents d'inspection et de douane doivent concorder à la frontière ?",
+        "pt": "Quais documentos de inspeção e aduana devem coincidir na fronteira?",
+        "ar": "أي مستندات فحص وجمارك يجب أن تتطابق عند الحدود؟",
+        "ru": "Какие инспекционные и таможенные документы должны совпадать на границе?",
+        "ja": "通関時に一致させるべき検査書類と貿易書類は何ですか？",
+        "de": "Welche Prüf- und Zolldokumente müssen an der Grenze übereinstimmen?",
+        "hi": "सीमा पर किन निरीक्षण व कस्टम दस्तावेज़ों का मेल होना चाहिए?"
+      },
+      "body": {
+        "en": "<p>Landlocked Botswana supply chains pass through South African ports, so document consistency matters as much as product conformity. The commercial invoice, packing list, bill of lading, origin declaration and EN 10204 3.1 inspection report should carry the same description, standard number, property class, coating and net weight for each line.</p><p>Where a project specification calls for a declaration of conformity to the cited SANS or ISO standard, the buyer should require it against the lot before dispatch. Discrepancies between carton marks and the packing list are a common cause of border holding and should be corrected at the warehouse.</p>",
+        "zh": "<p>博茨瓦纳为内陆国家，货物多经南非港口转运，因此单据一致性与产品符合性同等重要。商业发票、装箱单、提单、原产地声明与 EN 10204 3.1 检验报告，在每一行上都应写明相同的品名、标准号、性能等级、镀层与净重。</p><p>项目规范若要求出具符合所引 SANS 或 ISO 标准的符合性声明，采购方应在发货前按批次索取。箱唛与装箱单不一致是口岸滞货的常见原因，应在仓库环节先行纠正。</p>"
+      }
+    },
+    {
+      "id": "rfq-technical-checklist-for-regional-buyers",
+      "heading": {
+        "en": "What technical elements belong in a regional fastener enquiry?",
+        "zh": "区域采购询价应包含哪些技术要素？",
+        "es": "¿Qué elementos técnicos debe incluir una consulta regional de fijaciones?",
+        "fr": "Quels éléments techniques doivent figurer dans une demande de fixation régionale ?",
+        "pt": "Quais elementos técnicos devem constar de uma consulta regional de fixadores?",
+        "ar": "ما العناصر التقنية التي يجب أن تتضمنها طلبات العروض الإقليمية؟",
+        "ru": "Какие технические элементы должны быть в региональном запросе на крепеж?",
+        "ja": "地域調達の問い合わせにはどんな技術項目を入れるべきですか？",
+        "de": "Welche technischen Angaben gehören in eine regionale Befestigungsanfrage?",
+        "hi": "क्षेत्रीय फास्टनर पूछताछ में कौन-से तकनीकी तत्व शामिल करें?"
+      },
+      "body": {
+        "en": "<p>A usable enquiry removes every ambiguity that could produce a near-equivalent substitute. State the standard number and edition, property class for bolt and nut, nominal diameter and pitch, length, head and drive, coating type and thickness, required marking, packing format, and the inspection documents to be supplied with the lot.</p><p>For mining and infrastructure projects, also state the applicable SANS reference and the site exposure condition so that coating and material choices can be checked against the drawing. The buyer should compare offers line by line on these fields rather than on a single catalogue description.</p>",
+        "zh": "<p>一份可用的询价单应消除所有可能导致“近似替代”的模糊表述。需写明标准号与版本年份、螺栓与螺母的性能等级、公称直径与螺距、长度、头型与驱动槽、镀层类型与厚度、标记要求、包装形式，以及随批提供的检验文件。</p><p>矿山与基础设施项目还应注明适用的 SANS 参照号及现场腐蚀环境，以便对照图纸核查镀层与材料选择。采购方应逐行按这些字段比较报盘，而不是只凭一条目录描述判断。</p>"
+      }
+    },
+    {
+      "id": "warehousing-and-lot-segregation",
+      "heading": {
+        "en": "How should fastener stock be stored and rotated?",
+        "zh": "紧固件库存应如何存放与周转？",
+        "es": "¿Cómo deben almacenarse y rotarse las existencias de fijaciones?",
+        "fr": "Comment stocker et faire tourner le stock de fixations ?",
+        "pt": "Como armazenar e rotacionar o estoque de fixadores?",
+        "ar": "كيف تُخزّن مخزونات المثبتات وتُدوَّر؟",
+        "ru": "Как хранить и обновлять запасы крепежа?",
+        "ja": "締結具在庫はどのように保管・回転させるべきですか？",
+        "de": "Wie sollten Befestigungsbestände gelagert und umgeschlagen werden?",
+        "hi": "फास्टनर स्टॉक का भंडारण व रोटेशन कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Stock arriving through Durban or via South African distributors should be kept in dry, covered storage with original carton labels intact and pallets lifted off the floor. Lots are segregated by heat number, property class and coating so that a partial carton cannot be mixed into another project delivery.</p><p>Stock rotation follows first-in-first-out by receipt lot, with periodic checks for white rust on zinc coatings, thread damage and label legibility. Before issue to a site, the buyer should confirm that the carton label, lot report and requisition agree on class and size.</p>",
+        "zh": "<p>经德班港或南非分销商到货的库存，应存放于干燥遮雨的库房，保持原箱标签完整，托盘离地码放。不同批次按炉号、性能等级与镀层分区隔离，防止半箱余料混入另一个项目的发货。</p><p>库存按到货批次先进先出周转，定期检查锌层白锈、螺纹损伤与标签清晰度。发往工地前，采购方应确认箱标、批次报告与领料单上的等级和规格一致；发现标签模糊或箱体受潮的，应重新开箱复核后再发放。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

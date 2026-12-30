@@ -166,6 +166,120 @@
       }
     },
     {
+      "id": "bolt-assembly-dimensional-compatibility",
+      "heading": {
+        "en": "How are bolt, nut and washer dimensions matched in a structural connection?",
+        "zh": "结构连接中螺栓、螺母与垫圈的尺寸如何配套？",
+        "es": "¿Cómo se emparejan las dimensiones de perno, tuerca y arandela en una unión estructural?",
+        "fr": "Comment apparier les dimensions boulon, écrou et rondelle dans une assemblage structural ?",
+        "pt": "Como combinar as dimensões de parafuso, porca e arruela em uma conexão estrutural?",
+        "ar": "كيف تُطابق أبعاد البرغي والصمولة والغسالة في الوصلة الإنشائية؟",
+        "ru": "Как подбирают размеры болта, гайки и шайбы в стальном соединении?",
+        "ja": "構造接続でボルト・ナット・座金の寸法はどう整合させますか？",
+        "de": "Wie werden Bolzen, Mutter und Scheibe in einer Stahlverbindung maßlich abgestimmt?",
+        "hi": "संरचनात्मक कनेक्शन में बोल्ट, नट व वॉशर के आयाम कैसे मेल खाते हैं?"
+      },
+      "body": {
+        "en": "<p>A structural bolting set is a dimensional system: EN 14399-4 covers high-strength structural bolts, EN 14399-3 the matching nuts, and EN 14399-5 and -6 the hardened washers, while ASTM F3125 covers A325 and A490-type assemblies. Bolt length is selected from the grip thickness plus nut height, washer stack and two to three exposed threads beyond the nut.</p><p>Hole clearance also belongs in the specification: EN 1090-2 sets standard and oversized hole diameters by bolt size, and oversized holes require hardened washers or cover plates. The buyer should check grip length, hole diameter and nut fit on a trial assembly before releasing the full set.</p>",
+        "zh": "<p>结构螺栓副是一个尺寸系统：EN 14399-4 规定高强度结构螺栓，EN 14399-3 规定配套螺母，EN 14399-5 与 -6 规定淬硬垫圈；ASTM F3125 则覆盖 A325 与 A490 型连接副。螺栓长度按夹紧厚度加螺母高度、垫圈总厚以及螺母外露两至三扣螺纹确定。</p><p>孔径同样属于规格内容：EN 1090-2 按螺栓规格规定标准孔与加大孔径，加大孔须配淬硬垫圈或盖板。采购方应在试装中核对夹紧长度、孔径与螺母配合，再放行成套供货。</p>"
+      }
+    },
+    {
+      "id": "hardness-and-assembly-suitability-criteria",
+      "heading": {
+        "en": "What hardness and suitability tests verify a structural bolt set?",
+        "zh": "哪些硬度与装配适用性试验可核验结构螺栓副？",
+        "es": "¿Qué ensayos de dureza e idoneidad verifican un juego estructural?",
+        "fr": "Quels essais de dureté et d'aptitude au montage vérifient un jeu de boulons structuraux ?",
+        "pt": "Quais ensaios de dureza e adequação de montagem verificam um conjunto estrutural?",
+        "ar": "ما اختبارات الصلابة والملاءمة تتحقق من طقم البراغي الإنشائية؟",
+        "ru": "Какие испытания твёрдости и пригодности подтверждают комплект болтов?",
+        "ja": "構造ボルトセットの硬度・組立適性試験は何ですか？",
+        "de": "Welche Härte- und Eignungsprüfungen bestätigen ein Strukturbolzenset?",
+        "hi": "संरचनात्मक बोल्ट सेट की कठोरता व उपयुक्तता कैसे सत्यापित होती है?"
+      },
+      "body": {
+        "en": "<p>EN 14399-2 defines the assembly suitability test for preloadable bolting sets: it checks that the required preload force is reached and that the nut rotates through the specified angle without seizure or thread stripping. Hardness and mechanical properties are checked against the product standard and EN 10204 3.1 lot reports.</p><p>The buyer should require bolt, nut and washer from one matched lot, with heat numbers and test results referenced to the assembly mark. A hardness spot check on delivered samples screens out mixed or substituted parts before they reach the steel erection crew.</p>",
+        "zh": "<p>EN 14399-2 规定了可预紧螺栓副的装配适用性试验：核查能否达到规定预紧力，以及螺母在规定转角内转动时是否出现咬死或螺纹脱扣。硬度与机械性能按产品标准及 EN 10204 3.1 批次报告核对。</p><p>采购方应要求螺栓、螺母与垫圈来自同一配套批次，炉号与试验结果对应到装配标记。对到货抽样做硬度点检，可在混料或替代件进入钢结构安装班组之前将其筛出。</p>"
+      }
+    },
+    {
+      "id": "faying-surface-and-hole-preparation",
+      "heading": {
+        "en": "How are faying surfaces and bolt holes prepared before assembly?",
+        "zh": "装配前贴合面与螺栓孔应如何预处理？",
+        "es": "¿Cómo se preparan las superficies de contacto y los taladros antes del montaje?",
+        "fr": "Comment préparer les surfaces de frottement et les trous avant montage ?",
+        "pt": "Como preparar as superfícies de atrito e os furos antes da montagem?",
+        "ar": "كيف تُجهَّز أسطح الاحتكاك وثقوب البراغي قبل التجميع؟",
+        "ru": "Как подготавливают контактные поверхности и отверстия перед сборкой?",
+        "ja": "組立前に摩擦面とボルト穴はどう前処理しますか？",
+        "de": "Wie werden Reibflächen und Bolzenlöcher vor der Montage vorbereitet?",
+        "hi": "असेंबली से पहले फायिंग सतह व बोल्ट छेद कैसे तैयार करें?"
+      },
+      "body": {
+        "en": "<p>Slip-critical connections transfer load by friction, so the faying surface preparation and slip factor are part of the design specification. Surfaces are commonly blast-cleaned to Sa 2½ under ISO 8501-1, and coating is restricted or excluded on the contact area according to the specified slip factor; paint or heavy mill scale on threads changes the torque-tension relationship.</p><p>Holes should be drilled or punched to the specified diameter and deburred, with flame-cut holes avoided because their irregular edges impair bearing and clamp seating. The buyer should confirm the surface preparation grade, hole tolerance and coating exclusion zone on the drawing before fabrication starts.</p>",
+        "zh": "<p>摩擦型连接靠接触面摩擦力传力，因此贴合面处理与抗滑移系数属于设计规格内容。表面通常按 ISO 8501-1 喷砂清理至 Sa 2½，接触区按规定的抗滑移系数限制或禁止涂漆；螺纹上的油漆或厚重氧化皮会改变扭矩与预紧力的关系。</p><p>螺栓孔应按指定直径钻孔或冲孔并去毛刺，避免火焰切割孔，其不规则边缘会影响承压与垫圈就位。采购方应在加工前于图纸上确认表面处理等级、孔径公差与禁涂区域，并要求施工方在首件验收时提交表面处理与孔边质量的检查记录。</p>"
+      }
+    },
+    {
+      "id": "bolting-sequence-and-tensioning-methods",
+      "heading": {
+        "en": "Which bolting sequence and tensioning method should be used?",
+        "zh": "应采用怎样的拧紧顺序与张拉方法？",
+        "es": "¿Qué secuencia de apriete y método de tensado se debe aplicar?",
+        "fr": "Quelle séquence de serrage et quelle méthode de mise en tension appliquer ?",
+        "pt": "Qual sequência de aperto e método de tensionamento aplicar?",
+        "ar": "ما تسلسل الشد وطريقة الشد المطلوب تطبيقهما؟",
+        "ru": "Какая последовательность затяжки и метод натяжения применяются?",
+        "ja": "どの締付け順序と張力付与方法を用いるべきですか？",
+        "de": "Welche Anzugreihenfolge und welches Vorspannverfahren sind anzuwenden?",
+        "hi": "बोल्टिंग क्रम व टेंशनिंग विधि कौन-सी अपनानी चाहिए?"
+      },
+      "body": {
+        "en": "<p>Bolts in a splice or end-plate group are brought to snug tight first and then tensioned in a defined pattern, generally from the centre outward and in balanced passes, so that the plates draw together evenly. The tensioning method is chosen with the connection specification: calibrated torque wrench, turn-of-nut, direct tension indicator washer or hydraulic tensioner.</p><p>Every method depends on the friction condition of the threads and washers, so the lubricant state and torque coefficient must be recorded with the tensioning record. The buyer should require method statements and tool calibration records rather than assuming that a single torque figure fits every lot.</p>",
+        "zh": "<p>拼接板或端板上的螺栓组应先拧至贴合紧固，再按既定顺序张拉，通常从中心向外、分轮对称进行，使板件均匀贴合。张拉方法随连接规格选定：标定扭矩扳手、转角法、直接张力指示垫圈或液压拉伸器。</p><p>各种方法都受螺纹与垫圈摩擦状态影响，因此润滑状态与扭矩系数须随张拉记录一并归档。采购方应要求施工方提交工艺说明与工具校准记录，而不能假定一个扭矩值适用于所有批次；每轮张拉完成后应记录扳手编号、操作人与实测结果，便于后续核查。</p>"
+      }
+    },
+    {
+      "id": "preload-loss-and-joint-failure-modes",
+      "heading": {
+        "en": "What causes preload loss and joint failure after installation?",
+        "zh": "安装后预紧力衰减与连接失效的原因是什么？",
+        "es": "¿Qué provoca la pérdida de precarga y la falla de la unión tras el montaje?",
+        "fr": "Quelles causes expliquent la perte de précontrainte et les défaillances après montage ?",
+        "pt": "O que causa perda de pré-carga e falha da conexão após a instalação?",
+        "ar": "ما أسباب فقدان الشد المسبق وفشل الوصلة بعد التركيب؟",
+        "ru": "Причины потери предварительного натяжения и отказов соединения после монтажа?",
+        "ja": "施工後に予張力が低下し継手が失效する原因は何ですか？",
+        "de": "Was verursacht Vorspannungsverlust und Verbindungsversagen nach der Montage?",
+        "hi": "स्थापना के बाद प्रीलोड हानि व जोड़ विफलता के कारण क्या हैं?"
+      },
+      "body": {
+        "en": "<p>Preload can decay through embedment relaxation of coating asperities, differential thermal movement and vibration, even when the bolts were correctly tensioned. Visible failure modes include washer crushing, thread stripping, galling during tightening and delayed brittle fracture caused by hydrogen embrittlement in plated high-strength bolts.</p><p>Inspection should compare witness marks, direct tension indicator gaps and plate alignment against the documented installation baseline. Where a critical bolt has loosened or cracked, the buyer should replace the complete bolt, nut and washer set rather than retightening a single element in place.</p>",
+        "zh": "<p>即便螺栓已按规范张拉，镀层微观凸起压平引起的嵌入松弛、温差变形与振动仍会使预紧力衰减。可见失效形态包括垫圈压溃、螺纹脱扣、拧紧时咬死，以及镀层高强度螺栓因氢脆产生的延迟脆断。</p><p>检验时应把防松标记、直接张力指示垫圈间隙与板件对位情况，同安装记录基线逐项对照。关键螺栓一旦松动或开裂，应整副更换螺栓、螺母与垫圈，而不是单颗原地补拧；更换件应保留原装配标记，并将失效件与检查记录一并归档，供原因分析使用。</p>"
+      }
+    },
+    {
+      "id": "set-traceability-and-delivery-inspection",
+      "heading": {
+        "en": "How should a structural bolting set be packed and traced on delivery?",
+        "zh": "结构螺栓副到货时如何包装与追溯？",
+        "es": "¿Cómo empaquetar y trazar un juego estructural al entregarlo?",
+        "fr": "Comment emballer et tracer un jeu de boulonnage structural à la livraison ?",
+        "pt": "Como embalar e rastrear um conjunto estrutural na entrega?",
+        "ar": "كيف تُعبّأ وتُتتبّع طقم البراغي الإنشائية عند التسليم؟",
+        "ru": "Как упаковывать и отслеживать комплекткрепления при поставке?",
+        "ja": "構造ボルトセットの納品時の梱包とトレーサビリティは？",
+        "de": "Wie werden Strukturbolzensets bei Lieferung verpackt und rückverfolgbar gemacht?",
+        "hi": "संरचनात्मक बोल्ट सेट की डिलीवरी पर पैकिंग व ट्रेसेबिलिटी कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Bolt, nut and washer sets should be supplied in matched kits identified by assembly mark, diameter, length and lot number, with cartons clearly separating different grip lengths. Labels and the packing list should repeat the applicable standard, such as EN 14399 or ASTM F3125, and the EN 10204 3.1 report should be tied to the same heat numbers.</p><p>At receipt, the buyer checks carton integrity, thread condition, coating damage and the correspondence between labels, packing list and test reports. Kits with broken seals or unmatched markings are quarantined for written clarification before issue to the site.</p>",
+        "zh": "<p>螺栓、螺母与垫圈应按装配标记、直径、长度与批号成套供货，不同夹紧长度的箱体明确分开。箱标与装箱单应重复注明所引标准，如 EN 14399 或 ASTM F3125，EN 10204 3.1 报告须对应同一批炉号。</p><p>收货时核对箱体完整性、螺纹状态、镀层损伤，以及标签、装箱单与试验报告的一致性。封条破损或标记不配套的成套件先隔离，待书面澄清后再发往工地。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
