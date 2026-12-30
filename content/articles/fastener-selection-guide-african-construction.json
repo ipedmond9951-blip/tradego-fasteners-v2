@@ -247,6 +247,120 @@
       }
     },
     {
+      "id": "substrate-and-anchor-capacity-check",
+      "heading": {
+        "en": "How does the substrate control anchor and fastener selection?",
+        "zh": "基材性能如何决定锚栓与紧固件选型",
+        "es": "¿Cómo condiciona el sustrato la elección de anclajes y fijadores?",
+        "fr": "Comment le substrat détermine-t-il le choix des ancrages et fixations ?",
+        "pt": "Como o substrato controla a escolha de âncoras e fixadores?",
+        "ar": "كيف تتحكم مادة الأساس في اختيار المراسي والمثبتات؟",
+        "ru": "Как материал основания определяет выбор анкеров и крепежа?",
+        "ja": "下地材質はアンカー・締結部品の選定をどう左右するか",
+        "de": "Wie bestimmt der Untergrund die Wahl von Ankern und Befestigungsmitteln?",
+        "hi": "आधार सामग्री एंकर और फास्टनर चयन को कैसे नियंत्रित करती है?"
+      },
+      "body": {
+        "en": "<p>A fastener is only as good as the material holding it. Concrete strength, whether the element is solid or hollow, brick or block type, timber species and moisture content, and steel plate thickness all dictate the fixing principle. A torque value or an anchor catalogue capacity measured in one substrate cannot be transferred to another without recalculation.</p><p>Check embedment depth, edge distance and spacing against the actual member dimensions before ordering. Hollow masonry and thin-walled block need an expansion mechanism or sleeve suited to the cavity, while cracked or lightly reinforced concrete may require a different anchor family. In timber, shank geometry and pre-drilling affect splitting and withdrawal resistance more than coating does.</p>",
+        "zh": "<p>紧固效果取决于握持它的基材。混凝土强度、构件是实心还是空心、砖或砌块类型、木材树种与含水率以及钢板厚度，都会决定应采用何种固定原理。在某一基材上测得的扭矩或锚栓承载力，未经重新计算不能套用到另一种基材。</p><p>下单前应按构件实际尺寸核对埋深、边距与间距。空心砌体与薄壁砌块需要适配空腔的膨胀或套筒机构，开裂或配筋较少的混凝土可能要求另一类锚栓。木结构中，杆部形状与预钻孔对劈裂及抗拔的影响大于镀层差异。</p>"
+      }
+    },
+    {
+      "id": "wind-load-and-roof-fixing-pattern",
+      "heading": {
+        "en": "How do wind zones change roof fastener spacing and selection?",
+        "zh": "风压分区如何改变屋面紧固件间距与选型",
+        "es": "¿Cómo modifican las zonas de viento el espaciado y la selección de fijadores de cubierta?",
+        "fr": "Comment les zones de vent modifient-elles l'espacement et le choix des fixations de toiture ?",
+        "pt": "Como as zonas de vento alteram o espaçamento e a escolha dos fixadores de cobertura?",
+        "ar": "كيف تغير مناطق الرياح تباعد واختيار مثبتات الأسقف؟",
+        "ru": "Как ветровые зоны меняют шаг крепления и выбор кровельных крепежей?",
+        "ja": "風圧帯によって屋根締結部品のピッチと選定はどう変わるか",
+        "de": "Wie beeinflussen Windzonen Abstand und Auswahl von Dachbefestigungen?",
+        "hi": "पवन क्षेत्र छत फास्टनर की दूरी और चयन को कैसे बदलते हैं?"
+      },
+      "body": {
+        "en": "<p>Roof uplift is not uniform across a sheet. Corners, eaves, ridges and end laps experience higher local suction than the field area, so the fixing schedule typically calls for closer spacing in those zones. The pattern must be read from the project wind-load calculation and roof layout, not copied from a generic catalogue table.</p><p>Each fixing has to match both the sheet profile and the purlin beneath it. Select the drill point and screw diameter for the steel thickness, confirm the length reaches the required penetration through the profile into the purlin, and use a sealing washer sized for the rib crest or pan position. A screw that stops at the sheet or bottoms out in a shallow purlin loses pull-out capacity.</p>",
+        "zh": "<p>屋面板受到的风吸力并非均匀分布。檐角、檐口、屋脊与端部搭接处的局部吸力通常高于中部区域，因此这些部位的固定间距须按风荷载计算加密，不能照抄通用目录表。</p><p>每颗固定件须同时匹配板型与下方檩条。应按钢板厚度选择钻尾与螺钉直径，确认钉长穿过板型后在檩条中达到规定贯入深度，并选用与肋顶或板谷位置相适配的密封垫圈。螺钉停在板面或顶到浅檩条底面，都会使抗拔能力大幅下降。</p>"
+      }
+    },
+    {
+      "id": "thread-engagement-and-grip-length",
+      "heading": {
+        "en": "How do you calculate bolt length, grip and thread engagement?",
+        "zh": "如何计算螺栓长度、夹紧厚度与螺纹啮合长度",
+        "es": "¿Cómo calcular la longitud del perno, el espesor sujeto y el enganche de rosca?",
+        "fr": "Comment calculer la longueur d'une vis, l'épaisseur à serrer et l'engagement du filet ?",
+        "pt": "Como calcular o comprimento do parafuso, a espessura de aperto e o engajamento da rosca?",
+        "ar": "كيف تحسب طول البرغي وسماكة الجزء المشدود وتداخل الخيط؟",
+        "ru": "Как рассчитать длину болта, толщину пакета и длину зацепления резьбы?",
+        "ja": "ボルト長・つかみ厚・ねじ係合長をどう算出するか",
+        "de": "Wie berechnet man Schraubenlänge, Klemmdicke und Gewinde-Eingriffslänge?",
+        "hi": "बोल्ट लंबाई, ग्रिप मोटाई और थ्रेड एंगेजमेंट की गणना कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Bolt length is the sum of the grip thickness, washers, nut height and the required projection beyond the nut, normally a few visible threads after full engagement. Undersizing leaves the nut partly engaged; oversizing puts unused thread into the shear plane or risks bottoming before clamping the joint. Count every coating, shim and sealing layer in the grip stack.</p><p>In structural steel, prefer a partially threaded bolt such as DIN 931 / ISO 4014 when the unthreaded shank can span the shear plane, so that shear is carried by the shank rather than the reduced thread root. For connections where full threading is required, verify the engagement length against the nut and the applicable property class under ISO 898-1.</p>",
+        "zh": "<p>螺栓长度等于夹紧厚度、垫圈、螺母高度以及螺母外露出牙数之和，通常以完全啮合后露出数牙为宜。长度不足会使螺母啮合不完整；过长则让多余螺纹进入剪切面，或在夹紧前顶死。夹紧总厚中应计入所有涂层、垫片与密封层。</p><p>钢结构中，当光杆可覆盖剪切面时，宜优先采用 DIN 931 / ISO 4014 等部分螺纹螺栓，使剪力由光杆而非削弱的螺纹牙底承担。若连接必须全螺纹，则应按 ISO 898-1 对应性能等级核对螺母与啮合长度。</p>"
+      }
+    },
+    {
+      "id": "metric-and-inch-series-segregation",
+      "heading": {
+        "en": "How do you avoid metric and inch fastener mix-ups on site?",
+        "zh": "现场如何避免公制与英制紧固件混用",
+        "es": "¿Cómo evitar mezclar fijadores métricos y en pulgadas en obra?",
+        "fr": "Comment éviter les confusions entre fixations métriques et en pouces sur chantier ?",
+        "pt": "Como evitar a mistura de fixadores métricos e em polegadas na obra?",
+        "ar": "كيف تتجنب خلط المثبتات المترية والبوصية في الموقع؟",
+        "ru": "Как исключить смешение метрического и дюймового крепежа на площадке?",
+        "ja": "現場でメートルねじとインチねじの混用をどう防ぐか",
+        "de": "Wie vermeidet man Verwechslungen zwischen metrischem und Zoll-Gewinde auf der Baustelle?",
+        "hi": "साइट पर मेट्रिक और इंच फास्टनर के मिश्रण से कैसे बचें?"
+      },
+      "body": {
+        "en": "<p>Projects that combine local construction with imported machinery often hold both metric and inch-series fasteners. Several nominal sizes look nearly identical to the eye, and a bolt that starts by hand into the wrong thread may still cross-thread far enough to appear seated. The result is stripped threads, lost preload or a joint that fails under load.</p><p>Segregate the two series physically in labelled bins and keep drawing references on the bin label rather than only the diameter. Verify suspect parts with the correct pitch gauge or thread gauge before issue, and do not use a thread-cutting tap to force a mismatched fastener into an existing hole.</p>",
+        "zh": "<p>本地土建与进口设备并行的项目，往往同时库存公制与英制紧固件。若干公称尺寸外观极为接近，规格不符的螺栓用手拧入时也可能错扣一段而看似已上紧，最终导致滑牙、预紧力丧失或承载失效。</p><p>两种系列应在标识清晰的料箱中分区存放，标签上写明图纸引用编号而非仅写直径。发料前对存疑零件用螺距规或螺纹通止规确认，不得用丝锥强行修整不匹配的现有孔。</p>"
+      }
+    },
+    {
+      "id": "standard-equivalence-and-document-control",
+      "heading": {
+        "en": "How do you write and verify standard equivalence on an African project?",
+        "zh": "非洲项目中如何书写并核验标准等效性",
+        "es": "¿Cómo redactar y verificar la equivalencia de normas en un proyecto africano?",
+        "fr": "Comment rédiger et vérifier l'équivalence des normes sur un projet africain ?",
+        "pt": "Como redigir e verificar a equivalência de normas num projeto africano?",
+        "ar": "كيف تكتب وتتحقق من تكافؤ المعايير في مشروع أفريقي؟",
+        "ru": "Как сформулировать и проверить эквивалентность стандартов в африканском проекте?",
+        "ja": "アフリカ案件で規格の同等性をどう記載・検証するか",
+        "de": "Wie formuliert und prüft man die Gleichwertigkeit von Normen in einem afrikanischen Projekt?",
+        "hi": "अफ़्रीकी परियोजना में मानक समतुल्यता कैसे लिखें और सत्यापित करें?"
+      },
+      "body": {
+        "en": "<p>A standard cited on a drawing is only useful when the purchased product can be matched to it line by line. Write the full designation—standard number, part number, property class, thread tolerance and finish—rather than a family name such as DIN or ANSI. Equivalence between DIN, ISO, ANSI and local project standards is not automatic, because dimensions, head geometry and mechanical classes can differ even at the same nominal diameter.</p><p>Before placing an order, confirm which standard the supplier will reference on the delivery documents and request a sample test report or mill report showing actual measured values for that product family. Compare head marking, dimensions and mechanical requirements against the drawing, and record any approved substitution in writing with the engineer's sign-off.</p>",
+        "zh": "<p>图纸引用的标准只有与所购产品逐项对应才有意义。询价与订单应写全标准号、零件号、性能等级、螺纹公差和表面处理，而不只写 DIN 或 ANSI 这类系列名称。DIN、ISO、ANSI 与项目所在国标准之间并非天然等效：即使公称直径相同，头部几何尺寸、螺纹与力学性能等级也可能不同。</p><p>下单前确认供应商将在交付文件上引用哪一项标准，并要求提供该产品系列的实际实测报告或钢厂报告。对照图纸核对头部标记、外形尺寸与力学指标，任何经批准的替代均须形成书面记录并经设计或工程负责人签认。</p>"
+      }
+    },
+    {
+      "id": "storage-and-site-handling-control",
+      "heading": {
+        "en": "What storage controls prevent corrosion before fasteners are installed?",
+        "zh": "安装前哪些储存措施可防止紧固件锈蚀",
+        "es": "¿Qué controles de almacenamiento evitan la corrosión antes de instalar los fijadores?",
+        "fr": "Quels contrôles de stockage évitent la corrosion avant la pose des fixations ?",
+        "pt": "Quais controles de armazenamento evitam a corrosão antes da instalação dos fixadores?",
+        "ar": "ما ضوابط التخزين التي تمنع التآكل قبل تركيب المثبتات؟",
+        "ru": "Какие правила хранения предотвращают коррозию крепежа до монтажа?",
+        "ja": "施工前の締結部品の腐食を防ぐ保管管理とは？",
+        "de": "Welche Lagerungsmaßnahmen verhindern Korrosion vor dem Einbau der Befestigungsmittel?",
+        "hi": "स्थापना से पहले जंग रोकने के लिए भंडारण नियंत्रण क्या हैं?"
+      },
+      "body": {
+        "en": "<p>Fasteners often corrode before they ever reach a joint. Condensation in unventilated containers, damp site floors, damaged cartons and open bags exposing zinc-plated or carbon steel parts to rain all create storage corrosion that no coating specification anticipated. Keep material in original labelled packaging on pallets off the ground under cover, with airflow and protection from direct weather.</p><p>Maintain lot identity through the whole chain: grade, finish, heat or batch number and standard reference must stay with the carton. Use first-in-first-out issue so older stock is consumed first, and never decant different lots or finishes into a single open bin where traceability is lost and coatings can be abraded against each other.</p>",
+        "zh": "<p>紧固件常常在进入接头之前就已锈蚀。不通风容器内结露、潮湿地面、破损纸箱以及敞口袋让电镀或碳钢件淋雨，都会造成镀层规格未能预设的储存腐蚀。应保留带标签的原包装，垫高离地、遮盖存放，并保持通风与防雨。</p><p>全流程保持批次身份：等级、表面处理、炉批或批号及标准代号须随箱流转。执行先进先出，避免不同批次或镀层倒入同一敞口料箱，否则既丧失可追溯性，零件之间还会相互磨伤镀层。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

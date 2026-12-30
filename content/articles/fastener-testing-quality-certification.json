@@ -206,6 +206,120 @@
       }
     },
     {
+      "id": "who-issues-which-document",
+      "heading": {
+        "en": "Who issues mill reports, test reports and inspection documents?",
+        "zh": "钢厂报告、试验报告与检验文件分别由谁签发",
+        "es": "¿Quién emite los informes de acería, de ensayos y de inspección?",
+        "fr": "Qui délivre les certificats d'aciérie, les rapports d'essais et les documents d'inspection ?",
+        "pt": "Quem emite relatórios da usina, de ensaios e de inspeção?",
+        "ar": "من يُصدر تقارير المصنع وتقارير الفحص ووثائق التفتيش؟",
+        "ru": "Кто выдает сертификаты завода, протоколы испытаний и документы инспекции?",
+        "ja": "ミル証明書・試験報告書・検査書類は誰が発行するか",
+        "de": "Wer stellt Werkszeugnisse, Prüfberichte und Inspektionsdokumente aus?",
+        "hi": "मिल रिपोर्ट, परीक्षण रिपोर्ट और निरीक्षण दस्तावेज़ कौन जारी करता है?"
+      },
+      "body": {
+        "en": "<p>Buyers often ask for a single document when they actually need three distinct ones. A mill certificate under EN 10204 is issued by the steel producer for a specific melted heat and states chemical composition and, depending on the document type 2.2 or 3.1, mechanical results. It describes the steel, not the finished bolt after heading, heat treatment and coating.</p><p>A manufacturer's test report is issued by the fastener producer for a defined lot and covers finished-part checks such as hardness, tensile or proof load, thread gauge and coating thickness. An independent laboratory report is issued by a test lab accredited for the relevant method, for example under ISO/IEC 17025, while an inspection body working to ISO/IEC 17020 witnesses sampling and verifies documents against the actual packed goods.</p>",
+        "zh": "<p>买方常只笼统索要一份文件，实际需要的是三类不同资料。按 EN 10204 签发的钢厂证书由炼钢厂家针对特定炉次出具，载明化学成分，并依 2.2 或 3.1 类型给出力学性能结果；它描述的是钢材本身，而非经过镦锻、热处理和镀覆后的成品螺栓。</p><p>制造厂试验报告由紧固件生产方针对确定批次出具，覆盖成品硬度、拉伸或保证载荷、螺纹量规与镀层厚度等项目。独立实验室报告由具备相应方法认可资质的实验室签发（如依据 ISO/IEC 17025）；按 ISO/IEC 17020 工作的检验机构则负责见证取样，并核对文件与实际包装货物是否一致。</p>"
+      }
+    },
+    {
+      "id": "writing-test-clauses-into-the-contract",
+      "heading": {
+        "en": "How should test and inspection requirements be written into a purchase contract?",
+        "zh": "采购合同中应如何写明检验与试验条款",
+        "es": "¿Cómo redactar los requisitos de ensayo e inspección en un contrato de compra?",
+        "fr": "Comment rédiger les exigences d'essai et d'inspection dans un contrat d'achat ?",
+        "pt": "Como redigir requisitos de ensaio e inspeção num contrato de compra?",
+        "ar": "كيف تُكتب متطلبات الفحص والاختبار في عقد الشراء؟",
+        "ru": "Как сформулировать требования к испытаниям и контролю в договоре поставки?",
+        "ja": "購買契約に試験・検査要求をどう記載するか",
+        "de": "Wie werden Prüf- und Inspektionsanforderungen im Kaufvertrag formuliert?",
+        "hi": "खरीद अनुबंध में परीक्षण और निरीक्षण की शर्तें कैसे लिखें?"
+      },
+      "body": {
+        "en": "<p>Vague wording such as provide quality certificate creates dispute because it does not say what is tested, by whom, on which sample or against which limit. A workable clause states the product standard and property class, the required document set per lot, the inspection standard and sampling plan—ISO 3269 is the acceptance inspection standard for fasteners—and the exact acceptance criteria for each characteristic.</p><p>Specify separately for mechanical properties, dimensions and threads, coating, marking and packing. For each, state the method reference and whether verification is by 100% screening, lot sampling or witness testing. Define what happens when a sample fails: retest rules, rejection of the lot, and whether the supplier may rework and resubmit under the same lot identity.</p>",
+        "zh": "<p>「提供质量证书」这类含糊措辞容易引发争议，因为它没有说明测什么、由谁测、取哪个样、按什么限值判定。可执行的条款应写明产品标准与性能等级、每批须交付的文件清单、检验标准与抽样方案（紧固件验收检验对应 ISO 3269），以及各特性的明确验收判据。</p><p>力学性能、尺寸与螺纹、镀层、标记与包装应分项规定，逐项写明方法依据，并明确采用全检、批次抽样还是见证试验。同时约定抽样不合格时的处理：复验规则、整批拒收条件，以及供应商可否返工后以原批号重新报验。</p>"
+      }
+    },
+    {
+      "id": "sampling-plans-and-lot-definition",
+      "heading": {
+        "en": "How are a lot and its inspection sample defined for fasteners?",
+        "zh": "紧固件的批次与检验样本如何界定",
+        "es": "¿Cómo se definen el lote y la muestra de inspección de fijadores?",
+        "fr": "Comment définir un lot et son échantillon d'inspection pour les fixations ?",
+        "pt": "Como definir um lote e a amostra de inspeção de fixadores?",
+        "ar": "كيف تُعرَّف الدفعة وعيّنة الفحص للمثبتات؟",
+        "ru": "Как определяют партию и объем выборки для контроля крепежа?",
+        "ja": "締結部品のロットと抜取検査サンプルはどう定義するか",
+        "de": "Wie werden Charge und Stichprobe bei Verbindungsmitteln definiert?",
+        "hi": "फास्टनर के बैच और निरीक्षण नमूने को कैसे परिभाषित करें?"
+      },
+      "body": {
+        "en": "<p>A lot is not simply everything on one pallet. For meaningful sampling, define it as fasteners of the same designation, property class, heat or heat group, production route and surface treatment, produced under consistent conditions. Mixing two heats or two coating batches under one lot number destroys the link between a test result and the parts it represents.</p><p>ISO 3269 provides acceptance inspection procedures for fasteners, including sample size and acceptance numbers based on the inspection characteristic and agreed inspection level. Destructive tests such as tensile or wedge tensile consume sample parts and must be balanced against non-destructive checks such as hardness, dimensions and thread gauging, with the sampling basis agreed before production starts.</p>",
+        "zh": "<p>批次不是简单等于一个托盘上的全部货物。为使抽样有意义，应将其界定为同一规格、同一性能等级、同一炉号或炉号组、同一生产工艺路线与表面处理、且在稳定条件下生产的紧固件。把两个炉号或两个镀覆批次混编为一个批号，会切断试验结果与其所代表零件之间的对应关系。</p><p>ISO 3269 给出了紧固件验收检验程序，依据检验特性与约定检验水平确定样本量和接收数。拉伸或楔形拉伸等破坏性试验会消耗样品，需与硬度、尺寸、螺纹量规等非破坏性检查统筹安排，抽样依据应在生产前约定。</p>"
+      }
+    },
+    {
+      "id": "coating-verification-test-items",
+      "heading": {
+        "en": "Which test items verify a coating beyond visual inspection?",
+        "zh": "除外观检查外，哪些试验项目可验证镀层质量",
+        "es": "¿Qué ensayos verifican un recubrimiento además de la inspección visual?",
+        "fr": "Quels essais vérifient un revêtement au-delà de l'inspection visuelle ?",
+        "pt": "Quais ensaios verificam um revestimento além da inspeção visual?",
+        "ar": "ما بنود الاختبار التي تتحقق من الطلاء غير الفحص البصري؟",
+        "ru": "Какие испытания подтверждают качество покрытия помимо визуального осмотра?",
+        "ja": "外観検査以外に皮膜品質を検証する試験項目は？",
+        "de": "Welche Prüfungen belegen eine Beschichtung über die Sichtprüfung hinaus?",
+        "hi": "दृश्य निरीक्षण के अलावा कोटिंग किस परीक्षण से सत्यापित होती है?"
+      },
+      "body": {
+        "en": "<p>Visual inspection finds bare spots, lumps and peeling, but it cannot establish whether the coating will protect the part in service. Local thickness is the primary quantitative check, measured against the governing standard such as ISO 1461 for hot-dip galvanising, ISO 10684 for galvanised fasteners or ISO 4042 for electroplated threads, with the minimum local value recorded rather than only an average.</p><p>Adhesion is tested by cross-cut or pull-off methods such as ISO 2409 or ISO 16276 where an organic coating is present. Corrosion resistance is screened by neutral salt spray to ASTM B117 or ISO 9227 with a defined endpoint, and where cyclic wet-dry exposure governs, a cyclic test such as ISO 11997-1 gives a more informative comparison. For high-strength electroplated parts, hydrogen embrittlement testing such as ISO 15330 addresses the delayed-fracture risk.</p>",
+        "zh": "<p>外观检查可发现漏镀、锌瘤与起皮，却无法证明镀层在使用中能否提供保护。局部厚度是首要定量指标，应按适用标准（如热浸镀锌 ISO 1461、镀锌紧固件 ISO 10684、电镀螺纹 ISO 4042）测量并记录局部最小值，而非仅报平均值。</p><p>带有机涂层时可依 ISO 2409 划格法或 ISO 16276 拉开法检验附着力；耐蚀性按 ASTM B117 或 ISO 9227 中性盐雾并规定终点进行筛查，若干湿循环工况更为关键，则 ISO 11997-1 循环试验更具比较意义。高强度电镀件还应按 ISO 15330 等方法做氢脆试验，以控制延迟断裂风险。</p>"
+      }
+    },
+    {
+      "id": "traceability-from-heat-to-carton",
+      "heading": {
+        "en": "How do you trace a delivered carton back to its steel heat and coating batch?",
+        "zh": "如何把交付纸箱追溯至钢炉号与镀覆批次",
+        "es": "¿Cómo rastrear una caja entregada hasta su colada de acero y lote de recubrimiento?",
+        "fr": "Comment tracer un carton livré jusqu'à sa coulée d'acier et son lot de revêtement ?",
+        "pt": "Como rastrear uma caixa entregue até a corrida de aço e o lote de revestimento?",
+        "ar": "كيف تُتتبع العبوة المسلّمة إلى دفعة الصلب ودفعة الطلاء؟",
+        "ru": "Как проследить поставленную коробку до плавки стали и партии покрытия?",
+        "ja": "納品ケースから鋼材ヒート番号・めっきロットまでどう追跡するか",
+        "de": "Wie lässt sich eine gelieferte Kiste bis zur Stahlschmelze und Beschichtungscharge zurückverfolgen?",
+        "hi": "डिलीवर किए गए डिब्बे को स्टील हीट और कोटिंग बैच तक कैसे ट्रेस करें?"
+      },
+      "body": {
+        "en": "<p>Traceability is a chain of identifiers across several operations: steel heat number, wire rod or coil lot, heading and threading batch, heat-treatment batch, coating batch and finally the packed carton. A break at any step means a later corrosion or fracture complaint cannot be tied to the material and process that produced the failing parts.</p><p>Require the heat or lot number to appear on the mill report, the production traveller and the carton label, and reconcile the numbers against the packing list at delivery. Where one carton contains material from more than one heat or coating batch, the carton label should identify each sub-lot and quantity rather than hide the split behind a single number.</p>",
+        "zh": "<p>可追溯性是由若干工序中的标识串成的链条：钢炉号、盘条或钢卷批号、镦锻与螺纹加工批、热处理批、镀覆批，直至最终装箱。任一环节断裂，日后出现腐蚀或断裂投诉时，都无法对应到制造该批零件的材料与工艺。</p><p>要求炉号或批号同时出现在钢厂报告、生产流转卡与纸箱标签上，交货时与装箱单逐一核对。若同一箱内包含多个炉号或镀覆批次，标签应分别注明各子批及其数量，不得用一个编号掩盖混装。</p>"
+      }
+    },
+    {
+      "id": "incoming-inspection-checklist",
+      "heading": {
+        "en": "What should a buyer check at incoming inspection of a fastener lot?",
+        "zh": "买方对紧固件批次进行来料检验时应检查哪些项目",
+        "es": "¿Qué comprobar en la inspección de recepción de un lote de fijadores?",
+        "fr": "Que contrôler à la réception d'un lot de fixations ?",
+        "pt": "O que verificar na inspeção de recebimento de um lote de fixadores?",
+        "ar": "ما الذي يتحقق منه المشتري عند فحص استلام دفعة المثبتات؟",
+        "ru": "Что проверять при входном контроле партии крепежа?",
+        "ja": "締結部品ロットの受入検査で何を確認すべきか",
+        "de": "Was sollte der Käufer bei der Wareneingangsprüfung einer Schraubencharge prüfen?",
+        "hi": "फास्टनर बैच के इनकमिंग निरीक्षण में क्या जाँचें?"
+      },
+      "body": {
+        "en": "<p>Start with documents before opening cartons: confirm that the report set matches the purchase order, the standard and property class are stated in full, and the heat or lot number on the certificate appears on the packing list. A document mismatch is a hold point, not a clerical detail to correct later.</p><p>Then verify physical characteristics on a defined sample: head marking, nominal diameter and length, thread gauge to the applicable tolerance such as ISO 965-2, hardness spot check, coating appearance and local thickness, and the presence and condition of any sealing washer or locking insert. Check packing for mixed lots, moisture and abrasion damage from transit.</p>",
+        "zh": "<p>开箱前先核对文件：确认报告清单与采购订单一致，标准号与性能等级书写完整，证书上的炉号或批号与装箱单相符。文件不一致属于暂停放行点，不能当作日后补正的文字差错。</p><p>随后按规定样本核查实物：头部标记、公称直径与长度、按 ISO 965-2 等适用公差进行的螺纹量规检查、硬度抽检、镀层外观与局部厚度，以及密封垫圈或锁紧嵌件是否齐全完好。同时检查包装是否存在混批、受潮或运输磨伤。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

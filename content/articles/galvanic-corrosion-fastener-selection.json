@@ -245,6 +245,120 @@
       }
     },
     {
+      "id": "area-ratio-and-current-density",
+      "heading": {
+        "en": "Why does the anode-to-cathode area ratio control galvanic attack rate?",
+        "zh": "为什么阳极与阴极面积比决定电偶腐蚀速率",
+        "es": "¿Por qué la relación de áreas ánodo-cátodo controla la velocidad de corrosión galvánica?",
+        "fr": "Pourquoi le rapport de surface anode-cathode détermine-t-il la vitesse de corrosion galvanique ?",
+        "pt": "Por que a relação de área ânodo-cátodo controla a taxa de corrosão galvânica?",
+        "ar": "لماذا تتحكم نسبة مساحة الأنود إلى الكاثود في معدل التآكل الجلفاني؟",
+        "ru": "Почему соотношение площадей анода и катода определяет скорость гальванической коррозии?",
+        "ja": "なぜアノード／カソード面積比がガルバニック腐食速度を支配するのか",
+        "de": "Warum bestimmt das Flächenverhältnis von Anode zu Kathode die galvanische Korrosionsrate?",
+        "hi": "एनोड-कैथोड क्षेत्रफल अनुपात गैल्वेनिक संक्षारण दर को कैसे नियंत्रित करता है?"
+      },
+      "body": {
+        "en": "<p>The anodic index tells you which metal corrodes, but the area ratio tells you how fast. Corrosion current generated at the cathode must be consumed at the anode, so a small anodic fastener coupled to a large cathodic plate concentrates that current on a small metal area and penetrates rapidly. Reversing the pair—a large anode against a small cathode—spreads the same reaction over a much larger area.</p><p>This is why a small carbon steel or zinc-plated screw in a large stainless or aluminium panel is a severe case, even when the same two metals in similar area proportions would be tolerable. Coating damage adds a hidden area effect: a pinhole in a painted cathode exposes a tiny steel patch surrounded by a large coated surface, creating a local small-anode cell at the holiday.</p>",
+        "zh": "<p>阳极指数说明哪种金属会腐蚀，而面积比决定腐蚀有多快。阴极表面产生的腐蚀电流必须在阳极被消耗：小面积阳极紧固件与大面积阴极板相连时，电流集中在很小的金属面上，穿孔速度很快；若面积关系反过来，同样的反应会分散到更大的阳极区域。</p><p>这正是小规格碳钢或电镀螺钉配大面积不锈钢、铝板属于严苛工况的原因，即便同样两种金属在面积相近时风险尚可接受。涂层破损还会带来隐蔽的面积效应：涂装阴极上的针孔暴露出一小块钢，周围却是大片涂层表面，在破损点形成局部小阳极电池。</p>"
+      }
+    },
+    {
+      "id": "electrolyte-conductivity-and-wetting",
+      "heading": {
+        "en": "How do electrolyte conductivity and wet-dry cycling change galvanic risk?",
+        "zh": "电解质电导率与干湿循环如何改变电偶腐蚀风险",
+        "es": "¿Cómo modifican la conductividad del electrolito y los ciclos húmedo-seco el riesgo galvánico?",
+        "fr": "Comment la conductivité de l'électrolyte et les cycles humide-sec modifient-ils le risque galvanique ?",
+        "pt": "Como a condutividade do eletrólito e os ciclos de umidade-seca alteram o risco galvânico?",
+        "ar": "كيف تغيّر موصلية المحلول الكهربائي ودورات الترطيب والجفاف خطر التآكل الجلفاني؟",
+        "ru": "Как проводимость электролита и циклы увлажнения-высыхания меняют риск гальванической коррозии?",
+        "ja": "電解質の導電率と乾湿繰り返しはガルバニックリスクをどう変えるか",
+        "de": "Wie verändern Leitfähigkeit des Elektrolyten und Bewitterungswechsel das galvanische Risiko?",
+        "hi": "इलेक्ट्रोलाइट चालकता और गीला-सूखा चक्र गैल्वेनिक जोखिम को कैसे बदलते हैं?"
+      },
+      "body": {
+        "en": "<p>Galvanic corrosion needs a continuous electrolyte between the two metals. Pure condensed water is a weak conductor, but dissolved chlorides from coastal salt, sulphates from mining drainage, and industrial pollutants sharply increase conductivity and break down passive films. The same metal pair that is harmless in a dry interior can corrode quickly when that joint stays damp.</p><p>Wet-dry cycling often accelerates attack more than continuous immersion. Evaporation concentrates salts in the crevice, draws fresh electrolyte in by capillary action, and replenishes oxygen during the dry phase. Details that trap water—horizontal ledges, unsealed lap joints, insulation pockets and blind holes—therefore deserve more attention than the anodic index alone suggests.</p>",
+        "zh": "<p>电偶腐蚀需要两金属之间存在连续电解质。纯净冷凝水导电能力弱，但沿海盐分带来的氯离子、矿区排水中的硫酸盐以及工业污染物会显著提高电导率并破坏钝化膜。在干燥室内无害的同种金属组合，一旦接头长期潮湿便可能迅速腐蚀。</p><p>干湿交替往往比持续浸没更具加速作用。蒸发使缝隙内盐分浓缩，毛细作用又吸入新的电解质，干燥阶段则补充氧气。因此积水构造——水平凸台、未密封搭接、保温层夹缝与盲孔——比单看阳极指数更值得关注。</p>"
+      }
+    },
+    {
+      "id": "coated-fastener-coupling-behavior",
+      "heading": {
+        "en": "How does a coating change galvanic behaviour at a mixed-metal joint?",
+        "zh": "镀层如何改变异种金属接头的电偶腐蚀行为",
+        "es": "¿Cómo modifica un recubrimiento el comportamiento galvánico en una unión de metales distintos?",
+        "fr": "Comment un revêtement modifie-t-il le comportement galvanique d'un assemblage de métaux différents ?",
+        "pt": "Como um revestimento altera o comportamento galvânico numa junta de metais diferentes?",
+        "ar": "كيف يغيّر الطلاء السلوك الجلفاني في وصلة تجمع معادن مختلفة؟",
+        "ru": "Как покрытие меняет гальваническое поведение в соединении разных металлов?",
+        "ja": "異種金属継手でコーティングはガルバニック挙動をどう変えるか",
+        "de": "Wie verändert eine Beschichtung das galvanische Verhalten an einer Mixed-Metal-Verbindung?",
+        "hi": "मिश्रित धातु जोड़ में कोटिंग गैल्वेनिक व्यवहार को कैसे बदलती है?"
+      },
+      "body": {
+        "en": "<p>A coating is a barrier, not an insulating guarantee. Zinc on carbon steel is more active than both steel and aluminium, so an intact zinc layer sacrifices itself preferentially and protects the substrate even if scratched; once the zinc is consumed locally, the exposed steel becomes the anode. Zinc-flake layers behave similarly but with different thickness and cementation, so their protection should be assessed from the specified coating data rather than assumed equal to hot-dip galvanising.</p><p>Stainless steel and nickel coatings sit on the cathodic side of carbon steel and aluminium. If such a coating has a holiday or a worn edge, the exposed substrate becomes a small anode coupled to a large noble coated area, concentrating attack at the defect. A painted head with an uncoated thread creates the same mismatch inside one fastener.</p>",
+        "zh": "<p>镀层是屏障，但不等于可靠绝缘。碳钢表面的锌比钢和铝都更活泼，完好的锌层会优先牺牲以保护基体，即使局部划伤仍有保护作用；一旦局部锌耗尽，露出的钢便转为阳极。锌片涂层机理类似，但厚度与结合形式不同，应按规定的涂层数据评估，不能简单等同于热浸镀锌。</p><p>不锈钢与镍镀层位于碳钢、铝的阴极侧。这类镀层若有针孔或边缘磨损，裸露基材会成为与大面积贵金属涂层相连的小阳极，腐蚀集中于缺陷处。仅头部涂装而螺纹裸露，也会在同一颗紧固件内部形成同样的面积失配。</p>"
+      }
+    },
+    {
+      "id": "isolation-hardware-selection",
+      "heading": {
+        "en": "What should you check when choosing electrical isolation washers and sleeves?",
+        "zh": "选用绝缘垫圈与套管时应核对哪些性能",
+        "es": "¿Qué verificar al elegir arandelas y manguitos de aislamiento eléctrico?",
+        "fr": "Que vérifier lors du choix de rondelles et manchons d'isolation électrique ?",
+        "pt": "O que verificar ao escolher arruelas e manguitos de isolamento elétrico?",
+        "ar": "ما الذي يجب التحقق منه عند اختيار غسالات وأكمام العزل الكهربائي؟",
+        "ru": "Что проверять при выборе изолирующих шайб и втулок?",
+        "ja": "絶縁ワッシャー・スリーブの選定で確認すべき項目は？",
+        "de": "Was ist bei der Auswahl isolierender Unterlegscheiben und Hülsen zu prüfen?",
+        "hi": "विद्युत इंसुलेटिंग वॉशर और स्लीव चुनते समय क्या जाँचें?"
+      },
+      "body": {
+        "en": "<p>Isolation parts are structural elements of the joint, not incidental accessories. Check dielectric suitability, water absorption, salt and UV resistance, and compression behaviour under the specified preload. Nylon, PTFE and elastomeric washers differ in stiffness and creep; a soft washer that thins over time reduces clamp force and can allow metal contact if the bolt seat sinks through it.</p><p>Size the washer to cover the full bearing face under the head and nut, and match any sleeve to both the hole diameter and the shank diameter so the shank cannot touch the parent metal. A sleeve that is too short leaves an exposed metallic ring at the hole edge; a washer with an oversized bore may not centre the bolt and can permit side contact.</p>",
+        "zh": "<p>绝缘件是接头的结构组成部分，而非附带小件。应核对介电适用性、吸水率、耐盐耐紫外性能以及规定预紧力下的压缩行为。尼龙、PTFE 与弹性体垫圈在刚度和蠕变上差异明显：过软的垫圈随时间减薄会削弱夹紧力，螺栓支承面甚至可能压穿而使金属接触。</p><p>垫圈外径应覆盖头部与螺母下的完整承压面，套管内径与外径须同时匹配杆径与孔径，避免杆部碰触母材。套管过短会在孔边留下金属接触环；垫圈内孔过大则难以对中，也可能产生侧向接触。</p>"
+      }
+    },
+    {
+      "id": "joint-schedule-and-assembly-sequence",
+      "heading": {
+        "en": "How do you record and assemble isolated joints so isolation is not lost?",
+        "zh": "如何通过接头表与装配顺序确保隔离不失效",
+        "es": "¿Cómo documentar y montar uniones aisladas sin perder la isolación?",
+        "fr": "Comment consigner et monter les assemblages isolés sans perdre l'isolation ?",
+        "pt": "Como registar e montar juntas isoladas sem perder o isolamento?",
+        "ar": "كيف تُسجّل الوصلات المعزولة وتُجمّع لضمان عدم فقدان العزل؟",
+        "ru": "Как учитывать и собирать изолированные соединения так, чтобы изоляция не нарушалась?",
+        "ja": "絶縁継手を記録・組立てして絶縁不良を防ぐには？",
+        "de": "Wie dokumentiert und montiert man isolierte Verbindungen, damit die Trennung erhalten bleibt?",
+        "hi": "अलग-थलग जोड़ों को दस्तावेज़ित और असेंबल कर उम्दा इंसुलेशन कैसे बनाए रखें?"
+      },
+      "body": {
+        "en": "<p>A joint schedule is the practical control document for galvanic risk. For each connection type, list the parent material, fastener material and coating, isolation parts, sealing method and exposure zone. Give the schedule a reference number that appears on the drawing and the picking list, so installation crews assemble the intended stack rather than substituting whatever washer is in the toolbox.</p><p>Assembly order matters as much as part selection. Set the isolation washer and sleeve before offering up the part, keep the shank centred while tightening, and avoid dragging the bolt head across the parent surface, which can scratch coating or displace a thin washer. Touch up cut edges and hole walls after drilling and before final assembly, using a coating compatible with the parent system.</p>",
+        "zh": "<p>接头表是控制电偶腐蚀风险的实用文件。每类连接应列出母材、紧固件材质与镀层、绝缘件、密封方式及暴露分区，并赋予可在图纸和领料单上查到的编号，使安装班组按既定组合装配，而不是随手取用工具箱里的垫圈。</p><p>装配顺序与零件选择同样重要。就位前先放好绝缘垫圈与套管，紧固时保持杆部居中，避免螺栓头在母材表面拖擦而划伤镀层或挤偏薄垫圈。钻孔后、最终装配前应对切边与孔壁做相容补涂。</p>"
+      }
+    },
+    {
+      "id": "cathodic-protection-interaction",
+      "heading": {
+        "en": "How do cathodic protection systems interact with fastener selection?",
+        "zh": "阴极保护系统与紧固件选型如何相互影响",
+        "es": "¿Cómo interactúan los sistemas de protección catódica con la selección de fijadores?",
+        "fr": "Comment les systèmes de protection cathodique interagissent-ils avec le choix des fixations ?",
+        "pt": "Como os sistemas de proteção catódica interagem com a seleção de fixadores?",
+        "ar": "كيف تتفاعل أنظمة الحماية الكاثودية مع اختيار المثبتات؟",
+        "ru": "Как системы катодной защиты влияют на выбор крепежа?",
+        "ja": "防食（カソード保護）システムと締結部品選定の相互影響は？",
+        "de": "Wie wirken kathodische Schutzsysteme auf die Auswahl von Verbindungsmitteln?",
+        "hi": "कैथोडिक सुरक्षा प्रणाली फास्टनर चयन से कैसे जुड़ती है?"
+      },
+      "body": {
+        "en": "<p>On buried pipelines, marine piles and protected steel structures, sacrificial anodes or impressed-current systems shift the whole steel structure cathodic. Fasteners bonded into that structure become part of the protected circuit, which can suppress the galvanic attack that would otherwise occur on a small steel bolt. Protection current must reach the bolt surface, however, and shielded pockets under thick non-conductive washers or inside crevices may receive too little current.</p><p>Over-protection is a separate risk: excessive negative potential can evolve hydrogen at the steel surface, and high-strength fasteners are susceptible to hydrogen embrittlement. Where cathodic protection is specified, the fastener property class, coating and potential limits should be reviewed together with the corrosion engineer, and monitoring points placed so the potential at the joint can be checked.</p>",
+        "zh": "<p>在埋地管道、海上桩基及受保护钢结构中，牺牲阳极或外加电流系统会令整个钢结构转为阴极。与之导通的紧固件随之进入保护回路，原本可能发生在小钢螺栓上的电偶腐蚀因此受到抑制。但保护电流必须能到达螺栓表面：厚绝缘垫圈下方或缝隙内部的屏蔽区域可能电流不足。</p><p>过保护则是另一类风险：电位过负会在钢表面析出氢，而高强度紧固件对氢脆敏感。规定阴极保护时，应把紧固件性能等级、镀层与电位限值交由防腐工程师统一复核，并设置监测点以便检查接头处电位。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
