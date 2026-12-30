@@ -375,6 +375,139 @@
           }
         }
       ]
+    },
+    {
+      "id": "spec-tolerances",
+      "heading": {
+        "en": "Fastener tolerances that Nigerian site engineers actually check",
+        "zh": "尼日利亚现场工程师真正会查的紧固件公差",
+        "es": "Tolerancias que los ingenieros de obra nigerianos realmente verifican",
+        "fr": "Les tolérances que les ingénieurs de chantier nigérians vérifient réellement",
+        "pt": "Tolerâncias que os engenheiros de obra nigerianos realmente verificam",
+        "ar": "التحملات التي يفحصها مهندسو المواقع في نيجيريا فعلياً",
+        "ru": "Допуски, которые реально проверяют инженеры на объектах Нигерии",
+        "ja": "ナイジェリアの現場技術者が実際に確認する公差",
+        "de": "Toleranzen, die nigrische Bauingenieure tatsächlich prüfen",
+        "hi": "नाइजीरियाई साइट इंजीनियर वास्तव में जिन सहनशीलताओं की जाँच करते हैं"
+      },
+      "body": {
+        "en": "<p>On Nigerian projects the inspection happens at the gate, not in a laboratory, so the tolerances that matter are the ones a fitter can measure with a caliper, a tape and a set of thread gauges. Put the standard on the purchase order: <strong>ISO 4014</strong> hex bolts, <strong>ISO 4032</strong> hex nuts, <strong>ISO 4759-1</strong> tolerances, product grade B for ordinary commercial sizes and grade C for hot-forged structural work.</p><p>Thread fit is the first thing that fails a goods-in check. Medium fit 6g/6H per ISO 965-2 is normal for zinc-plated fasteners; galvanized bolts need over-tapped 6AZ nuts per ISO 965-5 and the order must say so, otherwise the storekeeper discovers it on the day the steel erector arrives. Length is measured under the head, thread length follows ISO 4014, and the drawing should fix the minimum protrusion, normally two full threads past the nut.</p><p>Two local realities sharpen this. First, mixed lots are common: a contractor buys 8.8 from one supplier and 4.8 from another, then the two end up in the same connection. Fix the class on every carton label and check the head marking. Second, half the disputes are about what was ordered rather than what was made, so attach a one-page specification sheet to the order and repeat the key dimensions in the offer.</p>",
+        "zh": "<p>在尼日利亚的项目上，检验发生在库房门口而不是实验室，所以真正要紧的公差，是装配工拿卡尺、卷尺和一套螺纹规就能测的那些。采购单上要写死标准：六角螺栓 <strong>ISO 4014</strong>、六角螺母 <strong>ISO 4032</strong>、公差 <strong>ISO 4759-1</strong>，常规商用规格用 B 级，热锻结构件用 C 级。</p><p>入库检验最先卡住的是螺纹配合。镀锌件常规是 ISO 965-2 的 6g/6H 中等配合；热镀锌螺栓必须配按 ISO 965-5 加大内螺纹的 6AZ 螺母，单子上不写清，等钢结构队进场那天仓管才发现拧不进。长度从头部支承面量起，螺纹长度按 ISO 4014，图纸要规定外露扣数，通常螺母外两扣完整螺纹。</p><p>当地有两点会放大问题。一是混批：承包商从一家买 8.8 级、从另一家买 4.8 级，最后装进同一个节点。所以每个箱标都要标等级，到货核头部标记。二是纠纷一半出在“订了什么”而不是“做了什么”，把一页规格书附在采购单上，并在报价里把关键尺寸重述一遍。</p>"
+      }
+    },
+    {
+      "id": "material-grades",
+      "heading": {
+        "en": "Grade selection for Nigerian construction, oil and gas and agro-processing",
+        "zh": "尼日利亚建筑、油气与农产品加工场景的等级选择",
+        "es": "Selección de grado para construcción, petróleo y gas, y agroindustria",
+        "fr": "Choix de nuance pour la construction, le pétrole et l'agro-industrie",
+        "pt": "Seleção de classe para construção, óleo e gás e agroindústria",
+        "ar": "اختيار الدرجة في البناء والنفط والغاز والتصنيع الزراعي",
+        "ru": "Выбор класса для строительства, нефтегаза и агропереработки",
+        "ja": "建設・石油ガス・農産加工における等級選定",
+        "de": "Werkstoffwahl für Bau, Öl und Gas sowie Agrarverarbeitung",
+        "hi": "निर्माण, तेल-गैस और कृषि प्रसंस्करण के लिए ग्रेड चयन"
+      },
+      "body": {
+        "en": "<p>Property classes follow <strong>ISO 898-1</strong>. Class 4.8, at 420 MPa nominal tensile, covers duct hangers, cable tray, signage frames and general fabrication. Class 8.8 at 830 MPa with a 640 MPa proof load is the working grade for structural steel, plant skids and conveyor frames. Class 10.9 at 1,040 MPa belongs on high-tension and slip-critical joints, typically tower and crane structures, and it carries a hydrogen embrittlement obligation that class 8.8 does not.</p><p>Oil and gas work in the Niger Delta pushes toward corrosion-resistant grades. <strong>ISO 3506-1</strong> A2-70 (304-based) suits clean product lines and indoor skids; A4-70/A4-80 (316-based) is the sensible default wherever chlorides, brackish water or coastal air are present, which in Lagos and Port Harcourt is most outdoor locations. ASTM A193 B7 and A194 2H remain the reference pair for flanged joints on process piping, and buyers who specify those grades expect mill certificates, not a verbal assurance.</p><p>Agro-processing plants, feed mills and sugar estates tend to use galvanized 8.8 in carbon steel for structural work and stainless only on product-contact guards. Getting the split right matters more than buying everything in the highest grade: an all-316 scope on a warehouse frame is money spent where it changes nothing.</p>",
+        "zh": "<p>性能等级按 <strong>ISO 898-1</strong>。4.8 级名义抗拉 420 MPa，用于风管吊架、电缆桥架、标识框架和一般制作。8.8 级抗拉 830 MPa、屈服载荷 640 MPa，是钢结构、设备撬块、输送机机架的常用等级。10.9 级抗拉 1,040 MPa，用于高强节点与摩擦型连接，典型是塔架与起重机结构，同时带来 8.8 级没有的氢脆控制义务。</p><p>尼日尔三角洲的油气项目会把选材推向耐蚀等级。<strong>ISO 3506-1</strong> 的 A2-70（304 系）适合洁净介质管线与室内撬块；A4-70/A4-80（316 系）在有氯离子、微咸水或沿海大气的地方应作为默认——在拉各斯和哈科特港，这基本等于所有室外部位。工艺管道法兰连接仍以 ASTM A193 B7 配 A194 2H 为基准，指定这两个等级的买方要的是材质书，不是口头保证。</p><p>农产品加工厂、饲料厂和糖厂，结构件多用热镀锌 8.8 级碳钢，不锈钢只用在接触物料的护罩上。这个划分比“全部买最高等级”更重要：给仓库钢架全上 316，钱花了但什么也没改变。</p>"
+      }
+    },
+    {
+      "id": "surface-treatments",
+      "heading": {
+        "en": "Coating choice for coastal humidity, harmattan dust and Niger Delta rain",
+        "zh": "沿海湿热、哈马丹风沙与三角洲多雨环境下的涂层选择",
+        "es": "Elección de recubrimiento para humedad costera, polvo del harmattan y lluvia del delta",
+        "fr": "Choix du revêtement face à l'humidité côtière, à la poussière d'harmattan et aux pluies du delta",
+        "pt": "Escolha de revestimento para umidade costeira, poeira do harmatão e chuvas do delta",
+        "ar": "اختيار الطلاء لرطوبة الساحل وغبار الهرمتان وأمطار الدلتا",
+        "ru": "Выбор покрытия для прибрежной влажности, пыли харматана и дождей дельты",
+        "ja": "沿岸の湿気・ハルマッタンの塵・デルタの降雨に対する皮膜選定",
+        "de": "Beschichtungswahl für Küstenfeuchte, Harmattan-Staub und Delta-Regen",
+        "hi": "तटीय आर्द्रता, हरमट्टन धूल और डेल्टा वर्षा के लिए कोटिंग चयन"
+      },
+      "body": {
+        "en": "<p>Nigeria compresses a lot of corrosion into one boundary condition: coastal humidity in Lagos and Port Harcourt, harmattan dust that holds moisture against steel in the north, and a long rainy season across the middle belt. Coating thickness, not grade, is what buys time.</p><p>Electro-galvanized per <strong>ISO 4042</strong> at 5-12 µm is fine for indoor switch rooms and air-conditioned plant areas, and it is what most imported cartons of small screws carry. Hot-dip galvanizing per <strong>ISO 10684</strong> at 45-85 µm, typically 320-610 g/m², is the default for anything outdoors: canopy frames, tank farms, perimeter fencing, transmission structures. Zinc flake at 5-10 µm is the option for 10.9 and above, where hot-dip heat would soften the part and electroplating would risk hydrogen.</p><p>Salt spray hours to <strong>ISO 9227</strong> are laboratory figures and should be read as a supplier screening criterion, not a service life. Inspect coating thickness on the shank with a magnetic gauge and confirm coating mass gravimetrically on a sample. On site, every cut end, drilled hole and wrench mark needs a zinc-rich touch-up, and stainless-to-galvanized contact should be isolated with a washer or a coated plate.</p>",
+        "zh": "<p>尼日利亚把好几种腐蚀条件叠在一起：拉各斯与哈科特港的沿海湿热，北部哈马丹风带来的积尘贴着钢面吸潮，中带地区漫长的雨季。真正换来时间的是涂层厚度，不是强度等级。</p><p>电镀锌按 <strong>ISO 4042</strong>，5-12 µm，适合室内配电间和空调厂房区域，进口小螺钉纸箱里多数是这一种。热浸镀锌按 <strong>ISO 10684</strong>，45-85 µm、锌层通常 320-610 g/m²，是室外一切的默认：雨棚钢架、罐区、周界围栏、输电构架。锌铝涂层 5-10 µm 用于 10.9 级以上——热浸温度会让件软化，电镀又有氢脆风险。</p><p>按 <strong>ISO 9227</strong> 报的盐雾小时数是实验室数据，只能当供应商初筛，不是服役寿命。验收用磁感应测厚仪在杆部测厚，并抽件用重量法确认锌层质量。现场所有切头、钻孔、扳手打滑处都要富锌修补，不锈钢与镀锌件接触处要加垫圈或涂层板隔离。</p>"
+      }
+    },
+    {
+      "id": "inspection-items",
+      "heading": {
+        "en": "Goods-in inspection list a Nigerian storekeeper can run",
+        "zh": "尼日利亚仓管可直接执行的入库检验清单",
+        "es": "Lista de inspección de recepción ejecutable por un almacenero",
+        "fr": "Liste de contrôle à la réception réalisable par un magasinier",
+        "pt": "Lista de inspeção de recebimento executável pelo almoxarife",
+        "ar": "قائمة فحص الاستلام التي يستطيع أمين المخزن تنفيذها",
+        "ru": "Перечень входного контроля, который выполнит кладовщик",
+        "ja": "倉庫担当が実行できる受入検査リスト",
+        "de": "Wareneingangsprüfung, die ein Lagerleiter ausführen kann",
+        "hi": "स्टोरकीपर द्वारा चलाई जा सकने वाली इनवार्ड जाँच सूची"
+      },
+      "body": {
+        "en": "<p>A godown inspection has to be short enough to actually happen. Five checks catch most of what goes wrong.</p><p><strong>One: documentation.</strong> Mill certificate to <strong>EN 10204 3.1</strong> with the heat number, plus a batch test report. If the certificate carries a different heat number from the carton label, stop there.</p><p><strong>Two: head marking.</strong> The class symbol and the manufacturer's mark must both be legible, as ISO 898-1 requires. Faint or missing marks on structural sizes are a rejection, not a note.</p><p><strong>Three: thread and dimensions.</strong> Go/no-go ring and plug gauges to ISO 1502 on a sample per lot, caliper on shank diameter and length under the head, and a check that galvanized assemblies run a nut down the full thread.</p><p><strong>Four: hardness.</strong> A portable tester on a defined sample per lot; record the readings on the receiving sheet so a later dispute has data behind it.</p><p><strong>Five: coating.</strong> Magnetic thickness gauge at three points per sample, plus a visual check for bare patches and handling damage. For 10.9 and above that were electroplated, ask for the de-embrittlement record: baked at 190-230 °C within four hours of plating, held at least four hours.</p><p>Count, label and store under cover. Cartons left in the open through one rainy season will fail the next inspection for reasons that have nothing to do with the supplier.</p>",
+        "zh": "<p>仓库检验必须短到真能执行。五项检查能盖住绝大多数问题。</p><p><strong>一、文件。</strong>按 <strong>EN 10204 3.1</strong> 出具、带炉号的材质书，加成品批次检测报告。若材质书炉号与箱标不一致，到此为止。</p><p><strong>二、头部标记。</strong>性能等级代号与制造者标记都要清晰可辨（ISO 898-1 要求）。结构规格上标记模糊或缺失，按退货处理，不做备注放过。</p><p><strong>三、螺纹与尺寸。</strong>每批抽样用 ISO 1502 通止环规塞规；卡尺量杆径与头部下长度；镀锌组件要试拧到底，确认螺母能跑完全程螺纹。</p><p><strong>四、硬度。</strong>每批在既定样本上用便携硬度计，读数记在收货单上，日后争议才有数据支撑。</p><p><strong>五、涂层。</strong>每样本三点磁感应测厚，并目视检查漏镀与搬运损伤。10.9 级以上电镀件要索取去氢记录：镀后四小时内进炉、190-230 °C、保温不少于四小时。</p><p>点数、贴标、入库遮盖。露天放一个雨季的纸箱，下次检验不合格跟供应商已经没关系了。</p>"
+      }
+    },
+    {
+      "id": "packing-acceptance",
+      "heading": {
+        "en": "Packing, port release and site acceptance from Apapa and Tin Can",
+        "zh": "阿帕帕与 Tin Can 港的包装、放行与到货验收",
+        "es": "Embalaje, despacho portuario y recepción desde Apapa y Tin Can",
+        "fr": "Emballage, mainlevée portuaire et réception depuis Apapa et Tin Can",
+        "pt": "Embalagem, liberação portuária e recebimento em Apapa e Tin Can",
+        "ar": "التغليف والإفراج الجمركي والاستلام من أبابا وتين كان",
+        "ru": "Упаковка, выпуск в порту и приёмка из Апапы и Тин-Кан",
+        "ja": "アパパ／ティンカン港での梱包・通関・受入",
+        "de": "Verpackung, Hafenfreigabe und Abnahme über Apapa und Tin Can",
+        "hi": "अपापा और टिन कैन से पैकिंग, पोर्ट रिलीज़ और साइट स्वीकृति"
+      },
+      "body": {
+        "en": "<p>Lagos cargo lands at Apapa or Tin Can, and the costly part is rarely the freight; it is the days a container sits while paperwork is sorted. Pack so the container can be discharged and devanned without rehandling.</p><p>Use 25 kg cartons on <strong>ISPM 15</strong> heat-treated pallets, steel-strapped and shrink-wrapped, with a VCI liner on galvanized items. Every carton label carries the purchase order number, item code, size, grade, coating, quantity and heat number. Load heavy structural bolts low and small screws high; the stuffing plan should be written before the container is filled, and a copy goes to the clearing agent with the documents.</p><p>Clearance needs the SONCAP route settled before shipment, not after arrival: product certificate or registration as applicable, form M where a letter of credit is involved, and the inspection documentation the agent will present. Consignments that arrive with mismatched documents wait, and waiting costs demurrage plus storage.</p><p>At site, acceptance has three steps: count and visual check against the packing list, dimensional and thread spot check with the contractor's gauges present, and a document check that what was certified is what was delivered. Raise discrepancies in writing with photographs and the carton label within the contract period, so the claim rests on shipping documents rather than recollection. Store under cover, off the ground, and open cartons only as the work needs them.</p>",
+        "zh": "<p>拉各斯的货落在阿帕帕或 Tin Can，贵的往往不是运费，而是单据理顺前集装箱在港区压着的那几天。包装要做到卸船拆箱不再二次搬运。</p><p>25 kg 纸箱、<strong>ISPM 15</strong> 热处理托盘、钢带加收缩膜，镀锌件内衬 VCI。每箱标签写清采购单号、料号、规格、等级、表面处理、数量与炉号。重型结构螺栓装低位、小螺钉装高位；装柜方案在装箱前写好，副本随单据给清关代理。</p><p>清关的关键是 SONCAP 在发货前就办妥，而不是到港后补：按情形办理产品证书或注册、信用证项下的 Form M、以及代理要递交的检验文件。单据对不上号的货柜只能等，等的代价是滞箱费加堆存费。</p><p>现场验收三步：按装箱单点数并目视检查；在承包商量具在场时做尺寸与螺纹抽检；核对认证内容与实到货物是否一致。差异要在合同期限内书面提出，附照片和箱标，索赔才凭运输单据而不是凭记忆。入库垫高遮盖，按施工需要开箱。</p>"
+      }
+    },
+    {
+      "id": "common-failures",
+      "heading": {
+        "en": "Recurring fastener failures on Nigerian sites and the fix for each",
+        "zh": "尼日利亚现场反复出现的紧固件失效及对应处置",
+        "es": "Fallos recurrentes en obra nigeriana y su solución",
+        "fr": "Défaillances récurrentes sur les chantiers nigérians et leurs remèdes",
+        "pt": "Falhas recorrentes em obras nigerianas e a correção de cada uma",
+        "ar": "أعطال متكررة في المواقع النيجيرية والعلاج المقابل",
+        "ru": "Повторяющиеся отказы на объектах Нигерии и способы их устранения",
+        "ja": "ナイジェリア現場で繰り返す不具合と対策",
+        "de": "Wiederkehrende Schadensfälle auf nigerianischen Baustellen und ihre Abhilfe",
+        "hi": "नाइजीरियाई साइटों पर बार-बार होने वाली विफलताएँ और उपाय"
+      },
+      "body": {
+        "en": "<p>Five patterns account for most callbacks, and each has a specific fix.</p><p><strong>Grade substitution in structural connections.</strong> A 4.8 bolt in an 8.8 design, usually from a mixed delivery. Fix: audit head markings against the packing list at goods-in, quarantine the lot, replace rather than accept a downgrade.</p><p><strong>Nuts that will not run onto galvanized bolts.</strong> Standard 6H nuts supplied against hot-dip bolts. Fix: specify and verify 6AZ over-tapped nuts; reject at the gate, not at the steel erector's platform.</p><p><strong>Early corrosion at fixings.</strong> Coating damaged during installation and never touched up, often with stainless bolted directly to galvanized steel. Fix: zinc-rich repair, isolation washers, walk-down before handover.</p><p><strong>Loosening under vibration.</strong> Conveyors, crushers and generator frames. Fix: prevailing-torque nuts or thread adhesive, a defined torque, and a re-torque step in commissioning.</p><p><strong>Brittle failure on high-strength bolts days after tightening.</strong> Hydrogen embrittlement on electroplated 10.9 and above. Fix: pull the batch, check baking records, and switch the replacement to zinc flake or hot-dip.</p><p>In every case record the heat number and the root cause. A single bad lot usually surfaces at more than one location, and the second occurrence is where a project loses credibility with its client.</p>",
+        "zh": "<p>五类模式覆盖了大多数返工，每类都有明确处置。</p><p><strong>结构节点等级被替换。</strong>8.8 级设计里装了 4.8 级，多来自混批到货。处置：入库按装箱单核头部标记，封存该批，更换而不是接受降级。</p><p><strong>螺母拧不上热镀锌螺栓。</strong>标准 6H 螺母配了热浸镀锌螺栓。处置：指定并核验 6AZ 加大内螺纹螺母，在库房门口退回，而不是等钢结构队站上平台才发现。</p><p><strong>固定点早期锈蚀。</strong>安装时破坏涂层且从未修补，常伴不锈钢直接压在镀锌钢上。处置：富锌修补、加隔离垫圈，交付前逐点巡检。</p><p><strong>振动下松动。</strong>输送机、破碎机、发电机组机架。处置：有效力矩型螺母或螺纹锁固胶，给定扭矩，并在调试清单里加复紧。</p><p><strong>高强螺栓拧紧后数日脆断。</strong>电镀 10.9 级以上的氢脆。处置：封存该批、核查去氢记录，替换件改锌铝涂层或热浸镀锌。</p><p>每种情形都要记炉号与根因。一批坏料通常不止一处冒头，第二次出现才是项目在业主面前丢信用的时候。</p>"
+      }
+    },
+    {
+      "id": "procurement-qa",
+      "heading": {
+        "en": "Ordering questions Nigerian buyers ask before the PO is issued",
+        "zh": "尼日利亚买方下单前常问的问题",
+        "es": "Preguntas habituales antes de emitir la orden de compra",
+        "fr": "Questions fréquentes avant l'émission du bon de commande",
+        "pt": "Perguntas usuais antes de emitir o pedido",
+        "ar": "أسئلة المشترين قبل إصدار أمر الشراء",
+        "ru": "Вопросы покупателей до выпуска заказа",
+        "ja": "発注前に寄せられる質問",
+        "de": "Fragen vor der Auftragserteilung",
+        "hi": "ऑर्डर जारी करने से पहले पूछे जाने वाले प्रश्न"
+      },
+      "body": {
+        "en": "<p><strong>What should go on the enquiry?</strong> Application, standard reference, size and length, grade, coating, quantity, and where the cargo must be delivered. A photograph of the fastener currently in use resolves most ambiguity faster than a written description.</p><p><strong>Can you ship against a letter of credit?</strong> Yes, provided the document set is agreed before production: form M requirements, inspection documentation and the certificate route are settled with the order, not after.</p><p><strong>Do you supply mill certificates?</strong> Yes, to EN 10204 3.1 against the heat number and the batch actually shipped. Ask for it in the order so it is not treated as an extra.</p><p><strong>Will galvanized bolts come with matching nuts?</strong> They must; 6AZ nuts are quoted with the bolts and the drawing states it.</p><p><strong>Can several items share a container?</strong> Yes for project orders, with each carton keeping its own label and heat number, and heavy bolts loaded below small screws.</p><p><strong>How is the SONCAP paperwork handled?</strong> The certificate or registration route and the inspection documents are prepared against the specific shipment once the order and project details are confirmed. Commercial terms, delivery schedule and the current documentation package are confirmed in the written offer for each order.</p>",
+        "zh": "<p><strong>询价该写什么？</strong>用途部位、标准号、规格与长度、等级、表面处理、数量，以及必须送到哪里。附一张现用紧固件的照片，比一段文字描述更快消歧。</p><p><strong>能接信用证吗？</strong>可以，前提是单据组合在生产前谈定：Form M 要求、检验文件、证书路径，都随订单确定，而不是货做好再说。</p><p><strong>提供材质书吗？</strong>提供，按 EN 10204 3.1、对应炉号与实际发运批次。请在订单里写明，避免被当成附加项。</p><p><strong>镀锌螺栓配对应螺母吗？</strong>必须配；6AZ 螺母与螺栓同单报出，图纸上注明。</p><p><strong>多个料号能同柜吗？</strong>项目单可以，每箱保留自己的标签与炉号，重型螺栓装在低位、小螺钉装高位。</p><p><strong>SONCAP 文件怎么办？</strong>订单与项目资料确认后，证书或注册路径与检验文件按该批次单独准备。商务条款、交期与当期文件包，均在每单的书面报价中确认。</p>"
+      }
     }
   ],
   "cta": {
