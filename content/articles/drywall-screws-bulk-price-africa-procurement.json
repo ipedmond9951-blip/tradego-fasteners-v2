@@ -205,6 +205,120 @@
       }
     },
     {
+      "id": "specification-baseline",
+      "heading": {
+        "en": "What fields define the specification baseline for a drywall screw order?",
+        "zh": "干壁钉订单的规格基线包含哪些字段？",
+        "es": "¿Qué campos definen la especificación base de un pedido de tornillos para placa de yeso?",
+        "fr": "Quels champs définissent la base de spécification d’une commande de vis pour plaque de plâtre ?",
+        "pt": "Quais campos definem a linha de base de especificação de um pedido de parafusos para drywall?",
+        "ar": "ما الحقول التي تحدد المواصفة الأساسية لطلب مسامير الجبس؟",
+        "ru": "Какие поля задают базовую спецификацию заказа саморезов для гипсокартона?",
+        "ja": "ドライウォールねじ発注の仕様ベースラインに含まれる項目は？",
+        "de": "Welche Felder definieren die Spezifikationsbasis einer Bestellung von Gipskartonschrauben?",
+        "hi": "ड्राइवॉल स्क्रू ऑर्डर के विनिर्देश आधार में कौन-से फ़ील्ड होते हैं?"
+      },
+      "body": {
+        "en": "<p>A usable drywall screw specification fixes diameter, length, head profile, thread form, point type and coating in one line, because leaving any one of them open changes how the screw drives and seats.</p><p>Diameter is commonly identified by gauge or metric equivalent, length is measured from under the head to the tip, and the bugle head is chosen to seat into paper-faced board without tearing. Fine thread pairs with thin steel studs, coarse thread with timber, and self-drilling points with heavier steel gauge where pre-drilling is not wanted. Dimensional and performance expectations should be tied to the agreed product drawing and a named standard reference such as ASTM C1002 or EN 14592 where applicable.</p><p>Write the full baseline into every enquiry line and require it verbatim on the packing list so repeat lots remain identical.</p>",
+        "zh": "<p>可用的干壁钉规格必须在同一行里锁定直径、长度、头型、牙型、尖端形式与镀层；其中任何一项留空，都会改变螺钉的旋入与沉头贴合表现。</p><p>直径通常用线号或对应的公称尺寸标识，长度自头下量至钉尖，喇叭头（bugle head）用于压入纸面石膏板而不撕破护面纸。细牙配薄壁轻钢龙骨，粗牙配木龙骨，自钻尖则用于较厚钢材且不想预钻孔的工况。尺寸与性能要求应对应约定图纸，适用时可引用 ASTM C1002 或 EN 14592 等标准号。</p><p>买方应把完整基线写进每一行询价，并要求供应商在装箱单上原样复述，保证补货与后续批次保持一致。</p>"
+      }
+    },
+    {
+      "id": "coating-and-corrosion-classes",
+      "heading": {
+        "en": "How are drywall screw coating classes matched to site environments?",
+        "zh": "干壁钉镀层等级如何与工地环境匹配？",
+        "es": "¿Cómo se corresponden las clases de recubrimiento de tornillos de yeso con el entorno de obra?",
+        "fr": "Comment les classes de revêtement des vis pour plâtre sont-elles adaptées à l’environnement du chantier ?",
+        "pt": "Como as classes de revestimento de parafusos para drywall são compatibilizadas com o ambiente da obra?",
+        "ar": "كيف تُطابق فئات طلاء مسامير الجبس مع بيئة الموقع؟",
+        "ru": "Как классы покрытия саморезов для гипсокартона подбирают под условия объекта?",
+        "ja": "ドライウォールねじのめっき等級は現場環境にどう対応させるか？",
+        "de": "Wie werden Beschichtungsklassen von Gipskartonschrauben an die Baustellenumgebung angepasst?",
+        "hi": "ड्राइवॉल स्क्रू की कोटिंग श्रेणी स्थल परिस्थितियों से कैसे मेल खाती है?"
+      },
+      "body": {
+        "en": "<p>Coating choice is driven by storage humidity and exposure class, not by the black or grey appearance of the screw.</p><p>Black phosphate with a light oil film is common for interior drywall screws kept under cover, but it offers little barrier once cartons sit on damp slabs or in coastal warehouses. Zinc electroplating selected by service class under ISO 4042 improves resistance for humid storage; thicker barrier systems such as zinc flake are considered where condensation or intermittent outdoor exposure cannot be avoided. Whatever the system, coating must be compatible with the drive recess and must not build up enough to bind the thread.</p><p>State the exposure condition, coating standard, minimum thickness and any sealer requirement, then check continuity and recess cleanliness on delivered samples.</p>",
+        "zh": "<p>镀层选择依据是仓储湿度与使用等级，而不是螺钉呈现黑色还是银灰色。</p><p>黑磷化加薄油膜常用于室内干燥环境存放的干壁钉，但纸箱置于潮湿地坪或沿海仓库时防护很弱。按 ISO 4042 使用等级选定的电镀锌适合潮湿仓储；若无法避免冷凝或间歇室外暴露，可考虑锌铝涂层等更厚屏障体系。无论采用哪种体系，镀层都应与驱动槽相容，且不得厚到妨碍螺纹旋合。</p><p>买方应写明暴露条件、镀层标准、最小局部厚度及是否需要封闭剂，并在到货样件上检查镀层连续性与槽口洁净度。潮湿库房应优先检查纸箱封口与内衬状态。</p>"
+      }
+    },
+    {
+      "id": "cost-drivers-not-prices",
+      "heading": {
+        "en": "What cost drivers shape a drywall screw enquiry, without quoting amounts?",
+        "zh": "不谈金额时，干壁钉成本由哪些驱动项构成？",
+        "es": "¿Qué factores de coste estructuran una consulta de tornillos de yeso sin citar importes?",
+        "fr": "Quels facteurs de coût structurent une demande de vis pour plâtre sans citer de montants ?",
+        "pt": "Quais fatores de custo estruturam uma consulta de parafusos para drywall sem citar valores?",
+        "ar": "ما محركات التكلفة التي تشكّل طلب عرض مسامير الجبس دون أرقام مالية؟",
+        "ru": "Какие факторы определяют структуру стоимости саморезов для гипсокартона без указания сумм?",
+        "ja": "金額を挙げずに、ドライウォールねじのコストを決める要因は何か？",
+        "de": "Welche Kostentreiber bestimmen eine Anfrage für Gipskartonschrauben ohne Betragsangaben?",
+        "hi": "बिना राशि बताए ड्राइवॉल स्क्रू की लागत को कौन-से कारक प्रभावित करते हैं?"
+      },
+      "body": {
+        "en": "<p>The cost structure of a bulk drywall screw lot follows the production route and the delivery configuration, so an enquiry should compare identical technical inputs rather than a single headline figure.</p><p>Wire rod grade and diameter set the base input, followed by heading, point forming, thread rolling and heat treatment; tighter dimensional tolerances and heavier coating deposits add process steps and inspection work. Packaging format affects both material and labour, while shipment mode changes how much protective packing is needed. Any change in coating, carton strength or palletising moves cost in the same direction, even when the screw geometry is unchanged.</p><p>List every variable that can change between offers — gauge, length, coating, packing, marking and delivery point — so comparison reflects scope.</p>",
+        "zh": "<p>大宗干壁钉批次成本由生产路线与交付形态决定，因此询价应比较相同的技术输入，而不是只盯一个笼统数字。</p><p>线材牌号与直径构成基础投入，其后是打头、搓尖、滚牙与热处理；更严的尺寸公差和更厚的镀层会增加工序与检验工作量。包装形态同时影响包材与人工，运输方式则决定需要多少防护包装。只要镀层、纸箱强度或托盘方式发生变化，即便螺钉几何尺寸不变，成本也会同向变动。</p><p>买方应把两次方案之间可能变化的全部变量逐项列出：线号、长度、镀层、包装形态、唛头与交货地点，使比较反映范围差异而非主观猜测。</p>"
+      }
+    },
+    {
+      "id": "moq-and-packing-formats",
+      "heading": {
+        "en": "How do minimum batch quantities and packing formats affect procurement?",
+        "zh": "起订量与包装形态如何影响采购？",
+        "es": "¿Cómo afectan la cantidad mínima de lote y los formatos de embalaje a la compra?",
+        "fr": "Comment les quantités minimales de lot et les formats de conditionnement influencent-ils l’achat ?",
+        "pt": "Como a quantidade mínima de lote e os formatos de embalagem afetam a compra?",
+        "ar": "كيف تؤثر الحدود الدنيا للدفعة وأشكال التغليف على الشراء؟",
+        "ru": "Как минимальные партии и виды упаковки влияют на закупку?",
+        "ja": "最低ロット数量と梱包形態は調達にどう影響するか？",
+        "de": "Wie beeinflussen Mindestlosmengen und Verpackungsformen den Einkauf?",
+        "hi": "न्यूनतम बैच मात्रा और पैकिंग प्रारूप खरीद को कैसे प्रभावित करते हैं?"
+      },
+      "body": {
+        "en": "<p>Minimum batch quantity is set by the wire changeover, heat-treatment load and packing line rather than by a universal rule, so it should be confirmed per specification and coating.</p><p>Common formats include bulk cartons for manual feeding, smaller inner boxes for retail or site issue, and collated strips or belts for automatic collated screwdrivers. Mixed-diameter cartons are practical for distributors with broad but shallow demand; project buyers usually prefer single-specification cartons with clear lot marks to keep traceability intact. Collated packing adds a feeding medium and tighter length tolerance, which changes the production check before packing.</p><p>State the packing format, cartons per pallet, mark content and moisture barrier in the enquiry, and confirm whether mixed specs are accepted.</p>",
+        "zh": "<p>起订量由换线材、热处理装炉量与包装线决定，并不存在统一规则，因此应按规格与镀层逐项确认。</p><p>常见形态包括手工送料用散装纸箱、门店或工地分发用小内盒，以及配自动送钉螺丝刀使用的带条/联排装。对规格多而单规格量小的经销商，混装纸箱更实用；项目买方通常偏好单一规格纸箱并标注清晰批次唛头，以保持可追溯性。带条包装增加了送钉载体并收紧长度公差，会在包装前引入额外检验要求。</p><p>买方应在询价中写明包装形态、每托箱数、唛头内容与内层防潮措施，并在下单前确认是否接受混规格装箱。</p>"
+      }
+    },
+    {
+      "id": "africa-logistics-considerations",
+      "heading": {
+        "en": "What packing and transit controls matter on Africa-bound drywall screw shipments?",
+        "zh": "发往非洲的干壁钉货件在包装与转运上要注意什么？",
+        "es": "¿Qué controles de embalaje y tránsito importan en envíos de tornillos de yeso a África?",
+        "fr": "Quels contrôles d’emballage et de transit comptent pour les envois de vis pour plâtre vers l’Afrique ?",
+        "pt": "Quais controles de embalagem e trânsito importam em remessas de parafusos para drywall à África?",
+        "ar": "ما ضوابط التغليف والنقل المهمة لشحنات مسامير الجبس المتجهة إلى أفريقيا؟",
+        "ru": "Какие требования к упаковке и перевозке важны для поставок саморезов в Африку?",
+        "ja": "アフリカ向けドライウォールねじ輸送で重要な梱包・中継管理は何か？",
+        "de": "Welche Verpackungs- und Transportkontrollen sind bei Sendungen nach Afrika wichtig?",
+        "hi": "अफ़्रीका जाने वाली ड्राइवॉल स्क्रू खेपों में पैकिंग और परिवहन नियंत्रण क्या हैं?"
+      },
+      "body": {
+        "en": "<p>Drywall screws travel well mechanically but are sensitive to moisture and carton collapse during multi-leg handling, so transit risk is managed through packing specification rather than product changes.</p><p>Use cartons with adequate burst strength for stacking, liner or sealed bags for humidity, and pallet wrap that holds the stack without crushing inner boxes. Container condensation and repeated transshipment make clear, durable carton marks essential: specification, coating class, quantity and lot identification should appear on both the carton and the packing list. Where goods continue inland, the outer packaging must survive repacking or partial-pallet issue at the destination.</p><p>Agree the packing standard and moisture barrier before shipment, then inspect cartons and seals on arrival and isolate any wet carton.</p>",
+        "zh": "<p>干壁钉本身机械强度高，但在多段转运中最怕受潮与纸箱压塌，因此运输风险应通过包装规范来管理，而不是改动产品本身。</p><p>纸箱应具备足够耐破强度以承受堆码，配内衬或密封袋防潮，缠绕膜需固定托盘而不压瘪内盒。集装箱冷凝与多次中转使清晰耐用的箱唛尤为关键：规格、镀层等级、数量与批次标识应同时出现在外箱和装箱单上。货物还要转往内陆时，外包装应能承受目的地拆托或分批发货。</p><p>买方应在发货前确认包装标准与防潮措施，到货时检查箱体状态与封口完整性，并把受潮纸箱隔离在入库之前。混装托盘应逐箱核对唛头，避免中途分拣错批。</p>"
+      }
+    },
+    {
+      "id": "incoming-quality-checks",
+      "heading": {
+        "en": "What incoming checks should a buyer run on bulk drywall screws?",
+        "zh": "大宗干壁钉到货应做哪些检验？",
+        "es": "¿Qué comprobaciones de recepción debe hacer el comprador de tornillos de yeso a granel?",
+        "fr": "Quels contrôles de réception leacheteur doit-il effectuer sur des vis pour plâtre en vrac ?",
+        "pt": "Quais verificações de recebimento o comprador deve fazer em parafusos para drywall a granel?",
+        "ar": "ما الفحوصات الواردة التي يجب أن يجريها المشتري على مسامير الجبس بالجملة؟",
+        "ru": "Какие входные проверки должен выполнять покупатель партии саморезов для гипсокартона?",
+        "ja": "バラ積みドライウォールねじの受入時に買い手が行う検査は？",
+        "de": "Welche Eingangsprüfungen sollte der Käufer bei Großmengen von Gipskartonschrauben durchführen?",
+        "hi": "थोक ड्राइवॉल स्क्रू के आवक पर खरीदार को कौन-सी जाँच करनी चाहिए?"
+      },
+      "body": {
+        "en": "<p>Incoming inspection should verify length, thread gauging, head profile, coating continuity and lot identification against the stated baseline before the cartons enter general stock.</p><p>Check overall length from under the head with a gauge, run a go/no-go ring gauge over the thread, and confirm the bugle or countersunk head seats flush in a sample board without tearing the facing. Examine the drive recess for stripping and the point for burrs, then check coating continuity and freedom from wet or staining residue. Compare head markings, carton marks and any lot-linked inspection document for consistency across cartons.</p><p>Define the sampling plan and acceptance limits in the order, record results by lot, and quarantine cartons whose marking, length or coating deviates.</p>",
+        "zh": "<p>到货检验应在纸箱入库前，对照既定基线核验长度、螺纹通止、头型、镀层连续性与批次标识。</p><p>用量规自头下测量总长，用通止环规检查螺纹，并在样板纸上试装，确认喇叭头或沉头能平齐贴合而不撕破护面纸；同时查看驱动槽有无滑牙、钉尖有无毛刺，并检查镀层连续性以及有无潮湿或污染残留。还要比对不同纸箱上的头部标记、箱唛与批次检验文件是否一致。</p><p>买方应在订单中约定抽样方案与接收界限，按批次记录每项结果，凡标记、长度或镀层偏离基线的纸箱一律隔离待处置。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
