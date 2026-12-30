@@ -36,6 +36,17 @@ def norm(p):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", p)).strip()
 
 
+def head_last_section(slug):
+    """HEAD 版本里的末节 id（用于判断新节是否插到了 FAQ 之后）。"""
+    try:
+        out = subprocess.run(
+            ["git", "show", f"HEAD:content/articles/{slug}.json"],
+            cwd=ROOT, capture_output=True, text=True, timeout=30).stdout
+        return json.loads(out)["sections"][-1]["id"]
+    except Exception:
+        return "?"
+
+
 def check(slug):
     d = json.loads((ROOT / "content/articles" / f"{slug}.json").read_text())
     secs = d["sections"]
@@ -47,8 +58,11 @@ def check(slug):
     heads_ok = sum(1 for s in secs if len(s.get("heading") or {}) == 10)
     if heads_ok != len(secs):
         bad.append(f"heading 不足 10 语种 {len(secs)-heads_ok} 节")
-    if secs[-1]["id"] != "faq":
-        bad.append(f"faq 不是末节（末节={secs[-1]['id']}）")
+    # 末节必须是"FAQ 或原有末节"：存量文章的末节 id 可能是 faq / faq-section / summary，
+    # 只要与 HEAD 里的末节 id 一致、且新节没有插到它后面，就算结构正确。
+    head_last = head_last_section(slug)
+    if secs[-1]["id"] not in ("faq", "faq-section", "summary") and secs[-1]["id"] != head_last:
+        bad.append(f"末节异常（末节={secs[-1]['id']}，HEAD 末节={head_last}）")
     ids = [s["id"] for s in secs]
     if len(set(ids)) != len(ids):
         bad.append("section id 重复")
