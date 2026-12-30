@@ -166,6 +166,120 @@
       }
     },
     {
+      "id": "coating-thickness-measurement-points",
+      "heading": {
+        "en": "Where should coating thickness be measured on a threaded fastener?",
+        "zh": "螺纹紧固件的镀层厚度应在哪些位置测量",
+        "es": "¿Dónde medir el espesor de recubrimiento en un fijador roscado?",
+        "fr": "Où mesurer l'épaisseur de revêtement sur une fixation filetée ?",
+        "pt": "Onde medir a espessura de revestimento em um fixador roscado?",
+        "ar": "أين يُقاس سمك الطلاء على المثبت الملولب؟",
+        "ru": "В каких точках измерять толщину покрытия на резьбовом крепеже?",
+        "ja": "ねじ付き締結部品の皮膜厚はどの箇所で測定すべきか",
+        "de": "An welchen Stellen wird die Schichtdicke eines Gewindebefestigungsmittels gemessen?",
+        "hi": "थ्रेडेड फास्टनर पर कोटिंग मोटाई कहाँ मापी जानी चाहिए?"
+      },
+      "body": {
+        "en": "<p>A single average thickness hides the thin spots that corrode first. Coating builds unevenly on a threaded part because the head corners, shank and thread flanks present different surface geometries and drainage behaviour. Specify measurement at the head bearing face, the mid-shank and the thread, taking several readings at each location and recording the minimum local value against the drawing requirement.</p><p>Magnetic induction gauges are used for zinc and other non-magnetic coatings on steel; calibration on an uncoated sample of the same part and curvature is necessary before reading, and thin or curved edges need a suitable probe. Eddy-current methods apply to non-conductive coatings on non-ferrous substrates, so confirm the gauge principle matches the coating and base metal combination.</p>",
+        "zh": "<p>单一平均厚度会掩盖最先腐蚀的薄弱点。螺纹件各部位几何形状与排液条件不同，镀层在头部棱角、光杆和螺纹牙侧上的沉积并不均匀。应规定在头部承压面、光杆中部与螺纹处分别测量，每处取多点读数，并以局部最小值对照图纸要求判定。</p><p>钢基体上的锌及其他非磁性镀层通常用磁感应测厚仪；测量前须用同材质、同曲率的未镀样件校准，棱角与曲面处应选用适配探头。涡流法适用于有色金属基体上的非导电涂层，因此须先确认仪器原理与镀层、基材组合相匹配。</p>"
+      }
+    },
+    {
+      "id": "hydrogen-embrittlement-control-windows",
+      "heading": {
+        "en": "How is hydrogen embrittlement controlled after electroplating high-strength bolts?",
+        "zh": "高强度螺栓电镀后如何控制氢脆风险",
+        "es": "¿Cómo controlar la fragilización por hidrógeno tras el electrochapado de tornillos de alta resistencia?",
+        "fr": "Comment maîtriser la fragilisation par l'hydrogène après électrozingage de boulons à haute résistance ?",
+        "pt": "Como controlar a fragilização por hidrogênio após a galvanoplastia de parafusos de alta resistência?",
+        "ar": "كيف تُسيطر على التقصف الهيدروجيني بعد الطلاء الكهربائي للبراغي عالية القوة؟",
+        "ru": "Как контролировать водородную хрупкость после гальванического покрытия высокопрочных болтов?",
+        "ja": "高強度ボルトの電気めっき後、水素ぜい性をどう管理するか",
+        "de": "Wie wird Wasserstoffversprödung nach der Galvanisierung hochfester Schrauben kontrolliert?",
+        "hi": "उच्च-शक्ति बोल्ट के इलेक्ट्रोप्लेटिंग के बाद हाइड्रोजन भंगुरता कैसे नियंत्रित करें?"
+      },
+      "body": {
+        "en": "<p>Acid pickling and cathodic electroplating introduce hydrogen into steel. Property classes 10.9 and 12.9 are especially sensitive: the part can pass every dimensional and hardness check at dispatch and still fracture under sustained load later. The risk rises with hardness, residual stress and cold work on the thread, so it belongs in the process control of the coating, not in incoming visual inspection alone.</p><p>Control the process by minimising acid exposure, using an appropriate plating chemistry, and baking promptly after plating within the temperature and time window specified by ISO 4042 and the customer clause. The interval between plating and baking is as important as the bake duration; delays allow hydrogen to diffuse deeper into the stressed region where baking can no longer remove it effectively.</p>",
+        "zh": "<p>酸洗与阴极电镀会把氢带入钢基体。10.9、12.9 等性能等级尤为敏感：零件出厂时尺寸与硬度检查可能全部合格，却在持续载荷下延迟断裂。硬度、残余应力与螺纹冷加工量都会提高敏感性，因此该风险应纳入镀覆过程控制，而不能仅靠来料外观检查发现。</p><p>控制手段包括缩短酸洗时间、选用合适的镀液体系，并按 ISO 4042 及客户条款规定的温度与时间窗口在镀后及时去氢烘烤。电镀与烘烤之间的间隔和烘烤时长同样关键：拖延会使氢扩散进入应力集中区，之后烘烤难以有效排出。</p>"
+      }
+    },
+    {
+      "id": "thread-fit-after-coating",
+      "heading": {
+        "en": "How do you keep nut fit reliable after hot-dip galvanising or thick coatings?",
+        "zh": "热浸镀锌或厚涂层后如何保证螺母装配可靠",
+        "es": "¿Cómo garantizar el ajuste de la tuerca tras galvanizado en caliente o recubrimientos gruesos?",
+        "fr": "Comment garantir le vissage de l'écrou après galvanisation à chaud ou revêtement épais ?",
+        "pt": "Como manter o ajuste confiável da porca após galvanização a fogo ou revestimentos espessos?",
+        "ar": "كيف تضمن ملاءمة الصمولة بعد الجلفنة بالغمس الساخن أو الطلاءات السميكة؟",
+        "ru": "Как обеспечить навинчивание гайки после горячего цинкования или нанесения толстых покрытий?",
+        "ja": "溶融亜鉛めっきや厚膜塗装後もナットの嵌合を確実にするには？",
+        "de": "Wie bleibt die Mutternpassung nach Feuerverzinkung oder dicken Beschichtungen zuverlässig?",
+        "hi": "हॉट-डिप गैल्वेनाइज़िंग या मोटी कोटिंग के बाद नट का फिट कैसे सुनिश्चित करें?"
+      },
+      "body": {
+        "en": "<p>A coating adds material to both the bolt thread and the nut thread, and the build-up is greatest at the thread flanks and roots. For hot-dip galvanised fasteners, external threads are often cut or rolled with allowance and nuts are tapped oversize before galvanising, so that the assembled pair still engages within the applicable tolerance system such as ISO 965. Without that allowance, a nut can seize partway down a bolt even when both parts pass separate pre-coating checks.</p><p>Excess zinc left in the thread root is a common cause of seizure. Centrifuging after dipping removes surplus metal, and the thread must then be cleaned and checked with the appropriate go and no-go gauges after coating, not before. Gauge acceptance at the delivered condition is the meaningful check for assembly.</p>",
+        "zh": "<p>镀层会在螺栓与螺母两侧螺纹上同时增厚，牙侧和牙底堆积最明显。热浸镀锌件通常对外部螺纹预留加工余量，并在镀锌前将螺母内螺纹攻大，使装配后仍落在 ISO 965 等适用公差体系内。若不作余量设计，即使两件在镀前分别检验合格，装配时螺母仍可能中途卡死。</p><p>牙底残留多余锌是卡滞的常见原因。浸镀后的离心工序可去除余锌，随后须在镀后而非镀前用相应通止规检查螺纹。以交付状态进行量规判定，才对实际装配有意义。</p>"
+      }
+    },
+    {
+      "id": "salt-spray-test-interpretation",
+      "heading": {
+        "en": "How should salt-spray hours be read in a coating specification?",
+        "zh": "涂层规格中的盐雾试验小时数应如何解读",
+        "es": "¿Cómo interpretar las horas de niebla salina en una especificación de recubrimiento?",
+        "fr": "Comment interpréter les heures de brouillard salin dans une spécification de revêtement ?",
+        "pt": "Como interpretar as horas de névoa salina numa especificação de revestimento?",
+        "ar": "كيف تُقرأ ساعات رذاذ الملح في مواصفة الطلاء؟",
+        "ru": "Как правильно читать часы солевого тумана в спецификации покрытия?",
+        "ja": "塗装仕様の塩水噴霧時間はどう解釈すべきか",
+        "de": "Wie sind Salzsprühstunden in einer Beschichtungsspezifikation zu lesen?",
+        "hi": "कोटिंग विनिर्देश में नमक-स्प्रे घंटों की व्याख्या कैसे करें?"
+      },
+      "body": {
+        "en": "<p>A salt-spray number is meaningless without its test standard and endpoint. ASTM B117 and ISO 9227 neutral salt spray define the cabinet condition, solution concentration and exposure temperature, but the buyer must also state whether the endpoint is first white rust on zinc, first red rust on steel, or a defined amount of corrosion, and whether the specimen is a finished threaded fastener or a flat test panel. Panels retain coating more uniformly than thread roots and sharp edges.</p><p>Hours to red rust and hours to white rust describe different failures: white rust is zinc corrosion product that may not immediately expose steel, while red rust marks substrate attack. Reporting only the longer figure conceals the condition of the actual part. The test result is a comparative process check, not a direct prediction of service duration in a particular coastal or industrial atmosphere.</p>",
+        "zh": "<p>没有试验标准与判定终点的盐雾小时数没有意义。ASTM B117 与 ISO 9227 中性盐雾规定了箱体条件、溶液浓度与暴露温度，但买方还须明确判定终点是锌层首次出现白锈、钢材首次出现红锈，还是规定的腐蚀量，并注明试样是成品螺纹紧固件还是平板试片。平板上的镀层比螺纹牙底和锐边更均匀。</p><p>红锈时间与白锈时间对应不同失效阶段：白锈是锌的腐蚀产物，未必立即暴露钢基体；红锈则意味着基材已被侵蚀。只报告较长的那个数字会掩盖实物状态。盐雾结果是工艺对比性检查，并不能直接换算为某一沿海或工业大气中的实际使用期限。</p>"
+      }
+    },
+    {
+      "id": "duplex-coating-system-design",
+      "heading": {
+        "en": "What does a duplex coating system require on galvanised fasteners?",
+        "zh": "镀锌紧固件的复合涂层体系有哪些工艺要求",
+        "es": "¿Qué exige un sistema de recubrimiento dúplex en fijadores galvanizados?",
+        "fr": "Quelles exigences impose un système duplex sur des fixations galvanisées ?",
+        "pt": "O que exige um sistema de revestimento duplex em fixadores galvanizados?",
+        "ar": "ما متطلبات نظام الطلاء المزدوج على المثبتات المجلفنة؟",
+        "ru": "Какие требования предъявляет дуплексная система покрытия к оцинкованному крепежу?",
+        "ja": "亜鉛めっき締結部品のduplex（複合）塗装体系には何が必要か",
+        "de": "Was erfordert ein Duplex-Beschichtungssystem bei verzinkten Verbindungsmitteln?",
+        "hi": "गैल्वेनाइज़्ड फास्टनर पर डुप्लेक्स कोटिंग सिस्टम की क्या शर्तें हैं?"
+      },
+      "body": {
+        "en": "<p>A duplex system combines hot-dip galvanising with an organic topcoat so the zinc provides sacrificial protection while the paint limits zinc consumption and isolates the surface. It is used where atmospheric exposure is more severe than bare galvanising alone is intended to handle. The system only works if the painted layer adheres to the galvanised surface, which is smooth and chemically different from blasted steel.</p><p>Surface preparation is the controlling step. After galvanising and any necessary centrifuge treatment, the surface is lightly swept or profile-blasted to remove loose zinc and create a key without reducing the zinc layer below the specified minimum. A primer compatible with fresh zinc is applied promptly before oxidation or storage contamination reduces wetting, followed by the topcoat to the dry film thickness stated in the project specification.</p>",
+        "zh": "<p>复合涂层体系由热浸镀锌与有机面漆组合而成：锌提供阴极牺牲保护，涂层则减缓锌消耗并隔离表面。当大气暴露严于单独镀锌的适用条件时可采用该体系。其前提是面漆能牢固附着在镀锌层上，而镀锌表面与喷砂钢面在形貌和化学性质上并不相同。</p><p>表面处理是控制工序。镀锌及必要的离心处理后，应对表面做轻度扫砂或拉毛，去除松散锌瘤并形成锚纹，同时不得把锌层磨薄至规定最小值以下。相容底漆应在氧化或储存污染影响润湿前及时涂覆，再按项目规格书规定的干膜厚度施工面漆。</p>"
+      }
+    },
+    {
+      "id": "coating-selection-by-exposure-and-assembly",
+      "heading": {
+        "en": "How do you match a coating system to exposure class and assembly role?",
+        "zh": "如何按暴露等级与装配用途匹配涂层体系",
+        "es": "¿Cómo associar el sistema de recubrimiento a la clase de exposición y a la función del ensamblaje?",
+        "fr": "Comment adapter le système de revêtement à la classe d'exposition et au rôle de l'assemblage ?",
+        "pt": "Como combinar o sistema de revestimento à classe de exposição e à função na montagem?",
+        "ar": "كيف تختار نظام الطلاء بحسب فئة التعرض ودور التجميع؟",
+        "ru": "Как подобрать систему покрытия по классу воздействия и роли в узле?",
+        "ja": "曝露等級と組立て用途に応じて塗装体系をどう選ぶか",
+        "de": "Wie ordnet man ein Beschichtungssystem der Expositionsklasse und der Bauteilfunktion zu?",
+        "hi": "एक्सपोज़र वर्ग और असेंबली भूमिका के अनुसार कोटिंग प्रणाली कैसे चुनें?"
+      },
+      "body": {
+        "en": "<p>Start with the corrosion category of the environment, such as the ISO 12944 classification for atmospheric exposure, and then narrow by the part's role. Dry interior fixings are usually served by thin electroplated zinc, while outdoor structural work calls for heavier hot-dip galvanising or a zinc-flake system. Coastal and industrial atmospheres with repeated wetting or chemical contamination require a more robust system and explicit maintenance provisions.</p><p>Assembly role imposes its own limits. Thin electroplating is unsuitable for high-strength bolts unless hydrogen embrittlement controls are in place; thick galvanising requires thread allowance; zinc-flake coatings suit parts where dimensional change and baking temperature must stay low. Internal threads, blind holes and tight clearances need particular attention because coating build-up cannot always be inspected visually.</p>",
+        "zh": "<p>先确定环境的腐蚀类别（如 ISO 12944 大气暴露分类），再按零件在装配中的作用收窄范围。干燥室内紧固件通常采用较薄的电镀锌，室外结构则需要更厚的热浸镀锌或锌片涂层；沿海与工业大气若伴有反复润湿或化学污染，应选用更高等级体系并明确维护安排。</p><p>装配用途本身也会设限。高强度螺栓采用薄电镀层时须配套去氢控制；厚镀锌需预留螺纹余量；锌片涂层适用于尺寸变化和烘烤温度都需受限的零件。内螺纹、盲孔与小间隙尤其需要注意，因为镀层堆积未必能通过目视检查发现。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

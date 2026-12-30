@@ -166,6 +166,120 @@
       }
     },
     {
+      "id": "chloride-zone-boundary-mapping",
+      "heading": {
+        "en": "How do you map marine exposure zones before writing a fastener specification?",
+        "zh": "编写船海紧固件规格前如何划分腐蚀暴露分区",
+        "es": "¿Cómo delimitar las zonas de exposición marina antes de redactar la especificación de fijadores?",
+        "fr": "Comment délimiter les zones d'exposition marine avant de rédiger la spécification des fixations ?",
+        "pt": "Como delimitar as zonas de exposição marinha antes de definir a especificação dos fixadores?",
+        "ar": "كيف تحدد مناطق التعرض البحري قبل كتابة مواصفة المثبتات؟",
+        "ru": "Как разделить зоны морского воздействия до составления спецификации крепежа?",
+        "ja": "締結部品の仕様を書く前に海上曝露ゾーンをどう線引きするか",
+        "de": "Wie grenzt man marine Expositionszonen vor der Erstellung einer Verbindungsmittel-Spezifikation ab?",
+        "hi": "फास्टनर विनिर्देश लिखने से पहले समुद्री संपर्क क्षेत्रों को कैसे परिभाषित करें?"
+      },
+      "body": {
+        "en": "<p>Assign every fastener line on the drawing to an exposure zone before selecting grade or coating. The atmospheric zone above the splash line receives windborne salt and rain; the splash and tidal zones alternate between wetting, oxygen supply and drying; the immersed zone has continuous electrolyte with lower oxygen in crevices. Each zone imposes a different corrosion mechanism, so one grade across an entire structure is rarely the correct answer.</p><p>Boundaries are not fixed heights. Wind direction, wave run-up, deck overhang, shelter from walls, and standing water move the effective splash line upward or downward along the same elevation. Mark transitions on the layout drawing and note which side of a joint faces the sea, because a bolt through a sheltered bulkhead can still see salt carried into the joint by drainage.</p>",
+        "zh": "<p>在选定材质或镀层之前，应先在图纸上把每一条紧固件安装线归入明确的暴露分区。飞溅线以上的大气区承受风载盐雾与降雨；飞溅区和潮汐区反复经历润湿、供氧与干燥交替；全浸区则长期处于电解质中，缝隙内部氧气不足。各分区的腐蚀机理不同，整座结构统一采用同一牌号通常并不合理。</p><p>分区边界并非固定标高。风向、波浪爬高、甲板挑檐、墙体遮挡以及积水都会使同一高度上的实际飞溅线上下移动。应在布置图上标出过渡位置，并注明接头哪一侧朝向海面，因为背风舱壁上的螺栓仍可能随排水带入盐分而受蚀。</p>"
+      }
+    },
+    {
+      "id": "crevice-and-washer-design-under-salt",
+      "heading": {
+        "en": "Why do stainless fasteners still pit under washers in salt service?",
+        "zh": "为什么不锈钢紧固件在盐雾环境下仍会在垫圈下产生点蚀",
+        "es": "¿Por qué los fijadores de acero inoxidable siguen sufriendo picaduras bajo las arandelas en ambiente salino?",
+        "fr": "Pourquoi les fixations inoxydables se piquent-elles encore sous les rondelles en milieu salin ?",
+        "pt": "Por que os fixadores de aço inoxidável ainda sofrem corrosão por pites sob as arruelas em meio salino?",
+        "ar": "لماذا تستمر المثبتات المصنوعة من الفولاذ المقاوم للصدأ في التآكل النقطي تحت الغسالات في الوسط الملحي؟",
+        "ru": "Почему нержавеющий крепеж всё же подвергается точечной коррозии под шайбами в солевой среде?",
+        "ja": "塩分環境でステンレス締結部品がワッシャー下で孔食する理由は？",
+        "de": "Warum neigen Edelstahl-Verbindungsmittel unter Waschern im Salzdienst dennoch zu Lochkorrosion?",
+        "hi": "नमकीन परिस्थितियों में स्टेनलेस फास्टनर वॉशर के नीचे पिटिंग क्यों करते हैं?"
+      },
+      "body": {
+        "en": "<p>A4 stainless resists chlorides through its molybdenum-bearing passive film, but that film needs oxygen to stay stable. A narrow gap under a washer or inside a thread root stagnates, depletes oxygen and concentrates chloride ions; once the passive film breaks locally, a small anodic pit forms inside a large cathodic surface and advances rapidly. This is crevice corrosion, not a grade failure in the ordinary sense.</p><p>Detail the joint to drain rather than trap. Use a washer with adequate bearing diameter to spread preload, avoid rough mating surfaces that hold a capillary gap, and prefer through-bolting over blind tapped holes in immersed or splash parts. Where a blind hole is unavoidable, provide a drainage path and specify a lubricant or sealing compound compatible with the service.</p>",
+        "zh": "<p>A4 不锈钢依靠含钼钝化膜抵抗氯离子，但钝化膜的稳定需要氧气。垫圈下方或螺纹牙底的狭窄缝隙会形成滞流区，氧气被消耗而氯离子富集；一旦钝化膜局部破坏，便在大阴极面积内形成小阳极点蚀坑并快速发展。这属于缝隙腐蚀，不能简单归结为牌号选错。</p><p>接头构造应利于排水而非积水。选用承压直径足够的垫圈分散预紧力，避免易形成毛细缝隙的粗糙配合面，浸没或飞溅部位优先采用通孔螺栓而非盲孔攻丝。无法避免盲孔时，应设置排水通路，并规定与工况相容的润滑剂或密封剂。</p>"
+      }
+    },
+    {
+      "id": "galvanic-isolation-in-marine-joints",
+      "heading": {
+        "en": "How should dissimilar metals be isolated in marine fastener joints?",
+        "zh": "船海紧固件接头中异种金属应如何实现完全隔离",
+        "es": "¿Cómo aislar metales disímiles en uniones con fijadores marinos?",
+        "fr": "Comment isoler les métaux dissemblables dans les assemblages de fixation marine ?",
+        "pt": "Como isolar metais dissímiles em juntas de fixação marinha?",
+        "ar": "كيف تُعزل المعادن المختلفة في وصلات المثبتات البحرية؟",
+        "ru": "Как изолировать разнородные металлы в морских болтовых соединениях?",
+        "ja": "海上締結継手で異種金属をどのように絶縁するか",
+        "de": "Wie werden ungleiche Metalle in marinen Schraubverbindungen elektrisch getrennt?",
+        "hi": "समुद्री फास्टनर जोड़ों में भिन्न धातुओं को कैसे अलग करें?"
+      },
+      "body": {
+        "en": "<p>Isolation works only when there is no continuous metallic path between the fastener and the parent structure. A nylon or PTFE washer under the head breaks the face contact, but a washer alone does not isolate the shank where it touches a tight clearance hole or the thread where it engages a tapped insert. Shoulder bushings and sleeves sized to the hole and shank are needed wherever a side contact exists.</p><p>Choose isolation materials for the actual exposure: low water absorption and resistance to salt, ultraviolet and temperature cycling matter as much as dielectric strength. Under preload, a soft polymer washer can creep and lose thickness, so recheck clamping after the joint settles and follow the tightening sequence stated in the assembly procedure.</p>",
+        "zh": "<p>隔离只有在紧固件与母材之间不存在连续金属通路时才有效。头部下方的尼龙或 PTFE 垫圈可切断端面接触，但若杆部与较小的通孔壁接触、或螺纹与攻丝镶件啮合，单靠垫圈无法实现隔离。凡存在侧向接触的部位，均应按孔径与杆径配置带肩衬套或绝缘套管。</p><p>绝缘材料应按实际环境选取：低吸水率以及耐盐、耐紫外、耐温变循环与介电强度同样重要。预紧力作用下软质聚合物垫圈可能发生蠕变减薄，因此应在接头稳定后复核夹紧状态，并按装配规程规定的顺序紧固。</p>"
+      }
+    },
+    {
+      "id": "thread-galling-and-lubrication-control",
+      "heading": {
+        "en": "How do you prevent galling when tightening stainless marine fasteners?",
+        "zh": "船海不锈钢紧固件紧固时如何防止咬死",
+        "es": "¿Cómo evitar el agarrotamiento al apretar fijadores de acero inoxidable en ambiente marino?",
+        "fr": "Comment éviter le grippage lors du serrage des fixations inoxydables en milieu marin ?",
+        "pt": "Como evitar o engripamento ao apertar fixadores de aço inoxidável em ambiente marinho?",
+        "ar": "كيف تمنع التآكل التلامسي عند شد المثبتات البحرية من الستانلس ستيل؟",
+        "ru": "Как предотвратить заедание при затяжке нержавеющего морского крепежа?",
+        "ja": "ステンレス製海上締結部品の締付けでかじりを防ぐには？",
+        "de": "Wie verhindert man Festfressen beim Anziehen von Edelstahl-Verbindungsmitteln im Marineeinsatz?",
+        "hi": "समुद्री स्टेनलेस फास्टनर कसते समय जाम होने से कैसे बचें?"
+      },
+      "body": {
+        "en": "<p>Austenitic stainless grades such as A2 and A4 gall when the sliding surfaces under the nut face and on the thread transfer metal across a thin, damaged passive film. The risk rises with repeated tighten-and-loosen cycles, high rotational speed and dry threads. Once galling starts, torque climbs without a matching rise in preload, and the assembly may seize before reaching the specified clamp load.</p><p>Control the friction condition rather than only the wrench setting. Apply a marine-compatible anti-seize or lubricant to the thread and nut bearing face, keep the run-down speed low, and use a calibrated torque wrench with a documented friction basis. If the assembly uses a torque-tension relationship from the project specification, confirm that the lubricant on site matches the condition assumed for that value.</p>",
+        "zh": "<p>A2、A4 等奥氏体不锈钢在螺母承压面与螺纹相对滑动时，薄而受损的钝化膜会被撕开并发生金属转移，从而产生咬死。反复松紧、转速过高和干摩擦都会加剧风险；咬死一旦开始，扭矩上升而预紧力并不同步增加，接头可能在达到规定夹紧力前就卡死。</p><p>应控制摩擦条件，而不只是设定扳手数值。螺纹与螺母支承面涂敷与海水工况相容的防咬合剂或润滑剂，降低旋入速度，并使用已校准的扭矩扳手，且记录所依据的摩擦条件。若项目规格给出扭矩—轴力关系，应确认现场润滑剂与取得该数值时的假设条件一致。</p>"
+      }
+    },
+    {
+      "id": "coating-damage-repair-at-site",
+      "heading": {
+        "en": "How do you handle coating damage during marine installation?",
+        "zh": "船海现场安装中镀层损伤应如何处理",
+        "es": "¿Cómo tratar los daños de recubrimiento durante la instalación marina?",
+        "fr": "Comment traiter les dommages de revêtement lors du montage marin ?",
+        "pt": "Como tratar danos de revestimento durante a instalação marinha?",
+        "ar": "كيف تُعالج أضرار الطلاء أثناء التركيب البحري؟",
+        "ru": "Как устранять повреждения покрытия при монтаже в морских условиях?",
+        "ja": "海上施工中の皮膜損傷はどのように処理すべきか",
+        "de": "Wie werden Beschädigungen der Beschichtung bei der Marine-Montage behandelt?",
+        "hi": "समुद्री स्थापना के दौरान कोटिंग क्षति का उपचार कैसे करें?"
+      },
+      "body": {
+        "en": "<p>Coated carbon steel fasteners lose their barrier at every scratch, edge chip or wrench mark, and chlorides attack the exposed steel directly. Damage is most likely where the bolt head seats against a sharp plate edge, where threads are dragged over a hole burr, or where electroplated or galvanised parts are handled with steel tools. Inspect the coating at the head, shank and thread before and after tightening.</p><p>Repair method follows the original coating system. For hot-dip galvanised parts, clean the exposed area to bright metal and apply a zinc-rich repair compound compatible with the surrounding galvanising, extending slightly onto the intact coating. For zinc-flake or paint systems, follow the coating supplier's documented touch-up procedure; do not substitute a cold galvanising spray without confirming compatibility.</p>",
+        "zh": "<p>涂层碳钢紧固件在划痕、棱边崩落或扳手咬伤处失去屏障，氯离子会直接侵蚀裸钢。损伤多发生在螺栓头压在锋利板边、螺纹拖过孔口毛刺，或用钢制工具搬运镀锌件时。紧固前后均应检查头部、杆部与螺纹的镀层完整性。</p><p>修补方式须与原镀层体系一致。热浸镀锌件应将裸露处清理至金属光泽，涂敷与周边镀锌层相容的富锌修补剂，并略微覆盖到完好镀层边缘。锌片涂层或涂装体系应按涂层供应商的书面修补规程执行，未经相容性确认不得随意改用冷镀锌喷剂。</p>"
+      }
+    },
+    {
+      "id": "marine-lot-documentation-and-reinspection",
+      "heading": {
+        "en": "What documents and reinspection checks should accompany a marine fastener lot?",
+        "zh": "船海紧固件批次应附带哪些文件与复检项目",
+        "es": "¿Qué documentos y reinspecciones debe acompañar a un lote de fijadores marinos?",
+        "fr": "Quels documents et contrôles de réinspection doivent accompagner un lot de fixations marines ?",
+        "pt": "Quais documentos e reinspecções devem acompanhar um lote de fixadores marinhos?",
+        "ar": "ما الوثائق وفحوصات إعادة الفحص التي يجب أن ترافق دفعة المثبتات البحرية؟",
+        "ru": "Какие документы и повторные проверки должны сопровождать партию морского крепежа?",
+        "ja": "海上向け締結部品ロットに添付すべき書類と再検査項目は？",
+        "de": "Welche Dokumente und Nachprüfungen sollten eine Charge mariner Verbindungsmittel begleiten?",
+        "hi": "समुद्री फास्टनर बैच के साथ कौन से दस्तावेज़ और पुनर्विचरण जाँच होनी चाहिए?"
+      },
+      "body": {
+        "en": "<p>A marine lot needs a traceable document chain, not a generic product leaflet. State the stainless grade and property class with its standard designation (for example A4-70 or A4-80 under ISO 3506-1), or for carbon steel the base grade under ISO 898-1 plus the coating specification and local thickness requirement. A mill test report issued under EN 10204 3.1 ties mechanical and chemical results to the heat number shown on the carton.</p><p>For coated parts, record the coating method, local thickness measurement points, thread gauge result after coating and any salt-spray test reference such as ASTM B117 or ISO 9227 with its exposure condition. Where the contract calls for third-party witnessing, attach the inspection body's report number and date to the same lot file so the document chain runs from the mill to the delivered carton.</p>",
+        "zh": "<p>船海批次需要可追溯的文件链，而非通用产品宣传页。不锈钢应注明牌号与性能等级及其标准代号（如 ISO 3506-1 下的 A4-70 或 A4-80）；碳钢则应注明 ISO 898-1 基材等级、镀层规格与局部厚度要求。按 EN 10204 3.1 签发的钢厂试验报告，可将力学与化学结果对应到纸箱标识的炉批号。</p><p>涂层件应记录镀覆工艺、局部测厚点位、镀后通止规检查结果，以及 ASTM B117 或 ISO 9227 等盐雾试验编号与试验条件。合同要求第三方见证时，将检验机构的报告编号与日期并入同一批次档案，使文件链从钢厂延续到交付纸箱。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
