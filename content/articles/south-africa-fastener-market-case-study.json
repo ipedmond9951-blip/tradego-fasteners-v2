@@ -281,6 +281,120 @@
       }
     },
     {
+      "id": "structural-grade-and-standard-selection",
+      "heading": {
+        "en": "Which property classes and standards govern structural bolts on South African steelwork?",
+        "zh": "南非钢结构螺栓按哪些性能等级与标准选型？",
+        "es": "¿Qué clases de propiedad y normas rigen los pernos estructurales en Sudáfrica?",
+        "fr": "Quelles classes de propriété et normes régissent les boulons structuraux en Afrique du Sud ?",
+        "pt": "Quais classes de propriedade e normas regem os parafusos estruturais na África do Sul?",
+        "ar": "ما فئات الخصائص والمعايير التي تحكم مسامير الهياكل في جنوب أفريقيا؟",
+        "ru": "Какие классы прочности и стандарты регламентируют конструкционные болты в Южной Африке?",
+        "ja": "南アフリカの鋼構造ボルトにはどの性能等級と規格が適用されるか？",
+        "de": "Welche Festigkeitsklassen und Normen gelten für Konstruktionsschrauben in Südafrika?",
+        "hi": "दक्षिण अफ्रीका के संरचनात्मक बोल्टों के लिए कौन से गुणधर्म वर्ग और मानक लागू होते हैं?"
+      },
+      "body": {
+        "en": "<p>Structural bolting for bridge and harbour steelwork is specified by property class and product standard, not by appearance. Grade 8.8 and 10.9 hex bolts follow ISO 898-1 for mechanical properties and ISO 4014 or ISO 4017 for dimensions; matching hex nuts follow ISO 898-2 in property class 8 or 10, and hardened washers follow ISO 7089 or ISO 7090 in hardness class 200 HV or 300 HV. Where a tender calls for ASTM A325 or A490 assemblies, treat ASTM F3125 as the governing assembly standard and keep metric and imperial lines separate.</p><p>Proof load, tensile strength and elongation are the decisive figures: under ISO 898-1, a class 8.8 bolt has a minimum tensile strength of 800 MPa and a proof load stress of 580 MPa; class 10.9 gives 1040 MPa and 830 MPa respectively. Do not pair a class 10.9 bolt with a class 8 nut, and specify thread length so that shear is transferred through the unthreaded shank rather than the thread root. Hot-dip galvanized assemblies should be ordered as a matched set under ISO 10684 so that nut overtapping matches the coating.</p><p>Buyer action: state the standard number, property class, diameter, pitch, nominal length and nut and washer class on every RFQ line, and require a head-marking drawing with the technical response. Consult the <a href=\"/en/industry/bolt-grade-markings-guide/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">bolt grade markings guide</a> and the <a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">DIN, ISO and ASTM comparison</a> when reconciling tender clauses.</p>",
+        "zh": "<p>桥梁与港口钢结构的螺栓连接应按性能等级与产品标准指定，不能凭外观判断。8.8 级与 10.9 级六角螺栓的力学性能依据 ISO 898-1，尺寸依据 ISO 4014 或 ISO 4017；配套六角螺母按 ISO 898-2 选用 8 级或 10 级，硬化垫圈按 ISO 7089 或 ISO 7090 选用 200 HV 或 300 HV 硬度等级。若招标文件要求 ASTM A325 或 A490 连接副，应以 ASTM F3125 作为组件主标准，并把公制与英制行项分开列示。</p><p>保证载荷（proof load）、抗拉强度与伸长率是决定性判据：按 ISO 898-1，8.8 级螺栓最小抗拉强度为 800 MPa，保证载荷应力为 580 MPa；10.9 级分别为 1040 MPa 与 830 MPa。不得将 10.9 级螺栓与 8 级螺母混配，并应注明螺纹长度，使剪力通过无螺纹杆部传递而非落在牙底。热浸镀锌连接副应按 ISO 10684 成套订购，确保螺母扩孔量与镀层厚度匹配。</p><p>买方动作：在每条询价行项中写清标准号、性能等级、直径、螺距、公称长度以及螺母与垫圈等级，并要求随技术回复提供头部标记图样。核对招标条款时可参考<a href=\"/zh/industry/bolt-grade-markings-guide/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">螺栓等级标记指南</a>与<a href=\"/zh/industry/fastener-standards-din-iso-astm-comparison/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">DIN、ISO 与 ASTM 标准对照</a>。</p>"
+      }
+    },
+    {
+      "id": "thread-dimension-and-fit-control",
+      "heading": {
+        "en": "How are thread fit and dimensional tolerances controlled on delivered bolts?",
+        "zh": "到货螺栓的螺纹配合与尺寸公差如何控制？",
+        "es": "¿Cómo se controlan el ajuste de rosca y las tolerancias dimensionales en los pernos entregados?",
+        "fr": "Comment contrôler l'ajustement du filetage et les tolérances dimensionnelles des boulons livrés ?",
+        "pt": "Como controlar o ajuste de rosca e as tolerâncias dimensionais dos parafusos entregues?",
+        "ar": "كيف تُضبط ملاءمة الخيط والتفاوتات البعدية في المسامير المُسلَّمة؟",
+        "ru": "Как контролируются посадка резьбы и размерные допуски поставленных болтов?",
+        "ja": "納品ボルトのねじ嵌合と寸法公差はどのように管理するか？",
+        "de": "Wie werden Gewindepassung und Maßtoleranzen bei gelieferten Schrauben geprüft?",
+        "hi": "डिलीवर किए गए बोल्टों में थ्रेड फिट और आयाम सहनशीलता कैसे नियंत्रित होती है?"
+      },
+      "body": {
+        "en": "<p>Thread fit and dimensional tolerances decide whether a delivered lot assembles correctly on site. Metric coarse threads are defined by ISO 261 and ISO 262; the usual fit for structural fasteners is 6g on the bolt and 6H on the nut, checked with GO and NO-GO ring and plug gauges under ISO 965-1. Fine-thread variants such as M20×1.5 must be called out explicitly, because they are not interchangeable with M20×2.5 even though nominal diameter is the same.</p><p>Length is measured from under the head to the thread end for ISO 4014 hex bolts, and product grade A holds tighter across-flats and head-height tolerances than grade B. Bolt hole clearance follows ISO 273: a normal clearance hole for M20 is 22 mm and a coarse series hole is 24 mm. For hot-dip galvanized bolts, verify post-coating thread clearance by running the matching overtapped nut by hand along the full thread length; a nut that binds indicates excessive zinc buildup rather than a wrong nominal diameter.</p><p>Buyer action: state the product grade, tolerance class, thread series and gauge standard on the drawing or RFQ, and require the supplier to report gauge acceptance results for every lot on the dimensional inspection sheet. Reject a lot where the first sample fails a GO or NO-GO check, instead of allowing informal touch-up of threads with a die.</p>",
+        "zh": "<p>螺纹配合与尺寸公差决定到货批次能否在现场顺利装配。公制粗牙螺纹依据 ISO 261 与 ISO 262；结构紧固件常用配合为螺栓 6g、螺母 6H，并按 ISO 965-1 用通规与止规的环规、塞规检验。M20×1.5 这类细牙变型必须在图纸中明确标注，因为虽然公称直径相同，它与 M20×2.5 不能互换。</p><p>按 ISO 4014 的六角螺栓，公称长度从头下量至螺纹末端；产品等级 A 的对边宽度与头高公差比等级 B 更严。螺栓孔径间隙依据 ISO 273：M20 的正常间隙孔为 22 mm，粗糙系列为 24 mm。对热浸镀锌螺栓，应手拧配套扩孔螺母走完全部螺纹长度以验证镀后配合；若螺母卡滞，说明锌层堆积过量，而不是公称直径选错。</p><p>买方动作：在图纸或询价单中注明产品等级、公差等级、螺纹系列与量规标准，并要求供方在尺寸检验单上逐批报告通止规结果。首件样品通止规不合格即应拒收该批，不允许用板牙私下修整螺纹后放行。</p>"
+      }
+    },
+    {
+      "id": "coating-thickness-and-hydrogen-risk",
+      "heading": {
+        "en": "How is coating thickness verified and hydrogen embrittlement avoided on high-strength lots?",
+        "zh": "高强度批次如何核验镀层厚度并规避氢脆风险？",
+        "es": "¿Cómo se verifica el espesor del recubrimiento y se evita la fragilización por hidrógeno?",
+        "fr": "Comment vérifier l'épaisseur du revêtement et éviter la fragilisation par l'hydrogène ?",
+        "pt": "Como verificar a espessura do revestimento e evitar a fragilização por hidrogênio?",
+        "ar": "كيف يُتحقق من سماكة الطلاء وكيف تُتجنب الهشاشة الهيدروجينية؟",
+        "ru": "Как контролируют толщину покрытия и предотвращают водородную хрупкость?",
+        "ja": "高強度ロットの皮膜厚さ検証と水素ぜい性回避はどう行うか？",
+        "de": "Wie wird die Beschichtungsdicke geprüft und Wasserstoffversprödung vermieden?",
+        "hi": "उच्च-शक्ति बैच में कोटिंग मोटाई और हाइड्रोजन भंगुरता कैसे जाँची जाती है?"
+      },
+      "body": {
+        "en": "<p>A coating clause must name both the process and the measured thickness, because zinc plated and hot-dip galvanized parts perform differently in a coastal Durban atmosphere. Hot-dip galvanizing is specified to ISO 1461 for general hardware and ISO 10684 for threaded fasteners, with a local minimum commonly set at 50 µm on threads and a higher mean on flat faces; zinc flake systems follow ISO 10683. Require magnetic-gauge or coating-mass readings at defined points on each sampled piece rather than a visual description.</p><p>Chloride exposure and wet-dry cycling promote white rust on zinc and red rust at coating defects. For salt-spray comparison, cite ISO 9227 or ASTM B117 together with exact exposure hours and a stated acceptance criterion for red rust, instead of an unsupported service-life claim. Electroplated bolts above property class 10.9 require controlled baking after plating and a hydrogen embrittlement test referenced to ASTM F1940 or ISO 10528 in the purchase clause.</p><p>Buyer action: obtain a coating report listing minimum, mean and maximum values per lot, check that any field repair of damaged coating follows the agreed touch-up procedure, and keep zinc flake or hot-dip systems separate from electroplated items on the inspection record.</p>",
+        "zh": "<p>镀层条款必须同时写明工艺与实测厚度，因为电镀锌与热浸镀锌件在德班沿海大气中的表现不同。通用五金热浸镀锌依据 ISO 1461，螺纹紧固件依据 ISO 10684，螺纹局部最小厚度通常设为 50 µm，平面平均厚度要求更高；锌片涂层体系依据 ISO 10683。应要求对每件抽样件在规定测点用磁性测厚仪或镀层质量法取值，而不接受仅作外观描述。</p><p>氯盐侵蚀与干湿交替会促使锌层产生白锈，并在镀层破损处出现红锈。做盐雾对比时应引用 ISO 9227 或 ASTM B117，并写明具体试验小时数与红锈接收判据，不采用无依据的寿命年限说法。性能等级高于 10.9 级的电镀螺栓，镀后需受控去氢烘烤，并在采购条款中注明按 ASTM F1940 或 ISO 10528 做氢脆试验。</p><p>买方动作：索取逐批列明最小值、平均值与最大值的镀层报告，确认现场破损补涂遵循约定工艺，并在检验记录中把锌片涂层、热浸镀锌与电镀锌分项登记。</p>"
+      }
+    },
+    {
+      "id": "head-marking-and-heat-traceability",
+      "heading": {
+        "en": "What head markings and certificate fields prove heat-to-carton traceability?",
+        "zh": "哪些头部标记与证书字段可证明炉号到箱号的追溯性？",
+        "es": "¿Qué marcas en la cabeza y campos del certificado garantizan la trazabilidad?",
+        "fr": "Quels marquages de tête et champs de certificat assurent la traçabilité du lot ?",
+        "pt": "Quais marcações de cabeça e campos do certificado garantem a rastreabilidade?",
+        "ar": "ما العلامات على الرأس وحقول الشهادة تثبت تتبع الدفعة؟",
+        "ru": "Какие маркировки головки и поля сертификата подтверждают прослеживаемость партии?",
+        "ja": "どの頭部表示と証明書項目がロット追跡性を証明するか？",
+        "de": "Welche Kopfkennzeichnungen und Zertifikatsfelder belegen die Rückverfolgbarkeit?",
+        "hi": "कौन से सिर चिह्न और प्रमाणपत्र फ़ील्ड बैच पता लगाने की पुष्टि करते हैं?"
+      },
+      "body": {
+        "en": "<p>Traceability starts with a legible head marking and ends with a certificate whose heat number matches the delivered cartons. Under ISO 898-1, a class 8.8 or 10.9 hex bolt carries the property class, the manufacturer identification mark and, where applicable, the symbol indicating hot-dip galvanizing after threading. Markings must stay readable after coating and handling; a ground-off or duplicated mark is grounds for rejection because material substitution cannot then be ruled out.</p><p>Request an EN 10204 type 3.1 inspection certificate for each heat, listing heat or melt number, chemical composition, tensile strength, yield strength, elongation, hardness and the standard invoked. A type 3.2 certificate adds third-party validation where the project specification calls for it. Cross-check the heat number printed on the carton label and the lot tag against the certificate before the goods are issued to site storage.</p><p>Buyer action: sample head marking, hardness and certificate fields together under an agreed plan such as ISO 3269, and quarantine the entire lot if a heat-number mismatch or an unmarked bolt appears. Keep the certificate, packing list and receiving record filed under the same purchase order and line number.</p>",
+        "zh": "<p>可追溯性始于清晰的头部标记，终于炉号与交付纸箱一致的检验证书。按 ISO 898-1，8.8 级或 10.9 级六角螺栓应带有性能等级、制造厂识别标志，适用时还应带有螺纹后热浸镀锌符号。标记在镀覆与搬运后仍须可辨；磨掉或重复出现的标记应作为拒收理由，因为无法排除混料替代。</p><p>应按炉号索取 EN 10204 3.1 类检验证书，列明炉号或熔炼编号、化学成分、抗拉强度、屈服强度、伸长率、硬度及所依据标准号。项目规格有要求时，3.2 类证书再增加第三方验证。货物入库前，应把纸箱标签与批次吊牌上的炉号同证书逐一核对。</p><p>买方动作：按 ISO 3269 等约定抽样方案同步核验头部标记、硬度与证书字段；一旦出现炉号不符或无标记螺栓，整批隔离。证书、装箱单与收货记录应按同一采购订单与行项号归档。</p>"
+      }
+    },
+    {
+      "id": "export-packing-and-carton-marking",
+      "heading": {
+        "en": "What export packing and carton marking protect a Durban-bound fastener lot?",
+        "zh": "发往德班的紧固件批次需要怎样的出口包装与箱唛？",
+        "es": "¿Qué embalaje de exportación y marcado protegen un lote con destino a Durban?",
+        "fr": "Quel emballage d'exportation et marquage protègent un lot à destination de Durban ?",
+        "pt": "Qual embalagem de exportação e marcação protegem um lote com destino a Durban?",
+        "ar": "ما التغليف والوسم الذي يحمي شحنة مسامير متجهة إلى ديربان؟",
+        "ru": "Какая экспортная упаковка и маркировка защищают партию в Дурбан?",
+        "ja": "ダーバン向け締結部品ロットを守る輸出梱包と箱唛は何か？",
+        "de": "Welche Exportverpackung und Kartonkennzeichnung schützen eine Sendung nach Durban?",
+        "hi": "डरबन भेजे जाने वाले फ़ास्टनर बैच को कौन-सा निर्यात पैकिंग और लेबलिंग सुरक्षित रखता है?"
+      },
+      "body": {
+        "en": "<p>Export packing protects both the zinc layer and the traceability chain from the factory to Durban. Specify export-grade cartons with a declared net weight per carton, an inner moisture barrier, desiccant for sea freight, and steel or plastic strapping on heat-treated pallets; any wooden packaging must carry an ISPM 15 treatment mark. One carton should hold one purchase-order line and one production lot, so that a receiving discrepancy can be isolated without sorting every pallet.</p><p>Each carton label should state the purchase order number, line item, product standard, property class, diameter and length, coating, quantity, net and gross weight, production lot and country of origin China. Markings must be printed or stencilled so that they survive humidity and handling; handwritten labels are not acceptable for a project quality dossier. Supply a packing list that ties carton numbers to line items and grand totals.</p><p>Buyer action: request pre-packing photographs of carton labels, pallet strapping and container loading before shipment, and reconcile carton counts and net weight against the packing list on arrival. Any carton with a damaged or missing label should be held aside for lot identification before issue.</p>",
+        "zh": "<p>出口包装同时保护锌层与从工厂到德班的追溯链。应规定出口级纸箱并注明单箱净重、内层防潮膜、海运干燥剂，以及热处理托盘上的钢带或塑钢带捆扎；木质包装须带 ISPM 15 处理标记。每箱只装一个采购订单行项与一个生产批次，这样到货差异可以定位，无需逐托盘翻拣。</p><p>每箱标签应包含采购订单号、行项号、产品标准、性能等级、直径与长度、镀层、数量、净重与毛重、生产批号以及原产国 China。标记须印刷或模板喷涂，以耐受潮湿和搬运；手写标签不得用于项目质量档案。随货装箱单应把箱号、行项与合计数量对应起来。</p><p>买方动作：装运前索取箱唛、托盘捆扎与集装箱装箱的影像记录，到货时按装箱单核对箱数与净重。标签破损或缺失的纸箱应先暂停发放，查明所属批次后再处理。</p>"
+      }
+    },
+    {
+      "id": "rfq-scope-and-incoming-lot-acceptance",
+      "heading": {
+        "en": "How should an RFQ define inspection scope and incoming lot acceptance?",
+        "zh": "询价单应如何界定检验范围与到货批次接收判据？",
+        "es": "¿Cómo debe definir una RFQ el alcance de inspección y la aceptación de lotes?",
+        "fr": "Comment une RFQ doit-elle définir le contrôle et la réception des lots ?",
+        "pt": "Como uma RFQ deve definir o escopo de inspeção e a aceitação de lotes?",
+        "ar": "كيف يحدد طلب العرض نطاق الفحص ومعايير استلام الدفعات؟",
+        "ru": "Как в запросе на предложение задать объем контроля и приемку партий?",
+        "ja": "照会書で検査範囲と入荷ロットの受入基準をどう定義すべきか？",
+        "de": "Wie sollte eine RFQ Prüfumfang und Wareneingangsprüfung festlegen?",
+        "hi": "RFQ में निरीक्षण का दायरा और बैच स्वीकार मानदंड कैसे परिभाषित करें?"
+      },
+      "body": {
+        "en": "<p>A usable South Africa RFQ separates technical scope from commercial terms and states the inspection basis up front. Each line should define the standard number, property class, dimensions, thread series, coating and minimum thickness, matched nut and washer, required head marking, documentary deliverables and the sampling standard for acceptance. Keep structural bolting, anchor bolts and general fasteners on separate lines so that a lower-grade item cannot be substituted inside a combined quantity.</p><p>On arrival, check carton count, label-to-packing-list consistency, head marking, thread gauge acceptance, dimensions and coating thickness on a defined sample under ISO 3269 before the lot enters general stock. Match the EN 10204 certificate heat number to the lot tag, and file the report with the delivery note. Where the local project specification invokes SANS 2001 or SABS 1377, record the specific clause in the inspection sheet instead of relying on a generic statement.</p><p>Buyer action: hold any nonconforming lot in a marked quarantine area, photograph the defect and cite the failed criterion, then agree on sorting or replacement in writing with the supplier before the material is used. Release only after the corrective lot has been re-sampled and its documents reconciled.</p>",
+        "zh": "<p>一份可用的南非询价单应把技术范围与商务条件分开，并预先写明检验依据。每行应定义标准号、性能等级、尺寸、螺纹系列、镀层与最小厚度、配套螺母垫圈、头部标记要求、随货单证以及接收抽样标准。结构螺栓、地脚螺栓与普通紧固件应分行列示，避免低等级件混入合并数量被替代。</p><p>到货时按 ISO 3269 规定抽样，在批次进入常规库存前核对箱数、标签与装箱单一致性、头部标记、螺纹通止规、尺寸与镀层厚度。将 EN 10204 证书的炉号与批次吊牌对应，并连同送货单归档。若当地项目规范引用 SANS 2001 或 SABS 1377，应在检验单上写明具体条款，而非依赖笼统符合声明。</p><p>买方动作：不合格批应放入标识清晰的隔离区，拍照记录缺陷并注明未通过判据，与供方书面确认挑选或补换后再处置。仅当纠正后的批次完成复抽且单证核对一致时方可放行使用。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",

@@ -261,6 +261,139 @@
       }
     },
     {
+      "id": "stainless-grade-and-chloride-criteria",
+      "heading": {
+        "en": "What distinguishes A2-70 from A4 grades in a coastal cold storage environment?",
+        "zh": "沿海冷链仓储环境中 A2-70 与 A4 等级有何区别？",
+        "es": "¿Qué diferencia hay entre A2-70 y A4 en almacenes fríos costeros?",
+        "fr": "Quelle différence entre A2-70 et A4 en entrepôt frigorifique côtier ?",
+        "pt": "Qual a diferença entre A2-70 e A4 em armazém frio costeiro?",
+        "ar": "ما الفرق بين A2-70 وA4 في مستودعات التبريد الساحلية؟",
+        "ru": "Чем A2-70 отличается от A4 в прибрежных холодильных складах?",
+        "ja": "沿岸コールドストレージで A2-70 と A4 はどう違うか？",
+        "de": "Worin unterscheiden sich A2-70 und A4 in Küstenkühlhäusern?",
+        "hi": "तटीय कोल्ड स्टोरेज में A2-70 और A4 ग्रेड में क्या अंतर है?"
+      },
+      "body": {
+        "en": "<p>Stainless selection in a Mombasa cold storage project is driven by chloride exposure and the required mechanical class, not by the word stainless alone. ISO 3506-1 defines austenitic groups A2 (roughly 304) and A4 (roughly 316), with property classes such as 70 and 80 indicating minimum tensile strength of 700 MPa and 800 MPa. The molybdenum addition in A4 improves resistance to pitting in chloride-bearing condensation, which is why exterior and washdown zones are commonly specified in A4-70 or A4-80 while dry interior framing may use A2-70.</p><p>Do not mix carbon steel and stainless fasteners on the same connection without an isolating washer or sleeve, because the galvanic couple accelerates corrosion of the carbon steel. Also verify that the nut property class and washer hardness are declared separately: an A4-70 bolt paired with an under-strength nut defeats the strength class regardless of the alloy.</p><p>Buyer action: split the bill of materials into dry-interior and chloride-exposed zones, state the ISO 3506-1 group and class on every line, and ask for the heat chemistry showing chromium, nickel and molybdenum values with the mill report See also the <a href=\"/en/industry/fastener-material-selection-guide/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">material selection guide</a> for substrate pairing.</p>",
+        "zh": "<p>蒙巴萨冷链仓储项目的不锈钢选型取决于氯离子暴露程度与所需力学等级，而不能只看不锈钢名称。ISO 3506-1 定义了奥氏体 A2 组（约合 304）与 A4 组（约合 316），70、80 等性能等级分别表示最小抗拉强度 700 MPa 与 800 MPa。A4 因含钼，对含氯冷凝水的点蚀抵抗力更好，因此室外与冲洗区域通常指定 A4-70 或 A4-80，干燥室内骨架可采用 A2-70。</p><p>未加绝缘垫圈或套管时，不得在同一连接节点混用碳钢与不锈钢紧固件，电偶作用会加速碳钢腐蚀。还应单独核对螺母性能等级与垫圈硬度：若 A4-70 螺栓配以强度不足的螺母，即使合金牌号正确，连接等级仍不成立。</p><p>买方动作：把物料清单按干燥室内区与氯盐暴露区分行，每行注明 ISO 3506-1 组别与性能等级，并随材质报告索取含铬、镍、钼实测值的炉号化学成分 材料配对可另参考<a href=\"/zh/industry/fastener-material-selection-guide/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">紧固件选材指南</a>。</p>"
+      }
+    },
+    {
+      "id": "cold-room-fastener-and-washer-compatibility",
+      "heading": {
+        "en": "Which washer and locking choices suit refrigerated chamber connections?",
+        "zh": "冷藏库连接宜选配哪些垫圈与防松件？",
+        "es": "¿Qué arandelas y elementos de bloqueo convienen en cámaras frigoríficas?",
+        "fr": "Quelles rondelles et dispositifs de blocage conviennent aux chambres froides ?",
+        "pt": "Quais arruelas e travamentos convêm em câmaras frigoríficas?",
+        "ar": "أي غسالات وأجهزة قفل تناسب وصلات غرف التبريد؟",
+        "ru": "Какие шайбы и стопорные элементы подходят для холодильных камер?",
+        "ja": "冷凍室の締結にはどの座金と緩み止めが適するか？",
+        "de": "Welche Unterlegscheiben und Sicherungen eignen sich für Kühlräume?",
+        "hi": "कोल्ड चैंबर कनेक्शन के लिए कौन-से वॉशर और लॉकिंग भाग उपयुक्त हैं?"
+      },
+      "body": {
+        "en": "<p>Austenitic stainless fasteners retain toughness at refrigerated chamber temperatures where carbon steel grades can become brittle, but the joint still fails if the washer and locking hardware are chosen poorly. Specify flat washers to ISO 7089 in the matching stainless group to spread bearing load over insulated sandwich panels, and use a spring washer or a nylon-insert lock nut to ISO 10511 only where vibration or thermal cycling actually loosens the joint.</p><p>Stainless-on-stainless threads are prone to galling under tightening because of adhesive wear. Mitigate this with a declared anti-seize compound compatible with cryogenic condensation, controlled tightening speed, and matched thread tolerance 6g/6H under ISO 965-1. Keep stainless tools separate from carbon steel tools to avoid iron transfer onto the surface, which later shows up as rust spots in a humid cold room.</p><p>Buyer action: define washer type, lock nut standard, anti-seize requirement and tool segregation in the installation clause, and include sample assembly torque verification before full-area fixing begins.</p>",
+        "zh": "<p>奥氏体不锈钢紧固件在冷藏库低温下仍能保持韧性，而碳钢等级可能变脆；但若垫圈与防松件选配不当，节点依然会失效。在夹芯保温板上分散承压时，应选用符合 ISO 7089、组别匹配的不锈钢平垫圈；仅在确有振动或温度循环导致松脱的位置，才使用弹簧垫圈或符合 ISO 10511 的尼龙嵌件锁紧螺母。</p><p>不锈钢对不锈钢螺纹在拧紧时易因粘着磨损产生咬死。可采用与低温冷凝环境相容的防咬合剂、受控拧紧速度，并按 ISO 965-1 匹配 6g/6H 螺纹公差来缓解。不锈钢工具应与碳钢工具分开存放使用，避免铁质转移附着表面，日后在潮湿冷库中表现为锈点。</p><p>买方动作：在安装条款中写明垫圈形式、锁紧螺母标准、防咬合剂要求与工具隔离，并在大面积固定前完成样件装配扭矩验证。</p>"
+      }
+    },
+    {
+      "id": "thread-gauge-and-surface-cleanliness",
+      "heading": {
+        "en": "How are thread gauge and surface cleanliness checked on stainless shipments?",
+        "zh": "不锈钢出货的螺纹量规与表面清洁度如何检验？",
+        "es": "¿Cómo se comprueban el calibre de rosca y la limpieza superficial en envíos de acero inoxidable?",
+        "fr": "Comment contrôler le calibre du filetage et la propreté de surface des envois inoxydables ?",
+        "pt": "Como verificar o calibrador de rosca e a limpeza superficial em remessas de inox?",
+        "ar": "كيف يُفحص مقياس الخيط ونظافة السطح في شحنات الفولاذ المقاوم للصدأ؟",
+        "ru": "Как проверяют калибр резьбы и чистоту поверхности нержавеющих поставок?",
+        "ja": "ステンレス出荷のねじゲージと表面清浄度はどう検査するか？",
+        "de": "Wie prüft man Gewindlehre und Oberflächensauberkeit bei Edelstahllieferungen?",
+        "hi": "स्टेनलेस शिपमेंट में थ्रेड गेज और सतह स्वच्छता कैसे जाँची जाती है?"
+      },
+      "body": {
+        "en": "<p>Stainless fasteners can pass dimensional inspection and still corrode early if free iron is left on the surface from forming or handling. Require a declared surface condition such as pickled and passivated, with the passivation process referenced to ASTM A967 or ISO 16048, and verify that the lot has been rinsed and packed without carbon steel contact. A ferroxyl spot test is a practical shop-floor check for free iron contamination on a sampled piece.</p><p>Threads should be checked with GO and NO-GO gauges to ISO 965-1 on the agreed 6g/6H fit, and lengths, head height and across-flats verified on a sample drawn under ISO 3269. Record gauge results and surface condition on the same lot inspection sheet so that a passivated but out-of-tolerance lot cannot be released against a clean dimensional report alone.</p><p>Buyer action: state both passivation standard and gauge standard in the RFQ, require the supplier to report sampling size and acceptance results per lot, and reject lots with visible iron staining, burrs or damaged passivation film See <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">quality control inspection procedures</a> for lot records.</p>",
+        "zh": "<p>不锈钢紧固件即使尺寸检验合格，若成型或搬运残留游离铁，仍可能早期腐蚀。应要求注明酸洗钝化等表面状态，钝化工艺参照 ASTM A967 或 ISO 16048，并确认批次已清洗且包装过程未接触碳钢。对抽样件做铁离子斑点试验，是车间核查游离铁污染的实用方法。</p><p>螺纹应按 ISO 965-1 对约定的 6g/6H 配合用通规与止规检验，长度、头高与对边宽度按 ISO 3269 抽样核对。量规结果与表面状态应记在同一份批次检验单上，避免出现尺寸报告合格却遗漏钝化状态的情况。</p><p>买方动作：在询价单中同时写明钝化标准与量规标准，要求供方逐批报告抽样数量与接收结果；发现明显铁斑、毛刺或钝化膜损伤的批次应予拒收 批次记录要求见<a href=\"/zh/industry/fastener-quality-control-inspection-procedures/\" class=\"text-primary-600 hover:text-primary-800 underline underline-offset-2\">质量控制检验流程</a>。</p>"
+      }
+    },
+    {
+      "id": "anchor-and-insulated-panel-fixings",
+      "heading": {
+        "en": "Which anchor and insulated-panel fixings suit a cold storage floor and envelope?",
+        "zh": "冷链仓储地面与围护结构应选用哪些锚栓和保温板固定件？",
+        "es": "¿Qué anclajes y fijaciones de paneles aislantes convienen en suelo y cerramiento frío?",
+        "fr": "Quels ancrages et fixations de panneaux isolants conviennent au sol et à l'enveloppe ?",
+        "pt": "Quais âncoras e fixações de painéis isolantes convêm no piso e envelope frio?",
+        "ar": "أي مراسٍ ومثبتات الألواح العازلة تناسب الأرضية والغلاف الخارجي؟",
+        "ru": "Какие анкеры и крепления теплоизоляционных панелей подходят для пола и ограждения?",
+        "ja": "冷蔵庫の床と外皮にはどのアンカーと断熱パネル固定金具が適するか？",
+        "de": "Welche Anker und Dämmplattenbefestigungen eignen sich für Boden und Hülle?",
+        "hi": "कोल्ड स्टोरेज फ़र्श और आवरण के लिए कौन से एंकर और इंसुलेटेड पैनल फ़िक्सिंग हैं?"
+      },
+      "body": {
+        "en": "<p>Cold storage fixings fall into two distinct jobs: anchoring the concrete floor and slab edges, and fastening insulated panels without crushing the core. For concrete, stainless mechanical expansion or undercut anchors are selected against concrete strength, embedment depth, edge distance and the design tension and shear; the design check should follow EN 1992-4 where that framework is adopted, with pull-out testing on representative concrete before bulk installation.</p><p>For insulated sandwich panels, long threaded rods or purpose-made panel screws transfer load to the steel or concrete substrate through a thermal-break washer that limits compression of the foam core. Specify washer diameter, sealing gasket material for low-temperature flexibility, hole size and the tightening limit that avoids crushing the panel skin. Keep the anchor lines and panel lines separate in the bill of materials because their inspection criteria differ.</p><p>Buyer action: request the anchor manufacturer's published load table and a written panel fixing detail, then witness a trial pull-out test and a panel compression check before releasing the full installation.</p>",
+        "zh": "<p>冷链仓储固定分为两类不同作业：混凝土地坪与板边锚固，以及在不压溃芯材的前提下固定保温夹芯板。混凝土部位应按混凝土强度、锚固深度、边距以及设计拉力与剪力选用不锈钢机械膨胀锚栓或后扩底锚栓；采用相应设计体系时可依据 EN 1992-4 复核，并在大面积安装前对代表性混凝土做拉拔试验。</p><p>保温夹芯板则通过长螺杆或专用面板螺钉把荷载传至钢或混凝土基层，并配合断热垫圈限制泡沫芯材受压。应注明垫圈直径、耐低温密封垫片材质、开孔尺寸以及避免压坏面板的拧紧上限。锚栓与面板固定件在物料清单中应分行列出，因为二者检验判据不同。</p><p>买方动作：索取锚栓厂家公布的承载表与书面面板固定节点，在大面积施工前旁站见证试拉拔试验与面板压缩核查。</p>"
+      }
+    },
+    {
+      "id": "export-packing-for-humid-sea-freight",
+      "heading": {
+        "en": "How should stainless fasteners be packed for humid sea freight to Mombasa?",
+        "zh": "发往蒙巴萨的不锈钢紧固件如何应对海运潮湿环境包装？",
+        "es": "¿Cómo empaquetar fijaciones inoxidable para el transporte marítimo húmedo a Mombasa?",
+        "fr": "Comment emballer les fixations inoxydables pour le fret maritime humide vers Mombasa ?",
+        "pt": "Como embalar fixações inoxidáveis para frete marítimo úmido a Mombasa?",
+        "ar": "كيف تُغلف المثبتات المقاومة للصدأ للشحن البحري الرطب إلى مومباسا؟",
+        "ru": "Как упаковывать нержавеющие крепежи для влажного морского пути в Момбасу?",
+        "ja": "モンバサ向け湿潤海上輸送のステンレス締結部品梱包は？",
+        "de": "Wie werden Edelstahlbefestigungen für feuchten Seetransport nach Mombasa verpackt?",
+        "hi": "मोंबासा भेजने वाले स्टेनलेस फ़ास्टनरों की आर्द्र समुद्री पैकिंग कैसे हो?"
+      },
+      "body": {
+        "en": "<p>Humid sea freight and condensation in a Mombasa container yard turn poor packing into surface staining even on stainless steel. Specify sealed inner polyethylene bags or moisture-barrier liners inside export-grade cartons, desiccant sized to the carton volume, and pallets Wrapped to limit direct salt spray contact; wooden pallets and crates must carry an ISPM 15 treatment mark. Keep A2 and A4 lots in separate cartons so that a grade mix-up is caught at receiving.</p><p>Each carton label should show the purchase order and line item, ISO 3506-1 group and class, diameter and length, quantity, net and gross weight, heat or lot number and country of origin China. One carton should correspond to one lot, and the packing list should map carton numbers to those lots and to the mill report references. Stock cartons off the floor on dunnage to avoid condensate wicking during storage before dispatch.</p><p>Buyer action: require pre-packing images of sealed liners, desiccant placement and labels, then check bag integrity and label-to-packing-list agreement on arrival before the goods enter the site store.</p>",
+        "zh": "<p>潮湿海运以及蒙巴萨集装箱堆场的冷凝水，会使包装不良即使在不锈钢表面也造成污渍。应在出口级纸箱内使用密封聚乙烯内袋或防潮内衬，按箱体容积放置干燥剂，并对托盘缠膜以减少盐雾直接接触；木托盘与木箱须带 ISPM 15 处理标记。A2 与 A4 批次分箱装载，便于到货时发现等级混装。</p><p>每箱标签应列明采购订单与行项、ISO 3506-1 组别与等级、直径与长度、数量、净重与毛重、炉号或批号以及原产国 China。一箱对应一批，装箱单应把箱号、批次与材质报告编号对应起来。发运前存放时纸箱应垫高离地，避免冷凝水从底部渗入。</p><p>买方动作：装运前索取内袋封口、干燥剂摆放与箱唛影像，到货后先检查内袋完整性与标签同装箱单一致性，再入库发放。</p>"
+      }
+    },
+    {
+      "id": "rfq-lines-and-receiving-dossier",
+      "heading": {
+        "en": "What RFQ lines and receiving documents keep a Kenya stainless order auditable?",
+        "zh": "肯尼亚不锈钢订单需要哪些询价行项与收货单证以保持可审计？",
+        "es": "¿Qué líneas de RFQ y documentos hacen auditable un pedido de acero inoxidable en Kenia?",
+        "fr": "Quelles lignes de RFQ et pièces rendent une commande inox auditable au Kenya ?",
+        "pt": "Quais itens de RFQ e documentos tornam auditável um pedido de inox no Quênia?",
+        "ar": "ما بنود طلب العرض ومستندات الاستلام تجعل طلب الفولاذ المقاوم للصدأ قابلاً للتدقيق؟",
+        "ru": "Какие строки RFQ и документы обеспечивают прослеживаемость заказа в Кении?",
+        "ja": "ケニアのステンレス発注を監査可能にする照会項目と受領書類は？",
+        "de": "Welche RFQ-Positionen und Empfangsdokumente machen einen Kenia-Auftrag prüfbar?",
+        "hi": "केनिया स्टेनलेस ऑर्डर को ऑडिट योग्य बनाने वाली RFQ पंक्तियाँ और दस्तावेज़ कौन से हैं?"
+      },
+      "body": {
+        "en": "<p>An auditable stainless order begins with an RFQ whose lines cannot be conflated. State the ISO 3506-1 group and property class, product standard, diameter, pitch, length, head and drive style, surface condition, washer and nut grade, quantity per carton, and required marking. Separate dry-interior A2-70 items from chloride-zone A4-70 or A4-80 items, and list installation hardware such as isolating washers and anti-seize compound on their own lines.</p><p>The receiving dossier should contain the mill test report with heat chemistry and mechanical values, the dimensional and surface inspection sheet with ISO 3269 sample size, the packing list, the invoice and the transport document. Match every heat number to a carton label and lot tag; a certificate that refers to a heat not present in the shipment invalidates traceability for that lot.</p><p>Buyer action: hold the lot in quarantine until both document reconciliation and physical sampling are closed, and record any nonconformance with photographs and the exact criterion failed before agreeing on sorting or replacement in writing.</p>",
+        "zh": "<p>可审计的不锈钢订单始于行项无法混淆的询价单。应注明 ISO 3506-1 组别与性能等级、产品标准、公称直径、螺距、长度、头部与驱动形式、表面状态、垫圈与螺母等级、每箱数量及标记要求。干燥室内 A2-70 件与氯盐区域 A4-70 或 A4-80 件须分行，绝缘垫圈与防咬合剂等安装辅材也应单列行项。</p><p>收货档案应包含带炉号化学成分与力学数值的材质报告、注明 ISO 3269 抽样数量的尺寸与表面检验单、装箱单、发票及运输单据。每个炉号应与箱唛和批次吊牌一致；证书所指炉号若未出现在本批货物中，该批追溯性即不成立。</p><p>买方动作：单证核对与实物抽样均完成后方可解除隔离；如有不合格，先拍照并记录具体未通过判据，再与供方书面确认挑选或补换。</p>"
+      }
+    },
+    {
+      "id": "thermal-movement-and-joint-layout",
+      "heading": {
+        "en": "How is differential thermal contraction handled in cold room fastening layouts?",
+        "zh": "冷藏库紧固布置如何处理差异热收缩？",
+        "es": "Cómo se gestiona la contracción térmica diferencial en cámaras frigoríficas?",
+        "fr": "Comment gérer la contraction thermique différentielle dans les chambres froides ?",
+        "pt": "Como gerir a contração térmica diferencial em câmaras frias?",
+        "ar": "كيف تُعالج الانكماشات الحرارية التفاضلية في تثبيت غرف التبريد؟",
+        "ru": "Как учитывают различие тепловых деформаций в креплении холодильных камер?",
+        "ja": "冷凍室の締結配置で異材熱収縮差をどう扱うか？",
+        "de": "Wie wird unterschiedliche Wärmeschrumpfung in Kühlraumverbindungen berücksichtigt?",
+        "hi": "कोल्ड रूम फ़ास्टनिंग लेआउट में विभिन्न तापीय संकुचन को कैसे संभाला जाता है?"
+      },
+      "body": {
+        "en": "<p>A cold storage envelope combines stainless steel, aluminium trim and insulated panels that contract at different rates when the chamber is cooled, so rigid fixing at every point builds stress into the panel joints. Austenitic stainless has a higher thermal expansion coefficient than carbon steel, and panel skins expand and contract over long wall runs. The layout should define fixed points and slotted or oversized-hole sliding points so that movement is accommodated without buckling the skin or pulling the sealant joint apart.</p><p>Specify slot orientation along the direction of movement, washer diameter large enough to bridge the slot, and a sealing washer that stays elastic at the operating temperature. Keep fixing spacing aligned with the panel manufacturer's structural span limits, and avoid clamping both faces of a panel rigidly to opposing substrates. Record fixed-point and sliding-point locations on the erection drawing before purchasing the fasteners.</p><p>Buyer action: ask for the panel maker's movement detail, include slotted holes and sliding washers as separate RFQ lines, and check the installed slots for free travel during the first cooling cycle.</p>",
+        "zh": "<p>冷藏库围护由不锈钢、铝合金收边与保温夹芯板组成，降温时各材料收缩率不同，若每点均刚性固定，会在板缝中积累应力。奥氏体不锈钢的热膨胀系数高于碳钢，而长墙面面板表皮也会随温度伸缩。布置图应明确固定点与长圆孔或扩孔滑动点，使位移得到释放，避免面板鼓曲或密封胶缝被拉开。</p><p>应注明长圆孔方向沿位移方向、垫圈直径足以覆盖槽口，以及密封垫圈在工作温度下保持弹性。固定间距应符合面板厂家给出的结构跨距限值，避免把面板两面同时刚性夹死在相对基层上。采购紧固件前，应在安装图上标出固定点与滑动点位置。</p><p>买方动作：索取面板厂家的位移节点详图，把长圆孔件与滑动垫圈单列询价行项，并在首次降温循环及后续温度稳定过程中，逐段检查槽口与销轴是否保留自由位移、密封垫圈是否压缩均匀，并把复核结果纳入冷库验收记录。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
