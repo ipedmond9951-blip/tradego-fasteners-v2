@@ -337,6 +337,82 @@
           }
         }
       ]
+    },
+    {
+      "id": "container-economics",
+      "heading": {
+        "en": "Container economics: what a 20 ft and 40 ft load really holds",
+        "zh": "集装箱经济性：20 尺与 40 尺到底能装多少",
+        "es": "Economía de contenedor: qué cabe en 20 y 40 pies",
+        "fr": "Économie de conteneur : ce que tiennent 20 et 40 pieds",
+        "pt": "Economia de contêiner: o que cabe em 20 e 40 pés",
+        "ar": "اقتصاديات الحاوية: ما تحمله 20 و40 قدماً",
+        "ru": "Экономика контейнера: что реально входит в 20 и 40 футов",
+        "ja": "コンテナ経済性：20ft・40ft に実際入る量",
+        "de": "Containereconomie: was wirklich in 20 und 40 Fuß passt",
+        "hi": "कंटेनर अर्थशास्त्र: 20 और 40 फुट में क्या आता है"
+      },
+      "body": {
+        "en": "<p>Fasteners are dense, so freight is limited by weight before volume. A 20 ft container is usually capped at 20-25 tonnes of payload and a 40 ft at 25-28 tonnes depending on the box and the carrier, which means a container of M12 bolts fills a small fraction of its volume before it reaches the limit. Sea freight per tonne therefore falls sharply with volume, and the supplier who quotes per kg with freight included is usually quoting a consolidated rate.</p><p>The practical consequence is that a mixed load is normal: several diameters, lengths and coatings in one container, packed so that the heavy cartons sit low and the box is not loaded beyond the weight limit for the route. Ask for a loading plan with weights per pallet before the box is sealed, because a container that is over the road limit in the destination country has to be repacked at the port.</p><p>Pallet configuration matters for receiving too. Euro pallets in a 20 ft fit differently from 1,200 by 1,000 pallets, and a configuration that loads well may unload badly if the receiver has no forklift that can reach the far end.</p>",
+        "zh": "<p>紧固件密度大，运费先受重量限制而不是体积限制。20 尺柜通常按 20-25 吨载荷上限，40 尺按 25-28 吨，取决于箱型与船公司；也就是说一柜 M12 螺栓在到达重量上限前，体积只用了很小一部分。因此每吨海运费随装载量急剧下降，供应商报的含运费单价，通常已是拼柜摊算后的价格。</p><p>实际结果就是混装是常态：几种直径、长度、涂层装一柜，重箱放低层，整柜不超该航线的重量限值。封箱前索取按托计的重量装载图，因为到目的国公路超限的柜，必须在港口掏箱重装。</p><p>托盘配置同样影响收货。欧标托盘与 1200×1000 托盘在 20 尺柜里的排布不同，装得进去的排法，若收货方没有能伸到柜底的叉车，卸起来就很糟。</p>"
+      }
+    },
+    {
+      "id": "quality-verification",
+      "heading": {
+        "en": "Verifying quality before shipment, not after arrival",
+        "zh": "发货前验证质量，而不是到港后",
+        "es": "Verificar la calidad antes del embarque",
+        "fr": "Vérifier la qualité avant expédition",
+        "pt": "Verificar a qualidade antes do embarque",
+        "ar": "التحقق من الجودة قبل الشحن",
+        "ru": "Проверка качества до отгрузки",
+        "ja": "出荷前に品質を検証する",
+        "de": "Qualität vor Versand prüfen, nicht nach Ankunft",
+        "hi": "शिपमेंट से पहले गुणवत्ता जाँच"
+      },
+      "body": {
+        "en": "<p>The cost of a quality problem is not the value of the goods; it is the value of the goods plus the freight plus the delay on a project. That arithmetic is why pre-shipment inspection pays for itself on a first order even when the unit price is low.</p><p>A sensible inspection covers four things: dimensions and thread gauging on a sample per size, mechanical properties on a sample per heat or lot (proof load, hardness), coating thickness and appearance, and marking. Third-party inspection is worth using where the buyer has no engineer in China; a witnessed inspection at the factory, with photographs of the test and the packing, is usually enough for repeat orders.</p><p>Agree the sampling plan at order stage. AQL-based plans are common for visual and dimensional checks; mechanical properties are better handled per lot, because a single bad heat is a whole lot. And specify what happens if the sample fails: the goods are held, reworked or rejected at the factory, not shipped with a credit note.</p>",
+        "zh": "<p>质量问题的代价不是货值，而是货值加运费再加项目延误。这道算术就是首单值得做发货前检验的原因，哪怕单价很低。</p><p>合理的检验覆盖四项：按规格抽样的尺寸与螺纹通止规；按炉号或批抽样的力学性能（保证载荷、硬度）；涂层厚度与外观；以及标记。买方在中国没有工程师时值得用第三方；返单通常一次工厂见证检验加测试与包装照片就够了。</p><p>抽样方案在订单阶段谈定。外观与尺寸常用 AQL 方案；力学性能更适合按批处理，因为一个炉号坏就是整批坏。同时要写明抽检不合格怎么办：货留在工厂返工或拒收，而不是带着折让发货。</p>"
+      }
+    },
+    {
+      "id": "cost-drivers",
+      "heading": {
+        "en": "What actually moves the price of a fastener order",
+        "zh": "真正推动紧固件订单价格的因素",
+        "es": "Qué mueve realmente el precio de un pedido",
+        "fr": "Ce qui fait réellement varier le prix",
+        "pt": "O que realmente move o preço do pedido",
+        "ar": "ما يحرك سعر الطلب فعلياً",
+        "ru": "Что реально двигает цену заказа",
+        "ja": "発注価格を実際に動かす要因",
+        "de": "Was den Preis einer Bestellung wirklich bewegt",
+        "hi": "ऑर्डर की कीमत वास्तव में क्या बदलता है"
+      },
+      "body": {
+        "en": "<p>Four inputs dominate: wire rod price, zinc or coating cost, energy for heat treatment, and freight. Wire rod is quoted against a domestic index that moves weekly, so a quotation held for a quarter is a bet on the index; coating cost tracks zinc and the price of the resin in zinc-flake systems; heat treatment is energy-intensive, which is why class 10.9 carries a premium over 8.8 beyond the alloy cost.</p><p>Then there are the order-specific drivers: diameter and length (a long bolt consumes more steel per piece and packs worse), thread length and tolerances, coating specification, marking and packaging, and the documentation package. A request for a 3.1 certificate, third-party inspection and heat-number packing adds cost that a plain commercial order does not carry.</p><p>The honest way to compare offers is per piece at the same specification, with freight and documentation separated out. Offers that differ by 15 % usually differ in coating thickness or in whether the mechanical test was actually run, not in the mill's efficiency.</p>",
+        "zh": "<p>四项投入主导价格：线材价格、锌或涂层成本、热处理能耗、运费。线材对标国内指数按周波动，报一个季度的固定价就是对指数的押注；涂层成本跟锌价和锌铝涂层里树脂的价格走；热处理耗能，所以 10.9 级相对 8.8 级的溢价超过合金本身的差价。</p><p>其次是订单特定因素：直径与长度（长螺栓单件耗钢多、装载效率差）、螺纹长度与公差、涂层规格、标记与包装、文件包。要求 3.1 证书、第三方检验、按炉号包装，这些成本是普通商业订单没有的。</p><p>诚实的比价方式是在同一规格下比单件价，并把运费与文件费用单列。差 15% 的两个报价，差别通常在涂层厚度或到底做没做力学试验，而不在钢厂效率。</p>"
+      }
+    },
+    {
+      "id": "payment-incoterms",
+      "heading": {
+        "en": "Payment, Incoterms and documents that clear customs",
+        "zh": "付款、贸易术语，以及能顺利清关的单证",
+        "es": "Pago, Incoterms y documentos de aduana",
+        "fr": "Paiement, Incoterms et documents douaniers",
+        "pt": "Pagamento, Incoterms e documentos aduaneiros",
+        "ar": "الدفع وشروط التجارة ومستندات التخليص",
+        "ru": "Оплата, Инкотермс и документы для таможни",
+        "ja": "支払い・インコタームズ・通関書類",
+        "de": "Zahlung, Incoterms und Zollpapiere",
+        "hi": "भुगतान, इनकोटर्म्स और सीमा शुल्क दस्तावेज़"
+      },
+      "body": {
+        "en": "<p>For a first order, a deposit against a proforma invoice with the balance against the bill of lading copy is the common arrangement; a letter of credit is worth the bank cost where the order is large or the buyer's bank requires it. Whichever is used, the payment terms and the documents that release the goods have to be aligned, because the leverage a buyer has is the documents, not the goods.</p><p>Incoterms decide where risk and cost transfer. FOB is the usual basis for a buyer who has a forwarder; CIF puts the freight and insurance on the seller but leaves the destination charges with the buyer, which is where unexpected costs appear. Say which port, and for inland destinations name the border post, because a CIF quote to a landlocked country is not a delivered price.</p><p>Documents: commercial invoice with HS code, packing list with weights and heat numbers, certificate of origin where a preferential rate applies, and the test certificates. Errors in the HS code or the description are the most common cause of port delays, and they are avoidable by confirming the code with the buyer's broker before the goods leave.</p>",
+        "zh": "<p>首单常用形式是：凭形式发票付定金，余款凭提单副本支付；订单金额大或买方银行要求时，信用证值那笔银行费用。无论用哪种，付款条件与放货单证必须对应，因为买方手里的杠杆是单证，不是货。</p><p>贸易术语决定风险与费用在哪里转移。买方有货代时常用 FOB；CIF 把运费保险放在卖方，目的港费用仍在买方，意外成本就出在这里。要写明港口；内陆目的地要写清边境口岸，因为报到内陆国的 CIF 不是到货价。</p><p>单证：带 HS 编码的商业发票、含重量与炉号的装箱单、适用优惠税率时的原产地证，以及检测证书。HS 编码或品名写错是港口延误最常见的原因，发货前与买方报关行核对编码即可避免。</p>"
+      }
     }
   ],
   "cta": {
