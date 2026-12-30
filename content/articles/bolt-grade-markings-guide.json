@@ -358,6 +358,120 @@
       }
     },
     {
+      "id": "iso-property-class-encoding-rules",
+      "heading": {
+        "en": "How does ISO 898-1 encode metric property classes?",
+        "zh": "ISO 898-1 如何编码公制性能等级",
+        "es": "¿Cómo codifica ISO 898-1 las clases de propiedad métricas?",
+        "fr": "Comment ISO 898-1 code-t-elle les classes de propriété métriques ?",
+        "pt": "Como a ISO 898-1 codifica as classes de propriedade métricas?",
+        "ar": "كيف تشفّر ISO 898-1 فئات الخواص المترية؟",
+        "ru": "Как ISO 898-1 кодирует классы прочности метрических болтов?",
+        "ja": "ISO 898-1 はメートル性能等級をどう符号化するか",
+        "de": "Wie codiert ISO 898-1 metrische Festigkeitsklassen?",
+        "hi": "ISO 898-1 मेट्रिक प्रॉपर्टी क्लास को कैसे परिभाषित करता है?"
+      },
+      "body": {
+        "en": "<p>Under ISO 898-1, a metric class such as 4.6, 5.8, 8.8, 9.8, 10.9, or 12.9 has two numbers separated by a dot. The first times 100 gives nominal tensile strength in MPa; the second is ten times the yield-to-tensile ratio. Class 8.8 thus means 800 MPa tensile and 0.8 ratio, or 640 MPa nominal yield.</p><p>The pair sets minimum values, not one exact result, and the diameter range matters because very small or large diameters can carry different limits. Classes 8.8 and 9.8 share nominal tensile strength but differ in yield ratio and heat treatment, so they are not interchangeable where proof load governs.</p><p>Head marking identifies the class assigned under the referenced ISO 898-1 edition. It is a manufacturer's identification mark, not a statement that a batch passed a particular inspection or that the supplier holds a certificate.</p>",
+        "zh": "<p>ISO 898-1 中，4.6、5.8、8.8、9.8、10.9、12.9 等公制性能等级由点号分隔的两位数字组成。首位数乘 100 得公称抗拉强度（单位 MPa），第二位数为屈服强度与抗拉强度之比的十倍。8.8 级即公称抗拉 800 MPa、屈强比 0.8，对应公称屈服 640 MPa。</p><p>这组数字规定的是最低力学限值，并非单一实测值；适用公称直径范围同样重要，极小或极大直径的限值可能不同。8.8 与 9.8 的公称抗拉强度相同，但屈强比与热处理路径不同，在依赖保证载荷的设计中不能随意互换。</p><p>头部标记只是制造方按所引用 ISO 898-1 版本打上的性能等级识别码，本身既不代表某一批次已通过特定检验，也不代表供应商持有任何体系证书。</p>"
+      }
+    },
+    {
+      "id": "standard-and-grade-correspondence",
+      "heading": {
+        "en": "Which standards govern which bolt grade designations?",
+        "zh": "哪些标准对应哪些螺栓等级牌号",
+        "es": "¿Qué normas rigen las designaciones de grado de los pernos?",
+        "fr": "Quelles normes régissent les désignations de qualité des boulons ?",
+        "pt": "Quais normas regem as designações de grau dos parafusos?",
+        "ar": "ما المعايير تحكم تسميات درجات المسامير؟",
+        "ru": "Какие стандарты определяют обозначения классов болтов?",
+        "ja": "どの規格がどのボルト等級記号を規定するか",
+        "de": "Welche Normen regeln welche Festigkeitsgrad-Bezeichnungen?",
+        "hi": "कौन-से मानक किन बोल्ट ग्रेड पदनामों को नियंत्रित करते हैं?"
+      },
+      "body": {
+        "en": "<p>Metric hex bolts to ISO 4014 and ISO 4017, and socket cap screws to ISO 4762, take classes from ISO 898-1; older DIN 931 and DIN 933 cover the same dimensional families but require checking the cited revision. Structural assemblies follow EN 14399, pairing 8.8 or 10.9 with a defined nut and washer system and its own verification tests.</p><p>Inch-series products use other systems: ASTM F3125 covers structural Grades A325 and A490, SAE J429 defines Grades 2, 5, and 8, and ASTM A193 B7 and B8 are common studs for pressure and high-temperature service. These designations are not numerical equivalents of ISO classes.</p><p>A purchase order names product standard, grade, and edition together. Substituting SAE Grade 5 for ISO 8.8 or treating A325 as a synonym for 10.9 ignores differences in chemistry, heat treatment, proof testing, and tolerances.</p>",
+        "zh": "<p>ISO 4014、ISO 4017 六角头螺栓与 ISO 4762 内六角圆柱头螺钉的性能等级取自 ISO 898-1；旧 DIN 931、DIN 933 对应相同尺寸系列，但仍须核对其所引版本。结构螺栓连接副执行 EN 14399，8.8 或 10.9 级与规定的螺母、垫圈成套使用，并有独立验证试验要求。</p><p>英制产品采用另一套体系：ASTM F3125 涵盖 A325、A490 等高强度结构螺栓，SAE J429 规定 2、5、8 级机器螺栓与方颈螺栓；高温与受压螺柱常用 ASTM A193 B7、B8。这些牌号与 ISO 等级之间不存在简单数值等同关系。</p><p>采购单应同时写明产品标准、等级牌号与版本。把 SAE 5 级当作 ISO 8.8 替代，或将 A325 直接等同于 10.9 级，都会忽略化学成分、热处理、保证载荷试验及尺寸公差差异，使设计依据失效。</p>"
+      }
+    },
+    {
+      "id": "inch-series-head-markings",
+      "heading": {
+        "en": "How are inch-series and structural bolt grades marked on the head?",
+        "zh": "英制与结构螺栓的等级如何在头部标记",
+        "es": "¿Cómo se marcan en la cabeza los grados de pernos en pulgadas y estructurales?",
+        "fr": "Comment les classes de boulons en pouces et structuraux sont-elles marquées sur la tête ?",
+        "pt": "Como os graus de parafusos em polegadas e estruturais são marcados na cabeça?",
+        "ar": "كيف تُوسم درجات المسامير البوصية والإنشائية على الرأس؟",
+        "ru": "Как маркируют на головке классы дюймовых и конструкционных болтов?",
+        "ja": "インチ系・構造用ボルトの等級は頭部にどう表示されるか",
+        "de": "Wie werden Zoll- und Konstruktionsbolten auf dem Kopf gekennzeichnet?",
+        "hi": "इंच-सीरीज़ और स्ट्रक्चरल बोल्ट ग्रेड सिर पर कैसे चिह्नित होते हैं?"
+      },
+      "body": {
+        "en": "<p>SAE J429 Grade 5 bolts carry three radial lines on the head and Grade 8 six, with the manufacturer's mark. ASTM F3125 A325 and A490 heads carry grade symbols and the producer's mark; exact form depends on the standard edition, diameter, and product type.</p><p>ASTM A193 studs and threaded rods are commonly marked at the end with symbols such as B7 or B8, sometimes with heat identification. Since ends are often cut or damaged on site, an unreadable end mark should not be the sole basis for identification.</p><p>Head marks are applied before or after heat treatment per the product standard, and legibility varies with coating thickness on galvanized parts. A mark declares the producer's grade; mechanical verification remains a separate contract-defined step.</p>",
+        "zh": "<p>SAE J429 的 5 级螺栓以头面三条放射线识别，8 级为六条放射线，并附制造厂标记。ASTM F3125 的 A325、A490 头部带有等级识别符号与生产方标记；具体标记形态由标准版本规定，并随直径与产品类型有所区别。</p><p>按 ASTM A193 标识的螺柱与牙条常在端面打上 B7、B8 等等级符号，有时附炉号识别。现场切割或端面损伤会破坏标记，因此端面字样不可作为材料判定的唯一依据。</p><p>头标在热处理前或后施加取决于产品标准，热浸镀锌件的镀层厚度也会影响可读性。头部标记体现的是生产方的等级声明，力学性能是否达标仍需按合同另行试验与出证。</p>"
+      }
+    },
+    {
+      "id": "marking-versus-test-documentation",
+      "heading": {
+        "en": "What test evidence backs a stamped grade, and who issues it?",
+        "zh": "冲印等级背后需要哪些试验证据、由谁签发",
+        "es": "¿Qué evidencia de ensayo respalda el grado estampado y quién la emite?",
+        "fr": "Quelles preuves d'essai étayent la classe estampée et qui les délivre ?",
+        "pt": "Qual evidência de ensaio sustenta o grau estampado e quem a emite?",
+        "ar": "ما أدلة الاختبار التي تدعم الدرجة المختومة ومن يصدرها؟",
+        "ru": "Какие протоколы подтверждают клеймо класса и кто их выдает?",
+        "ja": "打刻等級を裏付ける試験記録は何で誰が発行するか",
+        "de": "Welche Prüfnachweise stützen die gestempelte Klasse und wer stellt sie aus?",
+        "hi": "स्टैम्प किए गए ग्रेड के पीछे कौन-सा परीक्षण प्रमाण होता है और कौन जारी करता है?"
+      },
+      "body": {
+        "en": "<p>ISO 898-1 defines mechanical tests that substantiate a class: tensile strength, yield or proof stress, elongation, and hardness, with impact requirements for certain classes and conditions. Tests run on finished bolts or representative pieces under the standard's sampling rules, not inferred from the head stamp.</p><p>Results appear in an EN 10204 document, typically type 3.1 for supplier verification or type 3.2 when a contract-designated party witnesses release. EN 14399 structural assemblies may also require suitability or preload verification tests.</p><p>The purchase order is controlling: it states product standard and edition, property class, sampling level, document type, and whether an independent laboratory or witness is involved, making evidence verifiable without implying any supplier certification.</p>",
+        "zh": "<p>ISO 898-1 规定了支撑性能等级的力学试验项目，包括抗拉强度、屈服或保证应力、伸长率与硬度，特定等级与条件还要求冲击试验。试验按标准抽样规则在成品螺栓或代表性试样上完成，不能仅凭头标推断。</p><p>结果记入按 EN 10204 出具的钢厂或制造方检验文件：常见 3.1 型为供方自检声明，合同约定由指定方见证并签署放行的则采用 3.2 型。执行 EN 14399 的高强度结构连接副，合同还可要求连接副适用性或预紧力验证试验。</p><p>采购订单是控制性文件，应写明产品标准与版本、性能等级、抽样或检验水平、所需文件类型，以及是否引入独立实验室或见证方。把这些要求写清，证据即可核查，同时不隐含供应商持有任何特定认可或体系证书。</p>"
+      }
+    },
+    {
+      "id": "temperature-and-preload-limits",
+      "heading": {
+        "en": "How do temperature and preload requirements constrain grade selection?",
+        "zh": "温度与预紧力要求如何限制等级选择",
+        "es": "¿Cómo restringen la temperatura y la precarga la elección del grado?",
+        "fr": "Comment la température et la précontrainte limitent-elles le choix de la classe ?",
+        "pt": "Como temperatura e pré-carga restringem a escolha do grau?",
+        "ar": "كيف تحدد درجة الحرارة والقوة المسبقة اختيار الدرجة؟",
+        "ru": "Как температура и требования к затяжке ограничивают выбор класса?",
+        "ja": "温度と予荷重要件は等級選定をどう制約するか",
+        "de": "Wie schränken Temperatur und Vorspannung die Wahl der Festigkeitsklasse ein?",
+        "hi": "तापमान और प्रीलोड आवश्यकताएँ ग्रेड चयन को कैसे सीमित करती हैं?"
+      },
+      "body": {
+        "en": "<p>Higher classes raise tensile strength but do not remove the need to check preload, relaxation, and temperature. At elevated service temperature, quenched and tempered steel loses strength and may relax under sustained clamp load, so the design states allowable stress at operating temperature, not room-temperature class values.</p><p>At low temperature, toughness governs and impact requirements apply to the selected class and thickness. In corrosive service, high hardness, coating process, and tensile stress raise hydrogen embrittlement and stress corrosion cracking risk; choosing class 10.9 or 12.9 without that context can reduce robustness.</p><p>Preload joints also depend on clamped-part stiffness and matched nut and washer classes. The head grade defines only the bolt's mechanical class; holding clamp load is a system calculation covering engagement, bearing area, and relaxation.</p>",
+        "zh": "<p>提高性能等级可增加抗拉强度，但不能替代对预紧力、应力松弛与温度的校核。较高工作温度下，调质碳钢强度下降且持续夹紧力下可能松弛，设计文件应给出工作温度对应的许用应力，而不能直接套用室温等级值。</p><p>低温工况下韧性成为控制指标，所选等级与产品厚度需满足相应冲击试验要求。高强度紧固件在腐蚀环境中，高硬度、镀层工艺与拉应力叠加会提高氢脆与应力腐蚀开裂风险；脱离环境和镀层条件单纯指定 10.9 或 12.9 级，反而可能降低可靠性。</p><p>以预紧力工作的连接还取决于被夹紧件刚度以及与螺栓匹配的螺母、垫圈等级。头部冲印只定义螺栓自身力学等级，连接能否长期保持夹紧力，须按螺纹旋合、承压面积与松弛进行系统计算。</p>"
+      }
+    },
+    {
+      "id": "mislabeled-and-mixed-lot-checks",
+      "heading": {
+        "en": "How do buyers detect mislabeled or mixed-grade bolt lots?",
+        "zh": "如何识别标记错打或混级的螺栓批次",
+        "es": "¿Cómo detectar lotes de pernos mal etiquetados o mezclados?",
+        "fr": "Comment repérer les lots de boulons mal marqués ou de classes mélangées ?",
+        "pt": "Como detectar lotes de parafusos mal marcados ou de graus misturados?",
+        "ar": "كيف يكتشف المشتري دفعات المسامير ذات الوسم الخاطئ أو الدرجات المختلطة؟",
+        "ru": "Как выявить партии болтов с неверным клеймом или смешанными классами?",
+        "ja": "等級表示違いや混在ロットをどう見分けるか",
+        "de": "Wie erkennt man falsch gestempelte oder gemischte Boltenchargen?",
+        "hi": "गलत चिह्नित या मिश्रित ग्रेड बोल्ट बैच कैसे पहचानें?"
+      },
+      "body": {
+        "en": "<p>Marking irregularities warn of trouble: shallow or doubled stamps, re-stamped heads, inconsistent producer symbols, or head markings differing from the carton label justify holding the lot. Sort a sample by mark and check hardness and key dimensions before deciding between labelling error and grade mixture.</p><p>Incoming inspection under an agreed plan such as ISO 3269 combines marking checks, hardness, thread gauges, and matching the document's heat number and class to the cartons. Photograph representative marks and retain them with the receiving record.</p><p>Never blend two partial lots of different classes in one bin, even from the same supplier. A mixed bin turns a traceable grade into an assumption, and one low-class bolt in a critical joint can govern failure of the whole connection.</p>",
+        "zh": "<p>标记异常是早期预警信号：印记过浅或重叠、二次打标、厂标不一致，或头部等级与箱标不符，都应暂扣批次。先按头标分样，对照相应产品标准测量硬度与关键尺寸，再判断属于标签差错还是真实混级。</p><p>按双方约定的 ISO 3269 等抽样方案开展来料检验，可组合外观标记核对、硬度检测、螺纹通止检查，并核实检验文件中的炉号与等级是否对应到货箱。代表性头标应拍照并随收货记录归档。</p><p>即使出自同一供应商，也不得把两个不同等级的零星批次并入同一料箱。混装会让可追溯等级变成猜测，关键连接中只要混入一颗低等级螺栓，就可能决定整个接头的失效。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
