@@ -621,3 +621,11 @@
 - 回信按 Edmond 2026-12-28 定的口径（客户不问的不写），全文 58 词：仅确认这两点 ＋ 固定尾块（要对方 WhatsApp、我方 +86 159 6340 9951、本站 aimwaterproof.com）。**无附件、无报价、无 MOQ/交期/认证、无追问**。
 - 发信域 `sales@mail.aimwaterproof.com`（SES raw MIME，保持防水线不串紧固件线），Reply-To `sales@tradego-fasteners.com`；Message-ID `<179851178747.67558.9360034985820857769@mail.aimwaterproof.com>`，SES MessageId `010001a2bfa8214c-5290127a-fe57-451a-aedf-7814bc9516d1-000000`，HTTP 200。
 - Lead id 17774 回写 `contacted`＋last_contact_at；冷邮序列 `enr_522e772d3d12589845` completed=true，不再发第 2 封。追踪名单第 8 行改「已回待跟进」，下次动作 2027-01-05。
+
+### 2026-12-30 10:20 CST ｜ 刚果金 Chemaf S.A 主动询盘（20 行紧固件，PR 2000003106）
+
+- 来信：2026-12-29 16:08 +0200，`dkv@mimdrc.com`（D K Vasantha，Sr. Manager Procurement），主题 `Offer request for fasteners`，Message-ID `<CAC38KxBT4iAKG3DXPBppZjZWPN4frd9kAYs1dM0CPmgQYRMYrw@mail.gmail.com>`。来源为 inbound（非我方冷邮，`customer_leads`/`email_tracking` 均无该域记录）。
+- 需求：一个 PR 号下 20 行——梁夹 BEAM CLAMP EG（OL 1272/1271/1796）、M10/M12 锥头螺钉、M12 弹簧螺母、OL 1062 FLAT FITTING、M12×40 六角紧定、OL 1000 2.5 单件 6 米 HDG，各 6,000 支（单件 500）；GI 螺栓螺母带垫 8 种规格各 600 套；SS 螺栓螺母带垫 8×25 / 6×25 各 10,000 套。
+- 缺口：梁夹与 FLAT FITTING 无图纸（OL 为对方内部料号）、GI 强度等级与 SS 材质未给、交货地未给（Kolwezi 内陆，需定达累斯萨拉姆/德班/贝拉）。
+- 待核验：签名 `Chemaf S.A`（chemaf.com）与实际发件域 `mimdrc.com` 不一致，并列 `dkv@thriveni.com`；内容为真采购单，无链接无附件，判 A 不判 C，回信前先确认报价主体。
+- 动作：按 2026-12-28 邮件口径已起草两段式短回（不在邮件报价，引 WhatsApp，要对方 WhatsApp），草稿 `~/Doubao/tradego-social/inbox/2026-12-30-回信草稿-Chemaf.md`，**等 Edmond 批准后发**。
