@@ -12,13 +12,21 @@
   1. JSON 可解析、sections 里 id 唯一
   2. 每个 section 的 heading 具备 10 语种 (en,zh,es,fr,pt,ar,ru,ja,de,hi)
   3. body.en 词数 >= --min-en（默认 1680，整篇合计）
-  4. zh/en 比 >= 0.45（check-body-len 同口径）
-  5. 同节同语种内的完全重复段落（>30 字/词才算）
-  6. 红线（只判 git diff 新增内容，存量不算）：产地、认证、报价/交期承诺
+  4. **本地语完整度（与站点 src/lib/articles.ts 同口径）**：
+     逐节 plainLen(body[loc]) * factor >= plainLen(body.en) * 0.5
+     factor: zh 2、ja 1.6、其余 1（中文/日文信息密度折算，跟 localeSectionShare 完全一致）
+     —— 旧版这里用"zh 汉字数 / en 词数 >= 0.45"，与站点自己的判据不同口径，
+        第 6–8 批因此漏掉了 zh 偏薄（en 字符数的一半才叫完整翻译），故改正。
+  5. 已存在的本地语 body 不得为空串（空串会被渲染层回落 en，白白占位且拉低完整度）
+  6. 同节同语种内的完全重复段落（>30 字/词才算）
+  7. 红线（只判 git diff 新增内容，存量不算）：产地、认证、报价/交期承诺
 """
 import argparse, json, os, re, subprocess, sys
 
 LANGS = ["en", "zh", "es", "fr", "pt", "ar", "ru", "ja", "de", "hi"]
+# 与站点 localeSectionShare 同口径：中文/日文信息密度高，字符数按折算系数后再比
+LOCALE_FACTOR = {"zh": 2.0, "ja": 1.6}
+PARITY = 0.5
 RED = [
     ("产地-禁Weifang", re.compile(r"weifang|shandong|潍坊|山东", re.I)),
     ("认证-持有类", re.compile(r"ISO\s?9001|SABS[-\s]?certified|CE[-\s]?mark|certified by us|已认证|持有[^，。；]{0,6}认证|SABS认证", re.I)),
@@ -31,6 +39,9 @@ WDIR = "content/articles"
 
 def en_words(s):
     return len(re.findall(r"[A-Za-zÀ-ÿ0-9'-]+", re.sub(r"<[^>]+>", " ", s or "")))
+
+def plain_len(s):
+    return len(re.sub(r"\s+", "", re.sub(r"<[^>]+>", "", s or "")))
 
 def zh_chars(s):
     return len(re.findall(r"[\u4e00-\u9fff]", s or ""))
@@ -119,7 +130,7 @@ def main():
         fixed_paras = 0
         if a.fix:
             for s in d["sections"]:
-                for lang in list(s["body"].keys()):
+                for lang in list((s.get("body") or {}).keys()):
                     new, removed = dedupe(s["body"][lang])
                     new = fix_red(new)
                     fixed_paras += len(removed)
@@ -130,18 +141,40 @@ def main():
                 notes.append(f"自动去重 {fixed_paras} 段")
         else:
             for s in d["sections"]:
-                for lang in list(s["body"].keys()):
+                for lang in list((s.get("body") or {}).keys()):
                     _, removed = dedupe(s["body"][lang])
                     if removed:
                         problems.append(f"{s['id']}/{lang} 重复段落 {len(removed)}")
 
-        en = sum(en_words(s["body"].get("en", "")) for s in d["sections"])
-        zh = sum(zh_chars(s["body"].get("zh", "")) for s in d["sections"])
+        en = sum(en_words((s.get("body") or {}).get("en", "")) for s in d["sections"])
+        zh = sum(zh_chars((s.get("body") or {}).get("zh", "")) for s in d["sections"])
         ratio = zh / en if en else 0
         if en < a.min_en:
             problems.append(f"en 词数 {en} < {a.min_en}")
-        if ratio < 0.45:
-            problems.append(f"zh/en 比 {ratio:.2f} < 0.45")
+
+        # 本地语完整度：站点同口径（本节 plainLen(loc)*factor >= plainLen(en)*0.5）
+        thin, empty = {}, []
+        for s in d["sections"]:
+            body = s.get("body") or {}
+            en_pl = plain_len(body.get("en", ""))
+            if en_pl < 100:
+                continue
+            for loc, val in body.items():
+                if loc == "en":
+                    continue
+                pl = plain_len(val)
+                if pl == 0:
+                    empty.append(f"{s['id']}.{loc}")
+                    continue
+                if pl * LOCALE_FACTOR.get(loc, 1.0) < en_pl * PARITY:
+                    thin.setdefault(loc, []).append(f"{s['id']}({pl}/{en_pl})")
+        if empty:
+            problems.append(f"本地语 body 为空: {empty[:4]}")
+        if thin.get("zh"):
+            problems.append(f"zh 偏薄 {len(thin['zh'])} 节: {thin['zh'][:3]}")
+        rest = {k: v for k, v in thin.items() if k != "zh"}
+        if rest:
+            notes.append("非 zh 语种偏薄 " + "、".join(f"{k}×{len(v)}" for k, v in rest.items()))
 
         inc = added_lines(path)
         hits = []

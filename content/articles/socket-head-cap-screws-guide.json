@@ -270,6 +270,120 @@
       }
     },
     {
+      "id": "socket-drive-geometry-and-standards",
+      "heading": {
+        "en": "How do socket geometry and drive standards define compatibility?",
+        "zh": "内六角几何尺寸与驱动标准如何决定互换性",
+        "es": "¿Cómo definen la geometría del alojamiento y las normas de accionamiento la compatibilidad?",
+        "fr": "Comment la géométrie de l'alésage hexagonal et les normes d'entraînement définissent-elles la compatibilité ?",
+        "pt": "Como a geometria do encaixe hexagonal e as normas de acionamento definem a compatibilidade?",
+        "ar": "كيف تحدد هندسة التجويف السداسي ومعايير التشغيل التوافق بين القطع؟",
+        "ru": "Как геометрия шестигранного гнезда и стандарты привода определяют совместимость?",
+        "ja": "ソケット形状と駆動規格は互換性をどう決めるか",
+        "de": "Wie bestimmen Sechskantgeometrie und Antriebsnormen die Kompatibilität?",
+        "hi": "सॉकेट ज्यामिति और ड्राइव मानक अनुकूलता कैसे तय करते हैं?"
+      },
+      "body": {
+        "en": "<p>Standard socket head cap screws follow ISO 4762, formerly matched by DIN 912, with head diameter, head height, and socket across-flats tied to nominal thread diameter. Low-head and button-head variants follow ISO 14580 and ISO 7380; headless set screws follow ISO 4026, ISO 4027, and ISO 4028 by point form.</p><p>Hex keys are dimensioned under ISO 2936 for socket across-flats. A worn key or a ball-end key used at a steep angle contacts only the socket corners and rounds the drive before target torque is reached. Socket mouth chamfer and depth also govern flank load.</p><p>When ordering replacements, state the standard and edition, thread diameter and pitch, length, and property class rather than nominal diameter alone. Same M-size screws can share a thread yet differ in head height or socket size, deciding whether an existing counterbore remains usable.</p>",
+        "zh": "<p>标准内六角圆柱头螺钉执行 ISO 4762（旧版对应 DIN 912），头部直径、头高与内六角对边尺寸均与公称螺纹直径绑定。薄头、半圆头变型分别对应 ISO 14580 与 ISO 7380，无头紧定螺钉按端头形式对应 ISO 4026、ISO 4027、ISO 4028。各系列头部包络不同，为 ISO 4762 加工的沉孔未必能正确承托半圆头。</p><p>内六角扳手按 ISO 2936 以对边尺寸定规。名义规格正确但棱角磨圆的扳手，或大倾角使用球头扳手，只会压在六角孔棱边，在达到规定扭矩前就把驱动孔拧圆。孔口倒角与孔深同样决定六角侧面实际承载长度。</p><p>订购替换件时应写明标准号及版本、螺纹直径与螺距、长度和性能等级，仅报公称直径不够。同为 M 规格的两颗螺钉可能螺纹相同而头高或内六角对边不同，直接影响既有沉孔与工具能否继续使用。</p>"
+      }
+    },
+    {
+      "id": "property-class-and-material-routing",
+      "heading": {
+        "en": "Which property classes and materials fit socket screw service conditions?",
+        "zh": "内六角螺钉的使用工况对应哪些性能等级与材料",
+        "es": "¿Qué clases de propiedad y materiales convienen al servicio de tornillos de cabeza hexagonal?",
+        "fr": "Quelles classes de propriété et quels matériaux conviennent aux vis à tête hexagonale ?",
+        "pt": "Quais classes de propriedade e materiais servem aos parafusos de cabeça sextavada?",
+        "ar": "ما فئات الخواص والمواد تناسب ظروف خدمة براغي الرأس السداسي؟",
+        "ru": "Какие классы прочности и материалы подходят для винтов с шестигранным гнездом?",
+        "ja": "ソケット頭ねじの使用条件に適する強度等級と材料は何か",
+        "de": "Welche Festigkeitsklassen und Werkstoffe passen zum Einsatz von Zylinderschrauben?",
+        "hi": "सॉकेट हेड स्क्रू की सेवा परिस्थितियों के लिए कौन-से गुणधर्म वर्ग और पदार्थ उपयुक्त हैं?"
+      },
+      "body": {
+        "en": "<p>Carbon and alloy steel socket screws take ISO 898-1 property classes, most often 8.8, 10.9, and 12.9 for machinery, stamped on the head. Class 12.9 is quenched and tempered to higher strength, but reduced ductility raises sensitivity to hydrogen embrittlement and stress corrosion in aggressive media.</p><p>For corrosion resistance or non-magnetic service, ISO 3506-1 designations A2-70 and A4-80 apply. A4 with molybdenum is preferred for chloride exposure; galling between stainless bolt and nut is controlled through thread finish, compatible lubrication, and lower assembly sliding speed.</p><p>At elevated temperature, tensile strength and proof load of heat-treated steel fall below room-temperature values, so the design authority confirms the allowable class for the operating temperature. The order states class and material explicitly; a plain high-tensile note leaves heat treatment undefined.</p>",
+        "zh": "<p>碳钢与合金钢内六角螺钉按 ISO 898-1 性能等级选用，机械装备常用 8.8、10.9、12.9 级并打头标。12.9 级经调质达到更高强度，但并非通用升级：强度提高会伴随塑性下降，在侵蚀介质中对氢脆与应力腐蚀更敏感。</p><p>有耐蚀或无磁要求时采用 ISO 3506-1 的 A2-70、A4-80 不锈钢牌号；含氯环境优先选含钼的 A4。不锈钢螺栓配不锈钢螺母易咬死，应通过螺纹表面状态、与介质相容的润滑剂以及降低装配滑移速度来控制。</p><p>高温下调质钢的抗拉强度与保证载荷均低于室温值，运行温度对应的允许等级应由设计方确认。采购单应明确等级与材料牌号，仅写「高强度」无法界定热处理与化学成分路线。</p>"
+      }
+    },
+    {
+      "id": "counterbore-and-under-head-design",
+      "heading": {
+        "en": "How should counterbores and bearing faces be designed for cap screws?",
+        "zh": "圆柱头螺钉的沉孔与承压面应如何设计",
+        "es": "¿Cómo diseñar los avellanados y las superficies de apoyo de tornillos de cabeza cilíndrica?",
+        "fr": "Comment concevoir les alésages et les faces d'appui des vis à tête cylindrique ?",
+        "pt": "Como dimensionar contrassensos e faces de apoio de parafusos de cabeça cilíndrica?",
+        "ar": "كيف تُصمم الثقوب الغاطسة وأسطح التحميل لبراغي الرأس الأسطواني؟",
+        "ru": "Как рассчитывать цековки и опорные поверхности для винтов с цилиндрической головкой?",
+        "ja": "キャップスクリューの沈め穴と座面はどう設計すべきか",
+        "de": "Wie sind Senkungen und Anlageflächen für Zylinderschrauben auszulegen?",
+        "hi": "कैप स्क्रू के लिए काउंटरबोर और बेयरिंग सतह कैसे डिज़ाइन करें?"
+      },
+      "body": {
+        "en": "<p>A counterbore for ISO 4762 cap screws needs diameter that clears the head plus coating and tolerance, and depth that seats the head flush or at the specified recess without bottoming early. Excess depth reduces wall thickness beneath the hole and can weaken a thin casting or housing flange.</p><p>The bearing face must be flat and perpendicular to the tapped axis. On cast or welded housings, a spotface or milled pad prevents clamping force from resting on rough skin; otherwise the head bends, bending stress rises, and preload is lost as the surface settles.</p><p>Check the under-head fillet radius against the counterbore edge chamfer. A sharp corner interfering with the head fillet blocks full seating even when diameter is adequate, and localized contact can crack a hardened head under torque.</p>",
+        "zh": "<p>ISO 4762 圆柱头螺钉的沉孔直径须容纳头部并留出镀层与公差余量，深度应使头部平齐或达到规定下沉量，且不得在头下承压面贴合前先顶到孔底。沉孔过深会削弱孔底剩余壁厚，薄壁铸件或箱体法兰可能因此强度不足。</p><p>承压面须平整并垂直于螺纹孔轴线。铸件或焊接箱体应加工锪平座面，不让夹紧力压在粗糙铸皮上；否则头部受弯、螺栓附加弯曲应力上升，表面压陷后预紧力逐步衰减。</p><p>还应核对头下圆角与沉孔口倒角是否干涉。沉孔口棱角过锐会顶住头下圆角，即使直径名义足够也无法完全落座，局部点接触在拧紧时可能使淬硬头部开裂。</p>"
+      }
+    },
+    {
+      "id": "preload-and-thread-engagement-control",
+      "heading": {
+        "en": "How do preload, torque scatter, and thread engagement interact?",
+        "zh": "预紧力、扭矩离散与螺纹旋合长度如何相互影响",
+        "es": "¿Cómo interactúan la precarga, la dispersión de par y el enganche de rosca?",
+        "fr": "Comment la précontrainte, la dispersion du couple et la longueur d'engagement interagissent-elles ?",
+        "pt": "Como interagem pré-carga, dispersão de torque e engate de rosca?",
+        "ar": "كيف تتفاعل القوة المسبقة وتشتت عزم الدوران وطول تعشيق اللولب؟",
+        "ru": "Как связаны предварительная затяжка, разброс момента и длина свинчивания?",
+        "ja": "予荷重・トルクばらつき・ねじ締結長はどう相互に影響するか",
+        "de": "Wie wirken Vorspannung, Drehmomentstreuung und Gewindeeingriff zusammen?",
+        "hi": "प्रीलोड, टॉर्क फैलाव और थ्रेड एंगेजमेंट आपस में कैसे जुड़ते हैं?"
+      },
+      "body": {
+        "en": "<p>Torque indirectly controls preload through T = K × F × d, where K is the friction factor, F target preload, and d nominal diameter. Friction at thread flanks and under the head dominates K, so dry, oiled, or coated threads produce different clamp force at the same torque. Drawings must state lubrication and surface condition.</p><p>Thread engagement should provide enough shear area that the tapped material fails later than the bolt. In steel, engagement around one nominal diameter is a common starting point; softer aluminium or cast iron needs longer engagement or a threaded insert. Blind hole depth must account for chips and cutting fluid.</p><p>For critical joints, direct tension indication, turn-of-nut control, or ultrasonic elongation reduces the scatter of torque-only tightening. Calibrated tools and a defined multi-bolt sequence keep the joint face closed evenly and avoid housing distortion.</p>",
+        "zh": "<p>扭矩只是预紧力的间接控制量，关系式为 T = K × F × d，其中 K 为摩擦系数、F 为目标预紧力、d 为公称直径。螺纹侧面与头下承压面的摩擦主导 K 值，因此干燥、涂油、镀层或污染状态下同一扭矩得到的夹紧力差异明显；图纸上的扭矩值必须与润滑和表面状态一并注明才有意义。</p><p>螺纹旋合长度应提供足够的抗剪面积，使内螺纹材料不先于螺栓失效。钢件中约一个公称直径常作为起点，铝或铸铁等较软材料需加长旋合或加装钢丝螺套；盲孔过深还会积存切屑与切削液，须控制底孔钻深。</p><p>关键连接可采用直接测力、螺母转角法或超声伸长量测量，降低单纯扭矩法的离散度。多螺栓连接使用经校准的工具并按规定顺序分次拧紧，可使接合面均匀贴合，避免箱体变形。</p>"
+      }
+    },
+    {
+      "id": "failure-modes-and-prevention",
+      "heading": {
+        "en": "Which failure modes are specific to socket head fasteners?",
+        "zh": "内六角紧固件有哪些典型失效模式",
+        "es": "¿Qué modos de fallo son específicos de los tornillos de cabeza hexagonal?",
+        "fr": "Quels modes de défaillance sont propres aux vis à tête hexagonale ?",
+        "pt": "Quais modos de falha são específicos dos parafusos de cabeça sextavada?",
+        "ar": "ما أنماط الفشل الخاصة ببراغي الرأس السداسي؟",
+        "ru": "Какие отказы характерны именно для винтов с шестигранным гнездом?",
+        "ja": "ソケット頭締結具に特有の破損形態は何か",
+        "de": "Welche Ausfallarten sind typisch für Zylinderschrauben mit Innensechskant?",
+        "hi": "सॉकेट हेड फास्टनर के विशिष्ट विफलता मोड कौन-से हैं?"
+      },
+      "body": {
+        "en": "<p>Rounded sockets are the most visible installation failure: a mismatched or worn key deforms the hex walls, after which the screw can neither reach target preload nor be removed without extraction. Causes are usually tool fit, access angle, or extra torque used to overcome friction instead of correcting thread condition.</p><p>Under-head cracking and fatigue starting at the thread runout are linked to sharp fillets, misaligned bearing faces, or preload beyond joint capacity. Vibration loosening appears as gradual clamp loss when the joint lacks a prevailing-torque feature, locking plate, or adequate friction retention.</p><p>Electroplated high-strength screws can suffer hydrogen embrittlement if post-plate baking is not controlled; stainless pairs can gall under load. Both risks are addressed in the purchase specification through coating process, hardness limits, and lubrication, not by raising property class after failure.</p>",
+        "zh": "<p>内六角孔拧圆是最直观的安装失效：扳手规格不符或棱角磨损会使六角壁塑性变形，此后既无法拧紧到目标预紧力，也只能用取出工具拆卸。根因通常是工具配合、操作角度，或试图靠加大扭矩克服异常摩擦而没有处理螺纹状态。</p><p>头下圆角裂纹与螺纹退刀槽起始的疲劳裂纹，多与过渡圆角过锐、承压面偏斜或预紧力超过连接承载能力有关。振动松脱则表现为夹紧力逐步衰减，常发生在没有防松螺母、锁紧垫片或足够摩擦保持的连接上。</p><p>高强度电镀内六角螺钉若未规定并控制镀后驱氢，可能发生氢脆；不锈钢配对在带载转动时容易咬死。这两类风险应在采购技术条件中通过镀层工艺、硬度限值与润滑要求前置控制，而不是出事后单纯提高性能等级。</p>"
+      }
+    },
+    {
+      "id": "inspection-and-documentation-control",
+      "heading": {
+        "en": "What inspection and documentation should machinery buyers require?",
+        "zh": "机械设备采购方应要求哪些检验与文件",
+        "es": "¿Qué inspección y documentación debe exigir el comprador de maquinaria?",
+        "fr": "Quelles contrôles et quels documents le constructeur mécanique doit-il exiger ?",
+        "pt": "Qual inspeção e documentação o comprador de máquinas deve exigir?",
+        "ar": "ما الفحص والتوثيق الذي يجب أن يطلبه مشتري الآلات؟",
+        "ru": "Какие контроль и документацию должен требовать заказчик оборудования?",
+        "ja": "機械メーカーしかるべき検査と文書は何か",
+        "de": "Welche Prüfung und Dokumentation sollte ein Maschinenbauer verlangen?",
+        "hi": "मशीनरी खरीदार को कौन-सा निरीक्षण और दस्तावेज़ माँगना चाहिए?"
+      },
+      "body": {
+        "en": "<p>A socket screw specification names the product standard and edition, property class or stainless designation, thread fit such as 6g for external metric threads, head finish, and coating. Thread and socket gauges, head height callipers, and hardness checks give objective lot acceptance; the sampling plan is agreed before delivery.</p><p>Mechanical results are reported against the ordered class by the steel mill or agreed laboratory on an EN 10204 3.1 or 3.2 document as specified in the contract. The document references the heat or batch so each carton can be matched to reported tensile, proof, and hardness values.</p><p>Retain one approved sample with the assembly drawing revision. When spares are ordered later, comparing head marking, socket size, and thread length against that sample prevents an apparent equivalent from changing counterbore fit or joint preload.</p>",
+        "zh": "<p>内六角螺钉采购技术条件应写明产品标准及版本、性能等级或不锈钢牌号、外螺纹公差带（如公制 6g）、头部表面与镀层要求。通止规、内六角对边量规、头高卡尺与硬度检测为批次验收提供客观依据，抽样方案应在交货前约定。</p><p>力学试验结果由钢厂或合同约定的试验室按所订等级出具 EN 10204 3.1 或 3.2 文件，具体级别以合同为准。文件须标注炉号或批号，使到货纸箱能够对应到抗拉、保证载荷与硬度实测记录。</p><p>批准使用的螺钉应留样，并与装配图版次一并归档。日后维修申领备件时，对照留样核对头部标记、内六角对边与螺纹长度，可避免「看似等同」的替代品改变沉孔配合或连接预紧力。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
