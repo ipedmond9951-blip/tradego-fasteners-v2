@@ -644,3 +644,6 @@
 - 巡检报告：`~/Doubao/tradego-social/inbox/2026-12-31-邮箱巡检.md`；`seen.json` 去重键统一为 `md5(message-id)[:16]` 并推进 last_check。
 
 - **2026-12-31 11:35 CST 已发第 4 封（答复 + 改版报价）**：Edmond 指示后回 UMEC——①按客户所列数量全量供，无每行 1,000 套起订，不足千套按比例折算；②价格基准明确为 **FOB 天津**；③螺栓标准 **GB 5783 全牙（等效 DIN 933 / ISO 4017）**，若需半牙 ISO 4014 / DIN 931 或自有图纸则重报；④告知 WhatsApp 群已建、价已发群内但未见回复，请对方查群或给号；⑤Neranjan / Dasun 的技术问题不急，节后群内或邮件答均可；⑥欢迎其他品类询价，祝假期愉快。附件新版报价 `TradeGo-Quotation-UMEC-11150-Sets-20261231-FOB-Tianjin.xlsx`（23 行、USD 1,358.61 不变、标明 FOB 天津与比例折算）。Message-ID `<179868787375.174.12668209040764415779@tradego-fasteners.com>`，In-Reply-To 挂客户 12-30 08:15 那封，Cc qs@ + info@；发后 75 秒查 mailer-daemon / postmaster 0 封退信。追踪名单第 6 行状态改「已回待跟进」，下次动作 2027-01-06。
+
+- **2026-12-31 14:35 CST 已回 ISOLAND（葡萄牙，防水线）**：Edmond 指示后回信（葡语）——确认收到其三种胎布需求、告知正在核算、要对方加 WhatsApp +86 159 6340 9951 或给号。**邮件内未报价、未承诺交期**。署名 `Edmond | AIMING Waterproof`（防水线口径，不混 TradeGo 紧固件）。Message-ID `<179869883201.5335.15880537738162914568@tradego-fasteners.com>`，In-Reply-To 挂客户 12-30 13:57 原信；发后 70 秒查 mailer-daemon / postmaster 0 退信。追踪名单新增第 10 行，下次动作 2027-01-05。
+- 备注：客户地址 Agualva-Cacém 属辛特拉市、距里斯本约 14 km；集装箱实际多卸 **Sines**（约 170 km 拖车），里斯本港泊位与班次有限。后续报「到门全包价」须先问清卷宽卷长、柜数与目的港。
