@@ -642,3 +642,5 @@
 - **Nia Build（坦桑尼亚）**：`nia@niabuild.tz` 全文仅「No」，回答「是否直接从中国采购」= 走本地进口商。判定冷邮首触被否，不追第二封。
 - 南非 M and N Multibrands 线程无新来信（对方 12-21 表态后第 9 天，按名单 2027-01-20 促动）。
 - 巡检报告：`~/Doubao/tradego-social/inbox/2026-12-31-邮箱巡检.md`；`seen.json` 去重键统一为 `md5(message-id)[:16]` 并推进 last_check。
+
+- **2026-12-31 11:35 CST 已发第 4 封（答复 + 改版报价）**：Edmond 指示后回 UMEC——①按客户所列数量全量供，无每行 1,000 套起订，不足千套按比例折算；②价格基准明确为 **FOB 天津**；③螺栓标准 **GB 5783 全牙（等效 DIN 933 / ISO 4017）**，若需半牙 ISO 4014 / DIN 931 或自有图纸则重报；④告知 WhatsApp 群已建、价已发群内但未见回复，请对方查群或给号；⑤Neranjan / Dasun 的技术问题不急，节后群内或邮件答均可；⑥欢迎其他品类询价，祝假期愉快。附件新版报价 `TradeGo-Quotation-UMEC-11150-Sets-20261231-FOB-Tianjin.xlsx`（23 行、USD 1,358.61 不变、标明 FOB 天津与比例折算）。Message-ID `<179868787375.174.12668209040764415779@tradego-fasteners.com>`，In-Reply-To 挂客户 12-30 08:15 那封，Cc qs@ + info@；发后 75 秒查 mailer-daemon / postmaster 0 封退信。追踪名单第 6 行状态改「已回待跟进」，下次动作 2027-01-06。
