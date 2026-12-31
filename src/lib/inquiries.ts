@@ -299,7 +299,7 @@ export function salesSinks(email: Sink): Sink[] {
     return post(crm.replace(/\/$/, '') + '/api/leads', {
       inquiry_id: inquiryId, company_name: lead.company || `Website inquiry ${inquiryId}`, contact_name: lead.name,
       email: lead.email, phone: lead.phone, country: lead.country, target_products: lead.products,
-      source: lead.source, notes: [inquiryId, lead.quantity, lead.port, quote?.quote_id, lead.message].filter(Boolean).join('\n'),
+      source: lead.source, notes: [inquiryId, lead.quantity, lead.port, lead.slug, quote?.quote_id, lead.message].filter(Boolean).join('\n'),
       lead_score: highValue ? 50 : 10, lead_status: 'new',
     }, signal, { 'Idempotency-Key': inquiryId, ...(auth ? { Authorization: 'Bearer ' + auth } : {}) })
   } })

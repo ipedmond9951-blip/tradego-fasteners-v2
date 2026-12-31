@@ -633,3 +633,24 @@
 - **2026-12-30 已发**：Edmond 批准后回信（53 词两段式：Glad to receive your request - we are now checking your list under PR 2000003106；报价只走 WhatsApp；要对方 WhatsApp、我方 +86 159 6340 9951、本站 tradego-fasteners.com）。From `edmond@tradego-fasteners.com`（GWS SMTP，紧固件线），Message-ID `<179859895815.41136.850839185140747965@tradego-fasteners.com>`，In-Reply-To/References 挂客户原信，无附件、无报价、无追问。追踪名单已新增第 9 行，下次动作 2027-01-06。
 
 - **2026-12-30 同日第二封已发**（逐行索要图纸与规格，Edmond 审后批准）：9 组问题覆盖梁夹三种（图+翼缘厚+配 M10/M12+铸造或冲压）、锥头螺钉（等级/长度）、弹簧螺母（配 41×21 或 41×41/塑翼可否）、OL 1062（孔距/孔径/板厚）、M12×40（等级/全牙半牙/cup point）、槽钢（2.5 是否壁厚/截面/开槽/锌层重）、GI（等级/50-70 是否螺杆长/螺纹长/垫圈标准）、SS（304 或 316/全牙半牙）、商务（交货港三选一 + 是否 EN 10204 3.1）。Message-ID `<179862690560.51126.23343748888187182@tradego-fasteners.com>`，In-Reply-To 挂第一封，无附件、无报价。发后 45 秒复查 mailer-daemon 0 封退信。
+
+### 2026-12-31 10:20 CST ｜ 巡检取到 3 家客户回信（UMEC / ISOLAND / Nia Build）
+
+- 窗口：自 2026-12-30 10:30 +08:00 起；IMAP 直连 `edmond@tradego-fasteners.com`，INBOX 11 / 垃圾箱 1 / 全部 12，去重后 13 条新消息；退信 0；站内表单新线索 0（web_leads 扫描 38 条）。
+- **UMEC Lanka（斯里兰卡）**：`thilina.rathnayake@umeclanka.co` 于 2026-12-30 08:15 / 08:17 UTC 连发两封——①质疑「报价按每 1,000 套给，部分行不足 1,000 套是否不供」②要 **FOB 指定港**价；并把「螺栓标准 DIN 933/ISO 4014 与 ISO 1461 镀层厚度」转内部 Neranjan/Dasun 待答。判定：报价盘 USD 1,358.61 已给，卡在 FOB 港口与千套折算两个口径，追踪名单第 6 行状态改「待我们回」。
+- **ISOLAND Impermeabilizações（葡萄牙，防水线）**：`isoland.impermeabilizacoes@gmail.com`，Arcílio Cruz（Gestor Comercial，+351 912 196 735，Agualva-Cacém）。做沥青卷材施工应用，评估直采；要玻纤 3 kg/m²、聚酯 4 kg/m² 片岩面、聚酯 5 kg/m² 抗根三类的 m² 单价、MOQ、每柜平米数、到门全包价、交期付款、是否含 IVA、TDS 与 CE。判定 A 级真询盘，按口径不在邮件报价，转 WhatsApp 收取用量与港口。
+- **Nia Build（坦桑尼亚）**：`nia@niabuild.tz` 全文仅「No」，回答「是否直接从中国采购」= 走本地进口商。判定冷邮首触被否，不追第二封。
+- 南非 M and N Multibrands 线程无新来信（对方 12-21 表态后第 9 天，按名单 2027-01-20 促动）。
+- 巡检报告：`~/Doubao/tradego-social/inbox/2026-12-31-邮箱巡检.md`；`seen.json` 去重键统一为 `md5(message-id)[:16]` 并推进 last_check。
+
+- **2026-12-31 11:35 CST 已发第 4 封（答复 + 改版报价）**：Edmond 指示后回 UMEC——①按客户所列数量全量供，无每行 1,000 套起订，不足千套按比例折算；②价格基准明确为 **FOB 天津**；③螺栓标准 **GB 5783 全牙（等效 DIN 933 / ISO 4017）**，若需半牙 ISO 4014 / DIN 931 或自有图纸则重报；④告知 WhatsApp 群已建、价已发群内但未见回复，请对方查群或给号；⑤Neranjan / Dasun 的技术问题不急，节后群内或邮件答均可；⑥欢迎其他品类询价，祝假期愉快。附件新版报价 `TradeGo-Quotation-UMEC-11150-Sets-20261231-FOB-Tianjin.xlsx`（23 行、USD 1,358.61 不变、标明 FOB 天津与比例折算）。Message-ID `<179868787375.174.12668209040764415779@tradego-fasteners.com>`，In-Reply-To 挂客户 12-30 08:15 那封，Cc qs@ + info@；发后 75 秒查 mailer-daemon / postmaster 0 封退信。追踪名单第 6 行状态改「已回待跟进」，下次动作 2027-01-06。
+
+- **2026-12-31 14:35 CST 已回 ISOLAND（葡萄牙，防水线）**：Edmond 指示后回信（葡语）——确认收到其三种胎布需求、告知正在核算、要对方加 WhatsApp +86 159 6340 9951 或给号。**邮件内未报价、未承诺交期**。署名 `Edmond | AIMING Waterproof`（防水线口径，不混 TradeGo 紧固件）。Message-ID `<179869883201.5335.15880537738162914568@tradego-fasteners.com>`，In-Reply-To 挂客户 12-30 13:57 原信；发后 70 秒查 mailer-daemon / postmaster 0 退信。追踪名单新增第 10 行，下次动作 2027-01-05。
+- 备注：客户地址 Agualva-Cacém 属辛特拉市、距里斯本约 14 km；集装箱实际多卸 **Sines**（约 170 km 拖车），里斯本港泊位与班次有限。后续报「到门全包价」须先问清卷宽卷长、柜数与目的港。
+
+### 2026-12-31 ｜ 站内留资弹框两条真实线索补录（巡检误判纠正）
+
+- 事实：`web_leads.py` 把首页留资弹框（lead_modal）的提交一律判为测试——因为弹框把公司名/姓名自动填成 "WhatsApp lead"，而 `TEST_PAT` 里含 `whatsapp lead`；同时详情解析只取 Name/Email/Port/Message，**从未抓 `Phone` 字段**。结果：12-29 与 12-31 两条带真实手机号的线索被静默丢弃，巡检报告误报「无新线索」。
+- 补录：id 19800 `+966582528434`（沙特，12-29 17:13 CST，en 弹框）；id 19799 `+86544895016`（中国，12-31 16:21 CST，zh 弹框，号码仅 9 位疑似漏填，需核号后再联系）。两条已写 `customer_leads`，source=website_inquiry，phone/whatsapp 均填。
+- 修复：`scripts/web_leads.py`（备份 `.bak-20261231-leadfix`）——TEST_PAT 去掉 whatsapp lead/final；新增自有域判定；有手机号或真实邮箱即不算测试；抓取 Phone/WhatsApp 并写库；占位公司名改用号码后四位。
+- 待办：两条均无邮箱，只能人工 WhatsApp 触达（WhatsApp 仍被限，禁自动化）；备料清单 `~/Doubao/tradego-social/inbox/2026-12-31-弹框线索待手发.md`。
