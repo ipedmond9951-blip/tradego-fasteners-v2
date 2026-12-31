@@ -36,6 +36,8 @@ function salesEmail({ lead: data, highValue: isHighValue, inquiryId, created }: 
             <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Products</strong></td><td style="padding: 8px; border: 1px solid #ddd;">${escapeHtml(data.products)}</td></tr>
             <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Quantity</strong></td><td style="padding: 8px; border: 1px solid #ddd;">${escapeHtml(data.quantity || 'N/A')}</td></tr>
             <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Country</strong></td><td style="padding: 8px; border: 1px solid #ddd;">${escapeHtml(data.country || 'Unknown')}</td></tr>
+            <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>语言</strong></td><td style="padding: 8px; border: 1px solid #ddd;">${escapeHtml(data.locale || 'N/A')}</td></tr>
+            <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>来源页</strong></td><td style="padding: 8px; border: 1px solid #ddd;">${escapeHtml(data.slug || 'N/A')}</td></tr>
             <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Message</strong></td><td style="padding: 8px; border: 1px solid #ddd;">${escapeHtml(data.message || 'N/A')}</td></tr>
             <tr><td style="padding: 8px; border: 1px solid #ddd;"><strong>Value</strong></td><td style="padding: 8px; border: 1px solid #ddd;">${isHighValue ? '⭐ HIGH VALUE' : 'Normal'}</td></tr>
           </table>
@@ -104,6 +106,7 @@ const whatsapp: Sink = {
       `Products: ${data.products}\n` +
       `Quantity: ${data.quantity || 'N/A'}\n` +
       `Country: ${data.country || 'Unknown'}\n` +
+      (data.slug ? `Page: ${data.slug}\n` : '') +
       (data.message ? `Message: ${data.message}\n` : '');
 
     return post(WHATSAPP_WEBHOOK_URL, { text: inquiryId + '\n' + text, phone: '+8615963409951' }, signal);
@@ -118,6 +121,7 @@ const webhook: Sink = {
     const summary = `${inquiryId}\n${isHighValue ? '⭐ HIGH VALUE ' : ''}New inquiry from ${data.company || data.name} (${data.country || 'Unknown'})\n`
       + `Name: ${data.name}\nEmail: ${data.email || 'N/A'}\nPhone: ${data.phone || 'N/A'}\n`
       + `Products: ${data.products}\nQuantity: ${data.quantity || 'N/A'}\n`
+      + (data.slug ? `Page: ${data.slug}\n` : '')
       + (data.message ? `Message: ${data.message}` : '');
 
     const isFeishu = /feishu|larksuite|open\.feishu/i.test(url);

@@ -39,6 +39,10 @@ export default function LeadCaptureModal({ locale }: { locale: Locale }) {
   const [status, setStatus] = useState<Status>('idle')
   const [trigger, setTrigger] = useState('')
   const mountedAt = useRef(0)
+  // 页面加载时刻：弹框的触发条件本身就要求停留 20 秒或滚动 40%，
+  // 后端 MIN_FILL_MS 校验必须按"页面加载至今"算，否则把号码粘贴进来 1 秒内提交会被误判成脚本、
+  // 静默丢线索（2026-12-31 修）。
+  const pageLoadAt = useRef(0)
   const inputRef = useRef<HTMLInputElement>(null)
   const openedRef = useRef(false)
   const touchStartY = useRef<number | null>(null)
@@ -73,6 +77,7 @@ export default function LeadCaptureModal({ locale }: { locale: Locale }) {
   // 绝不页面一打开就弹（规避 Google 对移动端 intrusive interstitial 的处罚）
   useEffect(() => {
     mountedAt.current = Date.now()
+    pageLoadAt.current = Date.now()
 
     const onScroll = () => {
       const doc = document.documentElement
@@ -138,9 +143,12 @@ export default function LeadCaptureModal({ locale }: { locale: Locale }) {
       company: '',
       country: '',
       quantity: '',
+      // 客户是从哪个页面弹出来的：弹框挂全站 layout，不传这个就永远只能看到"留资弹框"、
+      // 不知道落地页（2026-12-31 修）。
+      slug: typeof window === 'undefined' ? '' : window.location.pathname,
       // 反滥用元数据：蜜罐留空 + 真实填表时长（与站内询盘表单同一套后端校验）
       _honeypot: '',
-      _elapsed: mountedAt.current ? Date.now() - mountedAt.current : -1,
+      _elapsed: pageLoadAt.current ? Date.now() - pageLoadAt.current : -1,
     }
 
     try {

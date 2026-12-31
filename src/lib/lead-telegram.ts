@@ -22,6 +22,7 @@ type LeadPayload = {
   country?: string;
   locale?: string;
   source?: string;
+  slug?: string;
 };
 
 function cstNow(): string {
@@ -30,7 +31,8 @@ function cstNow(): string {
 }
 
 function channelLabel(source?: string, products?: string): string {
-  if (products === 'lead_modal' || source === 'lead_modal') return '首页留资弹框';
+  // 弹框挂在全站 [locale]/layout 上，不只首页；写"首页"会误导跟进人（2026-12-31 修）
+  if (products === 'lead_modal' || source === 'lead_modal') return '站内留资弹框';
   if (source === 'search') return '站内搜索页';
   return '询盘表单';
 }
@@ -47,6 +49,7 @@ export function buildTelegramMessage(
   lines.push(`🔔 TradeGo 新线索${isHighValue ? '（高价值）' : ''}`);
   lines.push(`时间：${cstNow()}`);
   lines.push(`渠道：${channelLabel(data.source, data.products)}${data.locale ? ` · ${data.locale}` : ''}`);
+  if (data.slug && data.slug !== 'N/A') lines.push(`来源页：${data.slug}`);
   if (email) lines.push(`邮箱：${email}`);
   if (phone) lines.push(`WhatsApp/电话：${phone}`);
   if (!email && !phone) lines.push('联系方式：⚠️ 既没留邮箱也没留电话');
