@@ -633,3 +633,12 @@
 - **2026-12-30 已发**：Edmond 批准后回信（53 词两段式：Glad to receive your request - we are now checking your list under PR 2000003106；报价只走 WhatsApp；要对方 WhatsApp、我方 +86 159 6340 9951、本站 tradego-fasteners.com）。From `edmond@tradego-fasteners.com`（GWS SMTP，紧固件线），Message-ID `<179859895815.41136.850839185140747965@tradego-fasteners.com>`，In-Reply-To/References 挂客户原信，无附件、无报价、无追问。追踪名单已新增第 9 行，下次动作 2027-01-06。
 
 - **2026-12-30 同日第二封已发**（逐行索要图纸与规格，Edmond 审后批准）：9 组问题覆盖梁夹三种（图+翼缘厚+配 M10/M12+铸造或冲压）、锥头螺钉（等级/长度）、弹簧螺母（配 41×21 或 41×41/塑翼可否）、OL 1062（孔距/孔径/板厚）、M12×40（等级/全牙半牙/cup point）、槽钢（2.5 是否壁厚/截面/开槽/锌层重）、GI（等级/50-70 是否螺杆长/螺纹长/垫圈标准）、SS（304 或 316/全牙半牙）、商务（交货港三选一 + 是否 EN 10204 3.1）。Message-ID `<179862690560.51126.23343748888187182@tradego-fasteners.com>`，In-Reply-To 挂第一封，无附件、无报价。发后 45 秒复查 mailer-daemon 0 封退信。
+
+### 2026-12-31 10:20 CST ｜ 巡检取到 3 家客户回信（UMEC / ISOLAND / Nia Build）
+
+- 窗口：自 2026-12-30 10:30 +08:00 起；IMAP 直连 `edmond@tradego-fasteners.com`，INBOX 11 / 垃圾箱 1 / 全部 12，去重后 13 条新消息；退信 0；站内表单新线索 0（web_leads 扫描 38 条）。
+- **UMEC Lanka（斯里兰卡）**：`thilina.rathnayake@umeclanka.co` 于 2026-12-30 08:15 / 08:17 UTC 连发两封——①质疑「报价按每 1,000 套给，部分行不足 1,000 套是否不供」②要 **FOB 指定港**价；并把「螺栓标准 DIN 933/ISO 4014 与 ISO 1461 镀层厚度」转内部 Neranjan/Dasun 待答。判定：报价盘 USD 1,358.61 已给，卡在 FOB 港口与千套折算两个口径，追踪名单第 6 行状态改「待我们回」。
+- **ISOLAND Impermeabilizações（葡萄牙，防水线）**：`isoland.impermeabilizacoes@gmail.com`，Arcílio Cruz（Gestor Comercial，+351 912 196 735，Agualva-Cacém）。做沥青卷材施工应用，评估直采；要玻纤 3 kg/m²、聚酯 4 kg/m² 片岩面、聚酯 5 kg/m² 抗根三类的 m² 单价、MOQ、每柜平米数、到门全包价、交期付款、是否含 IVA、TDS 与 CE。判定 A 级真询盘，按口径不在邮件报价，转 WhatsApp 收取用量与港口。
+- **Nia Build（坦桑尼亚）**：`nia@niabuild.tz` 全文仅「No」，回答「是否直接从中国采购」= 走本地进口商。判定冷邮首触被否，不追第二封。
+- 南非 M and N Multibrands 线程无新来信（对方 12-21 表态后第 9 天，按名单 2027-01-20 促动）。
+- 巡检报告：`~/Doubao/tradego-social/inbox/2026-12-31-邮箱巡检.md`；`seen.json` 去重键统一为 `md5(message-id)[:16]` 并推进 last_check。
