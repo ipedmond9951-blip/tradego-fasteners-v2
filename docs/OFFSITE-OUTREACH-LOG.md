@@ -647,3 +647,10 @@
 
 - **2026-12-31 14:35 CST 已回 ISOLAND（葡萄牙，防水线）**：Edmond 指示后回信（葡语）——确认收到其三种胎布需求、告知正在核算、要对方加 WhatsApp +86 159 6340 9951 或给号。**邮件内未报价、未承诺交期**。署名 `Edmond | AIMING Waterproof`（防水线口径，不混 TradeGo 紧固件）。Message-ID `<179869883201.5335.15880537738162914568@tradego-fasteners.com>`，In-Reply-To 挂客户 12-30 13:57 原信；发后 70 秒查 mailer-daemon / postmaster 0 退信。追踪名单新增第 10 行，下次动作 2027-01-05。
 - 备注：客户地址 Agualva-Cacém 属辛特拉市、距里斯本约 14 km；集装箱实际多卸 **Sines**（约 170 km 拖车），里斯本港泊位与班次有限。后续报「到门全包价」须先问清卷宽卷长、柜数与目的港。
+
+### 2026-12-31 ｜ 站内留资弹框两条真实线索补录（巡检误判纠正）
+
+- 事实：`web_leads.py` 把首页留资弹框（lead_modal）的提交一律判为测试——因为弹框把公司名/姓名自动填成 "WhatsApp lead"，而 `TEST_PAT` 里含 `whatsapp lead`；同时详情解析只取 Name/Email/Port/Message，**从未抓 `Phone` 字段**。结果：12-29 与 12-31 两条带真实手机号的线索被静默丢弃，巡检报告误报「无新线索」。
+- 补录：id 19800 `+966582528434`（沙特，12-29 17:13 CST，en 弹框）；id 19799 `+86544895016`（中国，12-31 16:21 CST，zh 弹框，号码仅 9 位疑似漏填，需核号后再联系）。两条已写 `customer_leads`，source=website_inquiry，phone/whatsapp 均填。
+- 修复：`scripts/web_leads.py`（备份 `.bak-20261231-leadfix`）——TEST_PAT 去掉 whatsapp lead/final；新增自有域判定；有手机号或真实邮箱即不算测试；抓取 Phone/WhatsApp 并写库；占位公司名改用号码后四位。
+- 待办：两条均无邮箱，只能人工 WhatsApp 触达（WhatsApp 仍被限，禁自动化）；备料清单 `~/Doubao/tradego-social/inbox/2026-12-31-弹框线索待手发.md`。
