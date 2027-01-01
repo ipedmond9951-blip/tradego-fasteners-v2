@@ -654,3 +654,11 @@
 - 补录：id 19800 `+966582528434`（沙特，12-29 17:13 CST，en 弹框）；id 19799 `+86544895016`（中国，12-31 16:21 CST，zh 弹框，号码仅 9 位疑似漏填，需核号后再联系）。两条已写 `customer_leads`，source=website_inquiry，phone/whatsapp 均填。
 - 修复：`scripts/web_leads.py`（备份 `.bak-20261231-leadfix`）——TEST_PAT 去掉 whatsapp lead/final；新增自有域判定；有手机号或真实邮箱即不算测试；抓取 Phone/WhatsApp 并写库；占位公司名改用号码后四位。
 - 待办：两条均无邮箱，只能人工 WhatsApp 触达（WhatsApp 仍被限，禁自动化）；备料清单 `~/Doubao/tradego-social/inbox/2026-12-31-弹框线索待手发.md`。
+
+### 2027-01-01 ｜ 邮箱巡检：Chemaf 回了 6/9 组澄清、Maktub 要规格书、南非线程补记 12-08 退信
+
+- Chemaf / MIMDRC（dkv@mimdrc.com → tlr@chemaf.com，PR 2000003106）：2026-12-31 10:21 +0200 回了我方 12-30 逐条 9 问中的 6 组——OL1272 配 M10、OL1271/OL1796 配 M12（均 HDG EN ISO 1461）、锥头钉与梁夹配套 8.8、弹簧螺母 CBT CSN112/EG 配 41×41、OL1062 孔 13 mm 板厚 2.5 mm、M12×40 4.4 全牙、SS316 全牙 25 为杆长；第 6（OL1000 槽钢壁厚/开槽/镀层重）、7（GI 8 规格等级与 50/70 口径）、9（交货港与 EN 10204 3.1）未答，附 11 个 O-line 数据表/图片。
+- Maktub Engineering（info@maktubengineering.com，赞比亚方向 PPE 线）：2026-12-31 06:38 +0200 回「直接进口、跑量 EU41–44，要 spec sheet + packing list」，属可推进的真买家。
+- 判死：BMT-1 EOOD（保加利亚，防水线，自述运费做不了）、Odoo Inc.（alsev@odoo.com，卖 ERP，Togo 名单误触）、Nia Build（坦桑，回 No）。
+- 南非 info@mnptyltd.co.za：本轮无新回信；补记 **2026-12-08 我方 CIF 回复被退**（se-filter03.tld-mx.com，550 Mailbox is full），客户 12-08→12-21 未收到该封含 3.2 MB 目录的信，后续以 WhatsApp +27 72 420 5548 或具名对接人重发。
+- 数据侧：`customer_leads` 19800（沙特 +966582528434）回写 contacted（WhatsApp 首触已由人工发送 Delivered）；站内表单本轮 0 条新真线索。
