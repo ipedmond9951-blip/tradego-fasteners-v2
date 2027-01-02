@@ -205,6 +205,16 @@
       "faqItems": [
         {
           "q": {
+            "en": "What is the difference between trapezoidal thread and ball screw thread?",
+            "de": "was ist der unterschied zwischen trapezgewinde und kugelgewinde?"
+          },
+          "a": {
+            "en": "A trapezoidal thread transmits axial load through trapezoidal flanks with sliding friction, while a ball screw runs on recirculating balls between screw and nut. The ball screw has lower friction and higher precision for positioning drives, whereas the trapezoidal thread is robust and self-locking for jacks and presses.",
+            "de": "Trapezgewinde überträgt die Axialkraft über ein trapezförmiges Flankenprofil mit Gleitreibung, Kugelgewinde über umlaufende Kugeln zwischen Spindel und Mutter. Dadurch arbeitet das Kugelgewinde reibungsärmer und präziser bei Verstellantrieben, während das Trapezgewinde robust und selbsthemmend für Schraubheber und Pressen geeignet ist."
+          }
+        },
+        {
+          "q": {
             "en": "How can I identify whether an existing bolt is metric or imperial?",
             "zh": "如何识别现有螺栓是公制还是英制？",
             "ja": "既存のボルトがメートル規格かインチ規格かどうかを判断するにはどうすればよいですか？",
