@@ -8,7 +8,15 @@
   "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
   "imageAlt": {
     "en": "A receiving inspector drawing random cartons from a pallet of fasteners and logging defects by class",
-    "zh": "收货检验员从紧固件托盘中随机抽取纸箱，并按类别记录缺陷"
+    "zh": "收货检验员从紧固件托盘中随机抽取纸箱，并按类别记录缺陷",
+    "es": "Un inspector de recepción toma cajas al azar de un palé de fijaciones y registra los defectos por clase",
+    "fr": "Un contrôleur à la réception prélève des cartons au hasard sur une palette de fixations et enregistre les défauts par classe",
+    "pt": "Um inspetor de receção retira caixas aleatórias de uma palete de fixadores e regista os defeitos por classe",
+    "ar": "مفتش استلام يسحب كراتين عشوائية من طبالية مثبتات ويسجل العيوب حسب الفئة",
+    "ru": "Приёмный инспектор случайно отбирает коробки с паллеты крепежа и фиксирует дефекты по классам",
+    "ja": "受入検査員がファスナーのパレットから無作為に箱を抜き取り、欠陥を種類別に記録している様子",
+    "de": "Ein Wareneingangsprüfer zieht zufällig Kartons von einer Befestigerpalette und erfasst die Fehler nach Klassen",
+    "hi": "एक प्राप्ति निरीक्षक फास्टनरों की पैलेट से यादृच्छिक कार्टन निकालता है और दोषों को श्रेणी अनुसार दर्ज करता है"
   },
   "title": {
     "en": "AQL Sampling for Fastener Incoming Inspection: The Logic",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "Why a receiving store needs a sampling rule",
-        "zh": "为什么收货库房需要一条抽样规则"
+        "zh": "为什么收货库房需要一条抽样规则",
+        "es": "Por qué un almacén de recepción necesita una regla de muestreo",
+        "fr": "Pourquoi un magasin de réception a besoin d’une règle d’échantillonnage",
+        "pt": "Por que um armazém de receção precisa de uma regra de amostragem",
+        "ar": "لماذا يحتاج مخزن الاستلام إلى قاعدة أخذ عينات",
+        "ru": "Зачем складу приёмки правило выборки",
+        "ja": "受入倉庫に抜取りルールが必要な理由",
+        "de": "Warum ein Eingangslager eine Stichprobenregel braucht",
+        "hi": "प्राप्ति स्टोर को सैंपलिंग नियम की आवश्यकता क्यों"
       },
       "body": {
         "en": "<p>A pallet of fasteners arrives and someone has to decide whether to accept it. Counting every piece, measuring every dimension and testing every property is impossible for a lot of thousands of small, cheap parts, and in some cases the test destroys the part. Looking at the top carton and signing is the other extreme, and it is how a lot with the wrong grade or a short count gets into a store and then into a structure. A sampling plan sits between the two. It is a written rule that says how many pieces to examine, what to look for and how many defects are tolerable before the lot is sent back. It does not prove that every piece is good. It controls the risk of accepting a bad lot and of rejecting a good one to a level the buyer and supplier have agreed in advance, and it turns a judgment call into a documented decision.</p><p>Acceptable quality limit sampling, usually called AQL sampling, is the system most inspection companies and many receiving stores use. This guide is about the logic of using it on fasteners that arrive at a mine, a site or a wholesaler in Zimbabwe, Zambia, Mozambique or the corridor countries. It explains how to form the lot, how to separate critical, major and minor defects, how much a sample has to show before the lot can be judged, and what records to keep. It deliberately gives no AQL values, no sample-size tables and no accept or reject numbers, because those come from the sampling standard the buyer names in the contract and from the agreement with the supplier, and a number printed here could be wrong for a particular order.</p><p>This is also not a substitute for supplier control. Inspection at receipt finds problems after the goods have crossed the sea, which is the most expensive time to find them. It works best alongside a pre-shipment inspection, a sample approval and a supplier qualification, as described in <a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">the third-party inspection guide</a> and <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>. The routine checks are in <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>.</p>",
@@ -88,7 +104,15 @@
       "id": "defect-table",
       "heading": {
         "en": "Critical, major and minor defects: the classes and what each triggers",
-        "zh": "致命、严重与轻微缺陷：各类及其触发的处理"
+        "zh": "致命、严重与轻微缺陷：各类及其触发的处理",
+        "es": "Defectos críticos, mayores y menores: las clases y lo que activa cada una",
+        "fr": "Défauts critiques, majeurs et mineurs : les classes et leurs conséquences",
+        "pt": "Defeitos críticos, maiores e menores: as classes e o que cada uma aciona",
+        "ar": "العيوب الحرجة والرئيسية والثانوية: الفئات وما يترتب على كل منها",
+        "ru": "Критические, основные и малые дефекты: классы и реакция на каждый",
+        "ja": "致命・重大・軽微な欠陥：区分とそれぞれの対応",
+        "de": "Kritische, wesentliche und geringfügige Fehler: die Klassen und ihre Folgen",
+        "hi": "गंभीर, प्रमुख और मामूली दोष: श्रेणियाँ और प्रत्येक से क्या होता है"
       },
       "body": {
         "en": "<p>The table sets out the three classes of defect used in most sampling plans, an example of what falls into each for fasteners and how a receiving store usually treats it. Defining the classes before the order is placed matters more than any number, because an inspector who has to invent the classes at the dock will classify the same defect differently on different days.</p><p>The classes are agreed between buyer and supplier and written into the contract. The examples here are illustrations of the logic and not a standard list, and the buyer's specification decides where each defect belongs.</p>",
@@ -169,7 +193,15 @@
       "id": "forming-lots",
       "heading": {
         "en": "Forming the lot, and drawing a sample that means something",
-        "zh": "组成批次，并抽取有意义的样品"
+        "zh": "组成批次，并抽取有意义的样品",
+        "es": "Formar el lote y extraer una muestra significativa",
+        "fr": "Constituer le lot et prélever un échantillon représentatif",
+        "pt": "Formar o lote e colher uma amostra com significado",
+        "ar": "تكوين الدفعة وسحب عينة ذات معنى",
+        "ru": "Формирование партии и представительная выборка",
+        "ja": "ロット構成と、意味のあるサンプル抽出",
+        "de": "Die Losbildung und eine aussagekräftige Stichprobe",
+        "hi": "लॉट बनाना और सार्थक नमूना निकालना"
       },
       "body": {
         "en": "<p>A sample is only as meaningful as the lot it is drawn from. If cartons from two production lots, two heat numbers or two coating batches are mixed in one pallet, a sample that happens to be drawn from one of them says nothing about the other, and a clean result can hide a bad half. The first step is therefore to define the lot as the supplier produced it, using the lot number marked on the carton and the packing list, and to keep lots apart. Where the packing list and the cartons do not agree, that is a documentary finding to resolve before sampling begins. The traceability logic is in <a href=\"/en/industry/drc-mining-fastener-batch-traceability-mtc-consistency-2026/\">the batch traceability guide</a>.</p><p>The sample should then be drawn so that it represents the lot. The following steps are the logic of a representative draw. The numbers come from the sampling plan, and we state none.</p><ol><li><strong>Identify the lot and its size.</strong> Count cartons and note the lot number, the part and the quantity from the packing list, because the plan's sample size depends on the lot size.</li><li><strong>Select cartons at random across the lot.</strong> Take them from different pallets, layers and positions, not just the most accessible ones. The top and front of a pallet are the easiest to reach and the least representative.</li><li><strong>Draw pieces at random from within each carton.</strong> Take from the top, middle and bottom, not from the first handful. Settling during transport can concentrate small or damaged pieces at the bottom.</li><li><strong>Keep the sample identified.</strong> Label the sample with the lot, carton and date, so that findings tie back to the physical goods.</li><li><strong>Inspect each defect class in the way that suits it.</strong> Some features are checked on the whole sample, such as appearance and marking, and others on a subset, such as thread gauging or destructive tests, according to the plan.</li><li><strong>Judge the lot against the plan.</strong> Compare the number of defects found in each class with the accept and reject numbers in the plan the contract names, and record the decision.</li><li><strong>Retain a counter-sample.</strong> Keep a sealed sample from the lot, labelled, for comparison with later lots and for any dispute.</li></ol><p>Two cautions apply. First, a sample cannot reveal a problem that is confined to a part of the lot that was not drawn from, so a lot with a suspicious carton should be examined more closely, not accepted because the sample was clean. Second, a sampling plan assumes that the defects are scattered randomly. Defects that come in bunches, such as a whole production run with the wrong thread, will either be found in the first few pieces or not at all, and an inspector who sees a pattern should stop sampling and treat it as a finding about the lot.</p>",
@@ -180,7 +212,15 @@
       "id": "judging-the-lot",
       "heading": {
         "en": "When a sample is enough to judge a lot, and when it is not",
-        "zh": "样品在什么情况下足以判批，什么情况下不够"
+        "zh": "样品在什么情况下足以判批，什么情况下不够",
+        "es": "Cuándo basta una muestra para juzgar un lote y cuándo no",
+        "fr": "Quand un échantillon suffit à juger un lot, et quand non",
+        "pt": "Quando uma amostra chega para julgar um lote e quando não",
+        "ar": "متى تكفي العينة للحكم على الدفعة ومتى لا تكفي",
+        "ru": "Когда выборки достаточно для приёмки партии, а когда нет",
+        "ja": "サンプルでロットを判定できる場合とできない場合",
+        "de": "Wann eine Stichprobe für ein Losurteil reicht und wann nicht",
+        "hi": "नमूना कब लॉट जांचने के लिए पर्याप्त है, कब नहीं"
       },
       "body": {
         "en": "<p>\"How much do I have to inspect before I dare accept?\" is the question inspectors ask most, and the honest answer is that it depends on the plan the contract names, on the lot size and on how much risk the buyer is willing to carry. What can be said in general is how the decision should be structured, so that it does not depend on mood or time pressure.</p><ul><li><strong>Decide the plan before the goods arrive.</strong> The standard, the inspection level, the acceptable quality limit for each class and the accept and reject numbers go into the contract or the purchase order. An inspector who chooses the plan after seeing the goods is fitting the rule to the result.</li><li><strong>Use a stricter approach for critical defects.</strong> Many buyers allow no critical defect in the sample, and some require a full sort of the lot if one is found. The decision belongs in the contract, not at the dock.</li><li><strong>Three outcomes, not two.</strong> Accept, reject, and a third category, hold for sorting or re-inspection, are more useful than a simple pass or fail. A borderline result is treated by tightening the inspection or by sorting, according to the agreement.</li><li><strong>Separate the inspection from the pressure to accept.</strong> The person who signs the acceptance should not be the person whose project is waiting for the parts, or at least should have an independent check, because the pressure to accept is strongest exactly when the lot is most doubtful.</li><li><strong>Escalate on pattern, not only on count.</strong> A cluster of defects in one carton, one position or one feature, even below the reject number, is information about the supplier's process and should be reported.</li><li><strong>Know what a sample cannot do.</strong> A sample of a lot of tens of thousands cannot show that every piece is sound. It can show that the defect rate is probably within an agreed range, with a stated risk of being wrong. That is a statement of probability, not a promise about every piece.</li></ul><p>It also helps to match the effort to the consequence. A box of general-purpose screws for a workshop bench and a lot of structural bolts for a safety-critical joint do not deserve the same plan. For critical applications, inspection at receipt should be added to, not replaced by, document checks and, where the application demands it, independent laboratory tests of properties that a dock inspector cannot check, such as strength or hardness. Those tests are arranged and interpreted by competent people, and the third-party inspection guide explains how to name them in the contract.</p><p>Where a lot fails, the response should follow a defined path: quarantine the lot, notify the supplier in writing with evidence, agree sorting, replacement or return, and re-inspect on the same plan. The time limits for claims and the evidence to gather are covered in <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">the shortage and damage claim guide</a>. We give no time limits or amounts, because they belong to the contract and the transport and insurance documents.</p>",
@@ -191,7 +231,15 @@
       "id": "records",
       "heading": {
         "en": "The inspection record: what to keep and why",
-        "zh": "检验记录：应保留什么，为什么"
+        "zh": "检验记录：应保留什么，为什么",
+        "es": "El registro de inspección: qué conservar y por qué",
+        "fr": "Le rapport d’inspection : quoi conserver et pourquoi",
+        "pt": "O registo de inspeção: o que guardar e porquê",
+        "ar": "سجل الفحص: ما الذي يُحتفظ به ولماذا",
+        "ru": "Запись контроля: что хранить и зачем",
+        "ja": "検査記録：何を残し、なぜ残すか",
+        "de": "Das Prüfprotokoll: was aufzubewahren ist und warum",
+        "hi": "निरीक्षण रिकॉर्ड: क्या रखें और क्यों"
       },
       "body": {
         "en": "<p>An inspection that leaves no record is a conversation. The record is what lets a buyer defend a rejection, lets a supplier understand a complaint, lets a later inspector compare lots and lets an auditor see that the store follows its own rule. It does not have to be long, but it has to be complete and consistent. A good record has the following content.</p><ul><li><strong>Identification.</strong> The date, the inspector, the supplier, the purchase order, the part description with standard, grade and finish, the lot number and the quantity received.</li><li><strong>The plan used.</strong> The sampling standard, the inspection level and the acceptable quality limits for each defect class, as named in the contract, and the resulting sample size and accept and reject numbers, written in the record.</li><li><strong>How the sample was drawn.</strong> Which cartons and pallets, and a statement that the draw was random across the lot.</li><li><strong>What was checked, with which tool.</strong> Each feature, the gauge or instrument used and its calibration reference, so that a reading can be trusted and repeated.</li><li><strong>Findings by class.</strong> The number and description of defects found in each class, with photographs where useful, with the lot and carton visible.</li><li><strong>The documents.</strong> Whether the mill test certificate, the dimensional inspection report and any coating report were present and consistent with the lot, and any discrepancy.</li><li><strong>The decision.</strong> Accept, reject or hold, with the reason and the name of the person who decided, and what was told to the supplier and when.</li><li><strong>The retained sample.</strong> Where it is kept and for how long, as agreed.</li></ul><p>Keep the record with the lot and the delivery, and keep records of all lots from a supplier in one place so that a trend is visible. A supplier whose lots pass most of the time with a small number of minor defects is behaving differently from one whose lots pass narrowly on the same count, and the trend will show it. A series of results that creeps toward the limit is an early warning that the supplier's process is drifting, as discussed in <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">the sample approval and first article guide</a>.</p><p>The record is also the supplier's defence. A supplier shown a rejection with a clear plan, a documented sample and photographs can see what was found and answer it. A supplier shown a rejection that says only \"quality not acceptable\" cannot, and the dispute that follows costs both sides more. We supply a mill test certificate and a dimensional inspection report with every order, tied to the lot number marked on the carton, so that the receiving record has something to compare against. The routine for checking a supplier is in <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a>.</p>",
@@ -202,7 +250,15 @@
       "id": "our-position",
       "heading": {
         "en": "What we supply, and what stays in the contract",
-        "zh": "我们提供什么，什么留在合同里"
+        "zh": "我们提供什么，什么留在合同里",
+        "es": "Qué suministramos y qué queda dentro del contrato",
+        "fr": "Ce que nous fournissons et ce qui reste au contrat",
+        "pt": "O que fornecemos e o que fica no contrato",
+        "ar": "ما الذي نورده وما الذي يبقى في العقد",
+        "ru": "Что мы поставляем и что остаётся в договоре",
+        "ja": "当社が供給するものと、契約に留まるもの",
+        "de": "Was wir liefern und was im Vertrag bleibt",
+        "hi": "हम क्या आपूर्ति करते हैं और क्या अनुबंध में रहता है"
       },
       "body": {
         "en": "<p> We keep one lot per carton, show the lot on the packing list and welcome a buyer's inspector or witness at our factory. If the buyer names a sampling plan and defect classes in the order, we will say plainly whether our lot structure and packing suit it. We do not claim third-party certification for our goods, we give no AQL values, sample sizes, accept or reject numbers or time limits here, we do not claim that a sampled lot is free of defects, we do not name any customer, and we do not promise delivery dates.</p><p>The sampling standard, the acceptable quality limits and the defect classes are agreed between buyer and supplier and written into the contract. Send us your intended plan and your list of critical, major and minor defects before the order, and we will say which of them we can work to and where we would suggest a clearer definition. A few minutes spent there is much cheaper than a dispute at the dock.</p>",
@@ -213,7 +269,15 @@
       "id": "faq",
       "heading": {
         "en": "AQL sampling for incoming fasteners: frequently asked questions",
-        "zh": "来货紧固件的AQL抽样：常见问题"
+        "zh": "来货紧固件的AQL抽样：常见问题",
+        "es": "Muestreo AQL para fijaciones entrantes: preguntas frecuentes",
+        "fr": "Échantillonnage AQL des fixations à réception : questions fréquentes",
+        "pt": "Amostragem AQL para fixadores à entrada: perguntas frequentes",
+        "ar": "أخذ العينات AQL للمثبتات الواردة: الأسئلة الشائعة",
+        "ru": "Выборка по AQL для входящего крепежа: часто задаваемые вопросы",
+        "ja": "入荷ファスナーのAQL抜取り検査：よくある質問",
+        "de": "AQL-Stichproben für eingehende Befestiger: häufige Fragen",
+        "hi": "आवक फास्टनरों के लिए AQL सैंपलिंग: अक्सर पूछे जाने वाले प्रश्न"
       },
       "body": {
         "en": "<p>These answers cover what receiving staff and buyers most often ask about sampling. They describe logic only and give no AQL values, sample sizes or accept and reject numbers.</p>",
@@ -276,7 +340,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>For routine checks, read <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>. For pre-shipment inspection, read <a href=\"/en/industry/zimbabwe-fastener-import-third-party-inspection-arrangement-2026/\">the third-party inspection guide</a>. For claims, read <a href=\"/en/industry/beira-corridor-shortage-damage-claim-procedure-2026/\">the shortage and damage claim guide</a>.</p><p>For this line, This guide works with <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm), and TradeGo states the standard and finish on the quotation so each line can be checked before the deposit is paid.</p>",

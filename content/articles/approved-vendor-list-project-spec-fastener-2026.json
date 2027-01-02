@@ -8,7 +8,15 @@
   "image": "/images/articles/africa-construction-1.jpg",
   "imageAlt": {
     "en": "Engineers and a contractor reviewing a project specification and fastener submittal documents on site",
-    "zh": "工程师与承包商在现场审阅项目规范和紧固件报批文件"
+    "zh": "工程师与承包商在现场审阅项目规范和紧固件报批文件",
+    "es": "Ingenieros y un contratista revisan en la obra la especificación del proyecto y la documentación de presentación de las fijaciones",
+    "fr": "Des ingénieurs et un entrepreneur examinent sur site le cahier des charges du projet et les documents de soumission des fixations",
+    "pt": "Engenheiros e um empreiteiro analisam no local a especificação do projeto e os documentos de submissão dos fixadores",
+    "ar": "مهندسون ومقاول يراجعون في الموقع مواصفات المشروع ومستندات اعتماد المثبتات",
+    "ru": "Инженеры и подрядчик изучают на площадке спецификацию проекта и документы на крепёж для согласования",
+    "ja": "現場でプロジェクト仕様書とファスナーの提出書類を確認するエンジニアと施工業者",
+    "de": "Ingenieure und ein Unternehmer prüfen vor Ort die Projektspezifikation und die Einreichungsunterlagen für die Befestiger",
+    "hi": "इंजीनियर और एक ठेकेदार साइट पर परियोजना विनिर्देश और फास्टनर सबमिटल दस्तावेज़ों की समीक्षा करते हैं"
   },
   "title": {
     "en": "Approved Vendor Lists and Project Specs: Equivalents",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "When the specification names a brand",
-        "zh": "当规格书指定了品牌"
+        "zh": "当规格书指定了品牌",
+        "es": "Cuando la especificación indica una marca",
+        "fr": "Quand le cahier des charges impose une marque",
+        "pt": "Quando a especificação indica uma marca",
+        "ar": "عندما تحدد المواصفة اسم علامة تجارية",
+        "ru": "Когда спецификация называет бренд",
+        "ja": "仕様書がブランドを指名している場合",
+        "de": "Wenn die Spezifikation eine Marke nennt",
+        "hi": "जब विनिर्देश किसी ब्रांड का नाम लेती है"
       },
       "body": {
         "en": "<p>On many African projects, the fastener clause of the specification is written by a design consultant or by the owner's engineer, and it often names more than a standard. It may list approved vendors, name a brand, or require goods from an approved source. The contractor, who has to buy the goods, is then in a difficult position. The named source may be expensive, far away or short of stock. A different supplier may offer the same standard at a better position. The question is whether anything other than the named source can be used, and how.</p><p>The answer is almost never a flat yes or no. Specifications that name a source usually contain, somewhere in the general clauses, a route for approving an alternative. That route is a process with documents, a reviewer, a sample, a decision and a record. A supplier who understands it can help a contractor use it. A supplier who does not will say that it is equal, and that sentence is worth nothing in a submittal.</p><p>This guide covers the clauses you will meet, how to write an equivalence request, the role of samples and type tests, the deviation approval process, what to do when the named source stops supplying, and what a supplier can honestly show without naming the projects it has served. The distinction that matters most is this: offering an alternative is not the same as having it approved. Until the engineer signs, the alternative is a proposal.</p><p>We give no prices and no numbers for any test, because the engineer and the standard set them. The guide is about the route.</p>",
@@ -88,7 +104,15 @@
       "id": "spec-clauses",
       "heading": {
         "en": "The clauses you will meet in a project specification",
-        "zh": "项目规格书中常见的指定条款"
+        "zh": "项目规格书中常见的指定条款",
+        "es": "Las cláusulas que encontrará en una especificación de proyecto",
+        "fr": "Les clauses à rencontrer dans un cahier des charges de projet",
+        "pt": "As cláusulas que encontrará numa especificação de projeto",
+        "ar": "البنود التي ستواجهها في مواصفة المشروع",
+        "ru": "Какие пункты встретятся в спецификации проекта",
+        "ja": "プロジェクト仕様書で出会う条項",
+        "de": "Die Klauseln in einer Projektspezifikation",
+        "hi": "परियोजना विनिर्देश में मिलने वाले खंड"
       },
       "body": {
         "en": "<p>Clauses that name a source come in several forms. Learn to tell them apart, because each allows a different amount of room.</p><h3>Named brand or producer</h3><p>The specification names one or more producers and says goods shall be supplied from them. Some add or approved equal. That phrase opens the door to alternatives, but the engineer decides what counts as equal.</p><h3>Approved vendor list</h3><p>A list of sources the owner or engineer has accepted, sometimes after prequalification. It usually says how a source can be added: by application, with documents, sometimes with a factory audit. The list may be closed for the life of the project.</p><h3>Standard with proof</h3><p>Some specifications name no brand but require proof of the standard, for example mill documents, type test reports and an independent inspection. This is the most open form, and it favours the supplier with good records.</p><h3>Performance specification</h3><p>The clause describes what the part must do, such as resist a stated environment or reach a stated property, and leaves the means to the supplier. Alternatives are easier to justify, because the test is the result.</p><h3>What to read around the clause</h3><ul><li>The submittal procedure: who receives requests, in what form and in what time.</li><li>The substitution clause: what must be shown, who pays for testing and who bears delay.</li><li>The definition of equivalent: sometimes stated, often not.</li><li>Whether approval is for the project or for a product line, since approval for a drawing or a lot is narrower than approval for a source.</li><li>Whether samples and tests are required before ordering, as that affects the schedule.</li></ul><p>Read the general conditions and not only the fastener section. The route for alternatives is often there. If the specification is silent, ask the engineer in writing before spending money, and keep the reply.</p>",
@@ -99,7 +123,15 @@
       "id": "equivalence-request",
       "heading": {
         "en": "How to write an equivalence request",
-        "zh": "等效申请怎么写"
+        "zh": "等效申请怎么写",
+        "es": "Cómo redactar una solicitud de equivalencia",
+        "fr": "Comment rédiger une demande d’équivalence",
+        "pt": "Como redigir um pedido de equivalência",
+        "ar": "كيف تكتب طلب التكافؤ",
+        "ru": "Как оформить запрос на эквивалентную замену",
+        "ja": "同等品申請の書き方",
+        "de": "Wie man einen Gleichwertigkeitsantrag verfasst",
+        "hi": "समकक्षता अनुरोध कैसे लिखें"
       },
       "body": {
         "en": "<p>An equivalence request is a short, ordered document that lets the reviewer say yes without doing the supplier's homework. Reviewers say no to vague requests because it is the safe answer. A good request has the following parts.</p><h3>Identification</h3><p>Project, specification clause and item reference, the named product being replaced and the proposed product. Use the specification's own wording and numbering so that the reviewer can find the clause at once.</p><h3>A side-by-side comparison</h3><p>A table with one row per requirement in the specification: standard, grade, dimensions, material, coating, marking, documents and any special property. The columns are what the specification asks for, what the named product offers and what the proposal offers. Where the proposal is the same, say same. Where it differs, say how, and say why you consider the difference acceptable. Do not write equal in a cell and leave it unexplained.</p><h3>Evidence</h3><p>For each row that matters, the document that proves it: a mill test certificate, a dimensional inspection report, a test report with the sample and method identified, the standard itself. Documents must refer to identifiable lots, not to a generic product.</p><h3>Basis for acceptance</h3><p>State what you propose the reviewer rely on: the standard, a sample for inspection, a type test, an audit of the plant. Offer it, so the reviewer does not need to ask.</p><h3>Effect on the project</h3><p>Delivery, interfaces with other items, installation and maintenance, and any consequence for the design. If there is none, say that.</p><h3>Declaration of deviations</h3><p>List every point where the proposal differs from the specification, however small. A deviation the reviewer finds, which you did not declare, ends the discussion.</p><p>Keep the tone factual. Do not describe the alternative as superior to the named product unless the specification invites it. The goal is to meet the requirement, and not to win an argument.</p>",
@@ -110,7 +142,15 @@
       "id": "samples-tests-deviation",
       "heading": {
         "en": "Samples, type tests and the deviation approval process",
-        "zh": "样板、型式试验与偏差批准流程"
+        "zh": "样板、型式试验与偏差批准流程",
+        "es": "Muestras, ensayos de tipo y el proceso de aprobación de desviaciones",
+        "fr": "Échantillons, essais de type et processus d’approbation des dérogations",
+        "pt": "Amostras, ensaios de tipo e o processo de aprovação de desvios",
+        "ar": "العينات واختبارات النوع وعملية اعتماد الانحرافات",
+        "ru": "Образцы, типовые испытания и процесс согласования отклонений",
+        "ja": "サンプル、型式試験、逸脱承認プロセス",
+        "de": "Muster, Typprüfungen und das Abweichungsgenehmigungsverfahren",
+        "hi": "नमूने, प्रकार परीक्षण और विचलन अनुमोदन प्रक्रिया"
       },
       "body": {
         "en": "<p>Documents persuade, but a sample can settle. Reviewers often ask for both, and a supplier who offers them early saves time.</p><h3>Samples</h3><p>A sample for approval should come from the production route that will supply the order, not from a special hand-picked batch. It should be identified, labelled and accompanied by the documents of its lot. The reviewer inspects it against the specification: marking, dimensions, finish, thread fit. Keep a matching retained sample, so that later deliveries can be compared with the approved one. Our first article guide describes what an approval should record.</p><h3>Type tests</h3><p>A type test shows that a product design meets a requirement, such as a mechanical property or a corrosion performance, under a defined method. The specification or the standard names the tests, and the engineer says which are required for approval and which can be satisfied by existing reports. Ask early who pays and who selects the laboratory. A type test report only helps if it covers the same product, standard, size range and coating route as the one you propose.</p><h3>The deviation approval process</h3><p>Most specifications handle changes through a defined sequence.</p><ul><li>The contractor submits the request with its evidence.</li><li>The reviewer, the engineer or the owner's representative, examines it and may ask for more.</li><li>The reviewer decides: approved, approved with comments, revise and resubmit, or rejected.</li><li>The decision is recorded, and the approved item is added to the project's submittal register.</li><li>Deliveries are then checked against the approved submission, not against the original wish.</li></ul><h3>Common mistakes</h3><ul><li>Ordering before approval, and hoping it will be accepted later.</li><li>Changing a detail, such as the coating route or the source of the steel, after approval and without telling the reviewer.</li><li>Treating comments as an approval.</li></ul><p>Treat an approval as applying to the specific product, source and route that was submitted. Anything else needs a new submission.</p>",
@@ -121,7 +161,15 @@
       "id": "source-interruption",
       "heading": {
         "en": "When the named source cannot supply",
-        "zh": "被指定的来源断供时的替代路径"
+        "zh": "被指定的来源断供时的替代路径",
+        "es": "Cuando la fuente indicada no puede suministrar",
+        "fr": "Quand la source désignée ne peut pas livrer",
+        "pt": "Quando a fonte indicada não consegue fornecer",
+        "ar": "عندما يعجز المصدر المحدد عن التوريد",
+        "ru": "Когда указанный источник не может поставить",
+        "ja": "指名された供給元が供給できない場合",
+        "de": "Wenn die genannte Quelle nicht liefern kann",
+        "hi": "जब नामित स्रोत आपूर्ति न कर सके"
       },
       "body": {
         "en": "<p>Named sources fall short for ordinary reasons: the producer's lead time grows, a line closes, an import restriction applies, freight is disrupted or stock runs out in the region. The contractor's problem is that the schedule keeps moving while the specification does not. A calm sequence works better than a scramble.</p><h3>Step one: Document the shortfall</h3><p>Get written confirmation from the named source or its agent of what it cannot supply and until when. A vague answer by phone cannot be shown to an engineer. Keep copies of enquiries and replies with dates.</p><h3>Step two: Check the specification for its own relief</h3><p>Many contracts allow substitution when a specified item is unavailable, and some set a procedure and a time for the reviewer to reply. Find the clause, and note the time limits that run from your notice.</p><h3>Step three: Notify early</h3><p>Tell the engineer as soon as the shortfall is known, and before the programme is affected. Early notice leaves time for review and protects the contractor's position on delay.</p><h3>Step four: Offer a route, not just a product</h3><p>Propose an alternative supplier with the equivalence request described above, plus a sample and the documents. If time is short, propose a staged route: approve a first lot for the most urgent items and the rest later.</p><h3>Step five: Consider a partial interim measure</h3><p>For urgent items, ask whether the engineer will accept a temporary solution on stated conditions, and record their reply. Do not take the decision yourself.</p><h3>Step six: Keep the record</h3><p>Every notice, reply and approval belongs in the file. If the delay or the substitution is later questioned, the record shows what was done and when.</p><h3>What not to do</h3><p>Do not substitute silently. Do not describe an alternative as equal without evidence. Do not rely on a verbal approval on site. An undocumented substitution is a defect even when the product is good.</p><p>We cannot promise delivery dates for a replacement, and we say so when asked. Production and transit times are given as planning ranges only, and the order of events is the contractor's to manage.</p>",
@@ -132,7 +180,15 @@
       "id": "proving-capability",
       "heading": {
         "en": "Proving capability without naming projects",
-        "zh": "在不点名项目的前提下证明能力"
+        "zh": "在不点名项目的前提下证明能力",
+        "es": "Demostrar capacidad sin nombrar proyectos",
+        "fr": "Prouver sa capacité sans citer de projets",
+        "pt": "Demonstrar capacidade sem nomear projetos",
+        "ar": "إثبات القدرة دون ذكر أسماء المشاريع",
+        "ru": "Как подтвердить возможности, не называя проекты",
+        "ja": "プロジェクト名を出さずに対応力を示す方法",
+        "de": "Leistungsfähigkeit belegen, ohne Projekte zu nennen",
+        "hi": "परियोजनाओं के नाम लिए बिना क्षमता सिद्ध करना"
       },
       "body": {
         "en": "<p>A reviewer asks a reasonable question: has this supplier made this product, to this standard, reliably? Suppliers often answer with a list of projects. That list is unverifiable, may breach confidentiality and proves little about the product in front of the reviewer. A better answer is a package of documents about the product itself.</p><h3>What to include</h3><ul><li>The standard or standards the product is produced to, and the dimensions that apply.</li><li>A mill test certificate for a recent lot, showing how steel is documented.</li><li>A dimensional inspection report for the same lot.</li><li>Test reports for the properties the specification cares about, with the sample and method identified.</li><li>A description of the production route, saying which steps are in-house and which are done by a partner.</li><li>The inspection plan: what is checked, at what stage, by what method and what record results.</li><li>Marking and traceability: how the head marking, carton label and lot number connect to the documents.</li><li>Packing and delivery approach, in general terms.</li><li>A plant visit or audit offer, with the records the reviewer may inspect.</li></ul><h3>Consistency is the proof</h3><p>All of these should describe one product, one route and one set of lots. A package whose documents refer to different grades, sizes or dates raises more questions than it answers. Check that the numbers on each page agree before sending.</p><h3>What to avoid</h3><ul><li>A list of projects or owners, unless the reviewer has asked and the supplier is free to give it. We do not publish one.</li><li>Wording that implies endorsement by a named body, unless that body has actually issued the approval and the document is attached.</li><li>Marketing language in a technical submittal.</li><li>Equating a product that meets the standard with a product that is approved for the project. Meeting the standard is necessary for approval, and it is not approval.</li></ul><p>Say plainly what has not been done. A submittal that says a type test has not yet been run, and offers to run it, is more credible than one that implies it has.</p>",
@@ -143,7 +199,15 @@
       "id": "our-position",
       "heading": {
         "en": "What we supply, and what we do not claim",
-        "zh": "我们提供什么，不声称什么"
+        "zh": "我们提供什么，不声称什么",
+        "es": "Qué suministramos y qué no afirmamos",
+        "fr": "Ce que nous fournissons et ce que nous ne revendiquons pas",
+        "pt": "O que fornecemos e o que não afirmamos",
+        "ar": "ما الذي نورده وما الذي لا ندعيه",
+        "ru": "Что мы поставляем и чего не заявляем",
+        "ja": "当社が供給するものと、主張しないこと",
+        "de": "Was wir liefern und was wir nicht beanspruchen",
+        "hi": "हम क्या आपूर्ति करते हैं और क्या दावा नहीं करते"
       },
       "body": {
         "en": "<p>When a project specification names a source, we can help a contractor prepare an equivalence request. We will supply the standard and grade we propose, a mill test certificate and a dimensional inspection report for a representative lot, a description of the production route and the inspection plan, and a sample on request. We will state which tests have been run and which have not.</p><p>We do not describe a product as approved, equal or accepted until the reviewer has said so in writing, and we do not present an offer as an approval. We do not publish a list of projects or customers, and we do not claim any approval or membership we have not been asked to supply. We do not give prices or test numbers in articles, and we do not promise delivery dates for a replacement item.</p><p>A short brief helps us prepare:</p><ul><li>the specification clause and the named product;</li><li>the standard, grade, size range and coating required;</li><li>the tests and samples the reviewer has asked for;</li><li>the date by which a decision is needed.</li></ul><p>Send it with your enquiry and we will return a documented proposal for you to submit.</p>",
@@ -154,7 +218,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>Related reading from this site: the <a href=\"/en/industry/africa-tender-fastener-clause-review-red-flags-2026/\">tender clause review and red flags guide</a>, the <a href=\"/en/industry/fastener-sample-approval-first-article-process-2026/\">sample approval and first-article process</a> and the <a href=\"/en/industry/fastener-standards-din-iso-astm-comparison/\">DIN, ISO and ASTM standards comparison</a>.</p><p>Where the buyer specifies, for supply of <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>against these specifications, TradeGo quotes per size with the standard named on each line.</p>",

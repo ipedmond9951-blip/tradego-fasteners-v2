@@ -8,7 +8,15 @@
   "image": "/images/articles/fastener-applications-construction-solar-telecom.jpg",
   "imageAlt": {
     "en": "An engineer measuring the galvanized coating on a bolt shank with a gauge",
-    "zh": "工程师用测厚仪测量螺栓杆部的镀锌层"
+    "zh": "工程师用测厚仪测量螺栓杆部的镀锌层",
+    "es": "Un ingeniero mide con un calibrador el espesor del recubrimiento galvanizado en el vástago de un perno",
+    "fr": "Un ingénieur mesure à la jauge l’épaisseur du revêtement galvanisé sur la tige d’un boulon",
+    "pt": "Um engenheiro mede com um aparelho a espessura do revestimento galvanizado na haste de um parafuso",
+    "ar": "مهندس يقيس بجهاز السماكة طبقة الجلفنة على ساق البرغي",
+    "ru": "Инженер измеряет толщиномером толщину цинкового покрытия на стержне болта",
+    "ja": "エンジニアがゲージでボルト軸部の亜鉛めっき厚さを測定している様子",
+    "de": "Ein Ingenieur misst mit einem Messgerät die Dicke der Feuerverzinkung am Schaft einer Schraube",
+    "hi": "एक इंजीनियर बोल्ट के शैंक पर गैल्वनाइज्ड कोटिंग की मोटाई गेज से मापता है"
   },
   "title": {
     "en": "Hot-Dip Galvanizing Thickness Control in African Tenders",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "Why a bare coating number causes disputes",
-        "zh": "为什么只写一个镀层数字会引起争议"
+        "zh": "为什么只写一个镀层数字会引起争议",
+        "es": "Por qué un simple número de recubrimiento genera disputas",
+        "fr": "Pourquoi un simple chiffre de revêtement est source de litiges",
+        "pt": "Por que um número isolado de revestimento gera disputas",
+        "ar": "لماذا يتسبب رقم الطلاء وحده في النزاعات",
+        "ru": "Почему один лишь показатель толщины покрытия вызывает споры",
+        "ja": "めっき厚の数字だけが争いを生む理由",
+        "de": "Warum eine bloße Angabe zur Schichtdicke Streit auslöst",
+        "hi": "कोटिंग का अकेला नंबर विवाद क्यों पैदा करता है"
       },
       "body": {
         "en": "<p>Tender documents for structural bolts, anchor bolts and threaded rod very often contain a single line about galvanizing: a coating requirement and a standard, sometimes with a number copied from an earlier project. That line is then read by a bidder, a factory, a plating shop, an inspector and a receiving engineer, and each of them can reasonably read it differently. One reads the number as a minimum, another as an average, one measures on the head and another on the shank, and nobody has said whether the thread is included. The dispute that follows at delivery is not about the zinc. It is about a requirement that was never written clearly enough to be tested.</p><p>This guide is about writing the requirement so that it can be priced, produced and checked in the same way by everyone. It states no coating thicknesses, no mass-per-area values and no inspection costs, because the correct figures come from the standard that the tender cites, from the steel and the part, and from the service environment, and we do not invent them. What we can set out is the structure of a good requirement: which standard governs, which unit is used, where and how often measurements are taken, how threads and cut edges are treated, and how a delivery is judged when it arrives. The galvanizing standard we refer to is ISO 1461, the general standard for hot-dip galvanized coatings on fabricated iron and steel articles.</p><p>Two principles run through everything that follows. The first is that a requirement which cannot be measured is not a requirement, so every clause should name a method. The second is that the acceptance rule should be agreed before the order, because a rule invented after a failed measurement will always look like an excuse. These principles help the buyer, who gets a delivery that can be judged fairly, and the supplier, who knows exactly what will be tested.</p>",
@@ -88,7 +104,15 @@
       "id": "requirement-table",
       "heading": {
         "en": "The clauses a galvanizing requirement should contain",
-        "zh": "镀锌要求应包含的条款"
+        "zh": "镀锌要求应包含的条款",
+        "es": "Las cláusulas que debe contener un requisito de galvanizado",
+        "fr": "Les clauses que doit comporter une exigence de galvanisation",
+        "pt": "As cláusulas que um requisito de galvanização deve conter",
+        "ar": "البنود التي ينبغي أن يتضمنها شرط الجلفنة",
+        "ru": "Какие пункты должны быть в требовании к цинкованию",
+        "ja": "溶融亜鉛めっき要件に含めるべき条項",
+        "de": "Die Klauseln, die eine Verzinkungsvorgabe enthalten sollte",
+        "hi": "गैल्वनाइजिंग आवश्यकता में होने वाले खंड"
       },
       "body": {
         "en": "<p>The table lists the clauses that turn a bare number into a requirement that can be tested. For each clause it shows why it matters and what goes wrong when it is missing. Fill in the right-hand column from the standard and the engineer's specification, not from this article, because we state no values. Treat the table as a drafting checklist for the technical section of a tender.</p><p>The most valuable rows are the ones about unit and measuring location. A coating can be described by thickness or by mass per area, and the two are related but not interchangeable on a small part with threads. A tender that mixes them, or that gives one unit in the drawing and the other in the specification, invites a dispute at the first inspection.</p>",
@@ -219,7 +243,15 @@
       "id": "unit-and-points",
       "heading": {
         "en": "Choosing the unit and the measuring points",
-        "zh": "选择单位与测点"
+        "zh": "选择单位与测点",
+        "es": "Elección de la unidad y de los puntos de medición",
+        "fr": "Le choix de l’unité et des points de mesure",
+        "pt": "A escolha da unidade e dos pontos de medição",
+        "ar": "اختيار الوحدة ونقاط القياس",
+        "ru": "Выбор единицы измерения и точек контроля",
+        "ja": "単位と測定位置の選び方",
+        "de": "Wahl der Einheit und der Messpunkte",
+        "hi": "इकाई और माप बिंदुओं का चयन"
       },
       "body": {
         "en": "<p>The first drafting decision is the unit. Thickness, normally given in micrometres, is easy to read on a flat area with a magnetic gauge and is what most inspectors carry. Mass per area comes from weighing or stripping a sample and is a better reflection of the total zinc on a part, but it needs a laboratory. For large fabricated steel the two are linked by the density of zinc and can be converted. For a small bolt with a thread, a head, a shank and a chamfer, the link is loose, and a single number can hide a thin thread beneath a thick shank. A tender should therefore name one unit as the governing one, say how the other is to be treated, and cite the standard that defines the method.</p><p>The second decision is where to measure. On a bolt, the shank and the head flats are usually the places where a gauge reads reliably. The thread is where galvanizing behaves differently, because the coating forms on a small radius and is often thinner on the crest than on the flank, and because the thread is later cleaned or re-cut to make the nut fit. The tender should say whether measurement is made on the shank, on the head, on the thread or on all of them, how many readings are averaged and whether the lowest reading counts. Without those words, two inspectors will honestly produce different answers on the same bolt.</p><p>It is also worth saying who measures. If the supplier measures at the plating shop, the buyer's inspector measures at the factory and the receiving engineer measures on site, the readings can legitimately differ because the part, the gauge and the surface condition differ. Agree which measurement is the acceptance measurement and which are only for information. For arrival checks, the <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">quality control inspection procedures guide</a> sets out the routine, and the <a href=\"/en/industry/zinc-plated-vs-galvanized/\">zinc plated versus galvanized guide</a> explains why hot-dip galvanizing is a different product from electroplating, which matters for what the gauge is expected to read.</p><p>Finally, state the surface condition that applies at measurement. A gauge needs a clean, dry surface, and a reading through dust, oil or a wet film is not reliable. A single sentence in the tender about cleaning before measurement prevents a surprising number of arguments.</p>",
@@ -230,7 +262,15 @@
       "id": "threads-and-edges",
       "heading": {
         "en": "Threads, cut edges and repair",
-        "zh": "螺纹、切边与补涂"
+        "zh": "螺纹、切边与补涂",
+        "es": "Roscas, bordes de corte y reparación del recubrimiento",
+        "fr": "Filetages, bords coupés et retouches de revêtement",
+        "pt": "Roscas, bordos de corte e reparação do revestimento",
+        "ar": "الخيوط والحواف المقطوعة وإصلاح الطلاء",
+        "ru": "Резьба, кромки реза и ремонт покрытия",
+        "ja": "ねじ山、切断面、めっき補修",
+        "de": "Gewinde, Schnittkanten und Ausbesserung",
+        "hi": "थ्रेड, कटे हुए किनारे और कोटिंग की मरम्मत"
       },
       "body": {
         "en": "<p>Threads need the most careful drafting because they are where the coating and the function meet. After hot-dip galvanizing, a thread carries extra zinc that would stop a nut from running on, so the thread is either cleaned or the nut is tapped oversize to make room. Which approach is used decides where the zinc is thinnest. If the bolt thread is left with a full coating and the nut is made oversize, the nut thread carries little or no zinc, and corrosion protection of the joint depends on the bolt. If the bolt thread is cleaned or rolled after coating, its protection is reduced, and the tender should say whether that is acceptable. Neither approach is wrong. A requirement that says nothing leaves the factory to choose.</p><p>The same applies to cut edges, drilled holes and damaged areas. A bolt that is cut to length after galvanizing exposes bare steel at the end, and the zinc on the shank next to it gives sacrificial protection over a short distance only. Most standards allow limited repair of small damaged areas, using an accepted method, up to a stated proportion of the surface, and require the repair to be recorded. A tender should say whether repair is permitted at all, which method is accepted and how it is to be recorded. Unrecorded touch-up is the single most common source of disputes about whether a coating is \"original\".</p><p>It is also worth separating cosmetic features from protection. Hot-dip galvanized parts can show a rough surface, a dull or spangled finish, small runs, or slight differences in colour between lots, and none of these necessarily affects corrosion protection. A tender that rejects parts for appearance alone may reject sound parts, while one that ignores bare patches may accept unsound ones. The clause should say what is rejectable and what is merely noted.</p><p>For fasteners that will be used with painted or duplex systems, say so, because a surface that is rougher than ideal for appearance may be exactly what a paint system needs for grip. The <a href=\"/en/industry/fastener-corrosion-resistance-guide/\">corrosion resistance guide</a> and the <a href=\"/en/industry/galvanic-corrosion-fastener-selection/\">galvanic corrosion selection guide</a> explain how the service environment and the mating metals affect how much coating is useful in the first place.</p>",
@@ -241,7 +281,15 @@
       "id": "arrival-acceptance",
       "heading": {
         "en": "Judging a delivery on arrival",
-        "zh": "到货后如何判定合格"
+        "zh": "到货后如何判定合格",
+        "es": "Cómo evaluar una entrega a la llegada",
+        "fr": "Juger une livraison à l’arrivée",
+        "pt": "Como avaliar uma entrega à chegada",
+        "ar": "الحكم على الشحنة عند الوصول",
+        "ru": "Как оценить поставку при приёмке",
+        "ja": "到着時に納品を判定する方法",
+        "de": "Eine Lieferung bei Wareneingang beurteilen",
+        "hi": "आगमन पर डिलीवरी का मूल्यांकन कैसे करें"
       },
       "body": {
         "en": "<p>Acceptance is where a good requirement pays off. The following sequence gives a receiving engineer a defensible routine without needing any value that is not in the tender:</p><ol><li><strong>Identify the lot.</strong> Match the cartons to the packing list and the coating report by lot number. A part that cannot be tied to a lot cannot be tied to a report.</li><li><strong>Check the documents first.</strong> Read the mill test certificate, the dimensional inspection report and the coating report against the tender. A document that is missing or that cites a different standard is a finding before any gauge is used.</li><li><strong>Take the sample as agreed.</strong> Draw the number of articles the tender states, at random across cartons and pallets, and record where each came from.</li><li><strong>Prepare the surface.</strong> Clean and dry the measuring locations, and calibrate the gauge as the method requires.</li><li><strong>Measure at the agreed locations.</strong> Record every reading, not only the summary, with the article identifier and the location.</li><li><strong>Judge by the stated rule.</strong> Compare the readings with the tender's rule on local and mean values, without adding a rule that the tender did not contain.</li><li><strong>Check threads and fit.</strong> Run a nut on a sample of bolts to confirm assembly, and note the thread treatment that was supplied.</li><li><strong>Record and report.</strong> Photograph, write down the result against each clause, and send it to the supplier within the period the contract allows.</li></ol><p>When a reading fails, do not stop at the number. Look at how the failure is distributed. A single low reading on a single part tells a different story from a pattern across the lot, and a pattern points to the process. The tender should say in advance whether a failed lot may be retested on a larger sample, who pays for that retest and what happens if it also fails. We state no costs or sampling sizes, because they belong to the standard and the contract.</p><p>Equally, the tender should say what a concession looks like. Sometimes a lot that misses a requirement slightly is still fit for its use, for example when a thin reading is on a part in a mild indoor environment. A concession should be written, signed by the person with authority over the design, and attached to the lot record. An informal nod at the gate is how a later failure becomes impossible to explain.</p>",
@@ -252,7 +300,15 @@
       "id": "our-position",
       "heading": {
         "en": "What we supply with galvanized fasteners",
-        "zh": "我们随镀锌紧固件提供什么"
+        "zh": "我们随镀锌紧固件提供什么",
+        "es": "Qué suministramos junto con las fijaciones galvanizadas",
+        "fr": "Ce que nous fournissons avec les fixations galvanisées",
+        "pt": "O que fornecemos com os fixadores galvanizados",
+        "ar": "ما الذي نورده مع المثبتات المجلفنة",
+        "ru": "Что мы поставляем вместе с оцинкованным крепежом",
+        "ja": "亜鉛めっきファスナーに添えて提供するもの",
+        "de": "Was wir zu verzinkten Befestigern liefern",
+        "hi": "गैल्वनाइज्ड फास्टनरों के साथ हम क्या देते हैं"
       },
       "body": {
         "en": "<p> Where an order calls for hot-dip galvanizing, we organise production to the requirements of ISO 1461 and supply a coating report with the lot, tied to the lot number on the cartons. We make no claim of third-party certification for our goods, we do not name any customer or project, and we do not promise delivery dates.</p><p>We do not publish coating values, inspection costs or prices in this article. If you are drafting a tender, send us the clause and the part, and we will read it as a factory would and list the points where we would otherwise have to guess: the unit, the measuring locations, the thread treatment and the repair rule. That is usually the most useful single exchange before a tender is issued, because every point we raise is a dispute that does not have to happen later.</p>",
@@ -263,7 +319,15 @@
       "id": "faq",
       "heading": {
         "en": "Galvanizing in tenders: frequently asked questions",
-        "zh": "招标中的镀锌：常见问题"
+        "zh": "招标中的镀锌：常见问题",
+        "es": "El galvanizado en las licitaciones: preguntas frecuentes",
+        "fr": "La galvanisation dans les appels d’offres : questions fréquentes",
+        "pt": "A galvanização nos concursos: perguntas frequentes",
+        "ar": "الجلفنة في المناقصات: الأسئلة الشائعة",
+        "ru": "Цинкование в тендерах: часто задаваемые вопросы",
+        "ja": "入札における亜鉛めっき：よくある質問",
+        "de": "Verzinkung in Ausschreibungen: häufige Fragen",
+        "hi": "निविदाओं में गैल्वनाइजिंग: अक्सर पूछे जाने वाले प्रश्न"
       },
       "body": {
         "en": "<p>These questions cover the points tender writers and receiving engineers raise most often about specifying and checking hot-dip galvanizing. The answers stay at the level of method; coating values, inspection costs and prices are not stated.</p>",
@@ -326,7 +390,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>For arrival checks, read <a href=\"/en/industry/fastener-quality-control-inspection-procedures/\">the quality control inspection procedures guide</a>. For finishes, read <a href=\"/en/industry/zinc-plated-vs-galvanized/\">the zinc plated versus galvanized guide</a>. For service environment, read <a href=\"/en/industry/fastener-corrosion-resistance-guide/\">the corrosion resistance guide</a>. For supplier checks, read <a href=\"/en/industry/fastener-supplier-verification-checklist/\">the supplier verification checklist</a>.</p><p>Before production, <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/anchor-bolts/\">anchor bolts</a> to DIN 529 / ASTM F1554 / SABS 153 (M10-M30 × 75-600mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",

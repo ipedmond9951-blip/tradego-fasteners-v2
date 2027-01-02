@@ -8,7 +8,15 @@
   "image": "/images/articles/china-africa-shipping-containers.jpg",
   "imageAlt": {
     "en": "Stainless steel bolts and washers on a coastal structure showing salt staining near a crevice",
-    "zh": "沿海结构上的不锈钢螺栓和垫圈，缝隙附近出现盐渍污斑"
+    "zh": "沿海结构上的不锈钢螺栓和垫圈，缝隙附近出现盐渍污斑",
+    "es": "Pernos y arandelas de acero inoxidable sobre una estructura costera con manchas de sal cerca de una hendidura",
+    "fr": "Boulons et rondelles en acier inoxydable sur une structure côtière présentant des traces de sel près d’une fissure",
+    "pt": "Parafusos e anilhas de aço inoxidável numa estrutura costeira com manchas de sal junto a uma fenda",
+    "ar": "براغي وغسالات من الفولاذ المقاوم للصدأ على منشأة ساحلية تظهر عليها بقع ملح قرب أحد الشقوق",
+    "ru": "Болты и шайбы из нержавеющей стали на прибрежной конструкции; у щели видны солевые подтёки",
+    "ja": "沿岸構造物の上のステンレス製ボルトとワッシャー。隙間の近くに塩分の汚れが見える",
+    "de": "Schrauben und Unterlegscheiben aus Edelstahl auf einer Küstenkonstruktion mit Salzflecken in der Nähe eines Spalts",
+    "hi": "तटीय संरचना पर स्टेनलेस स्टील के बोल्ट और वॉशर, एक दरार के पास नमक के धब्बे दिखाई दे रहे हैं"
   },
   "title": {
     "en": "A2 vs A4 Stainless Fasteners in Chloride Environments",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "The rule of thumb, and where it stops working",
-        "zh": "经验法则，以及它在哪里失效"
+        "zh": "经验法则，以及它在哪里失效",
+        "es": "La regla general y dónde deja de funcionar",
+        "fr": "La règle empirique et ses limites",
+        "pt": "A regra prática e onde deixa de funcionar",
+        "ar": "القاعدة التقريبية ومتى تتوقف عن الصلاحية",
+        "ru": "Эмпирическое правило и где оно перестаёт работать",
+        "ja": "経験則と、それが通用しなくなる場面",
+        "de": "Die Faustregel und ihre Grenzen",
+        "hi": "अंगूठे का नियम और वह कहाँ काम नहीं करता"
       },
       "body": {
         "en": "<p>Almost every buyer of stainless steel fasteners has heard the same rule of thumb: use A2 indoors and inland, use A4 near the sea. The rule is a good starting point, and it is right often enough to survive. A2 is the designation for the austenitic family that includes 304, and A4 is the designation for the family that includes 316, which contains an addition of molybdenum that makes it considerably more resistant to pitting and crevice attack in the presence of chlorides. Chlorides are the issue in most of the places where stainless steel is bought: sea air and spray, salt-laden dust, brackish and treated water, de-icing salts, bleach and chlorine-based cleaners, and the vapour above chlorinated water.</p><p>But a rule of thumb is a summary, not a specification. In practice the question \"which grade?\" has several answers depending on exactly where the fastener sits, how wet it stays, what it touches, how often it is cleaned and how long it must last. A4 is better than A2 against chlorides, but A4 is not immune to them. A2 is cheaper, but it is entirely adequate in a large range of dry and mildly damp conditions, and it would be wasteful to specify A4 for a bolt in a dry plant room. The belief that the dearer grade is automatically the correct one fails in both directions: it spends money where the benefit is nil, and it gives false confidence in places where even A4 will suffer.</p><p>This guide sets out how to think about the A2 and A4 choice for four common environments in the region: coastal installations, water treatment, food processing and the surroundings of swimming pools. It gives no chloride limits, no corrosion rates, no service lives and no prices, because they depend on the exact conditions and on the designer's specification, and we do not invent them. For the grades themselves, see <a href=\"/en/industry/stainless-steel-fasteners-304-316/\">the 304 and 316 stainless steel fasteners guide</a> and <a href=\"/en/industry/stainless-steel-hex-bolt-304-316-guide/\">the stainless steel hex bolt guide</a>.</p>",
@@ -88,7 +104,15 @@
       "id": "environment-table",
       "heading": {
         "en": "Four environments, and the question each one raises",
-        "zh": "四种环境，及各自提出的问题"
+        "zh": "四种环境，及各自提出的问题",
+        "es": "Cuatro entornos y la pregunta que plantea cada uno",
+        "fr": "Quatre environnements et la question que chacun soulève",
+        "pt": "Quatro ambientes e a questão que cada um coloca",
+        "ar": "أربع بيئات والسؤال الذي تطرحه كل منها",
+        "ru": "Четыре среды и вопрос, который возникает в каждой из них",
+        "ja": "4つの環境と、それぞれが突きつける問い",
+        "de": "Vier Umgebungen und die Frage, die jede aufwirft",
+        "hi": "चार वातावरण और उनमें से प्रत्येक द्वारा उठाया गया सवाल"
       },
       "body": {
         "en": "<p>The table sets out the four environments, the main chloride-related concern in each and the question that decides the grade. It does not assign A2 or A4 to each row, because the answer depends on the design and the site, but it shows where the question is easy and where it is hard. Treat it as the first sorting, to be confirmed by the designer.</p><p>Notice that three of the four rows end with \"crevices\" or \"cleaning\". In practice the detail of the joint and the maintenance regime often matter as much as the grade.</p>",
@@ -159,7 +183,15 @@
       "id": "coast-and-water",
       "heading": {
         "en": "Coastal and water-treatment duty: where A4 is the sensible start",
-        "zh": "沿海与水处理工况：A4是合理的起点"
+        "zh": "沿海与水处理工况：A4是合理的起点",
+        "es": "Servicio costero y tratamiento de agua: dónde el A4 es el inicio sensato",
+        "fr": "Milieu côtier et traitement de l’eau : quand l’A4 est le choix de départ raisonnable",
+        "pt": "Aplicações costeiras e de tratamento de água: onde o A4 é o ponto de partida sensato",
+        "ar": "العمل الساحلي ومعالجة المياه: متى يكون A4 هو البداية المعقولة",
+        "ru": "Побережье и водоподготовка: когда разумно начать с A4",
+        "ja": "沿岸・水処理用途：A4から検討するのが無難な場面",
+        "de": "Küsteneinsatz und Wasseraufbereitung: wann A4 der sinnvolle Einstieg ist",
+        "hi": "तटीय और जल-उपचार उपयोग: जहाँ A4 एक समझदार शुरुआत है"
       },
       "body": {
         "en": "<p>For fasteners within reach of sea air, A4 is the usual and sensible starting point, and A2 is the choice that needs justification. The reason is that salt deposits on the surface, absorbs moisture from the air and stays wet far longer than the weather alone would suggest, so a fastener that never gets soaked can still sit in a thin film of concentrated chloride solution for much of the day. A2 can show surface staining, often described as tea-staining, and pitting in these conditions, especially on rough surfaces and under heads and washers, and the staining spreads onto whatever is below. For structural, safety-related or hard-to-replace fixings, the cost of a more resistant grade is small compared with the cost of replacement. Exactly how close to the sea and how exposed the fastener is decides how much margin the designer wants, and the answer for a bolt a few steps from the surf is not the same as for one many kilometres inland. We give no distances.</p><p>Water treatment, covered in more detail in <a href=\"/en/industry/zambia-water-treatment-plant-stainless-fastener-selection-2026/\">the water treatment plant stainless guide</a>, follows similar logic with an extra factor: chlorination. Chlorine compounds used for disinfection can break down the protective film on stainless steel and concentrate in crevices. Covered tanks, pump rooms and the headspace above treated water can have humid, chlorine-bearing air, and a fastener in that air can corrode faster than one in the water itself, because the vapour condenses and concentrates on surfaces nobody washes. In such spaces, A4 is commonly treated as the minimum, and the designer may specify more. In dry plant rooms, A2 may be perfectly adequate, and standard coated steel may be enough.</p><p>It also helps to remember what is outside the A2 and A4 choice. Where conditions combine high chloride concentration, warmth and tensile stress, austenitic stainless steels of both kinds can be vulnerable to stress corrosion cracking, and where acids or strong oxidising agents are present, compatibility has to be checked chemical by chemical. For those cases the question is no longer \"A2 or A4\" but \"is any austenitic grade suitable\", and the answer belongs to the designer and the chemical supplier's data. The marine selection logic in <a href=\"/en/industry/marine-grade-fastener-selection-guide/\">the marine-grade fastener selection guide</a> covers the coastal side in more detail, and <a href=\"/en/industry/fastener-corrosion-resistance-guide/\">the corrosion resistance guide</a> covers the general principles.</p>",
@@ -170,7 +202,15 @@
       "id": "food-and-pools",
       "heading": {
         "en": "Food processing and pool surroundings: cleaning chemistry and hidden surfaces",
-        "zh": "食品加工与泳池周边：清洁化学品与隐蔽表面"
+        "zh": "食品加工与泳池周边：清洁化学品与隐蔽表面",
+        "es": "Procesado de alimentos y entornos de piscinas: químicos de limpieza y superficies ocultas",
+        "fr": "Agroalimentaire et abords des piscines : chimie de nettoyage et surfaces cachées",
+        "pt": "Processamento de alimentos e zonas de piscina: produtos de limpeza e superfícies ocultas",
+        "ar": "تجهيز الأغذية ومحيط المسابح: كيمياء التنظيف والأسطح المخفية",
+        "ru": "Пищевая промышленность и зоны бассейнов: чистящие химикаты и скрытые поверхности",
+        "ja": "食品加工とプール周辺：洗浄薬品と隠れた表面",
+        "de": "Lebensmittelverarbeitung und Poolbereiche: Reinigungschemie und verdeckte Flächen",
+        "hi": "खाद्य प्रसंस्करण और पूल परिवेश: सफाई रसायन और छिपी सतहें"
       },
       "body": {
         "en": "<p>In food processing, the chloride question is less about sea air and more about cleaning. Chlorine-based cleaners and sanitisers, followed by rinsing that is not always complete, leave chloride on surfaces that are then warmed, dried and concentrated. A fastener in a smooth, free-draining position may do well in A2 and certainly in A4. A fastener in a crevice, such as under a head, in a threaded hole or behind a washer, holds the residue against the metal, and that is where pitting begins in either grade. The decision therefore depends on the agents the plant uses, how often and how thoroughly it rinses, and whether the joint design traps liquid. The plant knows its cleaning regime and the buyer should ask for it to be written into the specification. The wider issues of materials near the product, which belong to the plant's own food safety system, are discussed in <a href=\"/en/industry/mozambique-agro-processing-fastener-corrosion-control-2026/\">the agro-processing corrosion guide</a> and <a href=\"/en/industry/food-beverage-fastener-hygiene-standards/\">the food and beverage hygiene guide</a>. We make no claim that any of our products is approved for food contact.</p><p>Swimming pool surroundings are a special case, and one where the rule of thumb has failed publicly. The air above chlorinated water, especially in an enclosed hall, carries chlorine compounds and moisture, and condensation collects on surfaces that are rarely cleaned, such as hangers, fixings and the underside of ceilings. Highly stressed stainless steel parts in such atmospheres have been known to fail by stress corrosion cracking, sometimes without visible warning, and the grade alone did not prevent it. Whether a particular fixing is structural or hidden, whether it carries a sustained tensile load, and how the hall is ventilated and cleaned are questions for a specialist, and in many jurisdictions for the applicable code. We do not give guidance on what is acceptable in such a space, and we recommend that a buyer treat \"A4 near a pool\" as the beginning of an assessment, not the end of one.</p><p>In all four environments, the practical conclusion is the same. The grade is one of several levers, alongside the detail of the joint, the surface finish, the cleaning and the access for inspection. A bolt that is properly detailed, kept clean and inspected may do better in A2 than a badly detailed one in A4, and a joint that is hidden and cannot be inspected deserves the most conservative choice and the most careful assessment. The galvanic pairing rules in <a href=\"/en/industry/galvanic-corrosion-fastener-selection/\">the galvanic corrosion selection guide</a> apply whatever the grade.</p>",
@@ -181,7 +221,15 @@
       "id": "dearer-not-always-right",
       "heading": {
         "en": "Why \"the dearer grade is always right\" is not true",
-        "zh": "为什么“更贵的牌号一定对”不成立"
+        "zh": "为什么“更贵的牌号一定对”不成立",
+        "es": "Por qué no es cierto que el grado más caro sea siempre el correcto",
+        "fr": "Pourquoi l’idée que la nuance la plus chère est toujours la bonne est fausse",
+        "pt": "Por que a ideia de que a classe mais cara é sempre a correta não é verdade",
+        "ar": "لماذا ليست صحيحة مقولة إن الدرجة الأغلى هي الأنسب دائمًا",
+        "ru": "Почему утверждение, что более дорогая марка всегда правильная, неверно",
+        "ja": "「高いグレードなら常に正解」ではない理由",
+        "de": "Warum die teurere Güte nicht immer die richtige Wahl ist",
+        "hi": "यह क्यों सच नहीं कि सबसे महँगा ग्रेड हमेशा सही होता है"
       },
       "body": {
         "en": "<p>Eight situations show why the price of the grade is a poor guide to its suitability. Each is a case where a buyer who simply chose the more expensive option would have been disappointed.</p><ol><li><strong>The environment does not need it.</strong> In a dry, sheltered, inland interior, A2 or even a coated carbon steel fastener may last as long as the structure. Specifying A4 adds cost and no life.</li><li><strong>The crevice is the problem, not the grade.</strong> A bolt head sitting on a flat plate with trapped water can pit in A4 as it can in A2. The detail needs changing, not the grade.</li><li><strong>The conditions exceed what the grade can take.</strong> Strong chloride, warmth and stress together, or strong acids, can attack A4. The answer lies in another alloy or a different type of fastener.</li><li><strong>The surface is wrong.</strong> A rough, contaminated or smeared surface, such as one contaminated by carbon steel tools or dust during fabrication, can rust and stain regardless of the grade, because the protective film cannot form properly.</li><li><strong>The pairing is wrong.</strong> The grade does not change the galvanic relationship with the metal it touches. A fastener of either grade in contact with aluminium or zinc-coated steel in a wet setting can accelerate corrosion of the other part.</li><li><strong>The assembly galls.</strong> Both grades can seize on the thread, and a seized joint in a wet place is expensive. The assembly practice in <a href=\"/en/industry/stainless-fastener-galling-prevention-assembly-2026/\">the stainless galling prevention guide</a> matters more than the label.</li><li><strong>The grade on the label is not the grade in the box.</strong> Mislabelled or mixed stainless is a real problem in the trade. The only reliable evidence is the chemistry on the mill test certificate tied to the lot, with the marking on the product and a sample check where the application demands it. A magnet is not a reliable test, because cold-worked austenitic steel can be slightly magnetic.</li><li><strong>The mixed assembly.</strong> A bolt in one grade with a nut or washer in the other, or in a different material, takes the corrosion behaviour of the weakest component and can create its own problems. Specify the bolt, nut and washer together.</li></ol><p>The sensible way to use price is as one input to a total cost judgment. Where replacement is hard, as with embedded, hidden or hard-to-reach fixings, the more resistant grade is usually cheaper over the life of the structure. Where replacement is easy and the exposure mild, the cheaper grade may be better value. The cost analysis approach in <a href=\"/en/industry/fastener-cost-analysis-template/\">the fastener cost analysis template</a> can be applied to that comparison, and we state no prices.</p>",
@@ -192,7 +240,15 @@
       "id": "our-position",
       "heading": {
         "en": "What we supply, and how to specify stainless clearly",
-        "zh": "我们提供什么，以及如何清楚地规定不锈钢"
+        "zh": "我们提供什么，以及如何清楚地规定不锈钢",
+        "es": "Qué suministramos y cómo especificar el acero inoxidable con claridad",
+        "fr": "Ce que nous fournissons et comment spécifier clairement l’inox",
+        "pt": "O que fornecemos e como especificar o aço inoxidável com clareza",
+        "ar": "ما الذي نورده وكيف تحدد الفولاذ المقاوم للصدأ بوضوح",
+        "ru": "Что мы поставляем и как чётко задать спецификацию нержавеющей стали",
+        "ja": "当社の供給内容と、ステンレスを明確に指定する方法",
+        "de": "Was wir liefern und wie Sie Edelstahl klar spezifizieren",
+        "hi": "हम क्या आपूर्ति करते हैं और स्टेनलेस को स्पष्ट रूप से कैसे निर्दिष्ट करें"
       },
       "body": {
         "en": "<p> For stainless orders, state the grade for the bolt, the nut and the washer, the environment and any cleaning agents in the enquiry, and we will confirm in writing which items we can supply in that grade and which would need another material. We do not claim third-party certification for our goods, we do not claim that any product is approved for food contact or for use around pools, we give no chloride limits, corrosion rates, service lives or prices here, we do not name any customer or project, and we do not promise delivery dates.</p><p>Delivery planning should use the published ranges: production of 15 to 20 days for standard items and 20 to 30 days for customised ones, 20 to 30 days at sea from China to Beira, followed by the inland leg, with extra margin in the rainy season from November to March. These are planning ranges and not promises. Pack and label stainless fasteners by grade and zone, keep them away from carbon steel in store, and hold them as controlled spares, because a mixed bin is the commonest way for the wrong grade to reach the right place.</p>",
@@ -203,7 +259,15 @@
       "id": "faq",
       "heading": {
         "en": "A2 vs A4 in chloride environments: frequently asked questions",
-        "zh": "氯化物环境中的A2与A4：常见问题"
+        "zh": "氯化物环境中的A2与A4：常见问题",
+        "es": "A2 frente a A4 en entornos con cloruros: preguntas frecuentes",
+        "fr": "A2 ou A4 en milieu chloruré : questions fréquentes",
+        "pt": "A2 versus A4 em ambientes com cloretos: perguntas frequentes",
+        "ar": "A2 مقابل A4 في البيئات المحتوية على كلوريد: الأسئلة الشائعة",
+        "ru": "A2 против A4 в хлоридных средах: часто задаваемые вопросы",
+        "ja": "塩化物環境におけるA2とA4：よくある質問",
+        "de": "A2 gegen A4 in chloridhaltiger Umgebung: häufige Fragen",
+        "hi": "क्लोराइड वातावरण में A2 बनाम A4: अक्सर पूछे जाने वाले प्रश्न"
       },
       "body": {
         "en": "<p>These answers cover what buyers and engineers most often ask about A2 and A4 stainless fasteners. They describe selection logic only and give no chloride limits, corrosion rates, service lives or approvals.</p>",
@@ -266,7 +330,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>For the grades, read <a href=\"/en/industry/stainless-steel-fasteners-304-316/\">the 304 and 316 stainless steel fasteners guide</a>. For coastal duty, read <a href=\"/en/industry/marine-grade-fastener-selection-guide/\">the marine-grade fastener selection guide</a>. For water plants, read <a href=\"/en/industry/zambia-water-treatment-plant-stainless-fastener-selection-2026/\">the water treatment plant stainless guide</a>.</p><p>For this line, hold <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/threaded-rods/\">threaded rods</a> to DIN 975 / ISO 898 (M6-M24 × 1m-3m) when the order is raised, and TradeGo quotes against those references rather than against a trade name.</p>",

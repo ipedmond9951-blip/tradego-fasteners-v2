@@ -8,7 +8,15 @@
   "image": "/images/articles/africa-industrial-1.jpg",
   "imageAlt": {
     "en": "Cable tray run suspended from steel supports inside an industrial plant with bracket fasteners visible",
-    "zh": "工业厂房内由钢支架悬挂的电缆桥架，可见托架紧固件"
+    "zh": "工业厂房内由钢支架悬挂的电缆桥架，可见托架紧固件",
+    "es": "Tramo de bandeja portacables suspendido de soportes de acero dentro de una planta industrial, con las fijaciones de las ménsulas visibles",
+    "fr": "Une ligne de chemins de câbles suspendue à des supports en acier dans une usine, avec les fixations des consoles visibles",
+    "pt": "Um troço de calha para cabos suspenso de apoios de aço no interior de uma fábrica, com os fixadores das consolas visíveis",
+    "ar": "مسار حوامل كابلات معلّق من دعامات فولاذية داخل مصنع صناعي، مع ظهور مثبتات الكتائف",
+    "ru": "Линия кабельных лотков, подвешенная на стальных опорах внутри промышленного цеха; видны крепёжные элементы кронштейнов",
+    "ja": "工場内で鋼製サポートから吊られたケーブルトレイの配線ルート。ブラケットのファスナーが見える",
+    "de": "Eine Kabeltrasse, die in einer Industrieanlage an Stahlstützen hängt, mit sichtbaren Befestigern der Konsolen",
+    "hi": "एक औद्योगिक संयंत्र में स्टील सपोर्ट से लटका केबल ट्रे रन, जिसमें ब्रैकेट फास्टनर दिख रहे हैं"
   },
   "title": {
     "en": "Cable Tray Support Fasteners: Selection and Acceptance",
@@ -72,7 +80,15 @@
       "id": "overview",
       "heading": {
         "en": "Why Cable Tray Fasteners Deserve Their Own Review",
-        "zh": "为什么电缆桥架紧固件值得单独审视"
+        "zh": "为什么电缆桥架紧固件值得单独审视",
+        "es": "Por qué las fijaciones de las bandejas portacables merecen una revisión propia",
+        "fr": "Pourquoi les fixations des chemins de câbles méritent un examen spécifique",
+        "pt": "Por que os fixadores das calhas de cabos merecem uma análise própria",
+        "ar": "لماذا تستحق مثبتات حوامل الكابلات مراجعة مستقلة",
+        "ru": "Почему крепёж кабельных лотков заслуживает отдельной проверки",
+        "ja": "ケーブルトレイのファスナーに専用の確認が必要な理由",
+        "de": "Warum Kabeltrassen-Befestiger eine eigene Prüfung verdienen",
+        "hi": "केबल ट्रे फास्टनरों की अलग समीक्षा क्यों आवश्यक है"
       },
       "body": {
         "en": "<p>Cable tray is one of the quietest parts of an industrial plant, a mine or a commercial building. It carries power and control cables across ceilings, along walls and through plant rooms, and as long as nothing moves, nobody looks at it. Yet every metre of tray is held up by a small number of fasteners, and when one of them fails, the tray sags, cables are strained and, in the worst case, a run of tray with its cables comes down on equipment or people. The fasteners are cheap, and for that reason they are often chosen last and checked least.</p><p>This guide looks at the fasteners that support cable tray in plants, mines and buildings in southern Africa. It follows the path of load from the tray and its cables into the supports, the choice of connection between the support and the structure behind it, the line between hot-dip galvanized and stainless steel in damp and corrosive areas, how to deal with holes drilled on site and supports added after the design was issued, and the checks that matter when the installation is accepted.</p><p>It states no support spacing, no load values and no tightening values. Those belong to the tray manufacturer's data and to the designer's calculations for each installation, and a general guide cannot replace them. What it offers is the reasoning that tells a buyer, an installer or an inspector which questions to ask and which records to expect.</p><p>The central idea is that a tray installation is only as good as its weakest connection. A well-chosen tray hung from badly chosen fasteners is a weak installation, and a modest tray hung from fasteners that were selected, installed and checked with care can serve for many years.</p>\n<p>Plant cable-tray hangers commonly pair DIN 975 threaded rods (carbon or SS304/316) with DIN 934 hex nuts and DIN 125 / ISO 7089 flat washers matched to indoor zinc or outdoor HDG exposure.</p>",
@@ -83,7 +99,15 @@
       "id": "load-path",
       "heading": {
         "en": "How Tray Weight and Cable Load Reach the Supports",
-        "zh": "桥架自重与电缆荷载如何传到支架"
+        "zh": "桥架自重与电缆荷载如何传到支架",
+        "es": "Cómo llegan el peso de la bandeja y la carga de los cables a los soportes",
+        "fr": "Comment le poids des chemins et la charge des câbles se transmettent aux supports",
+        "pt": "Como o peso das calhas e a carga dos cabos chegam aos apoios",
+        "ar": "كيف ينتقل وزن الحوامل وحمولة الكابلات إلى الدعامات",
+        "ru": "Как вес лотков и нагрузка от кабелей передаются на опоры",
+        "ja": "トレイ自重とケーブル荷重がサポートに伝わる仕組み",
+        "de": "Wie Trassen- und Kabellast auf die Stützen wirken",
+        "hi": "ट्रे का वजन और केबल भार सपोर्ट तक कैसे पहुँचता है"
       },
       "body": {
         "en": "<p>A cable tray carries two kinds of load. The first is its own weight, which is fixed. The second is the weight of the cables, which depends on how many are laid and which type, and which tends to grow over the life of the plant as circuits are added. A tray that was lightly loaded on the day it was accepted may be much more heavily loaded a few years later, and the fasteners that hold it up were chosen once.</p><p>The load travels in a chain. The cables rest on the tray, the tray rests on its brackets or hangers, the brackets or hangers are attached to a structure such as a wall, a beam, a slab or a frame, and the structure carries the load to the ground. Each link in the chain contains one or more fasteners, and each fastener has to do the job it was given. A tray bracket fixed to a wall puts its fasteners partly in shear and partly in tension, because the bracket pulls away from the wall at the top while pressing against it at the bottom. A hanger suspended from a slab puts its rod and anchor in tension. A tray fixed to a steel frame by clamps relies on the clamp and bolt to resist both the weight and sideways movement.</p><p>There are also loads that people forget. Cables pulled through a run can drag on the tray and push it sideways. A technician who steps on a tray to reach something puts an unplanned load on a bracket. Vibration from nearby machinery works at the fasteners continuously, and thermal movement in long runs of tray pushes against fixed points. A mine environment adds blast vibration and, sometimes, movement of the structure itself.</p><p>For these reasons the selection of the fastener should start from the question of what the connection must resist and in which direction, not from what is conveniently in the store. The designer or tray manufacturer should state this. The buyer's task is to make sure that the item supplied matches the specification in material, type and size, and that the documents are available to show it.</p>",
@@ -94,7 +118,15 @@
       "id": "connection-choice",
       "heading": {
         "en": "Choosing the Connection to the Structure",
-        "zh": "选择与基材之间的连接方式"
+        "zh": "选择与基材之间的连接方式",
+        "es": "Elección de la conexión con la estructura",
+        "fr": "Choisir la liaison avec la structure",
+        "pt": "Escolher a ligação à estrutura",
+        "ar": "اختيار الوصلة مع الهيكل",
+        "ru": "Выбор соединения с несущей конструкцией",
+        "ja": "躯体との接続方式の選定",
+        "de": "Die Wahl der Verbindung zur Tragstruktur",
+        "hi": "संरचना से जुड़ाव का चयन"
       },
       "body": {
         "en": "<p>The connection between a tray support and the structure behind it depends on what the structure is made of. Three families are common, and each has its own questions.</p><h3>Steel structure</h3><p>Where the support is attached to a steel beam, column or frame, the usual options are bolted connections through drilled or existing holes, beam clamps that grip a flange without drilling, and welded brackets. Clamps are convenient and avoid hole drilling in a structural member, which is often forbidden without the engineer's approval. They depend on the clamp being the right type for the flange and on the bolt being the right item. A bolted connection depends on the right bolt, nut and washer, and on the holes being of the intended size. Where welding is used, the question of coating damage arises, and the article on coating damage and touch-up, listed below, is relevant.</p><h3>Concrete and masonry</h3><p>Anchors are used in concrete and, with more care, in masonry. They come in several types, and the choice depends on the substrate, the direction of the load and the condition of the concrete. An anchor suitable for solid concrete may be unsuitable for hollow block or for cracked concrete, and the supplier's technical data for the specific anchor should be consulted. The embedment, the hole preparation and the edge distance affect how the anchor behaves, and these must follow the anchor manufacturer's instructions. This guide gives no values for any of them.</p><h3>Light structure and cladding</h3><p>In steel-framed industrial buildings, supports are often attached to purlins and rails. These are thin members that cannot be treated like heavy sections, and the fastener and the attachment point must be chosen with the member's capacity in mind. Fixing tray to roof sheeting, as opposed to the structure under it, is a recurring cause of problems.</p><p>Across all three, the fastener should be matched with the support and the tray. Mixing materials can produce galvanic corrosion, and mixing standards can produce thread mismatches that are found only on site. The article on standard equivalence, listed below, helps with the second issue. A short specification sheet for each type of connection, stating the fastener, the washer and the coating, avoids most of these problems.</p>",
@@ -105,7 +137,15 @@
       "id": "galvanized-vs-stainless",
       "heading": {
         "en": "Where Hot-Dip Galvanized Ends and Stainless Steel Begins",
-        "zh": "热浸镀锌与不锈钢的分界"
+        "zh": "热浸镀锌与不锈钢的分界",
+        "es": "Dónde termina el galvanizado en caliente y empieza el acero inoxidable",
+        "fr": "Où s’arrête la galvanisation à chaud et commence l’acier inoxydable",
+        "pt": "Onde termina a galvanização a quente e começa o aço inoxidável",
+        "ar": "أين تنتهي الجلفنة على الساخن ويبدأ الفولاذ المقاوم للصدأ",
+        "ru": "Где заканчивается горячее цинкование и начинается нержавеющая сталь",
+        "ja": "溶融亜鉛めっきとステンレス鋼の境界",
+        "de": "Wo die Feuerverzinkung endet und Edelstahl beginnt",
+        "hi": "हॉट-डिप गैल्वनाइज्ड कहाँ खत्म और स्टेनलेस स्टील कहाँ शुरू"
       },
       "body": {
         "en": "<p>The two materials most often specified for tray fasteners are hot-dip galvanized carbon steel and stainless steel. The choice is mainly about the environment, and the right answer is not always the more expensive one.</p><p>Hot-dip galvanized fasteners give good protection in ordinary dry indoor areas and in many outdoor ones, and are the usual choice for the bulk of a tray installation. They are economical and robust. Their weakness is that the zinc layer is consumed over time, faster where the air is wet, salty or chemically polluted, and that the layer can be damaged by cutting, drilling or abrasion.</p><p>Stainless steel earns its place where the environment is more aggressive: areas that are regularly washed down, damp plant rooms, food and beverage plants, coastal sites and places where condensation is frequent. In very aggressive conditions such as chlorides near the coast or in some process areas, the lower stainless grades may still suffer, and the article on stainless grades in this series covers how the choice is made. Stainless is not immune, and the right grade for the setting matters more than the label stainless.</p><p>Several points help in deciding the line.</p><ul><li>Treat the environment, not the building, as the unit of decision. One building can contain a dry switch room and a damp wash bay, and each deserves its own choice.</li><li>Remember the rainy season on this corridor, from November to March, when humidity and condensation rise and installations that were dry in the dry months become wet.</li><li>Avoid mixing materials in contact. A stainless fastener against galvanized tray in a wet place can drive corrosion in the zinc, so isolating washers or a consistent material choice may be needed.</li><li>Consider access. Where a fastener cannot be reached for replacement, a more durable material is worth more.</li><li>Consider the tray itself. A fastener far better than the tray around it adds little, and the materials should be balanced.</li></ul><p>The head mark and certificate give evidence of what was supplied, and the head mark guide listed below shows how to read them. This guide gives no coating weights and no corrosion life figures.</p>",
@@ -116,7 +156,15 @@
       "id": "field-drilling-retrofit",
       "heading": {
         "en": "Field Drilling and Supports Added After Design",
-        "zh": "现场开孔与设计之后加装的支架"
+        "zh": "现场开孔与设计之后加装的支架",
+        "es": "Perforación en obra y soportes añadidos después del diseño",
+        "fr": "Perçage sur site et supports ajoutés après la conception",
+        "pt": "Furação em obra e apoios acrescentados após o projeto",
+        "ar": "الحفر في الموقع والدعامات المضافة بعد التصميم",
+        "ru": "Сверление по месту и опоры, добавленные после проектирования",
+        "ja": "現場での穴あけと設計後に追加されるサポート",
+        "de": "Bohrungen vor Ort und nachträglich ergänzte Stützen",
+        "hi": "फील्ड ड्रिलिंग और डिज़ाइन के बाद जोड़े गए सपोर्ट"
       },
       "body": {
         "en": "<p>No tray installation survives contact with the site exactly as drawn. Obstructions appear, structure turns out to be different from the drawing, routes change, and supports have to be added. How these changes are handled is where many problems begin.</p><p>Drilling on site raises several issues. Holes drilled in a coated or galvanized member remove the protective layer around the hole, so the cut edge and the bore should be treated, and the article on coating damage and touch-up, listed below, sets out where site repair is appropriate and where it is not. Holes drilled in structural steel should not be made without the engineer's approval, and holes in concrete should avoid the reinforcement. A hole drilled in the wrong place, then abandoned and replaced with another, leaves a weakness that should be recorded. A hole drilled larger than intended to make up for an alignment problem leaves a fastener that no longer fits as designed, and this should be referred to the engineer.</p><p>Supports added after the design was issued deserve special care. They are often added to fix a sag or a clash, in a hurry, with whatever is on hand. A support improvised on site may be carrying more than it appears to, and its fasteners may not have been chosen for the job. Where a support is added, the same questions as in the original design should be asked: what does it carry, what is it fixed to, which fastener fits, and does the substrate suit it? A record of the change, with a sketch or photograph, should be made and passed to whoever holds the as-built documents.</p><p>Where existing tray is extended or loaded with more cables, the existing supports and their fasteners should be reviewed, since they were chosen for the earlier load. This guide gives no values, because the review depends on the manufacturer's data and the designer's calculations. The principle is that every change to a tray installation is a small design decision and should be treated as one, with someone responsible for it and a record to show what was done.</p>",
@@ -127,7 +175,15 @@
       "id": "acceptance-checks",
       "heading": {
         "en": "What to Check When the Installation Is Accepted",
-        "zh": "验收时要看哪几件事"
+        "zh": "验收时要看哪几件事",
+        "es": "Qué revisar al recibir la instalación",
+        "fr": "Que vérifier à la réception de l’installation",
+        "pt": "O que verificar na aceitação da instalação",
+        "ar": "ما الذي يُفحص عند اعتماد التركيب",
+        "ru": "Что проверять при приёмке монтажа",
+        "ja": "設置の検収時に確認すること",
+        "de": "Was bei der Abnahme der Installation zu prüfen ist",
+        "hi": "इंस्टॉलेशन स्वीकृति के समय क्या जाँचें"
       },
       "body": {
         "en": "<p>Acceptance is the last chance to catch a fastener problem before the installation is energised and covered with cables. A short, consistent list of checks, carried out by someone who knows what to look for, is worth more than a long one carried out in a hurry.</p><ul><li>Identity. Do the fasteners match the specification in type, material and size? Are the head markings and carton labels consistent with the documents, and are the mill test certificate and dimensional inspection report available for the lot?</li><li>Completeness. Is every connection fitted with the intended bolt, nut and washer, with nothing missing, substituted or left loose? Are the locking features, where specified, in place?</li><li>Engagement. Do the bolts show correct thread engagement, with the end of the bolt visible beyond the nut where this is expected?</li><li>Condition. Is the coating intact, without damage at cut edges and drilled holes, and without signs of early corrosion? Are mixed materials in contact where they should not be?</li><li>Fit. Do the supports sit properly against the structure, without gaps, forced alignment or distortion? Do the anchors look correctly installed, with no spinning, cracking or visible movement?</li><li>Alignment. Is the tray level and straight where it should be, without sag between supports or at joints?</li><li>Changes. Have field changes, added supports and drilled holes been recorded and approved, and do the as-built documents reflect them?</li><li>Tightness. Has the tightening been checked by the method required by the designer or tray manufacturer, and is there a record?</li></ul><p>The record is as important as the check. A signed checklist stating what was examined, by whom and with what result, filed with the certificates and the changes list, gives the owner something to rely on later. It also helps if a failure occurs and someone needs to know what was installed.</p><p>This guide states no tightening values and no sampling quantities, which belong to the designer and the quality plan. The pre-engineered building package article and the pre-shipment inspection article, both listed below, show how fastener packages are checked before and after they reach site. A short note to the installer before work starts, saying what will be checked at acceptance, also improves the work, since people do better when they know what is expected.</p>",
@@ -138,7 +194,15 @@
       "id": "our-position",
       "heading": {
         "en": "How We Support Tray Fastener Supply",
-        "zh": "我们如何支持桥架紧固件供应"
+        "zh": "我们如何支持桥架紧固件供应",
+        "es": "Cómo apoyamos el suministro de fijaciones para bandejas",
+        "fr": "Notre accompagnement pour la fourniture des fixations de chemins",
+        "pt": "Como apoiamos o fornecimento de fixadores para calhas",
+        "ar": "كيف ندعم توريد مثبتات الحوامل",
+        "ru": "Как мы обеспечиваем поставку крепежа для лотков",
+        "ja": "トレイ用ファスナー供給への当社の対応",
+        "de": "Wie wir die Versorgung mit Trassenbefestigern unterstützen",
+        "hi": "ट्रे फास्टनर आपूर्ति में हमारा सहयोग"
       },
       "body": {
         "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022, and we supply the bolts, nuts, washers and related fasteners used on cable tray supports in the finishes the environment calls for, packed and marked by specification and batch. </p><p>We are glad to discuss the choice of material and finish for a given environment, and to put together a fastener list for tray supports that keeps the connection types consistent across an installation. We do not state spacing, load or tightening values in this guide, because they belong to the tray manufacturer and the designer, we do not name any customer or project, and we do not promise delivery dates.</p><p>If a buyer needs the same finish across a large installation, or a mixed list of galvanized and stainless items kept clearly separated in the cartons, we would rather agree the marking and packing before the order than sort out a mix-up on site, since fasteners that are easy to identify are easy to install correctly.</p>",
@@ -149,7 +213,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related Reading",
-        "zh": "延伸阅读"
+        "zh": "延伸阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>The articles below cover related aspects of fastener packages and site practice: pre-engineered building packages, coating damage and touch-up, and head mark identification.</p><ul><li><a href=\"/en/industry/pre-engineered-building-fastener-package-africa-2026/\">Fastener packages for pre-engineered buildings in Africa</a></li><li><a href=\"/en/industry/coating-damage-touch-up-boundary-fastener-2026/\">Coating damage and the field touch-up boundary</a></li><li><a href=\"/en/industry/head-mark-grade-identification-fastener-2026/\">Reading fastener head marks and identifying grades</a></li></ul>",
