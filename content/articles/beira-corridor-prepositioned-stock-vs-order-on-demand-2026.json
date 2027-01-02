@@ -8,7 +8,15 @@
   "image": "/images/articles/fastener-warehouse-management-best-practices.jpg",
   "imageAlt": {
     "en": "Fastener cartons on warehouse racking, stocked near the Beira Corridor",
-    "zh": "存放在贝拉走廊沿线仓库货架上的紧固件纸箱"
+    "zh": "存放在贝拉走廊沿线仓库货架上的紧固件纸箱",
+    "es": "Cajas de fijaciones en las estanterías de un almacén, almacenadas cerca del corredor de Beira",
+    "fr": "Des cartons de fixations sur les rayonnages d’un entrepôt, stockés près du corridor de Beira",
+    "pt": "Caixas de fixadores em estantes de armazém, armazenadas perto do corredor da Beira",
+    "ar": "كراتين مثبتات على رفوف مستودع، مخزنة بالقرب من ممر بيرا",
+    "ru": "Коробки с крепежом на стеллажах склада рядом с коридором Бейры",
+    "ja": "ベイラ回廊に近い倉庫のラックに置かれたファスナーの段ボール箱",
+    "de": "Befestigerkartons auf Lagerregalen in der Nähe des Beira-Korridors",
+    "hi": "बेरा कॉरिडोर के पास एक गोदाम की रैकिंग पर रखे फास्टनर कार्टन"
   },
   "title": {
     "en": "Beira Corridor: Prepositioned Stock or Made to Order",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "Two ways to buy time on the corridor",
-        "zh": "在走廊上“买时间”的两种方式"
+        "zh": "在走廊上“买时间”的两种方式",
+        "es": "Dos formas de ganar tiempo en el corredor",
+        "fr": "Deux façons de gagner du temps sur le corridor",
+        "pt": "Duas formas de ganhar tempo no corredor",
+        "ar": "طريقتان لكسب الوقت على الممر",
+        "ru": "Два способа выиграть время на коридоре",
+        "ja": "回廊で時間を買う二つの方法",
+        "de": "Zwei Wege, um im Korridor Zeit zu gewinnen",
+        "hi": "कॉरिडोर पर समय बचाने के दो तरीके"
       },
       "body": {
         "en": "<p>Every fastener buyer on the Beira Corridor makes the same choice, often without naming it: hold stock in advance near the point of use, or wait and have the goods made against an order. Holding stock buys speed and costs cash, space and the risk that the wrong sizes are sitting on the shelf. Ordering on demand protects cash and fits the exact specification, but it exposes the buyer to the full lead time. This article is about how to decide between them line by line, not as a single policy for a whole warehouse.</p><p>The lead time is the starting point. The corridor publishes production at 15-20 or 20-30 days depending on the product, sea freight to Beira at 20-30 days, and the road leg to Harare at 1-3 days in the dry season, which together give a published door-to-door range of 30-35 days. Those are ranges, not promises, and the rainy season from November to March is a reason to plan the upper end. The corridor itself is described on the <a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">Beira Corridor page</a>. Anything a site needs sooner than the lead time must already be in the country when the need appears.</p><p>Prepositioning is a way of buying that time back, and the real question is which lines are worth the price. Three tests settle most cases. Is the item standard enough that many customers could use it? Does it repeat often enough that the stock will turn? Does the cost of waiting exceed the cost of holding? Where all three answers are yes, hold stock. Where the item is custom, one-off or traceable to a single project, order it to the job. Everything in between is arithmetic the buyer can do with their own figures. We give no prices or carrying costs here, because they depend on the buyer's warehouse, financing and the item.</p>",
@@ -88,7 +104,15 @@
       "id": "categories-table",
       "heading": {
         "en": "Which lines to hold and which to order to the job",
-        "zh": "哪些品类备货，哪些按单生产"
+        "zh": "哪些品类备货，哪些按单生产",
+        "es": "Qué referencias mantener en stock y cuáles pedir para la obra",
+        "fr": "Quelles références stocker et lesquelles commander pour le chantier",
+        "pt": "Quais referências manter em stock e quais encomendar para a obra",
+        "ar": "أي الأصناف يُحتفظ بها وأيها يُطلب للمشروع",
+        "ru": "Какие позиции держать на складе, а какие заказывать под объект",
+        "ja": "在庫する品番と工事向けに発注する品番",
+        "de": "Welche Linien auf Lager gehalten und welche für das Projekt bestellt werden",
+        "hi": "कौन सी लाइनें रखें और कौन सी काम के लिए मंगाएँ"
       },
       "body": {
         "en": "<p>The table lists common line types, the usual decision for each and the reason. It is a starting point built on the same logic as our <a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">wholesaler stocking guide</a>, which separates lines with a reduced MOQ from lines that default to the standard order size. Treat each row as a default that your own repeat record can overrule, not as a rule.</p><p>The pattern to notice is that a line earns shelf space by repeating, not by belonging to a category. A common bolt size that moves every month can justify stock, while a rarely used size in the same category should wait for a job. Lines tied to one project, one coating or one certificate trail are the clearest cases for ordering to the job, because stock held for a project that changes becomes dead stock.</p>",
@@ -199,7 +223,15 @@
       "id": "lead-time-arithmetic",
       "heading": {
         "en": "The lead-time arithmetic, in words",
-        "zh": "交期算术，用文字讲清楚"
+        "zh": "交期算术，用文字讲清楚",
+        "es": "La aritmética de los plazos de entrega, explicada con palabras",
+        "fr": "Le calcul des délais, en mots simples",
+        "pt": "A aritmética dos prazos de entrega, por palavras",
+        "ar": "حساب مهل التوريد بالكلمات",
+        "ru": "Арифметика сроков поставки простыми словами",
+        "ja": "リードタイムの計算を言葉で説明すると",
+        "de": "Die Rechnung der Lieferzeiten in Worten",
+        "hi": "लीड टाइम का गणित, शब्दों में"
       },
       "body": {
         "en": "<p>The core calculation needs no formula sheet. Take the quantity a site uses in an ordinary week. Multiply it by the number of weeks in the lead time, using the upper end of the published range if the order will ship in the rainy season. Add a safety margin for the weeks when demand runs above ordinary. The result is the stock position at which a replenishment order should already be on the water. It is not the point at which the shelf looks empty.</p><p>The most common mistake is to count only what is on the shelf. A container at sea is stock for planning purposes, because it will arrive within the range. A buyer who adds stock on hand to stock on order sees the true cover. A buyer who reorders only when the shelf is empty has effectively chosen to wait out the whole lead time, and will discover that choice when a site stops.</p><p>The MOQ then shapes the order size. Where the minimum order is larger than the demand during the lead time, the buyer is being asked to hold more stock than the arithmetic suggests. That is a signal to do one of three things: accept the larger holding for a line that truly repeats, combine the line with others in the same 20GP, which carries roughly 25-28 tonnes, or stop holding it and order it to the job. The <a href=\"/en/industry/beira-corridor-multi-country-container-consolidation-2026/\">multi-country consolidation guide</a> explains how mixed containers are planned when no single line fills the box.</p><p>Finally, separate variability from level. Average usage tells you how much to hold, but the weeks when usage jumps tell you how much margin to add. A site with steady maintenance demand needs a thin margin. A site with project-driven bursts needs a thicker one, or a rule that bursts are ordered to the job and only the steady base is held.</p>",
@@ -210,7 +242,15 @@
       "id": "holding-vs-stockout",
       "heading": {
         "en": "What holding costs, and what a stock-out costs",
-        "zh": "持有的代价，与缺货的代价"
+        "zh": "持有的代价，与缺货的代价",
+        "es": "Cuánto cuesta mantener stock y cuánto cuesta la rotura de existencias",
+        "fr": "Ce que coûte le stock, et ce que coûte une rupture",
+        "pt": "Quanto custa manter stock e quanto custa uma rutura de stock",
+        "ar": "كلفة الاحتفاظ بالمخزون وكلفة نفاد المخزون",
+        "ru": "Во что обходится хранение и чего стоит дефицит",
+        "ja": "在庫保有のコストと欠品のコスト",
+        "de": "Was die Lagerhaltung kostet und was ein Fehlbestand kostet",
+        "hi": "स्टॉक रखने की लागत और स्टॉक-आउट की लागत"
       },
       "body": {
         "en": "<p>Holding stock costs more than the purchase price. Cash is tied up until the item is used. Floor space, handling and insurance are consumed. Plated parts can corrode in humid storage if they are not kept dry and packed properly, and stock can also become obsolete when a specification changes. If stock from several production lots is mixed on one shelf, the paperwork that proves what a bolt is can get separated from the carton. None of these costs has a published figure on our site, and we do not invent one; the buyer should price them from their own warehouse.</p><p>A stock-out has its own costs. A crew stands idle, a shutdown overruns, or a contractor faces penalties under their own project terms. The usual response is an emergency purchase from a local stockist, which solves the delay but may lose the document chain. The <a href=\"/en/industry/drc-kolwezi-fastener-stockist-network-2026/\">stockist network guide</a> sets out why that trade-off needs checking before the purchase, not after the failure.</p><p>The decision is therefore a comparison, not a rule. If the weekly cost of waiting is small and the item is rarely used, order it to the job. If the weekly cost of waiting is large and the item repeats, hold it. If both costs are large and the item is custom, the answer is neither: lock the specification early, order backward from the need date, and keep a buffer in time rather than in stock.</p>",
@@ -221,7 +261,15 @@
       "id": "where-the-stock-sits",
       "heading": {
         "en": "Where prepositioned stock can sit",
-        "zh": "前置库存可以放在哪里"
+        "zh": "前置库存可以放在哪里",
+        "es": "Dónde puede ubicarse el stock preposicionado",
+        "fr": "Où peut se trouver le stock prépositionné",
+        "pt": "Onde pode ficar o stock pré-posicionado",
+        "ar": "أين يمكن أن يوجد المخزون المسبق التموضع",
+        "ru": "Где может размещаться заблаговременный запас",
+        "ja": "前置在庫を置ける場所",
+        "de": "Wo vorpositioniertes Lager liegen kann",
+        "hi": "पूर्व-स्थापित स्टॉक कहाँ रखा जा सकता है"
       },
       "body": {
         "en": "<p>Prepositioning is not only about quantity; it is also about place. Stock can sit in the buyer's own yard, in a distributor's warehouse that serves several buyers, or in a staging warehouse along the corridor. Each location changes who controls the stock, how fast it reaches the site and who is responsible if it is damaged or lost. A buyer's own yard gives the most control and the most responsibility. A distributor spreads the holding across customers but adds a reseller between the mill and the joint. A staging warehouse near the port keeps cargo close to the corridor but still leaves a road leg to the site; the <a href=\"/en/industry/beira-corridor-warehouse-in-transit-storage-2026/\">in-transit warehousing guide</a> explains when that stop earns its place.</p><p>Whichever location is used, three records should follow the stock. First, the lot identity, so that a failure can be traced to a production batch. Second, the document set, meaning the mill test certificate and dimensional inspection report that came with the lot. Third, the date the stock arrived, so that older lots are issued first and plated parts do not sit for years in damp conditions. These records cost little to keep and are very expensive to rebuild after the fact.</p><p>A last point concerns responsibility. If a third party holds the stock, agree in writing who counts it, who insures it, who may issue it and what happens to unsold items. Disputes about stock almost always come from an unwritten assumption. A buyer who writes the rules before the first carton is shelved avoids most of them, whatever the location.</p>",
@@ -232,7 +280,15 @@
       "id": "practical-rules",
       "heading": {
         "en": "Practical rules for a small, honest stocking policy",
-        "zh": "一套小而诚实的备货规则"
+        "zh": "一套小而诚实的备货规则",
+        "es": "Reglas prácticas para una política de stock pequeña y realista",
+        "fr": "Règles pratiques pour une politique de stock modeste et honnête",
+        "pt": "Regras práticas para uma política de stock pequena e realista",
+        "ar": "قواعد عملية لسياسة تخزين صغيرة وواقعية",
+        "ru": "Практические правила небольшой честной складской политики",
+        "ja": "小さくて無理のない在庫方針の実務ルール",
+        "de": "Praktische Regeln für eine kleine, ehrliche Lagerpolitik",
+        "hi": "छोटी और ईमानदार स्टॉक नीति के लिए व्यावहारिक नियम"
       },
       "body": {
         "en": "<p>A stocking policy does not need to be large to be useful. The following sequence works for a distributor or contractor starting from nothing:</p><ol><li><strong>Classify each line once.</strong> Mark it hold, order to the job, or review. Use the table above as the default and your own sales or issue records as the override.</li><li><strong>Start with a shallow layer.</strong> Hold a modest quantity of the few lines that clearly repeat, and let the record show whether to deepen it. A policy that starts deep is hard to reverse.</li><li><strong>Count stock on the water.</strong> Add open orders to stock on hand when deciding whether to reorder, so that the position reflects what will arrive.</li><li><strong>Plan the rainy season in advance.</strong> From November to March use the upper end of each published range, and place orders earlier in the month. The <a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">rainy season ordering calendar</a> shows how the planning assumption shifts month by month.</li><li><strong>Keep lot identity.</strong> File the mill test certificate and the dimensional inspection report with the lot, and avoid mixing lots on one shelf where the grade or coating matters.</li><li><strong>Order custom lines backward from the need date.</strong> Lock the grade, size and coating early, because changing them after production starts restarts the production window.</li><li><strong>Review on a fixed rhythm.</strong> A line that stopped repeating should leave the shelf list; a line that began repeating should join it.</li></ol><p> We produce to SABS 1195, DIN or ISO dimensions as specified for each product, and every order is supplied with a mill test certificate and a dimensional inspection report, so held stock can be traced back to its lot. We do not promise stock levels at any warehouse or arrival dates, and we do not quote carrying costs.</p>",
@@ -243,7 +299,15 @@
       "id": "faq",
       "heading": {
         "en": "Stock or order to the job: frequently asked questions",
-        "zh": "备货还是按单生产：常见问题"
+        "zh": "备货还是按单生产：常见问题",
+        "es": "Stock o pedido para la obra: preguntas frecuentes",
+        "fr": "Stock ou commande à la demande : questions fréquentes",
+        "pt": "Stock ou encomenda para a obra: perguntas frequentes",
+        "ar": "التخزين أم الطلب حسب المشروع: الأسئلة الشائعة",
+        "ru": "Склад или заказ под объект: часто задаваемые вопросы",
+        "ja": "在庫か受注生産か：よくある質問",
+        "de": "Lager oder Bestellung zum Projekt: häufige Fragen",
+        "hi": "स्टॉक या काम के अनुसार ऑर्डर: अक्सर पूछे जाने वाले प्रश्न"
       },
       "body": {
         "en": "<p>These questions cover the points buyers raise most often when deciding whether to hold stock on the corridor. The answers stay at the level of structure and published ranges; prices, carrying costs and stock levels are not stated.</p>",
@@ -306,7 +370,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>To see how published MOQ figures separate stock lines from job lines, read <a href=\"/en/industry/zimbabwe-fastener-wholesaler-stocking-sku-list-2026/\">the wholesaler stocking guide</a>. To plan around the wet months, read <a href=\"/en/industry/beira-corridor-rainy-season-ordering-calendar-2026/\">the rainy season ordering calendar</a>. For the wider corridor view, read <a href=\"/en/industry/fastener-supply-chain-africa-beira-corridor/\">the Beira Corridor supply chain overview</a>.</p><p>For ordering, for supply of <a href=\"/en/products/ibr-nails/\">IBR nails</a> and <a href=\"/en/products/anchor-bolts/\">anchor bolts</a> against these specifications, TradeGo quotes per size with the standard named on each line.</p>",

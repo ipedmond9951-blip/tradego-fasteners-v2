@@ -8,7 +8,15 @@
   "image": "/images/articles/africa-industrial-1.jpg",
   "imageAlt": {
     "en": "A bolted steel flange joint on industrial plant fitted with a locking device for inspection",
-    "zh": "工业设备上装有防松装置、供检查的钢制螺栓法兰连接"
+    "zh": "工业设备上装有防松装置、供检查的钢制螺栓法兰连接",
+    "es": "Una unión de brida de acero atornillada en una planta industrial, equipada con un dispositivo de bloqueo para su inspección",
+    "fr": "Un assemblage à bride en acier boulonné sur une installation industrielle, équipé d’un dispositif de blocage pour inspection",
+    "pt": "Uma junta de flange de aço aparafusada numa instalação industrial, equipada com um dispositivo de bloqueio para inspeção",
+    "ar": "وصلة فلنج فولاذية مثبتة بالبراغي في منشأة صناعية ومزودة بجهاز قفل لفحصها",
+    "ru": "Болтовое фланцевое соединение на промышленном объекте со стопорным устройством для осмотра",
+    "ja": "点検用の緩み止め装置が取り付けられた、工場設備の鋼製フランジのボルト接合部",
+    "de": "Eine verschraubte Stahlflanschverbindung in einer Industrieanlage mit einer Sicherungseinrichtung zur Inspektion",
+    "hi": "औद्योगिक संयंत्र में बोल्ट वाला स्टील फ्लैंज जोड़, निरीक्षण के लिए लॉकिंग डिवाइस लगा हुआ"
   },
   "title": {
     "en": "Choosing an Anti-Loosening Method for Bolted Joints",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "Loosening is a symptom, not a disease",
-        "zh": "松动是症状，不是病因"
+        "zh": "松动是症状，不是病因",
+        "es": "El aflojamiento es un síntoma, no la enfermedad",
+        "fr": "Le desserrage est un symptôme, pas la maladie",
+        "pt": "O afrouxamento é um sintoma, não a doença",
+        "ar": "الارتخاء عرض وليس المرض نفسه",
+        "ru": "Ослабление — это симптом, а не болезнь",
+        "ja": "緩みは症状であって、病因ではない",
+        "de": "Lockern ist ein Symptom, nicht die Ursache",
+        "hi": "ढीला होना एक लक्षण है, बीमारी नहीं"
       },
       "body": {
         "en": "<p>An anti-loosening method has to treat the cause of bolt loosening rather than the symptom, which is why spring washers, second nuts, thread locking fluid and tack welds so often fail. Sometimes that works and often it does not, because the thing being treated is the symptom. A bolt loosens because the clamp force that held the joint together has been lost, and clamp force is lost for only a few reasons. Understanding which one applies to your joint is the first step in choosing a remedy, and it is a step that most specifications skip.</p><p>A bolted joint stays tight as long as the bolt stays stretched. The stretch acts like a spring pressing the parts together. Loosening is the loss of that stretch. It can happen in two ways. In self-loosening, the nut or bolt rotates backwards under vibration or load, and the joint opens. In non-rotational loosening, the clamp force falls without any turning, because surfaces settle, a gasket creeps, a coating flattens or a thread embeds. Many joints that are described as vibrating loose have simply lost preload to settlement, and a locking device that only stops rotation will not help them.</p><p>This guide sets out a way of choosing an anti-loosening method. It starts with preload control, which is the foundation of everything else, and then moves through mechanical, chemical and structural methods. It gives a judgement logic built on four dimensions: whether the joint must be dismantled, what temperature it works at, whether it will be reassembled many times, and how often it is inspected and maintained. It also deals directly with the most common mistake: believing that anti-loosening means adding a washer.</p><p>The guide gives no torque figures and no preload figures. Those belong to the joint designer and the product standard, and a number taken from an article can mislead.</p>",
@@ -88,7 +104,15 @@
       "id": "preload-first",
       "heading": {
         "en": "Preload control comes first",
-        "zh": "预紧控制是第一位的"
+        "zh": "预紧控制是第一位的",
+        "es": "El control de la precarga es lo primero",
+        "fr": "La maîtrise de la précharge passe en premier",
+        "pt": "O controlo da pré-carga vem em primeiro lugar",
+        "ar": "التحكم في الحمل المسبق يأتي أولاً",
+        "ru": "Сначала — контроль предварительного натяга",
+        "ja": "まずは軸力（予張力）の管理",
+        "de": "Die Vorspannkraft zuerst beherrschen",
+        "hi": "प्रीलोड नियंत्रण सबसे पहले"
       },
       "body": {
         "en": "<p>Every anti-loosening device depends on the same thing: a joint that was properly clamped to begin with. A device cannot restore clamp force that was never there. Before choosing any locking method, check that the preload is under control.</p><h3>What controls preload</h3><ul><li>The right bolt for the joint, with enough length of thread engaged and a grip length that allows the bolt to stretch. A short, stiff bolt loses a larger share of its clamp force to a small amount of settlement, and a longer one is more forgiving. Our guide on grip length and thread engagement covers the choice.</li><li>Friction at the thread and under the head, which is shaped by coating and lubricant. The same tightening effort gives a different clamp force when the finish changes, as our coating guide explains.</li><li>A tightening method suited to the joint, and a tool that is maintained and checked. We give no values here, because the designer sets them.</li><li>Joint surfaces that are clean, flat and free of paint build-up, burrs and debris.</li><li>Washers of the right type under the part that turns, so that the bearing surface does not embed.</li><li>A joint design that keeps the number of interfaces low, since every interface is a place to settle.</li></ul><h3>Settlement and relaxation</h3><p>In the first hours and days after tightening, surfaces flatten and coatings compress. A portion of the clamp force is lost. For critical joints, a planned re-check after settlement is better than a locking device that hides the loss. Where retightening is practical, build it into the programme.</p><h3>Reuse of bolts</h3><p>A bolt that has been tightened, loosened and tightened again may have changed. Our bolt reuse guide covers when reuse is acceptable and when it is not. Do not rely on a reused bolt for the same joint function without reading it.</p><h3>The first question</h3><p>Before any locking device is chosen, ask: how was the joint tightened, who checked it, and was it checked again after settling? If the answers are vague, a locking device is a plaster over a wound that has not been looked at.</p>",
@@ -99,7 +123,15 @@
       "id": "mechanical",
       "heading": {
         "en": "Mechanical methods and what each really does",
-        "zh": "机械防松方法及其真实作用"
+        "zh": "机械防松方法及其真实作用",
+        "es": "Métodos mecánicos y qué hace realmente cada uno",
+        "fr": "Les méthodes mécaniques et le rôle réel de chacune",
+        "pt": "Métodos mecânicos e o que cada um realmente faz",
+        "ar": "الطرق الميكانيكية وما تفعله كل منها فعليًا",
+        "ru": "Механические методы и что каждый из них реально даёт",
+        "ja": "機械的方法と、それぞれの実際の働き",
+        "de": "Mechanische Verfahren und ihre tatsächliche Wirkung",
+        "hi": "यांत्रिक तरीके और प्रत्येक वास्तव में क्या करता है"
       },
       "body": {
         "en": "<p>Mechanical methods use shape, friction or a physical barrier to resist rotation. Each solves a particular problem and none solves all of them.</p><h3>Double nuts</h3><p>Two nuts tightened against each other, so that the lower one is held by the upper one. Properly done, the pair can resist rotation well. Done badly, which is common, the outer nut is tightened first and the inner one never carries load. They add height, cost and assembly steps, and the method depends entirely on how it is assembled.</p><h3>Split pins and castle nuts</h3><p>A pin passes through a hole in the bolt and the slots in a castle nut. It does not keep the nut tight. It keeps it from falling off entirely. That is a useful secondary safeguard for joints where loss of the nut would be unacceptable and where the clamp force is provided by other means.</p><h3>Self-locking nuts</h3><p>Nuts with a nylon insert, a distorted thread or an all-metal locking feature add resistance to turning. They suit repeated, moderate vibration. They have temperature limits that depend on the type, and nylon insert types are generally not used where the joint is hot. They can lose locking function after several assemblies, and our guides to lock nuts explain the types and reuse limits.</p><h3>Wedge-type washers</h3><p>Pairs of washers whose faces are cam-shaped, so that any loosening rotation tries to lift the bolt and increase tension. They are designed to resist rotation, and they require hard, flat surfaces under them.</p><h3>Serrated or flange nuts and bolts</h3><p>A ribbed face bites into the surface and resists turning. It suits parts where marking the surface is acceptable and where a coating will not be damaged in a harmful way.</p><h3>Tab washers and lock wire</h3><p>Metal tabs bent against a flat, or wire threaded between bolt heads, prevent rotation by geometry. They are traditional for critical machinery, and they need a skilled fitter and an inspection routine.</p><h3>The spring washer</h3><p>The ordinary split spring washer is the most common device and the most misunderstood. After it is fully compressed, it provides little extra locking effect and can become a flat washer with a gap. Our guide on flat and spring washers describes its limits. Treat it as a bearing washer, not a locking device, unless the specification says otherwise.</p>",
@@ -110,7 +142,15 @@
       "id": "chemical-structural",
       "heading": {
         "en": "Chemical and structural methods",
-        "zh": "化学防松与结构防松"
+        "zh": "化学防松与结构防松",
+        "es": "Métodos químicos y estructurales",
+        "fr": "Méthodes chimiques et structurelles",
+        "pt": "Métodos químicos e estruturais",
+        "ar": "الطرق الكيميائية والهيكلية",
+        "ru": "Химические и конструктивные методы",
+        "ja": "化学的方法と構造的方法",
+        "de": "Chemische und konstruktive Verfahren",
+        "hi": "रासायनिक और संरचनात्मक तरीके"
       },
       "body": {
         "en": "<h3>Chemical: thread locking compounds</h3><p>A liquid or pre-applied coating cures between the threads and resists turning and fills the gaps through which a joint can leak. The products come in different grades of holding power, and the strength decides whether the joint can be dismantled with hand tools, with heat or not at all. The conditions that decide success are practical.</p><ul><li>Clean, dry threads. Oil and some coatings interfere with curing.</li><li>Compatibility with the coating and the metal. Some finishes slow curing.</li><li>The temperature range of the product, set by the product maker. If the joint is hot, check it.</li><li>The curing time before the joint is loaded, which the data sheet gives.</li><li>Whether the joint must be dismantled. Choose a holding power that allows it.</li></ul><p>Chemical locking resists rotation. It does not restore lost clamp force, and it does not cure a joint that is settling.</p><h3>Pre-applied patches and adhesives</h3><p>Some fasteners come with a locking patch applied at the factory. They save a step and give consistent quantity, and they usually allow limited reuse. Storage and age can affect them, so ask the supplier how the product should be stored.</p><h3>Structural: the long clamp length</h3><p>A longer bolt, spread over a greater grip, stretches more for the same movement at the interface, so it keeps more of its clamp force when the surfaces settle. This is the most reliable anti-loosening feature there is, and it costs nothing in components. Where a design allows, use a longer grip, a reduced bolt shank where the standard allows, or sleeves and spacers that increase the stretched length. Our guide on grip length covers the principle.</p><h3>Structural: thickened nuts and engagement</h3><p>A taller nut gives more thread engagement and a larger bearing area, which improves resistance to stripping and can reduce embedment. It is not a locking device, but it reduces the likelihood of the joint losing clamp force.</p><h3>Structural: joint design</h3><ul><li>Reduce the number of interfaces.</li><li>Use hardened or flat plates under the bolt where the base metal is soft.</li><li>Avoid joints that carry shear through the threads. Use a dowel or a fitted bolt for shear and let the bolt carry tension.</li><li>Prevent the joint from moving by design, for example with a shoulder or a key, so that vibration cannot shake the bolt loose.</li></ul><p>Where the joint design is wrong, no accessory will rescue it.</p>",
@@ -121,7 +161,15 @@
       "id": "choosing",
       "heading": {
         "en": "Four dimensions for choosing a method",
-        "zh": "选择方法的四个维度"
+        "zh": "选择方法的四个维度",
+        "es": "Cuatro dimensiones para elegir un método",
+        "fr": "Quatre critères pour choisir une méthode",
+        "pt": "Quatro dimensões para escolher um método",
+        "ar": "أربعة أبعاد لاختيار الطريقة",
+        "ru": "Четыре критерия выбора метода",
+        "ja": "方法を選ぶ4つの視点",
+        "de": "Vier Dimensionen für die Wahl des Verfahrens",
+        "hi": "तरीका चुनने के चार आयाम"
       },
       "body": {
         "en": "<p>A usable choice comes from asking four questions about the joint, in order. Together they narrow the field quickly.</p><h3>Dimension one: does the joint need to be dismantled?</h3><ul><li>Never, or rarely: permanent methods are possible, such as a strong chemical product, welding or deformation of the thread, with the understanding that removal will be destructive.</li><li>Sometimes: methods that can be undone with normal tools, such as a medium-strength compound, self-locking nuts that are replaced at each dismantling, or a mechanical key.</li><li>Often: mechanical methods or low-strength compounds that do not damage the thread.</li></ul><h3>Dimension two: what temperature does it work at?</h3><p>Consider the range of the joint and not only its average. Nylon inserts and many chemical products have limits, and all-metal methods or high-temperature products are needed where the joint is hot. Cold conditions affect plastics and some coatings. State the range to the supplier. We give no figures because each product has its own data sheet.</p><h3>Dimension three: how often will it be reassembled?</h3><p>A device that is used up on the first assembly is a poor fit for a joint that is opened every week. Self-locking nuts lose effect with repeated assembly, and compounds need cleaning and re-application. If the joint is reassembled often, choose a method designed for reuse, or plan to replace the part each time.</p><h3>Dimension four: how often is it inspected and maintained?</h3><p>A joint that is looked at regularly, by people who know what to look for, can use a simpler device, because loosening will be found early. A joint in a remote, hard-to-reach or safety-critical place should rely on a method that does not need watching and, where loss of the fastener is unacceptable, carry a secondary safeguard such as a pin or wire. We give no inspection intervals, which depend on the equipment and its risk.</p><h3>Putting them together</h3><p>Write down the four answers for a joint before choosing. Examples of the logic:</p><ul><li>A rarely opened joint in dusty vibration with regular inspection: preload control, long grip, and a medium-strength compound.</li><li>A frequently opened guard on moving machinery: a self-locking nut replaced at service, or a mechanical key.</li><li>A hot flange: all-metal methods, preload control and re-check.</li><li>A joint that cannot afford a lost nut: preload control with a secondary mechanical safeguard.</li></ul><p>Record the choice and the reason, so that the next person who touches the joint does not remove the device because it looks unnecessary.</p>",
@@ -132,7 +180,15 @@
       "id": "myths",
       "heading": {
         "en": "Common mistakes: why a washer is not an answer",
-        "zh": "常见误区：为什么加垫圈不是答案"
+        "zh": "常见误区：为什么加垫圈不是答案",
+        "es": "Errores frecuentes: por qué una arandela no es la solución",
+        "fr": "Erreurs courantes : pourquoi une rondelle n’est pas une réponse",
+        "pt": "Erros comuns: por que uma anilha não é a solução",
+        "ar": "أخطاء شائعة: لماذا الغسالة ليست الحل",
+        "ru": "Распространённые ошибки: почему шайба не решение",
+        "ja": "よくある誤解：ワッシャーでは解決しない理由",
+        "de": "Häufige Fehler: Warum eine Scheibe keine Antwort ist",
+        "hi": "आम गलतियाँ: वॉशर समाधान क्यों नहीं है"
       },
       "body": {
         "en": "<p>Several beliefs about anti-loosening are widespread and wrong. Correcting them saves more than any new product.</p><h3>Adding a spring washer fixes vibration</h3><p>It usually does not. Once flattened, it behaves like a flat washer, and vibration that rotates the nut is not stopped by it. If a spring washer seems to work, the real reason is usually that it was tightened properly.</p><h3>A tighter bolt is a safer bolt</h3><p>Over-tightening can yield the bolt, damage the thread, crush the surface or crack the part. The aim is the right clamp force, and our guides do not give a figure because the right force depends on the joint.</p><h3>A locking device makes up for poor tightening</h3><p>It does not. A device cannot reinstate clamp force that was never created. Poorly tightened joints loosen with or without a device.</p><h3>More devices are better</h3><p>Stacking a spring washer, a double nut and a compound can interfere with each other and can hide the real problem. One well-chosen method, correctly applied, beats three guessed ones. Mixing methods also confuses later maintenance.</p><h3>Thread locking fluid works on any surface</h3><p>It depends on clean threads, compatible finishes, enough curing time and a suitable temperature. Applied on oily or plated threads without checking, it may not cure as expected.</p><h3>A new bolt is always better than a used one</h3><p>Not always, but a used bolt that has been over-stretched or damaged should be replaced. Judge reuse by condition and by the type of joint, as our reuse guide describes.</p><h3>Loosening is always the supplier's fault</h3><p>Sometimes it is a material or dimension issue. More often it is a joint design, a tightening or a settlement matter. If a joint has loosened, keep the parts, record the condition and the history, and look at the evidence. Our failure analysis guide explains how to preserve samples and read the signs.</p><h3>What to do on site</h3><ul><li>Find out how the joint was tightened.</li><li>Check the surfaces for settlement, wear and marks.</li><li>Look for signs of movement between the parts.</li><li>Re-tighten only if the procedure allows, and record it.</li><li>Consider changing the joint design if the problem recurs, instead of adding another device.</li></ul><p>Anti-loosening is a design question first, an assembly question second and a product question third.</p>",
@@ -143,7 +199,15 @@
       "id": "our-position",
       "heading": {
         "en": "What we supply, and what we do not claim",
-        "zh": "我们提供什么，不声称什么"
+        "zh": "我们提供什么，不声称什么",
+        "es": "Qué suministramos y qué no afirmamos",
+        "fr": "Ce que nous fournissons et ce que nous ne revendiquons pas",
+        "pt": "O que fornecemos e o que não afirmamos",
+        "ar": "ما الذي نورده وما الذي لا ندعيه",
+        "ru": "Что мы поставляем и чего не заявляем",
+        "ja": "当社が供給するものと、主張しないこと",
+        "de": "Was wir liefern und was wir nicht beanspruchen",
+        "hi": "हम क्या आपूर्ति करते हैं और क्या दावा नहीं करते"
       },
       "body": {
         "en": "<p>On anti-loosening, our role is to supply the components you specify and to describe them accurately: the type of lock nut or washer, its material and coating, and whether it is intended for single or repeated use. We can tell you which coating the product carries and how that may affect friction and curing of a thread compound, so that the designer can take it into account. We keep lot numbers on the cartons so that a joint can be traced to its parts.</p><p>We do not give torque or preload values, and we do not give installation parameters for pressure-retaining or lifting joints. The designer of the joint owns those. We do not choose the method for you, and we do not claim that a given device will prevent loosening in a joint we have not seen. We do not promise shipping dates and we do not give prices in articles.</p><p>A short brief helps us supply the right parts:</p><ul><li>the joint's purpose, in general terms, and whether it sees vibration;</li><li>whether it must be dismantled, and how often;</li><li>the temperature range it works in, which you give us in your own units;</li><li>the bolt and nut standard, class and finish;</li><li>the method the designer has chosen, so we quote the right part.</li></ul><p>Send it with your enquiry and we will confirm what we can supply.</p>",
@@ -154,7 +218,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>Related reading from this site: the <a href=\"/en/industry/lock-nuts-flange-nuts-vibration-proof-guide/\">lock nuts and flange nuts guide</a>, the <a href=\"/en/industry/flat-washers-vs-spring-washers/\">flat washers versus spring washers</a> and the <a href=\"/en/industry/bolt-grip-length-thread-engagement-selection-2026/\">grip length and thread engagement guide</a>.</p><p><a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm) are the two references to put on the RFQ, and TradeGo confirms standard, finish and MOQ against them in writing before production starts.</p>",

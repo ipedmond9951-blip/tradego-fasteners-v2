@@ -8,7 +8,15 @@
   "image": "/images/articles/africa-construction-1.jpg",
   "imageAlt": {
     "en": "Engineer marking cracks on an existing concrete slab before anchor positions are drilled",
-    "zh": "工程师在既有混凝土楼板上标记裂缝，然后才钻锚栓孔位"
+    "zh": "工程师在既有混凝土楼板上标记裂缝，然后才钻锚栓孔位",
+    "es": "Un ingeniero marca las grietas de una losa de hormigón existente antes de perforar las posiciones de los anclajes",
+    "fr": "Un ingénieur marque les fissures d’une dalle béton existante avant de percer les emplacements des chevilles",
+    "pt": "Um engenheiro marca as fissuras numa laje de betão existente antes de furar as posições dos fixadores",
+    "ar": "مهندس يحدد الشقوق في بلاطة خرسانية قائمة قبل حفر مواضع المثبتات",
+    "ru": "Инженер размечает трещины на существующей бетонной плите перед бурением отверстий под анкеры",
+    "ja": "アンカー位置を穿孔する前に、既存のコンクリートスラブのひび割れをマークするエンジニア",
+    "de": "Ein Ingenieur markiert Risse in einer bestehenden Betonplatte, bevor die Ankerpositionen gebohrt werden",
+    "hi": "एंकर स्थानों की ड्रिलिंग से पहले एक मौजूदा कंक्रीट स्लैब पर दरारें चिह्नित करता इंजीनियर"
   },
   "title": {
     "en": "Anchors in Cracked Concrete: Judging and Handling Boundaries",
@@ -72,7 +80,15 @@
       "id": "overview",
       "heading": {
         "en": "When the Concrete Is Already Cracked",
-        "zh": "当混凝土已经开裂"
+        "zh": "当混凝土已经开裂",
+        "es": "Cuando el hormigón ya está agrietado",
+        "fr": "Quand le béton est déjà fissuré",
+        "pt": "Quando o betão já está fissurado",
+        "ar": "عندما تكون الخرسانة متشققة بالفعل",
+        "ru": "Когда бетон уже потрескался",
+        "ja": "コンクリートがすでにひび割れている場合",
+        "de": "Wenn der Beton bereits gerissen ist",
+        "hi": "जब कंक्रीट पहले से फटा हो"
       },
       "body": {
         "en": "<p>Anchors are usually specified for a clean, sound slab or wall. The brochure assumes uncracked concrete, the drawing assumes it, and the installer reaches for the anchor he used last week. But in existing structures, particularly industrial floors, mine buildings, old plant foundations and structures that have settled or been loaded for years, the concrete is often cracked. Some cracks are hairline shrinkage cracks of no concern. Others are working cracks, which open and close as the structure moves, and an anchor placed across or beside one of these is in a different situation from the one the brochure describes.</p><p>This guide sets out how to think about anchors in existing concrete that is, or may be, cracked. It covers the first step of judging the nature and direction of cracks, the boundaries within which mechanical and chemical anchors may suit a cracked zone, what to do when drilling meets reinforcement or a hollow, how to decide between redoing the work and strengthening the fixing, and which records to keep at acceptance.</p><p>It gives no load capacities, no hole diameters or embedment depths and no curing times. These come from the anchor manufacturer's assessed data for the specific product, from the designer's calculations and from the conditions on site, and a general guide must not replace them. What it provides is the order of thinking, so that the right person is asked the right question before the hole is drilled.</p><p>The central point is that an anchor does not know what the drawing assumed. It responds to the concrete it is actually in. A fixing that is acceptable in sound concrete may be unsafe in cracked concrete, and the difference is not visible once the anchor is installed. For that reason, the judgment must be made before installation, and it must be recorded.</p>\n<p>Relevant catalogue anchors map to DIN 529, ASTM F1554, and SABS 153 for cast-in foundation anchor bolts, GB/T 22795 for expansion bolts, and ETA / ETAG 001 assessment-on-request wedge anchors.</p>",
@@ -83,7 +99,15 @@
       "id": "judge-the-crack",
       "heading": {
         "en": "First Judge the Crack: Nature, Direction and Activity",
-        "zh": "先判裂缝：性质、走向与是否活动"
+        "zh": "先判裂缝：性质、走向与是否活动",
+        "es": "Evalúe primero la grieta: naturaleza, dirección y actividad",
+        "fr": "Juger d’abord la fissure : nature, direction et activité",
+        "pt": "Avalie primeiro a fissura: natureza, direção e atividade",
+        "ar": "احكم أولاً على الشق: طبيعته واتجاهه ونشاطه",
+        "ru": "Сначала оцените трещину: характер, направление, подвижность",
+        "ja": "まずひび割れを判断する：性状・方向・活動性",
+        "de": "Zuerst den Riss beurteilen: Art, Richtung und Bewegung",
+        "hi": "पहले दरार को परखें: प्रकृति, दिशा और सक्रियता"
       },
       "body": {
         "en": "<p>Before any anchor is chosen, someone competent should look at the cracks. The aim is not to measure every hairline but to understand what the cracks say about the structure and what they mean for a fixing in that place.</p><p>The first question is what caused the crack. Shrinkage cracks, formed as concrete dried, are usually fine and stable. Cracks from loading, settlement, thermal movement, corrosion of reinforcement or impact are different, and may indicate a problem that goes beyond the fixing. A crack with rust staining suggests reinforcement corrosion, and the anchor may be going into concrete that is already deteriorating. A crack with a step across it suggests differential movement. A crack running through a column or beam, and not just a surface layer, calls for the engineer's attention, whatever the fixing.</p><p>The second is direction and pattern. Does the crack run across the area where the anchor group will sit, or alongside it? Is it a single line or a network? Cracks parallel to the load direction behave differently from those across it, and an anchor group that straddles a crack is in a different position from a single anchor that is distant from one. A pattern of closely spaced cracks suggests that the concrete may not be uniformly sound.</p><p>The third is activity. Does the crack move? Cracks that open and close with temperature, traffic or operation of equipment work on an anchor in a way that static cracks do not, and are the more demanding case. Evidence of movement includes dirt or debris packed in the crack, fresh and old surfaces together, or reports from the people who work there. Where it matters, the engineer may ask for monitoring before a decision.</p><p>The fourth is the extent of the damage nearby. Spalling, delamination and sound that rings hollow when tapped suggest that the surface layer is not bonded to the body, so an anchor set in it may have very little behind it.</p><p>The outcome of this step should be a short written note and a marked-up photograph, which tell the designer and the supplier what the anchor will actually be placed in. This guide gives no crack width limits, since they belong to the engineer and the anchor's assessment data.</p>",
@@ -94,7 +118,15 @@
       "id": "mechanical-vs-chemical",
       "heading": {
         "en": "Mechanical and Chemical Anchors: Boundaries in the Cracked Zone",
-        "zh": "机械锚栓与化学锚栓在开裂区的适用边界"
+        "zh": "机械锚栓与化学锚栓在开裂区的适用边界",
+        "es": "Anclajes mecánicos y químicos: límites en la zona agrietada",
+        "fr": "Chevilles mécaniques et chimiques : limites en zone fissurée",
+        "pt": "Ancoragens mecânicas e químicas: limites na zona fissurada",
+        "ar": "المثبتات الميكانيكية والكيميائية: الحدود في منطقة التشقق",
+        "ru": "Механические и химические анкеры: границы в трещиноватой зоне",
+        "ja": "金属系・接着系アンカー：ひび割れ領域での適用限界",
+        "de": "Mechanische und chemische Anker: Grenzen im gerissenen Bereich",
+        "hi": "मैकेनिकल और केमिकल एंकर: दरार वाले क्षेत्र में सीमाएँ"
       },
       "body": {
         "en": "<p>Two broad families of post-installed anchor are used in concrete, and the cracked zone sets different tests for each. Neither is automatically better. Which suits depends on the specific product, its assessment for cracked concrete and the conditions.</p><h3>Mechanical anchors</h3><p>These grip the concrete by expansion or undercut. Torque-controlled expansion types, sleeve types and undercut types are among the families. They depend on the concrete around the hole being able to resist the forces they put into it. In a crack that opens, the expansion that held the anchor can lose its grip, and an anchor that is not designed and assessed for movement may slip. Some products are assessed for use in cracked concrete and some are not, and this is stated in the manufacturer's technical data. The anchor's family, not just its size, matters. An anchor assessed only for uncracked concrete has no business in a cracked zone however well it seems to set.</p><h3>Chemical anchors</h3><p>These use a resin or similar bonding agent around a threaded rod or insert, so the load is carried by bond along the embedded length. They can work well near edges and in closely spaced layouts, and some are assessed for cracked concrete. Their performance depends on the hole being properly cleaned, on the resin being in date and correctly mixed, on the concrete being in the right condition and on the product being used within the conditions it is rated for, including damp or wet holes and the temperature range. A crack that crosses the hole can allow resin to run into it and leave the bond incomplete.</p><h3>Choosing</h3><p>The decision should rest on the supplier's technical data for the product in cracked concrete, the designer's check and the condition on site. Where loads are sustained, where the environment is aggressive or where the consequences of failure are severe, the engineer may restrict the choice. This guide states no capacity or installation values, and the anchor must be installed exactly as the manufacturer's instructions require.</p><p>A frequent error is substitution. A different brand or type is fitted because it is in the store, with no check of its assessment for cracked concrete. The site store issue control article listed below discusses keeping the right items identified and issued correctly.</p>",
@@ -105,7 +137,15 @@
       "id": "rebar-and-hollows",
       "heading": {
         "en": "When Drilling Meets Reinforcement or a Hollow",
-        "zh": "钻孔遇到钢筋与空鼓怎么办"
+        "zh": "钻孔遇到钢筋与空鼓怎么办",
+        "es": "Cuando la perforación encuentra armadura o una oquedad",
+        "fr": "Quand le perçage rencontre une armature ou un creux",
+        "pt": "Quando a perfuração encontra armadura ou um vazio",
+        "ar": "عندما يصادف الحفر حديد تسليح أو تجويفًا",
+        "ru": "Когда бурение натыкается на арматуру или пустоту",
+        "ja": "穿孔が鉄筋や空洞に当たった場合",
+        "de": "Wenn das Bohren auf Bewehrung oder einen Hohlraum trifft",
+        "hi": "जब ड्रिलिंग में रीइन्फोर्समेंट या खोखलापन मिले"
       },
       "body": {
         "en": "<p>In existing concrete, the drill often finds something it was not expected to. The two most common surprises are reinforcement and hollows, and the way they are handled separates careful work from damaging improvisation.</p><h3>Reinforcement</h3><p>Where the drill hits steel, the temptation is to push on, cut the bar and continue. This should not be done without the engineer's approval, because reinforcement may be carrying structural load, and cutting it can weaken the member. Where reinforcement is likely, its position should be located beforehand with a suitable detector, and the anchor positions adjusted to avoid it where possible. If the drill meets a bar unexpectedly, stop and report. The engineer may allow a small shift of the position, a different type of anchor, or a different arrangement. A hole abandoned after hitting steel should be recorded and, where the engineer requires, filled, since an open, unused hole near a fixing is a weakness.</p><h3>Hollows and voids</h3><p>Hollows come from poor compaction, from honeycombing, from services cast in and from delamination near the surface. A drill that suddenly advances with no resistance, a hole that runs with dust or water, or a hole whose depth is very different from what the bit has been advanced suggests a void. An anchor set into or across a void has little or nothing to grip, and a chemical anchor may consume far more resin than expected as it fills the void. Stop and refer to the engineer rather than continuing.</p><p>Several habits help in both cases.</p><ul><li>Locate reinforcement and services before drilling, and mark them on the surface.</li><li>Drill with attention, and note any change in the way the drill behaves.</li><li>Keep the drilled holes, dust and tools for inspection if there is any doubt, and photograph the hole and the cuttings.</li><li>Do not move an anchor position to a new place without the engineer's agreement, since edge distances and spacing affect the behaviour of the whole group.</li><li>Clean holes properly, because dust left by the drill, especially in chemical systems, prevents the bond from forming.</li></ul><p>Each unexpected finding should be recorded with location, what was found and what was decided. This guide gives no hole sizes or depths, which come from the manufacturer's data and the design.</p>",
@@ -116,7 +156,15 @@
       "id": "rework-or-strengthen",
       "heading": {
         "en": "Redo, Relocate or Strengthen: Making the Judgment",
-        "zh": "返工、移位还是补强：怎么判断"
+        "zh": "返工、移位还是补强：怎么判断",
+        "es": "Repetir, reubicar o reforzar: cómo tomar la decisión",
+        "fr": "Refaire, déplacer ou renforcer : prendre la décision",
+        "pt": "Refazer, relocar ou reforçar: como decidir",
+        "ar": "إعادة التنفيذ أو تغيير الموضع أو التدعيم: كيفية الحكم",
+        "ru": "Переделать, перенести или усилить: как принять решение",
+        "ja": "やり直し・位置変更・補強：判断の進め方",
+        "de": "Neu machen, versetzen oder verstärken: die Entscheidung treffen",
+        "hi": "दोबारा करें, स्थान बदलें या मज़बूत करें: निर्णय कैसे लें"
       },
       "body": {
         "en": "<p>When an anchor has been found wanting, whether through a failed test, a suspicious installation or a discovery that the concrete was worse than assumed, the choice is among redoing the fixing, relocating it or strengthening the situation around it. The right answer depends on the cause, and the wrong answer is to hope.</p><p>Start by establishing what went wrong. Was it the wrong type of anchor for the concrete, an installation that departed from the instructions, a hole that was badly cleaned, a position too close to an edge or a crack, an anchor group that overlapped a void, or a load that was larger than expected? A fixing that failed because of installation can often be redone properly. A fixing that failed because of the concrete suggests that the position, not the workmanship, was wrong.</p><p>Redoing the fixing in the same place needs care. Removing a failed anchor may damage the concrete around it, and a new anchor placed in the same or an adjacent hole may inherit the weakness. The engineer should decide whether the same position is acceptable, whether the old hole must be filled and cured before a new one is made, and whether a different type or arrangement is needed. This guide gives no hole sizes and no curing times for repair material.</p><p>Relocating the fixing, where the design permits, avoids the weakened area. But moving a plate or bracket changes edge distances, spacing and the path of load, and it may affect other fixings. It needs engineering approval.</p><p>Strengthening may be appropriate where the concrete itself is the problem. Options include repair of the concrete, through-bolting where access allows, adding a larger or differently arranged anchor group, spreading the load over more fixings or changing the supported element so it does not rely on the questionable zone. These are engineering decisions and should not be improvised.</p><p>In all cases, the decision should be recorded: what was found, what was decided and why, and by whom. Where the same problem has occurred in several places, the lesson should be taken back to the specification and the installers, so that it is not rediscovered at the next job. The article on selection errors in this series describes how to write such a lesson into a checklist.</p>",
@@ -127,7 +175,15 @@
       "id": "acceptance-records",
       "heading": {
         "en": "The Records to Keep at Acceptance",
-        "zh": "验收时要保留的记录"
+        "zh": "验收时要保留的记录",
+        "es": "Los registros que deben conservarse en la recepción",
+        "fr": "Les documents à conserver à la réception",
+        "pt": "Os registos a manter na receção",
+        "ar": "السجلات الواجب الاحتفاظ بها عند القبول",
+        "ru": "Какие записи сохранить при приёмке",
+        "ja": "検収時に残すべき記録",
+        "de": "Die bei der Abnahme aufzubewahrenden Unterlagen",
+        "hi": "स्वीकृति के समय रखे जाने वाले रिकॉर्ड"
       },
       "body": {
         "en": "<p>Because an installed anchor looks the same whether it is sound or not, the records are the only evidence that it was done properly. They are also what lets a later owner or engineer know what they are dealing with.</p><p>A useful anchor record has several parts.</p><ul><li>Location and purpose. Where the anchor group is, what it supports and which drawing or instruction applies.</li><li>The concrete. A short statement of the condition found, including the cracks seen, their nature and the decision about them, with photographs.</li><li>The anchor. The product, type, size, material and finish, the supplier's technical data and assessment for the conditions, and the batch with the certificate or inspection report.</li><li>The installation. The installer's name, date and the method followed, including hole preparation, cleaning and, for chemical anchors, the product batch and expiry.</li><li>Unexpected findings. Reinforcement, voids, abandoned holes and any changes of position, with the engineer's approval.</li><li>The checks. The verification the specification requires, and its result. Where proof testing is required, the method and acceptance belong to the engineer, and this guide quotes none.</li><li>The sign-off. Who accepted the work and on what basis.</li></ul><p>For a group of similar anchors, a combined register is fine, as long as each anchor can be traced to its location and its record. A photograph of each completed fixing before it is covered, taken with a reference in the frame, is cheap and valuable.</p><p>The supplier's documents form part of the record. Each lot should arrive with a mill test certificate and a dimensional inspection report, and the head or end marking should agree with them, as the head mark article listed below explains. Chemical anchor products should be traceable by their own batch and expiry.</p><p>Records should be filed where the maintenance team and engineer can find them and should survive changes of staff. Where an anchor supports plant, services or a crane, the record should be linked to the asset file. This guide states no retention period, which belongs to the owner's policy.</p>",
@@ -138,7 +194,15 @@
       "id": "our-position",
       "heading": {
         "en": "How We Support Anchor and Fixing Supply",
-        "zh": "我们如何支持锚栓与固定件供应"
+        "zh": "我们如何支持锚栓与固定件供应",
+        "es": "Cómo apoyamos el suministro de anclajes y fijaciones",
+        "fr": "Comment nous accompagnons la fourniture de chevilles et de fixations",
+        "pt": "Como apoiamos o fornecimento de ancoragens e fixadores",
+        "ar": "كيف ندعم توريد المثبتات ومواد التثبيت",
+        "ru": "Как мы обеспечиваем поставку анкеров и крепежа",
+        "ja": "アンカー・固定部品の供給をどう支えるか",
+        "de": "Wie wir die Versorgung mit Ankern und Befestigern unterstützen",
+        "hi": "हम एंकर और फिक्सिंग आपूर्ति में कैसे सहयोग करते हैं"
       },
       "body": {
         "en": "<p>TradeGo has 20 years of production and has exported under our own name since 2022, and we supply threaded rods, bolts, nuts and washers used with post-installed anchor systems, packed and marked by specification and batch. </p><p>We are glad to discuss the full description of a fixing, including material and finish, so that the order matches what the designer and the anchor manufacturer require. We do not state capacities, hole sizes, embedment depths or curing times in this guide, because they belong to the anchor manufacturer and the engineer, we do not name any customer or project, and we do not promise delivery dates.</p><p>The anchor product itself, whether mechanical or chemical, must come from a supplier whose technical data covers cracked concrete where that is the condition. A buyer who is unsure should ask the engineer before ordering, since the choice is far easier to put right on paper than in a drilled slab.</p>",
@@ -149,7 +213,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related Reading",
-        "zh": "延伸阅读"
+        "zh": "延伸阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>The articles below cover related aspects of fixings in existing structures: thread repair inserts, site store issue control and head mark identification.</p><ul><li><a href=\"/en/industry/thread-repair-insert-supply-mining-africa-2026/\">Thread repair insert supply for mining operations</a></li><li><a href=\"/en/industry/site-store-fastener-issue-control-mining-2026/\">Site store fastener issue control</a></li><li><a href=\"/en/industry/cable-tray-support-fastener-plant-africa-2026/\">Cable tray support fasteners: selection and acceptance</a></li></ul>",

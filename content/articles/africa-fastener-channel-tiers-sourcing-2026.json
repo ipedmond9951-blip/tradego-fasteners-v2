@@ -8,7 +8,15 @@
   "image": "/images/articles/africa-logistics-1.jpg",
   "imageAlt": {
     "en": "Containers and pallets of fastener cartons being moved through an African logistics yard between supply chain tiers",
-    "zh": "紧固件纸箱与托盘在非洲物流场站的供应链各层级之间转运"
+    "zh": "紧固件纸箱与托盘在非洲物流场站的供应链各层级之间转运",
+    "es": "Contenedores y palés de cajas de fijaciones que se trasladan por una terminal logística africana entre los distintos niveles de la cadena de suministro",
+    "fr": "Conteneurs et palettes de cartons de fixations déplacés dans une plate-forme logistique africaine entre les niveaux de la chaîne d’approvisionnement",
+    "pt": "Contentores e paletes de caixas de fixadores a circular num parque logístico africano entre os níveis da cadeia de abastecimento",
+    "ar": "حاويات وطبالي كراتين مثبتات تُنقل عبر ساحة لوجستية أفريقية بين مستويات سلسلة التوريد",
+    "ru": "Контейнеры и паллеты с коробками крепежа перемещаются по африканскому логистическому двору между уровнями цепочки поставок",
+    "ja": "アフリカの物流ヤードで、サプライチェーンの各階層の間を移動するファスナー箱とパレットを積んだコンテナ",
+    "de": "Container und Paletten mit Befestigerkartons werden in einem afrikanischen Logistikhof zwischen den Lieferkettenstufen bewegt",
+    "hi": "आपूर्ति श्रृंखला के स्तरों के बीच एक अफ्रीकी लॉजिस्टिक्स यार्ड में फास्टनर कार्टन के कंटेनर और पैलेट ले जाए जा रहे हैं"
   },
   "title": {
     "en": "Channel Tiers and Sourcing Paths for African Fasteners",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "Four tiers, one chain: who actually touches the fasteners",
-        "zh": "四个层级，一条链：谁真正接触这些紧固件"
+        "zh": "四个层级，一条链：谁真正接触这些紧固件",
+        "es": "Cuatro niveles, una cadena: quién manipula realmente las fijaciones",
+        "fr": "Quatre niveaux, une chaîne : qui touche réellement aux fixations",
+        "pt": "Quatro níveis, uma cadeia: quem realmente manuseia os fixadores",
+        "ar": "أربع طبقات وسلسلة واحدة: من يتعامل فعليًا مع المثبتات",
+        "ru": "Четыре уровня, одна цепочка: кто реально работает с крепежом",
+        "ja": "4つの階層、1本の鎖：実際にファスナーに触れるのは誰か",
+        "de": "Vier Stufen, eine Kette: wer die Befestiger wirklich in die Hand nimmt",
+        "hi": "चार स्तर, एक श्रृंखला: वास्तव में फास्टनर को कौन छूता है"
       },
       "body": {
         "en": "<p>A bag of bolts bought at a hardware counter in Harare or Lusaka has usually passed through three or four hands before it reaches the buyer, and each hand changes something about it: the quantity breaks down, the packaging changes, and the credit terms shift. Understanding this chain is not an academic exercise. A contractor who misreads which tier they are actually buying from ends up with the wrong lead time expectation and the wrong minimum order quantity, because a tier built for retail convenience is not built for project specification matching.</p><p>The African fastener market, across the construction and mining-heavy economies of the SADC region, is organised around four broad roles. The importer brings product into the country or the regional port and carries the first and largest stock position. The wholesaler buys from the importer, or occasionally imports directly at smaller scale, and breaks volume down into quantities a shop or a mid-size contractor can absorb. The project contractor buys fasteners as a specified input to a build, usually against a bill of quantities rather than a shelf catalogue. The hardware retailer sells in small, immediate quantities to tradespeople, small builders and the public, and is usually the only tier the end consumer ever meets.</p><p>These roles are not always separate companies. A large hardware retailer in a regional capital may also act as a wholesaler to smaller shops in surrounding towns. A project contractor on a large mining contract may negotiate importer-level terms directly with an overseas factory. The roles describe functions in the chain, not fixed job titles, and the same business can sit in more than one tier depending on which order it is filling.</p><p>This guide sets out what each tier actually does, how the decision between sourcing directly and buying through a distributor should be made, how stock depth and service radius are connected, and how payment terms and credit risk pass from one tier to the next. It does not discuss prices, margins or duty rates, which vary by product, origin and period and are not something a general guide can state honestly.</p>",
@@ -88,7 +104,15 @@
       "id": "importer-tier",
       "heading": {
         "en": "The importer tier: first stock position and widest product range",
-        "zh": "进口商层级：第一道库存与最宽的产品范围"
+        "zh": "进口商层级：第一道库存与最宽的产品范围",
+        "es": "El nivel importador: primera posición de inventario y la gama más amplia",
+        "fr": "Le niveau importateur : premier stock et gamme de produits la plus large",
+        "pt": "O nível do importador: primeira posição de stock e a gama mais ampla",
+        "ar": "طبقة المستورد: أول مركز مخزون وأوسع تشكيلة منتجات",
+        "ru": "Уровень импортёра: первый запас и самый широкий ассортимент",
+        "ja": "輸入業者層：最初の在庫拠点であり、最も幅広い品揃え",
+        "de": "Die Importeursebene: erste Lagerposition und breitestes Sortiment",
+        "hi": "आयातक स्तर: पहला स्टॉक स्थान और सबसे विस्तृत उत्पाद श्रृंखला"
       },
       "body": {
         "en": "<p>The importer is the first domestic link in the chain. It buys in container quantities from an overseas factory or trading house, clears the goods through customs, and holds the first warehouse stock inside the country or at a regional transshipment point. Because it buys in bulk and holds broad product range, the importer carries the widest catalogue of any tier: multiple grades, sizes and coatings held against forecast demand rather than a single confirmed order.</p><h3>What the importer tier actually manages</h3><ul><li><strong>Landed cost risk</strong>: the importer absorbs the exposure between the price agreed with the factory and the final cost once freight, port handling and inland transport are added, across the full holding period of the stock.</li><li><strong>Breadth over depth</strong>: importers typically hold many product lines at moderate depth each, because their customer base draws on a wide spread of specifications rather than one narrow line.</li><li><strong>Documentation</strong>: the importer usually receives the mill test certificate and dimensional inspection report from the factory and is the first point in the country where that documentation can be matched back to a specific production batch.</li><li><strong>Corridor dependency</strong>: importers serving landlocked markets plan around a defined logistics corridor, for example product moving from a Chinese port to Beira before a shorter onward leg to Harare, and build reorder timing around that corridor's typical transit pattern rather than a single shipment's outcome.</li></ul><p>A contractor or retailer buying directly from an importer gains access to the full range and to batch-level documentation, but usually has to buy at a volume closer to a pallet or part-container, and has to plan further ahead because importer stock is replenished on a production and shipping cycle rather than restocked overnight from a local shelf.</p>",
@@ -99,7 +123,15 @@
       "id": "wholesaler-retailer-tiers",
       "heading": {
         "en": "The wholesaler and retailer tiers: breaking bulk and serving the end buyer",
-        "zh": "批发商与零售商层级：拆分大货与服务终端买家"
+        "zh": "批发商与零售商层级：拆分大货与服务终端买家",
+        "es": "Los niveles mayorista y minorista: división de la carga y servicio al comprador final",
+        "fr": "Les niveaux grossiste et détaillant : dégroupage et service à l’acheteur final",
+        "pt": "Os níveis grossista e retalhista: fracionamento de carga e serviço ao comprador final",
+        "ar": "طبقتا تاجر الجملة وتاجر التجزئة: تجزئة الكميات وخدمة المشتري النهائي",
+        "ru": "Уровни опта и розницы: разукрупнение партии и работа с конечным покупателем",
+        "ja": "卸・小売層：バルクを小分けにし、末端購入者に届ける役割",
+        "de": "Groß- und Einzelhandel: Mengen aufbrechen und den Endabnehmer bedienen",
+        "hi": "थोक और खुदरा स्तर: बल्क तोड़ना और अंतिम खरीदार की सेवा करना"
       },
       "body": {
         "en": "<p>The wholesaler sits between the importer and the retail or contractor level. Its function is to break container or pallet quantities down into box and carton quantities that a shop or a smaller site can actually use, and to hold that stock close enough to its customer base that a same-day or next-day pickup is realistic for common items. Where the importer competes on breadth, the wholesaler competes on local availability and smaller order increments.</p><h3>How a wholesaler decides what to stock</h3><ul><li><strong>Sales history by line</strong>: a wholesaler watches which sizes and grades actually move through its own counter or delivery book, and adjusts depth on fast lines while trimming slow ones, rather than mirroring the importer's full catalogue.</li><li><strong>Regional demand pattern</strong>: a wholesaler serving a mining district stocks differently from one serving a residential construction belt, because the dominant end use shapes which product families are asked for most often.</li><li><strong>Relationship with more than one importer</strong>: many wholesalers buy from more than one importer so that a gap in one supplier's range does not leave a whole product family unavailable.</li></ul><p>Wholesalers also carry a service function that is easy to underrate: they are usually the tier willing to accept a mixed order across several product families in one transaction, something an importer dealing in container lots and a factory dealing in single-line production runs are both poorly set up to do.</p><h3>The retailer tier: closest to the end buyer</h3><p>The hardware retailer is the tier closest to the end buyer, whether a tradesperson, a homeowner, or a small contractor without the scale to deal with a wholesaler directly. Its defining feature is not product range but convenience: walking in, picking a small quantity off the shelf, and leaving with the item in hand.</p><ul><li>A retailer's effective service radius is set by how far a typical customer is willing to travel for a routine purchase, and this radius is usually much smaller than a wholesaler's or importer's, because the retail transaction is driven by immediate need rather than planned procurement.</li><li>Because the radius is small, the retailer stocks a narrower range than a wholesaler, concentrated on the sizes and grades that move most often in its specific local trade.</li><li>Retailers compensate for narrow range with fast turnover expectations: an item should sell through in a reasonably short cycle or it occupies shelf space that could carry something the local market actually asks for.</li></ul><p>A retailer that tries to behave like a wholesaler, holding broad range at retail-level depth, usually ties up working capital in slow-moving lines while still falling short of a wholesaler's breadth, which is why most successful retailers stay narrow and lean on a wholesaler relationship for anything outside their core range.</p>",
@@ -110,7 +142,15 @@
       "id": "contractor-tier",
       "heading": {
         "en": "The project contractor: buying against a specification, not a shelf",
-        "zh": "项目承包商：按规格采购，不是按货架采购"
+        "zh": "项目承包商：按规格采购，不是按货架采购",
+        "es": "El contratista de proyecto: compra según una especificación, no de un estante",
+        "fr": "L’entrepreneur de projet : un achat sur spécification, non en rayon",
+        "pt": "O empreiteiro de projeto: compra por especificação, não por prateleira",
+        "ar": "مقاول المشروع: شراء وفق مواصفة وليس من على الرف",
+        "ru": "Подрядчик проекта: закупка по спецификации, а не с витрины",
+        "ja": "プロジェクト施工業者：棚からではなく仕様書に基づいて買う",
+        "de": "Der Projektunternehmer: Kauf nach Spezifikation, nicht vom Regal",
+        "hi": "परियोजना ठेकेदार: शेल्फ से नहीं, विनिर्देश के अनुसार खरीद"
       },
       "body": {
         "en": "<p>A project contractor's fastener purchase is driven by a bill of quantities or a drawing specification, not by what happens to be visible on a wholesaler's shelf. This changes several things about how the tier behaves. Quantities are usually fixed and known well in advance of the build phase that needs them, which allows planning further ahead than retail buying permits. Specification is usually tighter, naming grade, coating or standard rather than leaving the choice open, because the design engineer or project specification has already made that decision.</p><h3>Where the contractor sits relative to the other tiers</h3><ul><li><strong>Small projects</strong> typically buy from a wholesaler or a well-stocked hardware retailer, because the quantities involved do not justify the lead time or minimum order size that direct importing requires.</li><li><strong>Mid-size projects</strong> often split the purchase: common items such as standard bolts and washers come from a wholesaler for speed, while specified or less common items are ordered ahead from an importer or sourced directly to match an exact standard called for in the specification.</li><li><strong>Large projects</strong>, particularly in mining and heavy industrial construction, frequently source a portion of their fastener requirement directly from a factory, especially where volume is high enough and the specification is narrow enough that a dedicated production run makes sense, while still relying on a local wholesaler for ad hoc and urgent needs that cannot wait for a shipment.</li></ul><p>The decision of which tier to buy from is therefore not fixed by company size alone, but by the combination of volume, how far ahead the requirement is known, and how tightly the specification is defined. A contractor that tries to direct-source a small, urgent, loosely specified quantity usually finds the lead time works against the programme, while one that buys a large, well-defined, long-lead requirement through a wholesaler usually pays for convenience it did not need.</p>",
@@ -121,7 +161,15 @@
       "id": "direct-vs-distributor",
       "heading": {
         "en": "Direct sourcing versus buying through a distributor: a decision logic, not a rule",
-        "zh": "直接采购与经分销商采购：一套决策逻辑，而非一条规则"
+        "zh": "直接采购与经分销商采购：一套决策逻辑，而非一条规则",
+        "es": "Aprovisionamiento directo frente a compra por distribuidor: una lógica de decisión, no una regla fija",
+        "fr": "Achat direct ou via distributeur : une logique de décision, non une règle absolue",
+        "pt": "Sourcing direto versus compra através de distribuidor: uma lógica de decisão, não uma regra",
+        "ar": "الشراء المباشر مقابل الشراء عبر موزع: منطق قرار وليس قاعدة ثابتة",
+        "ru": "Прямые закупки или через дистрибьютора: логика решения, а не жёсткое правило",
+        "ja": "直接調達と販売店経由の購入：絶対ルールではなく判断のロジック",
+        "de": "Direktbeschaffung oder Kauf über den Handel: eine Entscheidungslogik, keine feste Regel",
+        "hi": "सीधी सोर्सिंग बनाम वितरक के माध्यम से खरीद: यह निर्णय-तर्क है, कोई नियम नहीं"
       },
       "body": {
         "en": "<p>Buyers at the contractor and larger retailer level often ask whether they should bypass the wholesaler or importer tier and source directly from a factory. There is no single right answer, but there is a consistent set of factors that determines which path reduces cost and risk for a given buyer, and which path increases both.</p><h3>Factors that favour direct sourcing</h3><ul><li><strong>Volume that matches a production run</strong>: direct sourcing makes sense once order size justifies a dedicated production slot and a full or near-full container, so the buyer is not paying for a distributor's bulk-breaking service on a quantity that did not need breaking.</li><li><strong>Long lead time available</strong>: a buyer who knows its requirement well ahead of the need date can absorb the production and shipping time direct sourcing involves, whereas a buyer facing an immediate need generally cannot.</li><li><strong>Specification stable and well defined</strong>: direct sourcing suits a fixed, clearly specified requirement, because changes after a production run has started are far harder to accommodate than changes against stock already sitting in a local warehouse.</li><li><strong>Internal capacity for logistics and documentation</strong>: direct sourcing shifts customs clearance, inland transport and batch documentation handling onto the buyer, work a distributor normally absorbs as part of its service.</li></ul><h3>Factors that favour buying through a distributor</h3><ul><li><strong>Urgent or unpredictable need</strong>: a wholesaler or retailer's local stock can be collected immediately; a direct order cannot.</li><li><strong>Mixed, modest-volume requirement</strong>: a shopping list spanning several product families in quantities too small to justify separate direct orders for each is served more efficiently through one distributor relationship.</li><li><strong>Limited internal logistics capacity</strong>: a buyer without staff or systems to manage customs and inland freight generally finds the distributor's margin is the cost of having someone else carry that risk and workload.</li><li><strong>Need for local recourse</strong>: a distributor physically present in-country is easier to engage over a quality or delivery concern than a factory on another continent, simply through proximity and an existing relationship.</li></ul><p>In practice, most mid-size and large buyers use both paths at once: a direct or near-direct relationship for the high-volume, well-specified core of their requirement, and a wholesaler relationship for everything that falls outside that core. Treating the choice as all-or-nothing is usually the mistake, not the choice of one path over the other.</p>",
@@ -132,7 +180,15 @@
       "id": "payment-credit-flow",
       "heading": {
         "en": "How payment and credit pass between tiers",
-        "zh": "付款与信用如何在层级之间传递"
+        "zh": "付款与信用如何在层级之间传递",
+        "es": "Cómo circulan el pago y el crédito entre los niveles",
+        "fr": "Comment le paiement et le crédit circulent entre les niveaux",
+        "pt": "Como o pagamento e o crédito passam entre os níveis",
+        "ar": "كيف تنتقل المدفوعات والائتمان بين الطبقات",
+        "ru": "Как между уровнями проходят оплата и кредит",
+        "ja": "各階層の間で支払いと信用がどう受け渡されるか",
+        "de": "Wie Zahlung und Kredit zwischen den Stufen weitergegeben werden",
+        "hi": "स्तरों के बीच भुगतान और साख कैसे आगे बढ़ती है"
       },
       "body": {
         "en": "<p>Credit risk in the fastener chain generally gets tighter the further upstream a buyer sits, and looser the further downstream, which is the mirror image of where stock risk sits. The importer, holding the largest and most exposed stock position, typically has to settle with the overseas factory on terms set well before the goods arrive and before any domestic sale has happened, so it carries the longest gap between paying out and being paid.</p><h3>The general pattern down the chain</h3><ul><li><strong>Importer to factory</strong>: payment is usually agreed and largely settled before or around shipment, so the importer is financing stock in transit and in its own warehouse before any domestic revenue appears.</li><li><strong>Wholesaler to importer</strong>: an established wholesaler with a trading history may be extended a account running over weeks, but a new or small wholesaler more often pays close to delivery until that history is built.</li><li><strong>Retailer or contractor to wholesaler</strong>: terms here vary the most, from cash-on-collection for a new or small account to a running account for an established retailer or a contractor with a signed project order behind the purchase.</li><li><strong>Project owner to contractor</strong>: on larger projects, the contractor itself is often paid against certified progress rather than immediately on delivery of materials, which means the contractor can be financing its own fastener purchase for a period before project payment catches up, a gap that shapes how much credit it in turn asks for from its own supplier.</li></ul><p>The practical effect is that credit terms tend to tighten as the chain approaches the point furthest from the end customer and loosen as it approaches the point closest to a confirmed sale, because the risk of the goods sitting unsold is highest furthest upstream and lowest once a specific buyer has already committed to a specific order. A wholesaler deciding how much credit to extend to a retailer, and a retailer deciding how much to extend to a contractor, are both making a judgement about how reliably the next sale down the chain will actually happen, not simply about the size of the order.</p>",
@@ -143,7 +199,15 @@
       "id": "our-position",
       "heading": {
         "en": "Where we fit, and what we do not claim",
-        "zh": "我们在链条中的位置，以及我们不会声称的事"
+        "zh": "我们在链条中的位置，以及我们不会声称的事",
+        "es": "Nuestro lugar en la cadena y lo que no afirmamos",
+        "fr": "Notre place dans la chaîne et ce que nous ne revendiquons pas",
+        "pt": "O nosso lugar na cadeia e o que não afirmamos",
+        "ar": "موقعنا في السلسلة وما الذي لا ندعيه",
+        "ru": "Наше место в цепочке и то, чего мы не заявляем",
+        "ja": "当社の立ち位置と、主張しないこと",
+        "de": "Wo wir einzuordnen sind und was wir nicht beanspruchen",
+        "hi": "श्रृंखला में हमारा स्थान और हम क्या दावा नहीं करते"
       },
       "body": {
         "en": "<p>TradeGo has 20 years of production, exporting under our own name since 2022, and our place in this chain is as a factory that ships to importers, large wholesalers and project contractors sourcing directly, rather than as a local wholesaler or retailer ourselves. We do not operate retail counters in African markets and do not claim local stockholding in-country. Products are produced to SABS 1195, DIN or ISO dimensions as specified by the order, with a mill test certificate and dimensional inspection report supplied per order, giving the next tier in the chain the documentation it needs to pass traceability down to its own customers.</p><p>We do not state prices, margins or duty rates in general content of this kind, because they vary by product, destination and period, and a published figure that does not match what a specific buyer is quoted causes more confusion than it resolves. For the same reason, we do not publish stock-day figures for third-party wholesalers or retailers we do not control, and we do not name or imply specific customer relationships. What we can speak to directly is our own production and shipping pattern: typical production of fifteen to twenty or twenty to thirty days depending on the order, with transit from a Chinese port to Beira typically twenty to thirty days, a shorter onward leg from Beira to Harare of one to three days, door-to-door service in the range of thirty to thirty-five days, and Durban-routed shipments typically thirty-five to forty days, noting that the rainy season from November to March can affect inland transport timing along these routes.</p><p>If you are assessing which tier best matches your own order pattern, we are glad to discuss your typical volume and specification directly, as a factory, and to say plainly where direct sourcing from us makes sense and where a local wholesaler relationship would serve you better.</p>",
@@ -154,7 +218,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>Related reading from this site: the <a href=\"/en/industry/zambia-copperbelt-fastener-consignment-stock-2026/\">Copperbelt consignment stock guide</a>, the <a href=\"/en/industry/mozambique-hardware-retailer-restock-cycle-lcl-planning-2026/\">hardware retailer restock cycle and LCL planning guide</a> and the <a href=\"/en/industry/inventory-fifo-slow-moving-fastener-stock-2026/\">FIFO and slow-moving stock guide</a>.</p>",

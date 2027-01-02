@@ -8,7 +8,15 @@
   "image": "/images/articles/fastener-applications-construction-solar-telecom.jpg",
   "imageAlt": {
     "en": "A bolted joint in section showing grip length, nut engagement and thread protrusion beyond the nut",
-    "zh": "展示夹紧长度、螺母啮合和螺母外螺纹露出量的螺栓连接剖面"
+    "zh": "展示夹紧长度、螺母啮合和螺母外螺纹露出量的螺栓连接剖面",
+    "es": "Una unión atornillada en sección que muestra la longitud de apriete, el engrane de la tuerca y la rosca que sobresale por la tuerca",
+    "fr": "Un assemblage boulonné en coupe montrant la longueur de serrage, la prise de l’écrou et le filet dépassant au-delà de l’écrou",
+    "pt": "Uma junta aparafusada em corte que mostra o comprimento de aperto, o enroscamento da porca e a rosca saliente para além da porca",
+    "ar": "وصلة بمسامير مقطوعة تُظهر طول التماسك وتعشيق الصامولة وبروز الخيط بعد الصامولة",
+    "ru": "Болтовое соединение в разрезе: длина захвата, зацепление гайки и выступание резьбы за гайку",
+    "ja": "締結長さ、ナットのかかり、ナットからのねじの突き出しを示すボルト接合の断面",
+    "de": "Ein verschraubter Verband im Schnitt mit Klemmlänge, Mutterneingriff und Gewindeüberstand über die Mutter",
+    "hi": "एक बोल्ट जोड़ का अनुप्रस्थ काट जो ग्रिप लंबाई, नट जुड़ाव और नट से आगे निकली थ्रेड दिखाता है"
   },
   "title": {
     "en": "Bolt Grip Length and Thread Engagement: What to Specify",
@@ -77,7 +85,15 @@
       "id": "overview",
       "heading": {
         "en": "The length of a bolt is not a detail",
-        "zh": "螺栓的长度不是细节"
+        "zh": "螺栓的长度不是细节",
+        "es": "La longitud de un perno no es un detalle",
+        "fr": "La longueur d’un boulon n’est pas un détail",
+        "pt": "O comprimento de um parafuso não é um pormenor",
+        "ar": "طول المسمار ليس تفصيلًا ثانويًا",
+        "ru": "Длина болта — не мелочь",
+        "ja": "ボルトの長さは細部ではない",
+        "de": "Die Länge eines Bolzens ist kein Detail",
+        "hi": "बोल्ट की लंबाई कोई छोटी बात नहीं"
       },
       "body": {
         "en": "<p>Bolt grip length and thread engagement decide whether a joint carries its load, yet length is often the first number written down and the last one checked. It is treated as a matter of catalogue sizes: the plates are this thick, so the bolt is about that long. Yet the length of a bolt decides three things at once. It decides how many threads of the nut are actually engaged, it decides how much of the bolt is free to stretch when the joint is tightened, and it decides whether the part of the bolt that sits inside the clamped plates is the plain shank or the threaded section. All three affect whether the joint holds its clamp, resists loosening and survives repeated loading. A bolt that is a few millimetres too long or too short can look perfectly acceptable on site and still behave very differently from the bolt the designer assumed.</p><p>The problem is most visible in a single, common observation: a nut that has been run right up to the end of the threaded part of the bolt, or a bolt whose thread barely shows beyond the nut. Fitters see it every day, and it is often accepted because the nut \"is on\". This guide explains why that observation is a warning, what too short and too long each do to a joint, and what a buyer can put on a drawing or an order so that the right length arrives. It gives no engagement counts, no minimum protrusion, no tightening values and no safety factors, because they come from the product standard, the designer and the equipment manual, and we do not invent them. For the thread forms themselves, see <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>, and for the load and clamp background, <a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">the preload and torque calculation guide</a>.</p><p>The audience is the buyer, the engineer or the maintenance planner who has to specify or replace bolts in structures, equipment and plant. The principles are the same whether the bolt is a standard hexagon bolt, a stud, an anchor or a length of threaded rod cut on site, though the details differ, and where a part is made to a manufacturer's own drawing, the manufacturer's requirement governs.</p>",
@@ -88,7 +104,15 @@
       "id": "terms-table",
       "heading": {
         "en": "The terms, and what each one controls",
-        "zh": "术语，以及每个术语控制什么"
+        "zh": "术语，以及每个术语控制什么",
+        "es": "Los términos y lo que controla cada uno",
+        "fr": "Les termes, et ce que chacun contrôle",
+        "pt": "Os termos e o que cada um controla",
+        "ar": "المصطلحات وما يتحكم فيه كل منها",
+        "ru": "Термины и что каждый из них определяет",
+        "ja": "用語と、それぞれが管理するもの",
+        "de": "Die Begriffe und was jeder einzelne steuert",
+        "hi": "शब्द और प्रत्येक क्या नियंत्रित करता है"
       },
       "body": {
         "en": "<p>The table sets out the terms that appear in any conversation about bolt length, what each one means in plain language and what it controls in the joint. Agreeing the words first prevents most of the arguments about the numbers later. Fill the right-hand column from the product standard and the design, not from this article.</p><p>The most commonly confused pair is grip length and bolt length. The grip is a property of the joint, the thickness of what is clamped, while the bolt length is a property of the part, and the buyer has to connect the two with allowances.</p>",
@@ -199,7 +223,15 @@
       "id": "nut-at-the-end",
       "heading": {
         "en": "Why a nut at the end of the thread is a warning",
-        "zh": "为什么螺母到了螺纹末端是一个警告"
+        "zh": "为什么螺母到了螺纹末端是一个警告",
+        "es": "Por qué una tuerca al final de la rosca es una señal de alerta",
+        "fr": "Pourquoi un écrou en bout de filet est un signal d’alerte",
+        "pt": "Por que uma porca no fim da rosca é um sinal de alerta",
+        "ar": "لماذا يكون وجود الصامولة عند نهاية الخيط علامة تحذير",
+        "ru": "Почему гайка в конце резьбы — предупреждающий признак",
+        "ja": "ナットがねじ端にあることが警告である理由",
+        "de": "Warum eine Mutter am Gewindeende ein Warnsignal ist",
+        "hi": "थ्रेड के अंत पर नट एक चेतावनी क्यों है"
       },
       "body": {
         "en": "<p>A nut that reaches the end of the thread tells the inspector several things at once, and none of them is good. First, if the bolt is short, the nut may have only a few threads of the bolt available, or the end of the bolt may sit flush with or below the nut face. The nut's thread has a chamfer at each end, so the effective engagement is less than the nut's thickness suggests, and a bolt that does not come through far enough may be engaging fewer working threads than the design assumed. Under load, the engaged threads carry the force, and when too few of them are doing it the nut or the bolt can strip, usually without warning, well below the load the bolt itself could carry. The number of threads that is enough comes from the product standard and the designer, which is why we state none.</p><p>Second, if the nut has been run up to the end of the threaded section from the other direction, so that it sits against the thread run-out or against the unthreaded shank, the nut is not clamping on a full thread. The change of section at the run-out is a natural stress raiser, and putting the nut bearing face or the thread engagement into that region puts the load path through the weakest part of the thread. A joint assembled like this may pass a visual check and a quick torque check and still be much less reliable in service.</p><p>Third, the case where the threads lie inside the grip. If the threaded section of the bolt extends into the clamped plates, the bolt's free length is shortened, its shear area at the joint interface is reduced and the load in shear passes through the thread rather than the plain shank. For joints designed to carry shear on the shank, such as many structural and bearing-type connections, this is a significant departure from the design. For joints that rely on clamp and friction, a short free length also means the bolt loses a larger share of its preload for a given settlement of the joint, so it loosens sooner.</p><p>None of this makes a protruding bolt automatically better. The correct amount of thread beyond the nut is defined by the standard and the design, and the next section explains what excess length does. The point is that the nut's position on the thread is evidence about what the joint is actually doing, and it should be read, not just accepted. Training fitters and inspectors to notice \"nut at the end of the thread\" and report it is a cheap form of quality control. The logic of reading marks and records is also used in <a href=\"/en/industry/zimbabwe-mine-winder-bolt-inspection-cycle-2026/\">the mine winder inspection logic guide</a> and <a href=\"/en/industry/zimbabwe-mine-conveyor-structure-fastener-inspection-2026/\">the conveyor structure inspection guide</a>.</p>",
@@ -210,7 +242,15 @@
       "id": "short-and-long",
       "heading": {
         "en": "Too short and too long: what each does to the joint",
-        "zh": "过短与过长：各自对连接的影响"
+        "zh": "过短与过长：各自对连接的影响",
+        "es": "Demasiado corto o demasiado largo: efecto de cada caso en la unión",
+        "fr": "Trop court ou trop long : les effets sur l’assemblage",
+        "pt": "Curto demais ou comprido demais: o efeito de cada caso na junta",
+        "ar": "القصير جدًا والطويل جدًا: أثر كل منهما على الوصلة",
+        "ru": "Слишком короткий и слишком длинный: влияние на соединение",
+        "ja": "短すぎる場合と長すぎる場合：接合への影響",
+        "de": "Zu kurz und zu lang: die Wirkung auf den Verband",
+        "hi": "बहुत छोटा और बहुत लंबा: जोड़ पर प्रभाव"
       },
       "body": {
         "en": "<p>Too short is the case most people worry about, and the consequences are the ones described above: too little engagement, a nut that cannot be seated properly, a thread that is sometimes inside the grip, and a joint that looks assembled but carries its load on fewer threads than designed. Too short also leaves no margin for tolerance in the plate thickness, a gasket, a coating build-up or a washer that was added later, so the same part may be acceptable on one joint and inadequate on the next.</p><p>Too long has its own problems, and they are less often discussed. A bolt that is much longer than the grip leaves a long tail of thread beyond the nut. That tail is exposed to damage and to corrosion, it can foul adjacent parts and it is a hazard to people working beside it. Where a long bolt has unthreaded shank in the wrong place, the nut may bottom on the thread run-out before it clamps the parts, which has the same effect as a short bolt from the opposite direction: the nut is on, and the plates are not clamped. In joints where the plain shank is meant to sit in the shear plane, a bolt that is too long moves the threads into it. Longer bolts are not always wrong, and a longer free length can help a joint keep its preload, but the length has to be a design decision, not an accident of stocking.</p><p>In many plant and mining joints, the commonest cause of the wrong length is substitution. A bolt of the right diameter and grade, but a different length, is taken from a bin because it fits, and it is used because it fits. Another cause is assuming the standard length that appears first in the catalogue. A third is mixing bolts from different standards, where the thread length for a given nominal length is different. The thread length is set by the product standard for each size and length, and two bolts that look the same in length can have different thread lengths, which changes where the thread begins relative to the grip. The identification of the standard and the class is covered in <a href=\"/en/industry/bolt-grade-markings-guide/\">the bolt grade markings guide</a> and in <a href=\"/en/industry/hex-nuts-selection-guide/\">the hex nuts selection guide</a>, which explains how the nut and the bolt are paired.</p><p>For studs and threaded rod, the logic changes slightly, because the thread may run the whole length and the engagement at each end is a separate question. <a href=\"/en/industry/threaded-rod-studding-guide/\">The threaded rod and studding guide</a> describes this, and the same attention to the length that sits in each nut applies. Where a rod is cut to length on site, the cut ends should be checked for the same engagement and protrusion as any other bolt.</p>",
@@ -221,7 +261,15 @@
       "id": "what-to-specify",
       "heading": {
         "en": "What a buyer should put on the drawing and the order",
-        "zh": "采购方应当在图纸和订单上写什么"
+        "zh": "采购方应当在图纸和订单上写什么",
+        "es": "Qué debe indicar el comprador en el plano y en el pedido",
+        "fr": "Ce que l’acheteur doit indiquer sur le plan et la commande",
+        "pt": "O que o comprador deve colocar no desenho e na encomenda",
+        "ar": "ما الذي ينبغي للمشتري تحديده في الرسم وأمر الشراء",
+        "ru": "Что покупателю указывать на чертеже и в заказе",
+        "ja": "購入者が図面と注文書に記載すべきこと",
+        "de": "Was ein Käufer auf Zeichnung und Bestellung angeben sollte",
+        "hi": "खरीदार को ड्राइंग और ऑर्डर पर क्या लिखना चाहिए"
       },
       "body": {
         "en": "<p>A good length requirement can be written without a single engagement number, because it points to the standard and the design and says what must be checked. The list below is a pattern. Fill each item from the drawing and the product standard.</p><ol><li><strong>State the grip length and its variation.</strong> Give the nominal thickness of the clamped parts, including washers, gaskets and any coating or paint build-up, and say how much it can vary, so that the supplier and the fitter know the range the bolt must cover.</li><li><strong>State the bolt length by the standard's definition.</strong> Name the dimensional standard, so that \"length\" means the same thing to everyone, and state the length itself.</li><li><strong>Say where the thread must and must not be.</strong> Say whether the plain shank must lie in the shear plane, whether threads may lie inside the grip, and whether a fully threaded bolt is acceptable. Where the design requires the shank to carry shear, say so in words, not only by implication.</li><li><strong>Define the engagement and protrusion rule by reference.</strong> Write that the engagement and the protrusion beyond the nut shall comply with the product standard and the design requirement, and name the standard. Do not leave the sentence at \"full engagement\".</li><li><strong>Specify the nut and washers with the bolt.</strong> The nut standard and class, the washers and any locking device, because they change the stack and therefore the length needed.</li><li><strong>Name what may not be substituted.</strong> State that a different length, a different thread length or a different standard may not be used without approval, and ask the supplier to mark and pack by length.</li><li><strong>Ask for the documents.</strong> A dimensional inspection report that records the length and thread length of the delivered lot, and a mill test certificate, tied to the lot number marked on the carton.</li><li><strong>Check on arrival.</strong> Measure the length and thread length on a sample against the order, and keep the record with the lot.</li></ol><p>Where the joint is critical, the drawing should also carry an assembly note: the bolt, the nut and the washers shown as a stack with the dimensions that matter, so that the fitter can see what the finished joint should look like. A picture of a correct joint is a far better inspection aid than a sentence about engagement. In practice, the best way to avoid substitution is to make the correct part easy to find, by labelling the bin or the carton with the part, the length and the joint it belongs to, and to make the wrong part hard to use, by not stocking near-matches in the same place.</p><p>Plan the lead time with the length in mind. A length that is not a standard stock item may be a customised item, with a production period of 20 to 30 days rather than 15 to 20 for standard items, followed by 20 to 30 days at sea from China to Beira and the inland leg, with extra margin in the rainy season from November to March. These are planning ranges and not promises of dates. Ordering a handful of slightly different lengths because the grip was not confirmed is a common and avoidable cause of delay.</p>",
@@ -232,7 +280,15 @@
       "id": "our-position",
       "heading": {
         "en": "What we supply, and what stays with the designer",
-        "zh": "我们提供什么，什么留给设计人员"
+        "zh": "我们提供什么，什么留给设计人员",
+        "es": "Qué suministramos y qué queda en manos del diseñador",
+        "fr": "Ce que nous fournissons, et ce qui relève du concepteur",
+        "pt": "O que fornecemos e o que fica com o projetista",
+        "ar": "ما الذي نورده وما الذي يبقى من مسؤولية المصمم",
+        "ru": "Что поставляем мы, а что остаётся за проектировщиком",
+        "ja": "当社が供給するものと、設計者側に残るもの",
+        "de": "Was wir liefern und was beim Konstrukteur bleibt",
+        "hi": "हम क्या देते हैं और क्या डिज़ाइनर के पास रहता है"
       },
       "body": {
         "en": "<p> The dimensional report records the length and the thread length of the lot, so that the delivered bolt can be checked against the order. We pack by length in labelled cartons where you give us the schedule. We do not claim third-party certification for our goods, we give no engagement counts, tightening values or safety factors, we do not name any customer or project, and we do not promise delivery dates.</p><p>The decision about how much thread must engage, where the shank must sit and what length a joint needs belongs to the designer and the equipment maker. If you send us the joint drawing, the grip and the standard, we will tell you plainly which lengths we can supply to that standard and where the order looks inconsistent, such as a length that would put the thread inside the grip. That conversation is much cheaper before the order than after the bolts are in the structure.</p>",
@@ -243,7 +299,15 @@
       "id": "faq",
       "heading": {
         "en": "Grip length and thread engagement: frequently asked questions",
-        "zh": "夹紧长度与螺纹啮合：常见问题"
+        "zh": "夹紧长度与螺纹啮合：常见问题",
+        "es": "Longitud de apriete y engrane de rosca: preguntas frecuentes",
+        "fr": "Longueur de serrage et prise de filet : questions fréquentes",
+        "pt": "Comprimento de aperto e enroscamento da rosca: perguntas frequentes",
+        "ar": "طول التماسك وتعشيق الخيط: الأسئلة الشائعة",
+        "ru": "Длина захвата и зацепление резьбы: часто задаваемые вопросы",
+        "ja": "締結長さとねじのかかり：よくある質問",
+        "de": "Klemmlänge und Gewindeeingriff: häufige Fragen",
+        "hi": "ग्रिप लंबाई और थ्रेड एंगेजमेंट: अक्सर पूछे जाने वाले प्रश्न"
       },
       "body": {
         "en": "<p>These answers cover what buyers and fitters most often ask about bolt length. They describe logic only and give no engagement counts, protrusion limits, tightening values or safety factors.</p>",
@@ -306,7 +370,15 @@
       "id": "related-reading",
       "heading": {
         "en": "Related reading",
-        "zh": "相关阅读"
+        "zh": "相关阅读",
+        "es": "Lecturas relacionadas",
+        "fr": "Pour aller plus loin",
+        "pt": "Leituras relacionadas",
+        "ar": "قراءات ذات صلة",
+        "ru": "Дополнительные материалы",
+        "ja": "関連記事",
+        "de": "Weiterführende Lektüre",
+        "hi": "संबंधित पठन"
       },
       "body": {
         "en": "<p>For thread forms, read <a href=\"/en/industry/thread-types-guide-metric-imperial/\">the thread types guide</a>. For thread length options, read <a href=\"/en/industry/full-thread-half-thread-coarse-fine-thread-guide/\">the full, half, coarse and fine thread guide</a>. For preload, read <a href=\"/en/industry/fastener-preload-torque-calculation-methods/\">the preload and torque calculation guide</a>.</p><p>For ordering, The sizes quoted above follow <a href=\"/en/products/bolts-nuts/\">hex bolts and nuts</a> to DIN 933/934 / ISO 4014 (M5-M30 × 20-300mm) and <a href=\"/en/products/din931-hex-bolt-grade-8-8-hdg/\">DIN 931 hex bolt with an unthreaded shank </a>to DIN 931 / ISO 4014 (M8-M30 × 40-300 mm), so a mixed order from TradeGo can be covered by one certificate pack and one container.</p>",
