@@ -245,6 +245,101 @@
       }
     },
     {
+      "id": "washer-dimension-series",
+      "heading": {
+        "en": "Which ISO washer series and hardness class should an order name?",
+        "zh": "订单应写明哪个 ISO 垫圈系列和硬度等级",
+        "es": "¿Qué serie ISO y clase de dureza debe indicar un pedido de arandelas?",
+        "fr": "Quelle série ISO et quelle classe de dureté une commande de rondelles doit-elle indiquer ?",
+        "pt": "Qual série ISO e classe de dureza um pedido de arruelas deve indicar?",
+        "ar": "أي سلسلة ISO وفئة صلابة يجب أن يحددها أمر شراء الحلقات؟",
+        "ru": "Какую серию ISO и класс твердости должен указывать заказ на шайбы?",
+        "ja": "ワッシャーの注文で示すべき ISO シリーズと硬さ等級は？",
+        "de": "Welche ISO-Reihe und Härteklasse sollte eine Unterlegscheiben-Bestellung nennen?",
+        "hi": "वॉशर ऑर्डर में कौन-सी ISO श्रृंखला और कठोरता वर्ग लिखना चाहिए?"
+      },
+      "body": {
+        "en": "<p>Washer dimensions are not interchangeable between standard series, so the order should name the series, not only the inside and outside diameters. ISO 7089 covers plain washers in the normal series, ISO 7093 the large series, and ISO 7094 the extra-large series that most fender-type washers follow.</p><p>The same standards define hardness classes such as 100 HV, 200 HV, and 300 HV, stated for the washer rather than borrowed from the bolt. Specify the series, the bolt size, the hardness class, and the finish together, and check that the supplier's catalogue drawing matches the standard drawing before the first order.</p>",
+        "zh": "<p>不同标准系列的垫圈尺寸并不能互换，因此订单应写明系列名称，而不能只写内径和外径。ISO 7089 规定普通系列平垫圈，ISO 7093 规定特大系列，ISO 7094 规定多数挡泥板式垫圈所参照的加大系列。</p><p>同一批标准还规定了 100 HV、200 HV 和 300 HV 等硬度等级，这是针对垫圈本身提出的，不能照搬螺栓的等级。系列、螺栓规格、硬度等级和表面处理应一并在订单中写明，并在首次下单前核对供应商目录图与标准图是否一致。</p>"
+      }
+    },
+    {
+      "id": "bearing-area-rule",
+      "heading": {
+        "en": "How is washer outside diameter chosen from bearing pressure?",
+        "zh": "如何按承压确定垫圈外径",
+        "es": "¿Cómo se elige el diámetro exterior de la arandela según la presión de apoyo?",
+        "fr": "Comment choisir le diamètre extérieur de la rondelle d'après la pression d'appui ?",
+        "pt": "Como escolher o diâmetro externo da arruela pela pressão de apoio?",
+        "ar": "كيف يُختار القطر الخارجي للحلقة وفق ضغط التحميل؟",
+        "ru": "Как выбрать наружный диаметр шайбы по опорному давлению?",
+        "ja": "支圧からワッシャーの外径をどう選ぶか",
+        "de": "Wie wird der Außendurchmesser der Unterlegscheibe über den Anpressdruck gewählt?",
+        "hi": "बेयरिंग दबाव से वॉशर का बाहरी व्यास कैसे चुनें?"
+      },
+      "body": {
+        "en": "<p>A washer is sized by the bearing pressure it creates under the head, not by how much larger it looks than the bolt. Divide the preload by the contact area between washer and substrate; if that pressure exceeds what the substrate can carry, the washer embeds and the joint loses preload.</p><p>Soft substrates such as timber, thin sheet, and plastics need a larger outside diameter; steel plate with a flat machined surface can take a smaller washer. Where the hole is oversized or slotted, the washer must also cover the opening with enough rim beyond the hole edge.</p><p>Confirm the chosen washer on a sample joint by tightening to the specified torque and checking for visible indentation around the washer rim.</p>",
+        "zh": "<p>垫圈规格取决于它在钉头下产生的承压，而不是看它比螺栓大出多少。用预紧力除以垫圈与基材的接触面积；若该压力超过基材的承受能力，垫圈就会压入基材，接头随之损失预紧力。</p><p>木材、薄板和塑料等较软基材需要更大的外径；表面平整的钢板可以采用较小的垫圈。孔径偏大或采用长圆孔时，垫圈还须完全盖住孔口，并在孔边之外留有足够的边缘宽度。</p><p>应在样板接头上按规定扭矩拧紧，检查垫圈外缘四周有无可见压痕，以确认所选垫圈是否合适。</p>"
+      }
+    },
+    {
+      "id": "single-washer-versus-stacked",
+      "heading": {
+        "en": "Why is one thick washer preferred over a stack of thin washers?",
+        "zh": "为什么优先用一片厚垫圈而不是叠放多片薄垫圈",
+        "es": "¿Por qué se prefiere una arandela gruesa a una pila de arandelas finas?",
+        "fr": "Pourquoi privilégier une rondelle épaisse plutôt qu'une pile de rondelles minces ?",
+        "pt": "Por que preferir uma arruela espessa a uma pilha de arruelas finas?",
+        "ar": "لماذا تُفضَّل حلقة سميكة واحدة على مجموعة من الحلقات الرقيقة؟",
+        "ru": "Почему одна толстая шайба предпочтительнее стопки тонких?",
+        "ja": "薄いワッシャーの重ね使いより厚物 1 枚が好ましい理由は？",
+        "de": "Warum ist eine dicke Unterlegscheibe einem Stapel dünner Scheiben vorzuziehen?",
+        "hi": "एक मोटा वॉशर पतले वॉशरों के ढेर से बेहतर क्यों है?"
+      },
+      "body": {
+        "en": "<p>One thick washer and several thin washers of the same total thickness do not behave the same in a joint. Stacked thin washers have more contact surfaces, so they settle and relax preload faster, and they can bend separately under a high clamping load.</p><p>Use a single washer of the required thickness wherever the joint carries sustained or cyclic load, and reserve stacking for non-structural spacing or for shimming during alignment. If a stack is unavoidable, use washers of the same series and hardness and limit the number to what the design allows.</p><p>Check flatness on delivery: a washer that rocks on a flat plate will tilt the head and apply uneven pressure from the first turn.</p>",
+        "zh": "<p>总厚度相同的一片厚垫圈与多片薄垫圈，在接头中的表现并不相同。叠放的薄垫圈接触面更多，因此沉降更快、预紧力松弛更早，在高夹紧载荷下还可能各自弯曲。</p><p>凡承受持续载荷或循环载荷的接头，应使用满足厚度要求的单片垫圈；叠放只用于非承重的间距调整或对中时的临时垫高。确实必须叠放时，应选用同一系列和同一硬度的垫圈，片数以设计允许的数量为限。</p><p>到货后检查平面度：在平板上会晃动的垫圈会使钉头倾斜，从拧紧第一圈起压力就不均匀。</p>"
+      }
+    },
+    {
+      "id": "hardness-matching-to-bolt",
+      "heading": {
+        "en": "How should washer hardness be matched to the bolt property class?",
+        "zh": "垫圈硬度如何与螺栓性能等级匹配",
+        "es": "¿Cómo se ajusta la dureza de la arandela a la clase de propiedad del perno?",
+        "fr": "Comment accorder la dureté de la rondelle à la classe de résistance du boulon ?",
+        "pt": "Como relacionar a dureza da arruela à classe de resistência do parafuso?",
+        "ar": "كيف تُطابق صلابة الحلقة مع فئة خواص البرغي؟",
+        "ru": "Как согласовать твердость шайбы с классом прочности болта?",
+        "ja": "ワッシャー硬さをボルトの強度区分に合わせる方法は？",
+        "de": "Wie wird die Härte der Unterlegscheibe an die Festigkeitsklasse der Schraube angepasst?",
+        "hi": "वॉशर की कठोरता बोल्ट की गुणधर्म श्रेणी से कैसे मेल खाए?"
+      },
+      "body": {
+        "en": "<p>The washer should be at least as hard as the bolt it serves, or the bolt head and nut will embed into it and the joint loses preload. Property class 8.8 bolts are commonly paired with washers of the 200 HV class and class 10.9 with 300 HV washers; this pairing should be written on the purchase specification rather than left to the supplier.</p><p>Hardness also protects the washer while the nut is tightened: a soft washer wrinkles and its edges lift from the substrate, which reduces the effective bearing area. Verify hardness on a sample from each lot with a bench hardness tester and compare it with the class stated on the inspection document.</p>",
+        "zh": "<p>垫圈硬度不应低于其所配螺栓，否则螺栓头和螺母会压入垫圈，接头损失预紧力。8.8 级螺栓通常配 200 HV 级垫圈，10.9 级配 300 HV 级垫圈；这一搭配应写入采购规格，而不是交由供应商自行决定。</p><p>硬度还关系到拧紧螺母时垫圈自身的稳定：过软的垫圈会起皱，边缘翘离基材，有效承压面积随之减小。每批抽取样品用台式硬度计检测，并与检验文件所列等级进行比对。</p>"
+      }
+    },
+    {
+      "id": "washer-lot-inspection",
+      "heading": {
+        "en": "What should be checked when a washer lot arrives?",
+        "zh": "垫圈批次到货时应检查什么",
+        "es": "¿Qué debe comprobarse al recibir un lote de arandelas?",
+        "fr": "Que faut-il vérifier à la réception d'un lot de rondelles ?",
+        "pt": "O que verificar na chegada de um lote de arruelas?",
+        "ar": "ما الذي يجب فحصه عند وصول دفعة من الحلقات؟",
+        "ru": "Что нужно проверить при поступлении партии шайб?",
+        "ja": "ワッシャー入荷時に何を確認するか",
+        "de": "Was ist beim Eingang einer Unterlegscheiben-Charge zu prüfen?",
+        "hi": "वॉशर बैच आने पर क्या जाँचना चाहिए?"
+      },
+      "body": {
+        "en": "<p>Inspect washers by dimension and appearance, because most rejections trace back to a dimension that drifted during stamping. Measure inside diameter, outside diameter, and thickness on a sample from each bag; thickness matters most, since a thin washer reduces bearing area and bends under the head.</p><p>For galvanized or plated lots, check for flaking, bare patches, and lumps of coating in the bore that would prevent the washer from seating on the shank. Washers are usually packed by count, so weigh a counted reference sample and compare it with the bag weight to confirm the quantity.</p><p>Record the results against the batch code and isolate bags that fail, because a mixed pallet of two washer sizes is difficult to sort at the site.</p>",
+        "zh": "<p>垫圈应按尺寸和外观检验，因为多数拒收都可追溯到冲压过程中发生漂移的某个尺寸。从每袋抽取样品，测量内径、外径和厚度；其中厚度最关键，垫圈过薄会减小承压面积，并在钉头下发生弯曲。</p><p>镀锌或镀层批次应检查镀层剥落、露底以及孔内涂层结瘤，这些缺陷会妨碍垫圈沿杆部正常就位。垫圈通常按数量包装，可先称出经点数的基准样品重量，再与整袋重量比对，以核对数量。</p><p>检验结果应记在批次编码下，不合格的袋子单独隔离，因为两种规格混装的托盘在现场很难分拣。</p>"
+      }
+    },
+    {
       "id": "faq",
       "heading": {
         "en": "Frequently Asked Questions",
